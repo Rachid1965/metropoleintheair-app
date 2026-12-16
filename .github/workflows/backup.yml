@@ -1,0 +1,32 @@
+name: Sauvegarder le site
+on:
+  workflow_dispatch:
+    inputs:
+      nom:
+        description: 'Nom de la sauvegarde (ex. avant-audit)'
+        required: true
+        default: 'manuelle'
+permissions:
+  contents: write
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Copier le site public
+        run: |
+          D="$(TZ=Europe/Paris date +%Y-%m-%d_%Hh%M)_${{ github.event.inputs.nom }}"
+          echo "D=$D" >> $GITHUB_ENV
+          python3 main/tools/backup_site.py "out/$D/site"
+          mkdir -p "out/$D/appli" && cp main/index.html main/manifest.json main/sw.js "out/$D/appli/"
+      - name: Ranger dans la branche sauvegardes
+        run: |
+          git clone --quiet "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" store
+          cd store
+          git checkout sauvegardes 2>/dev/null || (git checkout --orphan sauvegardes && git rm -rqf . || true)
+          mkdir -p "$D" && cp -r "../out/$D/." "$D/"
+          git config user.name "MetropoleInTheAir"; git config user.email "contact@metropoleintheair.com"
+          git add -A && git commit -qm "Sauvegarde $D" && git push -q origin sauvegardes
