@@ -1,0 +1,14 @@
+name: Stations les plus proches
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  st:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python3 tools/stations.py
+      - run: |
+          git config user.name "MetropoleInTheAir"; git config user.email "contact@metropoleintheair.com"
+          git add data/odr_stations.json && git commit -m "Stations les plus proches (Où dormir)" && git push

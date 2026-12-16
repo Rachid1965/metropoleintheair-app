@@ -1,0 +1,188 @@
+{
+"lille": [
+{
+"slug": "central-hostel-lille-centre",
+"lat": 50.6347745,
+"lon": 3.0550666
+},
+{
+"slug": "esplanade-lille",
+"lat": 50.642246877592065,
+"lon": 3.053622543811798
+},
+{
+"slug": "galerie-jacqueline-storme",
+"lat": 50.6453748,
+"lon": 3.0612643
+},
+{
+"slug": "au-30",
+"lat": 50.63294839155726,
+"lon": 3.0749497521842386
+},
+{
+"slug": "edgar-suites-lille-faidherbe",
+"lat": 50.6358445,
+"lon": 3.069856
+},
+{
+"slug": "au-coeur-de-lille",
+"lat": 50.63551312325565,
+"lon": 3.054392512268464
+},
+{
+"slug": "au-caur-du-jardin",
+"lat": 50.62602253141817,
+"lon": 3.0625462532043457
+},
+{
+"slug": "au-chat-qui-dort-lille-thiers",
+"lat": 50.63797047415467,
+"lon": 3.058905805246013
+},
+{
+"slug": "maison-de-1730-place-aux-oignons",
+"lat": 50.64100351964058,
+"lon": 3.061424733338689
+},
+{
+"slug": "les-cariatides-lille",
+"lat": 50.631062,
+"lon": 3.06031
+},
+{
+"slug": "little-plaza-apartment",
+"lat": 50.6434037709334,
+"lon": 3.06007557301632
+},
+{
+"slug": "la-maison-fives",
+"lat": 50.6289994600599,
+"lon": 3.09083795632339
+}
+],
+"lyon": [
+{
+"slug": "lacassagne",
+"lat": 45.74439127455862,
+"lon": 4.892542362213135
+},
+{
+"slug": "sci-euro-invest",
+"lat": 45.75894892898821,
+"lon": 4.825459644198418
+},
+{
+"slug": "intercontinental-hotels-lyon-dieu",
+"lat": 45.758649,
+"lon": 4.836915
+},
+{
+"slug": "loge-de-l-39-opera",
+"lat": 45.767532,
+"lon": 4.83713039999998
+},
+{
+"slug": "de-l-39-abbaye-lyon",
+"lat": 45.753675,
+"lon": 4.826781
+},
+{
+"slug": "villaflorentine",
+"lat": 45.76314438789889,
+"lon": 4.825807996094227
+},
+{
+"slug": "courdesloges",
+"lat": 45.7632849132656,
+"lon": 4.827415645122528
+},
+{
+"slug": "les-terrasses-de-la-gare",
+"lat": 45.75928888718704,
+"lon": 4.862032770324731
+},
+{
+"slug": "une-nuit-au-second",
+"lat": 45.754373698279245,
+"lon": 4.827831387519836
+},
+{
+"slug": "mhl-maison-hotel-lyon",
+"lat": 45.7677524746546,
+"lon": 4.844035327259917
+},
+{
+"slug": "la-maison-de-bourg",
+"lat": 45.765057384701805,
+"lon": 4.8280321951237966
+},
+{
+"slug": "villa-maia-lyon",
+"lat": 45.759217144079,
+"lon": 4.82313535390313
+}
+],
+"bruxelles": [
+{
+"slug": "the-hoxton-brussels",
+"lat": 50.855716,
+"lon": 4.363274
+},
+{
+"slug": "opo-bruxelles3",
+"lat": 50.8497278,
+"lon": 4.3489704
+},
+{
+"slug": "fleur-de-ville",
+"lat": 50.8499783,
+"lon": 4.3560916
+},
+{
+"slug": "sandton-brussels-centre",
+"lat": 50.847097075403255,
+"lon": 4.359474778175354
+},
+{
+"slug": "louisehotel",
+"lat": 50.82914182708241,
+"lon": 4.3578969687223434
+},
+{
+"slug": "stanhope",
+"lat": 50.83966190584505,
+"lon": 4.367332309484482
+},
+{
+"slug": "welcome",
+"lat": 50.851819232364974,
+"lon": 4.3485018610954285
+},
+{
+"slug": "amigo",
+"lat": 50.846097884632,
+"lon": 4.351387917995453
+},
+{
+"slug": "fish-market-b-amp-b",
+"lat": 50.853683,
+"lon": 4.34829
+},
+{
+"slug": "art-de-sejour",
+"lat": 50.84478474206129,
+"lon": 4.347115159034729
+},
+{
+"slug": "bxlroom-bed-and-breakfast",
+"lat": 50.84602167428803,
+"lon": 4.348381161689758
+},
+{
+"slug": "r213-residences-apparts-botanique",
+"lat": 50.8560492,
+"lon": 4.3674714
+}
+]
+}
