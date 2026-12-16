@@ -1,0 +1,368 @@
+{
+ "lille": {
+  "central-hostel-lille-centre": {
+   "t": [
+    "Gare Lille Flandres",
+    1197
+   ],
+   "m": [
+    "République - Beaux-Arts",
+    539
+   ]
+  },
+  "esplanade-lille": {
+   "t": [
+    "Gare Lille Flandres",
+    1346
+   ],
+   "m": [
+    "Rihour",
+    986
+   ]
+  },
+  "galerie-jacqueline-storme": {
+   "t": [
+    "Romarin",
+    968
+   ],
+   "m": [
+    "Rihour",
+    1084
+   ]
+  },
+  "au-30": {
+   "t": [
+    "Gare Lille Flandres",
+    590
+   ],
+   "m": [
+    "Mairie de Lille",
+    303
+   ]
+  },
+  "edgar-suites-lille-faidherbe": {
+   "t": [
+    "Gare Lille Flandres",
+    238
+   ],
+   "m": [
+    "Gare Lille Flandres",
+    192
+   ]
+  },
+  "au-coeur-de-lille": {
+   "t": [
+    "Gare Lille Flandres",
+    1223
+   ],
+   "m": [
+    "Rihour",
+    610
+   ]
+  },
+  "au-caur-du-jardin": {
+   "t": [
+    "Gare Lille Flandres",
+    1445
+   ],
+   "m": [
+    "République - Beaux-Arts",
+    635
+   ]
+  },
+  "au-chat-qui-dort-lille-thiers": {
+   "t": [
+    "Gare Lille Flandres",
+    879
+   ],
+   "m": [
+    "Rihour",
+    386
+   ]
+  },
+  "maison-de-1730-place-aux-oignons": {
+   "t": [
+    "Gare Lille Flandres",
+    788
+   ],
+   "m": [
+    "Rihour",
+    601
+   ]
+  },
+  "les-cariatides-lille": {
+   "t": [
+    "Gare Lille Flandres",
+    1079
+   ],
+   "m": [
+    "République - Beaux-Arts",
+    76
+   ]
+  },
+  "little-plaza-apartment": {
+   "t": [
+    "Gare Lille Flandres",
+    1013
+   ],
+   "m": [
+    "Rihour",
+    883
+   ]
+  },
+  "la-maison-fives": {
+   "t": [
+    "Gare Lille Flandres",
+    1671
+   ],
+   "m": [
+    "Fives",
+    447
+   ]
+  }
+ },
+ "lyon": {
+  "lacassagne": {
+   "t": [
+    "Vinatier",
+    240
+   ],
+   "m": [
+    "Laennec",
+    807
+   ]
+  },
+  "sci-euro-invest": {
+   "t": [
+    "Perrache",
+    1053
+   ],
+   "m": [
+    "Vieux Lyon - Cathédrale Saint-Jean",
+    142
+   ]
+  },
+  "intercontinental-hotels-lyon-dieu": {
+   "t": [
+    "Liberté",
+    428
+   ],
+   "m": [
+    "Bellecour",
+    335
+   ]
+  },
+  "loge-de-l-39-opera": {
+   "t": [
+    "Saxe-Préfecture",
+    1037
+   ],
+   "m": [
+    "Hôtel de Ville - Louis Pradel",
+    93
+   ]
+  },
+  "de-l-39-abbaye-lyon": {
+   "t": [
+    "Perrache",
+    460
+   ],
+   "m": [
+    "Ampère - Victor Hugo",
+    193
+   ]
+  },
+  "villaflorentine": {
+   "t": [
+    "Liberté",
+    1374
+   ],
+   "m": [
+    "Vieux Lyon - Cathédrale Saint-Jean",
+    331
+   ]
+  },
+  "courdesloges": {
+   "t": [
+    "Liberté",
+    1264
+   ],
+   "m": [
+    "Vieux Lyon - Cathédrale Saint-Jean",
+    364
+   ]
+  },
+  "les-terrasses-de-la-gare": {
+   "t": [
+    "Gare Part-Dieu - Villette",
+    106
+   ],
+   "m": [
+    "Gare Part-Dieu - Vivier Merle",
+    450
+   ]
+  },
+  "une-nuit-au-second": {
+   "t": [
+    "Perrache",
+    541
+   ],
+   "m": [
+    "Ampère - Victor Hugo",
+    181
+   ]
+  },
+  "mhl-maison-hotel-lyon": {
+   "t": [
+    "Saxe-Préfecture",
+    852
+   ],
+   "m": [
+    "Foch",
+    117
+   ]
+  },
+  "la-maison-de-bourg": {
+   "t": [
+    "Liberté",
+    1312
+   ],
+   "m": [
+    "Vieux Lyon - Cathédrale Saint-Jean",
+    566
+   ]
+  },
+  "villa-maia-lyon": {
+   "t": [
+    "Perrache",
+    1117
+   ],
+   "m": [
+    "Vieux Lyon - Cathédrale Saint-Jean",
+    244
+   ]
+  }
+ },
+ "bruxelles": {
+  "the-hoxton-brussels": {
+   "m": [
+    "Botanique - Kruidtuin",
+    260
+   ],
+   "t": [
+    "Gillon",
+    263
+   ]
+  },
+  "opo-bruxelles3": {
+   "m": [
+    "Bourse - Beurs",
+    211
+   ],
+   "t": [
+    "Bourse - Beurs",
+    191
+   ]
+  },
+  "fleur-de-ville": {
+   "m": [
+    "De Brouckère",
+    261
+   ],
+   "t": [
+    "De Brouckère",
+    270
+   ]
+  },
+  "sandton-brussels-centre": {
+   "m": [
+    "Gare Centrale - Centraal Station",
+    85
+   ],
+   "t": [
+    "Parc - Park",
+    207
+   ]
+  },
+  "louisehotel": {
+   "m": [
+    "Louise - Louiza",
+    731
+   ],
+   "t": [
+    "Faider",
+    151
+   ]
+  },
+  "stanhope": {
+   "m": [
+    "Trône - Troon",
+    185
+   ],
+   "t": [
+    "Palais - Paleizen",
+    645
+   ]
+  },
+  "welcome": {
+   "m": [
+    "Sainte-Catherine - Sint-Katelijne",
+    58
+   ],
+   "t": [
+    "De Brouckère",
+    312
+   ]
+  },
+  "amigo": {
+   "m": [
+    "Bourse - Beurs",
+    250
+   ],
+   "t": [
+    "Bourse - Beurs",
+    251
+   ]
+  },
+  "fish-market-b-amp-b": {
+   "m": [
+    "Sainte-Catherine - Sint-Katelijne",
+    174
+   ],
+   "t": [
+    "Marguerite Duras",
+    233
+   ]
+  },
+  "art-de-sejour": {
+   "m": [
+    "Anneessens",
+    128
+   ],
+   "t": [
+    "Anneessens",
+    107
+   ]
+  },
+  "bxlroom-bed-and-breakfast": {
+   "m": [
+    "Bourse - Beurs",
+    207
+   ],
+   "t": [
+    "Bourse - Beurs",
+    196
+   ]
+  },
+  "r213-residences-apparts-botanique": {
+   "m": [
+    "Botanique - Kruidtuin",
+    264
+   ],
+   "t": [
+    "Gillon",
+    19
+   ]
+  }
+ }
+}
