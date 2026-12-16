@@ -1,0 +1,89 @@
+{
+ "date_utc": "2026-12-16T23:18:23Z",
+ "fichiers": {
+  "sitemap.xml": {
+   "url": "https://www.metropoleintheair.com/sitemap.xml",
+   "statut": 200,
+   "octets": 3540,
+   "sha256": "6cfba317142b4c523cc36060806a82c9c65477ebf2b505108a6b8712376dea35"
+  },
+  "robots.txt": {
+   "url": "https://www.metropoleintheair.com/robots.txt",
+   "statut": 200,
+   "octets": 1516,
+   "sha256": "d50a2bce1cecd8e52859ac6657b341f1dcb8dc3f0f1495e8fa29c12bc236a33c"
+  },
+  "pages/roubaixintheair.html": {
+   "url": "https://www.metropoleintheair.com/roubaixintheair",
+   "statut": 200,
+   "octets": 242335,
+   "sha256": "b1530d5d31abb1a63d87a48116af999e5eaa67eea17d0f1a2693fea135c033fe"
+  },
+  "pages/roubaixintheair__nl-nr1-15-29-december-2026.html": {
+   "url": "https://www.metropoleintheair.com/roubaixintheair/nl-nr1-15-29-december-2026",
+   "statut": 200,
+   "octets": 189469,
+   "sha256": "5519d48000e788c52a357e6f514b05c3230b13f4d31e8caec07365226a17e113"
+  },
+  "pages/roubaixintheair__en-no1-15-29-december-2026.html": {
+   "url": "https://www.metropoleintheair.com/roubaixintheair/en-no1-15-29-december-2026",
+   "statut": 200,
+   "octets": 216105,
+   "sha256": "6ee19f08511c440d5c3e84fa6a4a1924f6a391a5a348a380073863e628e22fd8"
+  },
+  "pages/roubaixintheair__n1-du-15-au-29-decembre-2026.html": {
+   "url": "https://www.metropoleintheair.com/roubaixintheair/n1-du-15-au-29-decembre-2026",
+   "statut": 200,
+   "octets": 194573,
+   "sha256": "1eb93a1b85692e1ca3a4a2ea2d94286b424d7bd9a47f24494adb62d62f24a71d"
+  },
+  "pages/home.html": {
+   "url": "https://www.metropoleintheair.com/home",
+   "statut": 200,
+   "octets": 283667,
+   "sha256": "29c15562f34a49917c5e5d5954f36d0a0f01ac116d0f0630fd83dfd27ef83349"
+  },
+  "pages/mentions-legales.html": {
+   "url": "https://www.metropoleintheair.com/mentions-legales",
+   "statut": 200,
+   "octets": 252361,
+   "sha256": "6b8804693e6e2b52b4ca599537bdc93df54d33ff7360e44e665cf7e6c177f59e"
+  },
+  "pages/ou-dormir-a-roubaix.html": {
+   "url": "https://www.metropoleintheair.com/ou-dormir-a-roubaix",
+   "statut": 200,
+   "octets": 151190,
+   "sha256": "e537ce3c453a605b7f238e5ded551d5add54a538b4ddb2b88011b2cbe1c7d0d8"
+  },
+  "pages/abonnement-roubaixintheair.html": {
+   "url": "https://www.metropoleintheair.com/abonnement-roubaixintheair",
+   "statut": 200,
+   "octets": 143185,
+   "sha256": "cbf2adc44cfeb0b8cd9412b9bdb1ab4e68d50fc3bbdc2364e0561db49139250f"
+  },
+  "pages/accueil.html": {
+   "url": "https://www.metropoleintheair.com/",
+   "statut": 200,
+   "octets": 245655,
+   "sha256": "63de754322c734fdd6a5c38218f502579c384a93497652437dcdbd48dfe13d31"
+  },
+  "pages/metropoleintheair.html": {
+   "url": "https://www.metropoleintheair.com/metropoleintheair",
+   "statut": 200,
+   "octets": 364744,
+   "sha256": "6660e798d2037dcc98dfe3f222173c626846b32410c90fe8d0ddb72ef3441d04"
+  },
+  "pages/cart.html": {
+   "url": "https://www.metropoleintheair.com/cart",
+   "statut": 200,
+   "octets": 133042,
+   "sha256": "3700d7f1944682e09033c774bfe57ed8788a48486d6e21f9cf2a482fdfe9b7d8"
+  },
+  "site.css": {
+   "url": "https://static1.squarespace.com/static/versioned-site-css/6b22c89449ff9d361a81cde2/15/5c5a519771c10ba3470d8101/6b22c89549ff9d361a81cdf8/1862/site.css?nocustom=true",
+   "statut": 200,
+   "octets": 1289406,
+   "sha256": "11b1e2798acca8d3fa959b03aa42523763fc376ded495d00b79da6d695eecf19"
+  }
+ }
+}
