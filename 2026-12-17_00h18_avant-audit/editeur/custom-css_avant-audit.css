@@ -1,0 +1,23 @@
+/* InTheAir : fond crème partout */
+.section-background,.section-border{background:#fbf8f1!important}
+/* Liste du blog : titres seuls, sans aperçu tronqué */
+.blog-list .blog-excerpt,.blog-list .blog-more-link{display:none!important}
+/* Pas de fiche auteur (lien LMBR) */
+.blog-item-author-profile-wrapper,.author-website{display:none!important}
+/* Agenda MetropoleInTheAir (bloc .mita) */
+.sqs-code-container>.mita{width:100%!important;max-width:none!important}
+.sqs-code-container>.mita [hidden]{display:none!important}
+.sqs-code-container>.mita section:not([hidden]){display:block}
+.sqs-code-container>.mita .top h1{color:#f5ecd6!important}
+.sqs-code-container>.mita .tag{letter-spacing:normal!important;text-transform:none!important}
+section.page-section:has(.sqs-code-container>.mita) .content-wrapper{padding-top:0!important;padding-bottom:0!important}
+@media (max-width:500px){.sqs-code-container>.mita .top h1{font-size:min(30px,7.4vw)!important}.sqs-code-container>.mita .mets button{min-height:36px}}
+
+html[lang=en] .sqs-code-container>.mita .top q{quotes:"\201C" "\201D"!important}
+html[lang=nl] .sqs-code-container>.mita .top q{quotes:"\201E" "\201D"!important}
+
+/* Menu : masquer RoubaixInTheAir (16/12) */
+.header-nav-item:has(> a[href="/roubaixintheair"]),.header-menu-nav-item:has(> a[href="/roubaixintheair"]){display:none!important}
+
+/* Accueil et mentions légales : masquer le contenu du modèle dès le chargement (16/12) */
+body.homepage #page-regions,#collection-6b22c8c8a0184b48669f2b77 #page-regions{display:none!important}
