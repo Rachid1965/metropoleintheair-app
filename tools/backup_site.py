@@ -24,7 +24,8 @@ for u in urls:
         st, data = get(u + ('&' if '?' in u else '?') + 'sauvegarde=%d' % time.time())
     except Exception as e:
         st, data = getattr(e, 'code', 0), (getattr(e, 'read', lambda: b'')() or b'')
-    save('pages/' + path.replace('/', '__') + '.html' if (out / 'pages').mkdir(exist_ok=True) is None else '', data, u, st)
+    (out / 'pages').mkdir(exist_ok=True)
+    save('pages/' + path.replace('/', '__') + '.html', data, u, st)
     css.update(re.findall(r'href="(https://[^"]+/site\.css[^"]*)"', data.decode('utf-8', 'ignore')))
 for i, c in enumerate(sorted(css)):
     st, data = get(c.replace('&amp;', '&')); save('site%s.css' % ('' if i == 0 else i), data, c, st)
