@@ -5,6 +5,9 @@
   python3 tools/sync.py inject FICHIER      -> remplace le guide de index.html par le contenu de FICHIER
   python3 tools/sync.py sha FICHIER         -> empreinte du <script> principal (à comparer avec le site en ligne)
 
+Synchronisation automatique : .github/workflows/sync.yml (tools/fetch_live.py) recopie chaque jour
+le guide publié sur le site dans index.html.
+
 Le contenu entre <!--GUIDE:START--> et <!--GUIDE:END--> doit rester STRICTEMENT identique au bloc Code
 de www.metropoleintheair.com/metropoleintheair (aucune adaptation : les liens internes sont gérés au runtime).
 """

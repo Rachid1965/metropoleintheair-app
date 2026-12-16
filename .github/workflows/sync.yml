@@ -1,0 +1,24 @@
+name: Synchroniser le guide
+on:
+  schedule:
+    - cron: '45 9 * * *'    # 10h45 (Paris, hiver) – après la mise à jour quotidienne de 9h30
+    - cron: '45 11 * * *'   # 12h45 – rattrapage si la mise à jour a pris du retard
+    - cron: '45 17 * * *'   # 18h45 – rattrapage des modifications faites dans la journée
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python3 tools/fetch_live.py
+      - name: Publier si le guide a changé
+        run: |
+          if git diff --quiet; then echo "Aucun changement"; exit 0; fi
+          git config user.name "MetropoleInTheAir"
+          git config user.email "contact@metropoleintheair.com"
+          git commit -am "Synchronisation du guide ($(date -u +%F))"
+          git push
