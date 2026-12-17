@@ -1,4 +1,4 @@
-name: Rendez-vous automatiques (DATAtourisme)
+name: Rendez-vous automatiques (DATAtourisme + OpenAgenda)
 on:
   workflow_dispatch:
     inputs:
@@ -19,6 +19,7 @@ jobs:
       - name: Récupération DATAtourisme
         env:
           DATATOURISME_KEY: ${{ secrets.DATATOURISME_KEY }}
+          OPENAGENDA_KEY: ${{ secrets.OPENAGENDA_KEY }}
           SAMPLE: ${{ github.event.inputs.sample }}
         run: python3 tools/live_dt.py
       - name: Publication

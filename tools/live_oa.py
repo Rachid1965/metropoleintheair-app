@@ -1,0 +1,98 @@
+#!/usr/bin/env python3
+"""Rendez-vous OpenAgenda pour le guide MetropoleInTheAir (appelé par tools/live_dt.py).
+
+Clé publique de lecture dans la variable d'environnement OPENAGENDA_KEY (secret GitHub), passée en en-tête « key ».
+1. Recherche des agendas utiles par mots (cache data/live/oa_agendas_<metro>.json, 7 jours).
+2. Lecture des rendez-vous à venir de chaque agenda (relative[]=current&relative[]=upcoming).
+3. Le tri (ville/quartier, dates, doublons) est fait par live_dt.py avec les mêmes règles que DATAtourisme.
+"""
+import json
+import os
+import time
+import urllib.parse
+import urllib.request
+
+API = 'https://api.openagenda.com/v2'
+OUT = 'data/live'
+
+# Mots cherchés dans les titres d'agendas, par métropole
+TERMS = {
+    'lille': ['Lille', 'Roubaix', 'Tourcoing', "Villeneuve d'Ascq", 'Marcq-en-Barœul', 'Lambersart', 'Wattrelos',
+              'Croix', 'Annœullin', 'Haute Deûle', 'Métropole Européenne de Lille', 'Hauts-de-France', 'Nord'],
+    'lyon': ['Lyon', 'Villeurbanne', 'Vaulx-en-Velin', 'Décines', 'Métropole de Lyon', 'Rhône'],
+    'paris': ['Paris', 'Saint-Denis', 'Plaine Commune', 'La Défense', 'Île-de-France', 'Seine-Saint-Denis', 'Hauts-de-Seine'],
+}
+MAX_AGENDAS = 45
+
+
+def get(path, key, params):
+    q = urllib.parse.urlencode(params, doseq=True)
+    req = urllib.request.Request(API + path + '?' + q, headers={'key': key, 'Accept': 'application/json',
+                                                                'User-Agent': 'MetropoleInTheAir/1.0 (contact@metropoleintheair.com)'})
+    for i in range(3):
+        try:
+            return json.load(urllib.request.urlopen(req, timeout=60))
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 500, 502, 503):
+                time.sleep(4 * (i + 1)); continue
+            raise
+        except Exception:  # noqa: BLE001
+            time.sleep(4 * (i + 1))
+    raise RuntimeError('OpenAgenda injoignable')
+
+
+def agendas(slug, key):
+    path = os.path.join(OUT, 'oa_agendas_%s.json' % slug)
+    if os.path.exists(path) and time.time() - os.path.getmtime(path) < 7 * 86400:
+        try:
+            return json.load(open(path))
+        except Exception:  # noqa: BLE001
+            pass
+    found = {}
+    for t in TERMS.get(slug, []):
+        try:
+            j = get('/agendas', key, {'search': t, 'size': 40, 'includeFields[]': ['uid', 'title', 'slug', 'official']})
+        except Exception as e:  # noqa: BLE001
+            print('  agendas', t, e); continue
+        for a in j.get('agendas') or []:
+            found.setdefault(a['uid'], {'uid': a['uid'], 'title': a.get('title'), 'slug': a.get('slug'),
+                                        'official': bool(a.get('official')), 'hits': 0})
+            found[a['uid']]['hits'] += 1
+    lst = sorted(found.values(), key=lambda a: (not a['official'], -a['hits'], a['uid']))[:MAX_AGENDAS]
+    json.dump(lst, open(path, 'w'), ensure_ascii=False, indent=0)
+    return lst
+
+
+def events(slug, key, horizon_iso):
+    """Renvoie une liste de dicts normalisés : title{fr,en,nl}, timings[(begin,end)], lat, lon, place, city, price, free, family, agenda."""
+    out = []
+    for a in agendas(slug, key):
+        after, pages = None, 0
+        while pages < 6:
+            params = {'relative[]': ['current', 'upcoming'], 'size': 300, 'timings[lte]': horizon_iso,
+                      'includeFields[]': ['uid', 'title', 'timings', 'location', 'conditions', 'age', 'keywords', 'status']}
+            if after:
+                params['after[]'] = after
+            try:
+                j = get('/agendas/%s/events' % a['uid'], key, params)
+            except Exception as e:  # noqa: BLE001
+                print('  agenda', a['uid'], a.get('title'), e); break
+            for ev in j.get('events') or []:
+                loc = ev.get('location') or {}
+                if loc.get('latitude') is None or loc.get('longitude') is None:
+                    continue
+                if ev.get('status') in (4, 6):  # 4 = reporté, 6 = annulé (OpenAgenda)
+                    continue
+                out.append({
+                    'uid': ev.get('uid'), 'title': ev.get('title') or {}, 'timings': ev.get('timings') or [],
+                    'lat': float(loc['latitude']), 'lon': float(loc['longitude']), 'place': loc.get('name') or loc.get('address') or '',
+                    'city': loc.get('city') or '', 'conditions': ev.get('conditions') or {}, 'age': ev.get('age') or {},
+                    'keywords': ev.get('keywords') or {}, 'agenda': a.get('title') or '',
+                })
+            after = j.get('after')
+            pages += 1
+            if not after:
+                break
+            time.sleep(0.3)
+        time.sleep(0.2)
+    return out

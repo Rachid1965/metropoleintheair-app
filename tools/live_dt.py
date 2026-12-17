@@ -224,17 +224,7 @@ def place_of(o, m):
     town = first(addr.get('addressLocality') or addr.get('schema:addressLocality')) or ''
     if isinstance(town, dict):
         town = lang_text(town, 'fr')
-    if 'zones' in m:
-        best, bd = None, m['maxd']
-        for zk, zc in m['zones'].items():
-            if zc is None:
-                continue
-            d0 = dist(lat, lon, zc[0], zc[1])
-            if d0 < bd:
-                best, bd = zk, d0
-        city = best
-    else:
-        city = m['communes'].get(norm(town))
+    city = zone_of(m, lat, lon, town)
     if not city:
         return ('outside', town)
     name = ''
@@ -249,6 +239,87 @@ def place_of(o, m):
         name = town
     key = 'dt_' + hashlib.md5(('%.4f,%.4f,%s' % (lat, lon, norm(name))).encode()).hexdigest()[:10]
     return (key, [name, city, round(lat, 5), round(lon, 5)])
+
+
+def zone_of(m, lat, lon, town):
+    if 'zones' in m:
+        best, bd = None, m['maxd']
+        for zk, zc in m['zones'].items():
+            d0 = dist(lat, lon, zc[0], zc[1])
+            if d0 < bd:
+                best, bd = zk, d0
+        return best
+    return m['communes'].get(norm(town))
+
+
+def oa_rows(slug, m, events, places, seen_t, stats, today, horizon):
+    key = os.environ.get('OPENAGENDA_KEY', '').strip()
+    if not key:
+        return
+    try:
+        import live_oa
+        from zoneinfo import ZoneInfo
+        tz = ZoneInfo('Europe/Paris')
+        evs = live_oa.events(slug, key, horizon.isoformat() + 'T23:59:59Z')
+    except Exception as e:  # noqa: BLE001
+        print('  OpenAgenda ÉCHEC', e); return
+    stats['oa_fiches'] = len(evs); n0 = len(events)
+    for ev in evs:
+        title = (ev['title'].get('fr') or next(iter(ev['title'].values()), '') or '').strip()
+        if not title:
+            continue
+        if re.match(r'^(march[eé]|halles?)\b', title, re.I) and not re.search(
+                r'no[eë]l|cr[ée]ateur|livre|\bart|puces|brocante|antiquit|wazemmes|nocturne|gourmand|terroir|producteurs', title, re.I):
+            continue
+        city = zone_of(m, ev['lat'], ev['lon'], ev['city'])
+        if not city:
+            continue
+        name = (ev['place'] or ev['city'] or '').strip()
+        pk = 'oa_' + hashlib.md5(('%.4f,%.4f,%s' % (ev['lat'], ev['lon'], norm(name))).encode()).hexdigest()[:10]
+        cond = (ev['conditions'].get('fr') or '') if isinstance(ev['conditions'], dict) else ''
+        cond = re.sub(r'\s+', ' ', cond).strip()
+        if re.search(r'gratuit|entr[ée]e libre|libre et gratuit|sans r[ée]servation, gratuit', cond, re.I) and not re.search(r'\d\s*€', cond):
+            price, free = 'gratuit', 1
+        else:
+            price, free = ((cond[:57] + '…') if len(cond) > 60 else cond), 0
+        age = ev['age'] if isinstance(ev['age'], dict) else {}
+        kw = json.dumps(ev['keywords'], ensure_ascii=False)
+        fam = 1 if ((age.get('min') is not None and age.get('min') <= 6) or re.search(r'famil|enfant|jeune public|b[ée]b[ée]', kw + ' ' + title, re.I)) else 0
+        ty = kind({'type': []}, title + ' ' + kw)
+        en = (ev['title'].get('en') or '').strip(); nl = (ev['title'].get('nl') or '').strip()
+        tims = []
+        for t in ev['timings']:
+            try:
+                b = dt.datetime.fromisoformat(str(t.get('begin')).replace('Z', '+00:00')).astimezone(tz)
+                e = dt.datetime.fromisoformat(str(t.get('end') or t.get('begin')).replace('Z', '+00:00')).astimezone(tz)
+            except Exception:  # noqa: BLE001
+                continue
+            tims.append((b, e))
+        tims = sorted(x for x in tims if x[1].date() >= today and x[0].date() <= horizon)
+        if not tims:
+            continue
+        rows = []
+        if len(tims) > 8 and (tims[-1][1].date() - max(tims[0][0].date(), today)).days > 10:
+            rows.append((max(tims[0][0].date(), today), '', tims[-1][1].date().isoformat()))
+        else:
+            for b, e in tims[:40]:
+                span = (e.date() - b.date()).days
+                if span > 10:
+                    rows.append((max(b.date(), today), '', e.date().isoformat()))
+                elif b.date() >= today:
+                    rows.append((b.date(), b.strftime('%H:%M') if (b.hour or b.minute) else '', ''))
+        added = 0
+        for d, t, end in rows:
+            k = (d.isoformat(), norm(title))
+            if k in seen_t:
+                stats['doublons'] += 1; continue
+            seen_t.add(k)
+            events.append([d.isoformat(), t, title, pk, price, free, fam, ty, 2, end, en if en != title else '',
+                           nl if nl != title else '', 'OpenAgenda – ' + ev['agenda']])
+            added += 1
+        if added:
+            places[pk] = [name[:80], city, round(ev['lat'], 5), round(ev['lon'], 5)]
+    stats['oa_rendez_vous'] = len(events) - n0
 
 
 def creator(o):
@@ -359,6 +430,8 @@ def build(slug, m, key):
                 break
         if rows:
             places[pk] = pv
+    seen_t = {(k[0], k[1]) for k in seen}
+    oa_rows(slug, m, events, places, seen_t, stats, today, horizon)
     events.sort(key=lambda r: (r[0], r[1] or '99', r[2]))
     st_list = stations(m, slug)
     st = {}
