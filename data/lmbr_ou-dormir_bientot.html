@@ -1,0 +1,48 @@
+<style>
+.odr{--nv:#16376b;--or:#d4af37;--cr:#f5efe0;font-family:inherit;color:var(--nv);max-width:900px;margin:0 auto}
+.odr *{box-sizing:border-box}
+.odr-hero{background:var(--nv);color:var(--cr);border-radius:14px;padding:30px 26px 24px;border-bottom:3px solid var(--or);text-align:center}
+.odr-lang{display:flex;gap:6px;justify-content:flex-end;margin-bottom:6px}
+.odr-lang button{background:transparent;border:1px solid #6d82a8;color:var(--cr);border-radius:20px;padding:4px 12px;font-size:13px;cursor:pointer;min-height:32px}
+.odr-lang button.on{border-color:var(--or);color:var(--or)}
+.odr h1.odr-t{font-family:Georgia,serif;font-style:italic;font-weight:400;color:var(--or)!important;font-size:clamp(28px,4vw,40px);margin:0 0 10px;line-height:1.15}
+.odr-soon{display:inline-block;background:var(--or);color:var(--nv);font-weight:600;font-size:14px;border-radius:20px;padding:4px 14px;margin-bottom:14px;letter-spacing:.03em}
+.odr-s{font-size:17px;color:#e9dfc4;margin:0 auto 18px;line-height:1.55;max-width:620px}
+.odr-back{color:var(--or)!important;font-size:14px;text-decoration:none!important}
+.odr-pro{background:var(--cr);border-radius:12px;border-top:4px solid var(--or);padding:22px 24px;margin:18px 0;text-align:center}
+.odr-pro h2{font-family:Georgia,serif;font-size:22px!important;margin:0 0 8px!important;color:var(--nv)!important}
+.odr-pro p{font-size:15px;line-height:1.55;margin:0 auto 14px;max-width:620px;color:#33476d}
+.odr-pro a.odr-btn{display:inline-block;background:var(--nv);color:var(--or)!important;border-radius:24px;padding:10px 22px;font-weight:600;text-decoration:none!important}
+</style>
+<div class="odr" id="odr">
+<div class="odr-hero">
+<div class="odr-lang"><button data-l="fr" class="on">FR</button><button data-l="en">EN</button><button data-l="nl">NL</button></div>
+<h1 class="odr-t" id="odr-t"></h1>
+<div class="odr-soon" id="odr-soon"></div>
+<p class="odr-s" id="odr-s"></p>
+<a class="odr-back" id="odr-back" href="https://www.metropoleintheair.com/metropoleintheair?m=lille"></a>
+</div>
+<div class="odr-pro">
+<h2 id="odr-ph"></h2>
+<p id="odr-pp"></p>
+<a class="odr-btn" id="odr-pb" href="mailto:contact@metropoleintheair.com"></a>
+</div>
+</div>
+<script>
+(function(){
+/* Où dormir à Roubaix (site LMBR) — page « bientôt » (17/12/2026). Ancienne liste : data/lmbr_ou-dormir_selection_complete.html */
+var T={
+fr:{t:"✦ Où dormir à Roubaix",soon:"Bientôt",s:"Notre sélection d'adresses recommandées à Roubaix et aux alentours est en cours de finalisation avec les hôtes eux-mêmes. Revenez très vite !",back:"← L'agenda des sorties",ph:"Vous êtes hôtelier ou hôte ?",pp:"Rejoignez la sélection MetropoleInTheAir : vos clients profitent d'un agenda des sorties personnalisé, en français, en anglais et en néerlandais, et votre établissement est recommandé aux visiteurs de la ville.",pb:"Rejoindre la sélection",subj:"Rejoindre la sélection Où dormir"},
+en:{t:"✦ Where to stay in Roubaix",soon:"Coming soon",s:"Our selection of recommended places to stay in and around Roubaix is being finalised with the hosts themselves. Check back soon!",back:"← The what's-on guide",ph:"Are you a hotel or a host?",pp:"Join the MetropoleInTheAir selection: your guests get a personalised what's-on guide in French, English and Dutch, and your place is recommended to visitors.",pb:"Join the selection",subj:"Joining the Where to stay selection"},
+nl:{t:"✦ Overnachten in Roubaix",soon:"Binnenkort",s:"Onze selectie van aanbevolen adressen in en rond Roubaix wordt samen met de gastheren afgerond. Kom snel terug!",back:"← De uitagenda",ph:"Bent u hotelier of gastheer?",pp:"Sluit u aan bij de selectie van MetropoleInTheAir: uw gasten krijgen een persoonlijke uitagenda in het Frans, Engels en Nederlands, en uw adres wordt aanbevolen aan bezoekers.",pb:"Aansluiten bij de selectie",subj:"Aansluiten bij de selectie Overnachten"}};
+var lang="fr",met="";
+try{var q=new URLSearchParams(location.search);var l=q.get("lang")||localStorage.getItem("ita-lang")||(navigator.language||"").slice(0,2);if(T[l])lang=l;met=q.get("m")||localStorage.getItem("ita-metro")||"";}catch(e){}
+function render(){var L=T[lang];document.documentElement.lang=lang;
+ ["t","soon","s","back","ph","pp","pb"].forEach(function(k){document.getElementById("odr-"+k).textContent=L[k];});
+ document.getElementById("odr-back").href="https://www.metropoleintheair.com/metropoleintheair?m=lille"+(lang!="fr"?"&lang="+lang:"");
+ document.getElementById("odr-pb").href="mailto:contact@metropoleintheair.com?subject="+encodeURIComponent(L.subj);
+ document.querySelectorAll("#odr .odr-lang button").forEach(function(b){b.classList.toggle("on",b.getAttribute("data-l")==lang);});}
+document.querySelectorAll("#odr .odr-lang button").forEach(function(b){b.onclick=function(){lang=b.getAttribute("data-l");try{localStorage.setItem("ita-lang",lang);}catch(e){}render();};});
+render();
+})();
+</script>
