@@ -1,0 +1,213 @@
+[
+ {
+  "hasBeenCreatedBy": {
+   "legalName": "Hello Lille",
+   "identifier": "2df411fa-c868-4f2d-9975-6717d51b7886",
+   "address": [
+    {
+     "streetAddress": [
+      "87, BOULEVARD DE LA LIBERTE"
+     ],
+     "postalCode": "59000"
+    }
+   ],
+   "telephone": [
+    "+33 6 33 72 34 17"
+   ],
+   "uri": "https://data.datatourisme.fr/28/fc795a56-df8a-3711-b2b3-e855e3dc30b1",
+   "homepage": [
+    "https://hellolille.eu/"
+   ]
+  },
+  "isLocatedAt": [
+   {
+    "geo": {
+     "latitude": 50.6455,
+     "longitude": 2.9619
+    },
+    "address": [
+     {
+      "hasAddressCity": {
+       "insee": "59350",
+       "isPartOfDepartment": {
+        "isPartOfRegion": {
+         "isPartOfCountry": {
+          "label": {
+           "@fr": "France"
+          }
+         },
+         "insee": "32",
+         "label": {
+          "@fr": "Hauts-de-France"
+         }
+        },
+        "insee": "59",
+        "label": {
+         "@fr": "Nord"
+        }
+       },
+       "label": {
+        "@fr": "Lille"
+       }
+      },
+      "streetAddress": [
+       "Cellule 13, bât. 2 rue du MIN"
+      ],
+      "postalCode": "59160",
+      "addressLocality": "Lille"
+     }
+    ],
+    "openingHoursSpecification": [
+     {
+      "validThrough": "2026-12-30T23:00:00Z",
+      "validFrom": "2025-12-31T23:00:00Z"
+     }
+    ],
+    "geoPoint": {
+     "lon": 2.9619,
+     "lat": 50.6455
+    }
+   }
+  ],
+  "label": {
+   "@fr": "BRIFFE"
+  },
+  "type": [
+   "PlaceOfInterest",
+   "LocalBusiness",
+   "TastingProvider",
+   "Producer",
+   "PointOfInterest"
+  ],
+  "hasContact": [
+   {
+    "givenName": [
+     "Marie-Sophie"
+    ],
+    "familyName": [
+     "BACQUET MARIE-SOPHIE"
+    ],
+    "title": [
+     "Madame"
+    ],
+    "homepage": [
+     "http://briffe.me/"
+    ]
+   }
+  ],
+  "uuid": "000ea97f-9074-3ad4-aa9d-7199ceaec529"
+ },
+ {
+  "hasBeenCreatedBy": {
+   "legalName": "Office de Tourisme de Lens-Liévin",
+   "uri": "https://data.datatourisme.fr/5befdc0b-31af-36e8-8ff3-1858c07b6b59"
+  },
+  "isLocatedAt": [
+   {
+    "geo": {
+     "elevation": 29.64,
+     "latitude": 50.461855,
+     "longitude": 2.986805
+    },
+    "address": [
+     {
+      "hasAddressCity": {
+       "insee": "62637",
+       "isPartOfDepartment": {
+        "isPartOfRegion": {
+         "isPartOfCountry": {
+          "label": {
+           "@fr": "France"
+          }
+         },
+         "insee": "32",
+         "label": {
+          "@fr": "Hauts-de-France"
+         }
+        },
+        "insee": "62",
+        "label": {
+         "@fr": "Pas-de-Calais"
+        }
+       },
+       "label": {
+        "@fr": "Oignies"
+       }
+      },
+      "streetAddress": [
+       "Rue Alain Bashung"
+      ],
+      "postalCode": "62590",
+      "addressLocality": "Oignies"
+     }
+    ],
+    "openingHoursSpecification": [
+     {
+      "validThrough": "2024-01-16T22:59:59Z",
+      "validFrom": "2024-01-15T23:00:00Z"
+     }
+    ],
+    "geoPoint": {
+     "lon": 2.986805,
+     "lat": 50.461855
+    }
+   }
+  ],
+  "label": {
+   "@fr": "Ciné-concert \"Breaking Bad\""
+  },
+  "type": [
+   "PlaceOfInterest",
+   "Event",
+   "PointOfInterest",
+   "SportsAndLeisurePlace",
+   "Cinema",
+   "EntertainmentAndEvent",
+   "MovieTheater"
+  ],
+  "hasContact": [
+   {
+    "legalName": "9-9 bis",
+    "address": [
+     {
+      "hasAddressCity": {
+       "insee": "62637",
+       "isPartOfDepartment": {
+        "isPartOfRegion": {
+         "isPartOfCountry": {
+          "label": {
+           "@fr": "France"
+          }
+         },
+         "insee": "32",
+         "label": {
+          "@fr": "Hauts-de-France"
+         }
+        },
+        "insee": "62",
+        "label": {
+         "@fr": "Pas-de-Calais"
+        }
+       },
+       "label": {
+        "@fr": "Oignies"
+       }
+      },
+      "streetAddress": [
+       "Rue Alain Bashung"
+      ],
+      "postalCode": "62590",
+      "addressLocality": "Oignies"
+     }
+    ],
+    "telephone": [
+     "+33 3 21 08 08 00"
+    ],
+    "homepage": [
+     "https://9-9bis.com/evenement/cine-concert-breaking-bad/"
+    ]
+   }
+  ],
+  "uuid": "00209608-23a3-37ef-8cf3-827aa6630b3a"
+ }
+]
