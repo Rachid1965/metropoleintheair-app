@@ -43,7 +43,7 @@ def first(v):
     if isinstance(v, list):
         return first(v[0]) if v else None
     if isinstance(v, dict):
-        for k in ('fr', '@value', 'value'):
+        for k in ('@fr', 'fr', '@value', 'value', '@en'):
             if k in v:
                 return first(v[k])
         return None
@@ -72,7 +72,7 @@ def pick(d, *keys):
 
 def fiches(endpoint):
     q = urllib.parse.urlencode({'geo_distance': '50.65,3.08,24km', 'page_size': 100, 'lang': 'fr',
-                                'fields': 'uuid,label,type,isLocatedAt,hasContact,hasBeenCreatedBy'})
+                                'fields': 'uuid,label,type,isLocatedAt,hasContact,hasBookingContact,hasBeenCreatedBy'})
     url = 'https://api.datatourisme.fr/v1/' + endpoint + '?' + q
     objs, n = [], 0
     while url and n < 80:
@@ -97,6 +97,9 @@ for ep in ('accommodation', 'placeOfInterest'):
         print('endpoint', ep, 'KO', e)
 
 if objs:
+    objs = [o for o in objs if 'Accommodation' in (o.get('type') or [])]
+    import collections
+    print('clés contact', collections.Counter(k for o in objs for c in ((o.get('hasContact') or []) + (o.get('hasBookingContact') or [])) for k in c))
     json.dump(objs[:2], open('data/hebergements_mel_exemple.json', 'w'), ensure_ascii=False, indent=1)
 
 rows = []
@@ -108,7 +111,7 @@ for o in objs:
     rue = ', '.join(flat(pick(addr, 'streetAddress', 'schema:streetAddress') or []))
     cp = first(pick(addr, 'postalCode', 'schema:postalCode')) or ''
     ville = first(pick(addr, 'addressLocality', 'schema:addressLocality')) or ''
-    contacts = o.get('hasContact') or []
+    contacts = (o.get('hasContact') or []) + (o.get('hasBookingContact') or [])
     emails, tels, sites = [], [], []
     for c in contacts if isinstance(contacts, list) else [contacts]:
         emails += flat(pick(c, 'email', 'schema:email') or [])
