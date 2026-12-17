@@ -276,6 +276,9 @@ def oa_rows(slug, m, events, places, seen_t, stats, today, horizon):
                      r'tr[ée]sorerie|entrepreneur|recrutement|job dating|formation professionnelle', title, re.I):
             stats['oa_ecartes'] = stats.get('oa_ecartes', 0) + 1
             continue
+        if re.search(r'^en ligne$|^online$|visio', (ev['place'] or '').strip(), re.I) or re.search(r'\bPME\b|\bTPE\b|start-?up', title):
+            stats['oa_ecartes'] = stats.get('oa_ecartes', 0) + 1
+            continue
         city = zone_of(m, ev['lat'], ev['lon'], ev['city'])
         if not city:
             continue
@@ -294,6 +297,13 @@ def oa_rows(slug, m, events, places, seen_t, stats, today, horizon):
         if ty == 'fete' and not re.search(r'f[eê]te|festival|march|brocante|braderie|carnaval|puces|guinguette|bal\b|soir[ée]e', title + ' ' + kw, re.I) and \
                 re.search(r'z[ée]nith|th[ée][aâ]tre|transbordeur|triton|grand mix|arena|op[ée]ra|auditorium|aéronef|splendid|sébastopol|olympia|salle|cabaret|comedy|boui', name + ' ' + title, re.I):
             ty = 'spec'
+        if ty == 'fete' and not re.search(r'f[eê]te|festival|march|brocante|braderie|carnaval|puces|guinguette|bal\b|soir[ée]e|no[eë]l|r[ée]veillon|f[eê]tes', title + ' ' + kw, re.I):
+            if re.search(r'm[ée]diath[eè]que|biblioth[eè]que|ludoth[eè]que', name, re.I):
+                ty = 'atel'
+            elif re.search(r'mus[ée]e|galerie|institut|centre culturel', name, re.I):
+                ty = 'expo'
+            else:
+                ty = 'spec'
         en = (ev['title'].get('en') or '').strip(); nl = (ev['title'].get('nl') or '').strip()
         tims = []
         for t in ev['timings']:

@@ -63,7 +63,7 @@ def agendas(slug, key):
             found[a['uid']]['hits'] += 1
     bad = re.compile(r'[ée]conomie|entrepreneur|\bCCI\b|French Tech|Campus Cyber|Aide vacances|Catalogue|Colos|Info Jeunes|douane|'
                      r'M[ée]diation Num|CODEV|Habitat Durable|Formations?\b|^Saint|^Sainte|paroisse|dioc[eè]se|[ée]glise|Fr[eè]res de|'
-                     r'Solidarit|Haute-Garonne|Seine-Maritime|Bouches-du-Rh|Rouen|Toulouse|Nantes|Brest|Pouliguen|Balma|Bessenay|Dizier|R[ée]union|Herblain', re.I)
+                     r'Solidarit|Fraternit|J[ée]rusalem|D[ée]cider pour|recherche et de l.innovation|Haute-Garonne|Seine-Maritime|Bouches-du-Rh|Rouen|Toulouse|Nantes|Brest|Pouliguen|Balma|Bessenay|Dizier|R[ée]union|Herblain', re.I)
     found = {k: v for k, v in found.items() if not bad.search(v.get('title') or '')}
     lst = sorted(found.values(), key=lambda a: (not a['official'], -a['hits'], a['uid']))[:MAX_AGENDAS]
     json.dump(lst, open(path, 'w'), ensure_ascii=False, indent=0)
