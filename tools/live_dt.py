@@ -282,6 +282,10 @@ def oa_rows(slug, m, events, places, seen_t, stats, today, horizon):
         city = zone_of(m, ev['lat'], ev['lon'], ev['city'])
         if not city:
             continue
+        nt, npl = norm(title), norm(ev['place'])
+        if nt and npl and (nt == npl or (len(nt) > 3 and nt in npl) or re.search(r'exposition permanente|collections? permanentes?', title, re.I)):
+            stats['oa_ecartes'] = stats.get('oa_ecartes', 0) + 1  # fiche « lieu » ou permanente, pas un rendez-vous
+            continue
         name = (ev['place'] or ev['city'] or '').strip()
         pk = 'oa_' + hashlib.md5(('%.4f,%.4f,%s' % (ev['lat'], ev['lon'], norm(name))).encode()).hexdigest()[:10]
         cond = (ev['conditions'].get('fr') or '') if isinstance(ev['conditions'], dict) else ''
