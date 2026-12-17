@@ -26,7 +26,8 @@ html{scroll-padding-top:calc(48px + env(safe-area-inset-top))}
 #odr-app{margin-left:auto;background:#e9c46a;color:#0b1d3a;opacity:1;font-weight:700;padding:3px 9px;border-radius:14px;text-decoration:none;white-space:nowrap}
 @media(max-width:480px){.app-bar a.site{display:none}}
 #ed-app{color:#e9c46a;opacity:1;font:600 13px system-ui,sans-serif;text-decoration:none;white-space:nowrap;border:1px solid rgba(233,196,106,.6);border-radius:14px;padding:2px 8px}
-@media(max-width:480px){.app-bar img{display:none}}
+@media(max-width:480px){.app-bar img{display:none}.app-bar{gap:6px;padding-left:8px!important;padding-right:8px!important;font-size:13.5px}#odr-app,#ed-app{font-size:12px}#odr-app{padding:3px 7px}}
+.app-bar>*{flex-shrink:0}.app-bar>span{flex-shrink:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 @media(max-width:480px){h1{font-size:clamp(24px,9vw,38px)!important}}
 html,body{overflow-x:hidden;max-width:100%}.mita{overflow-x:hidden!important}
 .stn{white-space:normal!important;max-width:100%;overflow-wrap:break-word}
