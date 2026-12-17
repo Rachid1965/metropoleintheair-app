@@ -237,10 +237,15 @@ body.offline #off{display:block}
 .res b{font-family:Gelasio,serif;font-size:17px}
 .res .m{font-size:14px;opacity:.85}
 .cnt{font-size:14px;margin-bottom:8px;opacity:.9}
+.qk{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 12px}
+.qk button{font:inherit;font-size:15px;min-height:42px;padding:0 16px;border-radius:21px;border:1px solid var(--gold);background:transparent;color:inherit;cursor:pointer;font-weight:600}
+.qk button.on,.qk button:hover{background:var(--gold);color:#0b1d3a}
+.qkm{font-size:14px;margin:-4px 0 10px;opacity:.9}
 </style>
 <section class="sec w" id="recherche">
 <div class="sr">
 <h2><span>✦</span> Je cherche une sortie</h2>
+<div class="qk" id="qk"></div><div class="qkm" id="qkm" aria-live="polite"></div>
 <div class="kw"><label for="fq">Un artiste, une expo, un lieu…</label><input type="search" id="fq" placeholder="Ex. : Zurbarán, jazz, Philharmonie…" autocomplete="off" enterkeyhint="search"></div>
 <div class="f">
 <div><label for="fv">Où ?</label><select id="fv"></select></div>
@@ -248,7 +253,7 @@ body.offline #off{display:block}
 <div><label for="fm">Quel moment ?</label><select id="fm"><option value="">Toute la journée</option><option value="m">Matin (avant 12 h)</option><option value="a">Après-midi (12 h – 18 h)</option><option value="s">Soir (après 18 h)</option></select></div>
 <div><label for="ft">Quel type ?</label><select id="ft"><option value="">Tout</option><option value="spec">Spectacles et concerts</option><option value="expo">Expos et visites</option><option value="atel">Ateliers et rencontres</option><option value="cine">Cinéma</option><option value="sport">Sport</option><option value="fete">Fêtes et marchés</option></select></div>
 </div>
-<div class="ck"><label><input type="checkbox" id="fg"> Gratuit seulement</label><label><input type="checkbox" id="ff"> En famille</label></div>
+<div class="ck"><label><input type="checkbox" id="fg"> Gratuit seulement</label><label><input type="checkbox" id="ff"> En famille</label><label><input type="checkbox" id="fl"> <span id="fll">🌍 Sans barrière de langue</span></label></div>
 <div class="cnt" id="cnt"></div>
 <ul class="res" id="res"></ul>
 </div>
@@ -858,13 +863,13 @@ let html=r.ev.sort((a,b)=>ND(a[0]).localeCompare(ND(b[0]))||(a[1]||'').localeCom
 if(!n){let oth=[];try{oth=Object.keys(DS).filter(m=>m!==metro&&DS[m]&&MT[m]).map(m=>[m,kwHits(LOC(m),q,{t,g,f}).n]).filter(x=>x[1])}catch(e){}
 html+=oth.length?`<li><b>${T('Rien ici, mais ailleurs :')}</b><div class="m">${oth.map(([m,c])=>`<button type="button" class="kwo" data-m="${m}">${esc(T(MT[m][0]))} (${c})</button>`).join('')}</div></li>`:`<li><b>${T("Rien trouvé pour l'instant. Essayez un autre mot, ou écrivez-nous si un rendez-vous manque.")}</b></li>`}
 document.getElementById('res').innerHTML=html}
-function renderSearch(){const v=fv.value,d=fd.value,m=document.getElementById('fm').value,t=document.getElementById('ft').value,g=document.getElementById('fg').checked,f=document.getElementById('ff').checked;
+function renderSearch(){const v=fv.value,d=fd.value,m=document.getElementById('fm').value,t=document.getElementById('ft').value,g=document.getElementById('fg').checked,f=document.getElementById('ff').checked,l=!!(document.getElementById('fl')||{}).checked;
 const qq=NQ((document.getElementById('fq')||{}).value||'').trim();if(qq.length>=2){renderKW(qq,v,t,g,f);return}
-const MM=d.startsWith('M:');const inM=e=>{const a=ND(e[0]),b=e[9]||a;return b>DEND&&a.slice(0,7)<=d.slice(2)&&b.slice(0,7)>=d.slice(2)};
-const ev=E.filter(e=>(MM?inM(e):ND(e[0])===d)&&(!v||cityOf(e[3])===v)&&(!m||!e[1]||mom(e[1])===m)&&(!t||e[7]===t)&&(!g||e[5])&&(!f||e[6]));
-const ki=K.filter(k=>(!v||cityOf(k[1])===v)&&(!t||k[6]===t)&&(!g||k[4])&&(!f||k[5]));
-document.getElementById('cnt').textContent=(LANG==='en'?ev.length+' event'+(ev.length===1?'':'s')+(MM?' that month':' that day')+', and '+ki.length+' ongoing.':LANG==='nl'?ev.length+' afspra'+(ev.length===1?'ak':'ken')+(MM?' die maand':' die dag')+', en '+ki.length+' doorlopend.':ev.length+' rendez-vous '+(MM?'ce mois-là':'ce jour-là')+', et '+ki.length+' à voir en continu.');
-document.getElementById('res').innerHTML=ev.sort((a,b)=>ND(a[0]).localeCompare(ND(b[0]))).map(e=>`<li><b>${MM?esc(lab(e[0]))+(e[9]?' → '+esc(lab(e[9])):'')+' · ':''}${e[1]?esc(hf(e[1]))+' · ':''}${esc(e[2])}</b><div class="m">${esc(pname(e[3]))}${GO(e[3])}, ${esc(C[cityOf(e[3])][0])}${e[4]?' · '+esc(e[4]):''}${dts(e[8])}</div></li>`).join('')+ki.map(k=>`<li><b>${T('En continu · ')}${esc(k[0])}</b><div class="m">${esc(pname(k[1]))}${GO(k[1])}, ${esc(C[cityOf(k[1])][0])} · ${esc(k[2])}${dts(k[7])}</div></li>`).join('')}
+const MM=d.startsWith('M:'),WE=d==='W',WKS=WE?WKD():[];const inM=e=>{const a=ND(e[0]),b=e[9]||a;return b>DEND&&a.slice(0,7)<=d.slice(2)&&b.slice(0,7)>=d.slice(2)};
+const ev=E.filter(e=>(MM?inM(e):WE?WKS.includes(ND(e[0])):ND(e[0])===d)&&(!v||cityOf(e[3])===v)&&(!m||!e[1]||mom(e[1])===m)&&(!t||e[7]===t)&&(!g||e[5])&&(!f||e[6])&&(!l||NOL(e)));
+const ki=K.filter(k=>(!v||cityOf(k[1])===v)&&(!t||k[6]===t)&&(!g||k[4])&&(!f||k[5])&&(!l||NOLK(k)));
+document.getElementById('cnt').textContent=(LANG==='en'?ev.length+' event'+(ev.length===1?'':'s')+(MM?' that month':WE?' this weekend':' that day')+', and '+ki.length+' ongoing.':LANG==='nl'?ev.length+' afspra'+(ev.length===1?'ak':'ken')+(MM?' die maand':WE?' dit weekend':' die dag')+', en '+ki.length+' doorlopend.':ev.length+' rendez-vous '+(MM?'ce mois-là':WE?'ce week-end':'ce jour-là')+', et '+ki.length+' à voir en continu.');
+document.getElementById('res').innerHTML=ev.sort((a,b)=>ND(a[0]).localeCompare(ND(b[0]))).map(e=>`<li><b>${MM||WE?esc(lab(e[0]))+(e[9]?' → '+esc(lab(e[9])):'')+' · ':''}${e[1]?esc(hf(e[1]))+' · ':''}${esc(e[2])}</b><div class="m">${esc(pname(e[3]))}${GO(e[3])}, ${esc(C[cityOf(e[3])][0])}${e[4]?' · '+esc(e[4]):''}${dts(e[8])}</div></li>`).join('')+ki.map(k=>`<li><b>${T('En continu · ')}${esc(k[0])}</b><div class="m">${esc(pname(k[1]))}${GO(k[1])}, ${esc(C[cityOf(k[1])][0])} · ${esc(k[2])}${dts(k[7])}</div></li>`).join('')}
 function renderAgenda(){document.getElementById('cont').innerHTML='<h3>'+T('En ce moment')+'</h3><ul>'+K.filter(k=>!city||cityOf(k[1])===city).map(k=>`<li><span class="h">✦</span><span>${esc(k[0])} <span class="c">${esc(C[cityOf(k[1])][0])}</span><br><span class="v">${esc(pname(k[1]))}${GO(k[1])} · ${esc(k[2])}${k[3]?' · '+esc(k[3]):''}${dts(k[7])}</span></span></li>`).join('')+'</ul>';
 const dayH=D.map(d=>{const ev=E.filter(e=>ND(e[0])===d&&(!city||cityOf(e[3])===city)).sort((a,b)=>(a[1]||'99').localeCompare(b[1]||'99'));let body;if(ev.length)body=ev.map(e=>`<li><span class="h">${esc(hf(e[1])||T('journée'))}</span><span>${esc(e[2])} <span class="c">${esc(C[cityOf(e[3])][0])}</span><br><span class="v">${esc(pname(e[3]))}${GO(e[3])}${e[4]?' · '+esc(e[4]):''}${dts(e[8])}</span></span></li>`).join('');else body=`<li><span class="h">—</span><span class="v">${d.slice(5)==='12-25'?N25:NEMPTY}</span></li>`;return `<h3>${esc(lab(d).replace(/^./,c=>c.toUpperCase()))}</h3><ul>${body}</ul>`});
 const later=E.filter(e=>(e[9]||ND(e[0]))>DEND&&ND(e[0])>DEND&&(!city||cityOf(e[3])===city)).sort((a,b)=>ND(a[0]).localeCompare(ND(b[0]))||(a[1]||'99').localeCompare(b[1]||'99'));
@@ -1340,7 +1345,36 @@ document.getElementById('wlok').hidden=true}
 mets.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(MT[b.dataset.m]&&MT[b.dataset.m][2]){e.stopImmediatePropagation();PMG(b.dataset.m);return}setMetro(b.dataset.m)});
 document.getElementById('wl').addEventListener('submit',e=>{e.preventDefault();PMG(metro)});
 svg.addEventListener('click',e=>{const t=e.target.closest('[data-p],[data-r],[data-c]');if(!t)return;if(t.dataset.p)pinPlace(t.dataset.p);else if(t.dataset.r)pinResto(t.dataset.r);else setCity(t.dataset.c)});
-['fv','fd','fm','ft','fg','ff'].forEach(id=>document.getElementById(id).addEventListener('change',()=>{if(id==='fv'){setCity(fv.value)}else renderSearch()}));
+// 17/12 : raccourcis « Ce soir / Demain / Ce week-end / Autour de moi » et filtre « Sans barrière de langue »
+const QX={fr:{ce:'Ce soir',de:'Demain',we:'Ce week-end',am:'📍 Autour de moi',nol:'🌍 Sans barrière de langue',loc:'Recherche de votre position…',deny:'Position indisponible : autorisez la localisation pour ce site, ou choisissez une ville.',far:'Vous semblez loin de cette édition : choisissez celle de votre ville en haut de page.',near:(n,r)=>n+' rendez-vous à moins de '+r+' km dans les 7 prochains jours.',none:'Rien à moins de 5 km dans les 7 prochains jours.'},
+en:{ce:'Tonight',de:'Tomorrow',we:'This weekend',am:'📍 Near me',nol:'🌍 No language needed',loc:'Finding your location…',deny:'Location unavailable: allow location for this site, or choose a town.',far:'You seem far from this edition: pick your city\u2019s edition at the top of the page.',near:(n,r)=>n+' event'+(n===1?'':'s')+' within '+r+' km in the next 7 days.',none:'Nothing within 5 km in the next 7 days.'},
+nl:{ce:'Vanavond',de:'Morgen',we:'Dit weekend',am:'📍 In de buurt',nol:'🌍 Geen taalkennis nodig',loc:'Uw locatie wordt gezocht…',deny:'Locatie niet beschikbaar: sta locatie toe voor deze site, of kies een stad.',far:'U lijkt ver van deze editie: kies bovenaan de editie van uw stad.',near:(n,r)=>n+' afspra'+(n===1?'ak':'ken')+' binnen '+r+' km in de komende 7 dagen.',none:'Niets binnen 5 km in de komende 7 dagen.'}};
+const QXL=QX[LANG]||QX.fr;
+const NLR=/concert|orchestr|r[ée]cital|jazz|op[ée]ra|ballet|danse|dance|cirque|circus|musique|music|\bDJ\b|festival|ch(œ|oe)ur|chorale|philharm|symphon|piano|quatuor|[ée]lectro|rock|gospel|carol|feu d'artifice|firework|illumination|lumi[eè]re|parade|d[ée]fil[ée]|march[ée]|braderie|patin|match|marathon|course|exposition|exhibition|mus[ée]e|museum|salon|foire|fair/i;
+const THR=/cont[ée]e|enqu[êe]te|jeu de piste|escape|quiz|th[ée][aâ]tre|theatre|conf[ée]rence|lecture|\bconte|stand-up|seul en sc[èe]ne|humour|comedy|d[ée]bat|ciné-débat|rencontre|atelier d'[ée]criture|club de lecture|visite guid[ée]e|guided tour/i;
+const NOL=e=>{const x=(e[2]||'')+' '+(e[10]||'');return !THR.test(x)&&(['expo','sport','fete'].includes(e[7])||NLR.test(x))};
+const NOLK=k=>{const x=k[0]||'';return !THR.test(x)&&(['expo','sport','fete'].includes(k[6])||NLR.test(x))};
+const WKD=()=>{const x=new Date(TODAY.getFullYear(),TODAY.getMonth(),TODAY.getDate()),w=x.getDay();if(w===0)return [ISO(x)];const s=new Date(x);s.setDate(x.getDate()+(6-w));const u=new Date(s);u.setDate(s.getDate()+1);return [ISO(s),ISO(u)]};
+{const o=document.createElement('option');o.value='W';o.textContent=QXL.we;fd.insertBefore(o,fd.firstChild);fd.value=D[0];}
+{const l=document.getElementById('fll');if(l)l.textContent=QXL.nol;}
+function nearMe(){const msg=document.getElementById('qkm');if(!navigator.geolocation){msg.textContent=QXL.deny;return}msg.textContent=QXL.loc;
+navigator.geolocation.getCurrentPosition(p=>{const la=p.coords.latitude,lo=p.coords.longitude;
+const dist=k=>{const q=P[k];if(!q||typeof q[2]!=='number')return 1e9;const t=Math.PI/180,x=(q[3]-lo)*t*Math.cos((q[2]+la)/2*t),y=(q[2]-la)*t;return Math.sqrt(x*x+y*y)*6371};
+const days=D.slice(0,7);const ev=E.filter(e=>days.includes(ND(e[0]))).map(e=>[e,dist(e[3])]);const mn=ev.reduce((a,x)=>Math.min(a,x[1]),1e9);
+const cnt=document.getElementById('cnt'),res=document.getElementById('res');
+if(mn>30){msg.textContent=QXL.far;cnt.textContent='';res.innerHTML='';return}
+let r=2,sel=ev.filter(x=>x[1]<=r);if(sel.length<5){r=5;sel=ev.filter(x=>x[1]<=r)}
+msg.textContent='';sel.sort((a,b)=>ND(a[0][0]).localeCompare(ND(b[0][0]))||(a[0][1]||'99').localeCompare(b[0][1]||'99')||a[1]-b[1]);
+const fmd=x=>x<1?(Math.max(1,Math.round(x*20))*50)+' m':(Math.round(x*10)/10).toString().replace('.',LANG==='en'?'.':',')+' km';
+cnt.textContent=sel.length?QXL.near(sel.length,r):QXL.none;
+res.innerHTML=sel.slice(0,40).map(([e,d])=>'<li><b>'+esc(lab(e[0]))+' · '+(e[1]?esc(hf(e[1]))+' · ':'')+esc(e[2])+'</b><div class="m">📍 '+fmd(d)+' · '+esc(pname(e[3]))+GO(e[3])+(e[4]?' · '+esc(e[4]):'')+'</div></li>').join('');
+cnt.scrollIntoView({block:'center',behavior:'smooth'})},()=>{msg.textContent=QXL.deny},{enableHighAccuracy:false,timeout:12000,maximumAge:300000})}
+{const qk=document.getElementById('qk');if(qk){qk.innerHTML=['ce','de','we','am'].map(k=>'<button type="button" data-q="'+k+'">'+esc(QXL[k])+'</button>').join('');
+qk.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const q=b.dataset.q;qk.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));document.getElementById('qkm').textContent='';const fq=document.getElementById('fq');if(fq)fq.value='';
+if(q==='am'){nearMe();return}
+fd.value=q==='ce'?D[0]:q==='de'?D[1]:'W';document.getElementById('fm').value=q==='ce'?'s':'';renderSearch();document.getElementById('cnt').scrollIntoView({block:'center',behavior:'smooth'})});
+['fd','fm','ft','fg','ff','fl','fv'].forEach(id=>{const el=document.getElementById(id);if(el)el.addEventListener('change',()=>qk.querySelectorAll('button').forEach(x=>x.classList.remove('on')))});}}
+['fv','fd','fm','ft','fg','ff','fl'].forEach(id=>document.getElementById(id).addEventListener('change',()=>{if(id==='fv'){setCity(fv.value)}else renderSearch()}));
 document.getElementById('fq').addEventListener('input',renderSearch);document.getElementById('res').addEventListener('click',e=>{const b=e.target.closest('.kwo');if(b){setMetro(b.dataset.m);document.getElementById('recherche').scrollIntoView()}});
 renderAll();
 // ===== Accueil personnalisé : questionnaire + notifications =====
