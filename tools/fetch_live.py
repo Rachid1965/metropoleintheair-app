@@ -41,7 +41,10 @@ def home_sync():
     for t in tpl:
         if 'class="edx"' not in t or 'form class="pick"' not in t:
             sys.exit('Accueil : modèle suspect (éditions ou formulaire absents), synchronisation de l\'accueil annulée.')
-    block = '\n'.join([css, bl] + tpl) + '\n'
+    extra = []
+    if '<script id="ita-pm">' in h:
+        extra.append(cut('<script id="ita-pm">', '</script>', 'fenêtre Prévenez-moi'))
+    block = '\n'.join([css, bl] + extra + tpl) + '\n'
     p = root / 'accueil.html'
     s = p.read_text(encoding='utf-8')
     a = s.find('<!--HOME:START-->'); b = s.find('<!--HOME:END-->')
