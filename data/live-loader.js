@@ -1,6 +1,6 @@
 /* LIVE:START — rendez-vous DATAtourisme chargés à l'ouverture (fichier mis à jour 3 fois par jour) */
 (function(){
-const LIVE=['lille'];
+const LIVE=['lille','lyon','paris'];
 const BASE=/(^|\.)metropoleintheair\.com$/.test(location.hostname)&&!/^app\./.test(location.hostname)?'https://app.metropoleintheair.com/':(/^app\./.test(location.hostname)?'':'https://app.metropoleintheair.com/');
 const W=s=>NQ(s).replace(/[^a-z0-9 ]+/g,' ').split(/\s+/).filter(w=>w.length>3);
 const SIM=(a,b)=>{const A=NQ(a).replace(/[^a-z0-9]+/g,' ').trim(),B=NQ(b).replace(/[^a-z0-9]+/g,' ').trim();if(!A||!B)return false;if(A.includes(B)||B.includes(A))return true;const x=W(a),y=new Set(W(b));if(!x.length||!y.size)return false;const c=x.filter(w=>y.has(w)).length;return c/Math.min(x.length,y.size)>=0.5};
