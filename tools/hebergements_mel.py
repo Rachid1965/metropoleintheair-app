@@ -71,7 +71,7 @@ def pick(d, *keys):
 
 
 def fiches(endpoint):
-    q = urllib.parse.urlencode({'geo_distance': '50.65,3.08,24km', 'page_size': 100, 'lang': 'fr',
+    q = urllib.parse.urlencode({'geo_distance': '50.66,3.08,32km', 'page_size': 100, 'lang': 'fr',
                                 'fields': 'uuid,label,type,isLocatedAt,hasContact,hasBookingContact,hasBeenCreatedBy'})
     url = 'https://api.datatourisme.fr/v1/' + endpoint + '?' + q
     objs, n = [], 0
@@ -127,6 +127,53 @@ for o in objs:
                  'commune': MEL.get(norm(ville), ville), 'email': sorted(set(e.strip() for e in emails)),
                  'tel': sorted(set(t.strip() for t in tels)), 'site': sorted(set(s.strip() for s in sites)),
                  'createur': createur, 'uuid': o.get('uuid')})
+
+
+# E-mails publiés sur le site de l'établissement (page d'accueil + pages contact / mentions légales)
+import re
+import concurrent.futures as cf
+RX = re.compile(r'[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}')
+BAD = ('example.', 'sentry', 'wixpress', '.png', '.jpg', '.webp', '.gif', 'domain.', 'votre', 'email@', 'nom@', '@2x')
+SKIP = ('booking.com', 'airbnb', 'facebook.com', 'instagram.com', 'tripadvisor', 'expedia', 'hotels.com', 'abritel', 'gites-de-france')
+
+
+def page(url):
+    try:
+        req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (compatible; MetropoleInTheAir/1.0)'})
+        return urllib.request.urlopen(req, timeout=20).read(800000).decode('utf-8', 'ignore')
+    except Exception:  # noqa: BLE001
+        return ''
+
+
+def mails_of(site):
+    if not site or any(x in site for x in SKIP):
+        return [], ''
+    if not site.startswith('http'):
+        site = 'https://' + site
+    html = page(site)
+    found, src = set(), ''
+    urls = [site]
+    for href in re.findall(r'href=["\']([^"\']+)["\']', html):
+        h = href.lower()
+        if any(k in h for k in ('contact', 'mentions', 'legal', 'nous-trouver', 'acces', 'infos')) and not h.startswith('mailto'):
+            urls.append(urllib.parse.urljoin(site, href))
+    for u in urls[:5]:
+        h = html if u == site else page(u)
+        h = h.replace('&#64;', '@').replace('[at]', '@').replace('(at)', '@')
+        for m in RX.findall(h):
+            ml = m.lower().strip('.')
+            if not any(b in ml for b in BAD):
+                found.add(ml)
+                src = src or u
+    return sorted(found), src
+
+
+with cf.ThreadPoolExecutor(12) as ex:
+    res = list(ex.map(lambda r: mails_of((r['site'] or [''])[0]), rows))
+for r, (m, src) in zip(rows, res):
+    r['email_site'] = m
+    r['email_source'] = src
+print(sum(1 for r in rows if r['email_site']), 'fiches avec e-mail trouvé sur le site')
 
 json.dump({'generated': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), 'source': 'DATAtourisme', 'total_api': len(objs),
            'fiches': rows}, open('data/hebergements_mel.json', 'w'), ensure_ascii=False, indent=0)
