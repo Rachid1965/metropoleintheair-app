@@ -7,7 +7,6 @@
 .odr-lang button{background:transparent;border:1px solid #6d82a8;color:var(--cr);border-radius:20px;padding:3px 12px;font-size:13px;cursor:pointer}
 .odr-lang button.on{border-color:var(--or);color:var(--or)}
 .odr h1.odr-t{font-family:Georgia,serif;font-style:italic;font-weight:400;color:var(--or)!important;font-size:clamp(28px,4vw,40px);margin:0 0 6px;line-height:1.15}
-.odr-acc{font-family:Georgia,serif;font-style:italic;font-size:clamp(17px,2vw,21px);color:#f5efe0;margin:0 0 10px;line-height:1.45}
 .odr-s{font-size:16px;color:#e9dfc4;margin:0 0 14px;line-height:1.5}
 .odr-back{color:var(--or)!important;font-size:14px;text-decoration:none!important}
 .odr-f{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 6px}
@@ -32,7 +31,6 @@
 <div class="odr-hero">
 <div class="odr-lang"><button data-l="fr" class="on">FR</button><button data-l="en">EN</button><button data-l="nl">NL</button></div>
 <h1 class="odr-t" data-k="t"></h1>
-<p class="odr-acc" data-k="acc"></p>
 <p class="odr-s" data-k="s"></p>
 <a class="odr-back" href="/roubaixintheair" data-k="back"></a>
 </div>
@@ -45,15 +43,15 @@
 <script>
 (function(){
 var T={
-fr:{acc:"« Roubaix, hier la ville aux mille cheminées, aujourd’hui la ville aux mille envies : nos adresses pour se divertir, se cultiver, se régaler… et y dormir. »",t:"✦ Où dormir à Roubaix",s:"13 adresses notées 9/10 et plus par les voyageurs, de la chambre d'hôtes à la maison entière, plus un coup de cœur aux portes de Roubaix.",back:"← L'agenda des sorties RoubaixInTheAir",
+fr:{t:"✦ Où dormir à Roubaix",s:"13 adresses notées 9/10 et plus par les voyageurs, de la chambre d'hôtes à la maison entière, plus un coup de cœur aux portes de Roubaix.",back:"← L'agenda des sorties RoubaixInTheAir",
 all:"Toutes",ch:"Chambres d'hôtes",ap:"Appartements et studios",fa:"Familles et groupes",avis:"avis",site:"Site de l'hôte →",bk:"Voir sur Booking.com →",tel:"Tél.",near:"Aux portes de Roubaix",
 M:"Métro 2",Tr:"Tram R",w:"min à pied",car:"en voiture : 10 min du centre",park:"Parking",garden:"Jardin",resto:"Restaurant",adult:"Adultes uniquement",beds6:"6 couchages",house:"Maison entière",hist:"Demeure historique",
 note:"Sélection indépendante, sans partenariat ni commission. Notes Booking.com relevées le 15 décembre 2026 : elles peuvent évoluer. Quand l'hôte a son propre site, nous vous y envoyons directement."},
-en:{acc:"“Roubaix, once the town of a thousand chimneys, today the town of a thousand delights: our picks to have fun, discover, eat well… and stay the night.”",t:"✦ Where to stay in Roubaix",s:"13 places rated 9/10 or higher by guests, from B&Bs to whole houses, plus one favourite just outside Roubaix.",back:"← The RoubaixInTheAir what's-on guide",
+en:{t:"✦ Where to stay in Roubaix",s:"13 places rated 9/10 or higher by guests, from B&Bs to whole houses, plus one favourite just outside Roubaix.",back:"← The RoubaixInTheAir what's-on guide",
 all:"All",ch:"B&Bs",ap:"Apartments and studios",fa:"Families and groups",avis:"reviews",site:"Host's website →",bk:"See on Booking.com →",tel:"Phone",near:"Just outside Roubaix",
 M:"Metro line 2",Tr:"Tram R",w:"min walk",car:"by car: 10 min from the centre",park:"Parking",garden:"Garden",resto:"Restaurant",adult:"Adults only",beds6:"Sleeps 6",house:"Whole house",hist:"Historic house",
 note:"Independent selection, no partnership or commission. Booking.com scores checked on 15 December 2026; they may change. When the host has their own website, we link to it directly."},
-nl:{acc:"“Roubaix, ooit de stad van duizend schoorstenen, nu de stad van duizend verlangens: onze adressen om te genieten, te ontdekken, lekker te eten… en te overnachten.”",t:"✦ Overnachten in Roubaix",s:"13 adressen met een gastenscore van 9/10 of hoger, van B&B tot volledig huis, plus één favoriet net buiten Roubaix.",back:"← De RoubaixInTheAir uitagenda",
+nl:{t:"✦ Overnachten in Roubaix",s:"13 adressen met een gastenscore van 9/10 of hoger, van B&B tot volledig huis, plus één favoriet net buiten Roubaix.",back:"← De RoubaixInTheAir uitagenda",
 all:"Alle",ch:"B&B's",ap:"Appartementen en studio's",fa:"Gezinnen en groepen",avis:"beoordelingen",site:"Website van de gastheer →",bk:"Bekijk op Booking.com →",tel:"Tel.",near:"Net buiten Roubaix",
 M:"Metro 2",Tr:"Tram R",w:"min lopen",car:"met de auto: 10 min van het centrum",park:"Parkeren",garden:"Tuin",resto:"Restaurant",adult:"Alleen volwassenen",beds6:"6 slaapplaatsen",house:"Volledig huis",hist:"Historisch pand",
 note:"Onafhankelijke selectie, zonder partnerschap of commissie. Booking.com-scores van 15 december 2026; ze kunnen veranderen. Heeft de gastheer een eigen website, dan verwijzen we daar rechtstreeks naar."}};
