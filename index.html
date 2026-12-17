@@ -1415,7 +1415,7 @@ if(document.readyState!=='loading')start();else document.addEventListener('DOMCo
 // Où dormir : bonne métropole + bonne langue
 var LB={fr:'🛏 Où dormir',en:'🛏 Where to stay',nl:'🛏 Overnachten'};
 function lg(){var q=null;try{q=new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')}catch(e){}q=(q||'fr').slice(0,2);return LB[q]?q:'fr'}
-function mt(){var m=null;try{m=localStorage.getItem('ita-metro')}catch(e){}return /^(lille|lyon|bruxelles)$/.test(m||'')?m:'lille'}
+function mt(){var m=null;try{m=localStorage.getItem('ita-metro')}catch(e){}return /^(lille|lyon|bruxelles|paris)$/.test(m||'')?m:'lille'}
 function upd(){var a=document.getElementById('odr-app');if(!a)return;var l=lg();a.textContent=LB[l];a.href='https://www.metropoleintheair.com/ou-dormir-a-roubaix?m='+mt()+(l!=='fr'?'&lang='+l:'')}
 document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('#odr-app'))upd()},true);
 setInterval(upd,1500);upd();
