@@ -1,0 +1,4 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Envoi visuel</title></head><body>Envoi…<script>
+(async()=>{try{const b=await (await fetch('visuel-lancement.jpg',{cache:'no-store'})).arrayBuffer();
+if(window.opener){window.opener.postMessage({mitaImg:b},'*');document.body.textContent='ENVOYE '+b.byteLength;setTimeout(()=>window.close(),1500);}else document.body.textContent='PAS D OPENER';}catch(e){document.body.textContent='ERR '+e.message}})();
+</script></body></html>
