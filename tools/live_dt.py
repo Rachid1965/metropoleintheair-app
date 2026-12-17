@@ -145,7 +145,7 @@ KW_RULES = [
     ('sport', r'\bcourse\b|match|tournoi|sport|marathon|trail|randonn'),
     ('expo', r'expo|mus[eé]e|visite'),
     ('atel', r'atelier|conf[eé]rence|rencontre|lecture|stage'),
-    ('fete', r'march[eé]|f[eê]te|festival|brocante|braderie|carnaval|\\bpuces\\b|vide-grenier'),
+    ('fete', r'march[eé]|f[eê]te|festival|brocante|braderie|carnaval|\bpuces\b|vide-grenier'),
     ('spec', r'concert|th[eé][aâ]tre|spectacle|danse|op[eé]ra|cirque|humour|stand'),
 ]
 
