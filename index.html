@@ -41,7 +41,7 @@ body.offline #off{display:block}
 </style>
 </head>
 <body>
-<div class="app-bar"><img src="apple-touch-icon.png" alt=""><a id="ed-app" href="accueil.html" aria-label="Éditions">← Éditions</a><span translate="no" class="notranslate"><b>Metropole</b><i>InTheAir</i></span><a id="odr-app" href="https://www.metropoleintheair.com/ou-dormir-a-roubaix" target="_blank" rel="noopener">🛏 Où dormir</a><a class="site" href="https://www.metropoleintheair.com/" target="_blank" rel="noopener" translate="no">metropoleintheair.com</a></div>
+<div class="app-bar"><img src="apple-touch-icon.png" alt=""><a id="ed-app" href="accueil.html" aria-label="Éditions">← Éditions</a><span translate="no" class="notranslate"><b>Metropole</b><i>InTheAir</i></span><a id="odr-app" href="https://www.metropoleintheair.com/ou-dormir-a-roubaix" target="_blank" rel="noopener">🛏 Où dormir · bientôt</a><a class="site" href="https://www.metropoleintheair.com/" target="_blank" rel="noopener" translate="no">metropoleintheair.com</a></div>
 <div id="off">Hors connexion : vous consultez la dernière version enregistrée. · Offline · Offline</div>
 <!--GUIDE:START-->
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1594,7 +1594,7 @@ if(document.readyState!=='loading')start();else document.addEventListener('DOMCo
 </script>
 <script>(function(){
 // Où dormir : bonne métropole + bonne langue
-var LB={fr:'🛏 Où dormir',en:'🛏 Where to stay',nl:'🛏 Overnachten'};
+var LB={fr:'🛏 Où dormir · bientôt',en:'🛏 Where to stay · soon',nl:'🛏 Overnachten · binnenkort'};
 function lg(){var q=null;try{q=new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')}catch(e){}q=(q||'fr').slice(0,2);return LB[q]?q:'fr'}
 function mt(){var m=null;try{m=localStorage.getItem('ita-metro')}catch(e){}return /^(lille|lyon|bruxelles|paris|londres)$/.test(m||'')?m:'lille'}
 var ED={fr:'← Éditions',en:'← Editions',nl:'← Edities'};function upd(){var e=document.getElementById('ed-app');if(e){var l0=lg();e.textContent=ED[l0];e.href='accueil.html'+(l0!=='fr'?'?lang='+l0:'')}var a=document.getElementById('odr-app');if(!a)return;var l=lg();a.textContent=LB[l];a.href='https://www.metropoleintheair.com/ou-dormir-a-roubaix?m='+mt()+(l!=='fr'?'&lang='+l:'')}
