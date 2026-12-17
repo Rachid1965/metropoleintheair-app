@@ -1,0 +1,23 @@
+/* LIVE:START — rendez-vous DATAtourisme chargés à l'ouverture (fichier mis à jour 3 fois par jour) */
+(function(){
+const LIVE=['lille'];
+const BASE=/(^|\.)metropoleintheair\.com$/.test(location.hostname)&&!/^app\./.test(location.hostname)?'https://app.metropoleintheair.com/':(/^app\./.test(location.hostname)?'':'https://app.metropoleintheair.com/');
+const W=s=>NQ(s).replace(/[^a-z0-9 ]+/g,' ').split(/\s+/).filter(w=>w.length>3);
+const SIM=(a,b)=>{const A=NQ(a).replace(/[^a-z0-9]+/g,' ').trim(),B=NQ(b).replace(/[^a-z0-9]+/g,' ').trim();if(!A||!B)return false;if(A.includes(B)||B.includes(A))return true;const x=W(a),y=new Set(W(b));if(!x.length||!y.size)return false;const c=x.filter(w=>y.has(w)).length;return c/Math.min(x.length,y.size)>=0.5};
+const DI=(a,b,c,d)=>{const x=(d-b)*Math.cos((a+c)*Math.PI/360),y=c-a;return Math.hypot(x,y)*111195};
+function merge(m,j){const d=DS[m];if(!d||!j||!Array.isArray(j.events))return 0;
+ const map={};
+ for(const k in j.places){const v=j.places[k];let best=null,bd=90;
+  for(const q in d.P){const p=d.P[q];if(!p||p[1]!==v[1]||typeof p[2]!=='number')continue;const dd=DI(p[2],p[3],v[2],v[3]);if(dd<bd){bd=dd;best=q}}
+  if(best)map[k]=best;else{map[k]=k;if(!d.P[k])d.P[k]=v;if(j.st&&j.st[k]){ST[m]=ST[m]||{p:{}};ST[m].p=ST[m].p||{};if(!ST[m].p[k])ST[m].p[k]=j.st[k]}}}
+ const byD={};d.E.forEach(e=>{(byD[e[0]]=byD[e[0]]||[]).push(e[2])});
+ const longT=[].concat((d.X||[]).map(x=>x[0]),(d.K||[]).map(k=>k[0]));
+ let n=0;
+ j.events.forEach(r=>{const k=map[r[3]];if(!k||!d.P[k]||!d.C[d.P[k][1]])return;
+  if((byD[r[0]]||[]).some(t=>SIM(t,r[2])))return;
+  if(r[9]&&longT.some(t=>SIM(t,r[2])))return;
+  d.E.push([r[0],r[1],r[2],k,r[4],r[5],r[6],r[7],1,r[9]||'',r[10]||'',r[11]||'']);(byD[r[0]]=byD[r[0]]||[]).push(r[2]);n++});
+ d.live=j.generated;return n}
+LIVE.forEach(m=>{fetch(BASE+'data/live/'+m+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{try{const n=merge(m,j);if(!n)return;delete _LC[m];window.itaLive=(window.itaLive||{});window.itaLive[m]=n;if(metro!==m)return;if(LANG==='fr'){renderAll()}else{const c=city;setMetro(m);if(c&&typeof setCity==='function')setCity(c)}}catch(e){console.warn('live',e)}}).catch(()=>{})});
+})();
+/* LIVE:END */
