@@ -1,0 +1,10 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Visuel MetropoleInTheAir</title>
+<style>body{background:#0f2145;color:#f6efdc;font-family:sans-serif;text-align:center;padding:20px}button{font-size:22px;padding:14px 28px;margin:12px;border-radius:30px;border:0;background:#e8c46a;color:#0f2145;cursor:pointer}img{max-width:360px;display:block;margin:10px auto}</style></head>
+<body><button id="b">Copier le visuel</button><div id="s"></div><img id="i" src="visuel-lancement.jpg">
+<script>
+document.getElementById('b').onclick=async()=>{try{
+const img=document.getElementById('i');const c=document.createElement('canvas');c.width=img.naturalWidth;c.height=img.naturalHeight;c.getContext('2d').drawImage(img,0,0);
+const blob=await new Promise(r=>c.toBlob(r,'image/png'));
+await navigator.clipboard.write([new ClipboardItem({'image/png':blob})]);document.getElementById('s').textContent='COPIE OK';
+}catch(e){document.getElementById('s').textContent='ERREUR '+e.message}};
+</script></body></html>
