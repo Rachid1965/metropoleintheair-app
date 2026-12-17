@@ -4,10 +4,11 @@ Utilisé par .github/workflows/sync.yml (chaque jour, après les mises à jour d
 import urllib.request, time, sys, pathlib, subprocess
 URL = 'https://www.metropoleintheair.com/metropoleintheair?sync=%d' % time.time()
 START = '<link rel="preconnect" href="https://fonts.googleapis.com">\n<link href="https://'
-END = 'setTimeout(()=>openOB(0),500);\n\n}\n</script>\n\n</div>\n'
+END = '\n}\n</script>\n\n</div>\n'
+ANCHOR = 'setTimeout(()=>openOB(0),500);'
 req = urllib.request.Request(URL, headers={'User-Agent': 'Mozilla/5.0 (MetropoleInTheAir app sync)', 'Cache-Control': 'no-cache'})
 h = urllib.request.urlopen(req, timeout=60).read().decode('utf-8')
-a = h.find(START); b = h.find(END, a)
+a = h.find(START); c = h.find(ANCHOR, a); b = h.find(END, c) if c >= 0 else -1
 if a < 0 or b < 0:
     sys.exit('Marqueurs introuvables dans la page : le guide a changé de structure, synchronisation annulée.')
 g = h[a:b + len(END)]
