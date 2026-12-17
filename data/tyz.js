@@ -6,7 +6,8 @@ const FB={spec:'Spectacles et concerts',expo:'Expos et visites',atel:'Ateliers e
 const ALL={fr:'Tout',en:'All',nl:'Alles'}[LANG]||'Tout';
 const HID={fr:'Touchez un type pour afficher les rendez-vous',en:'Tap a type to show the events',nl:'Tik op een soort om de afspraken te zien'}[LANG]||'';
 const MOB=()=>window.matchMedia('(max-width:700px)').matches;
-const lab=t=>{const o=document.querySelector('#ft option[value="'+t+'"]');return o?o.textContent:T(FB[t]||t)};
+const SH={fr:{spec:'Spectacles',expo:'Expos',atel:'Ateliers',cine:'Cinéma',sport:'Sport',fete:'Fêtes et marchés'},en:{spec:'Shows',expo:'Exhibitions',atel:'Workshops',cine:'Cinema',sport:'Sport',fete:'Festive'},nl:{spec:'Voorstellingen',expo:"Expo's",atel:'Workshops',cine:'Film',sport:'Sport',fete:'Feesten'}};
+const lab=t=>(SH[LANG]||SH.fr)[t]||T(FB[t]||t);
 let busy=false;
 function TYZ(list,sel){if(!list)return;let bar=list.previousElementSibling;if(!bar||!bar.classList.contains('tyz'))bar=null;
  const it=[...list.children].filter(x=>x.matches(sel));
