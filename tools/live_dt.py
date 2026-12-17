@@ -308,9 +308,8 @@ def build(slug, m, key):
         # marchés alimentaires ordinaires (hebdomadaires) : trop nombreux, peu utiles dans un guide de sorties
         if re.match(r'^(march[eé]|halles?)\b', title, re.I) and not re.search(
                 r'no[eë]l|cr[ée]ateur|livre|\bart|puces|brocante|antiquit|wazemmes|nocturne|gourmand|terroir|producteurs', title, re.I):
-            if len([x for x in (o.get('takesPlaceAt') or [])]) > 8:
-                stats['marches'] = stats.get('marches', 0) + 1
-                continue
+            stats['marches'] = stats.get('marches', 0) + 1
+            continue
         pl = place_of(o, m)
         if not pl:
             stats['sans_lieu'] += 1; continue
