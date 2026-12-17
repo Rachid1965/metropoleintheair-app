@@ -26,6 +26,7 @@ TERMS = {
               'Hauts-de-Seine', 'Paris'],
 }
 MAX_AGENDAS = 45
+OWN = 'metropoleintheair-evenements'
 
 
 def get(path, key, params):
@@ -66,6 +67,14 @@ def agendas(slug, key):
                      r'Solidarit|Fraternit|J[ée]rusalem|D[ée]cider pour|recherche et de l.innovation|Haute-Garonne|Seine-Maritime|Bouches-du-Rh|Rouen|Toulouse|Nantes|Brest|Pouliguen|Balma|Bessenay|Dizier|R[ée]union|Herblain', re.I)
     found = {k: v for k, v in found.items() if not bad.search(v.get('title') or '')}
     lst = sorted(found.values(), key=lambda a: (not a['official'], -a['hits'], a['uid']))[:MAX_AGENDAS]
+    # Notre agenda ouvert aux organisateurs (modéré par Christophe), toujours lu en premier
+    try:
+        j = get('/agendas', key, {'slug[]': OWN, 'includeFields[]': ['uid', 'title', 'slug', 'official']})
+        for a in j.get('agendas') or []:
+            if all(x['uid'] != a['uid'] for x in lst):
+                lst.insert(0, {'uid': a['uid'], 'title': a.get('title'), 'slug': a.get('slug'), 'official': bool(a.get('official')), 'hits': 99})
+    except Exception as e:  # noqa: BLE001
+        print('  agenda MetropoleInTheAir', e)
     json.dump(lst, open(path, 'w'), ensure_ascii=False, indent=0)
     return lst
 
