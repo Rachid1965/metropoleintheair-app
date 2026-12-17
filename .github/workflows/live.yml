@@ -1,0 +1,30 @@
+name: Rendez-vous automatiques (DATAtourisme)
+on:
+  workflow_dispatch:
+    inputs:
+      sample: { description: "Enregistrer un échantillon brut (1)", required: false, default: "0" }
+  schedule:
+    - cron: '20 5 * * *'
+    - cron: '20 11 * * *'
+    - cron: '20 16 * * *'
+permissions: { contents: write }
+concurrency: { group: live-dt, cancel-in-progress: false }
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Récupération DATAtourisme
+        env:
+          DATATOURISME_KEY: ${{ secrets.DATATOURISME_KEY }}
+          SAMPLE: ${{ github.event.inputs.sample }}
+        run: python3 tools/live_dt.py
+      - name: Publication
+        run: |
+          git config user.name "MetropoleInTheAir"; git config user.email "contact@metropoleintheair.com"
+          git add -A data/live
+          git diff --cached --quiet && echo "Rien de nouveau" && exit 0
+          git commit -m "Rendez-vous DATAtourisme $(date -u +%F' '%H:%M)"
+          git pull --rebase -q && git push

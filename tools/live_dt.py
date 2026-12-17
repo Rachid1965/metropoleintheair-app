@@ -1,0 +1,350 @@
+#!/usr/bin/env python3
+"""Récupération automatique des rendez-vous DATAtourisme pour le guide MetropoleInTheAir.
+
+Lancé par .github/workflows/live.yml (3 fois par jour). La clé API est lue dans la
+variable d'environnement DATATOURISME_KEY (secret GitHub), jamais écrite dans le dépôt.
+
+Produit data/live/<metro>.json :
+  {"generated": ISO, "metro": "lille", "events": [ligne E…], "places": {clé: [nom, ville, lat, lon]},
+   "st": {clé: [station, "m"|"t", minutes]}, "stats": {...}}
+Chaque ligne E a le format du guide :
+  [date ISO, "HH:MM", titre, clé lieu, prix, gratuit 0/1, famille 0/1, type, 1 (=DATAtourisme),
+   date de fin ISO ou "", titre EN, titre NL, créateur de la fiche]
+Données sous Licence Ouverte Etalab 2.0 : le guide cite DATAtourisme et l'organisme créateur.
+"""
+import datetime as dt
+import hashlib
+import json
+import math
+import os
+import re
+import sys
+import time
+import unicodedata
+import urllib.parse
+import urllib.request
+
+API = 'https://api.datatourisme.fr/v1/entertainmentAndEvent'
+OUT = 'data/live'
+
+# Métropoles traitées : centre, rayon, communes reconnues (nom normalisé -> clé de ville du guide)
+METROS = {
+    'lille': {
+        'geo': '50.665,3.11,20km',
+        'bbox': '50.50,2.85,50.76,3.30',
+        'communes': {
+            'lille': 'lille', 'lomme': 'lille', 'hellemmes': 'lille', 'hellemmes lille': 'lille',
+            'roubaix': 'roubaix', 'tourcoing': 'tourcoing', 'villeneuve d ascq': 'vda',
+            'croix': 'croix', 'marcq en baroeul': 'marcq', 'wattrelos': 'wattrelos',
+            'lambersart': 'lambersart', 'annoeullin': 'annoeullin',
+        },
+    },
+}
+
+SAMPLE = os.environ.get('SAMPLE') == '1'
+
+
+def norm(s):
+    s = str(s or '').replace('œ', 'oe').replace('Œ', 'Oe')
+    s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower()
+    return re.sub(r'[^a-z0-9]+', ' ', s).strip()
+
+
+def first(v):
+    if isinstance(v, list):
+        return v[0] if v else None
+    return v
+
+
+def lang_text(v, lang):
+    """Les libellés arrivent en {"fr": "…"} ou {"fr": ["…"]} ou en liste de tels objets."""
+    v = first(v) if isinstance(v, list) and v and isinstance(v[0], dict) else v
+    if isinstance(v, dict):
+        x = v.get(lang) or v.get('@' + lang)
+        x = first(x)
+        return (x or '').strip() if isinstance(x, str) else ''
+    if isinstance(v, str) and lang == 'fr':
+        return v.strip()
+    return ''
+
+
+def get(o, *path):
+    for p in path:
+        if o is None:
+            return None
+        if isinstance(o, list):
+            o = first(o)
+        if isinstance(o, dict):
+            o = o.get(p)
+        else:
+            return None
+    return o
+
+
+def dist(a, b, c, d):
+    x = math.radians(d - b) * math.cos(math.radians((a + c) / 2))
+    y = math.radians(c - a)
+    return math.hypot(x, y) * 6371000
+
+
+def fetch(url, key):
+    req = urllib.request.Request(url, headers={'X-API-Key': key, 'Accept': 'application/json',
+                                               'User-Agent': 'MetropoleInTheAir/1.0 (contact@metropoleintheair.com)'})
+    for i in range(4):
+        try:
+            return json.load(urllib.request.urlopen(req, timeout=90))
+        except Exception as e:  # noqa: BLE001
+            print('  essai', i + 1, e)
+            time.sleep(5 * (i + 1))
+    raise RuntimeError('API injoignable')
+
+
+def all_objects(m, key):
+    q = urllib.parse.urlencode({'geo_distance': m['geo'], 'page_size': 100, 'lang': 'fr,en,nl'})
+    url = API + '?' + q
+    objs, n = [], 0
+    while url and n < 60:
+        j = fetch(url, key)
+        objs += j.get('objects') or []
+        meta = j.get('meta') or {}
+        nxt = meta.get('next')
+        url = (nxt if nxt and nxt.startswith('http') else ('https://api.datatourisme.fr' + nxt if nxt else None))
+        n += 1
+        print('  page', n, len(objs), '/', meta.get('total'))
+    return objs
+
+
+TYPE_RULES = [
+    ('cine', r'Screening|Cin[eé]ma|Film'),
+    ('sport', r'Sport|Competition|Race|Match'),
+    ('expo', r'Exhibition|VisualArts|Exposition|Visit|Patrimoine|Heritage'),
+    ('atel', r'Workshop|Conference|Training|Course|Reading|Atelier|Rencontre|Lecture'),
+    ('fete', r'Market|Fair|Festival|Carnival|Fete|Party|Brocante|Braderie|Local'),
+    ('spec', r'Show|Concert|Theater|Theatre|Dance|Music|Opera|Circus|Spectacle|Comedy'),
+]
+KW_RULES = [
+    ('cine', r'\bcin[eé]|\bfilm|projection'),
+    ('sport', r'\bcourse\b|match|tournoi|sport|marathon|trail|randonn'),
+    ('expo', r'expo|mus[eé]e|visite'),
+    ('atel', r'atelier|conf[eé]rence|rencontre|lecture|stage'),
+    ('fete', r'march[eé]|f[eê]te|festival|brocante|braderie|carnaval'),
+    ('spec', r'concert|th[eé][aâ]tre|spectacle|danse|op[eé]ra|cirque|humour|stand'),
+]
+
+
+def kind(o, title):
+    t = ' '.join(x if isinstance(x, str) else '' for x in (o.get('type') or []))
+    for k, rx in TYPE_RULES:
+        if re.search(rx, t, re.I):
+            return k
+    for k, rx in KW_RULES:
+        if re.search(rx, title, re.I):
+            return k
+    return 'fete'
+
+
+def price_of(o):
+    """Renvoie (texte prix, gratuit 0/1)."""
+    blob = json.dumps(o.get('offers') or [], ensure_ascii=False)
+    vals = [float(x) for x in re.findall(r'"(?:schema:)?minPrice"\s*:\s*\[?\s*"?([0-9]+(?:\.[0-9]+)?)', blob)]
+    vals += [float(x) for x in re.findall(r'"(?:schema:)?price"\s*:\s*\[?\s*"?([0-9]+(?:\.[0-9]+)?)', blob)]
+    free = bool(re.search(r'[Gg]ratuit|FreeAccess|Free\b', blob)) or (vals and max(vals) == 0)
+    if free:
+        return ('gratuit', 1)
+    vals = [v for v in vals if v > 0]
+    if vals:
+        v = min(vals)
+        txt = ('%d €' % v) if v == int(v) else ('%.2f €' % v).replace('.', ',')
+        return ('à partir de ' + txt if len(set(vals)) > 1 else txt, 0)
+    return ('', 0)
+
+
+def family(o, title):
+    blob = json.dumps(o.get('hasAudience') or o.get('isDedicatedTo') or [], ensure_ascii=False) + ' ' + title
+    return 1 if re.search(r'[Ff]amil|[Ee]nfant|[Jj]eune public|Children|Kids|[Bb][eé]b[eé]', blob) else 0
+
+
+def periods(o):
+    out = []
+    for p in (o.get('takesPlaceAt') or []):
+        if not isinstance(p, dict):
+            continue
+        s = first(p.get('startDate')); e = first(p.get('endDate')) or s
+        if not s:
+            continue
+        t = first(p.get('startTime')) or ''
+        t = t[:5] if re.match(r'^\d\d:\d\d', t or '') else ''
+        out.append((s[:10], e[:10], t))
+    return out
+
+
+def place_of(o, m):
+    loc = first(o.get('isLocatedAt')) or {}
+    geo = loc.get('geo') or loc.get('schema:geo') or {}
+    geo = first(geo) or {}
+    try:
+        lat = float(first(geo.get('latitude') or geo.get('schema:latitude')))
+        lon = float(first(geo.get('longitude') or geo.get('schema:longitude')))
+    except (TypeError, ValueError):
+        return None
+    addr = first(loc.get('address') or loc.get('schema:address')) or {}
+    town = first(addr.get('addressLocality') or addr.get('schema:addressLocality')) or ''
+    if isinstance(town, dict):
+        town = lang_text(town, 'fr')
+    city = m['communes'].get(norm(town))
+    if not city:
+        return ('outside', town)
+    name = ''
+    for cand in (loc.get('name'), loc.get('schema:name'), loc.get('rdfs:label'), loc.get('label')):
+        name = lang_text(cand, 'fr') if cand else ''
+        if name:
+            break
+    if not name:
+        street = first(addr.get('streetAddress') or addr.get('schema:streetAddress')) or ''
+        name = street if isinstance(street, str) else ''
+    if not name:
+        name = town
+    key = 'dt_' + hashlib.md5(('%.4f,%.4f,%s' % (lat, lon, norm(name))).encode()).hexdigest()[:10]
+    return (key, [name, city, round(lat, 5), round(lon, 5)])
+
+
+def creator(o):
+    c = o.get('hasBeenCreatedBy') or {}
+    c = first(c) or {}
+    for k in ('legalName', 'schema:legalName', 'name', 'rdfs:label'):
+        v = c.get(k) if isinstance(c, dict) else None
+        v = lang_text(v, 'fr') if isinstance(v, dict) else first(v)
+        if isinstance(v, str) and v.strip():
+            return v.strip()
+    return ''
+
+
+def stations(m, slug):
+    path = os.path.join(OUT, 'stations_%s.json' % slug)
+    if os.path.exists(path) and time.time() - os.path.getmtime(path) < 6 * 86400:
+        try:
+            return json.load(open(path))
+        except Exception:  # noqa: BLE001
+            pass
+    b = m['bbox']
+    q = ('[out:json][timeout:90];(node["railway"="station"]["station"="subway"](%s);node["railway"="station"]["subway"="yes"](%s);'
+         'node["public_transport"="station"]["subway"="yes"](%s);node["railway"="tram_stop"](%s););out;') % (b, b, b, b)
+    for url in ('https://overpass-api.de/api/interpreter', 'https://overpass.private.coffee/api/interpreter'):
+        try:
+            req = urllib.request.Request(url, data=urllib.parse.urlencode({'data': q}).encode(),
+                                         headers={'User-Agent': 'MetropoleInTheAir/1.0'})
+            data = json.load(urllib.request.urlopen(req, timeout=120))
+            st = []
+            for e in data['elements']:
+                t = e.get('tags', {})
+                if t.get('name'):
+                    st.append(['t' if t.get('railway') == 'tram_stop' else 'm', t['name'], e['lat'], e['lon']])
+            json.dump(st, open(path, 'w'), ensure_ascii=False)
+            return st
+        except Exception as e:  # noqa: BLE001
+            print('  overpass', url, e)
+    return json.load(open(path)) if os.path.exists(path) else []
+
+
+def build(slug, m, key):
+    today = dt.date.today()
+    horizon = dt.date(today.year + 1, 12, 31)
+    raw = all_objects(m, key)
+    if SAMPLE:
+        json.dump(raw[:3], open(os.path.join(OUT, '_sample_%s.json' % slug), 'w'), ensure_ascii=False, indent=1)
+    events, places, seen = [], {}, set()
+    stats = {'fiches': len(raw), 'hors_villes': 0, 'sans_lieu': 0, 'sans_date': 0, 'passees': 0, 'doublons': 0}
+    outside = {}
+    for o in raw:
+        title = lang_text(o.get('rdfs:label') or o.get('label'), 'fr')
+        if not title:
+            continue
+        pl = place_of(o, m)
+        if not pl:
+            stats['sans_lieu'] += 1; continue
+        if pl[0] == 'outside':
+            stats['hors_villes'] += 1; outside[pl[1]] = outside.get(pl[1], 0) + 1; continue
+        pk, pv = pl
+        per = periods(o)
+        if not per:
+            stats['sans_date'] += 1; continue
+        en = lang_text(o.get('rdfs:label') or o.get('label'), 'en')
+        nl = lang_text(o.get('rdfs:label') or o.get('label'), 'nl')
+        price, free = price_of(o)
+        fam = family(o, title)
+        ty = kind(o, title)
+        who = creator(o)
+        rows = 0
+        for s, e, t in sorted(per):
+            try:
+                ds, de = dt.date.fromisoformat(s), dt.date.fromisoformat(e)
+            except ValueError:
+                continue
+            if de < today or ds > horizon:
+                stats['passees'] += 1; continue
+            span = (de - ds).days
+            if span > 10:  # longue durée : une seule ligne avec la date de fin
+                days = [(max(ds, today), de.isoformat())]
+            else:
+                days = [(ds + dt.timedelta(i), '') for i in range(span + 1)]
+            for d, end in days:
+                if d < today or d > horizon:
+                    continue
+                k = (d.isoformat(), norm(title), pk)
+                if k in seen:
+                    stats['doublons'] += 1; continue
+                seen.add(k)
+                events.append([d.isoformat(), t, title, pk, price, free, fam, ty, 1, end, en if en != title else '',
+                               nl if nl != title else '', who])
+                rows += 1
+                if rows >= 40:
+                    break
+            if rows >= 40:
+                break
+        if rows:
+            places[pk] = pv
+    events.sort(key=lambda r: (r[0], r[1] or '99', r[2]))
+    st_list = stations(m, slug)
+    st = {}
+    for pk, (n, c, la, lo) in places.items():
+        best = None
+        for kd, sn, sla, slo in st_list:
+            d = dist(la, lo, sla, slo)
+            if best is None or d < best[2]:
+                best = (sn, kd, d)
+        if best and best[2] <= 1300:
+            st[pk] = [best[0], best[1], max(1, round(best[2] * 1.3 / 80))]
+    stats['rendez_vous'] = len(events); stats['lieux'] = len(places)
+    stats['communes_hors_edition'] = dict(sorted(outside.items(), key=lambda x: -x[1])[:15])
+    out = {'generated': dt.datetime.now(dt.timezone.utc).isoformat(timespec='minutes'), 'metro': slug,
+           'source': 'DATAtourisme (Licence Ouverte Etalab 2.0)', 'events': events, 'places': places, 'st': st,
+           'stats': stats}
+    return out
+
+
+def main():
+    key = os.environ.get('DATATOURISME_KEY', '').strip()
+    if not key:
+        print('DATATOURISME_KEY absente : rien à faire.')
+        return 0
+    os.makedirs(OUT, exist_ok=True)
+    ok = False
+    for slug, m in METROS.items():
+        print('==', slug)
+        try:
+            out = build(slug, m, key)
+        except Exception as e:  # noqa: BLE001
+            print('  ÉCHEC', slug, e)
+            continue
+        if not out['events']:
+            print('  aucun rendez-vous : fichier précédent conservé')
+            continue
+        path = os.path.join(OUT, slug + '.json')
+        json.dump(out, open(path, 'w'), ensure_ascii=False, separators=(',', ':'))
+        print('  ', json.dumps(out['stats'], ensure_ascii=False))
+        ok = True
+    return 0 if ok else 1
+
+
+if __name__ == '__main__':
+    sys.exit(main())
