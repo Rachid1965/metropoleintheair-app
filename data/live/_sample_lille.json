@@ -1,0 +1,393 @@
+[
+ {
+  "hasBeenCreatedBy": {
+   "legalName": "Hauts-de-France Tourisme",
+   "identifier": "d078e000-5ccd-4efd-8ad5-ab188b8e57f7",
+   "uri": "https://data.datatourisme.fr/28/29201d37-5890-333c-917e-c22820a3a0b9"
+  },
+  "isLocatedAt": [
+   {
+    "geo": {
+     "latitude": 50.620688,
+     "longitude": 3.132087
+    },
+    "address": [
+     {
+      "hasAddressCity": {
+       "insee": "59009",
+       "label": {
+        "@en": "Villeneuve-d'Ascq",
+        "@fr": "Villeneuve-d'Ascq",
+        "@nl": "Villeneuve-d'Ascq"
+       }
+      },
+      "streetAddress": [
+       "1 Place de l'hôtel de ville"
+      ],
+      "postalCode": "59491",
+      "addressLocality": "Villeneuve-d'Ascq"
+     }
+    ]
+   }
+  ],
+  "lastUpdate": "2026-09-05",
+  "hasDescription": [
+   {
+    "hasTranslatedProperty": [
+     {
+      "date": "2026-09-06",
+      "predicate": "shortDescription",
+      "contributor": "https://api.deepl.com/v2/translate",
+      "language": "es"
+     },
+     {
+      "date": "2026-09-06",
+      "predicate": "shortDescription",
+      "contributor": "https://api.deepl.com/v2/translate",
+      "language": "nl"
+     },
+     {
+      "date": "2026-09-06",
+      "predicate": "description",
+      "contributor": "https://api.deepl.com/v2/translate",
+      "language": "nl"
+     },
+     {
+      "date": "2026-09-06",
+      "predicate": "shortDescription",
+      "contributor": "https://api.deepl.com/v2/translate",
+      "language": "de"
+     },
+     {
+      "date": "2026-09-06",
+      "predicate": "shortDescription",
+      "contributor": "https://api.deepl.com/v2/translate",
+      "language": "en"
+     },
+     {
+      "date": "2026-09-06",
+      "predicate": "description",
+      "contributor": "https://api.deepl.com/v2/translate",
+      "language": "en"
+     },
+     {
+      "date": "2026-09-06",
+      "predicate": "description",
+      "contributor": "https://api.deepl.com/v2/translate",
+      "language": "de"
+     },
+     {
+      "date": "2026-09-06",
+      "predicate": "shortDescription",
+      "contributor": "https://api.deepl.com/v2/translate",
+      "language": "it"
+     },
+     {
+      "date": "2026-09-06",
+      "predicate": "description",
+      "contributor": "https://api.deepl.com/v2/translate",
+      "language": "it"
+     },
+     {
+      "date": "2026-09-06",
+      "predicate": "description",
+      "contributor": "https://api.deepl.com/v2/translate",
+      "language": "es"
+     }
+    ],
+    "description": {
+     "@en": "The exhibition %AB %C7a capte ! %BB invites you %E0 to explore the history of telecommunications and the major transformations brought about by digital technology. Through iconic objects, interactive displays, and hands-on activities, discover how technology has changed the way we communicate, learn, work, and live together.  \nAn exhibition that examines our relationship with the digital world and prompts reflection: what kind of digital future do we want?  \nExhibition developed in partnership with Orange, the Proscitec association, which promotes the heritage of trades and industries in the Hauts-de-France region, and the Regional Museum of Telecommunications and Radio in Marcq-en-Barœul.",
+     "@fr": "L’exposition « Ça capte ! » vous invite à explorer l’histoire des télécommunications et les grandes transformations du numérique. Entre objets emblématiques, dispositifs interactifs et manipulations, découvrez comment les technologies ont changé notre façon de communiquer, d’apprendre, de travailler et de vivre ensemble.  \nUne exposition qui interroge notre rapport au numérique et ouvre la réflexion : quel numérique souhaitons-nous pour demain ?  \nExposition conçue avec Orange, l’association Proscitec qui valorise le patrimoine des métiers et des industries en Hauts-de-France et le Musée régional des télécommunications et de la radio à Marcq-en-Barœul.",
+     "@nl": "De tentoonstelling %AB %C7a capte ! %BB nodigt u uit om de geschiedenis van de telecommunicatie en de grote veranderingen in de digitale wereld te ontdekken. Ontdek aan de hand van iconische voorwerpen, interactieve installaties en praktische oefeningen hoe technologieën onze manier van communiceren, leren, werken en samenleven hebben veranderd.  \nEen tentoonstelling die onze relatie met het digitale in vraag stelt en tot nadenken aanzet: welke digitale toekomst willen we?  \nDeze tentoonstelling is ontwikkeld in samenwerking met Orange, de vereniging Proscitec, die het erfgoed van ambachten en industrieën in Hauts-de-France in de schijnwerpers zet, en het Regionaal Museum voor Telecommunicatie en Radio in Marcq-en-Barœul."
+    },
+    "shortDescription": {
+     "@en": "The exhibition %AB %C7a capte ! %BB invites you %E0 to explore the history of telecommunications and the major transformations brought about by digital technology. Through iconic objects, interactive displays, and hands-on activities, discover how technology has changed the way we communicate, learn, work, and live together.  \nAn exhibition that examines our relationship with the digital world and prompts reflection: what kind of digital future do we want?  \nExhibition developed in partnership with Orange, the Proscitec association, which promotes the heritage of trades and industries in the Hauts-de-France region, and the Regional Museum of Telecommunications and Radio in Marcq-en-Barœul.",
+     "@fr": "L’exposition « Ça capte ! » vous invite à explorer l’histoire des télécommunications et les grandes transformations du numérique. Entre objets emblématiques, dispositifs interactifs et manipulations, découvrez comment les technologies ont changé notre façon de communiquer, d’apprendre, de travailler et de vivre ensemble.  \nUne exposition qui interroge notre rapport au numérique et ouvre la réflexion : quel numérique souhaitons-nous pour demain ?  \nExposition conçue avec Orange, l’association Proscitec qui valorise le patrimoine des métiers et des industries en Hauts-de-France et le Musée régional des télécommunications et de la radio à Marcq-en-Barœul.",
+     "@nl": "De tentoonstelling %AB %C7a capte ! %BB nodigt u uit om de geschiedenis van de telecommunicatie en de grote veranderingen in de digitale wereld te ontdekken. Ontdek aan de hand van iconische voorwerpen, interactieve installaties en praktische oefeningen hoe technologieën onze manier van communiceren, leren, werken en samenleven hebben veranderd.  \nEen tentoonstelling die onze relatie met het digitale in vraag stelt en tot nadenken aanzet: welke digitale toekomst willen we?  \nDeze tentoonstelling is ontwikkeld in samenwerking met Orange, de vereniging Proscitec, die het erfgoed van ambachten en industrieën in Hauts-de-France in de schijnwerpers zet, en het Regionaal Museum voor Telecommunicatie en Radio in Marcq-en-Barœul."
+    }
+   }
+  ],
+  "label": {
+   "@fr": "Ça capte !"
+  },
+  "type": [
+   "FairOrShow",
+   "Event",
+   "EntertainmentAndEvent",
+   "PointOfInterest",
+   "SaleEvent"
+  ],
+  "lastUpdateDatatourisme": "2026-10-21T03:52:37.435Z",
+  "hasContact": [
+   {
+    "telephone": [
+     "+33 3 59 73 96 00"
+    ]
+   }
+  ],
+  "uri": "https://data.datatourisme.fr/28/ed27dd1d-ad2f-3403-9cda-33b1c3b46ccb",
+  "uuid": "00853d74-3851-3046-98e1-c8152031c93d"
+ },
+ {
+  "hasBeenCreatedBy": {
+   "legalName": "Hauts-de-France Tourisme",
+   "identifier": "d078e000-5ccd-4efd-8ad5-ab188b8e57f7",
+   "uri": "https://data.datatourisme.fr/28/29201d37-5890-333c-917e-c22820a3a0b9"
+  },
+  "isLocatedAt": [
+   {
+    "geo": {
+     "latitude": 50.723203,
+     "longitude": 3.161972
+    },
+    "address": [
+     {
+      "hasAddressCity": {
+       "insee": "59599",
+       "label": {
+        "@en": "Tourcoing",
+        "@fr": "Tourcoing",
+        "@nl": "Tourcoing"
+       }
+      },
+      "streetAddress": [
+       "2 rue Paul Doumer"
+      ],
+      "postalCode": "59200",
+      "addressLocality": "Tourcoing"
+     }
+    ]
+   }
+  ],
+  "lastUpdate": "2026-10-08",
+  "hasDescription": [
+   {
+    "hasTranslatedProperty": [
+     {
+      "date": "2026-11-05",
+      "predicate": "description",
+      "contributor": "https://api.deepl.com/v2/translate",
+      "language": "it"
+     },
+     {
+      "date": "2026-11-05",
+      "predicate": "shortDescription",
+      "contributor": "https://api.deepl.com/v2/translate",
+      "language": "it"
+     },
+     {
+      "date": "2026-11-05",
+      "predicate": "shortDescription",
+      "contributor": "https://api.deepl.com/v2/translate",
+      "language": "de"
+     },
+     {
+      "date": "2026-11-05",
+      "predicate": "shortDescription",
+      "contributor": "https://api.deepl.com/v2/translate",
+      "language": "es"
+     },
+     {
+      "date": "2026-11-05",
+      "predicate": "shortDescription",
+      "contributor": "https://api.deepl.com/v2/translate",
+      "language": "en"
+     },
+     {
+      "date": "2026-11-05",
+      "predicate": "description",
+      "contributor": "https://api.deepl.com/v2/translate",
+      "language": "es"
+     },
+     {
+      "date": "2026-11-05",
+      "predicate": "shortDescription",
+      "contributor": "https://api.deepl.com/v2/translate",
+      "language": "nl"
+     },
+     {
+      "date": "2026-11-05",
+      "predicate": "description",
+      "contributor": "https://api.deepl.com/v2/translate",
+      "language": "en"
+     },
+     {
+      "date": "2026-11-05",
+      "predicate": "description",
+      "contributor": "https://api.deepl.com/v2/translate",
+      "language": "de"
+     },
+     {
+      "date": "2026-11-05",
+      "predicate": "description",
+      "contributor": "https://api.deepl.com/v2/translate",
+      "language": "nl"
+     }
+    ],
+    "description": {
+     "@en": "_%C0 Ages 15 and up_  \nThe Sunday Tour invites you to combine relaxation with culture! Enjoy a special, relaxing experience in the exhibition in the company of a member of the museum’s education team. A self-guided exploration based on direct engagement with the artworks, conversation, and the exchange of perspectives—allowing you to appreciate the artists’ work with subtlety and depth.",
+     "@fr": "_À partir de 15 ans_  \nLa Visite du Dimanche vous propose d’allier détente et culture ! Passez un moment privilégié et reposant dans l’exposition en compagnie d'un membre de l'équipe de médiation du musée. Une découverte en toute liberté basée sur la rencontre physique avec les œuvres, les échanges et le partage des points de vue pour embrasser, tout en finesse, le travail des artistes.",
+     "@nl": "_%C0 vanaf 15 jaar_  \nDe zondagse rondleiding biedt u de mogelijkheid om ontspanning en cultuur te combineren! Beleef een bijzonder en rustgevend moment in de tentoonstelling in het gezelschap van een medewerker van het museum. Een ontdekkingstocht in alle vrijheid, gebaseerd op de fysieke ontmoeting met de kunstwerken, het uitwisselen van ideeën en het delen van standpunten om het werk van de kunstenaars op subtiele wijze te doorgronden."
+    },
+    "shortDescription": {
+     "@en": "_%C0 Ages 15 and up_  \nThe Sunday Tour invites you to combine relaxation with culture! Enjoy a special, relaxing experience in the exhibition in the company of a member of the museum’s education team. A self-guided exploration based on direct engagement with the artworks, conversation, and the exchange of perspectives—allowing you to appreciate the artists’ work with subtlety and depth.",
+     "@fr": "_À partir de 15 ans_  \nLa Visite du Dimanche vous propose d’allier détente et culture ! Passez un moment privilégié et reposant dans l’exposition en compagnie d'un membre de l'équipe de médiation du musée. Une découverte en toute liberté basée sur la rencontre physique avec les œuvres, les échanges et le partage des points de vue pour embrasser, tout en finesse, le travail des artistes.",
+     "@nl": "_%C0 vanaf 15 jaar_  \nDe zondagse rondleiding biedt u de mogelijkheid om ontspanning en cultuur te combineren! Beleef een bijzonder en rustgevend moment in de tentoonstelling in het gezelschap van een medewerker van het museum. Een ontdekkingstocht in alle vrijheid, gebaseerd op de fysieke ontmoeting met de kunstwerken, het uitwisselen van ideeën en het delen van standpunten om het werk van de kunstenaars op subtiele wijze te doorgronden."
+    }
+   }
+  ],
+  "label": {
+   "@fr": "La Visite du Dimanche"
+  },
+  "type": [
+   "Product",
+   "FairOrShow",
+   "Event",
+   "PointOfInterest",
+   "SaleEvent",
+   "EntertainmentAndEvent",
+   "Visit",
+   "CulturalEvent"
+  ],
+  "lastUpdateDatatourisme": "2026-12-11T09:52:12.752Z",
+  "hasContact": [
+   {
+    "telephone": [
+     "+33 3 20 28 91 60"
+    ]
+   }
+  ],
+  "uri": "https://data.datatourisme.fr/28/ad22528b-88ad-35ea-86f5-7887a1568391",
+  "uuid": "008e0228-dee4-3321-b313-4f3c51f13e47"
+ },
+ {
+  "hasBeenCreatedBy": {
+   "legalName": "Hauts-de-France Tourisme",
+   "identifier": "d078e000-5ccd-4efd-8ad5-ab188b8e57f7",
+   "uri": "https://data.datatourisme.fr/28/29201d37-5890-333c-917e-c22820a3a0b9"
+  },
+  "isLocatedAt": [
+   {
+    "geo": {
+     "latitude": 50.634478,
+     "longitude": 3.049543
+    },
+    "address": [
+     {
+      "hasAddressCity": {
+       "insee": "59350",
+       "label": {
+        "@en": "Lille",
+        "@fr": "Lille",
+        "@nl": "Lille"
+       }
+      },
+      "streetAddress": [
+       "39 Boulevard Vauban"
+      ],
+      "postalCode": "59800",
+      "addressLocality": "Lille"
+     }
+    ]
+   }
+  ],
+  "lastUpdate": "2026-04-21",
+  "hasDescription": [
+   {
+    "hasTranslatedProperty": [
+     {
+      "date": "2026-12-06",
+      "predicate": "description",
+      "contributor": "https://api.deepl.com/v2/translate",
+      "language": "en"
+     },
+     {
+      "date": "2026-12-06",
+      "predicate": "description",
+      "contributor": "https://api.deepl.com/v2/translate",
+      "language": "es"
+     },
+     {
+      "date": "2026-12-06",
+      "predicate": "description",
+      "contributor": "https://api.deepl.com/v2/translate",
+      "language": "nl"
+     },
+     {
+      "date": "2026-12-06",
+      "predicate": "shortDescription",
+      "contributor": "https://api.deepl.com/v2/translate",
+      "language": "nl"
+     },
+     {
+      "date": "2026-12-06",
+      "predicate": "shortDescription",
+      "contributor": "https://api.deepl.com/v2/translate",
+      "language": "it"
+     },
+     {
+      "date": "2026-12-06",
+      "predicate": "shortDescription",
+      "contributor": "https://api.deepl.com/v2/translate",
+      "language": "es"
+     },
+     {
+      "date": "2026-12-06",
+      "predicate": "description",
+      "contributor": "https://api.deepl.com/v2/translate",
+      "language": "de"
+     },
+     {
+      "date": "2026-12-06",
+      "predicate": "shortDescription",
+      "contributor": "https://api.deepl.com/v2/translate",
+      "language": "de"
+     },
+     {
+      "date": "2026-12-06",
+      "predicate": "shortDescription",
+      "contributor": "https://api.deepl.com/v2/translate",
+      "language": "en"
+     },
+     {
+      "date": "2026-12-06",
+      "predicate": "description",
+      "contributor": "https://api.deepl.com/v2/translate",
+      "language": "it"
+     }
+    ],
+    "description": {
+     "@en": "Welcome to the Palais Rameau, an iconic landmark of Lille’s cultural heritage, now reinvented to meet the challenges of tomorrow. Inaugurated in 1879 thanks to the generosity of Charles Rameau, this historic building was originally designed as a horticultural palace before becoming a space dedicated to innovation and experimentation in support of transitions. This project is fully aligned with the school’s mission: to train engineers capable of addressing economic, social, and environmental challenges. You’ll discover not only an architectural gem steeped in history, but also a full-scale demonstration site designed to explore and test concrete solutions for more sustainable agriculture and food systems.  \nWednesdays, January 13 and March 10, from 2:30 p.m. to 3:30 p.m.  \n10 ? / 9 ? / free for children under 6",
+     "@fr": "Bienvenue au Palais Rameau, un lieu emblématique du patrimoine lillois, aujourd’hui réinventé pour répondre aux défis de demain. Inauguré en 1879 grâce à la générosité de Charles Rameau, ce bâtiment historique a d’abord été conçu comme un palais horticole avant de devenir un espace dédié à l’innovation et à l’expérimentation en faveur des transitions. Ce projet s’inscrit pleinement dans la mission de l’école : former des ingénieurs capables de répondre aux enjeux économiques, sociétaux et environnementaux. Vous découvrir0ez non seulement un joyau architectural chargé d’histoire, mais aussi un démonstrateur grandeur nature visant à explorer et tester des solutions concrètes pour une agriculture et une alimentation plus durable.  \nMercredis 13 janvier et 10 mars de 14h30 à 15h30  \n10 € / 9 € / gratuit pour les moins de 6 ans",
+     "@nl": "Welkom in het Palais Rameau, een iconische plek uit het erfgoed van Lille, die vandaag de dag in een nieuw jasje is gestoken om de uitdagingen van de toekomst het hoofd te bieden. Het gebouw werd in 1879 ingewijd dankzij de vrijgevigheid van Charles Rameau; werd dit historische gebouw aanvankelijk ontworpen als een tuinbouwpaleis, voordat het een ruimte werd gewijd aan innovatie en experimenten ten behoeve van de transitie. Dit project sluit naadloos aan bij de missie van de school: ingenieurs opleiden die in staat zijn om economische, maatschappelijke en ecologische uitdagingen aan te gaan. U ontdekt hier niet alleen een architectonisch juweel vol geschiedenis, maar ook een demonstratieproject op ware grootte dat tot doel heeft concrete oplossingen voor een duurzamere landbouw en voedselvoorziening te verkennen en te testen.  \nWoensdag 13 januari en 10 maart van 14.30 tot 15.30 uur  \n10 ? / 9 ? / gratis voor kinderen onder de 6 jaar"
+    },
+    "shortDescription": {
+     "@en": "Welcome to the Palais Rameau, an iconic landmark of Lille’s cultural heritage, now reinvented to meet the challenges of tomorrow. Inaugurated in 1879 thanks to the generosity of Charles Rameau, this historic building was originally designed as a horticultural palace before becoming a space dedicated to innovation and experimentation in support of transitions. This project is fully aligned with the school’s mission: to train engineers capable of addressing economic, social, and environmental challenges. You’ll discover not only an architectural gem steeped in history, but also a full-scale demonstration site designed to explore and test concrete solutions for more sustainable agriculture and food systems.  \nWednesdays, January 13 and March 10, from 2:30 p.m. to 3:30 p.m.  \n10 ? / 9 ? / free for children under 6",
+     "@fr": "Bienvenue au Palais Rameau, un lieu emblématique du patrimoine lillois, aujourd’hui réinventé pour répondre aux défis de demain. Inauguré en 1879 grâce à la générosité de Charles Rameau, ce bâtiment historique a d’abord été conçu comme un palais horticole avant de devenir un espace dédié à l’innovation et à l’expérimentation en faveur des transitions. Ce projet s’inscrit pleinement dans la mission de l’école : former des ingénieurs capables de répondre aux enjeux économiques, sociétaux et environnementaux. Vous découvrir0ez non seulement un joyau architectural chargé d’histoire, mais aussi un démonstrateur grandeur nature visant à explorer et tester des solutions concrètes pour une agriculture et une alimentation plus durable.  \nMercredis 13 janvier et 10 mars de 14h30 à 15h30  \n10 € / 9 € / gratuit pour les moins de 6 ans",
+     "@nl": "Welkom in het Palais Rameau, een iconische plek uit het erfgoed van Lille, die vandaag de dag in een nieuw jasje is gestoken om de uitdagingen van de toekomst het hoofd te bieden. Het gebouw werd in 1879 ingewijd dankzij de vrijgevigheid van Charles Rameau; werd dit historische gebouw aanvankelijk ontworpen als een tuinbouwpaleis, voordat het een ruimte werd gewijd aan innovatie en experimenten ten behoeve van de transitie. Dit project sluit naadloos aan bij de missie van de school: ingenieurs opleiden die in staat zijn om economische, maatschappelijke en ecologische uitdagingen aan te gaan. U ontdekt hier niet alleen een architectonisch juweel vol geschiedenis, maar ook een demonstratieproject op ware grootte dat tot doel heeft concrete oplossingen voor een duurzamere landbouw en voedselvoorziening te verkennen en te testen.  \nWoensdag 13 januari en 10 maart van 14.30 tot 15.30 uur  \n10 ? / 9 ? / gratis voor kinderen onder de 6 jaar"
+    }
+   }
+  ],
+  "label": {
+   "@fr": "Visite : Le Palais Rameau, nouvel écrin de l'école JUNIA"
+  },
+  "type": [
+   "CulturalEvent",
+   "Visit",
+   "Product",
+   "PointOfInterest",
+   "EntertainmentAndEvent",
+   "Event"
+  ],
+  "lastUpdateDatatourisme": "2026-12-11T09:52:12.751Z",
+  "hasContact": [
+   {
+    "telephone": [
+     "+33 3 20 49 50 00"
+    ]
+   }
+  ],
+  "uri": "https://data.datatourisme.fr/28/9fac7301-6bd4-335d-94fb-c97fb85a263c",
+  "uuid": "010241f0-aa37-34da-aefb-5cd40468638a"
+ }
+]
