@@ -8,6 +8,7 @@ Clé publique de lecture dans la variable d'environnement OPENAGENDA_KEY (secret
 """
 import json
 import os
+import re
 import time
 import urllib.parse
 import urllib.request
@@ -20,7 +21,9 @@ TERMS = {
     'lille': ['Lille', 'Roubaix', 'Tourcoing', "Villeneuve d'Ascq", 'Marcq-en-Barœul', 'Lambersart', 'Wattrelos',
               'Croix', 'Annœullin', 'Haute Deûle', 'Métropole Européenne de Lille', 'Hauts-de-France', 'Nord'],
     'lyon': ['Lyon', 'Villeurbanne', 'Vaulx-en-Velin', 'Décines', 'Métropole de Lyon', 'Rhône'],
-    'paris': ['Paris', 'Saint-Denis', 'Plaine Commune', 'La Défense', 'Île-de-France', 'Seine-Saint-Denis', 'Hauts-de-Seine'],
+    'paris': ['Ville de Paris', 'Bibliothèques de Paris', 'Paris Musées', 'Mairie de Paris', 'arrondissement Paris',
+              'Paris culture', 'Plaine Commune', 'Saint-Denis', 'La Défense', 'Île-de-France', 'Seine-Saint-Denis',
+              'Hauts-de-Seine', 'Paris'],
 }
 MAX_AGENDAS = 45
 
@@ -58,6 +61,10 @@ def agendas(slug, key):
             found.setdefault(a['uid'], {'uid': a['uid'], 'title': a.get('title'), 'slug': a.get('slug'),
                                         'official': bool(a.get('official')), 'hits': 0})
             found[a['uid']]['hits'] += 1
+    bad = re.compile(r'[ée]conomie|entrepreneur|\bCCI\b|French Tech|Campus Cyber|Aide vacances|Catalogue|Colos|Info Jeunes|douane|'
+                     r'M[ée]diation Num|CODEV|Habitat Durable|Formations?\b|^Saint|^Sainte|paroisse|dioc[eè]se|[ée]glise|Fr[eè]res de|'
+                     r'Solidarit|Haute-Garonne|Seine-Maritime|Bouches-du-Rh|Rouen|Toulouse|Nantes|Brest|Pouliguen|Balma|Bessenay|Dizier|R[ée]union|Herblain', re.I)
+    found = {k: v for k, v in found.items() if not bad.search(v.get('title') or '')}
     lst = sorted(found.values(), key=lambda a: (not a['official'], -a['hits'], a['uid']))[:MAX_AGENDAS]
     json.dump(lst, open(path, 'w'), ensure_ascii=False, indent=0)
     return lst

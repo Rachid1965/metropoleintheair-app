@@ -271,6 +271,11 @@ def oa_rows(slug, m, events, places, seen_t, stats, today, horizon):
         if re.match(r'^(march[eé]|halles?)\b', title, re.I) and not re.search(
                 r'no[eë]l|cr[ée]ateur|livre|\bart|puces|brocante|antiquit|wazemmes|nocturne|gourmand|terroir|producteurs', title, re.I):
             continue
+        if re.search(r'\bmesses?\b|pri[eè]re|chapelet|adoration|cat[ée]ch|v[eê]pres|eucharist|confession|journ[ée]e du pardon|semaine sainte|'
+                     r'retraite spirituelle|\bcours de\b|cours hebdo|permanence|r[ée]union d.information|conseil municipal|webinaire|'
+                     r'tr[ée]sorerie|entrepreneur|recrutement|job dating|formation professionnelle', title, re.I):
+            stats['oa_ecartes'] = stats.get('oa_ecartes', 0) + 1
+            continue
         city = zone_of(m, ev['lat'], ev['lon'], ev['city'])
         if not city:
             continue
@@ -286,6 +291,9 @@ def oa_rows(slug, m, events, places, seen_t, stats, today, horizon):
         kw = json.dumps(ev['keywords'], ensure_ascii=False)
         fam = 1 if ((age.get('min') is not None and age.get('min') <= 6) or re.search(r'famil|enfant|jeune public|b[ée]b[ée]', kw + ' ' + title, re.I)) else 0
         ty = kind({'type': []}, title + ' ' + kw)
+        if ty == 'fete' and not re.search(r'f[eê]te|festival|march|brocante|braderie|carnaval|puces|guinguette|bal\b|soir[ée]e', title + ' ' + kw, re.I) and \
+                re.search(r'z[ée]nith|th[ée][aâ]tre|transbordeur|triton|grand mix|arena|op[ée]ra|auditorium|aéronef|splendid|sébastopol|olympia|salle|cabaret|comedy|boui', name + ' ' + title, re.I):
+            ty = 'spec'
         en = (ev['title'].get('en') or '').strip(); nl = (ev['title'].get('nl') or '').strip()
         tims = []
         for t in ev['timings']:
