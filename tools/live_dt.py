@@ -100,7 +100,8 @@ def fetch(url, key):
 
 
 def all_objects(m, key):
-    q = urllib.parse.urlencode({'geo_distance': m['geo'], 'page_size': 100, 'lang': 'fr,en,nl'})
+    q = urllib.parse.urlencode({'geo_distance': m['geo'], 'page_size': 100, 'lang': 'fr,en,nl',
+                                'fields': 'uuid,label,type,isLocatedAt,takesPlaceAt,offers,hasBeenCreatedBy,hasAudience,hasTheme,hasContact'})
     url = API + '?' + q
     objs, n = [], 0
     while url and n < 60:
@@ -133,12 +134,13 @@ KW_RULES = [
 
 
 def kind(o, title):
-    t = ' '.join(x if isinstance(x, str) else '' for x in (o.get('type') or []))
-    for k, rx in TYPE_RULES:
-        if re.search(rx, t, re.I):
-            return k
     for k, rx in KW_RULES:
         if re.search(rx, title, re.I):
+            return k
+    t = ' '.join(x if isinstance(x, str) else '' for x in (o.get('type') or []))
+    t = t.replace('FairOrShow', 'Fair')
+    for k, rx in TYPE_RULES:
+        if re.search(rx, t, re.I):
             return k
     return 'fete'
 
@@ -252,7 +254,9 @@ def build(slug, m, key):
     raw = all_objects(m, key)
     if SAMPLE:
         json.dump(raw[:3], open(os.path.join(OUT, '_sample_%s.json' % slug), 'w'), ensure_ascii=False, indent=1)
-        print('ECHANTILLON', json.dumps(raw[0], ensure_ascii=False)[:12000])
+        for o in raw[:3]:
+            o2 = {k: v for k, v in o.items() if k not in ('hasDescription',)}
+            print('ECHANTILLON', json.dumps(o2, ensure_ascii=False)[:5000])
     events, places, seen = [], {}, set()
     stats = {'fiches': len(raw), 'hors_villes': 0, 'sans_lieu': 0, 'sans_date': 0, 'passees': 0, 'doublons': 0}
     outside = {}
