@@ -39,6 +39,23 @@ METROS = {
             'lambersart': 'lambersart', 'annoeullin': 'annoeullin',
         },
     },
+    # Lyon et Paris : éditions découpées en quartiers -> quartier le plus proche (à moins de 'maxd' mètres)
+    'lyon': {
+        'geo': '45.76,4.86,12km',
+        'bbox': '45.66,4.72,45.86,5.05',
+        'maxd': 3500,
+        'zones': {'presquile': (45.7600, 4.8340), 'vieux': (45.7625, 4.8240), 'partdieu': (45.7610, 4.8560),
+                  'confluence': (45.7370, 4.8190), 'monplaisir': (45.7450, 4.8700), 'villeurbanne': (45.7700, 4.8830),
+                  'vaulx': (45.7790, 4.9210), 'decines': (45.7640, 4.9800)},
+    },
+    'paris': {
+        'geo': '48.865,2.33,11km',
+        'bbox': '48.80,2.20,48.94,2.46',
+        'maxd': 3000,
+        'zones': {'centre': (48.8606, 2.344), 'marais': (48.8566, 2.362), 'rivegauche': (48.848, 2.333), 'opera': (48.872, 2.315), 'eiffel': (48.859, 2.295),
+                  'montmartre': (48.8867, 2.3431), 'est': (48.88, 2.383), 'bercy': (48.838, 2.378),
+                  'ouest': (48.856, 2.25), 'saintdenis': (48.9245, 2.3602), 'defense': (48.892, 2.238)},
+    },
 }
 
 SAMPLE = os.environ.get('SAMPLE') == '1'
@@ -104,7 +121,7 @@ def all_objects(m, key):
                                 'fields': 'uuid,label,type,isLocatedAt,takesPlaceAt,offers,hasBeenCreatedBy,hasAudience,hasTheme,hasContact'})
     url = API + '?' + q
     objs, n = [], 0
-    while url and n < 60:
+    while url and n < 120:
         j = fetch(url, key)
         objs += j.get('objects') or []
         meta = j.get('meta') or {}
@@ -207,7 +224,17 @@ def place_of(o, m):
     town = first(addr.get('addressLocality') or addr.get('schema:addressLocality')) or ''
     if isinstance(town, dict):
         town = lang_text(town, 'fr')
-    city = m['communes'].get(norm(town))
+    if 'zones' in m:
+        best, bd = None, m['maxd']
+        for zk, zc in m['zones'].items():
+            if zc is None:
+                continue
+            d0 = dist(lat, lon, zc[0], zc[1])
+            if d0 < bd:
+                best, bd = zk, d0
+        city = best
+    else:
+        city = m['communes'].get(norm(town))
     if not city:
         return ('outside', town)
     name = ''
