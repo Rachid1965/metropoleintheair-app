@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-17T20:52:58Z",
+"generated": "2026-12-17T20:56:07Z",
 "source": "DATAtourisme",
-"total_api": 159,
+"total_api": 319,
 "fiches": [
 {
 "nom": "Hôtel Kanaï",
@@ -24,7 +24,11 @@
 "https://www.hotelkanai.com/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "034b92df-7d57-31d4-ae34-e20bf3520d20"
+"uuid": "034b92df-7d57-31d4-ae34-e20bf3520d20",
+"email_site": [
+"contact@hotellavaliz.com"
+],
+"email_source": "https://www.hotelkanai.com/fr/contact"
 },
 {
 "nom": "Ibis Budget Lille Ronchin",
@@ -48,7 +52,16 @@
 "https://all.accor.com/hotel/2581/index.fr.shtml"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "0416276b-76a2-33d3-aced-da355bcf7db3"
+"uuid": "0416276b-76a2-33d3-aced-da355bcf7db3",
+"email_site": [
+"assistance.reservation@accor.com",
+"contact.adagio@adagio-city.com",
+"data.privacy@adagio-city.com",
+"h2581@accor.com",
+"referent.accessibilite@accor.com",
+"thalassa@accor-customercare.com"
+],
+"email_source": "https://all.accor.com/hotel/2581/index.fr.shtml"
 },
 {
 "nom": "Residence Inn by Marriott Lille",
@@ -71,7 +84,9 @@
 "https://www.marriott.com/en-us/hotels/lilri-residence-inn-lille/overview/"
 ],
 "createur": "Hello Lille",
-"uuid": "077342b5-e539-3e7b-abdc-9360ff32aa5f"
+"uuid": "077342b5-e539-3e7b-abdc-9360ff32aa5f",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "Hôtel Ambassadeur",
@@ -94,7 +109,12 @@
 "http://hotel-lille-ambassadeur.fr/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "091ba635-51d6-3980-962e-b23f0caa9a40"
+"uuid": "091ba635-51d6-3980-962e-b23f0caa9a40",
+"email_site": [
+"contact@hotel-lille-ambassadeur.fr",
+"contact@pierrehenripoiret.com"
+],
+"email_source": "https://www.hotel-lille-ambassadeur.fr/fr/contact"
 },
 {
 "nom": "Mama Shelter",
@@ -120,7 +140,61 @@
 "https://fr.mamashelter.com/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "0ace7ea5-f85e-3dca-b899-c05e1cdfd16c"
+"uuid": "0ace7ea5-f85e-3dca-b899-c05e1cdfd16c",
+"email_site": [
+"barbara.alzua@mamashelter.com",
+"camille.dequesnes@mamashelter.com",
+"capetown@mamashelter.com",
+"data-privacy@mamashelter.com",
+"data@ennismore.com",
+"events.belgrade@mamashelter.com",
+"events.bordeaux@mamashelter.com",
+"events.dijon@mamashelter.com",
+"events.dubai@mamashelter.com",
+"events.lille@mamashelter.com",
+"events.lisboa@mamashelter.com",
+"events.luxembourg@mamashelter.com",
+"events.lyon@mamashelter.com",
+"events.marseille@mamashelter.com",
+"events.nice@mamashelter.com",
+"events.pariseast@mamashelter.com",
+"events.parisladefense@mamashelter.com",
+"events.pariswest@mamashelter.com",
+"events.prague@mamashelter.com",
+"events.rennes@mamashelter.com",
+"events.roma@mamashelter.com",
+"events.toulouse@mamashelter.com",
+"events.zurich@mamashelter.com",
+"food.belgrade@mamashelter.com",
+"food.bordeaux@mamashelter.com",
+"food.dijon@mamashelter.com",
+"food.lille@mamashelter.com",
+"food.lisboa@mamashelter.com",
+"food.luxembourg@mamashelter.com",
+"food.lyon@mamashelter.com",
+"food.marseille@mamashelter.com",
+"food.nice@mamashelter.com",
+"food.pariseast@mamashelter.com",
+"food.parisladefense@mamashelter.com",
+"food.pariswest@mamashelter.com",
+"food.prague@mamashelter.com",
+"food.rennes@mamashelter.com",
+"food.roma@mamashelter.com",
+"food.toulouse@mamashelter.com",
+"food.zurich@mamashelter.com",
+"harold.lemorvan@mamashelter.com",
+"james.schleich@mamashelter.com",
+"jelena.djuricanin@mamashelter.com",
+"mama-shelter-lisboa@hivr.solutions",
+"melissa.patino@mamashelter.com",
+"mexicocity@mamashelter.com",
+"resa1@mamashelter.com",
+"shazia.classen@mamashelter.com",
+"singapore@mamashelter.com",
+"sophie.charlotte@ennismore.com",
+"tijana.pljakic@mamashelter.com"
+],
+"email_source": "https://fr.mamashelter.com/"
 },
 {
 "nom": "The Babel Community Lille",
@@ -143,7 +217,9 @@
 "https://www.thebabelcommunity.com/"
 ],
 "createur": "Hello Lille",
-"uuid": "0bb46c4d-b6d0-3b48-9ad4-cd9dedcbeeb3"
+"uuid": "0bb46c4d-b6d0-3b48-9ad4-cd9dedcbeeb3",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "HOTEL KYRIAD LILLE NORD - RONCQ restaurant l'ENTR'POTES",
@@ -169,7 +245,9 @@
 "https://lille-nord-roncq.kyriad.com/fr-fr/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "0d13cdce-2337-3da0-aedd-8b70e17e794f"
+"uuid": "0d13cdce-2337-3da0-aedd-8b70e17e794f",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "Le 84 Sainte Cath'",
@@ -192,7 +270,11 @@
 "http://www.le84.fr/"
 ],
 "createur": "Hello Lille",
-"uuid": "0f686b68-c0c6-3b2b-9177-e0b54e2d9716"
+"uuid": "0f686b68-c0c6-3b2b-9177-e0b54e2d9716",
+"email_site": [
+"rivoli145@gmail.com"
+],
+"email_source": "http://www.le84.fr/"
 },
 {
 "nom": "Ibis Budget Lille Gares Vieux-Lille",
@@ -215,7 +297,11 @@
 "https://all.accor.com/hotel/5208/index.fr.shtml"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "0f945e2c-e6ac-377f-8b47-bfd40853c4e4"
+"uuid": "0f945e2c-e6ac-377f-8b47-bfd40853c4e4",
+"email_site": [
+"h5208@accor.com"
+],
+"email_source": "https://all.accor.com/hotel/5208/index.fr.shtml"
 },
 {
 "nom": "La Ferme Blanche",
@@ -241,7 +327,13 @@
 "https://www.fermeblanche.fr/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "0fce09fb-ed31-339c-b827-c294ffb2e8dc"
+"uuid": "0fce09fb-ed31-339c-b827-c294ffb2e8dc",
+"email_site": [
+"contact@fermeblanche.fr",
+"event@fermeblanche.fr",
+"servicemediation@mcca-mediation.fr"
+],
+"email_source": "https://www.fermeblanche.fr/"
 },
 {
 "nom": "Mercure Lille Centre Grand Place",
@@ -264,7 +356,16 @@
 "https://all.accor.com/hotel/0802/index.fr.shtml"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "0ff5b18b-9c6b-342b-881c-ab5fc2993358"
+"uuid": "0ff5b18b-9c6b-342b-881c-ab5fc2993358",
+"email_site": [
+"assistance.reservation@accor.com",
+"contact.adagio@adagio-city.com",
+"data.privacy@adagio-city.com",
+"h0802@accor.com",
+"referent.accessibilite@accor.com",
+"thalassa@accor-customercare.com"
+],
+"email_source": "https://all.accor.com/hotel/0802/index.fr.shtml"
 },
 {
 "nom": "Lille City Hôtel",
@@ -287,7 +388,11 @@
 "http://www.lillecityhotel.com/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "12f90014-7ea0-384d-a095-3d3f921e88c3"
+"uuid": "12f90014-7ea0-384d-a095-3d3f921e88c3",
+"email_site": [
+"contact@lillecityhotel.fr"
+],
+"email_source": "http://www.lillecityhotel.com/"
 },
 {
 "nom": "Novotel Café",
@@ -313,7 +418,16 @@
 "https://all.accor.com/hotel/0918/index.fr.shtml"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "177da9e5-c20e-3821-b1f1-081ebb06edb1"
+"uuid": "177da9e5-c20e-3821-b1f1-081ebb06edb1",
+"email_site": [
+"assistance.reservation@accor.com",
+"contact.adagio@adagio-city.com",
+"data.privacy@adagio-city.com",
+"h0918@accor.com",
+"referent.accessibilite@accor.com",
+"thalassa@accor-customercare.com"
+],
+"email_source": "https://all.accor.com/hotel/0918/index.fr.shtml"
 },
 {
 "nom": "Restaurant HOLIDAY INN LILLE OUEST ENGLOS \"Les Jardins d'Englos\"",
@@ -339,7 +453,9 @@
 "https://www.ihg.com/holidayinn/hotels/fr/fr/englos/lilen/hoteldetail"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "18738e6b-2766-3911-b995-4565c4d13b93"
+"uuid": "18738e6b-2766-3911-b995-4565c4d13b93",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "B&B Lille Centre Grand Palais",
@@ -363,7 +479,12 @@
 "https://www.hotel-bb.com/fr/hotel/lille-centre-grand-palais"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "1a06cdd9-3885-34a3-920c-ffb4743027c2"
+"uuid": "1a06cdd9-3885-34a3-920c-ffb4743027c2",
+"email_site": [
+"bb_4514@hotelbb.com",
+"sacha-durant@email.com"
+],
+"email_source": "https://www.hotel-bb.com/fr/hotel/lille-centre-grand-palais"
 },
 {
 "nom": "The Originals Hôtel Bulles by Forgeron",
@@ -389,7 +510,11 @@
 "https://www.aubergeduforgeron.com/fr/chambres"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "1e7790e9-c309-3a7f-b76e-f8c0a717b481"
+"uuid": "1e7790e9-c309-3a7f-b76e-f8c0a717b481",
+"email_site": [
+"contact@aubergeduforgeron.com"
+],
+"email_source": "https://www.aubergeduforgeron.com/fr/chambres"
 },
 {
 "nom": "Le Napoléon",
@@ -415,7 +540,11 @@
 "https://www.hotel-napoleon-lille.com/brasserie"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "267acd93-3f6e-343a-a548-81e0d2df5003"
+"uuid": "267acd93-3f6e-343a-a548-81e0d2df5003",
+"email_site": [
+"hotel-napoleon-lille@orange.fr"
+],
+"email_source": "https://www.hotel-napoleon-lille.com/brasserie"
 },
 {
 "nom": "Calm Appart'&Hostel",
@@ -438,7 +567,11 @@
 "https://www.appart-hotel-lille.com/"
 ],
 "createur": "Hello Lille",
-"uuid": "2c7041f7-ce9a-37d3-8be4-4ef9fe38b9c5"
+"uuid": "2c7041f7-ce9a-37d3-8be4-4ef9fe38b9c5",
+"email_site": [
+"reservation@calm-apparthotel.com"
+],
+"email_source": "https://www.appart-hotel-lille.com/"
 },
 {
 "nom": "Hôtel Carlton",
@@ -461,7 +594,11 @@
 "https://carltonlille.com/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "2d21a5a6-0af5-3b8a-94ef-8f70013288ea"
+"uuid": "2d21a5a6-0af5-3b8a-94ef-8f70013288ea",
+"email_site": [
+"carlton@carltonlille.com"
+],
+"email_source": "https://carltonlille.com/"
 },
 {
 "nom": "Novotel Lille Centre Gares",
@@ -484,7 +621,16 @@
 "https://all.accor.com/hotel/3165/index.fr.shtml"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "2df148bf-8e86-3ba1-95da-4d402d5c75ec"
+"uuid": "2df148bf-8e86-3ba1-95da-4d402d5c75ec",
+"email_site": [
+"assistance.reservation@accor.com",
+"contact.adagio@adagio-city.com",
+"data.privacy@adagio-city.com",
+"h3165@accor.com",
+"referent.accessibilite@accor.com",
+"thalassa@accor-customercare.com"
+],
+"email_source": "https://all.accor.com/hotel/3165/index.fr.shtml"
 },
 {
 "nom": "L'Acacias gourmand",
@@ -510,7 +656,9 @@
 "https://www.hotelacacias.com/restaurant-bar/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "31e4763c-26a2-308e-a1ff-8a3a99ee1063"
+"uuid": "31e4763c-26a2-308e-a1ff-8a3a99ee1063",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "Bienheureux",
@@ -536,7 +684,9 @@
 "https://maison-des-bienheureux.com/"
 ],
 "createur": "Hello Lille",
-"uuid": "32f1d560-dc11-3996-ae9d-051fb819e728"
+"uuid": "32f1d560-dc11-3996-ae9d-051fb819e728",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "Hilton Lille",
@@ -563,7 +713,9 @@
 "https://www.hilton.com/fr/hotels/lillehi-hotel-lille-euralille/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "404cff43-9a3f-34f5-8e1b-fca6325eac8c"
+"uuid": "404cff43-9a3f-34f5-8e1b-fca6325eac8c",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "Maison d'Hôtes Chez Julie",
@@ -583,7 +735,9 @@
 "tel": [],
 "site": [],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "435bb2b2-457e-38f4-8811-ad662c9a9676"
+"uuid": "435bb2b2-457e-38f4-8811-ad662c9a9676",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "Le Camp des Roses",
@@ -607,7 +761,12 @@
 "http://www.campdesroses.fr/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "475b369f-4ae5-3d79-add3-6be97455e7f3"
+"uuid": "475b369f-4ae5-3d79-add3-6be97455e7f3",
+"email_site": [
+"contact@campdesroses.com",
+"contact@campdesroses.fr"
+],
+"email_source": "http://www.campdesroses.fr/"
 },
 {
 "nom": "Rosa Hôtel",
@@ -630,7 +789,13 @@
 "https://www.rosa-hotel.com/"
 ],
 "createur": "Hello Lille",
-"uuid": "475e56fa-7ead-39c5-b64c-d4012a90cd6e"
+"uuid": "475e56fa-7ead-39c5-b64c-d4012a90cd6e",
+"email_site": [
+"contact@hotellavaliz.com",
+"contact@pierrehenripoiret.com",
+"reservation@rosa-hotel.com"
+],
+"email_source": "https://www.rosa-hotel.com/fr/contact"
 },
 {
 "nom": "F1 Lille Villeneuve d'Ascq",
@@ -653,7 +818,11 @@
 "https://all.accor.com/hotel/2299/index.fr.shtml"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "47616d8d-03b9-3b94-bcdc-d45fd02cc2fc"
+"uuid": "47616d8d-03b9-3b94-bcdc-d45fd02cc2fc",
+"email_site": [
+"h2299@accor.com"
+],
+"email_source": "https://all.accor.com/hotel/2299/index.fr.shtml"
 },
 {
 "nom": "Maison Familiale Hospitalière",
@@ -676,7 +845,13 @@
 "https://mfh-lille.com/"
 ],
 "createur": "Hello Lille",
-"uuid": "4b48e798-a897-3bc3-952b-a504c97c8639"
+"uuid": "4b48e798-a897-3bc3-952b-a504c97c8639",
+"email_site": [
+"jacques@martin.com",
+"maison-familiale-hospitaliere@orange.fr",
+"maisonhospitalierefamiliale@wanadoo.fr"
+],
+"email_source": "https://mfh-lille.com/"
 },
 {
 "nom": "Le Verre Toqué",
@@ -702,7 +877,11 @@
 "https://all.accor.com/hotel/B8Q6/index.fr.shtml?msockid=051084728d906216077c96f18c9c63a7"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "4b887968-37b3-3ccd-ba64-e41ccd1e046f"
+"uuid": "4b887968-37b3-3ccd-ba64-e41ccd1e046f",
+"email_site": [
+"hb8q6@accor.com"
+],
+"email_source": "https://all.accor.com/hotel/B8Q6/index.fr.shtml?msockid=051084728d906216077c96f18c9c63a7"
 },
 {
 "nom": "B&B Hôtel Lille Roubaix Campus Gare",
@@ -725,7 +904,12 @@
 "https://www.hotel-bb.com/fr/hotel/lille-roubaix-campus-gare"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "4e5876a2-0b8d-340b-8f16-83e1ce046d81"
+"uuid": "4e5876a2-0b8d-340b-8f16-83e1ce046d81",
+"email_site": [
+"bb_4581@hotelbb.com",
+"sacha-durant@email.com"
+],
+"email_source": "https://www.hotel-bb.com/fr/hotel/lille-roubaix-campus-gare"
 },
 {
 "nom": "Au Chat Qui Dort Lille - Archives 18",
@@ -748,7 +932,11 @@
 "https://auchatquidort.fr/"
 ],
 "createur": "Hello Lille",
-"uuid": "504ea41c-76a6-3a16-9f01-d0c347bb8ce5"
+"uuid": "504ea41c-76a6-3a16-9f01-d0c347bb8ce5",
+"email_site": [
+"contact@auchatquidort.fr"
+],
+"email_source": "https://auchatquidort.fr/"
 },
 {
 "nom": "Resort Barrière Lille",
@@ -775,7 +963,19 @@
 "https://www.hotelsbarriere.com/fr/lille/hotel-barriere.html"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "51c8f7a1-25e0-3a9f-82b0-136e8d7d05de"
+"uuid": "51c8f7a1-25e0-3a9f-82b0-136e8d7d05de",
+"email_site": [
+"ddevantoy-mandin@groupebarriere.com",
+"dpo@groupebarriere.com",
+"gouvernante-lille@groupebarriere.com",
+"lviltard@groupebarriere.com",
+"meeting-lille@groupebarriere.com",
+"reception-lille@groupebarriere.com",
+"reservations.lille@lucienbarriere.com",
+"scaira@groupebarriere.com",
+"scatoire@groupebarriere.com"
+],
+"email_source": "https://www.hotelsbarriere.com/fr/lille/hotel-barriere.html"
 },
 {
 "nom": "Jost Hotel Lille Wazemmes",
@@ -798,7 +998,12 @@
 "https://www.jostlille.com/"
 ],
 "createur": "Hello Lille",
-"uuid": "5669beb0-23e2-3d5c-8aa5-7915d4db5eaf"
+"uuid": "5669beb0-23e2-3d5c-8aa5-7915d4db5eaf",
+"email_site": [
+"direction@jostlille.com",
+"hello@jostlille.com"
+],
+"email_source": "https://www.jostlille.com/"
 },
 {
 "nom": "La Cour du Roy",
@@ -819,7 +1024,9 @@
 ],
 "site": [],
 "createur": "Hello Lille",
-"uuid": "58d80650-6bad-3209-8228-7a5ea2e7dfd0"
+"uuid": "58d80650-6bad-3209-8228-7a5ea2e7dfd0",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "La Cour du Roy",
@@ -842,7 +1049,11 @@
 "http://www.lacourduroy.fr/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "5978dea7-a79c-3cb1-bfd8-fadab56ea2db"
+"uuid": "5978dea7-a79c-3cb1-bfd8-fadab56ea2db",
+"email_site": [
+"gite.lacourduroy@wanadoo.fr"
+],
+"email_source": "https://www.lacourduroy.fr/contact/"
 },
 {
 "nom": "Hôtel & Spa Oceania - Les Augustins Lille",
@@ -868,7 +1079,9 @@
 "https://www.oceaniahotels.com/oceania-les-augustins-lille"
 ],
 "createur": "Hello Lille",
-"uuid": "5a79d53b-c408-3fd1-8789-2a7876ae746b"
+"uuid": "5a79d53b-c408-3fd1-8789-2a7876ae746b",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "Boa Hôtel - BW Signature Collection",
@@ -891,7 +1104,12 @@
 "https://www.boa-hotel.fr/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "5e3662de-0139-3358-9579-6f88c60ed9a3"
+"uuid": "5e3662de-0139-3358-9579-6f88c60ed9a3",
+"email_site": [
+"hello@boa-hotel.fr",
+"manager@boa-hotel.fr"
+],
+"email_source": "https://www.boa-hotel.fr/fr/mentions-legales"
 },
 {
 "nom": "L'EUROPA",
@@ -917,7 +1135,9 @@
 "http://www.lille-crowneplaza.com/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "61e5c740-cb9e-35d1-99ef-4a4669b3ed93"
+"uuid": "61e5c740-cb9e-35d1-99ef-4a4669b3ed93",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "Hôtel L'Arbre Voyageur",
@@ -943,7 +1163,13 @@
 "http://www.hotelarbrevoyageur.com/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "63cc10d1-e4cd-34b3-b64b-cc7aff671dc9"
+"uuid": "63cc10d1-e4cd-34b3-b64b-cc7aff671dc9",
+"email_site": [
+"contact@hotellavaliz.com",
+"contact@pierrehenripoiret.com",
+"reservation@hotelarbrevoyageur.com"
+],
+"email_source": "https://www.hotelarbrevoyageur.com/fr/contact"
 },
 {
 "nom": "L'Hôtel de France",
@@ -966,7 +1192,9 @@
 "https://www.restaurant-hotel-de-france-roubaix.fr/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "643c1a9c-d409-353d-a700-b766bb33b6e4"
+"uuid": "643c1a9c-d409-353d-a700-b766bb33b6e4",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "Au 30",
@@ -989,7 +1217,11 @@
 "https://www.au-30.com/"
 ],
 "createur": "Hello Lille",
-"uuid": "6664b689-6c76-306f-b88a-319cdfc889b4"
+"uuid": "6664b689-6c76-306f-b88a-319cdfc889b4",
+"email_site": [
+"contact@au-30.com"
+],
+"email_source": "https://www.au-30.com/"
 },
 {
 "nom": "Brit Hôtel Lille Centre",
@@ -1012,7 +1244,11 @@
 "https://www.brithotel.fr/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "6702c609-1038-3a88-b5c0-07afbd0bcb5e"
+"uuid": "6702c609-1038-3a88-b5c0-07afbd0bcb5e",
+"email_site": [
+"adresse@email.com"
+],
+"email_source": "https://www.brithotel.fr/"
 },
 {
 "nom": "Ferme 1802",
@@ -1034,7 +1270,12 @@
 "https://ferme1802.com/"
 ],
 "createur": "Hello Lille",
-"uuid": "6795917d-54c7-3924-a4dc-c3f950a46887"
+"uuid": "6795917d-54c7-3924-a4dc-c3f950a46887",
+"email_site": [
+"contact@ferme1802.com",
+"y.pelmard@papier-machin.com"
+],
+"email_source": "https://ferme1802.com/"
 },
 {
 "nom": "Mercure Lille Marcq-en-Baroeul",
@@ -1060,7 +1301,13 @@
 "https://all.accor.com/hotel/1099/index.fr.shtml"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "6796d138-9dbe-345c-9ef4-879217416ec0"
+"uuid": "6796d138-9dbe-345c-9ef4-879217416ec0",
+"email_site": [
+"assistance.reservation@accor.com",
+"h1099@accor.com",
+"referent.accessibilite@accor.com"
+],
+"email_source": "https://all.accor.com/hotel/1099/index.fr.shtml"
 },
 {
 "nom": "Mercure Lille Roubaix Grand Hôtel",
@@ -1086,7 +1333,13 @@
 "https://all.accor.com/hotel/7951/index.fr.shtml"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "67ba7e72-0fc2-3acc-8952-eae8501d16d1"
+"uuid": "67ba7e72-0fc2-3acc-8952-eae8501d16d1",
+"email_site": [
+"assistance.reservation@accor.com",
+"h7951@accor.com",
+"referent.accessibilite@accor.com"
+],
+"email_source": "https://all.accor.com/hotel/7951/index.fr.shtml"
 },
 {
 "nom": "Najeti Hôtel Lille Nord",
@@ -1109,7 +1362,12 @@
 "https://lillenord.najeti.fr/fr/hotel"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "6889cd4c-e835-30f9-ba26-ee1a2769b32b"
+"uuid": "6889cd4c-e835-30f9-ba26-ee1a2769b32b",
+"email_site": [
+"contact@najeti.fr",
+"info@mtv.travel"
+],
+"email_source": "https://www.lillenord.najeti.fr/mentions-legales/"
 },
 {
 "nom": "Brit hôtel Lille Centre",
@@ -1135,7 +1393,11 @@
 "https://hotel-lille-centre.brithotel.fr/restauration"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "6a94f8f5-5d57-3b50-bc23-0a377741a418"
+"uuid": "6a94f8f5-5d57-3b50-bc23-0a377741a418",
+"email_site": [
+"adresse@email.com"
+],
+"email_source": "https://hotel-lille-centre.brithotel.fr/restauration"
 },
 {
 "nom": "B&B Lille Tourcoing Centre",
@@ -1159,7 +1421,12 @@
 "https://www.hotel-bb.com/fr/hotel/lille-tourcoing-centre"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "7210ca4f-487f-3e1b-8b5d-9d3f1214545e"
+"uuid": "7210ca4f-487f-3e1b-8b5d-9d3f1214545e",
+"email_site": [
+"bb_4523@hotelbb.com",
+"sacha-durant@email.com"
+],
+"email_source": "https://www.hotel-bb.com/fr/hotel/lille-tourcoing-centre"
 },
 {
 "nom": "L'Hermitage Gantois",
@@ -1185,7 +1452,14 @@
 "http://www.hotelhermitagegantois.com/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "7294fa27-f4d5-3e0f-9466-f66c4661e343"
+"uuid": "7294fa27-f4d5-3e0f-9466-f66c4661e343",
+"email_site": [
+"cil@ovh.net",
+"contact@gantoislille.com",
+"info@mmcreation.com",
+"reservation@gantoislille.com"
+],
+"email_source": "http://www.hotelhermitagegantois.com/"
 },
 {
 "nom": "Hôtel Chagnot",
@@ -1208,7 +1482,11 @@
 "https://hotel-chagnot-lille.com/fr/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "72ffd43a-2722-3728-993d-330914513e73"
+"uuid": "72ffd43a-2722-3728-993d-330914513e73",
+"email_site": [
+"contact@hotel-chagnot-lille.com"
+],
+"email_source": "https://hotel-chagnot-lille.com/fr/"
 },
 {
 "nom": "B&B Lille Villeneuve d'Ascq Grand Stade",
@@ -1232,7 +1510,12 @@
 "http://www.hotel-bb.com/fr/hotels/lille-grand-stade.htm"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "732346cc-0c2d-3b8d-9d72-2fc45d1e5e5d"
+"uuid": "732346cc-0c2d-3b8d-9d72-2fc45d1e5e5d",
+"email_site": [
+"bb_4539@hotelbb.com",
+"sacha-durant@email.com"
+],
+"email_source": "http://www.hotel-bb.com/fr/hotels/lille-grand-stade.htm"
 },
 {
 "nom": "La Porte Rouge RBX",
@@ -1254,7 +1537,11 @@
 "https://www.laporterougerbx.fr/"
 ],
 "createur": "Hello Lille",
-"uuid": "73421b0b-aedb-33a9-96b8-2955ce567d03"
+"uuid": "73421b0b-aedb-33a9-96b8-2955ce567d03",
+"email_site": [
+"laporterougerbx@gmail.com"
+],
+"email_source": "https://www.laporterougerbx.fr/"
 },
 {
 "nom": "Les gîtes de la Vesée",
@@ -1273,7 +1560,9 @@
 "tel": [],
 "site": [],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "7471e05c-aacf-32b5-a202-5da78269e756"
+"uuid": "7471e05c-aacf-32b5-a202-5da78269e756",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "Novotel Suites Lille Europe",
@@ -1296,7 +1585,11 @@
 "https://all.accor.com/hotel/5240/index.fr.shtml"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "74afb398-c11c-3333-8e46-191fadaaef7d"
+"uuid": "74afb398-c11c-3333-8e46-191fadaaef7d",
+"email_site": [
+"h5240@accor.com"
+],
+"email_source": "https://all.accor.com/hotel/5240/index.fr.shtml"
 },
 {
 "nom": "Résidence Hôtelière Edgar Suites Lille - Faidherbe",
@@ -1319,7 +1612,9 @@
 "https://www.edgarsuites.com/fr/residence/lille-faidherbe/"
 ],
 "createur": "Hello Lille",
-"uuid": "74b9e152-d885-3943-a150-69ff0646a2dd"
+"uuid": "74b9e152-d885-3943-a150-69ff0646a2dd",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "Aparthotel Adagio Lille Centre Grand Place",
@@ -1343,7 +1638,9 @@
 "http://adagio-city.com/fr/hotel-a0w9-aparthotel-adagio-lille-centre-grand-place.shtml"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "7517892f-07d6-30b7-8c5c-421c3e07e297"
+"uuid": "7517892f-07d6-30b7-8c5c-421c3e07e297",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "LA TERRASSE DES MOULINS HOTEL KYRIAD LILLE EST",
@@ -1369,7 +1666,9 @@
 "https://lille-est-villeneuve-d-ascq.kyriad.com/fr-fr/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "777336c0-e732-3353-8a2b-145c09725bb9"
+"uuid": "777336c0-e732-3353-8a2b-145c09725bb9",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "The Babel Community Lille - restaurant",
@@ -1395,7 +1694,9 @@
 "https://www.thebabelcommunity.com/lille/restaurant/"
 ],
 "createur": "Office de Tourisme Métropolitain de Lille 2",
-"uuid": "782dcf4e-8cac-31de-92f9-521ac2ee26d7"
+"uuid": "782dcf4e-8cac-31de-92f9-521ac2ee26d7",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "Hôtel Brueghel",
@@ -1418,7 +1719,19 @@
 "https://hotel-brueghel-lille.com/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "7877ae69-013b-391d-9f95-57b947fdc828"
+"uuid": "7877ae69-013b-391d-9f95-57b947fdc828",
+"email_site": [
+"contact@hotel-brueghel.com",
+"dqryidy@xqync-m4tnbxnc.dq",
+"etdweew@xtwiu-kyki0xiu.etj",
+"ldw2sl2@ad27i-0nw7ra7i.ldo",
+"nycbgnb@gybkq-p8tkngkq.nyd",
+"pgk1tp1@ag1iq-xalimaiq.pgc",
+"ticiyti@1iiwq-smhwk1wq.tih",
+"ufd0ku0@bf0xb-65rxlbxb.ufm",
+"yu74gy4@hu4tr-ommtwhtr.yub"
+],
+"email_source": "https://hotel-brueghel-lille.com/"
 },
 {
 "nom": "Ibis Styles Lille Villeneuve d'Ascq",
@@ -1441,7 +1754,13 @@
 "https://all.accor.com/hotel/C2M8/index.fr.shtml?utm_campaign=seo+maps&utm_medium=seo+maps&utm_source=google+Maps#section-rooms"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "794dbadb-cb22-3a6a-a7db-9a121cb2a778"
+"uuid": "794dbadb-cb22-3a6a-a7db-9a121cb2a778",
+"email_site": [
+"assistance.reservation@accor.com",
+"hc2m8@accor.com",
+"referent.accessibilite@accor.com"
+],
+"email_source": "https://all.accor.com/hotel/C2M8/index.fr.shtml?utm_campaign=seo+maps&utm_medium=seo+maps&utm_source=google+Maps#section-rooms"
 },
 {
 "nom": "Why Dinette Bar",
@@ -1467,7 +1786,11 @@
 "https://www.why-hotel.com/fr/page/restaurant-dinette-bar"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "79a0fc15-4c3c-3622-893d-87aca7b5e63e"
+"uuid": "79a0fc15-4c3c-3622-893d-87aca7b5e63e",
+"email_site": [
+"contact@hotellavaliz.com"
+],
+"email_source": "https://www.why-hotel.com/fr/contact"
 },
 {
 "nom": "Park Inn by Radisson Lille Grand Stade",
@@ -1493,7 +1816,9 @@
 "https://www.radissonhotels.com/fr-fr/hotels/park-inn-lille-grand-stade"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "80ac1abe-0b12-3bd4-9b9b-42dfb386a1cd"
+"uuid": "80ac1abe-0b12-3bd4-9b9b-42dfb386a1cd",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "OKKO Hotels Lille Centre",
@@ -1516,7 +1841,9 @@
 "https://www.okkohotels.com/fr/page/lille/okko-hotels-lille-centre.3097.html"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "877178a3-31fb-383b-afe1-a39584c90b65"
+"uuid": "877178a3-31fb-383b-afe1-a39584c90b65",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "Hôtel Art Déco Euralille",
@@ -1539,7 +1866,14 @@
 "http://www.hotel-artdecolille.com/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "8842bf68-80a4-343c-b499-55f3db3caa43"
+"uuid": "8842bf68-80a4-343c-b499-55f3db3caa43",
+"email_site": [
+"cil@ovh.net",
+"contact@hotel-artdecolille.com",
+"info@mmcreation.com",
+"reservation@hotel-artdecolille.com"
+],
+"email_source": "http://www.hotel-artdecolille.com/"
 },
 {
 "nom": "B&B Hôtel Lille Roubaix Centre Grand-Place",
@@ -1562,7 +1896,12 @@
 "https://www.hotel-bb.com/fr/hotel/lille-roubaix-centre-grand-place?gad_source=1&gbraid=0AAAAAC-XIuB66mhTgueeUxarJdkM9xPNj&gclid=CjwKCAiAhP67BhAVEiwA2E_9g15YTQOTVRsXD0B8y8gJEovdmWScw6gPXsdkDIeAmZTPyGrPCzo5hxoCsTsQAvD_BwE&gclsrc=aw.ds"
 ],
 "createur": "ADRT80",
-"uuid": "8aaa5e07-1439-38b2-a3bd-efe398952ebc"
+"uuid": "8aaa5e07-1439-38b2-a3bd-efe398952ebc",
+"email_site": [
+"bb_4842@hotelbb.com",
+"sacha-durant@email.com"
+],
+"email_source": "https://www.hotel-bb.com/fr/hotel/lille-roubaix-centre-grand-place?gad_source=1&gbraid=0AAAAAC-XIuB66mhTgueeUxarJdkM9xPNj&gclid=CjwKCAiAhP67BhAVEiwA2E_9g15YTQOTVRsXD0B8y8gJEovdmWScw6gPXsdkDIeAmZTPyGrPCzo5hxoCsTsQAvD_BwE&gclsrc=aw.ds"
 },
 {
 "nom": "Ibis Lille Centre Grand Place",
@@ -1585,7 +1924,16 @@
 "https://all.accor.com/hotel/0902/index.fr.shtml"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "8c17b26b-0a4b-3a72-8f97-22f925f91615"
+"uuid": "8c17b26b-0a4b-3a72-8f97-22f925f91615",
+"email_site": [
+"assistance.reservation@accor.com",
+"contact.adagio@adagio-city.com",
+"data.privacy@adagio-city.com",
+"h0902@accor.com",
+"referent.accessibilite@accor.com",
+"thalassa@accor-customercare.com"
+],
+"email_source": "https://all.accor.com/hotel/0902/index.fr.shtml"
 },
 {
 "nom": "Hôtel Le Napoléon",
@@ -1608,7 +1956,9 @@
 "https://www.hotel-napoleon-lille.com/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "8cd1b5ee-d99e-3be9-8602-9396a2adb648"
+"uuid": "8cd1b5ee-d99e-3be9-8602-9396a2adb648",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "Kyriad Lille Est - Villeneuve d'Ascq",
@@ -1631,7 +1981,9 @@
 "https://lille-est-villeneuve-d-ascq.kyriad.com/fr-fr/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "8fd7d703-352b-3f49-bf3d-2002455366c0"
+"uuid": "8fd7d703-352b-3f49-bf3d-2002455366c0",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "Alliance Couvent des Minimes",
@@ -1657,7 +2009,11 @@
 "https://www.alliance-lille.com/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "916b3300-0efd-34f6-828a-ea386a27fba4"
+"uuid": "916b3300-0efd-34f6-828a-ea386a27fba4",
+"email_site": [
+"alliancelille@alliance-couventdesminimes.com"
+],
+"email_source": "https://www.alliance-lille.com/"
 },
 {
 "nom": "Quai Central Najeti Hôtel",
@@ -1683,7 +2039,9 @@
 "https://www.quaicentral.najeti.fr/"
 ],
 "createur": "Hello Lille",
-"uuid": "9298a726-8dd5-3cc8-80f0-45a123a85470"
+"uuid": "9298a726-8dd5-3cc8-80f0-45a123a85470",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "La Ferme 1851",
@@ -1703,7 +2061,9 @@
 "tel": [],
 "site": [],
 "createur": "Hello Lille",
-"uuid": "9484be15-237a-3ab5-a331-942b9c036c95"
+"uuid": "9484be15-237a-3ab5-a331-942b9c036c95",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "Ibis Budget Lille Villeneuve-d'Ascq",
@@ -1726,7 +2086,13 @@
 "https://all.accor.com/hotel/5085/index.fr.shtml"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "94e2ba27-f657-3c52-813f-ac58643fa966"
+"uuid": "94e2ba27-f657-3c52-813f-ac58643fa966",
+"email_site": [
+"assistance.reservation@accor.com",
+"h5085@accor.com",
+"referent.accessibilite@accor.com"
+],
+"email_source": "https://all.accor.com/hotel/5085/index.fr.shtml"
 },
 {
 "nom": "Best Western Premier Why Hôtel",
@@ -1752,7 +2118,11 @@
 "https://www.why-hotel.com/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "95490ca5-f4b0-370b-bfb6-d677a4db4727"
+"uuid": "95490ca5-f4b0-370b-bfb6-d677a4db4727",
+"email_site": [
+"contact@hotellavaliz.com"
+],
+"email_source": "https://www.why-hotel.com/fr/contact"
 },
 {
 "nom": "Hôtel La Valiz",
@@ -1775,7 +2145,11 @@
 "https://www.hotellavaliz.com/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "954d6df2-48a2-3e0e-947b-0808535b4a90"
+"uuid": "954d6df2-48a2-3e0e-947b-0808535b4a90",
+"email_site": [
+"contact@hotellavaliz.com"
+],
+"email_source": "https://www.hotellavaliz.com/fr/contact"
 },
 {
 "nom": "Greet Hôtel Gare Lille Flandres",
@@ -1798,7 +2172,13 @@
 "https://all.accor.com/hotel/B943/index.fr.shtml"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "9607ecee-8f68-39b3-8319-9bd3b08a87f3"
+"uuid": "9607ecee-8f68-39b3-8319-9bd3b08a87f3",
+"email_site": [
+"assistance.reservation@accor.com",
+"hb943@accor.com",
+"referent.accessibilite@accor.com"
+],
+"email_source": "https://all.accor.com/hotel/B943/index.fr.shtml"
 },
 {
 "nom": "Moxy Lille City",
@@ -1821,7 +2201,9 @@
 "https://www.marriott.fr/hotels/travel/lilox-moxy-lille-city/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "96155a6a-e75c-37ae-ba31-b1355e0e89e0"
+"uuid": "96155a6a-e75c-37ae-ba31-b1355e0e89e0",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "ALBERT'S Place Lille centre gares",
@@ -1847,7 +2229,9 @@
 "https://restaurantsandbars.accor.com/fr/restaurant/0901_R002"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "99be1884-2a1c-3ee6-8301-e5dbbc7caecc"
+"uuid": "99be1884-2a1c-3ee6-8301-e5dbbc7caecc",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "Ibis Styles Lille Centre Gare Beffroi",
@@ -1870,7 +2254,11 @@
 "https://all.accor.com/hotel/1384/index.fr.shtml"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "9e0d18df-105d-366b-9053-4e567fc85bb2"
+"uuid": "9e0d18df-105d-366b-9053-4e567fc85bb2",
+"email_site": [
+"h1384@accor.com"
+],
+"email_source": "https://all.accor.com/hotel/1384/index.fr.shtml"
 },
 {
 "nom": "Gourmet Bar",
@@ -1896,7 +2284,9 @@
 "https://restaurantsandbars.accor.com/fr/restaurant/3165_R001"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "a2c8e32c-01e0-3508-9778-33aa4474f17d"
+"uuid": "a2c8e32c-01e0-3508-9778-33aa4474f17d",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "Maison Louise Lille Centre – Handwritten Collection",
@@ -1922,7 +2312,16 @@
 "https://all.accor.com/hotel/9735/index.fr.shtml"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "a5c2bb91-5983-3fe0-9e25-19d9c255d0a1"
+"uuid": "a5c2bb91-5983-3fe0-9e25-19d9c255d0a1",
+"email_site": [
+"assistance.reservation@accor.com",
+"contact.adagio@adagio-city.com",
+"data.privacy@adagio-city.com",
+"h9735@accor.com",
+"referent.accessibilite@accor.com",
+"thalassa@accor-customercare.com"
+],
+"email_source": "https://all.accor.com/hotel/9735/index.fr.shtml"
 },
 {
 "nom": "Clarance Hôtel Lille",
@@ -1948,7 +2347,16 @@
 "https://www.clarancehotel.com/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "a6ea13d0-bdc4-3607-a2f4-7206e158656b"
+"uuid": "a6ea13d0-bdc4-3607-a2f4-7206e158656b",
+"email_site": [
+"cil@ovh.net",
+"clarance@clarancehotel.com",
+"info@mmcreation.com",
+"n@hedi.hamadache",
+"n@hello.lille",
+"n@iam.moana"
+],
+"email_source": "https://www.clarancehotel.com/"
 },
 {
 "nom": "Novotel Lille Aéroport",
@@ -1971,7 +2379,16 @@
 "https://all.accor.com/hotel/0427/index.fr.shtml"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "a732724f-caf5-3b8b-99dd-f48d2625c62b"
+"uuid": "a732724f-caf5-3b8b-99dd-f48d2625c62b",
+"email_site": [
+"assistance.reservation@accor.com",
+"contact.adagio@adagio-city.com",
+"data.privacy@adagio-city.com",
+"h0427@accor.com",
+"referent.accessibilite@accor.com",
+"thalassa@accor-customercare.com"
+],
+"email_source": "https://all.accor.com/hotel/0427/index.fr.shtml"
 },
 {
 "nom": "B&B Hôtel Lille Lillenium Eurasanté",
@@ -1995,7 +2412,12 @@
 "https://www.hotel-bb.com/fr/hotel/lille-lillenium-eurasante"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "a993fa3f-0bd5-3d31-8693-07d732c22b38"
+"uuid": "a993fa3f-0bd5-3d31-8693-07d732c22b38",
+"email_site": [
+"bb_4751@hotelbb.com",
+"sacha-durant@email.com"
+],
+"email_source": "https://www.hotel-bb.com/fr/hotel/lille-lillenium-eurasante"
 },
 {
 "nom": "Appart Hôtel Little Suite - Colas",
@@ -2019,7 +2441,11 @@
 "https://www.littlesuite.fr/appartements-location-fr-appart-hotel-lille-colas-lille-124.html"
 ],
 "createur": "Hello Lille",
-"uuid": "ab22a07d-ae9c-333a-87ff-eca04ada9cad"
+"uuid": "ab22a07d-ae9c-333a-87ff-eca04ada9cad",
+"email_site": [
+"contact@littlesuite.fr"
+],
+"email_source": "https://www.littlesuite.fr/appartements-location-fr-appart-hotel-lille-colas-lille-124.html"
 },
 {
 "nom": "Ibis Styles Lille Neuville-en-Ferrain",
@@ -2045,7 +2471,11 @@
 "https://all.accor.com/hotel/B8Q6/index.fr.shtml"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "abd9099b-8196-30da-9ae2-3e50f59cbbfc"
+"uuid": "abd9099b-8196-30da-9ae2-3e50f59cbbfc",
+"email_site": [
+"hb8q6@accor.com"
+],
+"email_source": "https://all.accor.com/hotel/B8Q6/index.fr.shtml"
 },
 {
 "nom": "Hôtel Lille Europe",
@@ -2068,7 +2498,11 @@
 "https://www.hotel-lille-europe.com/fr/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "b374003c-c76d-35b2-9b41-5cd7c1b75b2a"
+"uuid": "b374003c-c76d-35b2-9b41-5cd7c1b75b2a",
+"email_site": [
+"infos@hotel-lille-europe.com"
+],
+"email_source": "https://www.hotel-lille-europe.com/fr/"
 },
 {
 "nom": "La Flamme - Brasserie Maison",
@@ -2094,7 +2528,16 @@
 "https://all.accor.com/hotel/1098/index.fr.shtml#"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "b4b22217-3ac4-37b6-b9bf-ef0991b925bf"
+"uuid": "b4b22217-3ac4-37b6-b9bf-ef0991b925bf",
+"email_site": [
+"assistance.reservation@accor.com",
+"contact.adagio@adagio-city.com",
+"data.privacy@adagio-city.com",
+"h1098@accor.com",
+"referent.accessibilite@accor.com",
+"thalassa@accor-customercare.com"
+],
+"email_source": "https://all.accor.com/hotel/1098/index.fr.shtml#"
 },
 {
 "nom": "Au Chat Qui Dort Lille - Magasin",
@@ -2117,7 +2560,11 @@
 "https://auchatquidort.fr/"
 ],
 "createur": "Hello Lille",
-"uuid": "b5167bcc-0797-34ae-bf59-c99c52b44043"
+"uuid": "b5167bcc-0797-34ae-bf59-c99c52b44043",
+"email_site": [
+"contact@auchatquidort.fr"
+],
+"email_source": "https://auchatquidort.fr/"
 },
 {
 "nom": "Séjours et Affaires Apparthôtel Lille Europe",
@@ -2140,7 +2587,13 @@
 "https://www.sejours-affaires.com/residence-hoteliere-aparthotel-lille-169.html"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "b67524a8-2f6e-395f-a53b-cddc163fa8e0"
+"uuid": "b67524a8-2f6e-395f-a53b-cddc163fa8e0",
+"email_site": [
+"consommation@cmap.fr",
+"mediationclientapparthotel@reside-etudes.fr",
+"webmaster@sejours-affaires.com"
+],
+"email_source": "https://www.sejours-affaires.com/mentions-legales"
 },
 {
 "nom": "Camping du Grand Sart",
@@ -2164,7 +2617,11 @@
 "https://www.campingdugrandsart.fr/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "b851ada6-a8a3-350a-93e1-ca9ce5d78a45"
+"uuid": "b851ada6-a8a3-350a-93e1-ca9ce5d78a45",
+"email_site": [
+"veronique.cabaret575@orange.fr"
+],
+"email_source": "https://www.campingdugrandsart.fr/"
 },
 {
 "nom": "Appart'City Confort Euralille",
@@ -2187,7 +2644,15 @@
 "https://www.appartcity.com/fr/destinations/nord-pas-de-calais/lille/lille-euralille.html"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "ba5ed604-c7ee-391b-8228-a2c703c0a0af"
+"uuid": "ba5ed604-c7ee-391b-8228-a2c703c0a0af",
+"email_site": [
+"contact.lafabrique@orange.com",
+"contact@appartcity.com",
+"dpo@appartcity.com",
+"lille-euralille@appartcity.com",
+"reservations@appartcity.com"
+],
+"email_source": "https://www.appartcity.com/fr/destinations/nord-pas-de-calais/lille/lille-euralille.html"
 },
 {
 "nom": "Ibis Styles Lille Centre Grand Place",
@@ -2213,7 +2678,16 @@
 "https://all.accor.com/hotel/9420/index.fr.shtml?utm_campaign=seo+maps&utm_medium=seo+maps&utm_source=google+Maps"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "badecf5f-41a9-3fac-af59-9803562e144e"
+"uuid": "badecf5f-41a9-3fac-af59-9803562e144e",
+"email_site": [
+"assistance.reservation@accor.com",
+"contact.adagio@adagio-city.com",
+"data.privacy@adagio-city.com",
+"h9420@accor.com",
+"referent.accessibilite@accor.com",
+"thalassa@accor-customercare.com"
+],
+"email_source": "https://all.accor.com/hotel/9420/index.fr.shtml?utm_campaign=seo+maps&utm_medium=seo+maps&utm_source=google+Maps"
 },
 {
 "nom": "Mercure Lille Convention & Events",
@@ -2239,7 +2713,16 @@
 "https://all.accor.com/hotel/1098/index.fr.shtml"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "baea7cab-5908-3254-9065-5061a19db236"
+"uuid": "baea7cab-5908-3254-9065-5061a19db236",
+"email_site": [
+"assistance.reservation@accor.com",
+"contact.adagio@adagio-city.com",
+"data.privacy@adagio-city.com",
+"h1098@accor.com",
+"referent.accessibilite@accor.com",
+"thalassa@accor-customercare.com"
+],
+"email_source": "https://all.accor.com/hotel/1098/index.fr.shtml"
 },
 {
 "nom": "Le Jane",
@@ -2265,7 +2748,13 @@
 "https://www.hotelarbrevoyageur.com/fr/page/restaurantjane"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "bb828304-49f9-3904-8c8e-950292f393d2"
+"uuid": "bb828304-49f9-3904-8c8e-950292f393d2",
+"email_site": [
+"contact@hotellavaliz.com",
+"contact@pierrehenripoiret.com",
+"reservation@hotelarbrevoyageur.com"
+],
+"email_source": "https://www.hotelarbrevoyageur.com/fr/contact"
 },
 {
 "nom": "Campanile Lille Euralille",
@@ -2288,7 +2777,9 @@
 "https://lille-euralille.campanile.com/fr-fr/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "bbdbfd14-538e-310e-bf53-6332444c1618"
+"uuid": "bbdbfd14-538e-310e-bf53-6332444c1618",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "B&B HOTEL Lille Lezennes Grand Stade",
@@ -2311,7 +2802,12 @@
 "https://www.hotel-bb.com/fr/hotel/lille-lezennes-stade-pierre-mauroy"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "bda91ef9-b1d1-39f7-91a3-ea8d91fd116f"
+"uuid": "bda91ef9-b1d1-39f7-91a3-ea8d91fd116f",
+"email_site": [
+"bb_4187@hotelbb.com",
+"sacha-durant@email.com"
+],
+"email_source": "https://www.hotel-bb.com/fr/hotel/lille-lezennes-stade-pierre-mauroy"
 },
 {
 "nom": "Grand Hôtel Bellevue",
@@ -2334,7 +2830,14 @@
 "https://www.grandhotelbellevue.com/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "c152cbe0-e470-3c62-9ef1-7e18b2ce9efe"
+"uuid": "c152cbe0-e470-3c62-9ef1-7e18b2ce9efe",
+"email_site": [
+"cil@ovh.net",
+"contact@grandhotelbellevue.com",
+"hotel@grandhotelbellevue.com",
+"info@mmcreation.com"
+],
+"email_source": "https://www.grandhotelbellevue.com/"
 },
 {
 "nom": "Campanile Lille Sud Seclin",
@@ -2361,7 +2864,9 @@
 "https://lille-sud-seclin.campanile.com/fr-fr/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "c1ba1d81-4920-38a5-9852-ae3022b4610c"
+"uuid": "c1ba1d81-4920-38a5-9852-ae3022b4610c",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "Ibis Lille Centre Grand Palais",
@@ -2384,7 +2889,16 @@
 "https://all.accor.com/hotel/9309/index.fr.shtml"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "c43155bf-3d1b-3ab9-9c5b-a4da8bbea90f"
+"uuid": "c43155bf-3d1b-3ab9-9c5b-a4da8bbea90f",
+"email_site": [
+"assistance.reservation@accor.com",
+"contact.adagio@adagio-city.com",
+"data.privacy@adagio-city.com",
+"h9309@accor.com",
+"referent.accessibilite@accor.com",
+"thalassa@accor-customercare.com"
+],
+"email_source": "https://all.accor.com/hotel/9309/index.fr.shtml"
 },
 {
 "nom": "Hôtel Saint-Maurice",
@@ -2407,7 +2921,11 @@
 "https://www.hotelsaintmaurice.com/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "c4e42cef-384d-314c-9429-b27726ad75c4"
+"uuid": "c4e42cef-384d-314c-9429-b27726ad75c4",
+"email_site": [
+"reservation@hotelsaintmaurice.com"
+],
+"email_source": "https://www.hotelsaintmaurice.com/"
 },
 {
 "nom": "Calm Appart'&Hostel",
@@ -2430,7 +2948,11 @@
 "http://www.appart-hotel-lille.com/"
 ],
 "createur": "Hello Lille",
-"uuid": "c621598d-2fb7-30db-83cc-713fd9587224"
+"uuid": "c621598d-2fb7-30db-83cc-713fd9587224",
+"email_site": [
+"reservation@calm-apparthotel.com"
+],
+"email_source": "http://www.appart-hotel-lille.com/"
 },
 {
 "nom": "Best Western Le Beffroi",
@@ -2453,7 +2975,11 @@
 "https://hotel-le-beffroi.com/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "c7c724ce-9135-371c-b8cb-d6fb520e5112"
+"uuid": "c7c724ce-9135-371c-b8cb-d6fb520e5112",
+"email_site": [
+"reception@hotel-le-beffroi.com"
+],
+"email_source": "https://hotel-le-beffroi.com/"
 },
 {
 "nom": "HOTEL KYRIAD LILLE EST - HEM LE PTIT ZINC",
@@ -2479,7 +3005,9 @@
 "https://lille-est-hem.kyriad.com/fr-fr/?utm_content=partoo&utm_medium=seo-bgp&utm_source=google&sr=SEO_GOOGLE#L'H%C3%B4tel"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "ccbf0ad5-c7cb-348a-ab19-b4424776c7eb"
+"uuid": "ccbf0ad5-c7cb-348a-ab19-b4424776c7eb",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "Le Vieil Abreuvoir",
@@ -2505,7 +3033,9 @@
 "https://www.le-vieil-abreuvoir.fr/restaurant-traditionnel-et-bar-chaleureux.html"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "cff9eafe-ae84-3d03-94c8-57777184550e"
+"uuid": "cff9eafe-ae84-3d03-94c8-57777184550e",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "Au Chat Qui Dort - Villa Gounod",
@@ -2528,7 +3058,11 @@
 "https://auchatquidort.fr/"
 ],
 "createur": "Hello Lille",
-"uuid": "d13f4939-663d-3c80-8ec0-d112581da4cd"
+"uuid": "d13f4939-663d-3c80-8ec0-d112581da4cd",
+"email_site": [
+"contact@auchatquidort.fr"
+],
+"email_source": "https://auchatquidort.fr/"
 },
 {
 "nom": "Hôtel La Ferme Blanche",
@@ -2554,7 +3088,13 @@
 "https://www.fermeblanche.fr/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "d18990b9-9787-3c66-950c-7fd99448ffa5"
+"uuid": "d18990b9-9787-3c66-950c-7fd99448ffa5",
+"email_site": [
+"contact@fermeblanche.fr",
+"event@fermeblanche.fr",
+"servicemediation@mcca-mediation.fr"
+],
+"email_source": "https://www.fermeblanche.fr/"
 },
 {
 "nom": "Le Labo Restaurant",
@@ -2580,7 +3120,11 @@
 "http://www.ascotel.fr/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "d200660a-52fa-3f17-8f83-c687c65faa5f"
+"uuid": "d200660a-52fa-3f17-8f83-c687c65faa5f",
+"email_site": [
+"complexe@ascotel.fr"
+],
+"email_source": "http://www.ascotel.fr/"
 },
 {
 "nom": "Campanile Lille Ouest - Lomme",
@@ -2606,7 +3150,9 @@
 "https://lille-ouest-lomme.campanile.com/fr-fr/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "d3f993b4-ed25-3462-ac88-76370e884e78"
+"uuid": "d3f993b4-ed25-3462-ac88-76370e884e78",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "Camping les Alouettes et l'Image",
@@ -2629,7 +3175,9 @@
 "https://www.camping-lille.fr/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "d400042b-6cc5-3f5f-a1a8-36b4f357c487"
+"uuid": "d400042b-6cc5-3f5f-a1a8-36b4f357c487",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "The Originals City Ascotel Lille Métropole",
@@ -2655,7 +3203,11 @@
 "https://www.ascotel.fr/fr"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "d41a6528-eaef-3c82-a531-721f961a6ab8"
+"uuid": "d41a6528-eaef-3c82-a531-721f961a6ab8",
+"email_site": [
+"complexe@ascotel.fr"
+],
+"email_source": "https://www.ascotel.fr/fr"
 },
 {
 "nom": "Holiday Inn Express Lille Centre",
@@ -2678,7 +3230,9 @@
 "http://www.ihg.com/holidayinnexpress/hotels/fr/fr/lille/lilcc/hoteldetail"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "d574bbf9-1184-3695-b701-e75f150de38f"
+"uuid": "d574bbf9-1184-3695-b701-e75f150de38f",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "Logis Hôtel Restaurant des Acacias Lille Neuville-en-Ferrain",
@@ -2704,7 +3258,9 @@
 "https://www.hotelacacias.com/fr"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "d66141aa-21f1-3f81-8bf7-3ad4798ee8ef"
+"uuid": "d66141aa-21f1-3f81-8bf7-3ad4798ee8ef",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "Novotel Lille Centre Grand Place",
@@ -2730,7 +3286,16 @@
 "https://all.accor.com/hotel/0918/index.fr.shtml"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "d74d7b89-e63c-303a-9597-ace03d337df8"
+"uuid": "d74d7b89-e63c-303a-9597-ace03d337df8",
+"email_site": [
+"assistance.reservation@accor.com",
+"contact.adagio@adagio-city.com",
+"data.privacy@adagio-city.com",
+"h0918@accor.com",
+"referent.accessibilite@accor.com",
+"thalassa@accor-customercare.com"
+],
+"email_source": "https://all.accor.com/hotel/0918/index.fr.shtml"
 },
 {
 "nom": "Eklo Lille",
@@ -2756,7 +3321,9 @@
 "https://www.eklohotels.com/fr/lille"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "d88371c7-8f63-3a05-af21-1dad26836bfe"
+"uuid": "d88371c7-8f63-3a05-af21-1dad26836bfe",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "Cowool Villeneuve d'Ascq",
@@ -2779,7 +3346,19 @@
 "https://www.cowool.co/cowool/villeneuve-dascq/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "dafefa86-3163-35fc-afc7-146b8be97255"
+"uuid": "dafefa86-3163-35fc-afc7-146b8be97255",
+"email_site": [
+"contact@cowool.co",
+"contact@webflow.com",
+"welcomeavignon@cowool.co",
+"welcomecergy@cowool.co",
+"welcomecompiegne@cowool.co",
+"welcomecreteil@cowool.co",
+"welcomegrenoble@cowool.co",
+"welcometoulouse@cowool.co",
+"welcomevda@cowool.co"
+],
+"email_source": "https://www.cowool.co/cowool/villeneuve-dascq/"
 },
 {
 "nom": "Au Chat Qui Dort Lille - Archives 3",
@@ -2802,7 +3381,11 @@
 "http://www.auchatquidort.fr/"
 ],
 "createur": "Hello Lille",
-"uuid": "dc19caad-1e4d-3b36-9094-b34997444f1e"
+"uuid": "dc19caad-1e4d-3b36-9094-b34997444f1e",
+"email_site": [
+"contact@auchatquidort.fr"
+],
+"email_source": "http://www.auchatquidort.fr/"
 },
 {
 "nom": "Sure Hotel by Best Western Lille Tourcoing",
@@ -2828,7 +3411,9 @@
 "https://www.bestwestern.fr/fr/hotel-Bondues-Sure-Hotel-by-Best-Western-Lille-Tourcoing-93943"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "dcaa6a59-8ee4-3544-b643-50042368fe57"
+"uuid": "dcaa6a59-8ee4-3544-b643-50042368fe57",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "Ibis Lille Centre Gares",
@@ -2854,7 +3439,16 @@
 "https://all.accor.com/hotel/0901/index.fr.shtml"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "de8cca09-f5da-313d-8fc5-db54492b2cb5"
+"uuid": "de8cca09-f5da-313d-8fc5-db54492b2cb5",
+"email_site": [
+"assistance.reservation@accor.com",
+"contact.adagio@adagio-city.com",
+"data.privacy@adagio-city.com",
+"h0901@accor.com",
+"referent.accessibilite@accor.com",
+"thalassa@accor-customercare.com"
+],
+"email_source": "https://all.accor.com/hotel/0901/index.fr.shtml"
 },
 {
 "nom": "Greenie Camp",
@@ -2878,7 +3472,11 @@
 "https://greeniecamp.fr/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "dfd00b49-7df2-3eac-834c-a15026d6c58b"
+"uuid": "dfd00b49-7df2-3eac-834c-a15026d6c58b",
+"email_site": [
+"sebastienlefait@laposte.net"
+],
+"email_source": "https://greeniecamp.fr/"
 },
 {
 "nom": "Appart'City Lille Grand Palais",
@@ -2901,7 +3499,15 @@
 "https://www.appartcity.com/fr/destinations/nord-pas-de-calais/lille/lille-grand-palais.html"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "dfd0e438-136f-381a-9396-e5089b9ec93b"
+"uuid": "dfd0e438-136f-381a-9396-e5089b9ec93b",
+"email_site": [
+"contact.lafabrique@orange.com",
+"contact@appartcity.com",
+"dpo@appartcity.com",
+"lille-grandpalais@appartcity.com",
+"reservations@appartcity.com"
+],
+"email_source": "https://www.appartcity.com/fr/destinations/nord-pas-de-calais/lille/lille-grand-palais.html"
 },
 {
 "nom": "Hôtel Campanile Lille Nord Wasquehal",
@@ -2927,7 +3533,9 @@
 "https://lille-nord-wasquehal.campanile.com/fr-fr/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "e0914645-c770-3c2d-8c73-3691c3b4ff41"
+"uuid": "e0914645-c770-3c2d-8c73-3691c3b4ff41",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "Eklo Lille",
@@ -2953,7 +3561,9 @@
 "https://www.eklohotels.com/fr/lille"
 ],
 "createur": "Office de Tourisme Métropolitain de Lille 2",
-"uuid": "e48b6356-26a3-3b8e-89ce-6494cb726237"
+"uuid": "e48b6356-26a3-3b8e-89ce-6494cb726237",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "Hôtel du Croisé",
@@ -2976,7 +3586,11 @@
 "https://www.hotelducroise.com/fr"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "e8a6a2ca-2e80-33cd-a5d1-fb8284e9a7c1"
+"uuid": "e8a6a2ca-2e80-33cd-a5d1-fb8284e9a7c1",
+"email_site": [
+"contact@hotelducroise.fr"
+],
+"email_source": "https://www.hotelducroise.com/fr"
 },
 {
 "nom": "Best Western Urban Hôtel",
@@ -3002,7 +3616,9 @@
 "https://www.urbanhotel.fr/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "e8bf24f5-5b73-3da3-939e-08c68a4393d8"
+"uuid": "e8bf24f5-5b73-3da3-939e-08c68a4393d8",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "Grand Hotel Lille",
@@ -3025,7 +3641,11 @@
 "https://www.grandhotellille.com/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "e9e6bed1-862e-324e-a907-3363171a2a87"
+"uuid": "e9e6bed1-862e-324e-a907-3363171a2a87",
+"email_site": [
+"reservation@grandhotellille.com"
+],
+"email_source": "https://www.grandhotellille.com/fr/page/mentions-legales"
 },
 {
 "nom": "Bar-restaurant Sure Hotel by BestWestern",
@@ -3051,7 +3671,9 @@
 "https://www.bestwestern.fr/fr/hotel-Bondues-Sure-Hotel-by-Best-Western-Lille-Tourcoing-93943"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "eb254f13-b5f5-36a0-a5c2-45fcdbba0b71"
+"uuid": "eb254f13-b5f5-36a0-a5c2-45fcdbba0b71",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "Campanile Lille Est Villeneuve d'Ascq",
@@ -3078,7 +3700,9 @@
 "https://lille-est-villeneuve-dascq.campanile.com/fr-fr/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "ef82e392-238a-337d-8d4d-8a83d6787118"
+"uuid": "ef82e392-238a-337d-8d4d-8a83d6787118",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "Lille Europe par WeHost",
@@ -3101,7 +3725,13 @@
 "https://wehost.fr/"
 ],
 "createur": "Hello Lille",
-"uuid": "f05d0f46-6501-3781-b5ca-3585055b3720"
+"uuid": "f05d0f46-6501-3781-b5ca-3585055b3720",
+"email_site": [
+"contact@wehost.fr",
+"presse@wehost.fr",
+"vous@exemple.com"
+],
+"email_source": "https://wehost.fr/"
 },
 {
 "nom": "Holiday Inn Lille Ouest Englos",
@@ -3127,7 +3757,9 @@
 "http://www.holidayinn.com/lilleouest"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "f4e6b761-93c5-3772-a905-a803af2ff375"
+"uuid": "f4e6b761-93c5-3772-a905-a803af2ff375",
+"email_site": [],
+"email_source": ""
 },
 {
 "nom": "Mama Shelter Lille",
@@ -3153,7 +3785,83 @@
 "https://fr.mamashelter.com/lille/"
 ],
 "createur": "Hauts-de-France Tourisme",
-"uuid": "f8a90b33-28ef-3d25-8061-ce10a1cc97e3"
+"uuid": "f8a90b33-28ef-3d25-8061-ce10a1cc97e3",
+"email_site": [
+"barbara.alzua@mamashelter.com",
+"belgrade@mamashelter.com",
+"bordeaux@mamashelter.com",
+"camille.dequesnes@mamashelter.com",
+"capetown@mamashelter.com",
+"china.dataprivacy.team@accor.com",
+"contact@mamashelter.com",
+"data-privacy@mamashelter.com",
+"data@ennismore.com",
+"dijon@mamashelter.com",
+"events.belgrade@mamashelter.com",
+"events.bordeaux@mamashelter.com",
+"events.dijon@mamashelter.com",
+"events.dubai@mamashelter.com",
+"events.lille@mamashelter.com",
+"events.lisboa@mamashelter.com",
+"events.luxembourg@mamashelter.com",
+"events.lyon@mamashelter.com",
+"events.marseille@mamashelter.com",
+"events.nice@mamashelter.com",
+"events.pariseast@mamashelter.com",
+"events.parisladefense@mamashelter.com",
+"events.pariswest@mamashelter.com",
+"events.prague@mamashelter.com",
+"events.rennes@mamashelter.com",
+"events.roma@mamashelter.com",
+"events.toulouse@mamashelter.com",
+"events.zurich@mamashelter.com",
+"food.belgrade@mamashelter.com",
+"food.bordeaux@mamashelter.com",
+"food.dijon@mamashelter.com",
+"food.lille@mamashelter.com",
+"food.lisboa@mamashelter.com",
+"food.luxembourg@mamashelter.com",
+"food.lyon@mamashelter.com",
+"food.marseille@mamashelter.com",
+"food.nice@mamashelter.com",
+"food.pariseast@mamashelter.com",
+"food.parisladefense@mamashelter.com",
+"food.pariswest@mamashelter.com",
+"food.prague@mamashelter.com",
+"food.rennes@mamashelter.com",
+"food.roma@mamashelter.com",
+"food.toulouse@mamashelter.com",
+"food.zurich@mamashelter.com",
+"harold.lemorvan@mamashelter.com",
+"hotesse.lille@mamashelter.com",
+"james.schleich@mamashelter.com",
+"jelena.djuricanin@mamashelter.com",
+"lakecomo@mamashelter.com",
+"legal@ennismore.com",
+"lille@mamashelter.com",
+"luxembourg@mamashelter.com",
+"lyon@mamashelter.com",
+"mama-shelter-lisboa@hivr.solutions",
+"marseille@mamashelter.com",
+"melissa.patino@mamashelter.com",
+"mexicocity@mamashelter.com",
+"mybill.lille@mamashelter.com",
+"nice@mamashelter.com",
+"paris@mamashelter.com",
+"parisladefense@mamashelter.com",
+"pariswest@mamashelter.com",
+"prague@mamashelter.com",
+"privacy.au@accor.com",
+"reception.lille@mamashelter.com",
+"rennes@mamashelter.com",
+"resa1@mamashelter.com",
+"shazia.classen@mamashelter.com",
+"singapore@mamashelter.com",
+"sophie.charlotte@ennismore.com",
+"tijana.pljakic@mamashelter.com",
+"toulouse@mamashelter.com"
+],
+"email_source": "https://fr.mamashelter.com/lille/"
 }
 ]
 }

@@ -2,20 +2,11 @@
  {
   "hasBookingContact": [
    {
-    "givenName": [
-     "Anthony"
-    ],
-    "familyName": [
-     "MUSSET"
-    ],
     "telephone": [
-     "+33 3 20 57 14 78"
-    ],
-    "title": [
-     "Monsieur"
+     "+33 3 20 61 54 03"
     ],
     "homepage": [
-     "https://www.hotelkanai.com/"
+     "https://camping-lagentilhommiere.fr/"
     ]
    }
   ],
@@ -27,14 +18,13 @@
   "isLocatedAt": [
    {
     "geo": {
-     "latitude": 50.634953,
-     "longitude": 3.0641302
+     "latitude": 50.4629628,
+     "longitude": 3.3447294
     },
-    "airConditioning": true,
     "address": [
      {
       "hasAddressCity": {
-       "insee": "59350",
+       "insee": "59551",
        "isPartOfDepartment": {
         "isPartOfRegion": {
          "isPartOfCountry": {
@@ -53,81 +43,53 @@
         }
        },
        "label": {
-        "@fr": "Lille"
+        "@fr": "Saméon"
        }
       },
       "streetAddress": [
-       "Entrée Rue de la Vieille Comédie",
-       "10 Rue de Béthune"
+       "905 rue de Beaumetz"
       ],
-      "postalCode": "59000",
-      "addressLocality": "Lille"
-     }
-    ],
-    "petsAllowed": true,
-    "internetAccess": true,
-    "openingHoursSpecification": [
-     {
-      "validThrough": "2026-12-30T23:00:00Z",
-      "validFrom": "2025-12-31T23:00:00Z"
+      "postalCode": "59310",
+      "addressLocality": "Saméon"
      }
     ],
     "geoPoint": {
-     "lon": 3.0641302,
-     "lat": 50.634953
+     "lon": 3.3447294,
+     "lat": 50.4629628
     }
    }
   ],
   "label": {
-   "@fr": "Hôtel Kanaï"
+   "@fr": "Camping La Gentilhommière"
   },
   "type": [
-   "HotelTrade",
-   "PointOfInterest",
-   "Hotel",
    "LodgingBusiness",
    "Accommodation",
-   "PlaceOfInterest"
+   "Camping",
+   "CampingAndCaravanning",
+   "PlaceOfInterest",
+   "PointOfInterest"
   ],
   "hasContact": [
    {
-    "givenName": [
-     "Anthony"
-    ],
-    "familyName": [
-     "MUSSET"
-    ],
     "telephone": [
-     "+33 3 20 57 14 78"
-    ],
-    "title": [
-     "Monsieur"
+     "+33 3 20 61 54 03"
     ],
     "homepage": [
-     "https://www.hotelkanai.com/"
+     "https://camping-lagentilhommiere.fr/"
     ]
    }
   ],
-  "uuid": "034b92df-7d57-31d4-ae34-e20bf3520d20"
+  "uuid": "02a85775-67a4-3f05-a6bd-a11cdbae97b6"
  },
  {
   "hasBookingContact": [
    {
-    "givenName": [
-     "Hakima"
-    ],
-    "familyName": [
-     "AMRIR"
-    ],
     "telephone": [
-     "+33 892 68 03 07",
-     "+33 3 20 88 03 76"
-    ],
-    "title": [
-     "Madame"
+     "+33 3 27 90 44 69"
     ],
     "homepage": [
-     "https://all.accor.com/hotel/2581/index.fr.shtml"
+     "http://www.camping-evoiches-marchiennes-nord.fr/"
     ]
    }
   ],
@@ -139,13 +101,13 @@
   "isLocatedAt": [
    {
     "geo": {
-     "latitude": 50.6047257,
-     "longitude": 3.0974079
+     "latitude": 50.4075487,
+     "longitude": 3.2424988
     },
     "address": [
      {
       "hasAddressCity": {
-       "insee": "59507",
+       "insee": "59375",
        "isPartOfDepartment": {
         "isPartOfRegion": {
          "isPartOfCountry": {
@@ -164,61 +126,52 @@
         }
        },
        "label": {
-        "@fr": "Ronchin"
+        "@fr": "Marchiennes"
        }
       },
       "streetAddress": [
-       "104 Rue Louis Braille"
+       "Route de Flines"
       ],
-      "postalCode": "59790",
-      "addressLocality": "Ronchin"
+      "postalCode": "59870",
+      "addressLocality": "Marchiennes"
      }
     ],
     "petsAllowed": true,
-    "internetAccess": true,
     "openingHoursSpecification": [
      {
-      "validThrough": "2026-12-30T23:00:00Z",
-      "validFrom": "2025-12-31T23:00:00Z"
+      "validThrough": "2026-10-30T23:00:00Z",
+      "opens": "09:00",
+      "validFrom": "2026-03-31T22:00:00Z",
+      "closes": "19:00"
      }
     ],
     "geoPoint": {
-     "lon": 3.0974079,
-     "lat": 50.6047257
+     "lon": 3.2424988,
+     "lat": 50.4075487
     }
    }
   ],
   "label": {
-   "@fr": "Ibis Budget Lille Ronchin"
+   "@fr": "Les Evoïches"
   },
   "type": [
+   "CampingAndCaravanning",
    "PlaceOfInterest",
-   "Hotel",
-   "Accommodation",
-   "PointOfInterest",
    "LodgingBusiness",
-   "HotelTrade"
+   "Accommodation",
+   "Camping",
+   "PointOfInterest"
   ],
   "hasContact": [
    {
-    "givenName": [
-     "Hakima"
-    ],
-    "familyName": [
-     "AMRIR"
-    ],
     "telephone": [
-     "+33 892 68 03 07",
-     "+33 3 20 88 03 76"
-    ],
-    "title": [
-     "Madame"
+     "+33 3 27 90 44 69"
     ],
     "homepage": [
-     "https://all.accor.com/hotel/2581/index.fr.shtml"
+     "http://www.camping-evoiches-marchiennes-nord.fr/"
     ]
    }
   ],
-  "uuid": "0416276b-76a2-33d3-aced-da355bcf7db3"
+  "uuid": "030a94ec-4c8c-3e65-8364-b3de2c0df897"
  }
 ]
