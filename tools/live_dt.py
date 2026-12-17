@@ -150,9 +150,20 @@ def price_of(o):
     blob = json.dumps(o.get('offers') or [], ensure_ascii=False)
     vals = [float(x) for x in re.findall(r'"(?:schema:)?minPrice"\s*:\s*\[?\s*"?([0-9]+(?:\.[0-9]+)?)', blob)]
     vals += [float(x) for x in re.findall(r'"(?:schema:)?price"\s*:\s*\[?\s*"?([0-9]+(?:\.[0-9]+)?)', blob)]
-    free = bool(re.search(r'[Gg]ratuit|FreeAccess|Free\b', blob)) or (vals and max(vals) == 0)
+    info = ''
+    for off in (o.get('offers') or []):
+        for ps in (off.get('priceSpecification') or []) if isinstance(off, dict) else []:
+            t = lang_text(ps.get('additionalInformation'), 'fr') if isinstance(ps, dict) else ''
+            if t:
+                info = t; break
+        if info:
+            break
+    free = (vals and max(vals) == 0) or bool(re.search(r'gratuit|entr[ée]e libre|libre et gratuit', info, re.I) and not re.search(r'\d\s*€', info))
     if free:
         return ('gratuit', 1)
+    if info and not vals:
+        info = re.sub(r'\s+', ' ', info).strip()
+        return ((info[:57] + '…') if len(info) > 60 else info, 0)
     vals = [v for v in vals if v > 0]
     if vals:
         v = min(vals)
@@ -280,6 +291,11 @@ def build(slug, m, key):
         ty = kind(o, title)
         who = creator(o)
         rows = 0
+        fut = sorted(x for x in per if x[1] >= today.isoformat() and x[0] <= horizon.isoformat())
+        if len(fut) > 8:
+            a, b = max(fut[0][0], today.isoformat()), max(x[1] for x in fut)
+            if (dt.date.fromisoformat(b) - dt.date.fromisoformat(a)).days > 10:
+                per = [(a, b, '')]
         for s, e, t in sorted(per):
             try:
                 ds, de = dt.date.fromisoformat(s), dt.date.fromisoformat(e)
