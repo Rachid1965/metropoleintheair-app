@@ -1,30 +1,36 @@
 [
  {
+  "hasBookingContact": [
+   {
+    "givenName": [
+     "Anthony"
+    ],
+    "familyName": [
+     "MUSSET"
+    ],
+    "telephone": [
+     "+33 3 20 57 14 78"
+    ],
+    "title": [
+     "Monsieur"
+    ],
+    "homepage": [
+     "https://www.hotelkanai.com/"
+    ]
+   }
+  ],
   "hasBeenCreatedBy": {
-   "legalName": "Hello Lille",
-   "identifier": "2df411fa-c868-4f2d-9975-6717d51b7886",
-   "address": [
-    {
-     "streetAddress": [
-      "87, BOULEVARD DE LA LIBERTE"
-     ],
-     "postalCode": "59000"
-    }
-   ],
-   "telephone": [
-    "+33 6 33 72 34 17"
-   ],
-   "uri": "https://data.datatourisme.fr/28/fc795a56-df8a-3711-b2b3-e855e3dc30b1",
-   "homepage": [
-    "https://hellolille.eu/"
-   ]
+   "legalName": "Hauts-de-France Tourisme",
+   "identifier": "d078e000-5ccd-4efd-8ad5-ab188b8e57f7",
+   "uri": "https://data.datatourisme.fr/28/29201d37-5890-333c-917e-c22820a3a0b9"
   },
   "isLocatedAt": [
    {
     "geo": {
-     "latitude": 50.6455,
-     "longitude": 2.9619
+     "latitude": 50.634953,
+     "longitude": 3.0641302
     },
+    "airConditioning": true,
     "address": [
      {
       "hasAddressCity": {
@@ -51,12 +57,15 @@
        }
       },
       "streetAddress": [
-       "Cellule 13, bât. 2 rue du MIN"
+       "Entrée Rue de la Vieille Comédie",
+       "10 Rue de Béthune"
       ],
-      "postalCode": "59160",
+      "postalCode": "59000",
       "addressLocality": "Lille"
      }
     ],
+    "petsAllowed": true,
+    "internetAccess": true,
     "openingHoursSpecification": [
      {
       "validThrough": "2026-12-30T23:00:00Z",
@@ -64,55 +73,79 @@
      }
     ],
     "geoPoint": {
-     "lon": 2.9619,
-     "lat": 50.6455
+     "lon": 3.0641302,
+     "lat": 50.634953
     }
    }
   ],
   "label": {
-   "@fr": "BRIFFE"
+   "@fr": "Hôtel Kanaï"
   },
   "type": [
-   "PlaceOfInterest",
-   "LocalBusiness",
-   "TastingProvider",
-   "Producer",
-   "PointOfInterest"
+   "HotelTrade",
+   "PointOfInterest",
+   "Hotel",
+   "LodgingBusiness",
+   "Accommodation",
+   "PlaceOfInterest"
   ],
   "hasContact": [
    {
     "givenName": [
-     "Marie-Sophie"
+     "Anthony"
     ],
     "familyName": [
-     "BACQUET MARIE-SOPHIE"
+     "MUSSET"
+    ],
+    "telephone": [
+     "+33 3 20 57 14 78"
+    ],
+    "title": [
+     "Monsieur"
+    ],
+    "homepage": [
+     "https://www.hotelkanai.com/"
+    ]
+   }
+  ],
+  "uuid": "034b92df-7d57-31d4-ae34-e20bf3520d20"
+ },
+ {
+  "hasBookingContact": [
+   {
+    "givenName": [
+     "Hakima"
+    ],
+    "familyName": [
+     "AMRIR"
+    ],
+    "telephone": [
+     "+33 892 68 03 07",
+     "+33 3 20 88 03 76"
     ],
     "title": [
      "Madame"
     ],
     "homepage": [
-     "http://briffe.me/"
+     "https://all.accor.com/hotel/2581/index.fr.shtml"
     ]
    }
   ],
-  "uuid": "000ea97f-9074-3ad4-aa9d-7199ceaec529"
- },
- {
   "hasBeenCreatedBy": {
-   "legalName": "Office de Tourisme de Lens-Liévin",
-   "uri": "https://data.datatourisme.fr/5befdc0b-31af-36e8-8ff3-1858c07b6b59"
+   "legalName": "Hauts-de-France Tourisme",
+   "identifier": "d078e000-5ccd-4efd-8ad5-ab188b8e57f7",
+   "uri": "https://data.datatourisme.fr/28/29201d37-5890-333c-917e-c22820a3a0b9"
   },
   "isLocatedAt": [
    {
     "geo": {
-     "elevation": 29.64,
-     "latitude": 50.461855,
-     "longitude": 2.986805
+     "latitude": 50.6047257,
+     "longitude": 3.0974079
     },
     "address": [
      {
       "hasAddressCity": {
-       "insee": "62637",
+       "insee": "59507",
        "isPartOfDepartment": {
         "isPartOfRegion": {
          "isPartOfCountry": {
@@ -125,89 +158,67 @@
           "@fr": "Hauts-de-France"
          }
         },
-        "insee": "62",
+        "insee": "59",
         "label": {
-         "@fr": "Pas-de-Calais"
+         "@fr": "Nord"
         }
        },
        "label": {
-        "@fr": "Oignies"
+        "@fr": "Ronchin"
        }
       },
       "streetAddress": [
-       "Rue Alain Bashung"
+       "104 Rue Louis Braille"
       ],
-      "postalCode": "62590",
-      "addressLocality": "Oignies"
+      "postalCode": "59790",
+      "addressLocality": "Ronchin"
      }
     ],
+    "petsAllowed": true,
+    "internetAccess": true,
     "openingHoursSpecification": [
      {
-      "validThrough": "2024-01-16T22:59:59Z",
-      "validFrom": "2024-01-15T23:00:00Z"
+      "validThrough": "2026-12-30T23:00:00Z",
+      "validFrom": "2025-12-31T23:00:00Z"
      }
     ],
     "geoPoint": {
-     "lon": 2.986805,
-     "lat": 50.461855
+     "lon": 3.0974079,
+     "lat": 50.6047257
     }
    }
   ],
   "label": {
-   "@fr": "Ciné-concert \"Breaking Bad\""
+   "@fr": "Ibis Budget Lille Ronchin"
   },
   "type": [
    "PlaceOfInterest",
-   "Event",
+   "Hotel",
+   "Accommodation",
    "PointOfInterest",
-   "SportsAndLeisurePlace",
-   "Cinema",
-   "EntertainmentAndEvent",
-   "MovieTheater"
+   "LodgingBusiness",
+   "HotelTrade"
   ],
   "hasContact": [
    {
-    "legalName": "9-9 bis",
-    "address": [
-     {
-      "hasAddressCity": {
-       "insee": "62637",
-       "isPartOfDepartment": {
-        "isPartOfRegion": {
-         "isPartOfCountry": {
-          "label": {
-           "@fr": "France"
-          }
-         },
-         "insee": "32",
-         "label": {
-          "@fr": "Hauts-de-France"
-         }
-        },
-        "insee": "62",
-        "label": {
-         "@fr": "Pas-de-Calais"
-        }
-       },
-       "label": {
-        "@fr": "Oignies"
-       }
-      },
-      "streetAddress": [
-       "Rue Alain Bashung"
-      ],
-      "postalCode": "62590",
-      "addressLocality": "Oignies"
-     }
+    "givenName": [
+     "Hakima"
+    ],
+    "familyName": [
+     "AMRIR"
     ],
     "telephone": [
-     "+33 3 21 08 08 00"
+     "+33 892 68 03 07",
+     "+33 3 20 88 03 76"
+    ],
+    "title": [
+     "Madame"
     ],
     "homepage": [
-     "https://9-9bis.com/evenement/cine-concert-breaking-bad/"
+     "https://all.accor.com/hotel/2581/index.fr.shtml"
     ]
    }
   ],
-  "uuid": "00209608-23a3-37ef-8cf3-827aa6630b3a"
+  "uuid": "0416276b-76a2-33d3-aced-da355bcf7db3"
  }
 ]
