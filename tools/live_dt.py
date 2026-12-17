@@ -133,7 +133,10 @@ KW_RULES = [
 ]
 
 
-def kind(o, title):
+def kind(o, title, long=False):
+    tl = o.get('type') or []
+    if 'Exhibition' in tl:
+        return 'expo'
     for k, rx in KW_RULES:
         if re.search(rx, title, re.I):
             return k
@@ -142,7 +145,7 @@ def kind(o, title):
     for k, rx in TYPE_RULES:
         if re.search(rx, t, re.I):
             return k
-    return 'fete'
+    return 'expo' if long or 'CulturalEvent' in tl else 'fete'
 
 
 def price_of(o):
@@ -288,7 +291,7 @@ def build(slug, m, key):
         nl = lang_text(o.get('rdfs:label') or o.get('label'), 'nl')
         price, free = price_of(o)
         fam = family(o, title)
-        ty = kind(o, title)
+        ty = kind(o, title, any((dt.date.fromisoformat(e2) - dt.date.fromisoformat(s2)).days > 10 for s2, e2, _ in per if re.match(r'\d{4}-\d\d-\d\d$', s2) and re.match(r'\d{4}-\d\d-\d\d$', e2)))
         who = creator(o)
         rows = 0
         fut = sorted(x for x in per if x[1] >= today.isoformat() and x[0] <= horizon.isoformat())
