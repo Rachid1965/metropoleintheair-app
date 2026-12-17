@@ -1,0 +1,4 @@
+.qk{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 12px}
+.qk button{font:inherit;font-size:15px;min-height:42px;padding:0 16px;border-radius:21px;border:1px solid var(--gold);background:transparent;color:inherit;cursor:pointer;font-weight:600}
+.qk button.on,.qk button:hover{background:var(--gold);color:#0b1d3a}
+.qkm{font-size:14px;margin:-4px 0 10px;opacity:.9}
