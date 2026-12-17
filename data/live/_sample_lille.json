@@ -1,5 +1,19 @@
 [
  {
+  "offers": [
+   {
+    "priceSpecification": [
+     {
+      "additionalInformation": {
+       "@en": "Free admission",
+       "@fr": "Entrée libre",
+       "@nl": "Gratis toegang"
+      },
+      "priceCurrency": "EUR"
+     }
+    ]
+   }
+  ],
   "hasBeenCreatedBy": {
    "legalName": "Hauts-de-France Tourisme",
    "identifier": "d078e000-5ccd-4efd-8ad5-ab188b8e57f7",
@@ -15,6 +29,32 @@
      {
       "hasAddressCity": {
        "insee": "59009",
+       "isPartOfDepartment": {
+        "isPartOfRegion": {
+         "isPartOfCountry": {
+          "label": {
+           "@en": "France",
+           "@fr": "France",
+           "@nl": [
+            "France",
+            "Frankrijk"
+           ]
+          }
+         },
+         "insee": "32",
+         "label": {
+          "@en": "Hauts-de-France",
+          "@fr": "Hauts-de-France",
+          "@nl": "Hauts-de-France"
+         }
+        },
+        "insee": "59",
+        "label": {
+         "@en": "Nord",
+         "@fr": "Nord",
+         "@nl": "Nord"
+        }
+       },
        "label": {
         "@en": "Villeneuve-d'Ascq",
         "@fr": "Villeneuve-d'Ascq",
@@ -27,83 +67,1122 @@
       "postalCode": "59491",
       "addressLocality": "Villeneuve-d'Ascq"
      }
-    ]
-   }
-  ],
-  "lastUpdate": "2026-09-05",
-  "hasDescription": [
-   {
-    "hasTranslatedProperty": [
+    ],
+    "openingHoursSpecification": [
      {
-      "date": "2026-09-06",
-      "predicate": "shortDescription",
-      "contributor": "https://api.deepl.com/v2/translate",
-      "language": "es"
+      "validThrough": "2026-12-22T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-12-22T23:00:00Z",
+      "closes": "18:00"
      },
      {
-      "date": "2026-09-06",
-      "predicate": "shortDescription",
-      "contributor": "https://api.deepl.com/v2/translate",
-      "language": "nl"
+      "validThrough": "2027-02-25T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-02-25T23:00:00Z",
+      "closes": "18:00"
      },
      {
-      "date": "2026-09-06",
-      "predicate": "description",
-      "contributor": "https://api.deepl.com/v2/translate",
-      "language": "nl"
+      "validThrough": "2027-07-20T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-07-20T22:00:00Z",
+      "closes": "18:00"
      },
      {
-      "date": "2026-09-06",
-      "predicate": "shortDescription",
-      "contributor": "https://api.deepl.com/v2/translate",
-      "language": "de"
+      "validThrough": "2027-02-12T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-02-12T23:00:00Z",
+      "closes": "18:00"
      },
      {
-      "date": "2026-09-06",
-      "predicate": "shortDescription",
-      "contributor": "https://api.deepl.com/v2/translate",
-      "language": "en"
+      "validThrough": "2027-07-22T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-07-22T22:00:00Z",
+      "closes": "18:00"
      },
      {
-      "date": "2026-09-06",
-      "predicate": "description",
-      "contributor": "https://api.deepl.com/v2/translate",
-      "language": "en"
+      "validThrough": "2027-07-09T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-07-09T22:00:00Z",
+      "closes": "18:00"
      },
      {
-      "date": "2026-09-06",
-      "predicate": "description",
-      "contributor": "https://api.deepl.com/v2/translate",
-      "language": "de"
+      "validThrough": "2027-02-24T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-02-24T23:00:00Z",
+      "closes": "18:00"
      },
      {
-      "date": "2026-09-06",
-      "predicate": "shortDescription",
-      "contributor": "https://api.deepl.com/v2/translate",
-      "language": "it"
+      "validThrough": "2027-07-24T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-07-24T22:00:00Z",
+      "closes": "18:00"
      },
      {
-      "date": "2026-09-06",
-      "predicate": "description",
-      "contributor": "https://api.deepl.com/v2/translate",
-      "language": "it"
+      "validThrough": "2027-07-27T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-07-27T22:00:00Z",
+      "closes": "18:00"
      },
      {
-      "date": "2026-09-06",
-      "predicate": "description",
-      "contributor": "https://api.deepl.com/v2/translate",
-      "language": "es"
+      "validThrough": "2027-05-18T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-05-18T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-07-12T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-07-12T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-08-17T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-08-17T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-01-02T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-01-02T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-02-22T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-02-22T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-08-26T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-08-26T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-02-27T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-02-27T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-02-19T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-02-19T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-11-06T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-11-06T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-07-16T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-07-16T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-10-19T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-10-19T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-07-28T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-07-28T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-02-02T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-02-02T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-10-24T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-10-24T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-03-19T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-03-19T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-07-21T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-07-21T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-03-05T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-03-05T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-08-18T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-08-18T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-08-19T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-08-19T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-10-30T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-10-30T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-01-29T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-01-29T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-01-30T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-01-30T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-01-19T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-01-19T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-05-14T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-05-14T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-05-22T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-05-22T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-07-08T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-07-08T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-11-14T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-11-14T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-08-03T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-08-03T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-08-11T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-08-11T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-01-23T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-01-23T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-10-22T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-10-22T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-04-20T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-04-20T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-05-28T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-05-28T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-02-20T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-02-20T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-06-19T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-06-19T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-02-06T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-02-06T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-02-26T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-02-26T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-03-12T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-03-12T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-11-17T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-11-17T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-08-13T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-08-13T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-07-26T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-07-26T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-08-21T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-08-21T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-04-22T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-04-22T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-04-30T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-04-30T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-02-16T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-02-16T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-03-30T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-03-30T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-06-26T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-06-26T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-01-01T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-01-01T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-04-13T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-04-13T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-07-13T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-07-13T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-05-01T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-05-01T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-10-23T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-10-23T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-07-14T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-07-14T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-01-16T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-01-16T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-08-12T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-08-12T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-05-08T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-05-08T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-08-20T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-08-20T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-12-01T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-12-01T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-02-23T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-02-23T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-07-06T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-07-06T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-04-21T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-04-21T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-08-09T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-08-09T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-12-15T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-12-15T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-08-24T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-08-24T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-01-22T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-01-22T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-01-12T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-01-12T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-06-04T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-06-04T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-04-10T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-04-10T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-04-16T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-04-16T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-06-05T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-06-05T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-03-06T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-03-06T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-12-31T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-12-31T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-05-11T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-05-11T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-07-19T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-07-19T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-08-27T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-08-27T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-03-03T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-03-03T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-05-25T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-05-25T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-01-05T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-01-05T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-02-13T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-02-13T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-06-11T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-06-11T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-06-25T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-06-25T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-04-02T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-04-02T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-10-20T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-10-20T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-03-26T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-03-26T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-04-28T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-04-28T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-07-03T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-07-03T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-04-19T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-04-19T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-06-01T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-06-01T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-12-24T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-12-24T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-06-08T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-06-08T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-04-27T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-04-27T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-04-06T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-04-06T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-12-28T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-12-28T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-12-26T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-12-26T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-03-20T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-03-20T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-01-09T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-01-09T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-05-21T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-05-21T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-08-10T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-08-10T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-12-12T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-12-12T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-10-16T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-10-16T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-03-16T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-03-16T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-07-31T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-07-31T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-07-17T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-07-17T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-03-09T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-03-09T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-06-18T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-06-18T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-06-15T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-06-15T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-12-08T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-12-08T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-12-30T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-12-30T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-11-20T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-11-20T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-11-24T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-11-24T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-12-25T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-12-25T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-04-17T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-04-17T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-03-02T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-03-02T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-11-28T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-11-28T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-01-15T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-01-15T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-08-06T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-08-06T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-07-15T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-07-15T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-08-04T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-08-04T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-07-07T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-07-07T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-03-01T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-03-01T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-12-11T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-12-11T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-01-26T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-01-26T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-03-04T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-03-04T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-04-03T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-04-03T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-04-24T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-04-24T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-04-09T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-04-09T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-07-23T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-07-23T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-06-29T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-06-29T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-12-05T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-12-05T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-08-23T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-08-23T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-06-22T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-06-22T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-10-27T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-10-27T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-05-15T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-05-15T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-12-18T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-12-18T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-03-13T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-03-13T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-08-05T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-08-05T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-05-04T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-05-04T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-10-17T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-10-17T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-02-09T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-02-09T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-08-28T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-08-28T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-11-03T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-11-03T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-07-05T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-07-05T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-12-19T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-12-19T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-08-25T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-08-25T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-11-13T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-11-13T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-11-07T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-11-07T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-11-27T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-11-27T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-10-29T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-10-29T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-10-28T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-10-28T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-04-23T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-04-23T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-07-29T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-07-29T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-05-07T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-05-07T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-11-10T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-11-10T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-12-21T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-12-21T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-08-14T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-08-14T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-06-12T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-06-12T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-02-05T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-02-05T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-07-30T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-07-30T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-07-02T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-07-02T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-12-23T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-12-23T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-12-04T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-12-04T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-08-02T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-08-02T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-04-26T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-04-26T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-08-16T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-08-16T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-07-10T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-07-10T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-12-29T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-12-29T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-10-31T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-10-31T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-10-21T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-10-21T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-11-21T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-11-21T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-01-08T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-01-08T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-04-29T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-04-29T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-08-07T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-08-07T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-05-29T22:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-05-29T22:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2026-10-26T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2026-10-26T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-03-23T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-03-23T23:00:00Z",
+      "closes": "18:00"
+     },
+     {
+      "validThrough": "2027-03-27T23:00:00Z",
+      "opens": "14:00",
+      "validFrom": "2027-03-27T23:00:00Z",
+      "closes": "18:00"
      }
     ],
-    "description": {
-     "@en": "The exhibition %AB %C7a capte ! %BB invites you %E0 to explore the history of telecommunications and the major transformations brought about by digital technology. Through iconic objects, interactive displays, and hands-on activities, discover how technology has changed the way we communicate, learn, work, and live together.  \nAn exhibition that examines our relationship with the digital world and prompts reflection: what kind of digital future do we want?  \nExhibition developed in partnership with Orange, the Proscitec association, which promotes the heritage of trades and industries in the Hauts-de-France region, and the Regional Museum of Telecommunications and Radio in Marcq-en-Barœul.",
-     "@fr": "L’exposition « Ça capte ! » vous invite à explorer l’histoire des télécommunications et les grandes transformations du numérique. Entre objets emblématiques, dispositifs interactifs et manipulations, découvrez comment les technologies ont changé notre façon de communiquer, d’apprendre, de travailler et de vivre ensemble.  \nUne exposition qui interroge notre rapport au numérique et ouvre la réflexion : quel numérique souhaitons-nous pour demain ?  \nExposition conçue avec Orange, l’association Proscitec qui valorise le patrimoine des métiers et des industries en Hauts-de-France et le Musée régional des télécommunications et de la radio à Marcq-en-Barœul.",
-     "@nl": "De tentoonstelling %AB %C7a capte ! %BB nodigt u uit om de geschiedenis van de telecommunicatie en de grote veranderingen in de digitale wereld te ontdekken. Ontdek aan de hand van iconische voorwerpen, interactieve installaties en praktische oefeningen hoe technologieën onze manier van communiceren, leren, werken en samenleven hebben veranderd.  \nEen tentoonstelling die onze relatie met het digitale in vraag stelt en tot nadenken aanzet: welke digitale toekomst willen we?  \nDeze tentoonstelling is ontwikkeld in samenwerking met Orange, de vereniging Proscitec, die het erfgoed van ambachten en industrieën in Hauts-de-France in de schijnwerpers zet, en het Regionaal Museum voor Telecommunicatie en Radio in Marcq-en-Barœul."
-    },
-    "shortDescription": {
-     "@en": "The exhibition %AB %C7a capte ! %BB invites you %E0 to explore the history of telecommunications and the major transformations brought about by digital technology. Through iconic objects, interactive displays, and hands-on activities, discover how technology has changed the way we communicate, learn, work, and live together.  \nAn exhibition that examines our relationship with the digital world and prompts reflection: what kind of digital future do we want?  \nExhibition developed in partnership with Orange, the Proscitec association, which promotes the heritage of trades and industries in the Hauts-de-France region, and the Regional Museum of Telecommunications and Radio in Marcq-en-Barœul.",
-     "@fr": "L’exposition « Ça capte ! » vous invite à explorer l’histoire des télécommunications et les grandes transformations du numérique. Entre objets emblématiques, dispositifs interactifs et manipulations, découvrez comment les technologies ont changé notre façon de communiquer, d’apprendre, de travailler et de vivre ensemble.  \nUne exposition qui interroge notre rapport au numérique et ouvre la réflexion : quel numérique souhaitons-nous pour demain ?  \nExposition conçue avec Orange, l’association Proscitec qui valorise le patrimoine des métiers et des industries en Hauts-de-France et le Musée régional des télécommunications et de la radio à Marcq-en-Barœul.",
-     "@nl": "De tentoonstelling %AB %C7a capte ! %BB nodigt u uit om de geschiedenis van de telecommunicatie en de grote veranderingen in de digitale wereld te ontdekken. Ontdek aan de hand van iconische voorwerpen, interactieve installaties en praktische oefeningen hoe technologieën onze manier van communiceren, leren, werken en samenleven hebben veranderd.  \nEen tentoonstelling die onze relatie met het digitale in vraag stelt en tot nadenken aanzet: welke digitale toekomst willen we?  \nDeze tentoonstelling is ontwikkeld in samenwerking met Orange, de vereniging Proscitec, die het erfgoed van ambachten en industrieën in Hauts-de-France in de schijnwerpers zet, en het Regionaal Museum voor Telecommunicatie en Radio in Marcq-en-Barœul."
+    "geoPoint": {
+     "lon": 3.132087,
+     "lat": 50.620688
     }
    }
   ],
@@ -117,7 +1196,6 @@
    "PointOfInterest",
    "SaleEvent"
   ],
-  "lastUpdateDatatourisme": "2026-10-21T03:52:37.435Z",
   "hasContact": [
    {
     "telephone": [
@@ -125,10 +1203,1135 @@
     ]
    }
   ],
-  "uri": "https://data.datatourisme.fr/28/ed27dd1d-ad2f-3403-9cda-33b1c3b46ccb",
+  "takesPlaceAt": [
+   {
+    "endDate": "2026-11-28",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-11-28"
+   },
+   {
+    "endDate": "2026-12-31",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-12-31"
+   },
+   {
+    "endDate": "2027-07-09",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-07-09"
+   },
+   {
+    "endDate": "2027-01-03",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-01-03"
+   },
+   {
+    "endDate": "2027-07-16",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-07-16"
+   },
+   {
+    "endDate": "2027-01-20",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-01-20"
+   },
+   {
+    "endDate": "2027-08-29",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-08-29"
+   },
+   {
+    "endDate": "2026-10-22",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-10-22"
+   },
+   {
+    "endDate": "2026-10-23",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-10-23"
+   },
+   {
+    "endDate": "2027-08-14",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-08-14"
+   },
+   {
+    "endDate": "2027-05-29",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-05-29"
+   },
+   {
+    "endDate": "2027-04-14",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-04-14"
+   },
+   {
+    "endDate": "2027-05-08",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-05-08"
+   },
+   {
+    "endDate": "2027-04-29",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-04-29"
+   },
+   {
+    "endDate": "2027-01-02",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-01-02"
+   },
+   {
+    "endDate": "2027-07-14",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-07-14"
+   },
+   {
+    "endDate": "2027-01-24",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-01-24"
+   },
+   {
+    "endDate": "2027-06-02",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-06-02"
+   },
+   {
+    "endDate": "2026-11-25",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-11-25"
+   },
+   {
+    "endDate": "2027-08-24",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-08-24"
+   },
+   {
+    "endDate": "2027-06-05",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-06-05"
+   },
+   {
+    "endDate": "2027-08-26",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-08-26"
+   },
+   {
+    "endDate": "2027-03-20",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-03-20"
+   },
+   {
+    "endDate": "2027-08-27",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-08-27"
+   },
+   {
+    "endDate": "2027-05-19",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-05-19"
+   },
+   {
+    "endDate": "2027-02-06",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-02-06"
+   },
+   {
+    "endDate": "2027-08-11",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-08-11"
+   },
+   {
+    "endDate": "2027-07-30",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-07-30"
+   },
+   {
+    "endDate": "2027-06-09",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-06-09"
+   },
+   {
+    "endDate": "2027-06-20",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-06-20"
+   },
+   {
+    "endDate": "2027-02-17",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-02-17"
+   },
+   {
+    "endDate": "2027-07-25",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-07-25"
+   },
+   {
+    "endDate": "2027-07-24",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-07-24"
+   },
+   {
+    "endDate": "2026-11-29",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-11-29"
+   },
+   {
+    "endDate": "2027-08-18",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-08-18"
+   },
+   {
+    "endDate": "2027-04-04",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-04-04"
+   },
+   {
+    "endDate": "2027-05-22",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-05-22"
+   },
+   {
+    "endDate": "2027-07-11",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-07-11"
+   },
+   {
+    "endDate": "2027-03-21",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-03-21"
+   },
+   {
+    "endDate": "2026-12-12",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-12-12"
+   },
+   {
+    "endDate": "2027-03-17",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-03-17"
+   },
+   {
+    "endDate": "2027-03-14",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-03-14"
+   },
+   {
+    "endDate": "2027-07-21",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-07-21"
+   },
+   {
+    "endDate": "2027-07-17",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-07-17"
+   },
+   {
+    "endDate": "2027-01-23",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-01-23"
+   },
+   {
+    "endDate": "2027-03-06",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-03-06"
+   },
+   {
+    "endDate": "2027-04-28",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-04-28"
+   },
+   {
+    "endDate": "2027-08-17",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-08-17"
+   },
+   {
+    "endDate": "2027-08-12",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-08-12"
+   },
+   {
+    "endDate": "2026-10-25",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-10-25"
+   },
+   {
+    "endDate": "2027-07-29",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-07-29"
+   },
+   {
+    "endDate": "2027-05-02",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-05-02"
+   },
+   {
+    "endDate": "2027-04-30",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-04-30"
+   },
+   {
+    "endDate": "2027-01-06",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-01-06"
+   },
+   {
+    "endDate": "2027-02-14",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-02-14"
+   },
+   {
+    "endDate": "2026-11-04",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-11-04"
+   },
+   {
+    "endDate": "2027-02-20",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-02-20"
+   },
+   {
+    "endDate": "2027-08-28",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-08-28"
+   },
+   {
+    "endDate": "2027-02-10",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-02-10"
+   },
+   {
+    "endDate": "2027-02-27",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-02-27"
+   },
+   {
+    "endDate": "2027-08-05",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-08-05"
+   },
+   {
+    "endDate": "2027-08-03",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-08-03"
+   },
+   {
+    "endDate": "2027-05-30",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-05-30"
+   },
+   {
+    "endDate": "2026-12-02",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-12-02"
+   },
+   {
+    "endDate": "2026-10-30",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-10-30"
+   },
+   {
+    "endDate": "2027-08-15",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-08-15"
+   },
+   {
+    "endDate": "2026-10-20",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-10-20"
+   },
+   {
+    "endDate": "2027-04-21",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-04-21"
+   },
+   {
+    "endDate": "2027-02-23",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-02-23"
+   },
+   {
+    "endDate": "2027-04-10",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-04-10"
+   },
+   {
+    "endDate": "2027-07-23",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-07-23"
+   },
+   {
+    "endDate": "2027-04-23",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-04-23"
+   },
+   {
+    "endDate": "2027-03-03",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-03-03"
+   },
+   {
+    "endDate": "2027-04-25",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-04-25"
+   },
+   {
+    "endDate": "2027-01-10",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-01-10"
+   },
+   {
+    "endDate": "2026-10-18",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-10-18"
+   },
+   {
+    "endDate": "2026-11-11",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-11-11"
+   },
+   {
+    "endDate": "2027-08-25",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-08-25"
+   },
+   {
+    "endDate": "2026-12-19",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-12-19"
+   },
+   {
+    "endDate": "2027-01-16",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-01-16"
+   },
+   {
+    "endDate": "2027-01-17",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-01-17"
+   },
+   {
+    "endDate": "2027-01-27",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-01-27"
+   },
+   {
+    "endDate": "2027-07-15",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-07-15"
+   },
+   {
+    "endDate": "2027-01-09",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-01-09"
+   },
+   {
+    "endDate": "2027-06-23",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-06-23"
+   },
+   {
+    "endDate": "2027-07-13",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-07-13"
+   },
+   {
+    "endDate": "2027-01-13",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-01-13"
+   },
+   {
+    "endDate": "2026-12-26",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-12-26"
+   },
+   {
+    "endDate": "2027-01-30",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-01-30"
+   },
+   {
+    "endDate": "2027-07-28",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-07-28"
+   },
+   {
+    "endDate": "2027-03-28",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-03-28"
+   },
+   {
+    "endDate": "2026-12-20",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-12-20"
+   },
+   {
+    "endDate": "2027-04-07",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-04-07"
+   },
+   {
+    "endDate": "2027-04-20",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-04-20"
+   },
+   {
+    "endDate": "2026-12-09",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-12-09"
+   },
+   {
+    "endDate": "2026-12-30",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-12-30"
+   },
+   {
+    "endDate": "2027-08-20",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-08-20"
+   },
+   {
+    "endDate": "2027-02-24",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-02-24"
+   },
+   {
+    "endDate": "2026-12-23",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-12-23"
+   },
+   {
+    "endDate": "2026-10-27",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-10-27"
+   },
+   {
+    "endDate": "2027-02-26",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-02-26"
+   },
+   {
+    "endDate": "2027-06-19",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-06-19"
+   },
+   {
+    "endDate": "2027-05-09",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-05-09"
+   },
+   {
+    "endDate": "2027-04-24",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-04-24"
+   },
+   {
+    "endDate": "2027-03-24",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-03-24"
+   },
+   {
+    "endDate": "2026-11-15",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-11-15"
+   },
+   {
+    "endDate": "2026-10-17",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-10-17"
+   },
+   {
+    "endDate": "2026-12-24",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-12-24"
+   },
+   {
+    "endDate": "2026-10-24",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-10-24"
+   },
+   {
+    "endDate": "2027-04-11",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-04-11"
+   },
+   {
+    "endDate": "2027-06-06",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-06-06"
+   },
+   {
+    "endDate": "2027-06-27",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-06-27"
+   },
+   {
+    "endDate": "2027-07-22",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-07-22"
+   },
+   {
+    "endDate": "2027-03-04",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-03-04"
+   },
+   {
+    "endDate": "2026-11-01",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-11-01"
+   },
+   {
+    "endDate": "2027-05-12",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-05-12"
+   },
+   {
+    "endDate": "2026-12-16",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-12-16"
+   },
+   {
+    "endDate": "2027-08-10",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-08-10"
+   },
+   {
+    "endDate": "2026-10-21",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-10-21"
+   },
+   {
+    "endDate": "2027-02-28",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-02-28"
+   },
+   {
+    "endDate": "2027-08-13",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-08-13"
+   },
+   {
+    "endDate": "2027-07-07",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-07-07"
+   },
+   {
+    "endDate": "2026-12-25",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-12-25"
+   },
+   {
+    "endDate": "2027-02-03",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-02-03"
+   },
+   {
+    "endDate": "2027-08-01",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-08-01"
+   },
+   {
+    "endDate": "2027-05-01",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-05-01"
+   },
+   {
+    "endDate": "2026-11-08",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-11-08"
+   },
+   {
+    "endDate": "2027-07-03",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-07-03"
+   },
+   {
+    "endDate": "2027-07-08",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-07-08"
+   },
+   {
+    "endDate": "2026-12-29",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-12-29"
+   },
+   {
+    "endDate": "2027-06-13",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-06-13"
+   },
+   {
+    "endDate": "2027-07-20",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-07-20"
+   },
+   {
+    "endDate": "2027-08-19",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-08-19"
+   },
+   {
+    "endDate": "2027-06-26",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-06-26"
+   },
+   {
+    "endDate": "2027-03-07",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-03-07"
+   },
+   {
+    "endDate": "2027-06-12",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-06-12"
+   },
+   {
+    "endDate": "2027-08-06",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-08-06"
+   },
+   {
+    "endDate": "2027-04-18",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-04-18"
+   },
+   {
+    "endDate": "2027-08-07",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-08-07"
+   },
+   {
+    "endDate": "2027-08-04",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-08-04"
+   },
+   {
+    "endDate": "2027-03-02",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-03-02"
+   },
+   {
+    "endDate": "2027-07-06",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-07-06"
+   },
+   {
+    "endDate": "2027-07-31",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-07-31"
+   },
+   {
+    "endDate": "2027-08-21",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-08-21"
+   },
+   {
+    "endDate": "2027-02-25",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-02-25"
+   },
+   {
+    "endDate": "2026-10-29",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-10-29"
+   },
+   {
+    "endDate": "2027-01-01",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-01-01"
+   },
+   {
+    "endDate": "2027-08-22",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-08-22"
+   },
+   {
+    "endDate": "2027-01-31",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-01-31"
+   },
+   {
+    "endDate": "2027-05-23",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-05-23"
+   },
+   {
+    "endDate": "2026-11-21",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-11-21"
+   },
+   {
+    "endDate": "2027-06-16",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-06-16"
+   },
+   {
+    "endDate": "2027-02-21",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-02-21"
+   },
+   {
+    "endDate": "2027-03-27",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-03-27"
+   },
+   {
+    "endDate": "2027-07-18",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-07-18"
+   },
+   {
+    "endDate": "2026-10-28",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-10-28"
+   },
+   {
+    "endDate": "2027-04-03",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-04-03"
+   },
+   {
+    "endDate": "2026-12-13",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-12-13"
+   },
+   {
+    "endDate": "2026-12-06",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-12-06"
+   },
+   {
+    "endDate": "2027-03-13",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-03-13"
+   },
+   {
+    "endDate": "2027-08-08",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-08-08"
+   },
+   {
+    "endDate": "2027-03-10",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-03-10"
+   },
+   {
+    "endDate": "2026-12-05",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-12-05"
+   },
+   {
+    "endDate": "2026-12-22",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-12-22"
+   },
+   {
+    "endDate": "2027-04-22",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-04-22"
+   },
+   {
+    "endDate": "2027-07-04",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-07-04"
+   },
+   {
+    "endDate": "2027-05-15",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-05-15"
+   },
+   {
+    "endDate": "2027-02-07",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-02-07"
+   },
+   {
+    "endDate": "2027-07-27",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-07-27"
+   },
+   {
+    "endDate": "2027-04-17",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-04-17"
+   },
+   {
+    "endDate": "2027-03-05",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-03-05"
+   },
+   {
+    "endDate": "2027-02-13",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-02-13"
+   },
+   {
+    "endDate": "2027-05-26",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-05-26"
+   },
+   {
+    "endDate": "2027-04-27",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-04-27"
+   },
+   {
+    "endDate": "2027-03-31",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-03-31"
+   },
+   {
+    "endDate": "2027-06-30",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-06-30"
+   },
+   {
+    "endDate": "2026-12-27",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-12-27"
+   },
+   {
+    "endDate": "2026-11-14",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-11-14"
+   },
+   {
+    "endDate": "2027-07-10",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-07-10"
+   },
+   {
+    "endDate": "2027-05-16",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-05-16"
+   },
+   {
+    "endDate": "2026-11-07",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-11-07"
+   },
+   {
+    "endDate": "2026-11-18",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-11-18"
+   },
+   {
+    "endDate": "2026-10-31",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-10-31"
+   },
+   {
+    "endDate": "2027-05-05",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2027-05-05"
+   },
+   {
+    "endDate": "2026-11-22",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "startDate": "2026-11-22"
+   }
+  ],
   "uuid": "00853d74-3851-3046-98e1-c8152031c93d"
  },
  {
+  "offers": [
+   {
+    "priceSpecification": [
+     {
+      "additionalInformation": {
+       "@en": "Free visit",
+       "@fr": "Visite gratuite",
+       "@nl": "Gratis bezoek"
+      },
+      "priceCurrency": "EUR"
+     }
+    ]
+   }
+  ],
   "hasBeenCreatedBy": {
    "legalName": "Hauts-de-France Tourisme",
    "identifier": "d078e000-5ccd-4efd-8ad5-ab188b8e57f7",
@@ -144,6 +2347,32 @@
      {
       "hasAddressCity": {
        "insee": "59599",
+       "isPartOfDepartment": {
+        "isPartOfRegion": {
+         "isPartOfCountry": {
+          "label": {
+           "@en": "France",
+           "@fr": "France",
+           "@nl": [
+            "France",
+            "Frankrijk"
+           ]
+          }
+         },
+         "insee": "32",
+         "label": {
+          "@en": "Hauts-de-France",
+          "@fr": "Hauts-de-France",
+          "@nl": "Hauts-de-France"
+         }
+        },
+        "insee": "59",
+        "label": {
+         "@en": "Nord",
+         "@fr": "Nord",
+         "@nl": "Nord"
+        }
+       },
        "label": {
         "@en": "Tourcoing",
         "@fr": "Tourcoing",
@@ -156,83 +2385,18 @@
       "postalCode": "59200",
       "addressLocality": "Tourcoing"
      }
-    ]
-   }
-  ],
-  "lastUpdate": "2026-10-08",
-  "hasDescription": [
-   {
-    "hasTranslatedProperty": [
+    ],
+    "openingHoursSpecification": [
      {
-      "date": "2026-11-05",
-      "predicate": "description",
-      "contributor": "https://api.deepl.com/v2/translate",
-      "language": "it"
-     },
-     {
-      "date": "2026-11-05",
-      "predicate": "shortDescription",
-      "contributor": "https://api.deepl.com/v2/translate",
-      "language": "it"
-     },
-     {
-      "date": "2026-11-05",
-      "predicate": "shortDescription",
-      "contributor": "https://api.deepl.com/v2/translate",
-      "language": "de"
-     },
-     {
-      "date": "2026-11-05",
-      "predicate": "shortDescription",
-      "contributor": "https://api.deepl.com/v2/translate",
-      "language": "es"
-     },
-     {
-      "date": "2026-11-05",
-      "predicate": "shortDescription",
-      "contributor": "https://api.deepl.com/v2/translate",
-      "language": "en"
-     },
-     {
-      "date": "2026-11-05",
-      "predicate": "description",
-      "contributor": "https://api.deepl.com/v2/translate",
-      "language": "es"
-     },
-     {
-      "date": "2026-11-05",
-      "predicate": "shortDescription",
-      "contributor": "https://api.deepl.com/v2/translate",
-      "language": "nl"
-     },
-     {
-      "date": "2026-11-05",
-      "predicate": "description",
-      "contributor": "https://api.deepl.com/v2/translate",
-      "language": "en"
-     },
-     {
-      "date": "2026-11-05",
-      "predicate": "description",
-      "contributor": "https://api.deepl.com/v2/translate",
-      "language": "de"
-     },
-     {
-      "date": "2026-11-05",
-      "predicate": "description",
-      "contributor": "https://api.deepl.com/v2/translate",
-      "language": "nl"
+      "validThrough": "2027-02-06T23:00:00Z",
+      "opens": "15:00",
+      "validFrom": "2027-02-06T23:00:00Z",
+      "closes": "16:00"
      }
     ],
-    "description": {
-     "@en": "_%C0 Ages 15 and up_  \nThe Sunday Tour invites you to combine relaxation with culture! Enjoy a special, relaxing experience in the exhibition in the company of a member of the museum’s education team. A self-guided exploration based on direct engagement with the artworks, conversation, and the exchange of perspectives—allowing you to appreciate the artists’ work with subtlety and depth.",
-     "@fr": "_À partir de 15 ans_  \nLa Visite du Dimanche vous propose d’allier détente et culture ! Passez un moment privilégié et reposant dans l’exposition en compagnie d'un membre de l'équipe de médiation du musée. Une découverte en toute liberté basée sur la rencontre physique avec les œuvres, les échanges et le partage des points de vue pour embrasser, tout en finesse, le travail des artistes.",
-     "@nl": "_%C0 vanaf 15 jaar_  \nDe zondagse rondleiding biedt u de mogelijkheid om ontspanning en cultuur te combineren! Beleef een bijzonder en rustgevend moment in de tentoonstelling in het gezelschap van een medewerker van het museum. Een ontdekkingstocht in alle vrijheid, gebaseerd op de fysieke ontmoeting met de kunstwerken, het uitwisselen van ideeën en het delen van standpunten om het werk van de kunstenaars op subtiele wijze te doorgronden."
-    },
-    "shortDescription": {
-     "@en": "_%C0 Ages 15 and up_  \nThe Sunday Tour invites you to combine relaxation with culture! Enjoy a special, relaxing experience in the exhibition in the company of a member of the museum’s education team. A self-guided exploration based on direct engagement with the artworks, conversation, and the exchange of perspectives—allowing you to appreciate the artists’ work with subtlety and depth.",
-     "@fr": "_À partir de 15 ans_  \nLa Visite du Dimanche vous propose d’allier détente et culture ! Passez un moment privilégié et reposant dans l’exposition en compagnie d'un membre de l'équipe de médiation du musée. Une découverte en toute liberté basée sur la rencontre physique avec les œuvres, les échanges et le partage des points de vue pour embrasser, tout en finesse, le travail des artistes.",
-     "@nl": "_%C0 vanaf 15 jaar_  \nDe zondagse rondleiding biedt u de mogelijkheid om ontspanning en cultuur te combineren! Beleef een bijzonder en rustgevend moment in de tentoonstelling in het gezelschap van een medewerker van het museum. Een ontdekkingstocht in alle vrijheid, gebaseerd op de fysieke ontmoeting met de kunstwerken, het uitwisselen van ideeën en het delen van standpunten om het werk van de kunstenaars op subtiele wijze te doorgronden."
+    "geoPoint": {
+     "lon": 3.161972,
+     "lat": 50.723203
     }
    }
   ],
@@ -249,7 +2413,6 @@
    "Visit",
    "CulturalEvent"
   ],
-  "lastUpdateDatatourisme": "2026-12-11T09:52:12.752Z",
   "hasContact": [
    {
     "telephone": [
@@ -257,10 +2420,31 @@
     ]
    }
   ],
-  "uri": "https://data.datatourisme.fr/28/ad22528b-88ad-35ea-86f5-7887a1568391",
+  "takesPlaceAt": [
+   {
+    "endDate": "2027-02-07",
+    "startTime": "15:00",
+    "endTime": "16:00",
+    "startDate": "2027-02-07"
+   }
+  ],
   "uuid": "008e0228-dee4-3321-b313-4f3c51f13e47"
  },
  {
+  "offers": [
+   {
+    "priceSpecification": [
+     {
+      "additionalInformation": {
+       "@en": "10 ? / 9 ? / free for under 6s",
+       "@fr": "10 € / 9 € / gratuit pour les moins de 6 ans",
+       "@nl": "10 ? / 9 ? / gratis voor kinderen onder 6 jaar"
+      },
+      "priceCurrency": "EUR"
+     }
+    ]
+   }
+  ],
   "hasBeenCreatedBy": {
    "legalName": "Hauts-de-France Tourisme",
    "identifier": "d078e000-5ccd-4efd-8ad5-ab188b8e57f7",
@@ -276,6 +2460,32 @@
      {
       "hasAddressCity": {
        "insee": "59350",
+       "isPartOfDepartment": {
+        "isPartOfRegion": {
+         "isPartOfCountry": {
+          "label": {
+           "@en": "France",
+           "@fr": "France",
+           "@nl": [
+            "France",
+            "Frankrijk"
+           ]
+          }
+         },
+         "insee": "32",
+         "label": {
+          "@en": "Hauts-de-France",
+          "@fr": "Hauts-de-France",
+          "@nl": "Hauts-de-France"
+         }
+        },
+        "insee": "59",
+        "label": {
+         "@en": "Nord",
+         "@fr": "Nord",
+         "@nl": "Nord"
+        }
+       },
        "label": {
         "@en": "Lille",
         "@fr": "Lille",
@@ -288,83 +2498,24 @@
       "postalCode": "59800",
       "addressLocality": "Lille"
      }
-    ]
-   }
-  ],
-  "lastUpdate": "2026-04-21",
-  "hasDescription": [
-   {
-    "hasTranslatedProperty": [
+    ],
+    "openingHoursSpecification": [
      {
-      "date": "2026-12-06",
-      "predicate": "description",
-      "contributor": "https://api.deepl.com/v2/translate",
-      "language": "en"
+      "validThrough": "2027-03-09T23:00:00Z",
+      "opens": "14:30",
+      "validFrom": "2027-03-09T23:00:00Z",
+      "closes": "15:30"
      },
      {
-      "date": "2026-12-06",
-      "predicate": "description",
-      "contributor": "https://api.deepl.com/v2/translate",
-      "language": "es"
-     },
-     {
-      "date": "2026-12-06",
-      "predicate": "description",
-      "contributor": "https://api.deepl.com/v2/translate",
-      "language": "nl"
-     },
-     {
-      "date": "2026-12-06",
-      "predicate": "shortDescription",
-      "contributor": "https://api.deepl.com/v2/translate",
-      "language": "nl"
-     },
-     {
-      "date": "2026-12-06",
-      "predicate": "shortDescription",
-      "contributor": "https://api.deepl.com/v2/translate",
-      "language": "it"
-     },
-     {
-      "date": "2026-12-06",
-      "predicate": "shortDescription",
-      "contributor": "https://api.deepl.com/v2/translate",
-      "language": "es"
-     },
-     {
-      "date": "2026-12-06",
-      "predicate": "description",
-      "contributor": "https://api.deepl.com/v2/translate",
-      "language": "de"
-     },
-     {
-      "date": "2026-12-06",
-      "predicate": "shortDescription",
-      "contributor": "https://api.deepl.com/v2/translate",
-      "language": "de"
-     },
-     {
-      "date": "2026-12-06",
-      "predicate": "shortDescription",
-      "contributor": "https://api.deepl.com/v2/translate",
-      "language": "en"
-     },
-     {
-      "date": "2026-12-06",
-      "predicate": "description",
-      "contributor": "https://api.deepl.com/v2/translate",
-      "language": "it"
+      "validThrough": "2027-01-12T23:00:00Z",
+      "opens": "14:30",
+      "validFrom": "2027-01-12T23:00:00Z",
+      "closes": "15:30"
      }
     ],
-    "description": {
-     "@en": "Welcome to the Palais Rameau, an iconic landmark of Lille’s cultural heritage, now reinvented to meet the challenges of tomorrow. Inaugurated in 1879 thanks to the generosity of Charles Rameau, this historic building was originally designed as a horticultural palace before becoming a space dedicated to innovation and experimentation in support of transitions. This project is fully aligned with the school’s mission: to train engineers capable of addressing economic, social, and environmental challenges. You’ll discover not only an architectural gem steeped in history, but also a full-scale demonstration site designed to explore and test concrete solutions for more sustainable agriculture and food systems.  \nWednesdays, January 13 and March 10, from 2:30 p.m. to 3:30 p.m.  \n10 ? / 9 ? / free for children under 6",
-     "@fr": "Bienvenue au Palais Rameau, un lieu emblématique du patrimoine lillois, aujourd’hui réinventé pour répondre aux défis de demain. Inauguré en 1879 grâce à la générosité de Charles Rameau, ce bâtiment historique a d’abord été conçu comme un palais horticole avant de devenir un espace dédié à l’innovation et à l’expérimentation en faveur des transitions. Ce projet s’inscrit pleinement dans la mission de l’école : former des ingénieurs capables de répondre aux enjeux économiques, sociétaux et environnementaux. Vous découvrir0ez non seulement un joyau architectural chargé d’histoire, mais aussi un démonstrateur grandeur nature visant à explorer et tester des solutions concrètes pour une agriculture et une alimentation plus durable.  \nMercredis 13 janvier et 10 mars de 14h30 à 15h30  \n10 € / 9 € / gratuit pour les moins de 6 ans",
-     "@nl": "Welkom in het Palais Rameau, een iconische plek uit het erfgoed van Lille, die vandaag de dag in een nieuw jasje is gestoken om de uitdagingen van de toekomst het hoofd te bieden. Het gebouw werd in 1879 ingewijd dankzij de vrijgevigheid van Charles Rameau; werd dit historische gebouw aanvankelijk ontworpen als een tuinbouwpaleis, voordat het een ruimte werd gewijd aan innovatie en experimenten ten behoeve van de transitie. Dit project sluit naadloos aan bij de missie van de school: ingenieurs opleiden die in staat zijn om economische, maatschappelijke en ecologische uitdagingen aan te gaan. U ontdekt hier niet alleen een architectonisch juweel vol geschiedenis, maar ook een demonstratieproject op ware grootte dat tot doel heeft concrete oplossingen voor een duurzamere landbouw en voedselvoorziening te verkennen en te testen.  \nWoensdag 13 januari en 10 maart van 14.30 tot 15.30 uur  \n10 ? / 9 ? / gratis voor kinderen onder de 6 jaar"
-    },
-    "shortDescription": {
-     "@en": "Welcome to the Palais Rameau, an iconic landmark of Lille’s cultural heritage, now reinvented to meet the challenges of tomorrow. Inaugurated in 1879 thanks to the generosity of Charles Rameau, this historic building was originally designed as a horticultural palace before becoming a space dedicated to innovation and experimentation in support of transitions. This project is fully aligned with the school’s mission: to train engineers capable of addressing economic, social, and environmental challenges. You’ll discover not only an architectural gem steeped in history, but also a full-scale demonstration site designed to explore and test concrete solutions for more sustainable agriculture and food systems.  \nWednesdays, January 13 and March 10, from 2:30 p.m. to 3:30 p.m.  \n10 ? / 9 ? / free for children under 6",
-     "@fr": "Bienvenue au Palais Rameau, un lieu emblématique du patrimoine lillois, aujourd’hui réinventé pour répondre aux défis de demain. Inauguré en 1879 grâce à la générosité de Charles Rameau, ce bâtiment historique a d’abord été conçu comme un palais horticole avant de devenir un espace dédié à l’innovation et à l’expérimentation en faveur des transitions. Ce projet s’inscrit pleinement dans la mission de l’école : former des ingénieurs capables de répondre aux enjeux économiques, sociétaux et environnementaux. Vous découvrir0ez non seulement un joyau architectural chargé d’histoire, mais aussi un démonstrateur grandeur nature visant à explorer et tester des solutions concrètes pour une agriculture et une alimentation plus durable.  \nMercredis 13 janvier et 10 mars de 14h30 à 15h30  \n10 € / 9 € / gratuit pour les moins de 6 ans",
-     "@nl": "Welkom in het Palais Rameau, een iconische plek uit het erfgoed van Lille, die vandaag de dag in een nieuw jasje is gestoken om de uitdagingen van de toekomst het hoofd te bieden. Het gebouw werd in 1879 ingewijd dankzij de vrijgevigheid van Charles Rameau; werd dit historische gebouw aanvankelijk ontworpen als een tuinbouwpaleis, voordat het een ruimte werd gewijd aan innovatie en experimenten ten behoeve van de transitie. Dit project sluit naadloos aan bij de missie van de school: ingenieurs opleiden die in staat zijn om economische, maatschappelijke en ecologische uitdagingen aan te gaan. U ontdekt hier niet alleen een architectonisch juweel vol geschiedenis, maar ook een demonstratieproject op ware grootte dat tot doel heeft concrete oplossingen voor een duurzamere landbouw en voedselvoorziening te verkennen en te testen.  \nWoensdag 13 januari en 10 maart van 14.30 tot 15.30 uur  \n10 ? / 9 ? / gratis voor kinderen onder de 6 jaar"
+    "geoPoint": {
+     "lon": 3.049543,
+     "lat": 50.634478
     }
    }
   ],
@@ -379,7 +2530,6 @@
    "EntertainmentAndEvent",
    "Event"
   ],
-  "lastUpdateDatatourisme": "2026-12-11T09:52:12.751Z",
   "hasContact": [
    {
     "telephone": [
@@ -387,7 +2537,20 @@
     ]
    }
   ],
-  "uri": "https://data.datatourisme.fr/28/9fac7301-6bd4-335d-94fb-c97fb85a263c",
+  "takesPlaceAt": [
+   {
+    "endDate": "2027-03-10",
+    "startTime": "14:30",
+    "endTime": "15:30",
+    "startDate": "2027-03-10"
+   },
+   {
+    "endDate": "2027-01-13",
+    "startTime": "14:30",
+    "endTime": "15:30",
+    "startDate": "2027-01-13"
+   }
+  ],
   "uuid": "010241f0-aa37-34da-aefb-5cd40468638a"
  }
 ]
