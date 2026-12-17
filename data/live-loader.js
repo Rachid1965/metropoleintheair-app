@@ -1,6 +1,6 @@
 /* LIVE:START — rendez-vous DATAtourisme chargés à l'ouverture (fichier mis à jour 3 fois par jour) */
 (function(){
-const LIVE=['lille','lyon','paris'];
+const LIVE=['lille','lyon','paris'];try{TRAD.en['Source : OpenAgenda']='Source: OpenAgenda';TRAD.nl['Source : OpenAgenda']='Bron: OpenAgenda'}catch(e){}
 const BASE=/(^|\.)metropoleintheair\.com$/.test(location.hostname)&&!/^app\./.test(location.hostname)?'https://app.metropoleintheair.com/':(/^app\./.test(location.hostname)?'':'https://app.metropoleintheair.com/');
 const W=s=>NQ(s).replace(/[^a-z0-9 ]+/g,' ').split(/\s+/).filter(w=>w.length>3);
 const SIM=(a,b)=>{const A=NQ(a).replace(/[^a-z0-9]+/g,' ').trim(),B=NQ(b).replace(/[^a-z0-9]+/g,' ').trim();if(!A||!B)return false;if(A.includes(B)||B.includes(A))return true;const x=W(a),y=new Set(W(b));if(!x.length||!y.size)return false;const c=x.filter(w=>y.has(w)).length;return c/Math.min(x.length,y.size)>=0.5};
@@ -17,7 +17,7 @@ function merge(m,j){const d=DS[m];if(!d||!j||!Array.isArray(j.events))return 0;
   if((byD[r[0]]||[]).some(t=>SIM(t,r[2])))return;
   if(r[9]&&longT.some(t=>SIM(t,r[2])))return;
   const px=/^(?:à partir de|dès) ([\d,]+) ?€$/.exec(r[4]||'');if(px&&typeof TRAD==='object'){if(TRAD.en&&!TRAD.en[r[4]])TRAD.en[r[4]]='from €'+px[1].replace(',','.');if(TRAD.nl&&!TRAD.nl[r[4]])TRAD.nl[r[4]]='vanaf '+px[1]+' €'}d.E.push([r[0],r[1],r[2],k,r[4],r[5],r[6],r[7],1,r[9]||'',r[10]||'',r[11]||'']);(byD[r[0]]=byD[r[0]]||[]).push(r[2]);n++});
- d.live=j.generated;return n}
-LIVE.forEach(m=>{fetch(BASE+'data/live/'+m+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{try{const n=merge(m,j);if(!n)return;delete _LC[m];window.itaLive=(window.itaLive||{});window.itaLive[m]=n;if(metro!==m)return;if(LANG==='fr'){renderAll()}else{const c=city,q=location.search;setMetro(m);if(c&&typeof setCity==='function')setCity(c);try{history.replaceState(null,'',location.pathname+q)}catch(e){}}}catch(e){console.warn('live',e)}}).catch(()=>{})});
+ d.live=j.generated;d.dt=true;return n}
+LIVE.forEach(m=>{fetch(BASE+'data/live/'+m+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{try{const n=merge(m,j);if(!n)return;delete _LC[m];window.itaLive=(window.itaLive||{});window.itaLive[m]=n;if(metro!==m)return;try{ftd.style.display=''}catch(e){}if(LANG==='fr'){renderAll()}else{const c=city,q=location.search;setMetro(m);if(c&&typeof setCity==='function')setCity(c);try{history.replaceState(null,'',location.pathname+q)}catch(e){}}}catch(e){console.warn('live',e)}}).catch(()=>{})});
 })();
 /* LIVE:END */
