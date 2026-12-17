@@ -2,9 +2,15 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
+<script>/* Accueil de l'appli : au premier lancement (ou sans métropole dans l'adresse), on montre l'accueil ; ensuite la dernière métropole choisie */
+(function(){try{var q=new URLSearchParams(location.search);if(q.has('m')||q.has('c')||location.hash)return;
+var vu=localStorage.getItem('ita-app-ed'),m=localStorage.getItem('ita-metro'),l=q.get('lang');
+if(!vu||!m){location.replace('accueil.html'+(l?'?lang='+l:''));return}
+q.set('m',m);history.replaceState(null,'',location.pathname+'?'+q)}catch(e){}})();</script>
+
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>MetropoleInTheAir – l'air du temps dans votre ville</title>
-<meta name="description" content="Le guide des sorties de Lille, Lyon et Bruxelles : agenda jour par jour, temps forts, plan, itinéraires. En français, English et Nederlands.">
+<meta name="description" content="Le guide des sorties de Paris, Londres, Bruxelles, Lille et Lyon : agenda jour par jour, temps forts, plan, itinéraires, où dormir. En français, English et Nederlands.">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -22,6 +28,8 @@ body{padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bot
 .app-bar a{color:#f5ecd6;font:13px system-ui,sans-serif;opacity:.85}
 #odr-app{margin-left:auto;background:#e9c46a;color:#0b1d3a;opacity:1;font-weight:700;padding:5px 10px;border-radius:14px;text-decoration:none;white-space:nowrap}
 @media(max-width:480px){.app-bar a.site{display:none}}
+#ed-app{color:#e9c46a;opacity:1;font:600 13px system-ui,sans-serif;text-decoration:none;white-space:nowrap;border:1px solid rgba(233,196,106,.6);border-radius:14px;padding:4px 9px}
+@media(max-width:480px){.app-bar img{display:none}}
 @media(max-width:480px){h1{font-size:clamp(24px,9vw,38px)!important}}
 html,body{overflow-x:hidden;max-width:100%}.mita{overflow-x:hidden!important}
 .stn{white-space:normal!important;max-width:100%;overflow-wrap:break-word}
@@ -30,7 +38,7 @@ body.offline #off{display:block}
 </style>
 </head>
 <body>
-<div class="app-bar"><img src="apple-touch-icon.png" alt=""><span translate="no" class="notranslate"><b>Metropole</b><i>InTheAir</i></span><a id="odr-app" href="https://www.metropoleintheair.com/ou-dormir-a-roubaix" target="_blank" rel="noopener">🛏 Où dormir</a><a class="site" href="https://www.metropoleintheair.com/" target="_blank" rel="noopener" translate="no">metropoleintheair.com</a></div>
+<div class="app-bar"><img src="apple-touch-icon.png" alt=""><a id="ed-app" href="accueil.html" aria-label="Éditions">← Éditions</a><span translate="no" class="notranslate"><b>Metropole</b><i>InTheAir</i></span><a id="odr-app" href="https://www.metropoleintheair.com/ou-dormir-a-roubaix" target="_blank" rel="noopener">🛏 Où dormir</a><a class="site" href="https://www.metropoleintheair.com/" target="_blank" rel="noopener" translate="no">metropoleintheair.com</a></div>
 <div id="off">Hors connexion : vous consultez la dernière version enregistrée. · Offline · Offline</div>
 <!--GUIDE:START-->
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1447,7 +1455,7 @@ if(document.readyState!=='loading')start();else document.addEventListener('DOMCo
 var LB={fr:'🛏 Où dormir',en:'🛏 Where to stay',nl:'🛏 Overnachten'};
 function lg(){var q=null;try{q=new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')}catch(e){}q=(q||'fr').slice(0,2);return LB[q]?q:'fr'}
 function mt(){var m=null;try{m=localStorage.getItem('ita-metro')}catch(e){}return /^(lille|lyon|bruxelles|paris|londres)$/.test(m||'')?m:'lille'}
-function upd(){var a=document.getElementById('odr-app');if(!a)return;var l=lg();a.textContent=LB[l];a.href='https://www.metropoleintheair.com/ou-dormir-a-roubaix?m='+mt()+(l!=='fr'?'&lang='+l:'')}
+var ED={fr:'← Éditions',en:'← Editions',nl:'← Edities'};function upd(){var e=document.getElementById('ed-app');if(e){var l0=lg();e.textContent=ED[l0];e.href='accueil.html'+(l0!=='fr'?'?lang='+l0:'')}var a=document.getElementById('odr-app');if(!a)return;var l=lg();a.textContent=LB[l];a.href='https://www.metropoleintheair.com/ou-dormir-a-roubaix?m='+mt()+(l!=='fr'?'&lang='+l:'')}
 document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('#odr-app'))upd()},true);
 setInterval(upd,1500);upd();
 // noms de marque protégés de la traduction automatique

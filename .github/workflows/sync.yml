@@ -20,5 +20,5 @@ jobs:
           if git diff --quiet; then echo "Aucun changement"; exit 0; fi
           git config user.name "MetropoleInTheAir"
           git config user.email "contact@metropoleintheair.com"
-          git commit -am "Synchronisation du guide ($(date -u +%F))"
+          git add -A accueil.html index.html && git commit -m "Synchronisation du guide ($(date -u +%F))"
           git push

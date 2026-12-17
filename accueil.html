@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MetropoleInTheAir – choisissez votre édition</title>
+<meta name="description" content="Le guide des sorties de Paris, Londres, Bruxelles, Lille et Lyon : agenda jour par jour, temps forts, plan, itinéraires, où dormir. En français, English et Nederlands.">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0b1d3a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="InTheAir">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<style>
+html,body{margin:0;background:#fbf8f1}
+body{padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}
+.app-bar{display:flex;align-items:center;gap:10px;padding:10px 16px;background:#0b1d3a;color:#f5ecd6;font:600 15px/1.2 Georgia,serif}
+.app-bar img{width:28px;height:28px;border-radius:6px}
+.app-bar b{color:#e9c46a;font-style:italic}.app-bar i{font-style:italic}
+.app-bar a{color:#f5ecd6;font:13px system-ui,sans-serif;opacity:.85}
+#odr-app{margin-left:auto;background:#e9c46a;color:#0b1d3a;opacity:1;font-weight:700;padding:5px 10px;border-radius:14px;text-decoration:none;white-space:nowrap}
+@media(max-width:480px){.app-bar a.site{display:none}}
+#ed-app{color:#e9c46a;opacity:1;font:600 13px system-ui,sans-serif;text-decoration:none;white-space:nowrap;border:1px solid rgba(233,196,106,.6);border-radius:14px;padding:4px 9px}
+@media(max-width:480px){.app-bar img{display:none}}
+@media(max-width:480px){h1{font-size:clamp(24px,9vw,38px)!important}}
+html,body{overflow-x:hidden;max-width:100%}.mita{overflow-x:hidden!important}
+.stn{white-space:normal!important;max-width:100%;overflow-wrap:break-word}
+#off{display:none;background:#e9c46a;color:#0b1d3a;text-align:center;font:13px system-ui,sans-serif;padding:6px}
+body.offline #off{display:block}
+#home{padding:clamp(12px,3vw,32px) clamp(10px,3vw,28px) 24px}
+#home .mita .hero{border-radius:18px}
+</style>
+</head>
+<body>
+<div class="app-bar"><img src="apple-touch-icon.png" alt=""><span translate="no" class="notranslate"><b>Metropole</b><i>InTheAir</i></span><a id="odr-app" href="https://www.metropoleintheair.com/ou-dormir-a-roubaix" target="_blank" rel="noopener">🛏 Où dormir</a><a class="site" href="https://www.metropoleintheair.com/" target="_blank" rel="noopener" translate="no">metropoleintheair.com</a></div>
+<div id="off">Hors connexion : vous consultez la dernière version enregistrée. · Offline · Offline</div>
+<div id="home"></div>
+<!--HOME:START-->
+<!--HOME:END-->
+<script>/* Accueil de l'appli = accueil du site (modèles ita-home recopiés automatiquement) */
+(function(){
+function lg(){var q=null;try{q=new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')}catch(e){}q=(q||navigator.language||'fr').slice(0,2);return ['fr','en','nl'].indexOf(q)<0?'fr':q}
+var L=lg();try{localStorage.setItem('ita-lang',L)}catch(e){}
+document.documentElement.lang=L;
+var t=document.getElementById(L==='fr'?'ita-home':'ita-home-'+L)||document.getElementById('ita-home');
+var box=document.getElementById('home');
+if(t){box.appendChild(t.content.cloneNode(true))}else{box.innerHTML='<p style="padding:20px"><a href="./?m=lille">MetropoleInTheAir</a></p>'}
+/* l'encart « Soyez prévenu de l'appli » n'a pas de sens dans l'appli */
+box.querySelectorAll('.cta .box').forEach(function(b){var a=b.querySelector('a[href^="mailto:"]');if(a&&/lancement|launch|lancering/i.test(decodeURIComponent(a.getAttribute('href'))))b.remove()});
+function go(q){q=new URLSearchParams(q);if(!q.get('lang'))q.set('lang',L);if(q.get('lang')==='fr')q.delete('lang');try{localStorage.setItem('ita-app-ed','1');if(q.get('m'))localStorage.setItem('ita-metro',q.get('m'));else if(q.get('c'))localStorage.setItem('ita-metro','lille')}catch(e){}location.href='./?'+q}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href');
+ if(/^\/metropoleintheair(\?|$)/.test(h)){e.preventDefault();e.stopImmediatePropagation();var q=h.split('?')[1]||'';if(!/[?&]?(m|c)=/.test(q))q+=(q?'&':'')+'m='+(localStorage.getItem('ita-metro')||'lille');go(q);return}
+ if(/^\/\?lang=/.test(h)){e.preventDefault();e.stopImmediatePropagation();var nl=h.split('lang=')[1].slice(0,2);try{localStorage.setItem('ita-lang',nl)}catch(x){}location.href='accueil.html?lang='+nl;return}
+},true);
+document.addEventListener('submit',function(e){var f=e.target;if(!f.matches||!f.matches('form.pick'))return;e.preventDefault();var d=new FormData(f);go('m='+encodeURIComponent(d.get('m')||'lille')+'&lang='+encodeURIComponent(d.get('lang')||L))},true);
+})();</script>
+
+
+<script>
+// liens internes du guide (/mentions-legales…) -> site principal
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="/"]');if(!a)return;e.preventDefault();window.open('https://www.metropoleintheair.com'+a.getAttribute('href'),'_blank','noopener')},true);
+if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}
+function onl(){document.body.classList.toggle('offline',!navigator.onLine)}window.addEventListener('online',onl);window.addEventListener('offline',onl);onl();
+</script>
+<script>(function(){
+function L(){var q=null;try{q=new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')}catch(e){}q=(q||document.documentElement.lang||navigator.language||'fr').slice(0,2);return ['fr','en','nl'].indexOf(q)<0?'fr':q}
+var TX={fr:{t:"MetropoleInTheAir sur votre téléphone",b:"Installer",i:"Touchez Partager ↑ puis « Sur l’écran d’accueil »",x:"Fermer"},en:{t:"MetropoleInTheAir on your phone",b:"Install",i:"Tap Share ↑ then “Add to Home Screen”",x:"Close"},nl:{t:"MetropoleInTheAir op uw telefoon",b:"Installeren",i:"Tik op Delen ↑ en dan „Zet op beginscherm”",x:"Sluiten"}};
+var dp=null;window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();dp=e;show()});
+function standalone(){return (window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone}
+function ios(){return /iphone|ipad|ipod/i.test(navigator.userAgent)}
+function okPage(){return true}
+function dismissed(){try{var d=+localStorage.getItem('ita-inst-x')||0;return Date.now()-d<14*864e5}catch(e){return false}}
+var shown=false;
+function show(){if(shown||standalone()||!okPage()||dismissed()||innerWidth>900)return;if(!dp&&!ios())return;shown=true;var t=TX[L()];
+var d=document.createElement('div');d.id='ita-inst';d.setAttribute('role','dialog');d.setAttribute('aria-label',t.t);
+d.innerHTML='<img alt="" src="'+'apple-touch-icon.png'+'"><div class="tx"><b>'+t.t+'</b>'+(dp?'':'<span>'+t.i+'</span>')+'</div>'+(dp?'<button type="button" class="go">'+t.b+'</button>':'')+'<button type="button" class="x" aria-label="'+t.x+'">×</button>';
+var st=document.createElement('style');st.textContent='#ita-inst{position:fixed;left:10px;right:10px;bottom:12px;z-index:99999;display:flex;align-items:center;gap:10px;background:#0b1d3a;color:#f5ecd6;border:1px solid rgba(233,196,106,.6);border-radius:14px;padding:10px 12px;box-shadow:0 8px 24px rgba(0,0,0,.35);font:14px/1.35 system-ui,-apple-system,sans-serif}#ita-inst img{width:40px;height:40px;border-radius:9px;flex:none}#ita-inst .tx{flex:1;display:flex;flex-direction:column;gap:2px}#ita-inst .tx span{font-size:12.5px;opacity:.85}#ita-inst .go{background:#e9c46a;color:#0b1d3a;border:0;border-radius:18px;padding:8px 14px;font-weight:700;font-size:14px}#ita-inst .x{background:none;border:0;color:#f5ecd6;font-size:22px;line-height:1;padding:4px 6px;opacity:.8}';
+document.head.appendChild(st);document.body.appendChild(d);
+d.addEventListener('click',function(e){if(e.target.closest('.go')&&dp){dp.prompt();dp.userChoice.finally(function(){d.remove()});dp=null}else if(e.target.closest('.x')){try{localStorage.setItem('ita-inst-x',String(Date.now()))}catch(x){}d.remove()}})}
+function start(){setTimeout(show,2500)}
+if(document.readyState!=='loading')start();else document.addEventListener('DOMContentLoaded',start);
+})();
+</script>
+<script>(function(){
+// Où dormir : bonne métropole + bonne langue
+var LB={fr:'🛏 Où dormir',en:'🛏 Where to stay',nl:'🛏 Overnachten'};
+function lg(){var q=null;try{q=new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')}catch(e){}q=(q||'fr').slice(0,2);return LB[q]?q:'fr'}
+function mt(){var m=null;try{m=localStorage.getItem('ita-metro')}catch(e){}return /^(lille|lyon|bruxelles|paris|londres)$/.test(m||'')?m:'lille'}
+var ED={fr:'← Éditions',en:'← Editions',nl:'← Edities'};function upd(){var e=document.getElementById('ed-app');if(e){var l0=lg();e.textContent=ED[l0];e.href='accueil.html'+(l0!=='fr'?'?lang='+l0:'')}var a=document.getElementById('odr-app');if(!a)return;var l=lg();a.textContent=LB[l];a.href='https://www.metropoleintheair.com/ou-dormir-a-roubaix?m='+mt()+(l!=='fr'?'&lang='+l:'')}
+document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('#odr-app'))upd()},true);
+setInterval(upd,1500);upd();
+// noms de marque protégés de la traduction automatique
+var RX=/([A-Za-zÀ-ÿ]+InTheAir)/;
+function prot(root){var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:function(n){if(!RX.test(n.nodeValue))return 2;var p=n.parentNode;if(!p||/^(SCRIPT|STYLE|TEXTAREA)$/.test(p.nodeName)||(p.closest&&p.closest('.notranslate')))return 2;return 1}}),L=[],n;while(n=w.nextNode())L.push(n);
+L.forEach(function(t){var parts=t.nodeValue.split(/([A-Za-zÀ-ÿ]+InTheAir)/),f=document.createDocumentFragment();parts.forEach(function(p,i){if(!p)return;if(i%2){var s=document.createElement('span');s.className='notranslate';s.setAttribute('translate','no');s.textContent=p;f.appendChild(s)}else f.appendChild(document.createTextNode(p))});t.parentNode.replaceChild(f,t)})}
+function go(){prot(document.body);new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(x){if(x.nodeType===1)prot(x);else if(x.nodeType===3&&x.parentNode)prot(x.parentNode)})})}).observe(document.body,{childList:true,subtree:true})}
+if(document.readyState!=='loading')go();else document.addEventListener('DOMContentLoaded',go);
+})();</script>
+</body>
+</html>

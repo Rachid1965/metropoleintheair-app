@@ -1,7 +1,7 @@
 {
  "name": "MetropoleInTheAir",
  "short_name": "InTheAir",
- "description": "L'air du temps dans votre ville : Lille, Lyon, Bruxelles",
+ "description": "Le guide des sorties de Paris, Londres, Bruxelles, Lille et Lyon",
  "lang": "fr",
  "start_url": "./?source=app",
  "scope": "./",
