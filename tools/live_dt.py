@@ -252,6 +252,7 @@ def build(slug, m, key):
     raw = all_objects(m, key)
     if SAMPLE:
         json.dump(raw[:3], open(os.path.join(OUT, '_sample_%s.json' % slug), 'w'), ensure_ascii=False, indent=1)
+        print('ECHANTILLON', json.dumps(raw[0], ensure_ascii=False)[:12000])
     events, places, seen = [], {}, set()
     stats = {'fiches': len(raw), 'hors_villes': 0, 'sans_lieu': 0, 'sans_date': 0, 'passees': 0, 'doublons': 0}
     outside = {}
@@ -343,7 +344,7 @@ def main():
         json.dump(out, open(path, 'w'), ensure_ascii=False, separators=(',', ':'))
         print('  ', json.dumps(out['stats'], ensure_ascii=False))
         ok = True
-    return 0 if ok else 1
+    return 0 if (ok or SAMPLE) else 1
 
 
 if __name__ == '__main__':
