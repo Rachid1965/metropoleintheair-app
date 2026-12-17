@@ -95,9 +95,12 @@ body.offline #off{display:block}
 .mets .nx{margin:12px 0 8px;font-size:13.5px;color:var(--cream);opacity:.95}.mets .nx b{color:var(--gold);font-weight:600}
 .mets .sx{grid-template-columns:repeat(4,1fr)}.mets .sx button{border-style:dashed;background:rgba(255,255,255,.03)}.mets .sx .nm{font-size:14px}
 @media(max-width:700px){.mets .eg,.mets .sx{grid-template-columns:repeat(2,1fr)}}
-.soon{max-width:760px;margin:34px auto 0;padding:0 20px}
-.soon .bx{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
-.soon h2{font-size:clamp(26px,3.6vw,34px);margin-bottom:8px}
+.soon{max-width:560px;margin:16px auto 0;padding:0 16px}
+.soon .bx{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.soon h2{font-size:20px;margin-bottom:4px}
+.soon p{font-size:14px;margin:4px 0}
+.soon form{margin-top:8px!important}
+.soon .note{font-size:12px!important;margin:6px 0 0}
 .soon form{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
 .soon input{font:inherit;font-size:16px;min-height:44px;flex:1 1 240px;border-radius:8px;border:1px solid var(--line);padding:0 12px;background:var(--bg);color:var(--ink)}
 .soon button{font:inherit;font-size:16px;min-height:44px;padding:0 18px;border-radius:8px;border:0;background:#e9c46a;color:#0b1d3a;font-weight:600;cursor:pointer}
@@ -782,6 +785,31 @@ const mets=document.getElementById('mets');
 const ICO={paris:'🗼',londres:'🎡',bruxelles:'🏛️',lille:'⚜️',lyon:'🦁',strasbourg:'🥨',toulouse:'✈️',bordeaux:'🍷',nantes:'🐘'};
 const MSB={fr:{paris:'Paris et petite couronne',londres:'Westminster, Soho, Camden…',bruxelles:'Brussel · 19 communes',lille:'Lille, Roubaix, Tourcoing…',lyon:'Lyon, Villeurbanne…',soon:'Bientôt · prévenez-moi',nx1:'D\u2019autres métropoles sont déjà sur la piste d\u2019envol…',nx2:'Prochaines escales :'},en:{paris:'Paris and inner suburbs',londres:'Westminster, Soho, Camden…',bruxelles:'Bruxelles · 19 municipalities',lille:'Lille, Roubaix, Tourcoing…',lyon:'Lyon, Villeurbanne…',soon:'Coming soon · notify me',nx1:'Other cities are already on the runway…',nx2:'Next stops:'},nl:{paris:'Parijs en de eerste gordel',londres:'Westminster, Soho, Camden…',bruxelles:'Bruxelles · 19 gemeenten',lille:'Lille, Roubaix, Tourcoing…',lyon:'Lyon, Villeurbanne…',soon:'Binnenkort · houd me op de hoogte',nx1:'Andere steden staan al klaar op de startbaan…',nx2:'Volgende bestemmingen:'}};
 const MSL=MSB[LANG]||MSB.fr;
+// 17/12 : fenêtre « Prévenez-moi » (même code que l'injection du site, script ita-pm)
+window.itaPM=window.itaPM||function(name,key,L){
+var X={fr:{t:' : bientôt !',p:'Laissez votre e-mail : nous vous écrirons une seule fois, le jour où cette édition ouvre. Chaque inscription compte comme un vote.',ph:'votre@e-mail.fr',b:'Prévenez-moi',ok:'Merci ! Nous vous écrirons le jour de l\u2019ouverture.',oka:'Merci ! La page du site s\u2019ouvre pour enregistrer votre inscription.',bad:'Adresse e-mail incomplète.',er:'L\u2019envoi n\u2019a pas abouti. Réessayez dans un instant.',x:'Fermer',w:'Envoi…',n:'Votre adresse ne sert qu\u2019à cela.'},
+en:{t:': coming soon!',p:'Leave your e-mail: we\u2019ll write once, the day this edition opens. Every sign-up counts as a vote.',ph:'your@e-mail.com',b:'Notify me',ok:'Thank you! We\u2019ll write the day it opens.',oka:'Thank you! The website opens to record your sign-up.',bad:'Incomplete e-mail address.',er:'Sending failed. Please try again in a moment.',x:'Close',w:'Sending…',n:'Your address is used for this only.'},
+nl:{t:': binnenkort!',p:'Laat uw e-mail achter: we schrijven u één keer, op de dag dat deze editie opent. Elke inschrijving telt als een stem.',ph:'uw@e-mail.be',b:'Houd me op de hoogte',ok:'Bedankt! We schrijven u op de openingsdag.',oka:'Bedankt! De website opent om uw inschrijving te registreren.',bad:'Onvolledig e-mailadres.',er:'Verzenden mislukt. Probeer het zo meteen opnieuw.',x:'Sluiten',w:'Verzenden…',n:'Uw adres dient alleen hiervoor.'}}[L]||null;
+if(!X){L='fr';return window.itaPM(name,key,'fr')}
+if(!document.getElementById('itapm-css')){var c=document.createElement('style');c.id='itapm-css';c.textContent='#itapm{position:fixed;inset:0;z-index:2147483000;background:rgba(6,14,30,.72);display:grid;place-items:center;padding:16px;font-family:Inter,system-ui,-apple-system,sans-serif}#itapm .bx{position:relative;width:min(420px,100%);background:linear-gradient(170deg,#0b1d3a,#16376b);color:#f5ecd6;border:1px solid rgba(233,196,106,.6);border-radius:18px;padding:22px 20px 18px;box-shadow:0 18px 50px rgba(0,0,0,.45)}#itapm h3{font-family:Georgia,serif;font-size:21px;line-height:1.25;margin:0 30px 8px 0;color:#fff}#itapm h3 b{color:#e9c46a}#itapm p{font-size:14.5px;line-height:1.45;margin:0 0 14px;color:#f5ecd6}#itapm form{display:flex;flex-wrap:wrap;gap:8px}#itapm input{flex:1 1 200px;min-width:0;min-height:46px;border-radius:12px;border:0;padding:0 14px;font-size:16px;color:#0b1d3a;background:#fbf8f1}#itapm button.go{min-height:46px;border-radius:23px;border:0;padding:0 18px;background:#e9c46a;color:#0b1d3a;font-weight:700;font-size:15px;cursor:pointer}#itapm .x{position:absolute;top:8px;right:10px;background:none;border:0;color:#f5ecd6;font-size:26px;line-height:1;cursor:pointer;padding:4px 8px}#itapm .ms{font-size:14px;margin-top:10px;min-height:1em}#itapm .ms.ok{color:#e9c46a;font-weight:600}#itapm .nt{font-size:12px;opacity:.7;margin:10px 0 0}';document.head.appendChild(c)}
+var old=document.getElementById('itapm');if(old)old.remove();
+var o=document.createElement('div');o.id='itapm';o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');
+o.innerHTML='<div class="bx"><button type="button" class="x" aria-label="'+X.x+'">×</button><h3>✈ <b></b><span></span></h3><p></p><form novalidate><input type="email" autocomplete="email" required><button type="submit" class="go"></button></form><div class="ms" aria-live="polite"></div><p class="nt"></p></div>';
+o.querySelector('h3 b').textContent=name;o.querySelector('h3 span').textContent=X.t;o.querySelector('.bx>p').textContent=X.p;var inp=o.querySelector('input');inp.placeholder=X.ph;inp.setAttribute('aria-label',X.ph);o.querySelector('.go').textContent=X.b;o.querySelector('.nt').textContent=X.n;
+document.body.appendChild(o);setTimeout(function(){inp.focus()},50);
+var ms=o.querySelector('.ms'),fm=o.querySelector('form'),busy=false;
+function close(){o.remove();window.removeEventListener('message',onm);document.removeEventListener('keydown',onk)}
+function onk(e){if(e.key==='Escape')close()}document.addEventListener('keydown',onk);
+o.addEventListener('click',function(e){if(e.target===o||e.target.closest('.x'))close()});
+function done(ok){busy=false;var fr=document.getElementById('itapm-fr');if(fr)fr.remove();if(ok){fm.style.display='none';ms.className='ms ok';ms.textContent=X.ok}else{ms.className='ms';ms.textContent=X.er;fm.querySelector('.go').disabled=false}}
+function onm(e){if(!e.data||!e.data.ita)return;if(e.data.ita==='ita-pm-ok')done(true);else if(e.data.ita==='ita-pm-err')done(false)}
+window.addEventListener('message',onm);
+fm.addEventListener('submit',function(e){e.preventDefault();if(busy)return;var v=inp.value.trim();if(!/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(v)){ms.className='ms';ms.textContent=X.bad;inp.focus();return}
+var u='/prevenez-moi?auto=1&e='+encodeURIComponent(v)+'&m='+encodeURIComponent(key||'')+(L!=='fr'?'&lang='+L:'');
+if(/(^|\.)metropoleintheair\.com$/.test(location.hostname)&&!/^app\./.test(location.hostname)){busy=true;fm.querySelector('.go').disabled=true;ms.className='ms';ms.textContent=X.w;var f=document.createElement('iframe');f.id='itapm-fr';f.src=u;f.setAttribute('aria-hidden','true');f.style.cssText='position:absolute;width:1px;height:1px;opacity:0;border:0;left:-9999px';document.body.appendChild(f);setTimeout(function(){if(busy)done(false)},20000)}
+else{window.open('https://www.metropoleintheair.com'+u,'_blank','noopener');fm.style.display='none';ms.className='ms ok';ms.textContent=X.oka}})};
+
+const PMG=k=>window.itaPM(T(MT[k][0]),k,LANG);
 const mtile=(k,sb)=>'<button type="button" data-m="'+k+'" aria-pressed="'+(k===metro)+'"><span class="fl">'+(ICO[k]||'✦')+'</span><span class="nm">'+esc(T(MT[k][0]))+'</span><span class="sb">'+esc(sb)+'</span></button>';
 mets.insertAdjacentHTML('beforeend','<div class="eg">'+Object.keys(MT).filter(k=>!MT[k][2]).map(k=>mtile(k,MSL[k]||'')).join('')+'</div><div class="nx">✈ <b>'+esc(MSL.nx1)+'</b> '+esc(MSL.nx2)+'</div><div class="eg sx">'+['strasbourg','toulouse','bordeaux','nantes'].map(k=>mtile(k,MSL.soon)).join('')+'</div>');
 const cb=document.getElementById('cities');
@@ -1301,11 +1329,11 @@ city='';cb.innerHTML=cityBtns();fv.innerHTML='<option value="">'+T('Toute la mé
 const n=MT[m][0],vs=MT[m][1]||[];
 sub.textContent=(LANG==='en'?'What\u2019s in the air \u2013 ':LANG==='nl'?'Wat er leeft \u2013 ':'L\u2019air du temps \u2013 ')+T(n);dt.textContent=T('Édition à venir');frl.textContent=m==='kortrijk'?T('Édition prévue en néerlandais et en français'):T('Édition prévue en français');
 cb.innerHTML=vs.map(v=>`<button type="button" aria-pressed="false" disabled>${esc(v)}</button>`).join('');
-document.getElementById('soonT').textContent=LANG==='en'?'No edition yet for '+T(n):LANG==='nl'?'Nog geen editie voor '+T(n):'Pas encore d\u2019édition pour '+(MT[m][2]?n:'la '+n.replace(/^Courtrai/,'région de Courtrai'));
+document.getElementById('soonT').textContent=LANG==='en'?'No edition yet for '+T(n):LANG==='nl'?'Nog geen editie voor '+T(n):'Pas encore d\u2019édition pour '+(/^Métropole/.test(n)?'la '+n:m==='kortrijk'?'la région de Courtrai':n);
 document.getElementById('soonP').textContent=vs.length?T('Les villes ci-dessus seront couvertes quand l\u2019édition ouvrira. Laissez votre e-mail pour être prévenu.'):T("Inscrivez-vous pour être prévenu de l’ouverture de cette édition.");
 document.getElementById('wlok').hidden=true}
-mets.addEventListener('click',e=>{const b=e.target.closest('button');if(b)setMetro(b.dataset.m)});
-document.getElementById('wl').addEventListener('submit',e=>{e.preventDefault();location.href='/prevenez-moi'+(LANG!=='fr'?'?lang='+LANG:'')});
+mets.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(MT[b.dataset.m]&&MT[b.dataset.m][2]){e.stopImmediatePropagation();PMG(b.dataset.m);return}setMetro(b.dataset.m)});
+document.getElementById('wl').addEventListener('submit',e=>{e.preventDefault();PMG(metro)});
 svg.addEventListener('click',e=>{const t=e.target.closest('[data-p],[data-r],[data-c]');if(!t)return;if(t.dataset.p)pinPlace(t.dataset.p);else if(t.dataset.r)pinResto(t.dataset.r);else setCity(t.dataset.c)});
 ['fv','fd','fm','ft','fg','ff'].forEach(id=>document.getElementById(id).addEventListener('change',()=>{if(id==='fv'){setCity(fv.value)}else renderSearch()}));
 document.getElementById('fq').addEventListener('input',renderSearch);document.getElementById('res').addEventListener('click',e=>{const b=e.target.closest('.kwo');if(b){setMetro(b.dataset.m);document.getElementById('recherche').scrollIntoView()}});
