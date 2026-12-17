@@ -18,6 +18,6 @@ function merge(m,j){const d=DS[m];if(!d||!j||!Array.isArray(j.events))return 0;
   if(r[9]&&longT.some(t=>SIM(t,r[2])))return;
   d.E.push([r[0],r[1],r[2],k,r[4],r[5],r[6],r[7],1,r[9]||'',r[10]||'',r[11]||'']);(byD[r[0]]=byD[r[0]]||[]).push(r[2]);n++});
  d.live=j.generated;return n}
-LIVE.forEach(m=>{fetch(BASE+'data/live/'+m+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{try{const n=merge(m,j);if(!n)return;delete _LC[m];window.itaLive=(window.itaLive||{});window.itaLive[m]=n;if(metro!==m)return;if(LANG==='fr'){renderAll()}else{const c=city;setMetro(m);if(c&&typeof setCity==='function')setCity(c)}}catch(e){console.warn('live',e)}}).catch(()=>{})});
+LIVE.forEach(m=>{fetch(BASE+'data/live/'+m+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{try{const n=merge(m,j);if(!n)return;delete _LC[m];window.itaLive=(window.itaLive||{});window.itaLive[m]=n;if(metro!==m)return;if(LANG==='fr'){renderAll()}else{const c=city,q=location.search;setMetro(m);if(c&&typeof setCity==='function')setCity(c);try{history.replaceState(null,'',location.pathname+q)}catch(e){}}}catch(e){console.warn('live',e)}}).catch(()=>{})});
 })();
 /* LIVE:END */
