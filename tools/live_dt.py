@@ -145,7 +145,7 @@ KW_RULES = [
     ('sport', r'\bcourse\b|match|tournoi|sport|marathon|trail|randonn'),
     ('expo', r'expo|mus[eé]e|visite'),
     ('atel', r'atelier|conf[eé]rence|rencontre|lecture|stage'),
-    ('fete', r'march[eé]|f[eê]te|festival|brocante|braderie|carnaval'),
+    ('fete', r'march[eé]|f[eê]te|festival|brocante|braderie|carnaval|\\bpuces\\b|vide-grenier'),
     ('spec', r'concert|th[eé][aâ]tre|spectacle|danse|op[eé]ra|cirque|humour|stand'),
 ]
 
@@ -305,6 +305,12 @@ def build(slug, m, key):
         title = lang_text(o.get('rdfs:label') or o.get('label'), 'fr')
         if not title:
             continue
+        # marchés alimentaires ordinaires (hebdomadaires) : trop nombreux, peu utiles dans un guide de sorties
+        if re.match(r'^(march[eé]|halles?)\b', title, re.I) and not re.search(
+                r'no[eë]l|cr[ée]ateur|livre|\bart|puces|brocante|antiquit|wazemmes|nocturne|gourmand|terroir|producteurs', title, re.I):
+            if len([x for x in (o.get('takesPlaceAt') or [])]) > 8:
+                stats['marches'] = stats.get('marches', 0) + 1
+                continue
         pl = place_of(o, m)
         if not pl:
             stats['sans_lieu'] += 1; continue
