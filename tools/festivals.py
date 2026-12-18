@@ -4,7 +4,7 @@
 La liste date de 2019 (festivals ayant eu lieu en 2019, au moins deux éditions, plus d'une journée) et ne donne qu'une période,
 pas de dates : ce fichier sert seulement de liste à vérifier par la tâche « 3 fois par jour » (site du festival → dates 2027 →
 ajout aux temps forts / à l'agenda). Rien n'est affiché tel quel dans le guide.
-Produit data/guide/festivals_reperage.json : {"source":…, "editions": {edition: [[nom, commune, discipline, période, site, lat, lon], …]}}.
+Produit data/guide/_festivals_reperage.json : {"source":…, "editions": {edition: [[nom, commune, discipline, période, site, lat, lon], …]}}.
 """
 import csv
 import io
@@ -46,7 +46,7 @@ def main():
     doc = {'source': "Liste des festivals en France – ministère de la Culture (France Festivals / Cepel / DEPS), data.gouv.fr, Licence Ouverte ; "
                      "recensement 2019, périodes seulement : à vérifier sur le site de chaque festival avant toute publication",
            'editions': out}
-    with open('data/guide/festivals_reperage.json', 'w', encoding='utf-8') as f:
+    with open('data/guide/_festivals_reperage.json', 'w', encoding='utf-8') as f:
         json.dump(doc, f, ensure_ascii=False, separators=(',', ':'))
     print({k: len(v) for k, v in out.items()})
 
