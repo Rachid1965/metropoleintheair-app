@@ -27,8 +27,12 @@ def main():
     raw = urllib.request.urlopen(req, timeout=120).read().decode('utf-8-sig')
     rows = list(csv.reader(io.StringIO(raw), delimiter=';'))
     head, rows = rows[0], rows[1:]
-    ix = {h: i for i, h in enumerate(head)}
-    g = ix.get('Géocodage xy')
+    ix = {h.strip().lstrip('\ufeff'): i for i, h in enumerate(head)}
+    # positions de secours (colonnes du fichier au 27/08/2025)
+    for k, v in (('Nom du festival', 0), ('Commune principale de déroulement', 4), ('Site internet du festival', 14),
+                 ('Discipline dominante', 18), ('Période principale de déroulement du festival', 25), ('Géocodage xy', 28)):
+        ix.setdefault(k, v)
+    g = ix['Géocodage xy']
     out = {k: [] for k in CENTRES}
     for r in rows:
         try:
