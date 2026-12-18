@@ -495,6 +495,15 @@ def build(slug, m, key):
         if rows:
             places[pk] = pv
     seen_t = {(k[0], k[1]) for k in seen}
+    src = 'DATAtourisme (Licence Ouverte Etalab 2.0)'
+    if slug == 'paris':  # 19/12/2026 : agenda « Que faire à Paris ? » de la Ville de Paris (open data, ODbL)
+        try:
+            import live_qfap
+            from zoneinfo import ZoneInfo
+            live_qfap.rows(m, events, places, seen_t, stats, today, horizon, zone_of, norm, ZoneInfo('Europe/Paris'))
+            src += ' ; Que faire à Paris ? – Ville de Paris (ODbL : ce fichier est diffusé sous Open Database License)'
+        except Exception as e:  # noqa: BLE001
+            print('  Que faire à Paris ÉCHEC', e)
     oa_rows(slug, m, events, places, seen_t, stats, today, horizon)
     events.sort(key=lambda r: (r[0], r[1] or '99', r[2]))
     st_list = stations(m, slug)
@@ -510,7 +519,7 @@ def build(slug, m, key):
     stats['rendez_vous'] = len(events); stats['lieux'] = len(places)
     stats['communes_hors_edition'] = dict(sorted(outside.items(), key=lambda x: -x[1])[:15])
     out = {'generated': dt.datetime.now(dt.timezone.utc).isoformat(timespec='minutes'), 'metro': slug,
-           'source': 'DATAtourisme (Licence Ouverte Etalab 2.0)', 'events': events, 'places': places, 'st': st,
+           'source': src, 'events': events, 'places': places, 'st': st,
            'stats': stats}
     return out
 
