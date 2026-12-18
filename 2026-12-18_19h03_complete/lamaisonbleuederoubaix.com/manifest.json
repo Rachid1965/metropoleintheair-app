@@ -1,0 +1,641 @@
+{
+ "date_utc": "2026-12-18T18:03:36Z",
+ "fichiers": {
+  "sitemap.xml": {
+   "url": "https://www.lamaisonbleuederoubaix.com/sitemap.xml",
+   "statut": 200,
+   "octets": 56001,
+   "sha256": "f28ed8f16ab67e097f1597c9ceab228bc47e045accf89bb34f69a068d3516dbe"
+  },
+  "robots.txt": {
+   "url": "https://www.lamaisonbleuederoubaix.com/robots.txt",
+   "statut": 200,
+   "octets": 1521,
+   "sha256": "5afad0e90b159e73be4362849aa4a69886990b7d3baeae0fd3fb1dc012c9b0c7"
+  },
+  "pages/roubaixintheair.html": {
+   "url": "https://www.lamaisonbleuederoubaix.com/roubaixintheair",
+   "statut": 200,
+   "octets": 178324,
+   "sha256": "b79899f55acca6d542f65e10ed4349477418f1127632d8c7872581b5bacb667e"
+  },
+  "pages/roubaixintheair__nl-nr1-15-29-december-2026.html": {
+   "url": "https://www.lamaisonbleuederoubaix.com/roubaixintheair/nl-nr1-15-29-december-2026",
+   "statut": 200,
+   "octets": 209612,
+   "sha256": "e5f553ce2a6cf0a9f13844257014ff18ca6712b6c382e2d5fb3dde1a70b75d0e"
+  },
+  "pages/roubaixintheair__en-no1-15-29-december-2026.html": {
+   "url": "https://www.lamaisonbleuederoubaix.com/roubaixintheair/en-no1-15-29-december-2026",
+   "statut": 200,
+   "octets": 227199,
+   "sha256": "ee71cca3165dadd4e37975713aa157fd9c9f6d28f5a878f46d2d4d9697e932c4"
+  },
+  "pages/roubaixintheair__n1-du-15-au-29-decembre-2026.html": {
+   "url": "https://www.lamaisonbleuederoubaix.com/roubaixintheair/n1-du-15-au-29-decembre-2026",
+   "statut": 200,
+   "octets": 210156,
+   "sha256": "ff2e991cca69b495aa121bcce03177d959c5856be238f2e3c1ee38374f1551f5"
+  },
+  "pages/home.html": {
+   "url": "https://www.lamaisonbleuederoubaix.com/home",
+   "statut": 200,
+   "octets": 335365,
+   "sha256": "e77f1e1c2de54bde11977eff23315aa270da9c111bd44505654456f700054357"
+  },
+  "pages/about.html": {
+   "url": "https://www.lamaisonbleuederoubaix.com/about",
+   "statut": 200,
+   "octets": 203193,
+   "sha256": "1d5ffb2b34beb4646c54a88a5b16b35a3f53e6e9a53320190ea7b59a4c3052af"
+  },
+  "pages/contact.html": {
+   "url": "https://www.lamaisonbleuederoubaix.com/contact",
+   "statut": 200,
+   "octets": 211038,
+   "sha256": "f9e10f62eb76388bf1cb03334cfa94de09e76575cd4b37c1b377ad028a6425f7"
+  },
+  "pages/mentions-legales.html": {
+   "url": "https://www.lamaisonbleuederoubaix.com/mentions-legales",
+   "statut": 200,
+   "octets": 147333,
+   "sha256": "18fd2b70ace79bbd1ced0fea0147c307873fbbbb357a540f1361877e0e626c56"
+  },
+  "pages/questions-frequentes.html": {
+   "url": "https://www.lamaisonbleuederoubaix.com/questions-frequentes",
+   "statut": 200,
+   "octets": 176592,
+   "sha256": "1722a18decbf2052bf43cd9a0d7472c23773b4791e40eef670d88f36ad8336cc"
+  },
+  "pages/english.html": {
+   "url": "https://www.lamaisonbleuederoubaix.com/english",
+   "statut": 200,
+   "octets": 149382,
+   "sha256": "60e63762bfeb64770f135a6b86842ddf518474c337343c9837deb5479da41bcb"
+  },
+  "pages/english-shared-house.html": {
+   "url": "https://www.lamaisonbleuederoubaix.com/english-shared-house",
+   "statut": 200,
+   "octets": 172101,
+   "sha256": "e24e70b040932d6ce9c4ff6345882fc79d9e530ea072f6244371a89813883828"
+  },
+  "pages/english-faq.html": {
+   "url": "https://www.lamaisonbleuederoubaix.com/english-faq",
+   "statut": 200,
+   "octets": 146917,
+   "sha256": "ddec9ca8ad894f6156272ef30abc9cd15f294c8a96fb76cd46496b042134388d"
+  },
+  "pages/english-contact.html": {
+   "url": "https://www.lamaisonbleuederoubaix.com/english-contact",
+   "statut": 200,
+   "octets": 145600,
+   "sha256": "57efb26feaf8eb75986ae922d8c168ad607ebed36b58f4cdd0b756b89c4e3298"
+  },
+  "pages/avis.html": {
+   "url": "https://www.lamaisonbleuederoubaix.com/avis",
+   "statut": 200,
+   "octets": 200053,
+   "sha256": "3b99484701852880b09ff959bd985fe770c45c91af2604c1d0cbed92bee1d83f"
+  },
+  "pages/abonnement-roubaixintheair.html": {
+   "url": "https://www.lamaisonbleuederoubaix.com/abonnement-roubaixintheair",
+   "statut": 200,
+   "octets": 154936,
+   "sha256": "9a6728a08343774f1e6348d0da4fd2a931b7bf49216c070059cf56a28232e157"
+  },
+  "pages/ou-dormir-a-roubaix.html": {
+   "url": "https://www.lamaisonbleuederoubaix.com/ou-dormir-a-roubaix",
+   "statut": 200,
+   "octets": 149516,
+   "sha256": "adee1f09308ecc61b5d85c6d15cc1cc04ca256568631a06d71e58ffb5d52d52e"
+  },
+  "pages/metropoleintheair.html": {
+   "url": "https://www.lamaisonbleuederoubaix.com/metropoleintheair",
+   "statut": 200,
+   "octets": 146039,
+   "sha256": "d4f1da75bd68b69340cdd123b30313f028408b321d403e0225fcfb0e021fa6ec"
+  },
+  "pages/boutique.html": {
+   "url": "https://www.lamaisonbleuederoubaix.com/boutique",
+   "statut": 200,
+   "octets": 571378,
+   "sha256": "98ff1c0b8b1e80d5382dd7525d5e2b15c005dd576feb4e69288c389f8a850426"
+  },
+  "pages/boutique__p__colocation3personnes.html": {
+   "url": "https://www.lamaisonbleuederoubaix.com/boutique/p/colocation3personnes",
+   "statut": 503,
+   "octets": 1590,
+   "sha256": "985a99cbd192dc0c1fd3f0f9e5d2a53d31eeb440b1d75711abfd459876abf775"
+  },
+  "pages/boutique__p__chambre-la-paris-colocation-roubaix.html": {
+   "url": "https://www.lamaisonbleuederoubaix.com/boutique/p/chambre-la-paris-colocation-roubaix",
+   "statut": 200,
+   "octets": 256047,
+   "sha256": "ac27d6aa2b013edb0af6e451201e65cf093ac578fcb9393c472dedc5e6c77d48"
+  },
+  "pages/boutique__p__chambre-la-piscine-colocation-roubaix.html": {
+   "url": "https://www.lamaisonbleuederoubaix.com/boutique/p/chambre-la-piscine-colocation-roubaix",
+   "statut": 200,
+   "octets": 255925,
+   "sha256": "5cebd73f70decaa5fcc4f6736296e18a71dbd018f3bc3d07b2bc673673a64b7d"
+  },
+  "pages/boutique__p__chambre-la-parc-barbieux-colocation-roubaix.html": {
+   "url": "https://www.lamaisonbleuederoubaix.com/boutique/p/chambre-la-parc-barbieux-colocation-roubaix",
+   "statut": 200,
+   "octets": 257058,
+   "sha256": "e4883dbdae4c5e048b514e9594f1350e0b356f594c0b80b3f8b6d207efd6860e"
+  },
+  "pages/boutique__p__chambre-la-colisee-colocation-roubaix.html": {
+   "url": "https://www.lamaisonbleuederoubaix.com/boutique/p/chambre-la-colisee-colocation-roubaix",
+   "statut": 200,
+   "octets": 233251,
+   "sha256": "57966a2ce0fcd7c1b0b7982c538f79a0607b99c0944276e4a56a9c19b62318b1"
+  },
+  "pages/boutique__p__appartement-la-condition-publique.html": {
+   "url": "https://www.lamaisonbleuederoubaix.com/boutique/p/appartement-la-condition-publique",
+   "statut": 200,
+   "octets": 220081,
+   "sha256": "7ce9e228d27083503ce2bfeeb13175639bfeb2043436a5c8b205b6d2fa8adbee"
+  },
+  "pages/boutique__p__studio-la-cave-aux-potes.html": {
+   "url": "https://www.lamaisonbleuederoubaix.com/boutique/p/studio-la-cave-aux-potes",
+   "statut": 200,
+   "octets": 202292,
+   "sha256": "0ae8e6760add09c59ddc4f1d99bcf3540e03d82a4e2b5579e77dc6baa7cd8b27"
+  },
+  "pages/boutique__p__grand-studio-la-manufacture.html": {
+   "url": "https://www.lamaisonbleuederoubaix.com/boutique/p/grand-studio-la-manufacture",
+   "statut": 200,
+   "octets": 197341,
+   "sha256": "7c814ab60e73f223de28b78931ab1f11e99eaa90d0898554903e2ba3f9ef2665"
+  },
+  "pages/accueil.html": {
+   "url": "https://www.lamaisonbleuederoubaix.com/",
+   "statut": 200,
+   "octets": 336557,
+   "sha256": "510e071af11e950f4bfff9dcaaf99910854e1ed774b4a3d0635216ff9f5273ed"
+  },
+  "site.css": {
+   "url": "https://static1.squarespace.com/static/versioned-site-css/69db63a32d2df76dd6f26d21/34/5c5a519771c10ba3470d8101/69db63a32d2df76dd6f26d2a/1863/site.css?nocustom=true",
+   "statut": 200,
+   "octets": 1289306,
+   "sha256": "41de577ada52974e3d8c9a8577f56beee604a0a6f575fdc72a4e5f1bd948a12d"
+  },
+  "images/f42e52_WhatsApp_Image_2026-08-29_at_22.20.3_28_28_28.jpeg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/005bced5-f4a1-443c-8e89-f47f31dfe425/WhatsApp+Image+2026-08-29+at+22.20.3%28%28%28.jpeg",
+   "statut": 200,
+   "octets": 120151,
+   "sha256": "75c75e9b57e5d5e369d477f98f85dddf8b2cbedaad60cb381845cc30be112763"
+  },
+  "images/d70f53_WhatsApp_Image_2026-04-01_at_17.02.11__284_29.jpeg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/02f30dad-dd4c-435b-882f-bda4f3000bd9/WhatsApp+Image+2026-04-01+at+17.02.11+%284%29.jpeg",
+   "statut": 200,
+   "octets": 364492,
+   "sha256": "389e92bf8a06d2816e35d3eaabb1acc01be611949aa17da61fb06890ca845bda"
+  },
+  "images/883a65_Le_Colis_C3_A9e-1.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/03b1228b-cf8b-4b81-85da-6ae307f6d909/Le+Colis%C3%A9e-1.jpg",
+   "statut": 200,
+   "octets": 131391,
+   "sha256": "8ae89021b6a14fb536bdd23a49d0a5269191eaaa8445199108cd190a55bc8186"
+  },
+  "images/1a26b5_Sdb.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/0934e676-0158-40f8-adc8-0f10bf4f5e93/Sdb.jpg",
+   "statut": 200,
+   "octets": 117327,
+   "sha256": "76bace1228fa90609f73de1c5cd21d7b1b219754df574d9884b7fcf6f3c044b9"
+  },
+  "images/ae29f6_Le_Parc_Barbieux6.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/0b980545-f4ad-45d4-af5a-82544815d037/Le_Parc_Barbieux6.jpg",
+   "statut": 200,
+   "octets": 205202,
+   "sha256": "b9ed0c8926cc546e3517ccb458f91dd95d3f058764b2f26bb4554c7cc3c68cb8"
+  },
+  "images/9651b7_LMBR_Appartement_La_Condition_Publique.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/0e663173-ee57-44a1-919c-23c440585ad2/LMBR_Appartement_La_Condition_Publique.jpg",
+   "statut": 200,
+   "octets": 222705,
+   "sha256": "2bba359d3ca286106736066598e37d30df936ab372703dabbdee565d45c1acd6"
+  },
+  "images/fb2dd9_La_Parc_barbieux__281_29.png": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/10cd55af-7a6f-489c-baae-a6423a284958/La+Parc+barbieux+%281%29.png",
+   "statut": 200,
+   "octets": 3319508,
+   "sha256": "ca30351e09bb41e14f5daf9b79c0db5e01d5a3aed8f69cafd7fd7c60652f95b3"
+  },
+  "images/c8e3d7_avis-aleksa.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/1271097b-7446-4a3a-a185-e19ff1c23688/avis-aleksa.jpg",
+   "statut": 200,
+   "octets": 191624,
+   "sha256": "aa17ddaaffc77eaea4916efde4ae2566ae45b048396f4d378de768734cfdcafc"
+  },
+  "images/1eb98e_P1200483.png": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/1325c373-3fc5-4c1b-9f7b-a33a1b4fce89/P1200483.png",
+   "statut": 200,
+   "octets": 1713420,
+   "sha256": "fa515f65405f21be1344a09a7646a27386c1eb6b4587d67737b429494eb6cd67"
+  },
+  "images/5360c8_IMG20210126135012.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/1367e708-6221-4716-a6d4-64fe1cf3dcb1/IMG20210126135012.jpg",
+   "statut": 200,
+   "octets": 354240,
+   "sha256": "1007b8eb7306ac0af30fb1b60be191229e9dfbf7bb31c00084979fcdc160b18e"
+  },
+  "images/82492d_Hall.webp": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/1ec3a016-e037-48e8-89ae-13ea0cf8ea05/Hall.webp",
+   "statut": 200,
+   "octets": 73924,
+   "sha256": "a06bcc64037f78a9d9b8bd71fe834ebe6ca406b8a96b64498b42fa5a6c6641ec"
+  },
+  "images/240ce2_Sdb-rdc-2.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/2379ea1a-219a-437e-acab-8d6954468df6/Sdb-rdc-2.jpg",
+   "statut": 200,
+   "octets": 349986,
+   "sha256": "a764b896493e385d5c1b8900f6e194e3dbf10e7c8ca6cea8d1543bc816e1aa25"
+  },
+  "images/29299a_Porche__284_29.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/25fb38d3-fa76-48e5-98f2-422e239703b4/Porche+%284%29.jpg",
+   "statut": 200,
+   "octets": 218003,
+   "sha256": "97404ebc127d1d4729329c9f7367a0410caf0ab4633faf57cb01bdf5b527f329"
+  },
+  "images/22f6ac_Porche__285_29.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/29729091-8861-43f8-837e-1d6dc92bfdcc/Porche+%285%29.jpg",
+   "statut": 200,
+   "octets": 236286,
+   "sha256": "2bdaba49d72eece270f79040e363805e1a8a76f5f196ac1fc988647c473c36ce"
+  },
+  "images/57185b_IMG20201116125825_-_Copie.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/2b4545dd-52e8-46bc-85a0-436a6bbf8d11/IMG20201116125825+-+Copie.jpg",
+   "statut": 200,
+   "octets": 275045,
+   "sha256": "b0179c7608f52d0752fdede17c8c760b0914e95e0c79ec36526251e5e94c5feb"
+  },
+  "images/ae33ee_IMG20201023161650.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/3409ffb4-f3f4-465d-afc1-74c7fe8fbaca/IMG20201023161650.jpg",
+   "statut": 200,
+   "octets": 200295,
+   "sha256": "8f28eb303dfd7754eca95ce82bb559489c023f9ede246b1fa14088bb0d38fae2"
+  },
+  "images/852202_Fa_C3_A7ade.webp": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/3488b01d-8250-4fbd-8301-85fafd247a5e/Fa%C3%A7ade.webp",
+   "statut": 200,
+   "octets": 103304,
+   "sha256": "ba3cb49525df0e9a82941bc40d9e4c655518070795466472cced67698413e8e1"
+  },
+  "images/3bccaa_IMG20201023161631.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/3617fff6-cd53-40d8-820c-4605c9617d0e/IMG20201023161631.jpg",
+   "statut": 200,
+   "octets": 144539,
+   "sha256": "087508770f482ace8ce411a60f570c79994d22d2d1e0d4ac013ba003124a1010"
+  },
+  "images/a03037_IMG20201104175657.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/3627b37d-f838-4fc3-8b93-602fddd010a5/IMG20201104175657.jpg",
+   "statut": 200,
+   "octets": 256586,
+   "sha256": "5da3453c2f18def32134f5c0e17b1164f71cf757dd5fd8087ab3175b0cf0fdf8"
+  },
+  "images/9bf9ab_Le_Parc_Barbieux9.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/3e24c3a6-3d11-4903-8151-b087bd9bf718/Le_Parc_Barbieux9.jpg",
+   "statut": 200,
+   "octets": 168213,
+   "sha256": "f15daf912d04a363a07c0c3d36e58da4e5435a6d69aeca8cd0022ed961ba3d38"
+  },
+  "images/c2cef8_ead41a224d718a7897cbfcf6591117580bcb745d.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/410e1466-f0b0-4f11-bb49-44f51c93f398/ead41a224d718a7897cbfcf6591117580bcb745d.jpg",
+   "statut": 200,
+   "octets": 66932,
+   "sha256": "aac925594c02ebcdcb29f974facfa91ab8da8f7b2c3e7d7f6b6687f83dd707eb"
+  },
+  "images/f3b9c5_Bike2Dine.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/4158dbed-d0d1-404b-a878-bab24320ebba/Bike2Dine.jpg",
+   "statut": 200,
+   "octets": 144697,
+   "sha256": "9c4c2509f8ca6c055d093fd84f4de7d2a57f925dde6d85cafcc9d5c9888ac2b0"
+  },
+  "images/21fe68_IMG20201118135838.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/483f30ed-7010-4b75-8c3d-c5ec54b7fc67/IMG20201118135838.jpg",
+   "statut": 200,
+   "octets": 217180,
+   "sha256": "6af66be46187fca53a33bcd0645ddd1ede6fea449ae17a0221e22337f0709cd1"
+  },
+  "images/612fbb_Porche_Elargi.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/4cf83bee-5677-4021-a7b0-4eb5681d6932/Porche_Elargi.jpg",
+   "statut": 200,
+   "octets": 436684,
+   "sha256": "b595f5678a9e5e6da869f80315da291c6e9f97882ae6467d5ebb020d9d7ccef2"
+  },
+  "images/7e2326_2bde144febc99a9252d4ffd370c35dc17a2d871f.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/4d869eca-fe91-482a-9814-9a9e5e7c8db5/2bde144febc99a9252d4ffd370c35dc17a2d871f.jpg",
+   "statut": 200,
+   "octets": 28910,
+   "sha256": "834f03735835394b2287c1cf2452e0ec5cc8bf34c3fabab5d25d4158d0892946"
+  },
+  "images/16062d_Vue_Jardin.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/501b5979-906b-4dd9-9f3c-228376f91bbc/Vue_Jardin.jpg",
+   "statut": 200,
+   "octets": 330340,
+   "sha256": "8c27a8eb7ff2b16c3baf1e523c1fda23d50fd34c5bc81552c7454317b7fee530"
+  },
+  "images/fa98ba_Porche__282_29.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/5b561d25-42e4-492f-abd2-57a722f86896/Porche+%282%29.jpg",
+   "statut": 200,
+   "octets": 327946,
+   "sha256": "0bdb78dc2488bd6abca0a57bae142f55092dcf8e399237fd8e0069b510e0054c"
+  },
+  "images/b72238_IMG20201023161544.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/5fa4c8c7-e903-4259-851c-adf4563bcf9a/IMG20201023161544.jpg",
+   "statut": 200,
+   "octets": 189738,
+   "sha256": "43153610c9a3cbb0b67b53f3f64f32c7e8f57495ce1f9e8b6bf5d5d562f87747"
+  },
+  "images/305813_Porche__283_29.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/612b52f1-2042-46ba-84c2-42e0e7f387b6/Porche+%283%29.jpg",
+   "statut": 200,
+   "octets": 319502,
+   "sha256": "4e19ffa8b6619713273bc9312f2bd9c9d271fb8291cad4231892cc01d9b7114a"
+  },
+  "images/9701ab_Porche__281_29.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/6420d17b-3dec-4d2a-8706-8067a1b6eaee/Porche+%281%29.jpg",
+   "statut": 200,
+   "octets": 335046,
+   "sha256": "e8544a131965b9a34e235a309413b77523d4023ef6a19b01dbcb48fd54ba6ba6"
+  },
+  "images/a27d5b_Sam.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/6e3fb76a-700b-4ab1-8d3f-7ed368823e9f/Sam.jpg",
+   "statut": 200,
+   "octets": 298713,
+   "sha256": "dd2862080a867616b01ed7033d491ba4a09b327697bf643c0cc1b4fab1bc7750"
+  },
+  "images/64b365_La_Parc_barbieux__281_29.png": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/714d710c-87f4-4d3f-8952-800f7d5caf68/La+Parc+barbieux+%281%29.png",
+   "statut": 200,
+   "octets": 3319508,
+   "sha256": "ca30351e09bb41e14f5daf9b79c0db5e01d5a3aed8f69cafd7fd7c60652f95b3"
+  },
+  "images/dcbfd7_IMG20201118161942-1500.png": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/7643d272-a8fa-4e7a-b541-311b69c8f516/IMG20201118161942-1500.png",
+   "statut": 200,
+   "octets": 3188718,
+   "sha256": "ebb36826e5373b1c1ef43bde4c0c61dc4b5b7407d5363a7abdbea0f186831411"
+  },
+  "images/0e2710_avis-pierre-augustin.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/7680ce37-2fcf-4e07-a4d7-81a4e2c8ce1c/avis-pierre-augustin.jpg",
+   "statut": 200,
+   "octets": 187441,
+   "sha256": "94667e826fa86ecc9eac7dd1f592cd3ac5ee1012cf5887ea200d0b9910ad68b2"
+  },
+  "images/efd01c_Jardin-Terrasse__284_29.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/79603f99-b1da-4a94-8092-152521a9344d/Jardin-Terrasse+%284%29.jpg",
+   "statut": 200,
+   "octets": 463660,
+   "sha256": "397793d7f9c1d23b398f9275109e8f54af515811d48cfcd6b07017c2555c570d"
+  },
+  "images/4fa0df_Fen_C3_AAtre.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/89c13168-b631-49d8-bc91-fee6171f1acb/Fen%C3%AAtre.jpg",
+   "statut": 200,
+   "octets": 262527,
+   "sha256": "05fb471f9f47bcb9d4b5f81b11859f3159f5d32aa036532b30da0aa0fe02ad65"
+  },
+  "images/5b0370_Chambre_Le-Parc-Barbieux.png": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/89c6187a-f3c2-4057-806d-67d9ff71537c/Chambre_Le-Parc-Barbieux.png",
+   "statut": 200,
+   "octets": 1029595,
+   "sha256": "e8502b914f944198da3817a5d93a4ca5eda6e7e790796aaca285e082202884d9"
+  },
+  "images/f9577c_2eme_Chambre.webp": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/8d425ef2-8705-4f8d-ab79-37c58d7df36b/2eme_Chambre.webp",
+   "statut": 200,
+   "octets": 158179,
+   "sha256": "627342e8b45e7cf73ccbfbba625476c7b9da1463c7c18ef519c944138afcdd7f"
+  },
+  "images/c76804_avis-anaelle.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/8dca607a-ab10-4467-96cd-57b2b8e30239/avis-anaelle.jpg",
+   "statut": 200,
+   "octets": 185818,
+   "sha256": "311c291be7c5de00b32a29e4cc39c3c2d0e6d82748bd86b6d935504f47a52e1e"
+  },
+  "images/933158_Porche__286_29.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/8f9a8a53-325c-442e-82b9-48293ece35aa/Porche+%286%29.jpg",
+   "statut": 200,
+   "octets": 173952,
+   "sha256": "99e2eb1186ba88eae69493a7e6e31281437f274dfeb4d4a70dfa42cd3aeedac9"
+  },
+  "images/8a88a7_IMG20201113144430.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/908565ff-c017-4a71-9664-11f4cffbbb14/IMG20201113144430.jpg",
+   "statut": 200,
+   "octets": 377530,
+   "sha256": "4e588b21fbabe445f94fd25873634da531410fe839b9b162a9d880a755bc0e2d"
+  },
+  "images/e33b6d_Entr_C3_A9e-Salon.webp": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/9813d4e8-0895-43e9-8c6f-2c0a5003cf84/Entr%C3%A9e-Salon.webp",
+   "statut": 200,
+   "octets": 171720,
+   "sha256": "339bb2085b0bbd81d59f126c4051d25cbdfd0dbead86bbc0362da2e7e8b55871"
+  },
+  "images/d5643c_La_Piscine7.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/9a2b2963-052b-4678-9c65-107faf2d9207/La_Piscine7.jpg",
+   "statut": 200,
+   "octets": 186167,
+   "sha256": "80fd923fa9efd512b0488e87858e02fb967e6ac9a520e8f24a46766c8e02c4c0"
+  },
+  "images/eae0a8_Devant-LMB-1.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/9df9e549-d959-4fa6-9a55-7dfbe97d9b2d/Devant-LMB-1.jpg",
+   "statut": 200,
+   "octets": 344421,
+   "sha256": "4390ae7957431f517dcc71c734a522ad36c4d5d91d1a1e4c8a0dd1b6655a5d11"
+  },
+  "images/72992f_LMBR_colocation_3_chambres_dispo_PB23dec.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/a7c781ec-0328-48f4-9cbb-97c8fe8777cb/LMBR_colocation_3_chambres_dispo_PB23dec.jpg",
+   "statut": 200,
+   "octets": 259278,
+   "sha256": "6c82ce9d6e55cf2b9315d8e3e8c3e7c6057ca0094ea4e6f801bfe798c5ad0339"
+  },
+  "images/6c09b5_Sam.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/ab088451-7384-4ffe-9459-891859d9acc2/Sam.jpg",
+   "statut": 200,
+   "octets": 298713,
+   "sha256": "dd2862080a867616b01ed7033d491ba4a09b327697bf643c0cc1b4fab1bc7750"
+  },
+  "images/3fbbe4_2eme_Chambre-2.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/ab4b93eb-641f-4821-9b71-b9747e27b364/2eme_Chambre-2.jpg",
+   "statut": 200,
+   "octets": 202771,
+   "sha256": "eb6026fb398ca23fbe04c2adca13cb0a9d006632687f236ac6348c6b7664b166"
+  },
+  "images/e0a4ec_avis-lou.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/abae29a3-ad9e-4eaa-bb25-471b70b870d1/avis-lou.jpg",
+   "statut": 200,
+   "octets": 168281,
+   "sha256": "2502622a37818b654399eaa8085b6b9e4e921747a6a77e9bbba84fc9a127d566"
+  },
+  "images/063675_Sdb-Rdc.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/ad17ce77-ad1a-4f19-bb20-2afc42118040/Sdb-Rdc.jpg",
+   "statut": 200,
+   "octets": 469988,
+   "sha256": "5d489e0ca50299fcb6efd03f7fd43e806134095bdef2a07c47f541f1f38c00ac"
+  },
+  "images/b83a7a_Le_Parc_Barbieux7.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/afe47d15-53cd-457c-88f6-b66a7aa4d458/Le_Parc_Barbieux7.jpg",
+   "statut": 200,
+   "octets": 170138,
+   "sha256": "5b6744cc65639875acdcca0da8ab5c2a65a63b437320bb385729bff9f9c35b4a"
+  },
+  "images/3dfeaf_WhatsApp_Image_2026-01-24_at_11.03.43.jpeg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/b08f0427-a05b-422f-88a3-379f8399bbe5/WhatsApp+Image+2026-01-24+at+11.03.43.jpeg",
+   "statut": 200,
+   "octets": 432649,
+   "sha256": "20df944fceb71f4af82a7e6e68ccb37e71be021b8f9bc65308ed2da34103ed12"
+  },
+  "images/e39a03_Porche__288_29.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/b3a7f886-b229-4507-b856-5401255b2d9c/Porche+%288%29.jpg",
+   "statut": 200,
+   "octets": 435508,
+   "sha256": "1115fc299028127f4b8d9aeb5300bec7d91b4585c3d28802c49035edb5628bf9"
+  },
+  "images/8e1d03_Photo_Portait_Paris-Roubaix.png": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/b4a59b45-3358-483a-9dc6-f44a9a02f9e7/Photo_Portait_Paris-Roubaix.png",
+   "statut": 200,
+   "octets": 1254951,
+   "sha256": "4a17bc060bde2baa190bca7ffa5f246e8b0723aa9b76d5b71c2fad4c2b7f8582"
+  },
+  "images/27bbc7_1er-etage.png": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/b75767b9-ea31-444b-89f9-e63b01000325/1er-etage.png",
+   "statut": 200,
+   "octets": 637997,
+   "sha256": "670bd177ce58c3f128782c181a460b910533255ec866e90fbae4f259208b3a06"
+  },
+  "images/aebdf4_WhatsApp_Image_2026-08-29_at_22.20.37.jpeg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/b78f9166-ad2f-4d61-bcaf-2e5b637f0fd0/WhatsApp+Image+2026-08-29+at+22.20.37.jpeg",
+   "statut": 200,
+   "octets": 195836,
+   "sha256": "185a983b4e1bf642d7e92e1db197e869953606cd941a3e28705d5463caeeb4a2"
+  },
+  "images/60dba7_Salon-Spdj__282_29.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/bdcca14b-46d9-4b65-91d7-d403235e0c5c/Salon-Spdj+%282%29.jpg",
+   "statut": 200,
+   "octets": 273021,
+   "sha256": "4b7e0c490f539ffd9265bac5e940650f7a1e6501097edd878bc5648b978a2726"
+  },
+  "images/befe4c_IMG20201023161650.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/be337702-e11e-4b6c-ac24-e40f629177f7/IMG20201023161650.jpg",
+   "statut": 200,
+   "octets": 200295,
+   "sha256": "8f28eb303dfd7754eca95ce82bb559489c023f9ede246b1fa14088bb0d38fae2"
+  },
+  "images/de9b1f_IMG20201118140008.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/c366d13e-38b0-495a-975c-c30d94e34ea3/IMG20201118140008.jpg",
+   "statut": 200,
+   "octets": 172743,
+   "sha256": "acb937741fd466229c43e053563a4f7720042014c5a89f090a4957ddb20a3ad6"
+  },
+  "images/9c6cc8_IMG20201226145235.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/c551c52c-c66d-4c7a-8075-98233845452b/IMG20201226145235.jpg",
+   "statut": 200,
+   "octets": 456749,
+   "sha256": "43ea24e862519ef31202f72df20a3b6064d409a219b3fae112dd9e902e77491c"
+  },
+  "images/a4df3f_LMBR_Studio_La_Cave_aux_Poetes.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/c5e39969-5975-4d5d-9627-21e82b662354/LMBR_Studio_La_Cave_aux_Poetes.jpg",
+   "statut": 200,
+   "octets": 167550,
+   "sha256": "e3eaa9c4688bee51c0a9dd3f933e269eaacb44b605d9327ca9e040dfb75a3b12"
+  },
+  "images/44ba20_IMG20201116125639.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/c73bca25-5037-45f6-b76b-471a2fb9d396/IMG20201116125639.jpg",
+   "statut": 200,
+   "octets": 257127,
+   "sha256": "fc69e9a0a8119a9267e64a9a324758bb77c935bd27e1477df1fb0268ccc7709a"
+  },
+  "images/771c80_Cuisine.webp": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/c82b2b87-ac07-47b8-a483-b7166719b19f/Cuisine.webp",
+   "statut": 200,
+   "octets": 117218,
+   "sha256": "2622b559053b979a0de73058a62c86781dac4360fdfdc885cf2eb4ed1633bef4"
+  },
+  "images/4f19b7_IMG20210111174914.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/d151a79d-78bb-4a77-812a-6552682cf8b7/IMG20210111174914.jpg",
+   "statut": 200,
+   "octets": 291057,
+   "sha256": "daeea637a3d0d8726fd8f1759b8a1560168a188ded8890f2dbf6c3586a9b1317"
+  },
+  "images/7b188d_La_Piscine3.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/d5755c3d-6da0-4c84-b31b-6eada416574e/La_Piscine3.jpg",
+   "statut": 200,
+   "octets": 238807,
+   "sha256": "7a6804401d06b0e4dd314b2128294cb9f92e9b02f68a211a528e0e637e56d4c1"
+  },
+  "images/f27ae4_noel-la-maison-bleue-roubaix.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/d5e1f7e6-b03a-47b3-8c9a-5e0a27b767ac/noel-la-maison-bleue-roubaix.jpg",
+   "statut": 200,
+   "octets": 248264,
+   "sha256": "12509b82c22372425abed8eeded12ccb5d5231f30e7cc76dee76f18ea4796b68"
+  },
+  "images/c45792_Sdb-rdc-1.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/d90c18e1-4ac7-49df-a39a-1bc80d2b6016/Sdb-rdc-1.jpg",
+   "statut": 200,
+   "octets": 399528,
+   "sha256": "eb508144d6ec2b6c2b3398ee728dd1cb6bfb28838b9f5a84b10ad194fee2290d"
+  },
+  "images/ef9383_WhatsApp_Image_2026-08-29_at_22.20.30.jpeg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/da3b3c74-d45f-44a9-bb1b-8e65e14a09bc/WhatsApp+Image+2026-08-29+at+22.20.30.jpeg",
+   "statut": 200,
+   "octets": 293765,
+   "sha256": "6880320745318e90770c5d88402a7840782c2ce0d3e587730eb99784308cd459"
+  },
+  "images/8209a4_La_Piscine_-_3.png": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/dbbd69c8-42d4-4d7b-a9fc-419eb8431537/La+Piscine+-+3.png",
+   "statut": 200,
+   "octets": 3371288,
+   "sha256": "5bdbf57fa9ac342dec854d311eaae45d4e27bb4f93ea0f97c52f671cc34c1787"
+  },
+  "images/0006e8_20200124_142726.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/ddb099e6-1962-4287-8e08-d74a781d0208/20200124_142726.jpg",
+   "statut": 200,
+   "octets": 220320,
+   "sha256": "23d399d5e7afb4675039c8b45673d1fb8e04066b7f91a91e4dffbeda089aade5"
+  },
+  "images/226baa_Porche__288_29.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/e770314c-2014-4a92-9a66-a5e6f368e53d/Porche+%288%29.jpg",
+   "statut": 200,
+   "octets": 435508,
+   "sha256": "1115fc299028127f4b8d9aeb5300bec7d91b4585c3d28802c49035edb5628bf9"
+  },
+  "images/e89295_Piano-Vue-Jardin.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/e8cfcdb4-42f7-4185-ae0a-76ce43254e53/Piano-Vue-Jardin.jpg",
+   "statut": 200,
+   "octets": 259611,
+   "sha256": "ba68e3b8b04148d01a36cd8a8d786dfeaaaa2989cde5fed2153c90bc4e95718d"
+  },
+  "images/cbb6d5_IMG20201118135402.png": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/ed109151-a310-4627-a07a-586e8de72a5b/IMG20201118135402.png",
+   "statut": 200,
+   "octets": 415904,
+   "sha256": "66a8f645c30b7bbc527c47977f901159c076a69a255e1a643c9c3f79b0dd7b32"
+  },
+  "images/d47e9c_Fen_C3_AAtre.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/f6657408-60f2-4883-933c-a390c8d98161/Fen%C3%AAtre.jpg",
+   "statut": 200,
+   "octets": 262527,
+   "sha256": "05fb471f9f47bcb9d4b5f81b11859f3159f5d32aa036532b30da0aa0fe02ad65"
+  },
+  "images/03ec3c_La_Parc_barbieux__282_29.png": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/f9b41ca2-6b3a-4aac-961e-33ed18d5b0fb/La+Parc+barbieux+%282%29.png",
+   "statut": 200,
+   "octets": 3466700,
+   "sha256": "a81b4c4c42a425806a095857611f5ea6453f1bab5ce30d6d6ae8f72e673c50bd"
+  },
+  "images/8bed81_La_Colis_C3_A9e.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/fa4d89bc-e0f6-41f0-950a-cc93aba9ac36/La+Colis%C3%A9e.jpg",
+   "statut": 200,
+   "octets": 209914,
+   "sha256": "4b0e32e37a86a4ea8e52bb8f2c7acca7db6f49a121479eab7d7a177acd470455"
+  },
+  "images/15f836_LMBR_Grand_Studio_La_Manufacture.jpg": {
+   "url": "https://images.squarespace-cdn.com/content/v1/69db63a32d2df76dd6f26d21/fe97c82d-e84b-43b7-8bb8-8f2c6c945d61/LMBR_Grand_Studio_La_Manufacture.jpg",
+   "statut": 200,
+   "octets": 273004,
+   "sha256": "894bdae797c4b6fde4046cf98c1f2c125bc80ab85ff2cf0dd65c8a9c86da06b7"
+  }
+ }
+}
