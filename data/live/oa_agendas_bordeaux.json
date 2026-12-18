@@ -1,0 +1,324 @@
+[
+{
+"uid": 2757138,
+"title": "MetropoleInTheAir – Proposez votre événement",
+"slug": "metropoleintheair-evenements",
+"official": false,
+"hits": 99
+},
+{
+"uid": 1108324,
+"title": "Un air de Bordeaux",
+"slug": "un-air-de-bordeaux",
+"official": true,
+"hits": 6
+},
+{
+"uid": 5538134,
+"title": "Ville de Bordeaux - contributeurs",
+"slug": "ville-de-bordeaux-contributeurs",
+"official": true,
+"hits": 6
+},
+{
+"uid": 19327333,
+"title": "Bordeaux Tourisme",
+"slug": "bordeaux-tourisme",
+"official": true,
+"hits": 5
+},
+{
+"uid": 23890347,
+"title": "La Maison Écocitoyenne de Bordeaux Métropole",
+"slug": "maison-ecocitoyenne",
+"official": true,
+"hits": 5
+},
+{
+"uid": 83392987,
+"title": "Ville de Bordeaux",
+"slug": "ville-de-bordeaux",
+"official": true,
+"hits": 5
+},
+{
+"uid": 83549053,
+"title": "Bordeaux Métropole",
+"slug": "bordeaux-metropole",
+"official": true,
+"hits": 5
+},
+{
+"uid": 96269696,
+"title": "Carte jeune Bordeaux Métropole",
+"slug": "carte-jeune-bordeaux-metropole",
+"official": true,
+"hits": 5
+},
+{
+"uid": 17430951,
+"title": "Rive Droite / Bordeaux Métropole",
+"slug": "rive-droite-bordeaux-metropole",
+"official": true,
+"hits": 4
+},
+{
+"uid": 22389082,
+"title": "Bordeaux Meeting & Congress",
+"slug": "congres-bordeaux",
+"official": true,
+"hits": 4
+},
+{
+"uid": 35521887,
+"title": "Entreprendre | Bordeaux Métropole",
+"slug": "entreprendre-bordeaux-metropole",
+"official": true,
+"hits": 4
+},
+{
+"uid": 86903213,
+"title": "Maison de l'Europe Bordeaux-Aquitaine",
+"slug": "maison-de-leurope-bordeaux",
+"official": true,
+"hits": 4
+},
+{
+"uid": 4927855,
+"title": "Quinzaine de l'Egalité 2026 Bordeaux",
+"slug": "quinzaine-de-legalite-bordeaux",
+"official": true,
+"hits": 3
+},
+{
+"uid": 6986166,
+"title": "Centre d'animation Bordeaux Sud",
+"slug": "centre-d-animation-bordeauxsud",
+"official": true,
+"hits": 3
+},
+{
+"uid": 8334562,
+"title": "Bibliothèques de Bordeaux",
+"slug": "bordeaux-bibliotheques",
+"official": true,
+"hits": 3
+},
+{
+"uid": 77552471,
+"title": "Conservatoire de Bordeaux - Jacques Thibaud",
+"slug": "conservatoire-de-bordeaux",
+"official": true,
+"hits": 3
+},
+{
+"uid": 97743943,
+"title": "Bordeaux Sportive",
+"slug": "bordeaux-sportive",
+"official": true,
+"hits": 3
+},
+{
+"uid": 99132411,
+"title": "C2D de Bordeaux Métropole",
+"slug": "agenda-du-c2d-de-bordeaux-metropole",
+"official": true,
+"hits": 3
+},
+{
+"uid": 4898229,
+"title": "Opéra National de Bordeaux",
+"slug": "operanationalbordeaux",
+"official": true,
+"hits": 2
+},
+{
+"uid": 6503580,
+"title": "Muséum de Bordeaux - sciences et nature",
+"slug": "museum-de-bordeaux-sciences-et-nature",
+"official": true,
+"hits": 2
+},
+{
+"uid": 16387603,
+"title": "L'arbre en fête 2026 à Bordeaux Métropole",
+"slug": "arbre-en-fete-2026",
+"official": true,
+"hits": 2
+},
+{
+"uid": 41327758,
+"title": "Musée des Beaux-Arts Bordeaux",
+"slug": "musba_bordeaux",
+"official": true,
+"hits": 2
+},
+{
+"uid": 49432471,
+"title": "Stade Atlantique Bordeaux Métropole",
+"slug": "stade-atlantique-bordeaux-metropole",
+"official": true,
+"hits": 2
+},
+{
+"uid": 54214192,
+"title": "L'art dans la ville - Programme d'art public de Bordeaux Métropole",
+"slug": "lart-dans-la-ville-programme-dart-public-de-bordeaux-metropole",
+"official": true,
+"hits": 2
+},
+{
+"uid": 55226621,
+"title": "Holom - Bordeaux",
+"slug": "holom",
+"official": true,
+"hits": 2
+},
+{
+"uid": 70173944,
+"title": "Archives de Bordeaux Métropole",
+"slug": "archives-bordeaux-metropole",
+"official": true,
+"hits": 2
+},
+{
+"uid": 72413086,
+"title": "Bibliothèques - Université Bordeaux Montaigne",
+"slug": "bibliotheques-universite-bordeaux-montaigne",
+"official": true,
+"hits": 2
+},
+{
+"uid": 85284577,
+"title": "Bordeaux Métropole fête le Printemps de la Biodiversité",
+"slug": "printempsdelabiodiversite",
+"official": true,
+"hits": 2
+},
+{
+"uid": 98258978,
+"title": "Agenda Danse Country et Line en Gironde",
+"slug": "agenda-country-line-gironde",
+"official": true,
+"hits": 2
+},
+{
+"uid": 4392781,
+"title": "Artigues-Près-Bordeaux Médiathèque",
+"slug": "artigues-pres-bordeaux-mediatheque",
+"official": true,
+"hits": 1
+},
+{
+"uid": 6579714,
+"title": "Aide vacances Enfants – département Gironde",
+"slug": "djepva-33-gironde",
+"official": true,
+"hits": 1
+},
+{
+"uid": 7840068,
+"title": "Semaine Bleue Bordeaux Seniors",
+"slug": "semaine-bleue-bordeaux-seniors",
+"official": true,
+"hits": 1
+},
+{
+"uid": 7965867,
+"title": "Thélonious Jazz Live Bordeaux",
+"slug": "thelonious-jazz-club-bordeaux",
+"official": true,
+"hits": 1
+},
+{
+"uid": 9272793,
+"title": "INZO : La Maison des Cultures Africaines et Afro rayonne depuis Bègles",
+"slug": "inzo-la-maison-des-cultures-africaines-et-afro-rayonne-depuis-begles",
+"official": true,
+"hits": 1
+},
+{
+"uid": 10401834,
+"title": "Catalogue départemental des structures d’accueil et d’hébergement - Gironde",
+"slug": "catalogue-departemental-des-structures-daccueil-et-dhebergement-gironde",
+"official": true,
+"hits": 1
+},
+{
+"uid": 17173747,
+"title": "CAUE de la Gironde",
+"slug": "caue-de-la-gironde",
+"official": true,
+"hits": 1
+},
+{
+"uid": 17231367,
+"title": "Chambre d'agriculture de la Gironde",
+"slug": "chambre-agriculture-gironde",
+"official": true,
+"hits": 1
+},
+{
+"uid": 17319798,
+"title": "PEC - Bordeaux",
+"slug": "pec-bordeaux",
+"official": true,
+"hits": 1
+},
+{
+"uid": 18465759,
+"title": "Mérignac médiathèques",
+"slug": "merignac-mediatheques",
+"official": true,
+"hits": 1
+},
+{
+"uid": 22111724,
+"title": "Congrès et Expositions de Bordeaux",
+"slug": "bordeaux-expo",
+"official": true,
+"hits": 1
+},
+{
+"uid": 28517424,
+"title": "Acteurs de la parentalité à Mérignac",
+"slug": "merignac-reseau-parentalite",
+"official": true,
+"hits": 1
+},
+{
+"uid": 28651942,
+"title": "table en hommage aux victimes de la Route de la Gironde",
+"slug": "table-en-hommage-aux-victimes-de-la-route-de-la-gironde",
+"official": true,
+"hits": 1
+},
+{
+"uid": 38640304,
+"title": "Entreprendre en Sud Gironde",
+"slug": "entreprendre-en-sud-gironde",
+"official": true,
+"hits": 1
+},
+{
+"uid": 40699957,
+"title": "Les JO 2024 à Bordeaux Métropole",
+"slug": "lesjeux2024",
+"official": true,
+"hits": 1
+},
+{
+"uid": 42043575,
+"title": "Floirac Médiathèque",
+"slug": "floirac-mediatheque",
+"official": true,
+"hits": 1
+},
+{
+"uid": 43509562,
+"title": "tnba - Théâtre national Bordeaux Aquitaine",
+"slug": "tnba-theatre-national-bordeaux-aquitaine",
+"official": true,
+"hits": 1
+}
+]
