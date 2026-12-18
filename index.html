@@ -769,7 +769,7 @@ if(document.readyState!=='loading')start();else document.addEventListener('DOMCo
 var LB={fr:'🛏 Où dormir · bientôt',en:'🛏 Where to stay · soon',nl:'🛏 Overnachten · binnenkort'};
 function lg(){var q=null;try{q=new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')}catch(e){}q=(q||'fr').slice(0,2);return LB[q]?q:'fr'}
 function mt(){var m=null;try{m=localStorage.getItem('ita-metro')}catch(e){}return /^(lille|lyon|bruxelles|paris|londres)$/.test(m||'')?m:'lille'}
-var ED={fr:'← Éditions',en:'← Editions',nl:'← Edities'};function upd(){var e=document.getElementById('ed-app');if(e){var l0=lg();e.textContent=ED[l0];e.href='accueil.html'+(l0!=='fr'?'?lang='+l0:'')}var a=document.getElementById('odr-app');if(!a)return;var l=lg();a.textContent=LB[l];a.href='https://www.metropoleintheair.com/ou-dormir-a-roubaix?m='+mt()+(l!=='fr'?'&lang='+l:'')}
+var ED={fr:'← Éditions',en:'← Editions',nl:'← Edities'};function upd(){var e=document.getElementById('ed-app');if(e){var l0=lg();e.textContent=ED[l0];e.href='accueil.html'+(l0!=='fr'?'?lang='+l0:'')}var a=document.getElementById('odr-app');if(!a)return;var l=lg();var cm=null;try{cm=localStorage.getItem('ita-metro')}catch(x){}a.style.display=/^(strasbourg|nantes|toulouse|bordeaux)$/.test(cm||'')?'none':'';a.textContent=LB[l];a.href='https://www.metropoleintheair.com/ou-dormir-a-roubaix?m='+mt()+(l!=='fr'?'&lang='+l:'')}
 document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('#odr-app'))upd()},true);
 setInterval(upd,1500);upd();
 // noms de marque protégés de la traduction automatique
