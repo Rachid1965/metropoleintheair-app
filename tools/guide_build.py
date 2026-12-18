@@ -1,0 +1,38 @@
+#!/usr/bin/env python3
+"""Assemble data/guide/*.json en data/guide/guide-data.js (window.ITA_G), lu par le guide du site
+www.metropoleintheair.com/metropoleintheair et par l'appli principale.
+Contrôles : JSON valide, clés attendues, nombre minimal de rendez-vous. En cas d'erreur, rien n'est écrit."""
+import json, pathlib, sys
+D = pathlib.Path(__file__).resolve().parent.parent / 'data' / 'guide'
+def load(n):
+    try:
+        return json.loads((D / (n + '.json')).read_text(encoding='utf-8'))
+    except Exception as e:
+        sys.exit('ERREUR %s.json : %s' % (n, e))
+g = {}
+g['TRAD'] = load('trad')['TRAD']
+g['ST'] = load('st')['ST']
+lille = load('lille')
+for k in ('C', 'P', 'E', 'K', 'X', 'R', 'TF'):
+    if k not in lille:
+        sys.exit('ERREUR lille.json : clé %s absente' % k)
+    g[k] = lille[k]
+g['DS'] = {}
+for ed in ('lyon', 'bruxelles', 'paris', 'londres'):
+    d = load(ed)
+    for k in ('C', 'P', 'E'):
+        if k not in d:
+            sys.exit('ERREUR %s.json : clé %s absente' % (ed, k))
+    g['DS'][ed] = d
+# contrôles de cohérence
+if len(g['E']) < 50 or any(len(g['DS'][e]['E']) < 20 for e in g['DS']):
+    sys.exit('ERREUR : trop peu de rendez-vous, fichier non écrit')
+for name, P, E in [('lille', g['P'], g['E'])] + [(e, g['DS'][e]['P'], g['DS'][e]['E']) for e in g['DS']]:
+    for r in E:
+        if not isinstance(r, list) or len(r) < 8:
+            sys.exit('ERREUR %s : ligne E mal formée %r' % (name, r))
+        if r[3] not in P:
+            print('ATTENTION %s : lieu inconnu %r (%s)' % (name, r[3], r[2]))
+out = 'window.ITA_G=' + json.dumps(g, ensure_ascii=False, separators=(',', ':')) + ';\n'
+(D / 'guide-data.js').write_text(out, encoding='utf-8')
+print('guide-data.js écrit : %d caractères, Lille %d, %s' % (len(out), len(g['E']), ', '.join('%s %d' % (e, len(g['DS'][e]['E'])) for e in g['DS'])))
