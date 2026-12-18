@@ -31,7 +31,17 @@ TERMS = {
               'Paris culture', 'Plaine Commune', 'Saint-Denis', 'La Défense', 'Île-de-France', 'Seine-Saint-Denis',
               'Hauts-de-Seine', 'Paris'],
 }
-MAX_AGENDAS = 45
+MAX_AGENDAS = 60
+# Agendas choisis à la main (19/12/2026), toujours lus en plus de la recherche par mots
+PICK = {
+    'strasbourg': ['maillonth', 'pole-sud-cdcn-strasbourg', 'bibliotheque-nationale-et-universitaire', 'agenda-culturel-grand-est',
+                   'schiltigheim-culture', 'les-theatrales-de-lillade', 'agenda-67', 'strasbourg-evenements531', 'rue89strasbourg',
+                   'institut-culturel-italien-strasbourg', 'les-evenements-de-la-librairie-kleber-strasbourg', 'roseraie-de-schiltigheim',
+                   'commune-de-mundolsheim', 'wolfi-jazz', 'festival-muz'],
+    'lyon': ['villeurbanne', 'villeurbanne2022', 'villeurbanne-mediatheques', 'le-rize-villeurbanne', 'espace-tonkin-villeurbanne',
+             'les-invites', 'fete-du-livre-jeunesse-de-villeurbanne', 'vivez-ete', 'shotgun', 'jep-2026-auvergne-rhone-alpes',
+             'jnarchi-2026-auvergne-rhone-alpes', 'festival-les-guitares', 'festival-des-tetes-de-bois', 'leo-lagrange-villeurbanne'],
+}
 OWN = 'metropoleintheair-evenements'
 
 
@@ -73,7 +83,8 @@ def agendas(slug, key):
                      r'Solidarit|Fraternit|J[ée]rusalem|D[ée]cider pour|recherche et de l.innovation|Haute-Garonne|Seine-Maritime|Bouches-du-Rh|Rouen|Toulouse|Nantes|Brest|Pouliguen|Balma|Bessenay|Dizier|R[ée]union|Herblain', re.I)
     if slug == 'saintchamond':
         bad = re.compile(bad.pattern.replace('^Saint|^Sainte|', '').replace('|Toulouse', '|Toulouse|Saint-Étienne-du-Rouvray|Loire-Atlantique|Haute-Loire|Loiret|Loir-et-Cher|Pays de la Loire|Indre-et-Loire|Maine-et-Loire|Sa[oô]ne-et-Loire|Centre-Val de Loire'), re.I)
-    KEEP = {'strasbourg': r'strasbourg|eurom[ée]tropole|bas-rhin|schiltigheim|illkirch|alsace|bischheim|lingolsheim|ostwald|hoenheim',
+    KEEP = {'strasbourg': r'strasbourg|eurom[ée]tropole de strasbourg|bas-rhin|schiltigheim|illkirch|bischheim|lingolsheim|ostwald|hoenheim|\b67\b',
+            'lyon': r'lyon|villeurbanne|vaulx|d[ée]cines|\bbron\b|v[ée]nissieux|caluire|oullins|rh[ôo]ne|auvergne',
             'nantes': r'nantes|rez[ée]|herblain|loire-atlantique|orvault|vertou|saint-s[ée]bastien|bouguenais|carquefou',
             'toulouse': r'toulouse|blagnac|haute-garonne|colomiers|tournefeuille|balma|occitanie|l.union|ramonville',
             'bordeaux': r'bordeaux|m[ée]rignac|pessac|gironde|b[èe]gles|talence|floirac|lormont|cenon|bruges|eysines'}
@@ -99,10 +110,24 @@ def agendas(slug, key):
     return lst
 
 
+def picks(slug, key, lst):
+    have = {x.get('slug') for x in lst}
+    want = [p for p in PICK.get(slug, []) if p not in have]
+    if not want:
+        return lst
+    try:
+        j = get('/agendas', key, {'slug[]': want, 'size': 100, 'includeFields[]': ['uid', 'title', 'slug', 'official']})
+        for a in j.get('agendas') or []:
+            lst.append({'uid': a['uid'], 'title': a.get('title'), 'slug': a.get('slug'), 'official': bool(a.get('official')), 'hits': 50})
+    except Exception as e:  # noqa: BLE001
+        print('  agendas choisis', e)
+    return lst
+
+
 def events(slug, key, horizon_iso):
     """Renvoie une liste de dicts normalisés : title{fr,en,nl}, timings[(begin,end)], lat, lon, place, city, price, free, family, agenda."""
     out = []
-    for a in agendas(slug, key):
+    for a in picks(slug, key, agendas(slug, key)):
         after, pages = None, 0
         while pages < 6:
             params = {'relative[]': ['current', 'upcoming'], 'size': 300, 'timings[lte]': horizon_iso,

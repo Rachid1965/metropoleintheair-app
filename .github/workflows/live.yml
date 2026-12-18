@@ -2,7 +2,7 @@ name: Rendez-vous automatiques (DATAtourisme + OpenAgenda)
 on:
   push:
     branches: [main]
-    paths: ['tools/live_dt.py', 'tools/live_oa.py', 'tools/live_qfap.py']
+    paths: ['tools/live_dt.py', 'tools/live_oa.py', 'tools/live_qfap.py', 'tools/live_odm.py']
   workflow_dispatch:
     inputs:
       sample: { description: "Enregistrer un échantillon brut (1)", required: false, default: "0" }

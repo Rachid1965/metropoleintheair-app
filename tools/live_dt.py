@@ -505,6 +505,13 @@ def build(slug, m, key):
         except Exception as e:  # noqa: BLE001
             print('  Que faire à Paris ÉCHEC', e)
     oa_rows(slug, m, events, places, seen_t, stats, today, horizon)
+    try:  # 19/12/2026 : agendas open data des métropoles (Nantes, Bordeaux), après OpenAgenda, sans doublon de titre
+        import live_odm
+        if slug in live_odm.SOURCES:
+            from zoneinfo import ZoneInfo
+            src += ' ; ' + live_odm.rows(slug, m, events, places, seen_t, stats, today, horizon, zone_of, norm, ZoneInfo('Europe/Paris'))
+    except Exception as e:  # noqa: BLE001
+        print('  agenda open data ÉCHEC', e)
     events.sort(key=lambda r: (r[0], r[1] or '99', r[2]))
     st_list = stations(m, slug)
     st = {}
