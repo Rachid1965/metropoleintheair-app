@@ -381,7 +381,7 @@ const cityOf=k=>P[k]?P[k][1]:(C[k]?k:'');
 const dts=f=>f===2?` <span class="dts" title="${T('Source : OpenAgenda')}">◆ OpenAgenda</span>`:f?` <span class="dts" title="${T('Source : DATAtourisme, fiche créée par Hauts-de-France Tourisme')}">◆ DATAtourisme</span>`:'';
 const pname=k=>P[k]?P[k][0]:(C[k]?C[k][0]:k);
 let city='';let metro='lille';
-const MT={paris:['Paris'],londres:['Londres'],bruxelles:['Bruxelles'],lille:['Métropole lilloise'],lyon:['Métropole de Lyon'],strasbourg:['Métropole de Strasbourg'],toulouse:['Métropole de Toulouse'],bordeaux:['Métropole de Bordeaux'],nantes:['Métropole de Nantes'],kortrijk:['Courtrai (Kortrijk)',['Kortrijk','Menen','Wevelgem','Harelbeke','Waregem'],1],marseille:['Marseille',[],1],nice:['Nice',[],1]};
+const MT={paris:['Paris'],londres:['Londres'],bruxelles:['Bruxelles'],lille:['Métropole de Lille'],lyon:['Métropole de Lyon'],strasbourg:['Métropole de Strasbourg'],toulouse:['Métropole de Toulouse'],bordeaux:['Métropole de Bordeaux'],nantes:['Métropole de Nantes'],kortrijk:['Courtrai (Kortrijk)',['Kortrijk','Menen','Wevelgem','Harelbeke','Waregem'],1],marseille:['Marseille',[],1],nice:['Nice',[],1]};
 const SECS=['temps-forts','recherche','carte','agenda','expos','manger'];
 const mets=document.getElementById('mets');
 // 17/12 : sélecteur en tuiles comme l'accueil (ordre Paris, Londres, Bruxelles, Lille, Lyon) + prochaines escales
