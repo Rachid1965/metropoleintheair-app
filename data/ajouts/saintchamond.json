@@ -14,6 +14,20 @@
   "source": "fest.fr"
  },
  {
+  "d": "2027-01-08",
+  "h": "20:00",
+  "t": "Il était une fois… Ennio Morricone & Nino Rota",
+  "lieu": "Zénith de Saint-Étienne, rue Scheurer-Kestner",
+  "commune": "Saint-Étienne",
+  "key": "saintetienne",
+  "lat": 45.4545,
+  "lng": 4.3926,
+  "type": "spec",
+  "prix": "",
+  "enfants": false,
+  "source": "jds.fr"
+ },
+ {
   "d": "2027-01-15",
   "h": "",
   "t": "Tête de mioche #5 – festival jeune public (0-11 ans)",
@@ -27,6 +41,20 @@
   "enfants": true,
   "source": "ville-horme.fr",
   "fin": "2027-01-30"
+ },
+ {
+  "d": "2027-01-16",
+  "h": "20:00",
+  "t": "Thomas Marty : nouveau spectacle",
+  "lieu": "Zénith de Saint-Étienne, rue Scheurer-Kestner",
+  "commune": "Saint-Étienne",
+  "key": "saintetienne",
+  "lat": 45.4545,
+  "lng": 4.3926,
+  "type": "spec",
+  "prix": "",
+  "enfants": false,
+  "source": "jds.fr"
  },
  {
   "d": "2027-01-17",
@@ -155,6 +183,20 @@
   "source": "Fnac Spectacles"
  },
  {
+  "d": "2027-01-29",
+  "h": "20:00",
+  "t": "« Les Quatre Saisons » : ballet sur la musique de Vivaldi",
+  "lieu": "Zénith de Saint-Étienne, rue Scheurer-Kestner",
+  "commune": "Saint-Étienne",
+  "key": "saintetienne",
+  "lat": 45.4545,
+  "lng": 4.3926,
+  "type": "spec",
+  "prix": "",
+  "enfants": false,
+  "source": "jds.fr"
+ },
+ {
   "d": "2027-01-30",
   "h": "",
   "t": "« Le Petit royaume » : spectacle musical dès 6 mois, Cie De-ci De-là (sur réservation)",
@@ -211,6 +253,20 @@
   "source": "loisiramag.fr"
  },
  {
+  "d": "2027-02-05",
+  "h": "20:00",
+  "t": "« L'Âge bête » : Michèle Laroque et Kad Merad",
+  "lieu": "Zénith de Saint-Étienne, rue Scheurer-Kestner",
+  "commune": "Saint-Étienne",
+  "key": "saintetienne",
+  "lat": 45.4545,
+  "lng": 4.3926,
+  "type": "spec",
+  "prix": "",
+  "enfants": false,
+  "source": "jds.fr"
+ },
+ {
   "d": "2027-02-06",
   "h": "20:00",
   "t": "Un château de cartes",
@@ -225,6 +281,34 @@
   "source": "Fnac Spectacles"
  },
  {
+  "d": "2027-02-07",
+  "h": "16:00",
+  "t": "« Odyssée » : les Étoiles du Cirque de Pékin",
+  "lieu": "Zénith de Saint-Étienne, rue Scheurer-Kestner",
+  "commune": "Saint-Étienne",
+  "key": "saintetienne",
+  "lat": 45.4545,
+  "lng": 4.3926,
+  "type": "spec",
+  "prix": "",
+  "enfants": true,
+  "source": "jds.fr"
+ },
+ {
+  "d": "2027-02-11",
+  "h": "14:00",
+  "t": "« Déesses – Il était une fois, Atalante » : théâtre, Cie de la Commune",
+  "lieu": "Espace culturel La Buire, place Joseph-Lanet",
+  "commune": "L'Horme",
+  "key": "lhorme",
+  "lat": 45.48573,
+  "lng": 4.54248,
+  "type": "spec",
+  "prix": "14 € (réduit 10 €, moins de 15 ans 6 €)",
+  "enfants": false,
+  "source": "fest.fr"
+ },
+ {
   "d": "2027-02-11",
   "h": "20:00",
   "t": "Offenbach en fête",
@@ -237,6 +321,34 @@
   "prix": "",
   "enfants": false,
   "source": "Fnac Spectacles"
+ },
+ {
+  "d": "2027-02-11",
+  "h": "20:00",
+  "t": "« Déesses – Il était une fois, Atalante » : théâtre, Cie de la Commune",
+  "lieu": "Espace culturel La Buire, place Joseph-Lanet",
+  "commune": "L'Horme",
+  "key": "lhorme",
+  "lat": 45.48573,
+  "lng": 4.54248,
+  "type": "spec",
+  "prix": "14 € (réduit 10 €, moins de 15 ans 6 €)",
+  "enfants": false,
+  "source": "fest.fr"
+ },
+ {
+  "d": "2027-02-13",
+  "h": "20:00",
+  "t": "Véronic DiCaire : nouveau spectacle",
+  "lieu": "Zénith de Saint-Étienne, rue Scheurer-Kestner",
+  "commune": "Saint-Étienne",
+  "key": "saintetienne",
+  "lat": 45.4545,
+  "lng": 4.3926,
+  "type": "spec",
+  "prix": "",
+  "enfants": false,
+  "source": "jds.fr"
  },
  {
   "d": "2027-02-19",
@@ -281,6 +393,34 @@
   "source": "Fnac Spectacles / JDS"
  },
  {
+  "d": "2027-03-03",
+  "h": "15:00",
+  "t": "« Ça cartonne ! » : Cie Qui Bout",
+  "lieu": "Salle Aristide Briand, avenue Antoine-Pinay",
+  "commune": "Saint-Chamond",
+  "key": "saintchamond",
+  "lat": 45.4775,
+  "lng": 4.5153,
+  "type": "spec",
+  "prix": "",
+  "enfants": true,
+  "source": "infoconcert.com"
+ },
+ {
+  "d": "2027-03-11",
+  "h": "20:00",
+  "t": "« Gisèle Halimi, une farouche liberté », avec Marie-Christine Barrault et Hinda Abdelaoui",
+  "lieu": "Salle Aristide Briand, avenue Antoine-Pinay",
+  "commune": "Saint-Chamond",
+  "key": "saintchamond",
+  "lat": 45.4775,
+  "lng": 4.5153,
+  "type": "spec",
+  "prix": "",
+  "enfants": false,
+  "source": "infoconcert.com / loiretourisme.com"
+ },
+ {
   "d": "2027-03-14",
   "h": "17:00",
   "t": "André Manoukian & Rosemary Standley – La Vie secrète des chansons",
@@ -293,5 +433,47 @@
   "prix": "",
   "enfants": false,
   "source": "Fnac Spectacles"
+ },
+ {
+  "d": "2027-04-28",
+  "h": "17:00",
+  "t": "« Le Retour des amazones » : Plateforme Locus Solus",
+  "lieu": "Espace culturel La Buire, place Joseph-Lanet",
+  "commune": "L'Horme",
+  "key": "lhorme",
+  "lat": 45.48573,
+  "lng": 4.54248,
+  "type": "spec",
+  "prix": "gratuit",
+  "enfants": false,
+  "source": "fest.fr"
+ },
+ {
+  "d": "2027-05-12",
+  "h": "17:00",
+  "t": "« Les chiens ne ressentent pas la honte » : Cie La Tranchante",
+  "lieu": "Espace culturel La Buire, place Joseph-Lanet",
+  "commune": "L'Horme",
+  "key": "lhorme",
+  "lat": 45.48573,
+  "lng": 4.54248,
+  "type": "spec",
+  "prix": "gratuit",
+  "enfants": false,
+  "source": "fest.fr"
+ },
+ {
+  "d": "2027-05-26",
+  "h": "17:00",
+  "t": "« Le mensonge suffit » : Cie Halte, d'après Christopher Bouix",
+  "lieu": "Espace culturel La Buire, place Joseph-Lanet",
+  "commune": "L'Horme",
+  "key": "lhorme",
+  "lat": 45.48573,
+  "lng": 4.54248,
+  "type": "spec",
+  "prix": "gratuit",
+  "enfants": false,
+  "source": "fest.fr"
  }
 ]

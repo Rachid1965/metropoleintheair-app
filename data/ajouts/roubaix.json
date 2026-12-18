@@ -196,6 +196,20 @@
   "source": "La Cave aux Poètes"
  },
  {
+  "d": "2027-02-06",
+  "h": "10:30",
+  "t": "« Quincaillerie, épisode 1 : Moby Dick » : théâtre d'objets, Cie La Rustine, dès 7 ans",
+  "lieu": "Théâtre de l'Oiseau-Mouche, 28 avenue des Nations-Unies",
+  "commune": "Roubaix",
+  "key": "roubaix",
+  "lat": 50.69329,
+  "lng": 3.18452,
+  "type": "spec",
+  "prix": "14 € / 6 € (moins de 12 ans)",
+  "enfants": true,
+  "source": "oiseau-mouche.org"
+ },
+ {
   "d": "2027-02-19",
   "h": "20:00",
   "t": "Ultra Vomit en concert",
