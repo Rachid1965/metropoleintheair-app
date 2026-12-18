@@ -267,7 +267,7 @@ setTimeout(function(){b.click();var k=0,w=setInterval(function(){var s=f.parentN
 <!--HOME:END-->
 <script>/* Accueil de l'appli = accueil du site (modèles ita-home recopiés automatiquement) */
 (function(){
-function lg(){var q=null;try{q=new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')}catch(e){}q=(q||navigator.language||'fr').slice(0,2);return ['fr','en','nl'].indexOf(q)<0?'fr':q}
+function lg(){var q=null;try{q=new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')}catch(e){}q=(q||navigator.language||'fr').slice(0,2);return ['fr','en','nl','de','es'].indexOf(q)<0?'fr':q}
 var L=lg();try{localStorage.setItem('ita-lang',L)}catch(e){}
 document.documentElement.lang=L;
 var t=document.getElementById(L==='fr'?'ita-home':'ita-home-'+L)||document.getElementById('ita-home');
@@ -291,8 +291,8 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
 function onl(){document.body.classList.toggle('offline',!navigator.onLine)}window.addEventListener('online',onl);window.addEventListener('offline',onl);onl();
 </script>
 <script>(function(){
-function L(){var q=null;try{q=new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')}catch(e){}q=(q||document.documentElement.lang||navigator.language||'fr').slice(0,2);return ['fr','en','nl'].indexOf(q)<0?'fr':q}
-var TX={fr:{t:"MetropoleInTheAir sur votre téléphone",r:"Gratuit · sans inscription · sans publicité · aucune autorisation demandée · se supprime d’un geste",b:"Installer",i:"Touchez Partager ↑ puis « Sur l’écran d’accueil »",x:"Fermer"},en:{t:"MetropoleInTheAir on your phone",r:"Free · no sign-up · no ads · no permissions needed · remove it in one tap",b:"Install",i:"Tap Share ↑ then “Add to Home Screen”",x:"Close"},nl:{t:"MetropoleInTheAir op uw telefoon",r:"Gratis · zonder registratie · zonder reclame · geen toestemmingen nodig · met één tik verwijderd",b:"Installeren",i:"Tik op Delen ↑ en dan „Zet op beginscherm”",x:"Sluiten"}};
+function L(){var q=null;try{q=new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')}catch(e){}q=(q||document.documentElement.lang||navigator.language||'fr').slice(0,2);return ['fr','en','nl','de','es'].indexOf(q)<0?'fr':q}
+var TX={fr:{t:"MetropoleInTheAir sur votre téléphone",r:"Gratuit · sans inscription · sans publicité · aucune autorisation demandée · se supprime d’un geste",b:"Installer",i:"Touchez Partager ↑ puis « Sur l’écran d’accueil »",x:"Fermer"},en:{t:"MetropoleInTheAir on your phone",r:"Free · no sign-up · no ads · no permissions needed · remove it in one tap",b:"Install",i:"Tap Share ↑ then “Add to Home Screen”",x:"Close"},nl:{t:"MetropoleInTheAir op uw telefoon",r:"Gratis · zonder registratie · zonder reclame · geen toestemmingen nodig · met één tik verwijderd",b:"Installeren",i:"Tik op Delen ↑ en dan „Zet op beginscherm”",x:"Sluiten"},de:{t:"MetropoleInTheAir auf Ihrem Telefon",r:"Kostenlos · ohne Anmeldung · ohne Werbung · keine Berechtigungen nötig · mit einem Fingertipp entfernt",b:"Installieren",i:"Tippen Sie auf Teilen ↑ und dann „Zum Home-Bildschirm“",x:"Schließen"},es:{t:"MetropoleInTheAir en su teléfono",r:"Gratis · sin registro · sin publicidad · sin permisos · se elimina con un gesto",b:"Instalar",i:"Toque Compartir ↑ y luego «Añadir a pantalla de inicio»",x:"Cerrar"}};
 var dp=null;window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();dp=e;show()});
 function standalone(){return (window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone}
 function ios(){return /iphone|ipad|ipod/i.test(navigator.userAgent)}

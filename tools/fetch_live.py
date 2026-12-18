@@ -25,7 +25,7 @@ tmp.unlink()
 
 # ---------------------------------------------------------------------------
 # Accueil de l'appli (accueil.html) = accueil du site : feuille de style de l'injection d'en-tête,
-# script des blasons et modèles ita-home / ita-home-en / ita-home-nl, recopiés entre <!--HOME:START--> et <!--HOME:END-->.
+# script des blasons et modèles ita-home / -en / -nl / -de / -es, recopiés entre <!--HOME:START--> et <!--HOME:END-->.
 def home_sync():
     url = 'https://www.metropoleintheair.com/?sync=%d' % time.time()
     rq = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (MetropoleInTheAir app sync)', 'Cache-Control': 'no-cache'})
@@ -38,7 +38,7 @@ def home_sync():
         return h[i:j + len(end)]
     css = cut('<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Gelasio', '</style>', 'feuille de style')
     bl = cut('<script id="ita-blasons">', '</script>', 'script des blasons')
-    tpl = [cut('<template id="%s">' % t, '</template>', 'modèle ' + t) for t in ('ita-home', 'ita-home-en', 'ita-home-nl')]
+    tpl = [cut('<template id="%s">' % t, '</template>', 'modèle ' + t) for t in ('ita-home', 'ita-home-en', 'ita-home-nl', 'ita-home-de', 'ita-home-es')]
     for t in tpl:
         if 'class="edx"' not in t or 'form class="pick"' not in t:
             sys.exit('Accueil : modèle suspect (éditions ou formulaire absents), synchronisation de l\'accueil annulée.')
