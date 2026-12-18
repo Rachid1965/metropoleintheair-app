@@ -70,7 +70,8 @@ def _kind(tags, title):
 
 
 def _dt(s):
-    return dt.datetime.fromisoformat(s.replace('Z', '+00:00'))
+    # l'heure locale est écrite telle quelle ; le décalage fourni est souvent faux (+02:00 en hiver) : on l'ignore
+    return dt.datetime.fromisoformat(re.sub(r'(Z|[+-]\d\d:\d\d)$', '', s.strip()))
 
 
 def rows(m, events, places, seen_t, stats, today, horizon, zone_of, norm, tz):
@@ -105,12 +106,13 @@ def rows(m, events, places, seen_t, stats, today, horizon, zone_of, norm, tz):
                 continue
             a, b = occ.split('_', 1)
             try:
-                tims.append((_dt(a).astimezone(tz), _dt(b).astimezone(tz)))
+                tims.append((_dt(a), _dt(b)))
             except ValueError:
                 continue
         if not tims and r.get('date_start'):
             try:
-                tims = [(_dt(r['date_start']).astimezone(tz), _dt(r.get('date_end') or r['date_start']).astimezone(tz))]
+                a0 = _dt(r['date_start']).date(); b0 = _dt(r.get('date_end') or r['date_start']).date()
+                tims = [(dt.datetime.combine(a0, dt.time()), dt.datetime.combine(b0, dt.time()))]  # sans occurrences : pas d'heure fiable
             except ValueError:
                 tims = []
         tims = sorted(x for x in tims if x[1].date() >= today and x[0].date() <= horizon)
@@ -125,7 +127,8 @@ def rows(m, events, places, seen_t, stats, today, horizon, zone_of, norm, tz):
                 if span > 10:
                     out.append((max(b.date(), today), '', e.date().isoformat()))
                 elif b.date() >= today:
-                    out.append((b.date(), b.strftime('%H:%M') if (b.hour or b.minute) else '', ''))
+                    hm = b.strftime('%H:%M')
+                    out.append((b.date(), '' if hm in ('00:00', '00:01', '23:59') else hm, ''))
         who = 'Que faire à Paris' + (' – ' + r['contact_organisation_name'] if r.get('contact_organisation_name') else '')
         added = 0
         for d, t, end in out:
