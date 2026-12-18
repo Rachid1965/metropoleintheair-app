@@ -1,1 +1,1 @@
-2026-12-18 22:48 UTC : 496 rendez-vous Lille, lyon 263, bruxelles 269, paris 371, londres 402, strasbourg 0, nantes 1, toulouse 0, bordeaux 0
+2026-12-18 23:52 UTC : 496 rendez-vous Lille, lyon 263, bruxelles 350, paris 371, londres 460, strasbourg 135, nantes 1, toulouse 0, bordeaux 0
