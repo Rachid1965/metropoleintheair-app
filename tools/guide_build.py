@@ -18,14 +18,17 @@ for k in ('C', 'P', 'E', 'K', 'X', 'R', 'TF'):
         sys.exit('ERREUR lille.json : clé %s absente' % k)
     g[k] = lille[k]
 g['DS'] = {}
-for ed in ('lyon', 'bruxelles', 'paris', 'londres'):
+ORDRE = ['lyon', 'bruxelles', 'paris', 'londres', 'strasbourg', 'nantes', 'toulouse', 'bordeaux']
+AUTRES = sorted(f.stem for f in D.glob('*.json') if f.stem not in ORDRE + ['lille', 'trad', 'st'] and not f.stem.startswith('_'))
+MINI = {'lyon': 20, 'bruxelles': 20, 'paris': 20, 'londres': 20}  # éditions établies ; les nouvelles peuvent démarrer vides
+for ed in [e for e in ORDRE if (D / (e + '.json')).exists()] + AUTRES:
     d = load(ed)
     for k in ('C', 'P', 'E'):
         if k not in d:
             sys.exit('ERREUR %s.json : clé %s absente' % (ed, k))
     g['DS'][ed] = d
 # contrôles de cohérence
-if len(g['E']) < 50 or any(len(g['DS'][e]['E']) < 20 for e in g['DS']):
+if len(g['E']) < 50 or any(len(g['DS'][e]['E']) < MINI.get(e, 0) for e in g['DS']):
     sys.exit('ERREUR : trop peu de rendez-vous, fichier non écrit')
 for name, P, E in [('lille', g['P'], g['E'])] + [(e, g['DS'][e]['P'], g['DS'][e]['E']) for e in g['DS']]:
     for r in E:
