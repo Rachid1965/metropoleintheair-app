@@ -1,0 +1,289 @@
+[
+{
+"uid": 2757138,
+"title": "MetropoleInTheAir – Proposez votre événement",
+"slug": "metropoleintheair-evenements",
+"official": false,
+"hits": 99
+},
+{
+"uid": 41715612,
+"title": "Fraternités de Jérusalem - Strasbourg",
+"slug": "jerusalem-strasbourg",
+"official": true,
+"hits": 3
+},
+{
+"uid": 53579780,
+"title": "Rue89 Strasbourg",
+"slug": "rue89strasbourg",
+"official": true,
+"hits": 3
+},
+{
+"uid": 58592364,
+"title": "Les événements de la Librairie Kléber, Strasbourg",
+"slug": "les-evenements-de-la-librairie-kleber-strasbourg",
+"official": true,
+"hits": 3
+},
+{
+"uid": 49310329,
+"title": "STRASBOURG EVENEMENTS",
+"slug": "strasbourg-evenements531",
+"official": true,
+"hits": 2
+},
+{
+"uid": 68587339,
+"title": "POLE-SUD, CDCN Strasbourg",
+"slug": "pole-sud-cdcn-strasbourg",
+"official": true,
+"hits": 2
+},
+{
+"uid": 69364394,
+"title": "Maillon, Théâtre de Strasbourg - Scène européenne",
+"slug": "maillonth",
+"official": true,
+"hits": 2
+},
+{
+"uid": 70211370,
+"title": "PEC - Strasbourg",
+"slug": "pec-strasbourg",
+"official": true,
+"hits": 2
+},
+{
+"uid": 73766058,
+"title": "Catalogue départemental des structures d’accueil et d’hébergement - Bas-Rhin",
+"slug": "catalogue-departemental-des-structures-daccueil-et-dhebergement-bas-rhin",
+"official": true,
+"hits": 2
+},
+{
+"uid": 79628014,
+"title": "Institut Culturel Italien Strasbourg",
+"slug": "institut-culturel-italien-strasbourg",
+"official": true,
+"hits": 2
+},
+{
+"uid": 82229342,
+"title": "La traversée de l'été | 3ème édition | Théâtre National de Strasbourg",
+"slug": "la-traversee-de-lete-theatre-national-de-strasbourg",
+"official": true,
+"hits": 2
+},
+{
+"uid": 82296153,
+"title": "Bibliothèque nationale et universitaire de Strasbourg - Bnu",
+"slug": "bibliotheque-nationale-et-universitaire",
+"official": true,
+"hits": 2
+},
+{
+"uid": 5671670,
+"title": "Aide vacances Enfants – département Bas-Rhin",
+"slug": "djepva-67-bas-rhin",
+"official": true,
+"hits": 1
+},
+{
+"uid": 20872823,
+"title": "Offre de \"Colos apprenantes\" - Bas-Rhin",
+"slug": "offre-de-colos-apprenantes-bas-rhin",
+"official": true,
+"hits": 1
+},
+{
+"uid": 88634617,
+"title": "SCHILTIGHEIM CULTURE",
+"slug": "schiltigheim-culture",
+"official": true,
+"hits": 1
+},
+{
+"uid": 35291330,
+"title": "Alsace - 67 - Strasbourg",
+"slug": "agenda-67",
+"official": false,
+"hits": 2
+},
+{
+"uid": 3075908,
+"title": "Aikido Central Strasbourg",
+"slug": "aikido-central-strasbourg",
+"official": false,
+"hits": 1
+},
+{
+"uid": 5010487,
+"title": "Les Théatrales de  L'illiade - L'illiade - Illkirch Graffenstaden",
+"slug": "les-theatrales-de-lillade",
+"official": false,
+"hits": 1
+},
+{
+"uid": 9736368,
+"title": "Strasbourg art photography",
+"slug": "strasbourgartphotography",
+"official": false,
+"hits": 1
+},
+{
+"uid": 14948670,
+"title": "Académie de Strasbourg",
+"slug": "academie-de-strasbourg",
+"official": false,
+"hits": 1
+},
+{
+"uid": 16477855,
+"title": "Le vin de Strasbourg",
+"slug": "le-vin-de-strasbourg",
+"official": false,
+"hits": 1
+},
+{
+"uid": 16782673,
+"title": "MAGNETISEUR-STRASBOURG",
+"slug": "magnetiseur-strasbourg",
+"official": false,
+"hits": 1
+},
+{
+"uid": 17907421,
+"title": "Les hôtels de Strasbourg",
+"slug": "les-hotels-de-strasbourg",
+"official": false,
+"hits": 1
+},
+{
+"uid": 18660687,
+"title": "Les Percussions de Strasbourg",
+"slug": "les-percussions-de-strasbourg",
+"official": false,
+"hits": 1
+},
+{
+"uid": 29180205,
+"title": "Strasbourg",
+"slug": "strasbourg",
+"official": false,
+"hits": 1
+},
+{
+"uid": 32945039,
+"title": "Bas-Rhin",
+"slug": "bas-rhin",
+"official": false,
+"hits": 1
+},
+{
+"uid": 34790146,
+"title": "Choeur Philharmonique de Strasbourg",
+"slug": "choeur-philharmonique-de-strasbourg",
+"official": false,
+"hits": 1
+},
+{
+"uid": 35089625,
+"title": "CDN Strasbourg Grand Est",
+"slug": "tjpcdnalsace",
+"official": false,
+"hits": 1
+},
+{
+"uid": 49263723,
+"title": "Parcours caisse MSA Alsace (Bas-Rhin)",
+"slug": "parcours-caisse-msa-alsace-bas-rhin",
+"official": false,
+"hits": 1
+},
+{
+"uid": 50608795,
+"title": "Strasbourg",
+"slug": "stras",
+"official": false,
+"hits": 1
+},
+{
+"uid": 51195051,
+"title": "CROUS DE STRASBOURG",
+"slug": "crous-de-strasbourg",
+"official": false,
+"hits": 1
+},
+{
+"uid": 53019169,
+"title": "YMCA-UCJG Alsace 67",
+"slug": "ymca-ucjg-alsace-67",
+"official": false,
+"hits": 1
+},
+{
+"uid": 65745437,
+"title": "TAPS Strasbourg",
+"slug": "taps-strasbourg",
+"official": false,
+"hits": 1
+},
+{
+"uid": 67856582,
+"title": "Le Théâtre Alsacien de Schiltigheim présente du 22 au 24 février et du 1 au 3 mars au BRASSIN de Schiltigheim  Une comédie HILF, IM DOKTER ISCH'S NIT GUET ! de François Long",
+"slug": "le-theatre-alsacien-de-schiltigheim-presente-du-22-au-24-fevrier-et-du-1-au-3-mars-au-brassin-de-schiltigheim-une-comedie-hilf-im-dokter-ischs-nit-guet-de-francois-long",
+"official": false,
+"hits": 1
+},
+{
+"uid": 74932093,
+"title": "Roseraie de Schiltigheim",
+"slug": "roseraie-de-schiltigheim",
+"official": false,
+"hits": 1
+},
+{
+"uid": 75347037,
+"title": "Emploi du temps schiltigheim",
+"slug": "emploi-du-temps-schiltigheim",
+"official": false,
+"hits": 1
+},
+{
+"uid": 77560143,
+"title": "Strasbourg Événements",
+"slug": "strasbourg-evenements",
+"official": false,
+"hits": 1
+},
+{
+"uid": 83445934,
+"title": "Elevate Strasbourg",
+"slug": "elevate-strasbourg",
+"official": false,
+"hits": 1
+},
+{
+"uid": 91004685,
+"title": "greenpeace Strasbourg",
+"slug": "greenpeace-strasbourg",
+"official": false,
+"hits": 1
+},
+{
+"uid": 94222167,
+"title": "Startups Connection Eurometropole Strasbourg Ortenau",
+"slug": "strasbourg-startups",
+"official": false,
+"hits": 1
+},
+{
+"uid": 96521129,
+"title": "HackYourPhD Strasbourg",
+"slug": "hackyourphd-strasbourg",
+"official": false,
+"hits": 1
+}
+]
