@@ -20,8 +20,8 @@ OUT = 'data/live'
 TERMS = {
     'lille': ['Lille', 'Roubaix', 'Tourcoing', "Villeneuve d'Ascq", 'Marcq-en-Barœul', 'Lambersart', 'Wattrelos',
               'Croix', 'Annœullin', 'Haute Deûle', 'Métropole Européenne de Lille', 'Hauts-de-France', 'Nord'],
-    'saintchamond': ['Saint-Chamond', 'Saint-Étienne', 'Saint-Étienne Métropole', 'Loire', 'Vallée du Gier', 'Rive-de-Gier',
-                     'Pilat', 'Gier', 'Médiathèques Saint-Étienne', 'Jarez'],
+    'saintchamond': ['Saint-Chamond', 'stéphanais', 'Saint-Étienne', 'Saint-Étienne Métropole', 'Loire', 'Gier', 'Rive-de-Gier',
+                     'Pilat', 'Jarez', 'Firminy', 'Ondaine', 'Couramiaud'],
     'lyon': ['Lyon', 'Villeurbanne', 'Vaulx-en-Velin', 'Décines', 'Métropole de Lyon', 'Rhône'],
     'paris': ['Ville de Paris', 'Bibliothèques de Paris', 'Paris Musées', 'Mairie de Paris', 'arrondissement Paris',
               'Paris culture', 'Plaine Commune', 'Saint-Denis', 'La Défense', 'Île-de-France', 'Seine-Saint-Denis',
@@ -70,6 +70,9 @@ def agendas(slug, key):
     if slug == 'saintchamond':
         bad = re.compile(bad.pattern.replace('^Saint|^Sainte|', '').replace('|Toulouse', '|Toulouse|Saint-Étienne-du-Rouvray|Loire-Atlantique|Haute-Loire|Loiret|Loir-et-Cher|Pays de la Loire|Indre-et-Loire|Maine-et-Loire|Sa[oô]ne-et-Loire|Centre-Val de Loire'), re.I)
     found = {k: v for k, v in found.items() if not bad.search(v.get('title') or '')}
+    if slug == 'saintchamond':  # recherche OpenAgenda très large : on ne garde que les agendas vraiment du secteur
+        keep = re.compile(r'saint.?chamond|couramiaud|st.?chamond|saint.?[ée]tienne(?!.du)|st.?[ée]tienne(?!.du)|st[ée]phanois|st[ée]phanais|\bgier\b|pilat|jarez|firminy|ondaine|\bloire\b', re.I)
+        found = {k: v for k, v in found.items() if keep.search(v.get('title') or '') and not re.search(r'rennes|rouvray|du mont|paris', v.get('title') or '', re.I)}
     lst = sorted(found.values(), key=lambda a: (not a['official'], -a['hits'], a['uid']))[:MAX_AGENDAS]
     # Notre agenda ouvert aux organisateurs (modéré par Christophe), toujours lu en premier
     try:
