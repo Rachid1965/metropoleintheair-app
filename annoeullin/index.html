@@ -3,19 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>AnnoeullinAuCoeur – les sorties d'Annœullin et des environs</title>
+<title>AnnoeullinInTheAir – les sorties d'Annœullin et des environs</title>
 <meta name="description" content="Spectacles, expos, ateliers, fêtes et sorties en famille à Annœullin et aux alentours. Gratuit, sans inscription.">
-<meta name="theme-color" content="#a3171f">
+<meta name="theme-color" content="#700a6e">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="AnnoeullinAuCoeur">
+<meta name="apple-mobile-web-app-title" content="AnnoeullinInTheAir">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <script data-goatcounter="https://metropoleintheair.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <style>
-:root{--navy:#a3171f;--navy2:#c62a2f;--gold:#f4c430;--gold2:#b8860b;--cream:#fbf5e6;--ink:#3b1412;--muted:#7a5a52;--card:#fff;--line:#eddcb8}
+:root{--navy:#700a6e;--navy2:#8f2390;--gold:#f4c430;--gold2:#a0198f;--cream:#faf4f9;--ink:#3a0b39;--muted:#7a5a78;--card:#fff;--line:#ead7e8}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:Inter,system-ui,sans-serif;background:var(--cream);color:var(--ink);min-height:100vh;padding-bottom:env(safe-area-inset-bottom)}
@@ -24,7 +24,8 @@ header{position:sticky;top:0;z-index:20;background:var(--navy);color:var(--cream
 header img{width:34px;height:34px;border-radius:9px}
 header .t{font-family:Gelasio,serif;font-weight:700;font-size:20px;letter-spacing:-.2px}
 header .t b{color:var(--gold);font-weight:700}
-header .s{font-size:11.5px;opacity:.8;margin-top:1px}
+header .s{font-size:11.5px;opacity:.85;margin-top:1px}
+header .lh{display:block;width:150px;height:16px;margin:1px 0 0}
 header button{margin-left:auto;background:none;border:1px solid rgba(244,196,48,.7);color:var(--gold);border-radius:20px;padding:6px 11px;font:500 12.5px Inter,sans-serif;cursor:pointer}
 .hero{background:linear-gradient(180deg,var(--navy),var(--navy2));color:var(--cream);padding:22px 18px 26px;text-align:center}
 .hero h1{font-family:Gelasio,serif;font-weight:600;font-size:25px;line-height:1.25}
@@ -32,14 +33,14 @@ header button{margin-left:auto;background:none;border:1px solid rgba(244,196,48,
 .hero p{font-size:14px;opacity:.85;margin-top:8px}
 .prof{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:12px}
 .prof span{font-size:12px;border:1px solid rgba(244,196,48,.7);border-radius:14px;padding:3px 9px;color:var(--gold)}
-nav.tabs{position:sticky;top:calc(50px + env(safe-area-inset-top));z-index:15;background:var(--cream);display:flex;gap:6px;overflow-x:auto;padding:10px 12px;border-bottom:1px solid var(--line);scrollbar-width:none}
+nav.tabs{position:sticky;top:calc(68px + env(safe-area-inset-top));z-index:15;background:var(--cream);display:flex;gap:6px;overflow-x:auto;padding:10px 12px;border-bottom:1px solid var(--line);scrollbar-width:none}
 nav.tabs a{flex:none;text-decoration:none;font-size:13px;font-weight:500;padding:7px 12px;border-radius:18px;background:#fff;border:1px solid var(--line)}
 main{max-width:720px;margin:0 auto;padding:6px 14px 30px}
-section{margin-top:22px;scroll-margin-top:110px}
+section{margin-top:22px;scroll-margin-top:128px}
 h2{font-family:Gelasio,serif;font-size:21px;font-weight:600;display:flex;align-items:baseline;gap:8px}
 h2 small{font-family:Inter,sans-serif;font-size:12.5px;color:var(--muted);font-weight:400}
 .intro{font-size:13.5px;color:var(--muted);margin:5px 0 10px}
-.card{background:var(--card);border-radius:16px;padding:13px 15px;margin:10px 0;box-shadow:0 3px 12px rgba(120,30,20,.10);border:1px solid #efe6d1}
+.card{background:var(--card);border-radius:16px;padding:13px 15px;margin:10px 0;box-shadow:0 3px 12px rgba(112,10,110,.10);border:1px solid #efe6d1}
 .card .k{font-size:11px;font-weight:600;letter-spacing:1.2px;text-transform:uppercase;color:var(--gold2);display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .card .k .b{background:#eef5ea;color:#3d7a32;border-radius:9px;padding:1px 7px;letter-spacing:.3px;text-transform:none;font-weight:600}
 .card .k .f{background:#fdf0d5;color:#9a6a12}
@@ -68,7 +69,7 @@ form .chk input{width:auto}
 .note{font-size:12px;color:var(--muted);margin-top:8px;line-height:1.45}
 footer{text-align:center;font-size:12px;color:var(--muted);padding:24px 18px 36px;line-height:1.6}
 footer a{color:var(--ink)}
-.ov{position:fixed;inset:0;background:rgba(59,20,18,.72);z-index:50;display:none;align-items:flex-end;justify-content:center}
+.ov{position:fixed;inset:0;background:rgba(58,11,57,.72);z-index:50;display:none;align-items:flex-end;justify-content:center}
 .ov.on{display:flex}
 .sheet{background:var(--cream);width:100%;max-width:560px;border-radius:22px 22px 0 0;padding:22px 18px calc(18px + env(safe-area-inset-bottom));max-height:92vh;overflow:auto}
 .sheet h3{font-family:Gelasio,serif;font-size:22px;font-weight:600;text-align:center}
@@ -84,7 +85,7 @@ footer a{color:var(--ink)}
 <body>
 <header>
  <img src="icon-192.png" alt="">
- <div><div class="t">Annoeullin<b>AuCoeur</b></div><div class="s">Les sorties d'Annœullin et des environs</div></div>
+ <div class="brand"><div class="t">Annoeullin<b>InTheAir</b></div><svg class="lh" viewBox="0 0 220 26" aria-hidden="true"><path d="M2 18 H86 C92 18 96 16 99 12 C102 8 100 2 95 2 C90 2 88 6 88 9 C88 6 86 2 81 2 C76 2 74 8 77 12 C81 17 88 21 92 24 C96 21 103 17 107 12 M107 12 C104 18 107 21 112 18 H218" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="s">Les sorties d'Annœullin et des environs</div></div>
  <button id="btnProf" type="button">Mes envies</button>
 </header>
 <div class="hero">
@@ -119,7 +120,7 @@ footer a{color:var(--ink)}
  </section>
 </main>
 <footer>
- <div>Annoeullin<b>AuCoeur</b> · une appli de la famille <a href="https://app.metropoleintheair.com/">MetropoleInTheAir</a></div>
+ <div>Annoeullin<b>InTheAir</b> · une appli de la famille <a href="https://app.metropoleintheair.com/">MetropoleInTheAir</a></div>
  <div id="maj"></div>
  <div>Données : DATAtourisme (Licence Ouverte Etalab 2.0), OpenAgenda et propositions des habitants. Vérifiez les horaires avant de vous déplacer.</div>
  <div style="margin-top:8px"><a href="#" id="inst">Installer l'appli sur mon téléphone</a></div>
@@ -135,7 +136,7 @@ footer a{color:var(--ink)}
  <button class="cta" id="ok" type="button">C'est parti !</button>
 </div></div>
 <div class="ov" id="ovI"><div class="sheet">
- <h3>Installer <em>AnnoeullinAuCoeur</em></h3>
+ <h3>Installer <em>AnnoeullinInTheAir</em></h3>
  <p><b>iPhone (Safari)</b> : touchez le bouton Partager, puis « Sur l'écran d'accueil ».</p>
  <p><b>Android (Chrome)</b> : menu ⋮, puis « Installer l'application » ou « Ajouter à l'écran d'accueil ».</p>
  <button class="cta alt" type="button" onclick="document.getElementById('ovI').classList.remove('on')">Compris</button>
@@ -162,7 +163,7 @@ function norm(r,pl){const p=pl[r[3]]||[];const lat=p[2],lng=p[3];const isOa=/^oa
  return {d:r[0],h:r[1],t:r[2],place:isOa?p[0]:'',addr:isOa?'':p[0],com:COMM[p[1]]||'',key:p[1]||'',lat,lng,price:r[4]||'',free:r[5]===1,kids:r[6]===1,type:r[7]||'spec',end:r[9]||'',src:r[12]||'',dist:(typeof lat==='number')?km(HOME,[lat,lng]):99,st:DATA.st[r[3]]||null}}
 function active(e,from,to){const end=e.end||e.d;return end>=from&&e.d<=to}
 function matches(e){if(!prof)return true;if(prof.t&&prof.t.length&&!prof.t.includes(e.type))return false;if(prof.who==='fam'&&!e.kids&&e.type!=='expo'&&e.type!=='fete')return false;if(prof.bud==='free'&&!e.free&&!/gratuit|libre/i.test(e.price))return false;return true}
-function ics(e){const dt=e.d.replace(/-/g,'');const t=e.h?e.h.replace(':','')+'00':'';const body=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//AnnoeullinAuCoeur//FR','BEGIN:VEVENT','UID:'+dt+'-'+Math.random().toString(36).slice(2)+'@annoeullinaucoeur','DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').slice(0,15)+'Z',t?'DTSTART:'+dt+'T'+t:'DTSTART;VALUE=DATE:'+dt,'SUMMARY:'+e.t.replace(/[,;]/g,' '),'LOCATION:'+[e.place,e.addr,e.com].filter(Boolean).join(' ').replace(/[,;]/g,' '),'END:VEVENT','END:VCALENDAR'].join('\r\n');
+function ics(e){const dt=e.d.replace(/-/g,'');const t=e.h?e.h.replace(':','')+'00':'';const body=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//AnnoeullinInTheAir//FR','BEGIN:VEVENT','UID:'+dt+'-'+Math.random().toString(36).slice(2)+'@annoeullinaucoeur','DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').slice(0,15)+'Z',t?'DTSTART:'+dt+'T'+t:'DTSTART;VALUE=DATE:'+dt,'SUMMARY:'+e.t.replace(/[,;]/g,' '),'LOCATION:'+[e.place,e.addr,e.com].filter(Boolean).join(' ').replace(/[,;]/g,' '),'END:VEVENT','END:VCALENDAR'].join('\r\n');
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([body],{type:'text/calendar'}));a.download='sortie.ics';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)}
 let EVS=[];
 function card(e,i,showDate){const when=(e.end&&e.end>e.d?(e.d<=today?"Jusqu'au "+fdate(e.end).toLowerCase():'Du '+fdate(e.d).toLowerCase()+' au '+fdate(e.end).toLowerCase()):(showDate?fdate(e.d,true)+(e.h?' · ':''):'')+ftime(e.h));
@@ -215,8 +216,8 @@ window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();window._bip
 // proposer
 $('f_d').min=today;
 $('fp').onsubmit=e=>{e.preventDefault();const v=id=>$(id).value.trim();
- const lines=['Bonjour,','',"Je propose cet événement pour l'appli AnnoeullinAuCoeur :",'','Événement : '+v('f_t'),'Date : '+v('f_d')+(v('f_h')?' à '+v('f_h'):'')+(v('f_e')?" (jusqu'au "+v('f_e')+')':''),'Lieu : '+v('f_l'),'Type : '+$('f_c').options[$('f_c').selectedIndex].text,'Prix : '+(v('f_p')||'non précisé'),'Enfants : '+($('f_k').checked?'oui':'non'),'','Description :',v('f_x')||'—','','Organisateur / contact : '+v('f_o'),'','Merci !'];
- location.href='mailto:contact@metropoleintheair.com?subject='+encodeURIComponent('[AnnoeullinAuCoeur] Proposition : '+v('f_t'))+'&body='+encodeURIComponent(lines.join('\n'));
+ const lines=['Bonjour,','',"Je propose cet événement pour l'appli AnnoeullinInTheAir :",'','Événement : '+v('f_t'),'Date : '+v('f_d')+(v('f_h')?' à '+v('f_h'):'')+(v('f_e')?" (jusqu'au "+v('f_e')+')':''),'Lieu : '+v('f_l'),'Type : '+$('f_c').options[$('f_c').selectedIndex].text,'Prix : '+(v('f_p')||'non précisé'),'Enfants : '+($('f_k').checked?'oui':'non'),'','Description :',v('f_x')||'—','','Organisateur / contact : '+v('f_o'),'','Merci !'];
+ location.href='mailto:contact@metropoleintheair.com?subject='+encodeURIComponent('[AnnoeullinInTheAir] Proposition : '+v('f_t'))+'&body='+encodeURIComponent(lines.join('\n'));
  const t=$('toast');t.textContent='Votre messagerie s\'ouvre : il ne reste qu\'à envoyer.';t.style.display='block';setTimeout(()=>t.style.display='none',4500)};
 // data
 async function load(){

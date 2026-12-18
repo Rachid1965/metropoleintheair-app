@@ -1,14 +1,14 @@
 {
- "name": "AnnoeullinAuCoeur",
- "short_name": "AnnoeullinAuCoeur",
+ "name": "AnnoeullinInTheAir",
+ "short_name": "AnnoeullinInTheAir",
  "description": "Les sorties d'Annœullin et des environs",
  "lang": "fr",
  "start_url": "./?source=app",
  "scope": "./",
  "id": "./",
  "display": "standalone",
- "background_color": "#a3171f",
- "theme_color": "#a3171f",
+ "background_color": "#700a6e",
+ "theme_color": "#700a6e",
  "icons": [
   {"src": "icon-192.png","sizes": "192x192","type": "image/png"},
   {"src": "icon-512.png","sizes": "512x512","type": "image/png"},
