@@ -35,8 +35,17 @@ header button{margin-left:auto;background:none;border:1px solid rgba(244,196,48,
 .prof span{font-size:12px;border:1px solid rgba(244,196,48,.7);border-radius:14px;padding:3px 9px;color:var(--gold)}
 nav.tabs{position:sticky;top:calc(68px + env(safe-area-inset-top));z-index:15;background:var(--cream);display:flex;gap:6px;overflow-x:auto;padding:10px 12px;border-bottom:1px solid var(--line);scrollbar-width:none}
 nav.tabs a{flex:none;text-decoration:none;font-size:13px;font-weight:500;padding:7px 12px;border-radius:18px;background:#fff;border:1px solid var(--line)}
-main{max-width:720px;margin:0 auto;padding:6px 14px 30px}
-section{margin-top:22px;scroll-margin-top:128px}
+main{max-width:720px;margin:0 auto;padding:10px 12px 30px}
+details.sec{background:#fff;border-radius:16px;margin:12px 0;border:1px solid var(--line);box-shadow:0 3px 12px rgba(112,10,110,.08);overflow:hidden;scroll-margin-top:90px}
+details.sec>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:15px 16px;font-family:Gelasio,serif;font-size:18.5px;font-weight:600}
+details.sec>summary::-webkit-details-marker{display:none}
+details.sec>summary .ic{font-size:20px}
+details.sec>summary .c{margin-left:auto;font-family:Inter,sans-serif;font-size:12.5px;font-weight:600;background:var(--navy);color:var(--gold);border-radius:12px;padding:3px 10px;white-space:nowrap}
+details.sec>summary::after{content:'▾';color:var(--muted);font-size:16px;transition:transform .2s}
+details.sec[open]>summary::after{transform:rotate(180deg)}
+details.sec>.body{padding:0 12px 10px;background:var(--cream);border-top:1px solid var(--line)}
+details.sec>.body .intro{padding-top:10px}
+details.sec form{padding:0 4px 6px}
 h2{font-family:Gelasio,serif;font-size:21px;font-weight:600;display:flex;align-items:baseline;gap:8px}
 h2 small{font-family:Inter,sans-serif;font-size:12.5px;color:var(--muted);font-weight:400}
 .intro{font-size:13.5px;color:var(--muted);margin:5px 0 10px}
@@ -93,16 +102,13 @@ footer a{color:var(--ink)}
  <p>Spectacles, expos, ateliers, fêtes, sorties en famille… à Annœullin et tout près.</p>
  <div class="prof" id="profTags"></div>
 </div>
-<nav class="tabs">
- <a href="#pour-vous">Pour vous</a><a href="#agenda">Agenda d'Annœullin</a><a href="#expos">Expositions</a><a href="#pas-loin">Pas loin</a><a href="#proposer">Proposer un événement</a>
-</nav>
+
 <main>
- <section id="pour-vous"><h2>Pour vous <small id="pvN"></small></h2><p class="intro">Selon vos envies, à Annœullin d'abord, puis à moins de 20 minutes.</p><div id="pv"></div></section>
- <section id="agenda"><h2>Agenda d'Annœullin <small id="agN"></small></h2><p class="intro">Touchez un jour pour voir ses rendez-vous.</p><div id="ag"></div></section>
- <section id="expos"><h2>Expositions en cours <small id="exN"></small></h2><div id="ex"></div></section>
- <section id="pas-loin"><h2>Pas loin d'Annœullin <small id="plN"></small></h2><p class="intro">Les temps forts des prochains jours dans la métropole, du plus proche au plus loin.</p><div id="pl"></div></section>
- <section id="proposer">
-  <h2>Proposer un événement</h2>
+ <details class="sec" id="pour-vous" open><summary><span class="ic">💛</span><span class="h">Pour vous</span><span class="c" id="pvN"></span></summary><div class="body"><p class="intro">Selon vos envies, à Annœullin d'abord, puis à moins de 20 minutes.</p><div id="pv"></div></div></details>
+ <details class="sec" id="agenda"><summary><span class="ic">📅</span><span class="h">Agenda d'Annœullin, jour par jour</span><span class="c" id="agN"></span></summary><div class="body"><div id="ag"></div></div></details>
+ <details class="sec" id="expos"><summary><span class="ic">🖼️</span><span class="h">Expositions en cours</span><span class="c" id="exN"></span></summary><div class="body"><div id="ex"></div></div></details>
+ <details class="sec" id="pas-loin"><summary><span class="ic">🚗</span><span class="h">Pas loin d'Annœullin</span><span class="c" id="plN"></span></summary><div class="body"><p class="intro">Les temps forts des 10 prochains jours dans la métropole, du plus proche au plus loin.</p><div id="pl"></div></div></details>
+ <details class="sec" id="proposer"><summary><span class="ic">✍️</span><span class="h">Proposer un événement</span><span class="c">gratuit</span></summary><div class="body">
   <p class="intro">Association, commerçant, école, habitant : votre rendez-vous a sa place ici. Il est publié gratuitement, après vérification.</p>
   <form id="fp" autocomplete="on">
    <label for="f_t">Nom de l'événement *</label><input id="f_t" required maxlength="120" placeholder="Ex. : Loto de l'école, concert de l'harmonie…">
@@ -117,7 +123,7 @@ footer a{color:var(--ink)}
    <button class="cta" type="submit">Envoyer ma proposition</button>
    <p class="note">Votre messagerie s'ouvre avec la proposition déjà rédigée : il ne reste qu'à l'envoyer. Nous la publions après vérification, en général sous 48 heures. Vous pouvez aussi écrire directement à <a href="mailto:contact@metropoleintheair.com">contact@metropoleintheair.com</a>.</p>
   </form>
- </section>
+ </div></details>
 </main>
 <footer>
  <div>Annoeullin<b>InTheAir</b> · une appli de la famille <a href="https://app.metropoleintheair.com/">MetropoleInTheAir</a></div>
@@ -175,6 +181,10 @@ function card(e,i,showDate){const when=(e.end&&e.end>e.d?(e.d<=today?"Jusqu'au "
  <div class="n">${esc(e.t)}</div><div class="m">${esc(when)}${when?'<br>':''}📍 ${esc(where)}${esc(dist)}${stn}${e.price&&!/^gratuit$/i.test(e.price)?'<br>💶 '+esc(e.price):''}${e.desc?'<br>'+esc(e.desc):''}</div>
  <div class="acts"><a href="${map}" target="_blank" rel="noopener">🧭 Y aller</a><button type="button" data-ics="${i}">📅 Ajouter à mon agenda</button></div>
  ${e.src?`<div class="src">Source : ${esc(e.src.replace(/^OpenAgenda – /,'OpenAgenda · '))}</div>`:''}</div>`}
+const TORDER=['spec','fete','atel','expo','cine','sport'],TICON={spec:'🎭',fete:'🎉',atel:'✂️',expo:'🖼️',cine:'🎬',sport:'⚽'},TPL={spec:'Spectacles & concerts',fete:'Fêtes & marchés',atel:'Ateliers',expo:'Expositions',cine:'Cinéma',sport:'Sport'};
+function byType(list,showDate){const g={};list.forEach(e=>{(g[e.type]=g[e.type]||[]).push(e)});const ks=TORDER.filter(k=>g[k]);
+ if(ks.length<2)return list.map(e=>card(e,EVS.indexOf(e),showDate)).join('');
+ return ks.map(k=>`<details class="day"><summary>${TICON[k]} ${TPL[k]}<span class="c">${g[k].length}</span></summary><div class="in">${g[k].map(e=>card(e,EVS.indexOf(e),showDate)).join('')}</div></details>`).join('')}
 function render(){
  const to14=addDays(today,14),to60=addDays(today,60),to10=addDays(today,10);
  const up=EVS.filter(e=>active(e,today,to60));
@@ -182,23 +192,23 @@ function render(){
  const near=up.filter(e=>e.key!=='annoeullin'&&e.dist<=NEAR_KM);
  // Pour vous
  const pv=[...ann.filter(e=>active(e,today,to14)&&matches(e)),...near.filter(e=>active(e,today,addDays(today,7))&&matches(e)&&!(e.end&&e.end>e.d)).sort((a,b)=>a.d.localeCompare(b.d)||a.dist-b.dist)].slice(0,12);
- let html=pv.map(e=>card(e,EVS.indexOf(e),true)).join('');
+ let html=byType(pv,true);
  if(!pv.length)html=`<div class="empty">Rien qui corresponde exactement à vos envies cette semaine. <a href="#" onclick="openProf();return false">Élargissez vos envies</a> ou jetez un œil à l'agenda complet.</div>`;
- $('pv').innerHTML=html;$('pvN').textContent=pv.length?pv.length+' idées':'';
+ $('pv').innerHTML=html;$('pvN').textContent=pv.length?pv.length+' idées':'0';
  // Agenda d'Annœullin, jour par jour
  const days={};ann.filter(e=>!(e.end&&e.end>e.d)).forEach(e=>{(days[e.d]=days[e.d]||[]).push(e)});
  const keys=Object.keys(days).sort();
  $('ag').innerHTML=keys.length?keys.map((d,j)=>`<details class="day"${j===0?' open':''}><summary>${esc(fdate(d,true))}<span class="c">${days[d].length}</span></summary><div class="in">${days[d].map(e=>card(e,EVS.indexOf(e),false)).join('')}</div></details>`).join('')+`<div class="empty" style="margin-top:12px">L'agenda d'Annœullin se remplit grâce à vous : associations, écoles, commerçants, <a href="#proposer">proposez vos rendez-vous</a>, c'est gratuit.</div>`
   :`<div class="empty">Pas encore de rendez-vous annoncé à Annœullin pour les prochaines semaines. <a href="#proposer">Proposez le vôtre</a> !</div>`;
- $('agN').textContent=keys.length?ann.length+' rendez-vous':'';
+ $('agN').textContent=ann.length+' rendez-vous';
  // Expos
  const ex=up.filter(e=>e.type==='expo'&&(e.key==='annoeullin'||e.dist<=NEAR_KM)&&active(e,today,addDays(today,30))).sort((a,b)=>a.dist-b.dist||a.d.localeCompare(b.d));
  const seen=new Set();const ex2=ex.filter(e=>{const k=e.t.toLowerCase();if(seen.has(k))return false;seen.add(k);return true}).slice(0,10);
- $('ex').innerHTML=ex2.length?ex2.map(e=>card(e,EVS.indexOf(e),true)).join(''):'<div class="empty">Aucune exposition repérée en ce moment.</div>';$('exN').textContent=ex2.length?ex2.length:'';
+ $('ex').innerHTML=ex2.length?ex2.map(e=>card(e,EVS.indexOf(e),true)).join(''):'<div class="empty">Aucune exposition repérée en ce moment.</div>';$('exN').textContent=ex2.length+' expo'+(ex2.length>1?'s':'');
  // Pas loin
  const pl=near.filter(e=>active(e,today,to10)&&['spec','fete','expo','cine'].includes(e.type)&&!(e.end&&e.end>e.d)).sort((a,b)=>a.d.localeCompare(b.d)||a.dist-b.dist);
  const pl2=[];const seen2=new Set();for(const e of pl){const k=e.t.toLowerCase();if(seen2.has(k))continue;seen2.add(k);pl2.push(e);if(pl2.length>=15)break}
- $('pl').innerHTML=pl2.length?pl2.map(e=>card(e,EVS.indexOf(e),true)).join(''):'<div class="empty">Rien de repéré pour l\'instant.</div>';$('plN').textContent=pl2.length?pl2.length+' idées':'';
+ $('pl').innerHTML=pl2.length?byType(pl2,true):'<div class="empty">Rien de repéré pour l\'instant.</div>';$('plN').textContent=pl2.length+' idées';
  // profile tags
  $('profTags').innerHTML=prof?[...(prof.t&&prof.t.length?prof.t.map(t=>(ENV.find(x=>x[0]===t)||['',t])[1]):['Toutes les sorties']),prof.who==='fam'?'En famille':'',prof.bud==='free'?'Gratuit':''].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join(''):'';
 }
@@ -209,7 +219,8 @@ function chips(id,list,isOn,on){$(id).innerHTML=list.map(([k,l])=>`<button type=
 function openProf(keep){if(!keep)draft=JSON.parse(JSON.stringify(prof||{t:[],who:'fam',bud:'all'}));
  chips('chT',ENV,k=>draft.t.includes(k),k=>{draft.t=draft.t.includes(k)?draft.t.filter(x=>x!==k):[...draft.t,k]});
  chips('chK',WHO,k=>draft.who===k,k=>{draft.who=k});chips('chF',BUD,k=>draft.bud===k,k=>{draft.bud=k});$('ov').classList.add('on')}
-$('ok').onclick=()=>{prof=draft;store.set('prof',prof);$('ov').classList.remove('on');render();location.hash='#pour-vous'};
+$('ok').onclick=()=>{prof=draft;store.set('prof',prof);$('ov').classList.remove('on');render();$('pour-vous').open=true;$('pour-vous').scrollIntoView({behavior:'smooth'})};
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const t=document.getElementById(a.getAttribute('href').slice(1));if(t&&t.tagName==='DETAILS'){e.preventDefault();t.open=true;t.scrollIntoView({behavior:'smooth'})}});
 $('btnProf').onclick=()=>openProf();
 $('inst').onclick=e=>{e.preventDefault();if(window._bip){window._bip.prompt();window._bip=null}else $('ovI').classList.add('on')};
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();window._bip=e});
