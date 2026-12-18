@@ -4,6 +4,9 @@ on:
     - cron: '45 9 * * *'    # 10h45 (Paris, hiver) – après la mise à jour quotidienne de 9h30
     - cron: '45 11 * * *'   # 12h45 – rattrapage si la mise à jour a pris du retard
     - cron: '45 17 * * *'   # 18h45 – rattrapage des modifications faites dans la journée
+  push:
+    branches: [main]
+    paths: ['tools/fetch_live.py', 'tools/sync_now.txt']
   workflow_dispatch: {}
 permissions:
   contents: write
