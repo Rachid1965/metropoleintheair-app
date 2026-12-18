@@ -75,6 +75,29 @@ METROS = {
                   'montmartre': (48.8867, 2.3431), 'est': (48.88, 2.383), 'bercy': (48.838, 2.378),
                   'ouest': (48.856, 2.25), 'saintdenis': (48.9245, 2.3602), 'defense': (48.892, 2.238)},
     },
+    # Nouvelles éditions (18/12/2026) : Strasbourg, Nantes, Toulouse, Bordeaux — quartiers = clés C de data/guide/<édition>.json
+    'strasbourg': {
+        'geo': '48.578,7.752,11km', 'bbox': '48.50,7.65,48.65,7.85', 'maxd': 3500,
+        'zones': {'centre': (48.5818, 7.7487), 'petitefrance': (48.5810, 7.7395), 'krutenau': (48.5795, 7.7615), 'neustadt': (48.5880, 7.7545),
+                  'robertsau': (48.5985, 7.7745), 'neudorf': (48.5660, 7.7625), 'meinau': (48.5590, 7.7520), 'schiltigheim': (48.6060, 7.7490),
+                  'illkirch': (48.5300, 7.7150)},
+    },
+    'nantes': {
+        'geo': '47.215,-1.555,11km', 'bbox': '47.15,-1.68,47.29,-1.45', 'maxd': 3500,
+        'zones': {'centre': (47.2140, -1.5590), 'chateau': (47.2160, -1.5480), 'ile': (47.2060, -1.5600), 'erdre': (47.2320, -1.5480),
+                  'chantenay': (47.2020, -1.5900), 'beaujoire': (47.2560, -1.5240), 'saintherblain': (47.2200, -1.6380), 'reze': (47.1860, -1.5490)},
+    },
+    'toulouse': {
+        'geo': '43.602,1.444,11km', 'bbox': '43.53,1.34,43.68,1.54', 'maxd': 3500,
+        'zones': {'capitole': (43.6045, 1.4440), 'carmes': (43.5975, 1.4460), 'saintcyprien': (43.5985, 1.4300), 'matabiau': (43.6110, 1.4520),
+                  'compans': (43.6150, 1.4330), 'ramier': (43.5830, 1.4340), 'montaudran': (43.5800, 1.4900), 'blagnac': (43.6370, 1.3900)},
+    },
+    'bordeaux': {
+        'geo': '44.84,-0.575,11km', 'bbox': '44.77,-0.68,44.91,-0.49', 'maxd': 3500,
+        'zones': {'centre': (44.8420, -0.5740), 'saintpierre': (44.8385, -0.5700), 'chartrons': (44.8560, -0.5690), 'bassins': (44.8625, -0.5505),
+                  'bastide': (44.8435, -0.5560), 'victoire': (44.8310, -0.5730), 'saintjean': (44.8255, -0.5560), 'lac': (44.8880, -0.5700),
+                  'merignac': (44.8330, -0.6450)},
+    },
 }
 
 SAMPLE = os.environ.get('SAMPLE') == '1'

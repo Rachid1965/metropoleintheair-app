@@ -22,6 +22,10 @@ TERMS = {
               'Croix', 'Annœullin', 'Haute Deûle', 'Métropole Européenne de Lille', 'Hauts-de-France', 'Nord'],
     'saintchamond': ['Saint-Chamond', 'stéphanais', 'Saint-Étienne', 'Saint-Étienne Métropole', 'Loire', 'Gier', 'Rive-de-Gier',
                      'Pilat', 'Jarez', 'Firminy', 'Ondaine', 'Couramiaud'],
+    'strasbourg': ['Strasbourg', 'Eurométropole de Strasbourg', 'Bas-Rhin', 'Schiltigheim', 'Illkirch', 'Alsace'],
+    'nantes': ['Nantes', 'Nantes Métropole', 'Rezé', 'Saint-Herblain', 'Loire-Atlantique'],
+    'toulouse': ['Toulouse', 'Toulouse Métropole', 'Blagnac', 'Haute-Garonne', 'Colomiers', 'Occitanie'],
+    'bordeaux': ['Bordeaux', 'Bordeaux Métropole', 'Mérignac', 'Pessac', 'Gironde', 'Bègles'],
     'lyon': ['Lyon', 'Villeurbanne', 'Vaulx-en-Velin', 'Décines', 'Métropole de Lyon', 'Rhône'],
     'paris': ['Ville de Paris', 'Bibliothèques de Paris', 'Paris Musées', 'Mairie de Paris', 'arrondissement Paris',
               'Paris culture', 'Plaine Commune', 'Saint-Denis', 'La Défense', 'Île-de-France', 'Seine-Saint-Denis',
@@ -69,7 +73,16 @@ def agendas(slug, key):
                      r'Solidarit|Fraternit|J[ée]rusalem|D[ée]cider pour|recherche et de l.innovation|Haute-Garonne|Seine-Maritime|Bouches-du-Rh|Rouen|Toulouse|Nantes|Brest|Pouliguen|Balma|Bessenay|Dizier|R[ée]union|Herblain', re.I)
     if slug == 'saintchamond':
         bad = re.compile(bad.pattern.replace('^Saint|^Sainte|', '').replace('|Toulouse', '|Toulouse|Saint-Étienne-du-Rouvray|Loire-Atlantique|Haute-Loire|Loiret|Loir-et-Cher|Pays de la Loire|Indre-et-Loire|Maine-et-Loire|Sa[oô]ne-et-Loire|Centre-Val de Loire'), re.I)
+    KEEP = {'strasbourg': r'strasbourg|eurom[ée]tropole|bas-rhin|schiltigheim|illkirch|alsace|bischheim|lingolsheim|ostwald|hoenheim',
+            'nantes': r'nantes|rez[ée]|herblain|loire-atlantique|orvault|vertou|saint-s[ée]bastien|bouguenais|carquefou',
+            'toulouse': r'toulouse|blagnac|haute-garonne|colomiers|tournefeuille|balma|occitanie|l.union|ramonville',
+            'bordeaux': r'bordeaux|m[ée]rignac|pessac|gironde|b[èe]gles|talence|floirac|lormont|cenon|bruges|eysines'}
+    if slug in KEEP:  # agendas du secteur seulement (la recherche OpenAgenda est très large)
+        bad = re.compile(r'[ée]conomie|entrepreneur|\bCCI\b|French Tech|Formations?\b|paroisse|dioc[eè]se|Solidarit|recherche et de l.innovation|Healthcare|Digital', re.I)
+        kp = re.compile(KEEP[slug], re.I)
     found = {k: v for k, v in found.items() if not bad.search(v.get('title') or '')}
+    if slug in KEEP:
+        found = {k: v for k, v in found.items() if kp.search(v.get('title') or '')}
     if slug == 'saintchamond':  # recherche OpenAgenda très large : on ne garde que les agendas vraiment du secteur
         keep = re.compile(r'saint.?chamond|couramiaud|st.?chamond|saint.?[ée]tienne(?!.du)|st.?[ée]tienne(?!.du)|st[ée]phanois|st[ée]phanais|\bgier\b|pilat|jarez|firminy|ondaine|\bloire\b', re.I)
         found = {k: v for k, v in found.items() if keep.search(v.get('title') or '') and not re.search(r'rennes|rouvray|du mont|paris', v.get('title') or '', re.I)}
