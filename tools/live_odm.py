@@ -39,6 +39,12 @@ def _get(url):
     raise RuntimeError('portail open data injoignable')
 
 
+def _s(x):
+    if isinstance(x, list):
+        return ' '.join(str(y) for y in x if y)
+    return str(x or '')
+
+
 def _txt(h):
     return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', h or ''))).strip()
 
@@ -104,7 +110,7 @@ def rows(slug, m, events, places, seen_t, stats, today, horizon, zone_of, norm, 
             byid.setdefault(r.get('id_manif') or r.get('nom'), []).append(r)
         for _, rs in byid.items():
             r = rs[0]
-            title = (r.get('nom') or '').strip()
+            title = _s(r.get('nom')).strip()
             if not title or SKIP.search(title) or r.get('latitude') is None:
                 continue
             if any(str(x.get('annule') or '').lower() == 'oui' or str(x.get('reporte') or '').lower() == 'oui' for x in rs):
@@ -118,12 +124,12 @@ def rows(slug, m, events, places, seen_t, stats, today, horizon, zone_of, norm, 
             else:
                 out = [(d, t if re.match(r'\d\d:\d\d$', t) and t not in ('00:00', '23:59') else '', '') for d, t in dates[:40]]
             free = str(r.get('gratuit') or '').lower() in ('oui', 'true', '1')
-            price, fr = _price(free, (r.get('precisions_tarifs_evt') or '') + ' ' + (r.get('precisions_tarifs') or ''))
-            tags = (r.get('types_libelles') or '') + ' ' + (r.get('themes_libelles') or '')
+            price, fr = _price(free, _s(r.get('precisions_tarifs_evt')) + ' ' + _s(r.get('precisions_tarifs')))
+            tags = _s(r.get('types_libelles')) + ' ' + _s(r.get('themes_libelles'))
             fam = 1 if (str(r.get('accueil_enfant') or '').lower() == 'oui' or re.search(r'enfant|famil|jeune public', tags + ' ' + title, re.I)) else 0
             _add(events, places, seen_t, stats, m, zone_of, norm, title, float(r['latitude']), float(r['longitude']),
-                 r.get('lieu') or '', r.get('ville') or 'Nantes', out, price, fr, fam, _kind(tags, title),
-                 'Nantes Métropole' + (' – ' + r['organisateurs'] if r.get('organisateurs') else ''))
+                 _s(r.get('lieu')), _s(r.get('ville')) or 'Nantes', out, price, fr, fam, _kind(tags, title),
+                 'Nantes Métropole' + (' – ' + _s(r['organisateurs']) if r.get('organisateurs') else ''))
     elif slug == 'bordeaux':
         q = {'where': 'lastdate_end >= date\'%s\' AND firstdate_begin <= date\'%s\'' % (today.isoformat(), horizon.isoformat())}
         data = _get(src['url'] + '?' + urllib.parse.urlencode(q))
@@ -159,6 +165,6 @@ def rows(slug, m, events, places, seen_t, stats, today, horizon, zone_of, norm, 
             fam = 1 if ((r.get('age_min') is not None and r.get('age_min') <= 6) or re.search(r'enfant|famil|jeune public', kw + ' ' + title, re.I)) else 0
             _add(events, places, seen_t, stats, m, zone_of, norm, title, float(ll['lat']), float(ll['lon']),
                  r.get('location_name') or '', r.get('location_city') or 'Bordeaux', out, price, fr, fam, _kind(kw, title),
-                 'Bordeaux Métropole' + (' – ' + r['originagenda_title'] if r.get('originagenda_title') else ''))
+                 'Bordeaux Métropole' + (' – ' + _s(r['originagenda_title']) if r.get('originagenda_title') else ''))
     stats['odm_rendez_vous'] = len(events) - n0
     return src['label']

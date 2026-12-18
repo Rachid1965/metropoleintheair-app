@@ -84,7 +84,6 @@ def agendas(slug, key):
     if slug == 'saintchamond':
         bad = re.compile(bad.pattern.replace('^Saint|^Sainte|', '').replace('|Toulouse', '|Toulouse|Saint-Étienne-du-Rouvray|Loire-Atlantique|Haute-Loire|Loiret|Loir-et-Cher|Pays de la Loire|Indre-et-Loire|Maine-et-Loire|Sa[oô]ne-et-Loire|Centre-Val de Loire'), re.I)
     KEEP = {'strasbourg': r'strasbourg|eurom[ée]tropole de strasbourg|bas-rhin|schiltigheim|illkirch|bischheim|lingolsheim|ostwald|hoenheim|\b67\b',
-            'lyon': r'lyon|villeurbanne|vaulx|d[ée]cines|\bbron\b|v[ée]nissieux|caluire|oullins|rh[ôo]ne|auvergne',
             'nantes': r'nantes|rez[ée]|herblain|loire-atlantique|orvault|vertou|saint-s[ée]bastien|bouguenais|carquefou',
             'toulouse': r'toulouse|blagnac|haute-garonne|colomiers|tournefeuille|balma|occitanie|l.union|ramonville',
             'bordeaux': r'bordeaux|m[ée]rignac|pessac|gironde|b[èe]gles|talence|floirac|lormont|cenon|bruges|eysines'}
