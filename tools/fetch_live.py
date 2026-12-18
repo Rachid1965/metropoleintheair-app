@@ -15,7 +15,7 @@ g = h[a:b + len(END)]
 for must in ('const DS=', 'const ST=', 'TRAD', 'lille', 'lyon', 'bruxelles'):
     if must not in g:
         sys.exit('Contenu suspect (%s absent), synchronisation annulée.' % must)
-if len(g) < 100000:
+if len(g) < 60000 or ('guide-data.js' not in g and len(g) < 300000):
     sys.exit('Guide trop court (%d), synchronisation annulée.' % len(g))
 root = pathlib.Path(__file__).resolve().parent.parent
 tmp = root / '.guide_live.tmp'
