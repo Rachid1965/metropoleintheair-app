@@ -39,6 +39,25 @@ METROS = {
             'lambersart': 'lambersart', 'annoeullin': 'annoeullin',
         },
     },
+    # Saint-Chamond (Loire) : appli communale SaintChamondInTheAir, avec la vallée du Gier et Saint-Étienne
+    'saintchamond': {
+        'geo': '45.475,4.515,18km',
+        'bbox': '45.38,4.33,45.58,4.70',
+        'communes': {
+            'saint chamond': 'saintchamond', 'izieux': 'saintchamond', 'st chamond': 'saintchamond',
+            'saint etienne': 'saintetienne', 'rive de gier': 'rivedegier', 'lorette': 'lorette',
+            'l horme': 'lhorme', 'la grand croix': 'grandcroix', 'saint paul en jarez': 'stpauljarez',
+            'saint martin la plaine': 'stmartinplaine', 'saint jean bonnefonds': 'stjeanbonnefonds',
+            'la valla en gier': 'vallaengier', 'doizieux': 'doizieux', 'farnay': 'farnay',
+            'cellieu': 'cellieu', 'genilac': 'genilac', 'chagnon': 'chagnon', 'la talaudiere': 'talaudiere',
+            'sorbiers': 'sorbiers', 'saint christo en jarez': 'stchristo', 'saint romain en jarez': 'stromainjarez',
+            'tartaras': 'tartaras', 'chateauneuf': 'chateauneuf', 'pavezin': 'pavezin', 'sainte croix en jarez': 'stecroix',
+            'la terrasse sur dorlay': 'terrassedorlay', 'saint priest en jarez': 'stpriestjarez', 'villars': 'villars',
+            'la ricamarie': 'ricamarie', 'le chambon feugerolles': 'chambon', 'firminy': 'firminy',
+            'roche la moliere': 'rochemoliere', 'planfoy': 'planfoy', 'rochetaillee': 'saintetienne',
+            'saint genest lerpt': 'stgenestlerpt', 'pelussin': 'pelussin', 'givors': 'givors',
+        },
+    },
     # Lyon et Paris : éditions découpées en quartiers -> quartier le plus proche (à moins de 'maxd' mètres)
     'lyon': {
         'geo': '45.76,4.86,12km',

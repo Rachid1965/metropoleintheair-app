@@ -20,6 +20,8 @@ OUT = 'data/live'
 TERMS = {
     'lille': ['Lille', 'Roubaix', 'Tourcoing', "Villeneuve d'Ascq", 'Marcq-en-Barœul', 'Lambersart', 'Wattrelos',
               'Croix', 'Annœullin', 'Haute Deûle', 'Métropole Européenne de Lille', 'Hauts-de-France', 'Nord'],
+    'saintchamond': ['Saint-Chamond', 'Saint-Étienne', 'Saint-Étienne Métropole', 'Loire', 'Vallée du Gier', 'Rive-de-Gier',
+                     'Pilat', 'Gier', 'Médiathèques Saint-Étienne', 'Jarez'],
     'lyon': ['Lyon', 'Villeurbanne', 'Vaulx-en-Velin', 'Décines', 'Métropole de Lyon', 'Rhône'],
     'paris': ['Ville de Paris', 'Bibliothèques de Paris', 'Paris Musées', 'Mairie de Paris', 'arrondissement Paris',
               'Paris culture', 'Plaine Commune', 'Saint-Denis', 'La Défense', 'Île-de-France', 'Seine-Saint-Denis',
@@ -65,6 +67,8 @@ def agendas(slug, key):
     bad = re.compile(r'[ée]conomie|entrepreneur|\bCCI\b|French Tech|Campus Cyber|Aide vacances|Catalogue|Colos|Info Jeunes|douane|'
                      r'M[ée]diation Num|CODEV|Habitat Durable|Formations?\b|^Saint|^Sainte|paroisse|dioc[eè]se|[ée]glise|Fr[eè]res de|'
                      r'Solidarit|Fraternit|J[ée]rusalem|D[ée]cider pour|recherche et de l.innovation|Haute-Garonne|Seine-Maritime|Bouches-du-Rh|Rouen|Toulouse|Nantes|Brest|Pouliguen|Balma|Bessenay|Dizier|R[ée]union|Herblain', re.I)
+    if slug == 'saintchamond':
+        bad = re.compile(bad.pattern.replace('^Saint|^Sainte|', '').replace('|Toulouse', '|Toulouse|Saint-Étienne-du-Rouvray|Loire-Atlantique|Haute-Loire|Loiret|Loir-et-Cher|Pays de la Loire|Indre-et-Loire|Maine-et-Loire|Sa[oô]ne-et-Loire|Centre-Val de Loire'), re.I)
     found = {k: v for k, v in found.items() if not bad.search(v.get('title') or '')}
     lst = sorted(found.values(), key=lambda a: (not a['official'], -a['hits'], a['uid']))[:MAX_AGENDAS]
     # Notre agenda ouvert aux organisateurs (modéré par Christophe), toujours lu en premier
