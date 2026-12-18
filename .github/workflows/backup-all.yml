@@ -1,0 +1,30 @@
+name: Sauvegarder les deux sites
+on:
+  push:
+    branches: [main]
+    paths: ['tools/demande_sauvegarde.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Copier les deux sites
+        run: |
+          D="$(TZ=Europe/Paris date +%Y-%m-%d_%Hh%M)_complete"
+          echo "D=$D" >> $GITHUB_ENV
+          python3 main/tools/backup_site.py "out/$D/metropoleintheair.com" https://www.metropoleintheair.com images
+          python3 main/tools/backup_site.py "out/$D/lamaisonbleuederoubaix.com" https://www.lamaisonbleuederoubaix.com images
+      - name: Ranger dans la branche sauvegardes
+        run: |
+          git clone --quiet "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" store
+          cd store
+          git checkout sauvegardes
+          mkdir -p "$D" && cp -r "../out/$D/." "$D/"
+          git config user.name "MetropoleInTheAir"; git config user.email "contact@metropoleintheair.com"
+          git add -A && git commit -qm "Sauvegarde $D" && git push -q origin sauvegardes
