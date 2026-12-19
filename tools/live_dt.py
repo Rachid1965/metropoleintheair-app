@@ -271,6 +271,49 @@ def periods(o):
     return out
 
 
+# Adresse de rue pour les lieux DATAtourisme qui n'ont ni nom ni rue (seulement la commune).
+# Recherche inverse Nominatim (OpenStreetMap), 1 requête/s, au plus 150 nouvelles par passage,
+# résultats gardés dans data/live/_adresses.json (clé « lat,lon » à 5 décimales). © contributeurs OpenStreetMap (ODbL).
+ADR_PATH = os.path.join('data/live', '_adresses.json')
+try:
+    ADR = json.load(open(ADR_PATH, encoding='utf-8'))
+except Exception:  # noqa: BLE001
+    ADR = {}
+ADR_BUDGET = [150]
+ADR_DIRTY = [False]
+
+
+def street_of(lat, lon):
+    k = '%.5f,%.5f' % (lat, lon)
+    if k in ADR:
+        return ADR[k]
+    if ADR_BUDGET[0] <= 0:
+        return ''
+    ADR_BUDGET[0] -= 1
+    import time
+    time.sleep(1.1)
+    url = 'https://nominatim.openstreetmap.org/reverse?' + urllib.parse.urlencode(
+        {'format': 'jsonv2', 'lat': lat, 'lon': lon, 'zoom': 18, 'addressdetails': 1, 'accept-language': 'fr'})
+    try:
+        req = urllib.request.Request(url, headers={'User-Agent': 'MetropoleInTheAir/1.0 (contact@metropoleintheair.com)'})
+        j = json.load(urllib.request.urlopen(req, timeout=30))
+        a = j.get('address') or {}
+        road = a.get('road') or a.get('pedestrian') or a.get('square') or a.get('footway') or a.get('place') or ''
+        txt = ((a.get('house_number', '') + ' ' + road).strip()) if road else ''
+    except Exception as e:  # noqa: BLE001
+        print('  adresse introuvable', k, e)
+        return ''
+    ADR[k] = txt
+    ADR_DIRTY[0] = True
+    return txt
+
+
+def save_adr():
+    if ADR_DIRTY[0]:
+        json.dump(ADR, open(ADR_PATH, 'w', encoding='utf-8'), ensure_ascii=False, indent=0, sort_keys=True)
+        print('  adresses en cache :', len(ADR))
+
+
 def place_of(o, m):
     loc = first(o.get('isLocatedAt')) or {}
     geo = loc.get('geo') or loc.get('schema:geo') or {}
@@ -295,8 +338,9 @@ def place_of(o, m):
     if not name:
         street = first(addr.get('streetAddress') or addr.get('schema:streetAddress')) or ''
         name = street if isinstance(street, str) else ''
-    if not name:
-        name = town
+    if not name or norm(name) == norm(town):
+        rue = street_of(lat, lon)
+        name = rue or name or town
     key = 'dt_' + hashlib.md5(('%.4f,%.4f,%s' % (lat, lon, norm(name))).encode()).hexdigest()[:10]
     return (key, [name, city, round(lat, 5), round(lon, 5)])
 
@@ -570,6 +614,7 @@ def main():
         json.dump(out, open(path, 'w'), ensure_ascii=False, separators=(',', ':'))
         print('  ', json.dumps(out['stats'], ensure_ascii=False))
         ok = True
+    save_adr()
     return 0 if (ok or SAMPLE) else 1
 
 
