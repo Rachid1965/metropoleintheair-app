@@ -37,7 +37,14 @@ for name, P, E in [('lille', g['P'], g['E'])] + [(e, g['DS'][e]['P'], g['DS'][e]
         if r[3] not in P:
             print('ATTENTION %s : lieu inconnu %r (%s)' % (name, r[3], r[2]))
 out = 'window.ITA_G=' + json.dumps(g, ensure_ascii=False, separators=(',', ':')) + ';\n'
+# compteur de rendez-vous au-dessus du choix de la métropole (data/guide/compteur.js)
+out += "(function(){var s=document.createElement('script');s.src='https://app.metropoleintheair.com/data/guide/compteur.js';s.async=true;document.head.appendChild(s)})();\n"
 (D / 'guide-data.js').write_text(out, encoding='utf-8')
 import datetime
 (D / '_dernier_assemblage.txt').write_text(datetime.datetime.utcnow().strftime('%Y-%m-%d %H:%M UTC') + ' : %d rendez-vous Lille, %s\n' % (len(g['E']), ', '.join('%s %d' % (e, len(g['DS'][e]['E'])) for e in g['DS'])), encoding='utf-8')
 print('guide-data.js écrit : %d caractères, Lille %d, %s' % (len(out), len(g['E']), ', '.join('%s %d' % (e, len(g['DS'][e]['E'])) for e in g['DS'])))
+import compteurs
+try:
+    compteurs.main()
+except Exception as e:
+    print('Compteurs non mis à jour :', e)  # le guide reste publié

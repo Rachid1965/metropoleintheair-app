@@ -25,10 +25,12 @@ jobs:
           OPENAGENDA_KEY: ${{ secrets.OPENAGENDA_KEY }}
           SAMPLE: ${{ github.event.inputs.sample }}
         run: python3 tools/live_dt.py
+      - name: Compteurs de rendez-vous
+        run: python3 tools/compteurs.py
       - name: Publication
         run: |
           git config user.name "MetropoleInTheAir"; git config user.email "contact@metropoleintheair.com"
-          git add -A data/live
+          git add -A data/live data/guide/_compteurs.json
           git diff --cached --quiet && echo "Rien de nouveau" && exit 0
           git commit -m "Rendez-vous DATAtourisme $(date -u +%F' '%H:%M)"
           git pull --rebase -q && git push

@@ -416,5 +416,6 @@ L.forEach(function(t){var parts=t.nodeValue.split(/([A-Za-zÀ-ÿ]+InTheAir)/),f=
 function go(){prot(document.body);new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(x){if(x.nodeType===1)prot(x);else if(x.nodeType===3&&x.parentNode)prot(x.parentNode)})})}).observe(document.body,{childList:true,subtree:true})}
 if(document.readyState!=='loading')go();else document.addEventListener('DOMContentLoaded',go);
 })();</script>
+<script src="data/guide/compteur.js" defer></script>
 </body>
 </html>

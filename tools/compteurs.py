@@ -1,0 +1,59 @@
+#!/usr/bin/env python3
+"""Compte les rendez-vous à venir de chaque métropole → data/guide/_compteurs.json, lu par data/guide/compteur.js.
+Mêmes règles de dédoublonnage que le guide (fonction merge du bloc LIVE de _guide_script.js).
+Lancé par tools/guide_build.py et par l'action « Rendez-vous automatiques ». Un rendez-vous = une date ; un événement long = 1."""
+import datetime, json, math, pathlib, re, unicodedata
+from zoneinfo import ZoneInfo
+R = pathlib.Path(__file__).resolve().parent.parent / 'data'
+NOW = datetime.datetime.now(ZoneInfo('Europe/Paris'))
+EDS = ['paris', 'londres', 'bruxelles', 'lille', 'lyon', 'strasbourg', 'toulouse', 'bordeaux', 'nantes']
+
+def nq(s):
+    s = str(s or '').lower().replace('œ', 'oe').replace('æ', 'ae')
+    return re.sub(r'[\u0300-\u036f]', '', unicodedata.normalize('NFD', s))
+def prep(s):
+    a = re.sub(r'[^a-z0-9]+', ' ', nq(s)).strip()
+    w = [x for x in re.sub(r'[^a-z0-9 ]+', ' ', nq(s)).split() if len(x) > 3]
+    return a, w, set(w)
+def sim(a, b):
+    if not a[0] or not b[0]: return False
+    if b[0] in a[0] or a[0] in b[0]: return True
+    if not a[1] or not b[2]: return False
+    return sum(w in b[2] for w in a[1]) / min(len(a[1]), len(b[2])) >= .5
+def dist(a, b, c, d):
+    return math.hypot((d - b) * math.cos((a + c) * math.pi / 360), c - a) * 111195
+def compter(m, jour):
+    d = json.loads((R / 'guide' / (m + '.json')).read_text(encoding='utf-8'))
+    iso = lambda x: x if len(x) > 2 else '2026-12-' + x.zfill(2)
+    E = [(iso(e[0]), e[9] if len(e) > 9 else '', prep(e[2])) for e in d['E']]
+    by = {}
+    for e in E: by.setdefault(e[0], []).append(e[2])
+    f = R / 'live' / (m + '.json')
+    if f.exists():
+        j = json.loads(f.read_text(encoding='utf-8')); P = dict(d['P']); cle = {}
+        longs = [prep(x[0]) for x in d.get('X', [])] + [prep(x[0]) for x in d.get('K', [])]
+        for k, v in j['places'].items():
+            best, bd = None, 90
+            for q, p in P.items():
+                if p[1] == v[1] and len(p) > 3 and isinstance(p[2], (int, float)):
+                    x = dist(p[2], p[3], v[2], v[3])
+                    if x < bd: best, bd = q, x
+            cle[k] = best or k
+            if not best: P.setdefault(k, v)
+        for r in j['events']:
+            k = cle.get(r[3])
+            if not k or P[k][1] not in d['C']: continue
+            t = prep(r[2]); fin = r[9] if len(r) > 9 else ''
+            if any(sim(x, t) for x in by.get(r[0], [])): continue
+            if fin and any(sim(x, t) for x in longs): continue
+            E.append((r[0], fin, t)); by.setdefault(r[0], []).append(t)
+    return sum((e[1] or e[0]) >= jour for e in E)
+
+def main():
+    jour = NOW.strftime('%Y-%m-%d')
+    n = {m: compter(m, jour) for m in EDS if (R / 'guide' / (m + '.json')).exists()}
+    out = {'maj': NOW.strftime('%Y-%m-%d %H:%M'), 'total': sum(n.values()), 'metropoles': n}
+    (R / 'guide' / '_compteurs.json').write_text(json.dumps(out, ensure_ascii=False) + '\n', encoding='utf-8')
+    print('compteurs :', out)
+if __name__ == '__main__':
+    main()
