@@ -39,6 +39,11 @@ html,body{overflow-x:hidden;max-width:100%}.mita{overflow-x:hidden!important}
 #off{display:none;background:#e9c46a;color:#0b1d3a;text-align:center;font:13px system-ui,sans-serif;padding:6px}
 body.offline #off{display:block}
 </style>
+<script>/* Statistiques : une ligne par appli (nom tiré de l'adresse) et par mode (appli installée ou navigateur) ; installations comptées à part. Bloc identique dans toutes les applis. */
+(function(){var h=location.hostname.split('.')[0],k=h==='app'?'metropole':h,m='navigateur';
+try{if(navigator.standalone===true||['standalone','fullscreen','minimal-ui'].some(function(d){return matchMedia('(display-mode: '+d+')').matches}))m='appli'}catch(e){}
+window.goatcounter={path:function(){var e='';if(k==='metropole'){var q=new URLSearchParams(location.search);e='/'+(/accueil/.test(location.pathname)?'accueil':((q.get('m')||(q.has('c')?'lille':'guide')).replace(/[^a-z0-9-]/gi,'').slice(0,30)||'guide'))}return '/'+k+e+'/'+m},title:k+(m==='appli'?' : appli installée':' : navigateur')};
+addEventListener('appinstalled',function(){try{window.goatcounter.count({path:'installation-'+k,title:k+' : installation',event:true})}catch(e){}})})();</script>
 <script data-goatcounter="https://metropoleintheair.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
