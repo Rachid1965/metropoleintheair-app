@@ -11,7 +11,11 @@
   "type": "spec",
   "prix": "",
   "enfants": false,
-  "source": "fest.fr"
+  "source": "fest.fr",
+  "en": "The Raven (theatre)",
+  "nl": "De Raaf (theater)",
+  "de": "Der Rabe (Theater)",
+  "es": "El cuervo (teatro)"
  },
  {
   "d": "2027-01-08",
@@ -25,7 +29,11 @@
   "type": "spec",
   "prix": "",
   "enfants": false,
-  "source": "jds.fr"
+  "source": "jds.fr",
+  "en": "Once upon a time… Ennio Morricone & Nino Rota",
+  "nl": "Er was eens… Ennio Morricone & Nino Rota",
+  "de": "Es war einmal… Ennio Morricone & Nino Rota",
+  "es": "Érase una vez… Ennio Morricone & Nino Rota"
  },
  {
   "d": "2027-01-15",
@@ -40,7 +48,11 @@
   "prix": "gratuit",
   "enfants": true,
   "source": "ville-horme.fr",
-  "fin": "2027-01-30"
+  "fin": "2027-01-30",
+  "en": "Tête de mioche #5 – children’s festival (ages 0-11)",
+  "nl": "Tête de mioche #5 – kinderfestival (0-11 jaar)",
+  "de": "Tête de mioche #5 – Kinderfestival (0-11 Jahre)",
+  "es": "Tête de mioche #5 – festival infantil (0-11 años)"
  },
  {
   "d": "2027-01-16",
@@ -54,7 +66,11 @@
   "type": "spec",
   "prix": "",
   "enfants": false,
-  "source": "jds.fr"
+  "source": "jds.fr",
+  "en": "Thomas Marty: new show",
+  "nl": "Thomas Marty: nieuwe voorstelling",
+  "de": "Thomas Marty: neues Programm",
+  "es": "Thomas Marty: nuevo espectáculo"
  },
  {
   "d": "2027-01-17",
@@ -68,7 +84,11 @@
   "type": "spec",
   "prix": "gratuit",
   "enfants": true,
-  "source": "rivedegier.fr"
+  "source": "rivedegier.fr",
+  "en": "New Year’s concert: the Ensemble Orchestral around the world (booking required)",
+  "nl": "Nieuwjaarsconcert: het Ensemble Orchestral de wereld rond (op reservering)",
+  "de": "Neujahrskonzert: das Ensemble Orchestral rund um die Welt (mit Reservierung)",
+  "es": "Concierto de Año Nuevo: el Ensemble Orchestral alrededor del mundo (con reserva)"
  },
  {
   "d": "2027-01-19",
@@ -82,7 +102,11 @@
   "type": "spec",
   "prix": "gratuit",
   "enfants": true,
-  "source": "ville-horme.fr"
+  "source": "ville-horme.fr",
+  "en": "“Petites Querelles”: musical show from 6 months (off-site, booking required)",
+  "nl": "„Petites Querelles”: muzikale voorstelling vanaf 6 maanden (op verplaatsing, op reservering)",
+  "de": "„Petites Querelles“: musikalisches Stück ab 6 Monaten (auswärts, mit Reservierung)",
+  "es": "«Petites Querelles»: espectáculo musical desde 6 meses (fuera de sala, con reserva)"
  },
  {
   "d": "2027-01-19",
@@ -96,7 +120,11 @@
   "type": "spec",
   "prix": "gratuit",
   "enfants": true,
-  "source": "ville-horme.fr"
+  "source": "ville-horme.fr",
+  "en": "“Petites Querelles”: musical show from 6 months (off-site, booking required)",
+  "nl": "„Petites Querelles”: muzikale voorstelling vanaf 6 maanden (op verplaatsing, op reservering)",
+  "de": "„Petites Querelles“: musikalisches Stück ab 6 Monaten (auswärts, mit Reservierung)",
+  "es": "«Petites Querelles»: espectáculo musical desde 6 meses (fuera de sala, con reserva)"
  },
  {
   "d": "2027-01-22",
@@ -110,7 +138,29 @@
   "type": "spec",
   "prix": "gratuit",
   "enfants": true,
-  "source": "ville-horme.fr"
+  "source": "ville-horme.fr",
+  "en": "“#Petit corps”: dance, Cie R/Ô, ages 6-11 (Tête de mioche!, booking required)",
+  "nl": "„#Petit corps”: dans, Cie R/Ô, 6-11 jaar (Tête de mioche!, op reservering)",
+  "de": "„#Petit corps“: Tanz, Cie R/Ô, 6-11 Jahre (Tête de mioche!, mit Reservierung)",
+  "es": "«#Petit corps»: danza, Cie R/Ô, 6-11 años (Tête de mioche!, con reserva)"
+ },
+ {
+  "d": "2027-01-22",
+  "h": "20:00",
+  "t": "Soirée live local : Le Clan (rock celtique)",
+  "en": "Local live night: Le Clan (Celtic rock)",
+  "nl": "Lokale live-avond: Le Clan (Keltische rock)",
+  "de": "Lokaler Live-Abend: Le Clan (Celtic Rock)",
+  "es": "Noche de música local: Le Clan (rock celta)",
+  "lieu": "Salle Roger Planchon, 56 boulevard Waldeck-Rousseau",
+  "commune": "Saint-Chamond",
+  "key": "saintchamond",
+  "lat": 45.47708,
+  "lng": 4.50623,
+  "type": "spec",
+  "prix": "11 à 20 €",
+  "enfants": false,
+  "source": "saint-chamond.fr"
  },
  {
   "d": "2027-01-23",
@@ -124,7 +174,11 @@
   "type": "spec",
   "prix": "gratuit",
   "enfants": true,
-  "source": "loire.fr"
+  "source": "loire.fr",
+  "en": "“#Petit corps”: dance, Cie R/Ô, ages 6-11 (Tête de mioche!, also at 5 pm, booking required)",
+  "nl": "„#Petit corps”: dans, Cie R/Ô, 6-11 jaar (Tête de mioche!, ook om 17 u, op reservering)",
+  "de": "„#Petit corps“: Tanz, Cie R/Ô, 6-11 Jahre (Tête de mioche!, auch um 17 Uhr, mit Reservierung)",
+  "es": "«#Petit corps»: danza, Cie R/Ô, 6-11 años (Tête de mioche!, también a las 17 h, con reserva)"
  },
  {
   "d": "2027-01-29",
@@ -138,7 +192,11 @@
   "type": "spec",
   "prix": "gratuit",
   "enfants": true,
-  "source": "ville-horme.fr"
+  "source": "ville-horme.fr",
+  "en": "“Le Petit royaume”: musical show from 6 months, Cie De-ci De-là (booking required)",
+  "nl": "„Le Petit royaume”: muzikale voorstelling vanaf 6 maanden, Cie De-ci De-là (op reservering)",
+  "de": "„Le Petit royaume“: musikalisches Stück ab 6 Monaten, Cie De-ci De-là (mit Reservierung)",
+  "es": "«Le Petit royaume»: espectáculo musical desde 6 meses, Cie De-ci De-là (con reserva)"
  },
  {
   "d": "2027-01-29",
@@ -152,7 +210,11 @@
   "type": "spec",
   "prix": "gratuit",
   "enfants": true,
-  "source": "ville-horme.fr"
+  "source": "ville-horme.fr",
+  "en": "“Le Petit royaume”: musical show from 6 months, Cie De-ci De-là (booking required)",
+  "nl": "„Le Petit royaume”: muzikale voorstelling vanaf 6 maanden, Cie De-ci De-là (op reservering)",
+  "de": "„Le Petit royaume“: musikalisches Stück ab 6 Monaten, Cie De-ci De-là (mit Reservierung)",
+  "es": "«Le Petit royaume»: espectáculo musical desde 6 meses, Cie De-ci De-là (con reserva)"
  },
  {
   "d": "2027-01-29",
@@ -166,21 +228,29 @@
   "type": "spec",
   "prix": "gratuit",
   "enfants": true,
-  "source": "ville-horme.fr"
+  "source": "ville-horme.fr",
+  "en": "“Le Petit royaume”: musical show from 6 months, Cie De-ci De-là (booking required)",
+  "nl": "„Le Petit royaume”: muzikale voorstelling vanaf 6 maanden, Cie De-ci De-là (op reservering)",
+  "de": "„Le Petit royaume“: musikalisches Stück ab 6 Monaten, Cie De-ci De-là (mit Reservierung)",
+  "es": "«Le Petit royaume»: espectáculo musical desde 6 meses, Cie De-ci De-là (con reserva)"
  },
  {
   "d": "2027-01-29",
   "h": "20:00",
   "t": "Noëmi Waysfeld chante Barbara",
-  "lieu": "Saint-Chamond",
+  "lieu": "Salle Aristide Briand, avenue Antoine-Pinay",
   "commune": "Saint-Chamond",
   "key": "saintchamond",
-  "lat": 45.4775,
-  "lng": 4.5153,
+  "lat": 45.47516,
+  "lng": 4.51271,
   "type": "spec",
   "prix": "",
   "enfants": false,
-  "source": "Fnac Spectacles"
+  "source": "Fnac Spectacles",
+  "en": "Noëmi Waysfeld sings Barbara",
+  "nl": "Noëmi Waysfeld zingt Barbara",
+  "de": "Noëmi Waysfeld singt Barbara",
+  "es": "Noëmi Waysfeld canta a Barbara"
  },
  {
   "d": "2027-01-29",
@@ -194,7 +264,11 @@
   "type": "spec",
   "prix": "",
   "enfants": false,
-  "source": "jds.fr"
+  "source": "jds.fr",
+  "en": "“The Four Seasons”: ballet to Vivaldi’s music",
+  "nl": "„De vier jaargetijden”: ballet op muziek van Vivaldi",
+  "de": "„Die vier Jahreszeiten“: Ballett zu Musik von Vivaldi",
+  "es": "«Las cuatro estaciones»: ballet con música de Vivaldi"
  },
  {
   "d": "2027-01-30",
@@ -208,7 +282,11 @@
   "type": "spec",
   "prix": "gratuit",
   "enfants": true,
-  "source": "ville-horme.fr"
+  "source": "ville-horme.fr",
+  "en": "“Le Petit royaume”: musical show from 6 months, Cie De-ci De-là (booking required)",
+  "nl": "„Le Petit royaume”: muzikale voorstelling vanaf 6 maanden, Cie De-ci De-là (op reservering)",
+  "de": "„Le Petit royaume“: musikalisches Stück ab 6 Monaten, Cie De-ci De-là (mit Reservierung)",
+  "es": "«Le Petit royaume»: espectáculo musical desde 6 meses, Cie De-ci De-là (con reserva)"
  },
  {
   "d": "2027-01-30",
@@ -222,7 +300,11 @@
   "type": "spec",
   "prix": "",
   "enfants": false,
-  "source": "rivedegier.fr"
+  "source": "rivedegier.fr",
+  "en": "“Le Dîner de cons” (comedy), directed by Anthony Joubert",
+  "nl": "„Le Dîner de cons” (komedie), regie Anthony Joubert",
+  "de": "„Dinner für Spinner“ (Le Dîner de cons, Komödie), Regie Anthony Joubert",
+  "es": "«La cena de los idiotas» (comedia), dirección de Anthony Joubert"
  },
  {
   "d": "2027-02-04",
@@ -236,7 +318,11 @@
   "type": "spec",
   "prix": "",
   "enfants": true,
-  "source": "loisiramag.fr"
+  "source": "loisiramag.fr",
+  "en": "“Aurore Express”: cut-paper theatre",
+  "nl": "„Aurore Express”: papiertheater",
+  "de": "„Aurore Express“: Papiertheater",
+  "es": "«Aurore Express»: teatro de papel recortado"
  },
  {
   "d": "2027-02-05",
@@ -250,7 +336,11 @@
   "type": "spec",
   "prix": "",
   "enfants": true,
-  "source": "loisiramag.fr"
+  "source": "loisiramag.fr",
+  "en": "“Aurore Express”: cut-paper theatre",
+  "nl": "„Aurore Express”: papiertheater",
+  "de": "„Aurore Express“: Papiertheater",
+  "es": "«Aurore Express»: teatro de papel recortado"
  },
  {
   "d": "2027-02-05",
@@ -264,21 +354,29 @@
   "type": "spec",
   "prix": "",
   "enfants": false,
-  "source": "jds.fr"
+  "source": "jds.fr",
+  "en": "“L'Âge bête”: Michèle Laroque and Kad Merad",
+  "nl": "„L'Âge bête”: Michèle Laroque en Kad Merad",
+  "de": "„L'Âge bête“: Michèle Laroque und Kad Merad",
+  "es": "«L'Âge bête»: Michèle Laroque y Kad Merad"
  },
  {
   "d": "2027-02-06",
   "h": "20:00",
   "t": "Un château de cartes",
-  "lieu": "Saint-Chamond",
+  "lieu": "Salle Aristide Briand, avenue Antoine-Pinay",
   "commune": "Saint-Chamond",
   "key": "saintchamond",
-  "lat": 45.4775,
-  "lng": 4.5153,
+  "lat": 45.47516,
+  "lng": 4.51271,
   "type": "spec",
   "prix": "",
   "enfants": false,
-  "source": "Fnac Spectacles"
+  "source": "Fnac Spectacles",
+  "en": "“Un château de cartes” (boulevard comedy)",
+  "nl": "„Un château de cartes” (boulevardtheater)",
+  "de": "„Un château de cartes“ (Boulevardtheater)",
+  "es": "«Un château de cartes» (comedia de bulevar)"
  },
  {
   "d": "2027-02-07",
@@ -292,7 +390,11 @@
   "type": "spec",
   "prix": "",
   "enfants": true,
-  "source": "jds.fr"
+  "source": "jds.fr",
+  "en": "“Odyssée”: Stars of the Beijing Circus",
+  "nl": "„Odyssée”: de Sterren van het Circus van Peking",
+  "de": "„Odyssée“: die Stars des Pekinger Zirkus",
+  "es": "«Odyssée»: las Estrellas del Circo de Pekín"
  },
  {
   "d": "2027-02-11",
@@ -306,21 +408,29 @@
   "type": "spec",
   "prix": "14 € (réduit 10 €, moins de 15 ans 6 €)",
   "enfants": false,
-  "source": "fest.fr"
+  "source": "fest.fr",
+  "en": "“Déesses – Il était une fois, Atalante”: theatre, Cie de la Commune",
+  "nl": "„Déesses – Il était une fois, Atalante”: theater, Cie de la Commune",
+  "de": "„Déesses – Il était une fois, Atalante“: Theater, Cie de la Commune",
+  "es": "«Déesses – Il était une fois, Atalante»: teatro, Cie de la Commune"
  },
  {
   "d": "2027-02-11",
   "h": "20:00",
   "t": "Offenbach en fête",
-  "lieu": "Saint-Chamond",
+  "lieu": "Salle Aristide Briand, avenue Antoine-Pinay",
   "commune": "Saint-Chamond",
   "key": "saintchamond",
-  "lat": 45.4775,
-  "lng": 4.5153,
+  "lat": 45.47516,
+  "lng": 4.51271,
   "type": "spec",
   "prix": "",
   "enfants": false,
-  "source": "Fnac Spectacles"
+  "source": "Fnac Spectacles",
+  "en": "Offenbach celebration (operetta concert)",
+  "nl": "Offenbach in feeststemming (operetteconcert)",
+  "de": "Offenbach-Fest (Operettenkonzert)",
+  "es": "Offenbach de fiesta (concierto de opereta)"
  },
  {
   "d": "2027-02-11",
@@ -334,7 +444,11 @@
   "type": "spec",
   "prix": "14 € (réduit 10 €, moins de 15 ans 6 €)",
   "enfants": false,
-  "source": "fest.fr"
+  "source": "fest.fr",
+  "en": "“Déesses – Il était une fois, Atalante”: theatre, Cie de la Commune",
+  "nl": "„Déesses – Il était une fois, Atalante”: theater, Cie de la Commune",
+  "de": "„Déesses – Il était une fois, Atalante“: Theater, Cie de la Commune",
+  "es": "«Déesses – Il était une fois, Atalante»: teatro, Cie de la Commune"
  },
  {
   "d": "2027-02-13",
@@ -348,7 +462,11 @@
   "type": "spec",
   "prix": "",
   "enfants": false,
-  "source": "jds.fr"
+  "source": "jds.fr",
+  "en": "Véronic DiCaire: new show",
+  "nl": "Véronic DiCaire: nieuwe show",
+  "de": "Véronic DiCaire: neue Show",
+  "es": "Véronic DiCaire: nuevo espectáculo"
  },
  {
   "d": "2027-02-19",
@@ -362,7 +480,11 @@
   "type": "spec",
   "prix": "",
   "enfants": false,
-  "source": "fest.fr"
+  "source": "fest.fr",
+  "en": "Éric & Quentin – Papa pas papa (comedy)",
+  "nl": "Éric & Quentin – Papa pas papa (humor)",
+  "de": "Éric & Quentin – Papa pas papa (Comedy)",
+  "es": "Éric & Quentin – Papa pas papa (humor)"
  },
  {
   "d": "2027-02-20",
@@ -376,21 +498,29 @@
   "type": "spec",
   "prix": "",
   "enfants": false,
-  "source": "Fnac Spectacles"
+  "source": "Fnac Spectacles",
+  "en": "Sofia Belabbes – Ketchup Mayo (comedy)",
+  "nl": "Sofia Belabbes – Ketchup Mayo (humor)",
+  "de": "Sofia Belabbes – Ketchup Mayo (Comedy)",
+  "es": "Sofia Belabbes – Ketchup Mayo (humor)"
  },
  {
   "d": "2027-02-26",
   "h": "20:00",
-  "t": "Mathieu Madénian – À pleurer de rire",
+  "t": "Mathieu Madénian – À pleurer de rire (complet, selon la ville)",
   "lieu": "Salle Aristide Briand, avenue Antoine-Pinay",
   "commune": "Saint-Chamond",
   "key": "saintchamond",
-  "lat": 45.4775,
-  "lng": 4.5153,
+  "lat": 45.47516,
+  "lng": 4.51271,
   "type": "spec",
-  "prix": "dès 37,06 €",
+  "prix": "13 à 34 €",
   "enfants": false,
-  "source": "Fnac Spectacles / JDS"
+  "source": "saint-chamond.fr",
+  "en": "Mathieu Madénian – À pleurer de rire (sold out, according to the town)",
+  "nl": "Mathieu Madénian – À pleurer de rire (uitverkocht, volgens de stad)",
+  "de": "Mathieu Madénian – À pleurer de rire (ausverkauft, laut Stadt)",
+  "es": "Mathieu Madénian – À pleurer de rire (agotado, según el ayuntamiento)"
  },
  {
   "d": "2027-03-03",
@@ -399,12 +529,16 @@
   "lieu": "Salle Aristide Briand, avenue Antoine-Pinay",
   "commune": "Saint-Chamond",
   "key": "saintchamond",
-  "lat": 45.4775,
-  "lng": 4.5153,
+  "lat": 45.47516,
+  "lng": 4.51271,
   "type": "spec",
   "prix": "",
   "enfants": true,
-  "source": "infoconcert.com"
+  "source": "infoconcert.com",
+  "en": "“Ça cartonne!”: clown and magic, Cie Qui Bout",
+  "nl": "„Ça cartonne!”: clown en magie, Cie Qui Bout",
+  "de": "„Ça cartonne!“: Clown und Zauberei, Cie Qui Bout",
+  "es": "«Ça cartonne!»: payaso y magia, Cie Qui Bout"
  },
  {
   "d": "2027-03-11",
@@ -413,26 +547,124 @@
   "lieu": "Salle Aristide Briand, avenue Antoine-Pinay",
   "commune": "Saint-Chamond",
   "key": "saintchamond",
-  "lat": 45.4775,
-  "lng": 4.5153,
+  "lat": 45.47516,
+  "lng": 4.51271,
   "type": "spec",
   "prix": "",
   "enfants": false,
-  "source": "infoconcert.com / loiretourisme.com"
+  "source": "infoconcert.com / loiretourisme.com",
+  "en": "“Gisèle Halimi, a fierce freedom”, with Marie-Christine Barrault and Hinda Abdelaoui",
+  "nl": "„Gisèle Halimi, een felle vrijheid”, met Marie-Christine Barrault en Hinda Abdelaoui",
+  "de": "„Gisèle Halimi, eine unbändige Freiheit“, mit Marie-Christine Barrault und Hinda Abdelaoui",
+  "es": "«Gisèle Halimi, una libertad indómita», con Marie-Christine Barrault y Hinda Abdelaoui"
  },
  {
   "d": "2027-03-14",
   "h": "17:00",
   "t": "André Manoukian & Rosemary Standley – La Vie secrète des chansons",
-  "lieu": "Saint-Chamond",
+  "lieu": "Salle Aristide Briand, avenue Antoine-Pinay",
   "commune": "Saint-Chamond",
   "key": "saintchamond",
-  "lat": 45.4775,
-  "lng": 4.5153,
+  "lat": 45.47516,
+  "lng": 4.51271,
   "type": "spec",
   "prix": "",
   "enfants": false,
-  "source": "Fnac Spectacles"
+  "source": "Fnac Spectacles",
+  "en": "André Manoukian & Rosemary Standley – The Secret Life of Songs",
+  "nl": "André Manoukian & Rosemary Standley – Het geheime leven van liedjes",
+  "de": "André Manoukian & Rosemary Standley – Das geheime Leben der Lieder",
+  "es": "André Manoukian & Rosemary Standley – La vida secreta de las canciones"
+ },
+ {
+  "d": "2027-03-18",
+  "h": "20:00",
+  "t": "« Pulse » : danse, chorégraphie de François Lamargot, dès 12 ans",
+  "en": "“Pulse”: dance, choreography by François Lamargot, age 12+",
+  "nl": "„Pulse”: dans, choreografie van François Lamargot, vanaf 12 jaar",
+  "de": "„Pulse“: Tanz, Choreografie von François Lamargot, ab 12 Jahren",
+  "es": "«Pulse»: danza, coreografía de François Lamargot, desde 12 años",
+  "lieu": "Salle Aristide Briand, avenue Antoine-Pinay",
+  "commune": "Saint-Chamond",
+  "key": "saintchamond",
+  "lat": 45.47516,
+  "lng": 4.51271,
+  "type": "spec",
+  "prix": "5 à 10 €",
+  "enfants": false,
+  "source": "saint-chamond.fr"
+ },
+ {
+  "d": "2027-03-23",
+  "h": "19:00",
+  "t": "« Cross » : théâtre, danse et musique, compagnie In Pulse, dès 8 ans",
+  "en": "“Cross”: theatre, dance and music, In Pulse company, age 8+",
+  "nl": "„Cross”: theater, dans en muziek, compagnie In Pulse, vanaf 8 jaar",
+  "de": "„Cross“: Theater, Tanz und Musik, Compagnie In Pulse, ab 8 Jahren",
+  "es": "«Cross»: teatro, danza y música, compañía In Pulse, desde 8 años",
+  "lieu": "Salle Aristide Briand, avenue Antoine-Pinay",
+  "commune": "Saint-Chamond",
+  "key": "saintchamond",
+  "lat": 45.47516,
+  "lng": 4.51271,
+  "type": "spec",
+  "prix": "5 à 10 €",
+  "enfants": true,
+  "source": "saint-chamond.fr"
+ },
+ {
+  "d": "2027-03-26",
+  "h": "20:00",
+  "t": "« Le Tartuffe » de Molière, dès 12 ans",
+  "en": "Molière’s “Tartuffe”, age 12+",
+  "nl": "„Tartuffe” van Molière, vanaf 12 jaar",
+  "de": "„Tartuffe“ von Molière, ab 12 Jahren",
+  "es": "«Tartufo» de Molière, desde 12 años",
+  "lieu": "Salle Aristide Briand, avenue Antoine-Pinay",
+  "commune": "Saint-Chamond",
+  "key": "saintchamond",
+  "lat": 45.47516,
+  "lng": 4.51271,
+  "type": "spec",
+  "prix": "11 à 26 €",
+  "enfants": false,
+  "source": "saint-chamond.fr"
+ },
+ {
+  "d": "2027-03-31",
+  "h": "15:00",
+  "t": "« Monographie » : cirque et jonglage, dès 5 ans",
+  "en": "“Monographie”: circus and juggling, age 5+",
+  "nl": "„Monographie”: circus en jongleren, vanaf 5 jaar",
+  "de": "„Monographie“: Zirkus und Jonglage, ab 5 Jahren",
+  "es": "«Monographie»: circo y malabares, desde 5 años",
+  "lieu": "Salle Roger Planchon, 56 boulevard Waldeck-Rousseau",
+  "commune": "Saint-Chamond",
+  "key": "saintchamond",
+  "lat": 45.47708,
+  "lng": 4.50623,
+  "type": "spec",
+  "prix": "4 à 7 €",
+  "enfants": true,
+  "source": "saint-chamond.fr"
+ },
+ {
+  "d": "2027-04-23",
+  "h": "20:00",
+  "t": "Soirée live local : Tom Bird et Melba",
+  "en": "Local live night: Tom Bird and Melba",
+  "nl": "Lokale live-avond: Tom Bird en Melba",
+  "de": "Lokaler Live-Abend: Tom Bird und Melba",
+  "es": "Noche de música local: Tom Bird y Melba",
+  "lieu": "Salle Roger Planchon, 56 boulevard Waldeck-Rousseau",
+  "commune": "Saint-Chamond",
+  "key": "saintchamond",
+  "lat": 45.47708,
+  "lng": 4.50623,
+  "type": "spec",
+  "prix": "",
+  "enfants": false,
+  "source": "saint-chamond.fr"
  },
  {
   "d": "2027-04-28",
@@ -446,7 +678,11 @@
   "type": "spec",
   "prix": "gratuit",
   "enfants": false,
-  "source": "fest.fr"
+  "source": "fest.fr",
+  "en": "“Le Retour des amazones”: Plateforme Locus Solus",
+  "nl": "„Le Retour des amazones”: Plateforme Locus Solus",
+  "de": "„Le Retour des amazones“: Plateforme Locus Solus",
+  "es": "«Le Retour des amazones»: Plateforme Locus Solus"
  },
  {
   "d": "2027-05-12",
@@ -460,7 +696,11 @@
   "type": "spec",
   "prix": "gratuit",
   "enfants": false,
-  "source": "fest.fr"
+  "source": "fest.fr",
+  "en": "“Les chiens ne ressentent pas la honte”: Cie La Tranchante",
+  "nl": "„Les chiens ne ressentent pas la honte”: Cie La Tranchante",
+  "de": "„Les chiens ne ressentent pas la honte“: Cie La Tranchante",
+  "es": "«Les chiens ne ressentent pas la honte»: Cie La Tranchante"
  },
  {
   "d": "2027-05-26",
@@ -474,6 +714,10 @@
   "type": "spec",
   "prix": "gratuit",
   "enfants": false,
-  "source": "fest.fr"
+  "source": "fest.fr",
+  "en": "“Le mensonge suffit”: Cie Halte, after Christopher Bouix",
+  "nl": "„Le mensonge suffit”: Cie Halte, naar Christopher Bouix",
+  "de": "„Le mensonge suffit“: Cie Halte, nach Christopher Bouix",
+  "es": "«Le mensonge suffit»: Cie Halte, basado en Christopher Bouix"
  }
 ]
