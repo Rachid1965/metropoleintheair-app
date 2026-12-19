@@ -58,6 +58,24 @@ METROS = {
             'saint genest lerpt': 'stgenestlerpt', 'pelussin': 'pelussin', 'givors': 'givors',
         },
     },
+    # Montpellier : appli communale MontpellierInTheAir, avec les 31 communes de la métropole et le littoral proche
+    'montpellier': {
+        'geo': '43.6108,3.8767,19km',
+        'bbox': '43.48,3.66,43.76,4.12',
+        'communes': {
+            'montpellier': 'montpellier', 'castelnau le lez': 'castelnau', 'le cres': 'lecres', 'saint jean de vedas': 'stjeandevedas',
+            'juvignac': 'juvignac', 'lattes': 'lattes', 'maurin': 'lattes', 'perols': 'perols',
+            'grabels': 'grabels', 'clapiers': 'clapiers', 'jacou': 'jacou', 'montferrier sur lez': 'montferrier',
+            'laverune': 'laverune', 'saint georges d orques': 'stgeorges', 'fabregues': 'fabregues', 'pignan': 'pignan',
+            'saussan': 'saussan', 'cournonterral': 'cournonterral', 'cournonsec': 'cournonsec', 'murviel les montpellier': 'murviel',
+            'prades le lez': 'prades', 'villeneuve les maguelone': 'villeneuve', 'vendargues': 'vendargues', 'baillargues': 'baillargues',
+            'castries': 'castries', 'saint bres': 'stbres', 'saint genies des mourgues': 'stgenies', 'saint drezery': 'stdrezery',
+            'sussargues': 'sussargues', 'beaulieu': 'beaulieu', 'restinclieres': 'restinclieres', 'montaud': 'montaud',
+            'palavas les flots': 'palavas', 'palavas': 'palavas', 'mauguio': 'mauguio', 'carnon': 'mauguio',
+            'carnon plage': 'mauguio', 'la grande motte': 'grandemotte', 'saint gely du fesc': 'stgely', 'teyran': 'teyran',
+            'saint clement de riviere': 'stclement', 'assas': 'assas',
+        },
+    },
     # Lyon et Paris : éditions découpées en quartiers -> quartier le plus proche (à moins de 'maxd' mètres)
     'lyon': {
         'geo': '45.76,4.86,12km',

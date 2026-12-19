@@ -22,6 +22,8 @@ TERMS = {
               'Croix', 'Annœullin', 'Haute Deûle', 'Métropole Européenne de Lille', 'Hauts-de-France', 'Nord'],
     'saintchamond': ['Saint-Chamond', 'stéphanais', 'Saint-Étienne', 'Saint-Étienne Métropole', 'Loire', 'Gier', 'Rive-de-Gier',
                      'Pilat', 'Jarez', 'Firminy', 'Ondaine', 'Couramiaud'],
+    'montpellier': ['Montpellier', 'Montpellier Méditerranée Métropole', 'Hérault', 'Castelnau-le-Lez', 'Lattes', 'Pérols', 'Palavas',
+                    'Mauguio', 'La Grande-Motte', 'Pic Saint-Loup', 'Occitanie'],
     'strasbourg': ['Strasbourg', 'Eurométropole de Strasbourg', 'Bas-Rhin', 'Schiltigheim', 'Illkirch', 'Alsace'],
     'nantes': ['Nantes', 'Nantes Métropole', 'Rezé', 'Saint-Herblain', 'Loire-Atlantique'],
     'toulouse': ['Toulouse', 'Toulouse Métropole', 'Blagnac', 'Haute-Garonne', 'Colomiers', 'Occitanie'],
@@ -34,6 +36,7 @@ TERMS = {
 MAX_AGENDAS = 60
 # Agendas choisis à la main (19/12/2026), toujours lus en plus de la recherche par mots
 PICK = {
+    'montpellier': ['montpellier-events'],
     'strasbourg': ['maillonth', 'pole-sud-cdcn-strasbourg', 'bibliotheque-nationale-et-universitaire', 'agenda-culturel-grand-est',
                    'schiltigheim-culture', 'les-theatrales-de-lillade', 'agenda-67', 'strasbourg-evenements531', 'rue89strasbourg',
                    'institut-culturel-italien-strasbourg', 'les-evenements-de-la-librairie-kleber-strasbourg', 'roseraie-de-schiltigheim',
@@ -83,7 +86,8 @@ def agendas(slug, key):
                      r'Solidarit|Fraternit|J[ée]rusalem|D[ée]cider pour|recherche et de l.innovation|Haute-Garonne|Seine-Maritime|Bouches-du-Rh|Rouen|Toulouse|Nantes|Brest|Pouliguen|Balma|Bessenay|Dizier|R[ée]union|Herblain', re.I)
     if slug == 'saintchamond':
         bad = re.compile(bad.pattern.replace('^Saint|^Sainte|', '').replace('|Toulouse', '|Toulouse|Saint-Étienne-du-Rouvray|Loire-Atlantique|Haute-Loire|Loiret|Loir-et-Cher|Pays de la Loire|Indre-et-Loire|Maine-et-Loire|Sa[oô]ne-et-Loire|Centre-Val de Loire'), re.I)
-    KEEP = {'strasbourg': r'strasbourg|eurom[ée]tropole de strasbourg|bas-rhin|schiltigheim|illkirch|bischheim|lingolsheim|ostwald|hoenheim|\b67\b',
+    KEEP = {'montpellier': r'montpell|h[ée]rault|castelnau.le.lez|lattes|p[ée]rols|palavas|mauguio|carnon|grande.motte|juvignac|pic saint.loup|occitanie|\b34\b',
+            'strasbourg': r'strasbourg|eurom[ée]tropole de strasbourg|bas-rhin|schiltigheim|illkirch|bischheim|lingolsheim|ostwald|hoenheim|\b67\b',
             'nantes': r'nantes|rez[ée]|herblain|loire-atlantique|orvault|vertou|saint-s[ée]bastien|bouguenais|carquefou',
             'toulouse': r'toulouse|blagnac|haute-garonne|colomiers|tournefeuille|balma|occitanie|l.union|ramonville',
             'bordeaux': r'bordeaux|m[ée]rignac|pessac|gironde|b[èe]gles|talence|floirac|lormont|cenon|bruges|eysines'}
