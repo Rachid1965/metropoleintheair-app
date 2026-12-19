@@ -8,7 +8,7 @@
   {"cle": "saintchamond", "nom": "SaintChamondInTheAir", "adresse": "https://saintchamond.metropoleintheair.com", "depot": "Rachid1965/saintchamond-app", "donnees": "saintchamond", "commune": "Saint-Chamond (Loire)", "rayon_km": 15,
    "sources": ["saint-chamond.fr (agenda, M le Mag')", "saint-etienne-metropole.fr/agenda (filtre Saint-Chamond et vallée du Gier)", "MJC de Saint-Chamond", "salle Aristide-Briand / Le Grand M'", "L'Horme (saison culturelle)", "Rive-de-Gier", "Fnac Spectacles / JDS en source secondaire"]},
   {"cle": "montpellier", "nom": "MontpellierInTheAir", "adresse": "https://montpellier.metropoleintheair.com", "depot": "Rachid1965/montpellier-app", "donnees": "montpellier", "commune": "Montpellier", "rayon_km": 19,
-   "etat": "en préparation (19/12/2026) : appli prête dans la branche montpellier-app du Hub, dépôt et adresse à créer ; les données et les ajouts sont déjà actifs",
+   "etat": "en ligne depuis le 19/12/2026 (dépôt public, GitHub Pages, CNAME montpellier ; HTTPS en cours d'activation)",
    "sources": ["agenda.montpellier.fr", "montpellier-tourisme.fr / herault-tourisme.com", "Opéra Orchestre national (Opéra Comédie, Le Corum)", "Zénith Sud", "Sud de France Arena", "Rockstore", "Musée Fabre, MO.CO.", "Théâtre des 13 vents", "Domaine d'O", "Théâtre Jacques Cœur (Lattes)", "infoconcert.com en source secondaire"]}
  ]
 }
