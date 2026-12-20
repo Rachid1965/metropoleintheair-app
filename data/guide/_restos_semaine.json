@@ -1,0 +1,258 @@
+{
+ "lille": {
+  "du": "2026-12-21",
+  "au": "2026-12-27",
+  "C": {
+   "lille": [
+    [
+     "Estaminet Al’ Fameuse Franquette",
+     "42 rue de Gand",
+     "Cuisine du Nord, dans le Vieux-Lille.",
+     "Northern French cooking in Vieux-Lille.",
+     "Noord-Franse keuken in Vieux-Lille.",
+     "Nordfranzösische Küche in Vieux-Lille.",
+     "Cocina del norte de Francia, en Vieux-Lille."
+    ],
+    [
+     "Tumi",
+     "4 rue d’Inkermann",
+     "Cuisine péruvienne.",
+     "Peruvian cooking.",
+     "Peruaanse keuken.",
+     "Peruanische Küche.",
+     "Cocina peruana."
+    ],
+    [
+     "Pulpe",
+     "7 rue Saint-André",
+     "Cuisine moderne, de saison et locale. Sélection du Guide Michelin.",
+     "Modern, seasonal, local cooking. Michelin Guide selection.",
+     "Moderne keuken met lokale seizoensproducten. Selectie van de Michelingids.",
+     "Moderne, saisonale und regionale Küche. Auswahl des Guide Michelin.",
+     "Cocina moderna, local y de temporada. Selección de la Guía Michelin."
+    ],
+    [
+     "Rouge Barre",
+     "50 rue de la Halle",
+     "Bistronomie. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+     "Bistro gastronomy. Michelin Guide selection. Closed Sunday and Monday.",
+     "Bistronomie. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+     "Bistronomie. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+     "Bistronomía. Selección de la Guía Michelin. Cerrado domingo y lunes."
+    ]
+   ],
+   "roubaix": [
+    [
+     "La Baraka",
+     "20 rue de Sébastopol",
+     "Restaurant coopératif : bio, local, végétarien, petits prix.",
+     "Cooperative restaurant: organic, local, vegetarian, low prices.",
+     "Coöperatief restaurant: bio, lokaal, vegetarisch, kleine prijzen.",
+     "Genossenschaftliches Restaurant: bio, regional, vegetarisch, kleine Preise.",
+     "Restaurante cooperativo: ecológico, local, vegetariano, buenos precios."
+    ],
+    [
+     "Tocca a té",
+     "135 rue Édouard-Vaillant",
+     "Pizzas blanches et rouges, dans un restaurant d’insertion.",
+     "White and red pizzas, in a restaurant that trains people back into work.",
+     "Witte en rode pizza’s, in een sociaal restaurant.",
+     "Weiße und rote Pizzen in einem sozialen Restaurant.",
+     "Pizzas blancas y rojas, en un restaurante de inserción laboral."
+    ],
+    [
+     "La Palmeraie",
+     "29 boulevard du Général-de-Gaulle",
+     "Cuisine marocaine : couscous et tajines.",
+     "Moroccan cooking: couscous and tagines.",
+     "Marokkaanse keuken: couscous en tajines.",
+     "Marokkanische Küche: Couscous und Tajines.",
+     "Cocina marroquí: cuscús y tajines."
+    ],
+    [
+     "Koï Sushi",
+     "7 avenue Jean-Lebas",
+     "Sushis et cuisine japonaise, en centre-ville.",
+     "Sushi and Japanese cooking in the town centre.",
+     "Sushi en Japanse keuken in het centrum.",
+     "Sushi und japanische Küche im Zentrum.",
+     "Sushi y cocina japonesa, en el centro."
+    ]
+   ],
+   "tourcoing": [
+    [
+     "La Baratte",
+     "395 rue du Clinquet",
+     "Cuisine traditionnelle. Sélection du Guide Michelin. Fermé lundi et mardi.",
+     "Traditional cooking. Michelin Guide selection. Closed Monday and Tuesday.",
+     "Traditionele keuken. Selectie van de Michelingids. Gesloten op maandag en dinsdag.",
+     "Traditionelle Küche. Auswahl des Guide Michelin. Montag und Dienstag geschlossen.",
+     "Cocina tradicional. Selección de la Guía Michelin. Cerrado lunes y martes."
+    ],
+    [
+     "Les Oliviers",
+     "189 boulevard Gambetta",
+     "Cuisine du Maghreb, dans une ancienne maison de maître. Fermé le lundi.",
+     "North African cooking in a former town mansion. Closed Monday.",
+     "Noord-Afrikaanse keuken in een voormalig herenhuis. Gesloten op maandag.",
+     "Nordafrikanische Küche in einem ehemaligen Herrenhaus. Montag geschlossen.",
+     "Cocina magrebí en una antigua casa señorial. Cerrado los lunes."
+    ],
+    [
+     "Le Studio",
+     "7 rue du Haze",
+     "Cuisine française, carte courte et plats maison.",
+     "French cooking, short menu, home-made dishes.",
+     "Franse keuken, korte kaart en huisgemaakte gerechten.",
+     "Französische Küche, kleine Karte, hausgemachte Gerichte.",
+     "Cocina francesa, carta corta y platos caseros."
+    ],
+    [
+     "Au Feu de Cèdres",
+     "17 rue Nationale",
+     "Cuisine libanaise : mezzés et grillades. Fermé le dimanche.",
+     "Lebanese cooking: meze and grills. Closed Sunday.",
+     "Libanese keuken: mezze en grillgerechten. Gesloten op zondag.",
+     "Libanesische Küche: Mezze und Grillgerichte. Sonntag geschlossen.",
+     "Cocina libanesa: mezze y parrilla. Cerrado los domingos."
+    ]
+   ],
+   "vda": [
+    [
+     "La Table",
+     "237 boulevard de Tournai",
+     "Cuisine française, face au stade Pierre-Mauroy.",
+     "French cooking, opposite the Pierre-Mauroy stadium.",
+     "Franse keuken, tegenover het Pierre-Mauroystadion.",
+     "Französische Küche, gegenüber dem Stadion Pierre-Mauroy.",
+     "Cocina francesa, frente al estadio Pierre-Mauroy."
+    ],
+    [
+     "L’Instant Présent",
+     "270 rue des Fusillés",
+     "Bistrot végétarien dans une ferme bio. Fermé le dimanche.",
+     "Vegetarian bistro on an organic farm. Closed Sunday.",
+     "Vegetarische bistro op een bioboerderij. Gesloten op zondag.",
+     "Vegetarisches Bistro auf einem Biohof. Sonntag geschlossen.",
+     "Bistró vegetariano en una granja ecológica. Cerrado los domingos."
+    ],
+    [
+     "Estaminet Quanta",
+     "7 chemin du Grand-Marais",
+     "Estaminet associatif et lieu culturel. Fermé lundi et samedi.",
+     "Community-run estaminet and arts venue. Closed Monday and Saturday.",
+     "Estaminet van een vereniging en cultuurplek. Gesloten op maandag en zaterdag.",
+     "Vereinsgeführtes Estaminet und Kulturort. Montag und Samstag geschlossen.",
+     "Estaminet asociativo y espacio cultural. Cerrado lunes y sábado."
+    ],
+    [
+     "L’Avenir",
+     "1 place de la République",
+     "Brasserie française à petit prix. Fermé le lundi.",
+     "Affordable French brasserie. Closed Monday.",
+     "Franse brasserie met kleine prijzen. Gesloten op maandag.",
+     "Günstige französische Brasserie. Montag geschlossen.",
+     "Brasserie francesa a buen precio. Cerrado los lunes."
+    ]
+   ],
+   "croix": [
+    [
+     "Arborescence",
+     "76 rue de la Gare",
+     "Cuisine créative. Une étoile au Guide Michelin. Fermé lundi et mardi.",
+     "Creative cooking. One Michelin star. Closed Monday and Tuesday.",
+     "Creatieve keuken. Eén Michelinster. Gesloten op maandag en dinsdag.",
+     "Kreative Küche. Ein Michelin-Stern. Montag und Dienstag geschlossen.",
+     "Cocina creativa. Una estrella Michelin. Cerrado lunes y martes."
+    ],
+    [
+     "Au 52",
+     "4 rue du Professeur-Perrin",
+     "Pizzas au feu de bois, pâtes et burgers. Fermé le dimanche.",
+     "Wood-fired pizzas, pasta and burgers. Closed Sunday.",
+     "Pizza’s uit de houtoven, pasta en burgers. Gesloten op zondag.",
+     "Holzofenpizza, Pasta und Burger. Sonntag geschlossen.",
+     "Pizzas al horno de leña, pasta y hamburguesas. Cerrado los domingos."
+    ]
+   ],
+   "marcq": [
+    [
+     "Rēpu",
+     "944 avenue de la République",
+     "Bib Gourmand du Guide Michelin. Brasserie moderne. Fermé samedi et dimanche.",
+     "Michelin Bib Gourmand. Modern brasserie. Closed Saturday and Sunday.",
+     "Bib Gourmand van de Michelingids. Moderne brasserie. Gesloten op zaterdag en zondag.",
+     "Bib Gourmand des Guide Michelin. Moderne Brasserie. Samstag und Sonntag geschlossen.",
+     "Bib Gourmand de la Guía Michelin. Brasserie moderna. Cerrado sábado y domingo."
+    ],
+    [
+     "La Passerelle",
+     "56 rue Raymond-Derain",
+     "Bar à vin et bistrot avec terrasse, près de la Marque.",
+     "Wine bar and bistro with a terrace, near the river Marque.",
+     "Wijnbar en bistro met terras, vlak bij de Marque.",
+     "Weinbar und Bistro mit Terrasse, nahe der Marque.",
+     "Bar de vinos y bistró con terraza, cerca del río Marque."
+    ],
+    [
+     "Rozó",
+     "34 rue Raymond-Derain",
+     "Cuisine créative, dans une ancienne imprimerie. Deux étoiles au Guide Michelin. Fermé dimanche et lundi.",
+     "Creative cooking in a former printing works. Two Michelin stars. Closed Sunday and Monday.",
+     "Creatieve keuken in een voormalige drukkerij. Twee Michelinsterren. Gesloten op zondag en maandag.",
+     "Kreative Küche in einer ehemaligen Druckerei. Zwei Michelin-Sterne. Sonntag und Montag geschlossen.",
+     "Cocina creativa en una antigua imprenta. Dos estrellas Michelin. Cerrado domingo y lunes."
+    ]
+   ],
+   "wattrelos": [
+    [
+     "Le Kabylia",
+     "14 rue Henri-Briffaut",
+     "Couscous, tajines et grillades, une institution depuis 1977. Fermé le mardi.",
+     "Couscous, tagines and grills, a local fixture since 1977. Closed Tuesday.",
+     "Couscous, tajines en grillgerechten, een begrip sinds 1977. Gesloten op dinsdag.",
+     "Couscous, Tajines und Grillgerichte, eine Institution seit 1977. Dienstag geschlossen.",
+     "Cuscús, tajines y parrilla, toda una institución desde 1977. Cerrado los martes."
+    ],
+    [
+     "Jim Sushi",
+     "45 rue Jean-Jaurès",
+     "Sushis, cuisine japonaise et thaïlandaise.",
+     "Sushi, Japanese and Thai cooking.",
+     "Sushi, Japanse en Thaise keuken.",
+     "Sushi, japanische und thailändische Küche.",
+     "Sushi, cocina japonesa y tailandesa."
+    ]
+   ],
+   "lambersart": [
+    [
+     "La Laiterie",
+     "138 avenue de l’Hippodrome",
+     "Cuisine moderne, près de la Citadelle. Sélection du Guide Michelin. Fermé lundi et mardi.",
+     "Modern cooking near the Citadel. Michelin Guide selection. Closed Monday and Tuesday.",
+     "Moderne keuken bij de Citadel. Selectie van de Michelingids. Gesloten op maandag en dinsdag.",
+     "Moderne Küche nahe der Zitadelle. Auswahl des Guide Michelin. Montag und Dienstag geschlossen.",
+     "Cocina moderna cerca de la Ciudadela. Selección de la Guía Michelin. Cerrado lunes y martes."
+    ],
+    [
+     "Limpide",
+     "170 avenue de l’Hippodrome",
+     "Cuisine moderne. Sélection du Guide Michelin. Fermé mardi et mercredi.",
+     "Modern cooking. Michelin Guide selection. Closed Tuesday and Wednesday.",
+     "Moderne keuken. Selectie van de Michelingids. Gesloten op dinsdag en woensdag.",
+     "Moderne Küche. Auswahl des Guide Michelin. Dienstag und Mittwoch geschlossen.",
+     "Cocina moderna. Selección de la Guía Michelin. Cerrado martes y miércoles."
+    ],
+    [
+     "La Table du Colysée",
+     "201 avenue du Colysée",
+     "Cuisine française, au bord de la Deûle. Fermé lundi et mardi.",
+     "French cooking beside the river Deûle. Closed Monday and Tuesday.",
+     "Franse keuken aan de Deûle. Gesloten op maandag en dinsdag.",
+     "Französische Küche an der Deûle. Montag und Dienstag geschlossen.",
+     "Cocina francesa junto al Deûle. Cerrado lunes y martes."
+    ]
+   ]
+  }
+ }
+}
