@@ -1,0 +1,27 @@
+name: Données de la version d'essai (essai/)
+on:
+  workflow_run:
+    workflows: ["Assembler le guide (data/guide)", "Rendez-vous automatiques (DATAtourisme + OpenAgenda)"]
+    types: [completed]
+  push:
+    branches: [main]
+    paths: ['tools/essai_build.py']
+  workflow_dispatch: {}
+permissions: { contents: write }
+concurrency: { group: essai, cancel-in-progress: true }
+jobs:
+  essai:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python3 tools/essai_build.py
+      - name: Publier
+        run: |
+          git config user.name "MetropoleInTheAir"; git config user.email "contact@metropoleintheair.com"
+          git add essai/d
+          git diff --cached --quiet && echo "Déjà à jour" && exit 0
+          git commit -qm "Version d'essai : données $(date -u +%F' '%H:%M)"
+          git pull --rebase -q && git push
