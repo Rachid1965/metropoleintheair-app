@@ -1,4 +1,4 @@
-/* LilleMetropoleInTheAir (essai, 20/12/2026) : carte du haut et choix parmi les 8 territoires officiels de la MEL.
+/* MetropoleInTheAir-Lille (essai, 20/12/2026) : carte du haut et choix parmi les 8 territoires officiels de la MEL.
    Source : tools/lille/haut.js ; copié dans lille/ par tools/lille_build.py. */
 (function(){
 var TX={fr:['événements à venir','dans la métropole lilloise','événements','Métropole de Lille','communes','8 territoires','Choisir un territoire ▾','Toute la métropole','Tout le territoire','Rien ici ce jour-là. Voir tout le territoire','fr-FR','événement'],

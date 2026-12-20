@@ -6,7 +6,7 @@
 <script>window.itaCPT=1</script>
 
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>LilleMetropoleInTheAir – les sorties de la métropole lilloise</title>
+<title>MetropoleInTheAir-Lille – les sorties de la métropole lilloise</title>
 <meta name="description" content="Les sorties des 95 communes de la métropole lilloise, jour par jour. Appli indépendante.">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="favicon-32.png" sizes="32x32">
@@ -14,7 +14,7 @@
 <meta name="theme-color" content="#b5121b">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="LilleInTheAir">
+<meta name="apple-mobile-web-app-title" content="InTheAir-Lille">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <style>
 html,body{margin:0;background:#fbf8f1}
@@ -48,7 +48,7 @@ addEventListener('appinstalled',function(){try{window.goatcounter.count({path:'i
 <style>.app-bar{background:#b5121b!important}.app-bar b{color:#fff!important}.app-bar i{color:#ffe3a0}</style>
 </head>
 <body>
-<div class="app-bar"><img src="apple-touch-icon.png" alt=""><span id="logo-app" translate="no" class="notranslate"><b>LilleMetropole</b><i>InTheAir</i></span><a id="odr-app" href="index.html?dormir=1">🛏 Où dormir</a><a class="site" href="https://www.metropoleintheair.com/" target="_blank" rel="noopener" translate="no">metropoleintheair.com</a></div>
+<div class="app-bar"><img src="apple-touch-icon.png" alt=""><span id="logo-app" translate="no" class="notranslate"><b>Metropole</b><i>InTheAir</i><b>-Lille</b></span><a id="odr-app" href="index.html?dormir=1">🛏 Où dormir</a><a class="site" href="https://www.metropoleintheair.com/" target="_blank" rel="noopener" translate="no">metropoleintheair.com</a></div>
 <div id="off">Hors connexion : vous consultez la dernière version enregistrée. · Offline · Offline</div>
 <!--GUIDE:START-->
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -124,7 +124,7 @@ addEventListener('appinstalled',function(){try{window.goatcounter.count({path:'i
 <div class="w">
 <span class="mk">n° 1 · en ligne depuis le 16 décembre 2026</span>
 <div class="mets" id="mets" role="group" aria-label="Choisir la métropole"><span>Choisir la métropole :</span></div>
-<h1>LilleMetropole<i>InTheAir</i></h1>
+<h1>Metropole<i>InTheAir</i><wbr>-Lille</h1>
 <div class="sub" id="sub">L'air du temps dans la Métropole de Lille</div>
 <div class="dt" id="dt">n° 1 · du mercredi 16 au mercredi 30 décembre 2026 · nouveau numéro le lundi, mis à jour chaque jour</div>
 <q id="q1">Lille, hier L'Isle née sur une île, aujourd'hui une métropole aux mille envies</q>
@@ -347,8 +347,8 @@ addEventListener('appinstalled',function(){try{window.goatcounter.count({path:'i
 <p id="ftnote">Lambersart et Marcq-en-Barœul : peu de rendez-vous confirmés sur la période à ce jour, la sélection s'étoffe chaque jour. <a href="/mentions-legales">Mentions légales</a></p>
 </div></footer>
 
-<script src="guide-data.js?v=c33425cf"></script>
-<script src="haut.js?v=4111f4c9"></script>
+<script src="guide-data.js?v=29c6fb35"></script>
+<script src="haut.js?v=c33b36c8"></script>
 <script>if(!window.ITA_G)document.write('<p style="padding:24px;text-align:center;font-family:sans-serif">Le guide se recharge, merci de réessayer dans un instant.</p>')</script>
 <script>if(window.ITA_G){
 // ===== Langue (fr / en / nl / de / es) =====
@@ -481,8 +481,8 @@ const px=(la,lo)=>[(lo-LO[0])/(LO[1]-LO[0])*W,(LA[1]-la)/(LA[1]-LA[0])*H];
 function renderMapSVG(){let s='<rect x="0" y="0" width="640" height="470" rx="10" fill="none"/>';
 s+=Object.keys(C).filter(k=>window.itaVis(k)).map(k=>{const [x,y]=OFF[k]||px(C[k][1],C[k][2]);const on=k===city;return `<g class="pt" data-c="${k}"><circle cx="${x}" cy="${y}" r="${on?34:28}" fill="${on?'rgba(233,196,106,.22)':'rgba(154,166,189,.12)'}" stroke="${on?'#e9c46a':'#9aa6bd'}" stroke-width="2"${OFF[k]?' stroke-dasharray="5 4"':''}/>${BL[k]?`<svg x="${x-9}" y="${y-11}" width="18" height="22" viewBox="0 0 40 48">${BLS[k]}</svg>`:''}${OFF[k]?`<text class="cn" x="${x}" y="${y+46}" text-anchor="middle" style="font-size:11px;opacity:.75">≈ 15 km ↙</text>`:''}<text class="cn" x="${LBL[k]?x+LBL[k][0]:x}" y="${LBL[k]?y+LBL[k][1]:y-38}" text-anchor="${LBL[k]?LBL[k][2]:'middle'}">${esc(C[k][0])}</text></g>`}).join('');
 const used=new Set(E.filter(e=>ND(e[0])<=DEND&&(e[9]||ND(e[0]))>=D[0]).map(e=>e[3]).concat(K.map(k=>k[1]),X.map(x=>x[1])));
-s+=[...used].filter(k=>P[k]&&P[k][2]).map(k=>{const [x,y]=OFF[P[k][1]]?OP(k):px(P[k][2],P[k][3]);return `<circle class="pt" data-p="${k}" cx="${x}" cy="${y}" r="6" fill="#e9c46a" stroke="#0b1d3a" stroke-width="1.5"><title>LilleMetropoleInTheAir – les sorties de la métropole lilloise</title></circle>`}).join('');
-s+=Object.keys(R).flatMap(k=>R[k].map((r,i)=>{const [x,y]=px(r[3],r[4]);return `<circle class="pt" data-r="${k}|${i}" cx="${x}" cy="${y}" r="5" fill="#2e6fb7" stroke="#fff" stroke-width="1.2"><title>LilleMetropoleInTheAir – les sorties de la métropole lilloise</title></circle>`})).join('');
+s+=[...used].filter(k=>P[k]&&P[k][2]).map(k=>{const [x,y]=OFF[P[k][1]]?OP(k):px(P[k][2],P[k][3]);return `<circle class="pt" data-p="${k}" cx="${x}" cy="${y}" r="6" fill="#e9c46a" stroke="#0b1d3a" stroke-width="1.5"><title>MetropoleInTheAir-Lille – les sorties de la métropole lilloise</title></circle>`}).join('');
+s+=Object.keys(R).flatMap(k=>R[k].map((r,i)=>{const [x,y]=px(r[3],r[4]);return `<circle class="pt" data-r="${k}|${i}" cx="${x}" cy="${y}" r="5" fill="#2e6fb7" stroke="#fff" stroke-width="1.2"><title>MetropoleInTheAir-Lille – les sorties de la métropole lilloise</title></circle>`})).join('');
 svg.innerHTML=s}
 // 18/12 : vraie carte (OpenStreetMap / CARTO via Leaflet) sous les points ; le plan SVG reste en secours si Leaflet ne charge pas
 const LMNOTE={fr:"Carte © OpenStreetMap. Touchez un point pour la fiche du lieu ; pour chaque lieu : la station la plus proche et l'itinéraire en transports en commun (↗ Y aller).",en:"Map © OpenStreetMap. Tap a dot for the venue card; for each venue: the nearest station and the public transport route (↗ Get there).",nl:"Kaart © OpenStreetMap. Tik op een punt voor de fiche van de plek; voor elke plek: de dichtstbijzijnde halte en de route met het openbaar vervoer (↗ Erheen).",de:"Karte © OpenStreetMap. Tippen Sie auf einen Punkt für die Infos zum Ort; für jeden Ort: die nächste Station und die Route mit öffentlichen Verkehrsmitteln (↗ Hinkommen).",es:"Mapa © OpenStreetMap. Toque un punto para ver la ficha del lugar; para cada lugar: la estación más cercana y el itinerario en transporte público (↗ Cómo llegar)."};
@@ -587,7 +587,7 @@ renderAll();
 // ===== Accueil personnalisé : questionnaire + notifications =====
 const TX={
 fr:{skip:'Passer',next:'Suivant',back:'Retour',done:'Voir mon guide',step:'Étape',
-w1:'Bienvenue dans LilleMetropole<wbr><i>InTheAir</i>',w2:'L’air du temps de votre ville, chaque jour. Quatre questions, vingt secondes, et le guide se règle sur vous.',lang:'Votre langue',start:'C’est parti',
+w1:'Bienvenue dans Metropole<wbr><i>InTheAir</i><wbr>-Lille',w2:'L’air du temps de votre ville, chaque jour. Quatre questions, vingt secondes, et le guide se règle sur vous.',lang:'Votre langue',start:'C’est parti',
 q1:'Vous êtes…',q1o:[['local','🏠','D’ici','J’habite ou je travaille dans la métropole'],['passage','🧳','De passage','Je suis là pour quelques jours'],['sejour','🗓','Je prépare un séjour','Je viens bientôt']],from:'Arrivée',to:'Départ',
 q2:'Vous sortez plutôt…',q2o:[['famille','👨‍👩‍👧','En famille'],['amis','🎉','Entre amis'],['couple','💛','En couple'],['seul','🚶','Seul']],
 q3:'Qu’est-ce qui vous fait envie ?',q3s:'Plusieurs choix possibles.',q3o:[['expo','🖼','Culture et expos'],['spec','🎵','Concerts et spectacles'],['fete','🎄','Fêtes et marchés'],['atel','✂️','Ateliers et rencontres'],['cine','🎬','Cinéma'],['sport','⚽','Sport'],['eat','🍽','Bonnes tables']],
@@ -595,7 +595,7 @@ q4:'Et votre budget ?',q4o:[['free','🎁','Surtout gratuit'],['any','✨','Peu 
 p1:'On vous prévient des bons plans qui vous ressemblent ?',p2:'Deux messages par semaine au maximum, jamais la nuit. Vous pouvez arrêter à tout moment dans « Mes envies ».',pex:'Exemple de message que vous recevriez :',pyes:'Oui, prévenez-moi',pno:'Pas maintenant',
 demo:'Vos réponses restent sur cet appareil, rien n’est envoyé.',guideNote:'Le guide de ce numéro est en français.'},
 en:{skip:'Skip',next:'Next',back:'Back',done:'See my guide',step:'Step',
-w1:'Welcome to LilleMetropole<wbr><i>InTheAir</i>',w2:'What’s on in your city, every day. Four questions, twenty seconds, and the guide tunes itself to you.',lang:'Your language',start:'Let’s go',
+w1:'Welcome to Metropole<wbr><i>InTheAir</i><wbr>-Lille',w2:'What’s on in your city, every day. Four questions, twenty seconds, and the guide tunes itself to you.',lang:'Your language',start:'Let’s go',
 q1:'You are…',q1o:[['local','🏠','Local','I live or work in the area'],['passage','🧳','Visiting','I’m here for a few days'],['sejour','🗓','Planning a trip','I’m coming soon']],from:'Arrival',to:'Departure',
 q2:'You usually go out…',q2o:[['famille','👨‍👩‍👧','With family'],['amis','🎉','With friends'],['couple','💛','As a couple'],['seul','🚶','On my own']],
 q3:'What are you in the mood for?',q3s:'Pick as many as you like.',q3o:[['expo','🖼','Culture and exhibitions'],['spec','🎵','Concerts and shows'],['fete','🎄','Festivals and markets'],['atel','✂️','Workshops and talks'],['cine','🎬','Cinema'],['sport','⚽','Sport'],['eat','🍽','Good food']],
@@ -603,7 +603,7 @@ q4:'And your budget?',q4o:[['free','🎁','Mostly free'],['any','✨','Doesn’t
 p1:'Shall we tell you about tips that suit you?',p2:'Two messages a week at most, never at night. Stop any time in “My interests”.',pex:'A message you might get:',pyes:'Yes, keep me posted',pno:'Not now',
 demo:'Your answers stay on this device, nothing is sent.',guideNote:'This issue’s guide is in French; the English edition is planned.'},
 nl:{skip:'Overslaan',next:'Volgende',back:'Terug',done:'Naar mijn gids',step:'Stap',
-w1:'Welkom bij LilleMetropole<wbr><i>InTheAir</i>',w2:'Wat er te doen is in uw stad, elke dag. Vier vragen, twintig seconden, en de gids past zich aan u aan.',lang:'Uw taal',start:'Starten',
+w1:'Welkom bij Metropole<wbr><i>InTheAir</i><wbr>-Lille',w2:'Wat er te doen is in uw stad, elke dag. Vier vragen, twintig seconden, en de gids past zich aan u aan.',lang:'Uw taal',start:'Starten',
 q1:'U bent…',q1o:[['local','🏠','Van hier','Ik woon of werk in de regio'],['passage','🧳','Op bezoek','Ik ben hier een paar dagen'],['sejour','🗓','Ik plan een reis','Ik kom binnenkort']],from:'Aankomst',to:'Vertrek',
 q2:'U gaat meestal uit…',q2o:[['famille','👨‍👩‍👧','Met het gezin'],['amis','🎉','Met vrienden'],['couple','💛','Met z’n tweeën'],['seul','🚶','Alleen']],
 q3:'Waar hebt u zin in?',q3s:'Meerdere keuzes mogelijk.',q3o:[['expo','🖼','Cultuur en tentoonstellingen'],['spec','🎵','Concerten en voorstellingen'],['fete','🎄','Feesten en markten'],['atel','✂️','Workshops en ontmoetingen'],['cine','🎬','Film'],['sport','⚽','Sport'],['eat','🍽','Lekker eten']],
@@ -611,7 +611,7 @@ q4:'En uw budget?',q4o:[['free','🎁','Vooral gratis'],['any','✨','Maakt niet
 p1:'Zullen we u tips sturen die bij u passen?',p2:'Hoogstens twee berichten per week, nooit ’s nachts. U kunt altijd stoppen via “Mijn interesses”.',pex:'Een bericht dat u zou kunnen krijgen:',pyes:'Ja, hou me op de hoogte',pno:'Nu niet',
 demo:'Uw antwoorden blijven op dit toestel, er wordt niets verstuurd.',guideNote:'De gids van dit nummer is in het Frans; de Nederlandstalige editie (RijselInTheAir) is gepland.'},
 de:{skip:'Überspringen',next:'Weiter',back:'Zurück',done:'Zu meinem Guide',step:'Schritt',
-w1:'Willkommen bei LilleMetropole<wbr><i>InTheAir</i>',w2:'Was in Ihrer Stadt los ist, jeden Tag. Vier Fragen, zwanzig Sekunden, und der Guide stellt sich auf Sie ein.',lang:'Ihre Sprache',start:'Los geht’s',
+w1:'Willkommen bei Metropole<wbr><i>InTheAir</i><wbr>-Lille',w2:'Was in Ihrer Stadt los ist, jeden Tag. Vier Fragen, zwanzig Sekunden, und der Guide stellt sich auf Sie ein.',lang:'Ihre Sprache',start:'Los geht’s',
 q1:'Sie sind…',q1o:[['local','🏠','Von hier','Ich wohne oder arbeite in der Region'],['passage','🧳','Zu Besuch','Ich bin ein paar Tage hier'],['sejour','🗓','Ich plane eine Reise','Ich komme bald']],from:'Ankunft',to:'Abreise',
 q2:'Sie gehen meist aus…',q2o:[['famille','👨‍👩‍👧','Mit der Familie'],['amis','🎉','Mit Freunden'],['couple','💛','Zu zweit'],['seul','🚶','Allein']],
 q3:'Worauf haben Sie Lust?',q3s:'Mehrere Antworten möglich.',q3o:[['expo','🖼','Kultur und Ausstellungen'],['spec','🎵','Konzerte und Shows'],['fete','🎄','Feste und Märkte'],['atel','✂️','Workshops und Begegnungen'],['cine','🎬','Kino'],['sport','⚽','Sport'],['eat','🍽','Gutes Essen']],
@@ -619,7 +619,7 @@ q4:'Und Ihr Budget?',q4o:[['free','🎁','Vor allem kostenlos'],['any','✨','Eg
 p1:'Sollen wir Ihnen passende Tipps schicken?',p2:'Höchstens zwei Nachrichten pro Woche, nie nachts. Sie können jederzeit über „Meine Interessen“ aufhören.',pex:'Eine Nachricht, die Sie bekommen könnten:',pyes:'Ja, benachrichtigen Sie mich',pno:'Jetzt nicht',
 demo:'Ihre Antworten bleiben auf diesem Gerät, nichts wird gesendet.',guideNote:'Viele Veranstaltungstitel stammen aus französischen Quellen.'},
 es:{skip:'Saltar',next:'Siguiente',back:'Atrás',done:'Ver mi guía',step:'Paso',
-w1:'Bienvenido a LilleMetropole<wbr><i>InTheAir</i>',w2:'Lo que pasa en su ciudad, cada día. Cuatro preguntas, veinte segundos, y la guía se adapta a usted.',lang:'Su idioma',start:'Empezar',
+w1:'Bienvenido a Metropole<wbr><i>InTheAir</i><wbr>-Lille',w2:'Lo que pasa en su ciudad, cada día. Cuatro preguntas, veinte segundos, y la guía se adapta a usted.',lang:'Su idioma',start:'Empezar',
 q1:'Usted es…',q1o:[['local','🏠','De aquí','Vivo o trabajo en la zona'],['passage','🧳','De paso','Estoy aquí unos días'],['sejour','🗓','Preparo un viaje','Vengo pronto']],from:'Llegada',to:'Salida',
 q2:'Suele salir…',q2o:[['famille','👨‍👩‍👧','En familia'],['amis','🎉','Con amigos'],['couple','💛','En pareja'],['seul','🚶','Solo']],
 q3:'¿Qué le apetece?',q3s:'Puede elegir varias opciones.',q3o:[['expo','🖼','Cultura y exposiciones'],['spec','🎵','Conciertos y espectáculos'],['fete','🎄','Fiestas y mercados'],['atel','✂️','Talleres y encuentros'],['cine','🎬','Cine'],['sport','⚽','Deporte'],['eat','🍽','Buena mesa']],
@@ -788,7 +788,7 @@ LIVE.forEach(m=>{fetch('/data/live/mel.json',{cache:'no-cache'}).then(r=>r.ok?r.
 </div>
 
 <!--GUIDE:END-->
-<script src="recherche_haut.js?v=e6ad55ce" defer></script>
+<script src="recherche_haut.js?v=2174311e" defer></script>
 <script src="/data/guide/recherche.js" defer></script>
 <script src="recherche_tout.js?v=7ff2d721" defer></script>
 <script src="/data/guide/allege.js" defer></script>
@@ -801,7 +801,7 @@ function onl(){document.body.classList.toggle('offline',!navigator.onLine)}windo
 </script>
 <script>(function(){
 function L(){var q=null;try{q=new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')}catch(e){}q=(q||document.documentElement.lang||navigator.language||'fr').slice(0,2);return ['fr','en','nl','de','es'].indexOf(q)<0?'fr':q}
-var TX={fr:{t:"LilleMetropoleInTheAir sur votre téléphone",r:"Gratuit · sans inscription · sans publicité · aucune autorisation demandée · se supprime d’un geste",b:"Installer",i:"Touchez Partager ↑ puis « Sur l’écran d’accueil »",x:"Fermer"},en:{t:"LilleMetropoleInTheAir on your phone",r:"Free · no sign-up · no ads · no permissions needed · remove it in one tap",b:"Install",i:"Tap Share ↑ then “Add to Home Screen”",x:"Close"},nl:{t:"LilleMetropoleInTheAir op uw telefoon",r:"Gratis · zonder registratie · zonder reclame · geen toestemmingen nodig · met één tik verwijderd",b:"Installeren",i:"Tik op Delen ↑ en dan „Zet op beginscherm”",x:"Sluiten"},de:{t:"LilleMetropoleInTheAir auf Ihrem Telefon",r:"Kostenlos · ohne Anmeldung · ohne Werbung · keine Berechtigungen nötig · mit einem Fingertipp entfernt",b:"Installieren",i:"Tippen Sie auf Teilen ↑ und dann „Zum Home-Bildschirm“",x:"Schließen"},es:{t:"LilleMetropoleInTheAir en su teléfono",r:"Gratis · sin registro · sin publicidad · sin permisos · se elimina con un gesto",b:"Instalar",i:"Toque Compartir ↑ y luego «Añadir a pantalla de inicio»",x:"Cerrar"}};
+var TX={fr:{t:"MetropoleInTheAir-Lille sur votre téléphone",r:"Gratuit · sans inscription · sans publicité · aucune autorisation demandée · se supprime d’un geste",b:"Installer",i:"Touchez Partager ↑ puis « Sur l’écran d’accueil »",x:"Fermer"},en:{t:"MetropoleInTheAir-Lille on your phone",r:"Free · no sign-up · no ads · no permissions needed · remove it in one tap",b:"Install",i:"Tap Share ↑ then “Add to Home Screen”",x:"Close"},nl:{t:"MetropoleInTheAir-Lille op uw telefoon",r:"Gratis · zonder registratie · zonder reclame · geen toestemmingen nodig · met één tik verwijderd",b:"Installeren",i:"Tik op Delen ↑ en dan „Zet op beginscherm”",x:"Sluiten"},de:{t:"MetropoleInTheAir-Lille auf Ihrem Telefon",r:"Kostenlos · ohne Anmeldung · ohne Werbung · keine Berechtigungen nötig · mit einem Fingertipp entfernt",b:"Installieren",i:"Tippen Sie auf Teilen ↑ und dann „Zum Home-Bildschirm“",x:"Schließen"},es:{t:"MetropoleInTheAir-Lille en su teléfono",r:"Gratis · sin registro · sin publicidad · sin permisos · se elimina con un gesto",b:"Instalar",i:"Toque Compartir ↑ y luego «Añadir a pantalla de inicio»",x:"Cerrar"}};
 var dp=null;window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();dp=e;show()});
 function standalone(){return (window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone}
 function ios(){return /iphone|ipad|ipod/i.test(navigator.userAgent)}

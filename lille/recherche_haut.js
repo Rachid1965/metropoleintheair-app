@@ -84,7 +84,7 @@ function shr(){var w=document.querySelector('header.top .lgsw');if(!w){setTimeou
  var b=document.createElement('button');b.type='button';b.id='itaShr';b.setAttribute('translate','no');b.innerHTML='<span class="lg">'+t[0]+'</span><span class="sh">'+(t[3]||t[0])+'</span>';
  var st=document.createElement('style');st.textContent='#itaShr{margin-right:auto;font:600 13px/1.2 system-ui,-apple-system,sans-serif;color:#0b1d3a;background:#e9c46a;border:0;border-radius:16px;padding:4px 12px;min-height:32px;cursor:pointer;white-space:nowrap}#itaShr:focus-visible{outline:3px solid #fff;outline-offset:2px}#itaShr .lg{display:inline}#itaShr .sh{display:none}@media(min-width:701px){#itaShr{margin-right:4px}}@media(max-width:700px){header.top .lgsw{flex-wrap:nowrap!important;gap:6px!important}#itaShr{font-size:12.5px;padding:4px 10px}}@media(max-width:420px){#itaShr .lg{display:none}#itaShr .sh{display:inline}}';document.head.appendChild(st);
  w.insertBefore(b,w.firstChild);
- b.addEventListener('click',function(){var u='https://app.metropoleintheair.com/lille/'+(l!=='fr'?'?lang='+l:'');var d={title:'LilleMetropoleInTheAir',text:t[2],url:u};
+ b.addEventListener('click',function(){var u='https://app.metropoleintheair.com/lille/'+(l!=='fr'?'?lang='+l:'');var d={title:'MetropoleInTheAir-Lille',text:t[2],url:u};
   var done=function(){var o=b.innerHTML;b.textContent='✓ '+t[1];setTimeout(function(){b.innerHTML=o},2000)};
   if(navigator.share){navigator.share(d).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(u).then(done,function(){prompt('',u)})}else prompt('',u)})}
 function go(){var h=document.querySelector('header.top h1'),mets=document.getElementById('mets'),r=document.getElementById('recherche');

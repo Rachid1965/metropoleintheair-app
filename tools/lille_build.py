@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fabrique l'appli d'essai « LilleMetropoleInTheAir » (dossier lille/) à partir du guide MetropoleInTheAir (index.html et data/guide).
+"""Fabrique l'appli d'essai « MetropoleInTheAir-Lille » (dossier lille/) à partir du guide MetropoleInTheAir (index.html et data/guide).
 Demande de Christophe (20/12/2026) : métropole lilloise seulement, même présentation, 8 territoires officiels de la MEL, rouge / blanc / bleu nuit.
 Le guide d'origine n'est pas modifié. Si sa structure change trop, ce script s'arrête et l'ancienne version de lille/ reste en ligne."""
 import hashlib, json, pathlib, re, sys
@@ -41,7 +41,7 @@ G['DS'] = {}; G['ST'] = {'lille': G['ST'].get('lille', {'p': {}, 'r': {}})}
 h = lire('data/guide/recherche_haut.js')
 h = rep(h, '\n mf(mets);\n', '\n')
 h = rep(h, "var u='https://app.metropoleintheair.com/'+", "var u='https://app.metropoleintheair.com/lille/'+")
-h = rep(h, "title:'MetropoleInTheAir'", "title:'LilleMetropoleInTheAir'")
+h = rep(h, "title:'MetropoleInTheAir'", "title:'MetropoleInTheAir-Lille'")
 (O / 'recherche_haut.js').write_text(h, encoding='utf-8')
 t = lire('data/guide/recherche_tout.js')
 t = rep(t, 'if(window.itaTOUT)return;', 'if(window.itaTOUT)return;var IN=function(k,c){return k===c||!!(window.itaTER[c]&&window.itaTER[c].k.indexOf(k)>=0)};')
@@ -52,16 +52,16 @@ t = sub(r'v&&(f\[0\]|c)!==v', r'v&&!IN(\1,v)', t, 3); t = rep(t, 'P[p][1]===v', 
 # --- la page
 p = re.sub(r"<script>/\* Accueil de l'appli[\s\S]*?</script>", '<meta name="robots" content="noindex">\n<script>window.itaCPT=1</script>', page, count=1)
 if 'noindex' not in p: sys.exit('lille_build : script d’accueil introuvable')
-p = sub(r'<title>[^<]*</title>', '<title>LilleMetropoleInTheAir – les sorties de la métropole lilloise</title>', p)
+p = sub(r'<title>[^<]*</title>', '<title>MetropoleInTheAir-Lille – les sorties de la métropole lilloise</title>', p)
 p = sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="Les sorties des 95 communes de la métropole lilloise, jour par jour. Appli indépendante.">', p)
 p = rep(p, '<meta name="theme-color" content="#0b1d3a">', '<meta name="theme-color" content="#b5121b">')
-p = rep(p, '<meta name="apple-mobile-web-app-title" content="InTheAir">', '<meta name="apple-mobile-web-app-title" content="LilleInTheAir">')
+p = rep(p, '<meta name="apple-mobile-web-app-title" content="InTheAir">', '<meta name="apple-mobile-web-app-title" content="InTheAir-Lille">')
 p = rep(p, "k=h==='app'?'metropole':h", "k=h==='app'?'lille-essai':h")
 p = rep(p, '<script src="/data/guide/compteur.js" async></script>', '<style>.app-bar{background:#b5121b!important}.app-bar b{color:#fff!important}.app-bar i{color:#ffe3a0}</style>')
-p = rep(p, '<b>Metropole</b><i>InTheAir</i></span>', '<b>LilleMetropole</b><i>InTheAir</i></span>')
-p = rep(p, '<h1>Metropole<i>InTheAir</i></h1>', '<h1>LilleMetropole<i>InTheAir</i></h1>')
-p = sub(r'(Bienvenue dans|Welcome to|Welkom bij|Willkommen bei|Bienvenido a) Metropole<i>', r'\1 LilleMetropole<wbr><i>', p, 5)
-p = sub(r'"MetropoleInTheAir (sur votre|on your|op uw|auf Ihrem|en su)', r'"LilleMetropoleInTheAir \1', p, 5)
+p = rep(p, '<b>Metropole</b><i>InTheAir</i></span>', '<b>Metropole</b><i>InTheAir</i><b>-Lille</b></span>')
+p = rep(p, '<h1>Metropole<i>InTheAir</i></h1>', '<h1>Metropole<i>InTheAir</i><wbr>-Lille</h1>')
+p = sub(r'(Bienvenue dans|Welcome to|Welkom bij|Willkommen bei|Bienvenido a) Metropole<i>InTheAir</i>', r'\1 Metropole<wbr><i>InTheAir</i><wbr>-Lille', p, 5)
+p = sub(r'"MetropoleInTheAir (sur votre|on your|op uw|auf Ihrem|en su)', r'"MetropoleInTheAir-Lille \1', p, 5)
 p = re.sub(r"(['\"])(ita-metro|ita-inst-x|ita-app-ed|mita-vu)\1", lambda m: m[1] + 'lil-' + m[2].split('ita-')[1] + m[1], p)
 p = sub(r'<script src="https://app\.metropoleintheair\.com/data/guide/guide-data\.js"></script>', '<script src="guide-data.js"></script>\n<script src="haut.js"></script>', p)
 p = sub(r"<script>if\(!window\.ITA_G\)document\.write\('<script src=\"https://cdn[^\n]*\n", '', p)
@@ -89,7 +89,7 @@ p = rep(p, "&&(pr(t)||r[7]!=='cine'&&MT2(t,r)))", "&&(pr(t)||r[7]!=='cine'&&MT2(
 for f in ('guide-data.js', 'haut.js', 'recherche_haut.js', 'recherche_tout.js'):  # numéro de version : un fichier modifié n'est jamais repris du cache
     p = rep(p, f'src="{f}"', f'src="{f}?v={hashlib.sha1((O / f).read_bytes()).hexdigest()[:8]}"')
 (O / 'index.html').write_text(p, encoding='utf-8')
-m = json.loads(lire('manifest.json')); m.update(name='LilleMetropoleInTheAir', short_name='LilleInTheAir', description='Les sorties de la métropole lilloise', theme_color='#b5121b', id='/lille/')
+m = json.loads(lire('manifest.json')); m.update(name='MetropoleInTheAir-Lille', short_name='InTheAir-Lille', description='Les sorties de la métropole lilloise', theme_color='#b5121b', id='/lille/')
 (O / 'manifest.json').write_text(json.dumps(m, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
 v = hashlib.sha1(b''.join((O / f).read_bytes() for f in ('index.html', 'haut.js', 'recherche_haut.js', 'recherche_tout.js'))).hexdigest()[:8]
 (O / 'sw.js').write_text((S / 'sw.js').read_text(encoding='utf-8').replace('@@V@@', v), encoding='utf-8')

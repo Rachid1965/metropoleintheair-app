@@ -1,6 +1,6 @@
 {
- "name": "LilleMetropoleInTheAir",
- "short_name": "LilleInTheAir",
+ "name": "MetropoleInTheAir-Lille",
+ "short_name": "InTheAir-Lille",
  "description": "Les sorties de la métropole lilloise",
  "lang": "fr",
  "start_url": "./?source=app",
