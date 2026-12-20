@@ -1,17 +1,156 @@
 {
  "regle": "Chaque appli affiliée reçoit (1) le flux automatique DATAtourisme + OpenAgenda 3 fois par jour (fichier data/live/<donnees>.json, tools/live_dt.py) et (2) les ajouts vérifiés à la main de la tâche « InTheAir – mise à jour 3 fois par jour » (fichier data/ajouts/<cle>.json). Nouvelle appli = une entrée ici + un fichier data/ajouts/<cle>.json + sa zone dans METROS (tools/live_dt.py) si elle n'est pas couverte.",
  "applis": [
-  {"cle": "annoeullin", "nom": "AnnoeullinInTheAir", "adresse": "https://annoeullin.metropoleintheair.com", "depot": "Rachid1965/annoeullin-app", "donnees": "lille", "commune": "Annœullin", "rayon_km": 13,
-   "sources": ["annoeullin.fr (agenda, médiathèque François-Mitterrand)", "OpenAgenda Médiathèques de la Haute-Deûle", "lesweppes.fr (Trait d'Union)", "billetweb.fr/pro/annoeullin", "mediatheques-haute-deule.fr (réseau Annœullin, Allennes-les-Marais, Carnin : agenda, cinéma Cinéligue)", "Philharmonie Républicaine (philharmonieannoeullin.wordpress.com)", "Harmonie Syndicale et Ouvrière (sites.google.com/site/harmonieannoeullin)", "Voix Si Voix La (voixsivoixla.fr)", "Belles Sorties de la MEL (lillemetropole.fr/evenements, communes participantes dont Annœullin)", "Union des Commerçants et Artisans d'Annœullin (animations via l'agenda de la ville et le Trait d'Union ; pas de site)"]},
-  {"cle": "roubaix", "nom": "RoubaixInTheAir", "adresse": "https://roubaix.metropoleintheair.com", "depot": "Rachid1965/roubaix-app", "donnees": "lille", "commune": "Roubaix", "rayon_km": 12,
-   "sources": ["ville-roubaix.fr / OpenAgenda", "La Piscine", "Le Colisée", "La Condition Publique", "La Manufacture", "La Cave aux Poètes", "Oiseau-Mouche", "Ballet du Nord", "Conservatoire", "médiathèque La Grand-Plage", "L'Usine Roubaix", "Stab Vélodrome"]},
-  {"cle": "saintchamond", "nom": "SaintChamondInTheAir", "adresse": "https://saintchamond.metropoleintheair.com", "depot": "Rachid1965/saintchamond-app", "donnees": "saintchamond", "commune": "Saint-Chamond (Loire)", "rayon_km": 15,
-   "sources": ["saint-chamond.fr (agenda, M le Mag')", "saint-etienne-metropole.fr/agenda (filtre Saint-Chamond et vallée du Gier)", "MJC de Saint-Chamond", "salle Aristide-Briand / Le Grand M'", "L'Horme (saison culturelle)", "Rive-de-Gier", "Fnac Spectacles / JDS en source secondaire"]},
-  {"cle": "montpellier", "nom": "MontpellierInTheAir", "adresse": "https://montpellier.metropoleintheair.com", "depot": "Rachid1965/montpellier-app", "donnees": "montpellier", "commune": "Montpellier", "rayon_km": 19,
+  {
+   "cle": "annoeullin",
+   "nom": "AnnoeullinInTheAir",
+   "adresse": "https://annoeullin.metropoleintheair.com",
+   "depot": "Rachid1965/annoeullin-app",
+   "donnees": "lille",
+   "commune": "Annœullin",
+   "rayon_km": 13,
+   "sources": [
+    "annoeullin.fr (agenda, médiathèque François-Mitterrand)",
+    "OpenAgenda Médiathèques de la Haute-Deûle",
+    "lesweppes.fr (Trait d'Union)",
+    "billetweb.fr/pro/annoeullin",
+    "mediatheques-haute-deule.fr (réseau Annœullin, Allennes-les-Marais, Carnin : agenda, cinéma Cinéligue)",
+    "Philharmonie Républicaine (philharmonieannoeullin.wordpress.com)",
+    "Harmonie Syndicale et Ouvrière (sites.google.com/site/harmonieannoeullin)",
+    "Voix Si Voix La (voixsivoixla.fr)",
+    "Belles Sorties de la MEL (lillemetropole.fr/evenements, communes participantes dont Annœullin)",
+    "Union des Commerçants et Artisans d'Annœullin (animations via l'agenda de la ville et le Trait d'Union ; pas de site)"
+   ]
+  },
+  {
+   "cle": "roubaix",
+   "nom": "RoubaixInTheAir",
+   "adresse": "https://roubaix.metropoleintheair.com",
+   "depot": "Rachid1965/roubaix-app",
+   "donnees": "lille",
+   "commune": "Roubaix",
+   "rayon_km": 12,
+   "sources": [
+    "ville-roubaix.fr / OpenAgenda",
+    "La Piscine",
+    "Le Colisée",
+    "La Condition Publique",
+    "La Manufacture",
+    "La Cave aux Poètes",
+    "Oiseau-Mouche",
+    "Ballet du Nord",
+    "Conservatoire",
+    "médiathèque La Grand-Plage",
+    "L'Usine Roubaix",
+    "Stab Vélodrome"
+   ]
+  },
+  {
+   "cle": "saintchamond",
+   "nom": "SaintChamondInTheAir",
+   "adresse": "https://saintchamond.metropoleintheair.com",
+   "depot": "Rachid1965/saintchamond-app",
+   "donnees": "saintchamond",
+   "commune": "Saint-Chamond (Loire)",
+   "rayon_km": 15,
+   "sources": [
+    "saint-chamond.fr (agenda, M le Mag')",
+    "saint-etienne-metropole.fr/agenda (filtre Saint-Chamond et vallée du Gier)",
+    "MJC de Saint-Chamond",
+    "salle Aristide-Briand / Le Grand M'",
+    "L'Horme (saison culturelle)",
+    "Rive-de-Gier",
+    "Fnac Spectacles / JDS en source secondaire"
+   ]
+  },
+  {
+   "cle": "montpellier",
+   "nom": "MontpellierInTheAir",
+   "adresse": "https://montpellier.metropoleintheair.com",
+   "depot": "Rachid1965/montpellier-app",
+   "donnees": "montpellier",
+   "commune": "Montpellier",
+   "rayon_km": 19,
    "etat": "en ligne depuis le 19/12/2026 (dépôt public, GitHub Pages, CNAME montpellier, HTTPS imposé)",
-   "sources": ["agenda.montpellier.fr", "montpellier-tourisme.fr / herault-tourisme.com", "Opéra Orchestre national (Opéra Comédie, Le Corum)", "Zénith Sud", "Sud de France Arena", "Rockstore", "Musée Fabre, MO.CO.", "Théâtre des 13 vents", "Domaine d'O", "Théâtre Jacques Cœur (Lattes)", "infoconcert.com en source secondaire"]},
- {"cle": "limoges", "nom": "LimogesInTheAir", "adresse": "https://limoges.metropoleintheair.com", "depot": "Rachid1965/limoges-app", "donnees": "limoges", "commune": "Limoges", "rayon_km": 20, "etat": "en ligne ; adresse définitive limoges.metropoleintheair.com depuis le 20/12/2026 vers 15 h 20 (app.metropoleintheair.com/limoges/ y renvoie)",
-   "sources": ["limoges.fr (agenda de la Ville)", "limoges-tourisme.com (Office de tourisme Limoges Métropole)", "Opéra de Limoges (operalimoges.fr)", "Théâtre de l'Union – CDN (theatre-union.fr)", "Zénith Limoges Métropole", "Musée national Adrien-Dubouché (porcelaine)", "Musée des Beaux-Arts – Palais de l'Évêché", "FRAC-Artothèque Nouvelle-Aquitaine", "Bibliothèque francophone multimédia (bm-limoges.fr)", "CSP Limoges (basket, Beaublanc)", "Limoges Métropole (agenda des communes)"]},
- {"cle": "cornouaille", "nom": "CornouailleInTheAir", "adresse": "https://cornouaille.metropoleintheair.com", "depot": "Rachid1965/cornouaille-app", "donnees": "cornouaille", "commune": "Quimper", "rayon_km": 35, "etat": "en ligne depuis le 20/12/2026 ; adresse définitive cornouaille.metropoleintheair.com depuis 16 h 15 (app.metropoleintheair.com/cornouaille/ y renvoie)", "sources": ["quimper.bzh (agenda de la Ville de Quimper)", "quimper-tourisme.bzh (Quimper Cornouaille Tourisme)", "Théâtre de Cornouaille – scène nationale (theatre-cornouaille.fr)", "Pôle Max Jacob / Le Novomax (Quimper)", "Musée des beaux-arts et musée départemental breton (Quimper)", "Festival de Cornouaille (Quimper, juillet)", "Cap Sizun – Pointe du Raz (office de tourisme, Audierne)", "Douarnenez Tourisme et Port-Musée", "Destination Pays Bigouden", "Concarneau Cornouaille Tourisme et Ville close", "Fouesnant-les Glénan Tourisme", "Bénodet (ville et office de tourisme)"]}
+   "sources": [
+    "agenda.montpellier.fr",
+    "montpellier-tourisme.fr / herault-tourisme.com",
+    "Opéra Orchestre national (Opéra Comédie, Le Corum)",
+    "Zénith Sud",
+    "Sud de France Arena",
+    "Rockstore",
+    "Musée Fabre, MO.CO.",
+    "Théâtre des 13 vents",
+    "Domaine d'O",
+    "Théâtre Jacques Cœur (Lattes)",
+    "infoconcert.com en source secondaire"
+   ]
+  },
+  {
+   "cle": "limoges",
+   "nom": "LimogesInTheAir",
+   "adresse": "https://limoges.metropoleintheair.com",
+   "depot": "Rachid1965/limoges-app",
+   "donnees": "limoges",
+   "commune": "Limoges",
+   "rayon_km": 20,
+   "etat": "en ligne ; adresse définitive limoges.metropoleintheair.com depuis le 20/12/2026 vers 15 h 20 (app.metropoleintheair.com/limoges/ y renvoie)",
+   "sources": [
+    "limoges.fr (agenda de la Ville)",
+    "limoges-tourisme.com (Office de tourisme Limoges Métropole)",
+    "Opéra de Limoges (operalimoges.fr)",
+    "Théâtre de l'Union – CDN (theatre-union.fr)",
+    "Zénith Limoges Métropole",
+    "Musée national Adrien-Dubouché (porcelaine)",
+    "Musée des Beaux-Arts – Palais de l'Évêché",
+    "FRAC-Artothèque Nouvelle-Aquitaine",
+    "Bibliothèque francophone multimédia (bm-limoges.fr)",
+    "CSP Limoges (basket, Beaublanc)",
+    "Limoges Métropole (agenda des communes)"
+   ]
+  },
+  {
+   "cle": "cornouaille",
+   "nom": "CornouailleInTheAir",
+   "adresse": "https://cornouaille.metropoleintheair.com",
+   "depot": "Rachid1965/cornouaille-app",
+   "donnees": "cornouaille",
+   "commune": "Quimper",
+   "rayon_km": 35,
+   "etat": "en ligne depuis le 20/12/2026 ; adresse définitive cornouaille.metropoleintheair.com depuis 16 h 15 (app.metropoleintheair.com/cornouaille/ y renvoie)",
+   "sources": [
+    "quimper.bzh (agenda de la Ville de Quimper)",
+    "quimper-tourisme.bzh (Quimper Cornouaille Tourisme)",
+    "Théâtre de Cornouaille – scène nationale (theatre-cornouaille.fr)",
+    "Pôle Max Jacob / Le Novomax (Quimper)",
+    "Musée des beaux-arts et musée départemental breton (Quimper)",
+    "Festival de Cornouaille (Quimper, juillet)",
+    "Cap Sizun – Pointe du Raz (office de tourisme, Audierne)",
+    "Douarnenez Tourisme et Port-Musée",
+    "Destination Pays Bigouden",
+    "Concarneau Cornouaille Tourisme et Ville close",
+    "Fouesnant-les Glénan Tourisme",
+    "Bénodet (ville et office de tourisme)"
+   ]
+  },
+  {
+   "cle": "dunkerque",
+   "nom": "DunkerqueInTheAir",
+   "adresse": "https://app.metropoleintheair.com/dunkerque/ (provisoire ; prévue : https://dunkerque.metropoleintheair.com)",
+   "depot": "Hub Rachid1965/metropoleintheair-app, dossier dunkerque/ (dépôt propre à créer : Rachid1965/dunkerque-app)",
+   "donnees": "dunkerque",
+   "commune": "Dunkerque",
+   "rayon_km": 20,
+   "sources": [
+    "lebateaufeu.com (scène nationale, programmation)",
+    "4ecluses.com (agenda des concerts et ateliers)",
+    "dunkerquelafeerique.fr (Noël)",
+    "musees-dunkerque.eu (LAAC)",
+    "fracgrandlarge-hdf.fr (expositions)",
+    "dunkerque-tourisme.fr (office de tourisme ; déjà dans DATAtourisme)",
+    "Kursaal (via JDS / billetteries)",
+    "dunkerque-sorties.fr = agenda officiel de la Ville et de la CUD : NE PAS recopier sans accord de la CUD (proposition de partenariat)"
+   ]
+  }
  ]
 }

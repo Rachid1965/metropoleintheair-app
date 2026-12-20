@@ -1,0 +1,29 @@
+{
+ "_aide": "Pop-up affiché une fois par appareil à l'ouverture de l'appli Dunkerque, entre du et au (AAAA-MM-JJ), si actif = true. Changer id pour une nouvelle annonce.",
+ "id": "vp-exemple",
+ "actif": false,
+ "du": "",
+ "au": "",
+ "titre": {
+  "fr": "🛍️ Vente privée",
+  "en": "🛍️ Private sale",
+  "nl": "🛍️ Privéverkoop",
+  "de": "🛍️ Privater Verkauf",
+  "es": "🛍️ Venta privada"
+ },
+ "texte": {
+  "fr": "",
+  "en": "",
+  "nl": "",
+  "de": "",
+  "es": ""
+ },
+ "lien": "",
+ "lien_texte": {
+  "fr": "",
+  "en": "",
+  "nl": "",
+  "de": "",
+  "es": ""
+ }
+}

@@ -125,6 +125,8 @@ def agendas(slug, key):
     found = {k: v for k, v in found.items() if not bad.search(v.get('title') or '')}
     if slug in KEEP:
         found = {k: v for k, v in found.items() if kp.search(v.get('title') or '')}
+    if slug == 'dunkerque':  # activités réservées aux adhérents (maisons de quartier, seniors) et agenda politique de Grande-Synthe : pas des sorties grand public
+        found = {k: v for k, v in found.items() if not re.search(r'maison de quartier|seniors|politique|citoyennet', v.get('title') or '', re.I)}
     if slug == 'saintchamond':  # recherche OpenAgenda très large : on ne garde que les agendas vraiment du secteur
         keep = re.compile(r'saint.?chamond|couramiaud|st.?chamond|saint.?[ée]tienne(?!.du)|st.?[ée]tienne(?!.du)|st[ée]phanois|st[ée]phanais|\bgier\b|pilat|jarez|firminy|ondaine|\bloire\b', re.I)
         found = {k: v for k, v in found.items() if keep.search(v.get('title') or '') and not re.search(r'rennes|rouvray|du mont|paris', v.get('title') or '', re.I)}
