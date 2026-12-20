@@ -9,11 +9,10 @@ function go(){var h=document.querySelector('header.top h1'),mets=document.getEle
  if(!h||!mets||!r)return false;
  h.style.display='none';['sub','dt'].forEach(function(id){var e=document.getElementById(id);if(e)e.style.display='none'});
  var old=document.getElementById('hq');if(old&&old.form)old.form.remove();
- // ordre sous les tuiles : « Mes envies », puis « Pour vous », puis « Je cherche une sortie » (Christophe, 20/12/2026)
- var pb=document.getElementById('prefb'),pv=document.getElementById('pour-vous');
- if(!document.getElementById('itaHQo')){var s3=document.createElement('style');s3.id='itaHQo';s3.textContent='header.top #prefb{margin:16px 0 0}header.top #pour-vous{margin:14px 0 0;padding:0;max-width:none}header.top #pour-vous>*{margin-left:0;margin-right:0}header.top #pour-vous .who{color:#d9d2bf!important}header.top #pour-vous .who b{color:#fff!important}header.top #pour-vous li>b{color:#14223b!important}';document.head.appendChild(s3)}
- var at=mets;[pb,pv].forEach(function(e){if(e){if(at.nextSibling!==e)at.parentNode.insertBefore(e,at.nextSibling);at=e}});
- if(r.previousElementSibling!==at){at.parentNode.insertBefore(r,at.nextSibling)}
+  var pb=document.getElementById('prefb'),pv=document.getElementById('pour-vous');
+ if(!document.getElementById('itaHQo')){var s3=document.createElement('style');s3.id='itaHQo';s3.textContent='header.top #prefb{margin:6px 0 0}header.top #pour-vous{margin:14px 0 0;padding:0;max-width:none}header.top #pour-vous>*{margin-left:0;margin-right:0}header.top #pour-vous .who{color:#d9d2bf!important}header.top #pour-vous .who b{color:#fff!important}header.top #pour-vous li>b{color:#14223b!important}';document.head.appendChild(s3)}
+ // ordre (Christophe, 20/12/2026 vers 11 h 15) : tuiles, « Je cherche une sortie », « Mes envies », « Pour vous »
+ var at=mets;[r,pb,pv].forEach(function(e){if(e){if(at.nextSibling!==e)at.parentNode.insertBefore(e,at.nextSibling);at=e}});
  if(!document.getElementById('itaHQr')){var st=document.createElement('style');st.id='itaHQr';st.textContent='header.top #recherche{margin:16px 0 8px;padding:0;max-width:none}header.top #recherche>.sr{margin:0}header.top #recherche h2{font-size:clamp(20px,6vw,28px)!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:10px}';document.head.appendChild(st)}
  // menu « Toute la métropole » (créé par allege.js) : doublon du champ « Où ? » de la recherche -> masqué ;
  // la phrase sur le choix de la ville passe sous le champ « Où ? »
