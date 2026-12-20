@@ -7,8 +7,8 @@ if(window.itaHQ)return;window.itaHQ=1;
 (function(){if(document.getElementById('itaEarly'))return;var s=document.createElement('style');s.id='itaEarly';s.textContent='header.top .mk,header.top h1,header.top #sub,header.top #dt,header.top .algs,#temps-forts,#q1,#q2,#frl,#cities{display:none!important}html:not(.ita-ok) #recherche,html:not(.ita-ok) #pour-vous,html:not(.ita-ok) #prefb,html:not(.ita-ok) header.top .geo,html:not(.ita-ok) section.sec,html:not(.ita-ok) footer{display:none!important}html:not(.ita-ok),html:not(.ita-ok) body,html:not(.ita-ok) .mita{background:#0b1d3a!important}html:not(.ita-ok) header.top .w{visibility:hidden}';(document.head||document.documentElement).appendChild(s);var G=(/^app\./.test(location.hostname)&&/^\/(index\.html)?$/.test(location.pathname))||/^\/metropoleintheair/.test(location.pathname);if(!G)document.documentElement.classList.add('ita-ok');setTimeout(function(){document.documentElement.classList.add('ita-ok')},5000)})();
 function lgx(){var l='fr';try{l=String((typeof LANG!=='undefined'&&LANG)||new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')||document.documentElement.lang||'fr').slice(0,2)}catch(e){}return l}
 var SN={londres:{en:'London',nl:'Londen',de:'London'},bruxelles:{en:'Brussels',nl:'Brussel',de:'Brüssel',es:'Bruselas'}};
-var CN={paris:'Paris',londres:'Londres',bruxelles:'Bruxelles',lille:'Lille',lyon:'Lyon',strasbourg:'Strasbourg',toulouse:'Toulouse',bordeaux:'Bordeaux',nantes:'Nantes'};
-var GEO={paris:[48.8566,2.3522],londres:[51.5074,-0.1278],bruxelles:[50.8503,4.3517],lille:[50.6292,3.0573],lyon:[45.764,4.8357],strasbourg:[48.5734,7.7521],toulouse:[43.6047,1.4442],bordeaux:[44.8378,-0.5792],nantes:[47.2184,-1.5536]};
+var CN={montpellier:'Montpellier',paris:'Paris',londres:'Londres',bruxelles:'Bruxelles',lille:'Lille',lyon:'Lyon',strasbourg:'Strasbourg',toulouse:'Toulouse',bordeaux:'Bordeaux',nantes:'Nantes'};
+var GEO={montpellier:[43.6108,3.8767],paris:[48.8566,2.3522],londres:[51.5074,-0.1278],bruxelles:[50.8503,4.3517],lille:[50.6292,3.0573],lyon:[45.764,4.8357],strasbourg:[48.5734,7.7521],toulouse:[43.6047,1.4442],bordeaux:[44.8378,-0.5792],nantes:[47.2184,-1.5536]};
 function mf(mets){var eg=mets.querySelector('.eg:not(.sx)');if(!eg){if(!mets.itaMFw){mets.itaMFw=1;window.itaGeoW=window.itaGeoW||3;var k=0,iv=setInterval(function(){if(mets.querySelector('.eg:not(.sx)')||++k>80){clearInterval(iv);if(window.itaGeoW===3)window.itaGeoW=0;mf(mets)}},50)}return}if(eg.itaMF)return;eg.itaMF=1;
  if(!document.getElementById('itaMF')){var st=document.createElement('style');st.id='itaMF';st.textContent=
   '#mets .eg:not(.sx){grid-template-columns:repeat(4,1fr)!important;gap:6px!important}'+
@@ -35,19 +35,19 @@ function mf(mets){var eg=mets.querySelector('.eg:not(.sx)');if(!eg){if(!mets.ita
   F.querySelector('.nm').textContent=b.itaFull||'';F.querySelector('.sbw span').textContent=sb?sb.textContent:'';
   if(n){F.querySelector('.ct b').textContent=n;F.querySelector('.ct').appendChild(document.createTextNode(w.trim()))}
   var sw=F.querySelector('.sbw'),sp=sw.firstChild;requestAnimationFrame(function(){if(sp.scrollWidth-40>sw.clientWidth){sp.textContent=sp.textContent;var sp2=sp.cloneNode(true);sw.appendChild(sp2);sw.classList.add('mv');sw.style.setProperty('--d',Math.max(8,sp.scrollWidth/30)+'s')}})}
- // éditions à venir (Christophe, 20/12/2026) : Montpellier dès mardi 22/12, puis Marseille, Nice, Gand — un toucher ouvre « Prévenez-moi »
- if(!document.getElementById('metS')){var S=document.createElement('div');S.id='metS';S.setAttribute('translate','no');var l0=lgx();
+ // éditions à venir (Christophe, 20/12/2026) : Montpellier dès mardi 22/12, puis Marseille, Nice, Gand — un toucher ouvre « Prévenez-moi ».
+ // Placées dans la même grille que les métropoles, à la suite (3 rangées de 4) ; une édition ouverte disparaît d'ici.
+ if(!eg.querySelector('button.itaSoon')){var l0=lgx();
   var BT={fr:'Bientôt',en:'Soon',nl:'Binnenkort',de:'Bald',es:'Pronto'},MA={fr:'Dès mardi',en:'From Tuesday',nl:'Vanaf dinsdag',de:'Ab Dienstag',es:'Desde el martes'};
   var NX={montpellier:{n:'Montpellier'},marseille:{n:'Marseille',es:'Marsella'},nice:{n:'Nice',es:'Niza'},gand:{n:'Gand',en:'Ghent',nl:'Gent',de:'Gent',es:'Gante'}};
   var IC={montpellier:'⛲',marseille:'⛵',nice:'🌴',gand:'🏰'},before22=new Date()<new Date('2026-12-22T00:00:00+01:00');
-  S.innerHTML=['montpellier','marseille','nice','gand'].map(function(k){var nm=NX[k][l0]||NX[k].n,lb=(k==='montpellier'&&before22)?(MA[l0]||MA.fr):(BT[l0]||BT.fr);
-   return '<button type="button" data-s="'+k+'" data-n="'+nm+'"><span class="fl">'+IC[k]+'</span><span class="nm">'+nm+'</span><span class="bt">'+lb+'</span></button>'}).join('');
-  eg.parentNode.insertBefore(S,eg.nextSibling);
-  S.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;e.stopPropagation();if(window.itaPM)window.itaPM(b.dataset.n,b.dataset.s,l0)});
-  var st2=document.createElement('style');st2.textContent='#metS{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:6px}'+
-   '#metS button{display:flex;flex-direction:column;align-items:center;text-align:center;font:inherit;padding:6px 4px 5px;border-radius:11px;border:1px dashed rgba(233,196,106,.45);background:rgba(255,255,255,.03);color:#f5ecd6;cursor:pointer}'+
-   '#metS .fl{font-size:15px;line-height:1;opacity:.9}#metS .nm{font:700 12px/1.2 Georgia,serif;margin-top:3px;color:#fff;opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}'+
-   '#metS .bt{font-size:10px;margin-top:2px;color:#e9c46a;opacity:.85}#metS button[data-s=montpellier] .bt{opacity:1;font-weight:700}';document.head.appendChild(st2)}
+  ['montpellier','marseille','nice','gand'].forEach(function(k){if(eg.querySelector('button[data-m="'+k+'"]'))return;var nm=NX[k][l0]||NX[k].n,lb=(k==='montpellier'&&before22)?(MA[l0]||MA.fr):(BT[l0]||BT.fr);
+   var b=document.createElement('button');b.type='button';b.className='itaSoon';b.dataset.s=k;b.dataset.n=nm;b.setAttribute('translate','no');
+   b.innerHTML='<span class="fl">'+IC[k]+'</span><span class="nm">'+nm+'</span><span class="bt">'+lb+'</span>';
+   b.addEventListener('click',function(e){e.stopPropagation();if(window.itaPM)window.itaPM(nm,k,l0)});eg.appendChild(b)});
+  var st2=document.createElement('style');st2.textContent='#mets .eg button.itaSoon{border:1px dashed rgba(233,196,106,.45)!important;background:rgba(255,255,255,.03)!important;padding:6px 4px 5px!important}'+
+   '#mets .eg button.itaSoon .fl{font-size:15px!important;opacity:.9}#mets .eg button.itaSoon .nm{font-size:12px!important;opacity:.85}'+
+   '#mets .eg button.itaSoon .bt{font-size:10px;margin-top:2px;color:#e9c46a;opacity:.85}#mets .eg button.itaSoon[data-s=montpellier] .bt{opacity:1;font-weight:700}';document.head.appendChild(st2)}
  var busy=0;new MutationObserver(function(){if(busy)return;busy=1;try{draw()}finally{busy=0}}).observe(mets,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['aria-pressed']});draw();
  geo(eg)}
 // dans l'appli : la métropole la plus proche de l'endroit où l'on se trouve s'ouvre toute seule
@@ -57,7 +57,7 @@ function geo(eg){if(!/^app\./.test(location.hostname)||!navigator.geolocation)re
  var manual=0;eg.addEventListener('click',function(e){if(e.isTrusted)manual=1},true);
  var ask=function(){window.itaGeoW=2;setTimeout(function(){window.itaGeoW=0},1500);
   navigator.geolocation.getCurrentPosition(function(p){window.itaGeoW=0;if(manual)return;var la=p.coords.latitude,lo=p.coords.longitude,best='',bd=1e9;
-   for(var k in GEO){var t=Math.PI/180,x=(GEO[k][1]-lo)*t*Math.cos((GEO[k][0]+la)/2*t),y=(GEO[k][0]-la)*t,d=Math.sqrt(x*x+y*y);if(d<bd){bd=d;best=k}}
+   for(var k in GEO){if(!eg.querySelector('button[data-m="'+k+'"]'))continue;var t=Math.PI/180,x=(GEO[k][1]-lo)*t*Math.cos((GEO[k][0]+la)/2*t),y=(GEO[k][0]-la)*t,d=Math.sqrt(x*x+y*y);if(d<bd){bd=d;best=k}}
    var b=best&&eg.querySelector('button[data-m="'+best+'"]');if(b&&b.getAttribute('aria-pressed')!=='true')b.click()},function(){window.itaGeoW=0},{maximumAge:3600000,timeout:10000,enableHighAccuracy:false})};
  // si l'autorisation est déjà donnée, on attend la position (1,5 s au plus) avant d'afficher ; sinon on affiche d'abord, puis on demande
  try{if(navigator.permissions&&navigator.permissions.query){window.itaGeoW=1;setTimeout(function(){if(window.itaGeoW===1)window.itaGeoW=0},1500);
