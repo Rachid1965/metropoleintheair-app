@@ -48,6 +48,15 @@ function mf(mets){var eg=mets.querySelector('.eg:not(.sx)');if(!eg){if(!mets.ita
   var st2=document.createElement('style');st2.textContent='#mets .eg button.itaSoon{border:1px dashed rgba(233,196,106,.45)!important;background:rgba(255,255,255,.03)!important;padding:6px 4px 5px!important}'+
    '#mets .eg button.itaSoon .fl{font-size:15px!important;opacity:.9}#mets .eg button.itaSoon .nm{font-size:12px!important;opacity:.85}'+
    '#mets .eg button.itaSoon .bt{font-size:10px;margin-top:2px;color:#e9c46a;opacity:.85}#mets .eg button.itaSoon[data-s=montpellier] .bt{opacity:1;font-weight:700}';document.head.appendChild(st2)}
+ // 20/12/2026 (Christophe) : dès qu'on touche une métropole (celle du haut ou une autre), les pavés se replient et
+ // « Je cherche une sortie » remonte ; seule la métropole choisie reste. « Autres métropoles ▾ » (ou un toucher sur elle) les rouvre.
+ if(!document.getElementById('metH')){var HT={fr:'Autres métropoles ▾',en:'Other cities ▾',nl:'Andere steden ▾',de:'Andere Städte ▾',es:'Otras ciudades ▾'};
+  var H=document.createElement('button');H.type='button';H.id='metH';H.setAttribute('translate','no');H.textContent=HT[lgx()]||HT.fr;F.parentNode.insertBefore(H,F.nextSibling);
+  var st3=document.createElement('style');st3.textContent='#mets.itaCol .eg:not(.sx){display:none!important}#metH{display:none}#mets.itaCol #metH{display:block;margin:-2px 0 6px auto;font:600 12.5px/1.2 system-ui,-apple-system,sans-serif;color:#e9c46a;background:none;border:0;padding:4px 2px;cursor:pointer}#metF{cursor:pointer}';document.head.appendChild(st3);
+  var col=function(on){mets.classList.toggle('itaCol',on)};
+  H.addEventListener('click',function(e){e.stopPropagation();col(false)});
+  F.addEventListener('click',function(){col(!mets.classList.contains('itaCol'))});
+  eg.addEventListener('click',function(e){var b=e.target.closest('button[data-m]');if(b&&e.isTrusted)setTimeout(function(){col(true)},0)})}
  var busy=0;new MutationObserver(function(){if(busy)return;busy=1;try{draw()}finally{busy=0}}).observe(mets,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['aria-pressed']});draw();
  geo(eg)}
 // dans l'appli : la métropole la plus proche de l'endroit où l'on se trouve s'ouvre toute seule
