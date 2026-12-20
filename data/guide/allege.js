@@ -1,5 +1,5 @@
 /* Guide allégé (demande de Christophe, 20/12/2026) : phrase d'accroche et temps forts retirés, villes et quartiers
-   en menu déroulant, rubriques du bas repliées sur téléphone. Chargé par guide-data.js (tools/guide_build.py) sur le site et dans l'appli. */
+   en menu déroulant, rubriques du bas repliées (téléphone, tablette et ordinateur). Chargé par guide-data.js (tools/guide_build.py) sur le site et dans l'appli. */
 (function(){
 if(window.itaALG)return;window.itaALG=1;
 function go(){
@@ -8,13 +8,13 @@ var s=document.createElement('style');s.textContent=
 '#q1,#q2,#frl,#temps-forts,#cities{display:none!important}'+
 '.algs{display:block;width:100%;max-width:440px;min-height:52px;margin:18px 0 0;padding:0 44px 0 16px;border-radius:10px;border:1px solid #e9c46a;font:600 17px/1.2 Inter,system-ui,sans-serif;color:#0b1d3a;-webkit-appearance:none;appearance:none;cursor:pointer;background:#fff url("data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 14 9\' fill=\'none\' stroke=\'%230b1d3a\' stroke-width=\'2\'%3E%3Cpath d=\'M2 2l5 5 5-5\'/%3E%3C/svg%3E") no-repeat right 16px center/15px}'+
 '.algs:focus-visible{outline:3px solid #e9c46a;outline-offset:2px}'+
-'@media(max-width:700px){.sec.alg{padding:0}.sec.alg>h2{margin:0;font-size:22px;border-bottom:1px solid var(--line)}.sec.alg>h2 button{display:flex;align-items:center;gap:8px;width:100%;min-height:62px;padding:0;border:0;background:none;font:inherit;color:inherit;text-align:left;cursor:pointer}'+
+'.sec.alg{padding:0}.sec.alg>h2{margin:0;border-bottom:1px solid var(--line)}.sec.alg>h2 button{display:flex;align-items:center;gap:8px;width:100%;min-height:62px;padding:0;border:0;background:none;font:inherit;color:inherit;text-align:left;cursor:pointer}'+
 '.sec.alg>h2 button::after{content:"";margin-left:auto;margin-right:6px;width:10px;height:10px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-3px) rotate(45deg);flex:none}.sec.alg.ouv>h2 button::after{transform:translateY(3px) rotate(225deg)}'+
-'.sec.alg:not(.ouv)>:not(h2){display:none!important}.sec.alg.ouv{padding-bottom:22px}.sec.alg.ouv>h2{margin-bottom:14px}#recherche{padding-top:22px;padding-bottom:22px}'+
+'.sec.alg:not(.ouv):not(#carte)>:not(h2){display:none!important}#carte.alg:not(.ouv){position:relative;overflow:hidden}#carte.alg:not(.ouv)>:not(h2){position:absolute!important;left:0;right:0;visibility:hidden!important}.sec.alg.ouv{padding-bottom:22px}.sec.alg.ouv>h2{margin-bottom:14px}.sec.alg>h2 button:hover{color:#8a6a14}.sec.alg>h2 button:focus-visible{outline:3px solid #e9c46a;outline-offset:2px}'+
+'@media(max-width:700px){.sec.alg>h2{font-size:22px}#recherche{padding-top:22px;padding-bottom:22px}'+
 '.sr{padding:18px 16px}#recherche .f{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}#recherche .ck{gap:0 16px!important}.sr select{text-overflow:ellipsis;padding:0 4px 0 10px}}'+
 '#cont>h3{display:none}#cont li{grid-template-columns:18px minmax(0,1fr)!important}.algx{font-size:20px;margin:22px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--gold)}'+
-'footer.ft{padding:10px 0!important;margin-top:24px!important}footer.ft p{font-size:9px!important;line-height:1.35!important;margin:2px 0!important;-webkit-text-size-adjust:none;text-size-adjust:none}footer.ft p b{font-size:11px!important}'+
-'@media(min-width:701px){.sec.alg>h2 button{all:unset}}';
+'footer.ft{padding:10px 0!important;margin-top:24px!important}footer.ft p{font-size:9px!important;line-height:1.35!important;margin:2px 0!important;-webkit-text-size-adjust:none;text-size-adjust:none}footer.ft p b{font-size:11px!important}';
 document.head.appendChild(s);
 // villes ou quartiers : menu déroulant relié aux boutons d'origine (masqués)
 var m=document.createElement('select');m.className='algs';m.id='algs';cb.parentNode.insertBefore(m,cb);
@@ -51,7 +51,7 @@ new MutationObserver(sync).observe(cb,{childList:true,subtree:true,attributes:tr
   e.innerHTML=h+'</div>'}catch(z){console.warn('restos',z)}}
  fetch(B+'data/guide/_restos_semaine.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(j){J=j;put();new MutationObserver(put).observe(e,{childList:true})}).catch(function(){});
  var y=document.createElement('style');y.textContent='.eat:has(.rsem){columns:auto}.rst{margin:0 0 14px!important;color:var(--mute)}.rst b{font-size:18px;color:var(--ink)}.mita .rsem h3{margin:24px 0 6px!important;padding-bottom:5px;border-bottom:2px solid var(--gold)}#eat .rsem p{margin:10px 0!important}#manger:has(.rsem) .lead{display:none!important}@media(min-width:701px){.rsem{columns:2 340px;column-gap:28px}.rsem h3{break-after:avoid}.rsem p{break-inside:avoid}}';document.head.appendChild(y)})();
-// rubriques repliables (téléphone)
+// rubriques repliables (tous les écrans)
 ['carte','agenda','expos','manger'].forEach(function(i){var x=$(i);if(!x)return;var h=x.querySelector('h2');if(!h)return;x.classList.add('alg');
  var b=document.createElement('button');b.type='button';b.setAttribute('aria-expanded','false');while(h.firstChild)b.appendChild(h.firstChild);h.appendChild(b);
  b.addEventListener('click',function(){var o=x.classList.toggle('ouv');b.setAttribute('aria-expanded',o);
