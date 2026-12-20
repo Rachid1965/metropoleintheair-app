@@ -7,7 +7,7 @@ if(window.itaCPT)return;window.itaCPT=1;
 var B=/^app\./.test(location.hostname)?'/':'https://app.metropoleintheair.com/';
 function lg(){var q=null;try{q=new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')}catch(e){}
  q=String(q||navigator.language||'fr').slice(0,2);return TX[q]?q:'fr'}
-var TX={fr:['rendez-vous à venir','dans nos {n} métropoles','fr-FR','rendez\u2011vous'],en:['upcoming events','across our {n} cities','en-GB','events'],
+var TX={fr:['événements à venir','dans nos {n} métropoles','fr-FR','événements'],en:['upcoming events','across our {n} cities','en-GB','events'],
  nl:['komende activiteiten','in onze {n} steden','nl-BE','activiteiten'],de:['kommende Termine','in unseren {n} Metropolen','de-DE','Termine'],es:['próximos eventos','en nuestras {n} metrópolis','es-ES','eventos']};
 var J=null;
 /* recherche sur téléphone : ferme le clavier (recherche.js) */

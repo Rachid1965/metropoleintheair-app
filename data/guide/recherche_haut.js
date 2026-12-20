@@ -56,7 +56,7 @@ function mf(mets){var eg=mets.querySelector('.eg:not(.sx)');if(!eg){if(!mets.ita
    // « Je cherche une sortie » collé sous « Autres métropoles » ; boutons rapides : Ce soir, Demain, Ce week-end sur une ligne, Autour de moi centré dessous (Christophe, 20/12/2026)
    'header.top #mets.itaCol+#recherche{margin-top:4px!important}@media(max-width:700px){#recherche .qk{display:grid!important;grid-template-columns:repeat(3,auto);justify-content:center;gap:6px!important}#recherche .qk button{font-size:14px!important;padding:0 12px!important;min-height:40px!important}#recherche .qk button[data-q=am]{grid-column:1/-1;justify-self:center}'+
    // tout « Je cherche une sortie » sur un écran de téléphone : marges resserrées ; dans l'appli, la phrase « la ville se choisit toute seule » est inutile
-   'header.top #mets.itaCol+#recherche>.sr{padding-top:14px!important;padding-bottom:12px!important}#recherche .qk{margin:2px 0 8px!important}#recherche .kw{margin-top:4px!important}#recherche h2{margin-bottom:6px!important}#recherche .ck{margin-top:6px!important;row-gap:2px!important}#recherche .ck label{min-height:36px!important}#recherche .f{gap:8px!important}#recherche .f label{margin-bottom:2px!important}}'+(/^app\./.test(location.hostname)?'#recherche .geo{display:none!important}':'');document.head.appendChild(st3);
+   'header.top #mets.itaCol+#recherche>.sr{padding-top:14px!important;padding-bottom:12px!important}#recherche .qk{margin:2px 0 8px!important}#recherche .kw{margin-top:4px!important}#recherche h2{margin-bottom:6px!important}#recherche .ck{margin-top:6px!important;row-gap:2px!important}#recherche .ck label{min-height:36px!important}#cnt{font-size:13px!important;letter-spacing:-.2px}#recherche .f{gap:8px!important}#recherche .f label{margin-bottom:2px!important}}'+(/^app\./.test(location.hostname)?'#recherche .geo{display:none!important}':'');document.head.appendChild(st3);
   var col=function(on){mets.classList.toggle('itaCol',on)};
   H.addEventListener('click',function(e){e.stopPropagation();col(false)});
   F.addEventListener('click',function(){col(!mets.classList.contains('itaCol'))});
@@ -110,6 +110,8 @@ function go(){var h=document.querySelector('header.top h1'),mets=document.getEle
  // métropoles (Christophe, 20/12/2026) : celle où l'on est en grand au-dessus (toutes les infos, texte qui défile),
  // les 8 autres en petits pavés, 4 par ligne (icône, nom de la ville, nombre de rendez-vous)
  mf(mets);
+ // « rendez-vous » → « événements » dans la ligne de résultats de la recherche (français ; Christophe, 20/12/2026)
+ var cn=document.getElementById('cnt');if(cn&&!cn.itaEv){cn.itaEv=1;var ev=function(){if(lgx()!=='fr')return;var t=cn.textContent,u=t.replace(/(^|\D)1 rendez-vous/g,'$11 événement').replace(/rendez-vous/g,'événements');if(u!==t)cn.textContent=u};ev();new MutationObserver(ev).observe(cn,{childList:true,characterData:true,subtree:true})}
  // bouton « Partagez l'application » en face des drapeaux (Christophe, 20/12/2026)
  shr();
  // tout s'affiche d'un coup quand le compteur du haut est en place (sinon il fait remonter/descendre la recherche), au plus tard après 1,5 s
