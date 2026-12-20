@@ -19,16 +19,18 @@ var J=null;
 function put(){if(!J)return;var L=lg(),t=TX[L],F=function(n){return n.toLocaleString(t[2],{useGrouping:'always'})};
  document.querySelectorAll('#mets .eg,.edx .eg:not(.sx)').forEach(function(g){
   var w=g.parentNode;
-  if(!w.querySelector('.cptT')){var d=document.createElement('div');d.className='cptT';d.setAttribute('translate','no');
-   d.innerHTML='<b>'+F(J.total)+'</b> '+t[0]+' <i>'+t[1].replace('{n}',Object.keys(J.metropoles).length)+'</i>';w.insertBefore(d,w.firstChild)}
-  g.querySelectorAll('button[data-m],a[href]').forEach(function(x){if(x.querySelector('.cptN'))return;
+  var d=w.querySelector('.cptT');if(!d){d=document.createElement('div');d.className='cptT';d.setAttribute('translate','no');w.insertBefore(d,w.firstChild)}
+   var h='<b>'+F(J.total)+'</b> '+t[0]+' <i>'+t[1].replace('{n}',Object.keys(J.metropoles).length)+'</i>';if(d.innerHTML!==h)d.innerHTML=h;
+  g.querySelectorAll('button[data-m],a[href]').forEach(function(x){
    var m=x.getAttribute('data-m')||((x.getAttribute('href')||'').match(/[?&]m=([a-z]+)/)||[])[1],n=J.metropoles[m];if(!n)return;
-   var s=document.createElement('span');s.className='cptN';s.textContent=F(n)+' '+t[3];x.appendChild(s)})})}
+   var s=x.querySelector('.cptN');if(!s){s=document.createElement('span');s.className='cptN';x.appendChild(s)}var v=F(n)+' '+t[3];if(s.textContent!==v)s.textContent=v})})}
 function css(){var s=document.createElement('style');s.textContent=
  '.cptT{font:15px/1.4 system-ui,-apple-system,sans-serif;color:#f5ecd6;margin:0 0 14px}.cptT b{font:700 30px/1.1 Georgia,serif;color:#e9c46a;margin-right:4px;font-variant-numeric:tabular-nums}.cptT i{font-style:normal;opacity:.8}'+
  '.eg .cptN,.mets .eg span.cptN{display:block;margin-top:6px;font:700 12.5px/1.2 system-ui,-apple-system,sans-serif;color:#e9c46a;opacity:1}'+
  '@media(max-width:700px){.cptT{font-size:14px}.cptT b{font-size:26px}.eg .cptN,.mets .eg span.cptN{font-size:10.5px}}';document.head.appendChild(s)}
-function go(){css();fetch(B+'data/guide/_compteurs.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(j){
- if(!j||!j.total)return;J=j;put();setTimeout(put,1500);setTimeout(put,5000)}).catch(function(){})}
+/* les derniers chiffres connus sont gardés sur l'appareil : le compteur s'affiche tout de suite, puis se met à jour */
+function go(){css();try{var c=JSON.parse(localStorage.getItem('ita-cpt')||'null');if(c&&c.total){J=c;put();setTimeout(put,300)}}catch(e){}
+ fetch(B+'data/guide/_compteurs.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(j){
+ if(!j||!j.total)return;J=j;try{localStorage.setItem('ita-cpt',JSON.stringify(j))}catch(e){}put();setTimeout(put,1500);setTimeout(put,5000)}).catch(function(){})}
 if(document.readyState!=='loading')go();else document.addEventListener('DOMContentLoaded',go);
 })();

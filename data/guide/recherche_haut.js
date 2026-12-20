@@ -25,8 +25,8 @@ function go(){var h=document.querySelector('header.top h1'),mets=document.getEle
  var fv=document.getElementById('fv');if(fv&&!fv.itaMet){fv.itaMet=1;var MT={fr:'Métropole',en:'Metro area',nl:'Metropool',de:'Metropole',es:'Metrópoli'};
   var setm=function(){var o=fv.options[0];if(!o||o.value!=='')return;var l='fr';try{l=String((typeof LANG!=='undefined'&&LANG)||new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')||document.documentElement.lang||'fr').slice(0,2)}catch(e){}var t=MT[l]||MT.fr;if(o.text!==t)o.text=t};
   setm();new MutationObserver(setm).observe(fv,{childList:true,subtree:true,characterData:true})}
- // tout s'affiche d'un coup quand le compteur du haut est en place (sinon il fait remonter/descendre la recherche), au plus tard après 2,5 s
- var t0=Date.now(),rd=function(){if(document.querySelector('.cptT')||Date.now()-t0>2500)document.documentElement.classList.add('ita-ok');else setTimeout(rd,80)};rd();
+ // tout s'affiche d'un coup quand le compteur du haut est en place (sinon il fait remonter/descendre la recherche), au plus tard après 1,5 s
+ var t0=Date.now(),rd=function(){if(document.querySelector('.cptT')||Date.now()-t0>1500)document.documentElement.classList.add('ita-ok');else setTimeout(rd,80)};rd();
  return true}
 if(!go()){var n=0,iv=setInterval(function(){if(go()||++n>60)clearInterval(iv)},250)}
 })();
