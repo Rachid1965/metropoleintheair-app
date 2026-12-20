@@ -25,7 +25,7 @@ function put(){if(!J)return;var L=lg(),t=TX[L],F=function(n){return n.toLocaleSt
    var m=x.getAttribute('data-m')||((x.getAttribute('href')||'').match(/[?&]m=([a-z]+)/)||[])[1],n=J.metropoles[m];if(!n)return;
    var s=x.querySelector('.cptN');if(!s){s=document.createElement('span');s.className='cptN';x.appendChild(s)}var v=F(n)+' '+t[3];if(s.textContent!==v)s.textContent=v})})}
 function css(){var s=document.createElement('style');s.textContent=
- '.cptT{font:15px/1.4 system-ui,-apple-system,sans-serif;color:#f5ecd6;margin:0 0 14px}.cptT b{font:700 30px/1.1 Georgia,serif;color:#e9c46a;margin-right:4px;font-variant-numeric:tabular-nums}.cptT i{font-style:normal;opacity:.8}'+
+ '#mets>span{display:none!important}.cptT{font:15px/1.4 system-ui,-apple-system,sans-serif;color:#f5ecd6;margin:0 0 14px}.cptT b{font:700 30px/1.1 Georgia,serif;color:#e9c46a;margin-right:4px;font-variant-numeric:tabular-nums}.cptT i{font-style:normal;opacity:.8}'+
  '.eg .cptN,.mets .eg span.cptN{display:block;margin-top:6px;font:700 12.5px/1.2 system-ui,-apple-system,sans-serif;color:#e9c46a;opacity:1}'+
  '@media(max-width:700px){header.top .lgsw{float:none;justify-content:flex-end;margin:0 0 8px}.cptT{font-size:clamp(10.5px,3.4vw,14px);white-space:nowrap;margin-bottom:10px}.cptT b{font-size:clamp(18px,5.8vw,26px);margin-right:2px}.eg .cptN,.mets .eg span.cptN{font-size:10.5px}}';document.head.appendChild(s)}
 /* les derniers chiffres connus sont gardés sur l'appareil : le compteur s'affiche tout de suite, puis se met à jour */
