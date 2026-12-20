@@ -52,7 +52,9 @@ function mf(mets){var eg=mets.querySelector('.eg:not(.sx)');if(!eg){if(!mets.ita
  // « Je cherche une sortie » remonte ; seule la métropole choisie reste. « Autres métropoles ▾ » (ou un toucher sur elle) les rouvre.
  if(!document.getElementById('metH')){var HT={fr:'Autres métropoles ▾',en:'Other cities ▾',nl:'Andere steden ▾',de:'Andere Städte ▾',es:'Otras ciudades ▾'};
   var H=document.createElement('button');H.type='button';H.id='metH';H.setAttribute('translate','no');H.textContent=HT[lgx()]||HT.fr;F.parentNode.insertBefore(H,F.nextSibling);
-  var st3=document.createElement('style');st3.textContent='#mets.itaCol .eg:not(.sx){display:none!important}#metH{display:none}#mets.itaCol #metH{display:block;margin:-2px 0 6px auto;font:600 12.5px/1.2 system-ui,-apple-system,sans-serif;color:#e9c46a;background:none;border:0;padding:4px 2px;cursor:pointer}#metF{cursor:pointer}';document.head.appendChild(st3);
+  var st3=document.createElement('style');st3.textContent='#mets.itaCol .eg:not(.sx){display:none!important}#metH{display:none}#mets.itaCol #metH{display:block;margin:-4px 0 0 auto;font:600 12.5px/1.2 system-ui,-apple-system,sans-serif;color:#e9c46a;background:none;border:0;padding:4px 2px;cursor:pointer}#metF{cursor:pointer}'+
+   // « Je cherche une sortie » collé sous « Autres métropoles » ; boutons rapides : Ce soir, Demain, Ce week-end sur une ligne, Autour de moi centré dessous (Christophe, 20/12/2026)
+   'header.top #mets.itaCol+#recherche{margin-top:2px!important}@media(max-width:700px){#recherche .qk{display:grid!important;grid-template-columns:repeat(3,auto);justify-content:center;gap:6px!important}#recherche .qk button{font-size:14px!important;padding:0 12px!important;min-height:40px!important}#recherche .qk button[data-q=am]{grid-column:1/-1;justify-self:center}}';document.head.appendChild(st3);
   var col=function(on){mets.classList.toggle('itaCol',on)};
   H.addEventListener('click',function(e){e.stopPropagation();col(false)});
   F.addEventListener('click',function(){col(!mets.classList.contains('itaCol'))});
