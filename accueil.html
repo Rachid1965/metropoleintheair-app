@@ -46,7 +46,7 @@ addEventListener('appinstalled',function(){try{window.goatcounter.count({path:'i
 <script data-goatcounter="https://metropoleintheair.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
-<div class="app-bar"><img src="apple-touch-icon.png" alt=""><span translate="no" class="notranslate"><b>Metropole</b><i>InTheAir</i></span><a id="odr-app" href="https://www.metropoleintheair.com/ou-dormir-a-roubaix" target="_blank" rel="noopener">🛏 Où dormir · bientôt</a><a class="site" href="https://www.metropoleintheair.com/" target="_blank" rel="noopener" translate="no">metropoleintheair.com</a></div>
+<div class="app-bar"><img src="apple-touch-icon.png" alt=""><span translate="no" class="notranslate"><b>Metropole</b><i>InTheAir</i></span><a id="odr-app" href="index.html?m=lille&dormir=1">🛏 Où dormir</a><a class="site" href="https://www.metropoleintheair.com/" target="_blank" rel="noopener" translate="no">metropoleintheair.com</a></div>
 <div id="off">Hors connexion : vous consultez la dernière version enregistrée. · Offline · Offline</div>
 <div id="home"></div>
 <!--HOME:START-->
@@ -403,10 +403,10 @@ if(document.readyState!=='loading')start();else document.addEventListener('DOMCo
 </script>
 <script>(function(){
 // Où dormir : bonne métropole + bonne langue
-var LB={fr:'🛏 Où dormir · bientôt',en:'🛏 Where to stay · soon',nl:'🛏 Overnachten · binnenkort'};
+var LB={fr:'🛏 Où dormir',en:'🛏 Where to stay',nl:'🛏 Overnachten',de:'🛏 Übernachten',es:'🛏 Dónde dormir'};
 function lg(){var q=null;try{q=new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')}catch(e){}q=(q||'fr').slice(0,2);return LB[q]?q:'fr'}
-function mt(){var m=null;try{m=localStorage.getItem('ita-metro')}catch(e){}return /^(lille|lyon|bruxelles|paris|londres)$/.test(m||'')?m:'lille'}
-var ED={fr:'← Éditions',en:'← Editions',nl:'← Edities'};function upd(){var e=document.getElementById('ed-app');if(e){var l0=lg();e.textContent=ED[l0];e.href='accueil.html'+(l0!=='fr'?'?lang='+l0:'')}var a=document.getElementById('odr-app');if(!a)return;var l=lg();a.textContent=LB[l];a.href='https://www.metropoleintheair.com/ou-dormir-a-roubaix?m='+mt()+(l!=='fr'?'&lang='+l:'')}
+function mt(){var m=null;try{m=localStorage.getItem('ita-metro')}catch(e){}return /^(lille|lyon|bruxelles|paris|londres|strasbourg|nantes|toulouse|bordeaux)$/.test(m||'')?m:'lille'}
+var ED={fr:'← Éditions',en:'← Editions',nl:'← Edities',de:'← Ausgaben',es:'← Ediciones'};function upd(){var e=document.getElementById('ed-app');if(e){var l0=lg();e.textContent=ED[l0];e.href='accueil.html'+(l0!=='fr'?'?lang='+l0:'')}var a=document.getElementById('odr-app');if(!a)return;var l=lg();a.textContent=LB[l];a.href='index.html?m='+mt()+'&lang='+l+'&dormir=1'}
 document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('#odr-app'))upd()},true);
 setInterval(upd,1500);upd();
 // noms de marque protégés de la traduction automatique

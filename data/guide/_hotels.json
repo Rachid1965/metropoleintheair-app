@@ -183,5 +183,1821 @@
     ]
    ]
   }
+ },
+ "paris": {
+  "mois": "2026-12",
+  "C": {
+   "centre": [
+    [
+     "Hôtel Thérèse",
+     "5-7 rue Thérèse",
+     "Petit hôtel calme de 40 chambres, entre le Louvre, le Palais-Royal et l’Opéra. Sélection du Guide Michelin.",
+     "A quiet little 40-room hotel between the Louvre, the Palais-Royal and the Opéra. In the MICHELIN Guide selection.",
+     "Klein, rustig hotel met 40 kamers tussen het Louvre, het Palais-Royal en de Opéra. Selectie van de Michelingids.",
+     "Kleines, ruhiges Hotel mit 40 Zimmern zwischen Louvre, Palais-Royal und Oper. Auswahl des Guide Michelin.",
+     "Pequeño hotel tranquilo de 40 habitaciones, entre el Louvre, el Palais-Royal y la Ópera. Selección de la Guía Michelin.",
+     48.865886,
+     2.335957,
+     "https://en.hoteltherese.com/"
+    ],
+    [
+     "Grands Boulevards Experimental",
+     "17 boulevard Poissonnière",
+     "Hôtel particulier caché au bout d’un passage, avec restaurant sur cour et bar en terrasse. Une Clef au Guide Michelin.",
+     "A townhouse hidden down a passageway, with a courtyard restaurant and a terrace bar. One MICHELIN Key.",
+     "Verborgen herenhuis achter een doorgang, met restaurant aan de binnenplaats en een terrasbar. Eén Michelinsleutel.",
+     "Verstecktes Stadtpalais hinter einer Passage, mit Restaurant am Innenhof und Terrassenbar. Ein Michelin-Schlüssel.",
+     "Palacete escondido al fondo de un pasaje, con restaurante en el patio y bar con terraza. Una Llave Michelin.",
+     48.870835,
+     2.344857,
+     ""
+    ]
+   ],
+   "marais": [
+    [
+     "Hôtel du Petit Moulin",
+     "29-31 rue de Poitou",
+     "Quatre étoiles de 17 chambres dans une ancienne boulangerie du XVIIe siècle, décoré par Christian Lacroix. Sélection du Guide Michelin.",
+     "Four-star hotel with 17 rooms in a 17th-century former bakery, designed by Christian Lacroix. In the MICHELIN Guide selection.",
+     "Viersterrenhotel met 17 kamers in een 17e-eeuwse voormalige bakkerij, ingericht door Christian Lacroix. Selectie van de Michelingids.",
+     "Vier-Sterne-Hotel mit 17 Zimmern in einer ehemaligen Bäckerei aus dem 17. Jahrhundert, gestaltet von Christian Lacroix. Auswahl des Guide Michelin.",
+     "Cuatro estrellas con 17 habitaciones en una antigua panadería del siglo XVII, decorado por Christian Lacroix. Selección de la Guía Michelin.",
+     48.861603,
+     2.362042,
+     "https://en.hotelpetitmoulinparis.com/"
+    ],
+    [
+     "Oh la la! Hotel – Paris Bastille",
+     "6 rue de la Roquette",
+     "Adresse bohème de 16 chambres compactes, entrée par un bar à cocktails ; pas d’ascenseur. Sélection du Guide Michelin.",
+     "A bohemian spot with 16 compact rooms, entered through a cocktail bar; no lift. In the MICHELIN Guide selection.",
+     "Bohemien adres met 16 compacte kamers, te bereiken via een cocktailbar; geen lift. Selectie van de Michelingids.",
+     "Unkonventionelles Haus mit 16 kompakten Zimmern, Zugang durch eine Cocktailbar; kein Aufzug. Auswahl des Guide Michelin.",
+     "Dirección bohemia con 16 habitaciones compactas y entrada por una coctelería; sin ascensor. Selección de la Guía Michelin.",
+     48.85343,
+     2.37056,
+     ""
+    ]
+   ],
+   "rivegauche": [
+    [
+     "Villa-des-Prés",
+     "29 rue de Buci",
+     "Immeuble Art nouveau de 1911, 34 chambres, piscine intérieure et sauna. Une Clef au Guide Michelin.",
+     "A 1911 Art Nouveau building with 34 rooms, an indoor pool and a sauna. One MICHELIN Key.",
+     "Art-nouveaugebouw uit 1911 met 34 kamers, binnenzwembad en sauna. Eén Michelinsleutel.",
+     "Jugendstilhaus von 1911 mit 34 Zimmern, Innenpool und Sauna. Ein Michelin-Schlüssel.",
+     "Edificio modernista de 1911 con 34 habitaciones, piscina interior y sauna. Una Llave Michelin.",
+     48.853485,
+     2.336409,
+     ""
+    ],
+    [
+     "Hôtel Cabane",
+     "76 rue Raymond Losserand",
+     "Quarante-deux chambres près de Montparnasse, autour d’un jardin avec une cabane en bois. Sélection du Guide Michelin.",
+     "Forty-two rooms near Montparnasse, around a garden with a wooden cabin. In the MICHELIN Guide selection.",
+     "Tweeënveertig kamers vlak bij Montparnasse, rond een tuin met een houten huisje. Selectie van de Michelingids.",
+     "42 Zimmer nahe Montparnasse, rund um einen Garten mit Holzhäuschen. Auswahl des Guide Michelin.",
+     "Cuarenta y dos habitaciones cerca de Montparnasse, en torno a un jardín con una cabaña de madera. Selección de la Guía Michelin.",
+     48.83375,
+     2.3177,
+     ""
+    ]
+   ],
+   "opera": [
+    [
+     "Château des Fleurs",
+     "19 rue Vernet",
+     "Demeure Belle Époque de 37 chambres près de l’Arc de Triomphe, avec spa et sauna. Une Clef au Guide Michelin.",
+     "A Belle Époque mansion with 37 rooms near the Arc de Triomphe, with a spa and sauna. One MICHELIN Key.",
+     "Belle-époquepand met 37 kamers vlak bij de Arc de Triomphe, met spa en sauna. Eén Michelinsleutel.",
+     "Belle-Époque-Haus mit 37 Zimmern nahe dem Arc de Triomphe, mit Spa und Sauna. Ein Michelin-Schlüssel.",
+     "Mansión de la Belle Époque con 37 habitaciones cerca del Arco de Triunfo, con spa y sauna. Una Llave Michelin.",
+     48.87179,
+     2.29846,
+     ""
+    ],
+    [
+     "Hôtel Adèle & Jules",
+     "2 et 4 bis cité Rougemont",
+     "Soixante chambres aux tons doux dans une cité des Grands Boulevards, avec salle de sport. Sélection du Guide Michelin.",
+     "Sixty rooms in soft tones, tucked away just off the Grands Boulevards, with a gym. In the MICHELIN Guide selection.",
+     "Zestig kamers in zachte tinten in een zijstraatje van de Grands Boulevards, met fitnessruimte. Selectie van de Michelingids.",
+     "60 Zimmer in sanften Tönen in einer Seitengasse der Grands Boulevards, mit Fitnessraum. Auswahl des Guide Michelin.",
+     "Sesenta habitaciones de tonos suaves en un callejón de los Grandes Bulevares, con gimnasio. Selección de la Guía Michelin.",
+     48.872186,
+     2.34516,
+     ""
+    ]
+   ],
+   "eiffel": [
+    [
+     "Relais 12bis",
+     "12 bis rue Desaix",
+     "Chambres d’hôtes à quelques minutes à pied de la tour Eiffel, petit-déjeuner compris. Métro Dupleix.",
+     "A bed and breakfast a few minutes’ walk from the Eiffel Tower, breakfast included. Dupleix metro.",
+     "B&B op enkele minuten wandelen van de Eiffeltoren, ontbijt inbegrepen. Metro Dupleix.",
+     "Bed & Breakfast wenige Gehminuten vom Eiffelturm, Frühstück inklusive. Metro Dupleix.",
+     "Bed and breakfast a pocos minutos a pie de la Torre Eiffel, con desayuno incluido. Metro Dupleix.",
+     48.85384,
+     2.29421,
+     ""
+    ],
+    [
+     "Le Cinq Codet",
+     "5 rue Louis Codet",
+     "Immeuble des années 1930 près des Invalides et du Champ-de-Mars, avec spa et restaurant. Sélection du Guide Michelin.",
+     "A 1930s building near Les Invalides and the Champ de Mars, with a spa and restaurant. In the MICHELIN Guide selection.",
+     "Gebouw uit de jaren 30 nabij Les Invalides en het Champ de Mars, met spa en restaurant. Selectie van de Michelingids.",
+     "Gebäude aus den 1930er-Jahren nahe Invalidendom und Marsfeld, mit Spa und Restaurant. Auswahl des Guide Michelin.",
+     "Edificio de los años treinta cerca de los Inválidos y del Campo de Marte, con spa y restaurante. Selección de la Guía Michelin.",
+     48.854805,
+     2.308495,
+     ""
+    ]
+   ],
+   "montmartre": [
+    [
+     "Monsieur Aristide",
+     "3 rue Aristide Bruant",
+     "Vingt-cinq chambres chinées dans un immeuble du XIXe siècle, avec jardin intérieur, bistrot et bar. Sélection du Guide Michelin.",
+     "Twenty-five rooms with flea-market finds in a 19th-century building, with an inner garden, bistro and bar. In the MICHELIN Guide selection.",
+     "Vijfentwintig kamers met brocante in een 19e-eeuws pand, met binnentuin, bistro en bar. Selectie van de Michelingids.",
+     "25 Zimmer mit Flohmarktfunden in einem Haus aus dem 19. Jahrhundert, mit Innengarten, Bistro und Bar. Auswahl des Guide Michelin.",
+     "Veinticinco habitaciones con piezas de rastro en un edificio del siglo XIX, con jardín interior, bistró y bar. Selección de la Guía Michelin.",
+     48.88554,
+     2.335538,
+     "https://monsieuraristide.com/"
+    ],
+    [
+     "Elysée Montmartre Hotel",
+     "74-78 boulevard Marguerite de Rochechouart",
+     "Seize chambres spacieuses et claires entre les salles de l’Élysée Montmartre et du Trianon. Sélection du Guide Michelin.",
+     "Sixteen bright, spacious rooms between the Élysée Montmartre and Trianon music venues. In the MICHELIN Guide selection.",
+     "Zestien lichte, ruime kamers tussen de concertzalen Élysée Montmartre en Le Trianon. Selectie van de Michelingids.",
+     "16 helle, geräumige Zimmer zwischen den Konzertsälen Élysée Montmartre und Trianon. Auswahl des Guide Michelin.",
+     "Dieciséis habitaciones amplias y luminosas entre las salas Élysée Montmartre y Trianon. Selección de la Guía Michelin.",
+     48.883053,
+     2.343583,
+     ""
+    ]
+   ],
+   "est": [
+    [
+     "Mama Shelter Paris East",
+     "109 rue de Bagnolet",
+     "Ancien garage réinventé par Philippe Starck près du Père-Lachaise, avec restaurant et bar. Sélection du Guide Michelin.",
+     "A former car park reimagined by Philippe Starck near Père-Lachaise, with a restaurant and bar. In the MICHELIN Guide selection.",
+     "Voormalige parkeergarage, heruitgevonden door Philippe Starck, vlak bij Père-Lachaise, met restaurant en bar. Selectie van de Michelingids.",
+     "Ehemaliges Parkhaus nahe Père-Lachaise, neu gestaltet von Philippe Starck, mit Restaurant und Bar. Auswahl des Guide Michelin.",
+     "Antiguo aparcamiento reinventado por Philippe Starck cerca del Père-Lachaise, con restaurante y bar. Selección de la Guía Michelin.",
+     null,
+     null,
+     "https://mamashelter.com/paris-east/"
+    ]
+   ],
+   "bercy": [
+    [
+     "Pullman Paris Centre – Bercy",
+     "1 rue de Libourne",
+     "Quatre étoiles à Bercy, avec piscine, spa et restaurant. Métro ligne 14.",
+     "Four-star hotel in Bercy with a pool, spa and restaurant. Metro line 14.",
+     "Viersterrenhotel in Bercy met zwembad, spa en restaurant. Metrolijn 14.",
+     "Vier-Sterne-Hotel in Bercy mit Pool, Spa und Restaurant. Metrolinie 14.",
+     "Cuatro estrellas en Bercy, con piscina, spa y restaurante. Metro línea 14.",
+     48.831522,
+     2.387074,
+     "https://all.accor.com/hotel/2192/index.fr.shtml"
+    ],
+    [
+     "C.O.Q Hotel Paris",
+     "15 rue Édouard Manet",
+     "Quatre étoiles de 50 chambres près de la place d’Italie, petit-déjeuner côté jardin d’hiver. Sélection du Guide Michelin.",
+     "Four-star hotel with 50 rooms near Place d’Italie; breakfast by the winter garden. In the MICHELIN Guide selection.",
+     "Viersterrenhotel met 50 kamers bij de Place d’Italie; ontbijt aan de wintertuin. Selectie van de Michelingids.",
+     "Vier-Sterne-Hotel mit 50 Zimmern nahe der Place d’Italie; Frühstück am Wintergarten. Auswahl des Guide Michelin.",
+     "Cuatro estrellas con 50 habitaciones cerca de la Place d’Italie; desayuno junto al jardín de invierno. Selección de la Guía Michelin.",
+     48.832875,
+     2.357254,
+     "https://www.coqhotelparis.com/en/"
+    ]
+   ],
+   "ouest": [
+    [
+     "Molitor Paris – MGallery",
+     "16 avenue de la Porte Molitor",
+     "Cinq étoiles dans l’ancienne piscine Art déco, avec deux bassins chauffés et un spa. Sélection du Guide Michelin.",
+     "Five-star hotel in the former Art Deco swimming baths, with two heated pools and a spa. In the MICHELIN Guide selection.",
+     "Vijfsterrenhotel in het voormalige art-decozwembad, met twee verwarmde baden en een spa. Selectie van de Michelingids.",
+     "Fünf-Sterne-Hotel im früheren Art-déco-Schwimmbad, mit zwei beheizten Becken und Spa. Auswahl des Guide Michelin.",
+     "Cinco estrellas en la antigua piscina art déco, con dos piscinas climatizadas y spa. Selección de la Guía Michelin.",
+     48.844653,
+     2.252219,
+     "https://all.accor.com/hotel/7326/index.fr.shtml"
+    ],
+    [
+     "ibis Styles Paris 16 Boulogne",
+     "19 avenue Ferdinand Buisson",
+     "Trois étoiles climatisé avec bar, à la porte de Saint-Cloud. Métro ligne 9.",
+     "Air-conditioned three-star hotel with a bar at Porte de Saint-Cloud. Metro line 9.",
+     "Driesterrenhotel met airco en bar aan de Porte de Saint-Cloud. Metrolijn 9.",
+     "Klimatisiertes Drei-Sterne-Hotel mit Bar an der Porte de Saint-Cloud. Metrolinie 9.",
+     "Tres estrellas con aire acondicionado y bar, en la Porte de Saint-Cloud. Metro línea 9.",
+     48.836473,
+     2.253632,
+     "https://all.accor.com/hotel/B045/index.fr.shtml"
+    ]
+   ],
+   "saintdenis": [
+    [
+     "Novotel Paris Stade Basilique",
+     "1 place de la Porte de Paris",
+     "Quatre étoiles à quelques minutes à pied de la basilique, avec bar sur le toit et parking. Métro ligne 13.",
+     "Four-star hotel a few minutes’ walk from the basilica, with a rooftop bar and parking. Metro line 13.",
+     "Viersterrenhotel op enkele minuten wandelen van de basiliek, met rooftopbar en parking. Metrolijn 13.",
+     "Vier-Sterne-Hotel wenige Gehminuten von der Basilika, mit Rooftop-Bar und Parkplatz. Metrolinie 13.",
+     "Cuatro estrellas a pocos minutos a pie de la basílica, con bar en la azotea y aparcamiento. Metro línea 13.",
+     48.930016,
+     2.357085,
+     "https://all.accor.com/hotel/9720/index.fr.shtml"
+    ],
+    [
+     "Novotel Suites Paris Stade de France",
+     "31 avenue Jules Rimet",
+     "Quatre étoiles près du Stade de France : suites avec micro-ondes et réfrigérateur, parking.",
+     "Four-star hotel near the Stade de France: suites with microwave and fridge, plus parking.",
+     "Viersterrenhotel bij het Stade de France: suites met microgolfoven en koelkast, parking.",
+     "Vier-Sterne-Hotel nahe dem Stade de France: Suiten mit Mikrowelle und Kühlschrank, Parkplatz.",
+     "Cuatro estrellas cerca del Stade de France: suites con microondas y nevera, aparcamiento.",
+     48.923618,
+     2.362594,
+     "https://all.accor.com/hotel/3325/index.fr.shtml"
+    ]
+   ],
+   "defense": [
+    [
+     "ibis Styles Puteaux Paris La Défense",
+     "97 avenue du Général de Gaulle",
+     "Trois étoiles à moins de dix minutes à pied du parvis de La Défense, avec bar et parking payant.",
+     "Three-star hotel under ten minutes’ walk from the La Défense esplanade, with a bar and paid parking.",
+     "Driesterrenhotel op minder dan tien minuten wandelen van het plein van La Défense, met bar en betalende parking.",
+     "Drei-Sterne-Hotel, keine zehn Gehminuten vom Vorplatz von La Défense, mit Bar und kostenpflichtigem Parkplatz.",
+     "Tres estrellas a menos de diez minutos a pie de la explanada de La Défense, con bar y aparcamiento de pago.",
+     48.885817,
+     2.229804,
+     "https://all.accor.com/hotel/A9I7/index.fr.shtml"
+    ],
+    [
+     "ibis Styles Paris La Défense Courbevoie",
+     "99 rue du Capitaine Guynemer",
+     "Trois étoiles climatisé côté Courbevoie, pratique en famille. Train et tramway T2 à proximité.",
+     "Air-conditioned three-star hotel on the Courbevoie side, handy for families. Train and T2 tram nearby.",
+     "Driesterrenhotel met airco aan de kant van Courbevoie, handig voor gezinnen. Trein en tram T2 in de buurt.",
+     "Klimatisiertes Drei-Sterne-Hotel auf der Seite von Courbevoie, praktisch für Familien. Bahn und Tram T2 in der Nähe.",
+     "Tres estrellas con aire acondicionado en el lado de Courbevoie, práctico para familias. Tren y tranvía T2 cerca.",
+     48.8974,
+     2.2471,
+     "https://all.accor.com/hotel/9293/index.fr.shtml"
+    ]
+   ]
+  }
+ },
+ "londres": {
+  "mois": "2026-12",
+  "C": {
+   "westend": [
+    [
+     "Covent Garden Hotel",
+     "10 Monmouth Street",
+     "Petit hôtel de charme avec bibliothèque, cheminées et cinéma privé. Une Clef au Guide Michelin.",
+     "Intimate boutique hotel with a library, fireplaces and a private cinema. One Key in the Michelin Guide.",
+     "Klein, sfeervol hotel met bibliotheek, open haarden en een privébioscoop. Eén Sleutel in de Michelin Gids.",
+     "Kleines, stilvolles Hotel mit Bibliothek, Kaminen und Privatkino. Ein Schlüssel im Guide Michelin.",
+     "Pequeño hotel con encanto, con biblioteca, chimeneas y cine privado. Una Llave en la Guía Michelin.",
+     51.51442,
+     -0.12698,
+     "https://www.firmdalehotels.com/hotels/covent-garden-hotel"
+    ],
+    [
+     "Page8, Page Hotels",
+     "8 St Martin’s Place",
+     "Hôtel contemporain à côté de Trafalgar Square, avec café au rez-de-chaussée.",
+     "Contemporary hotel beside Trafalgar Square, with its own coffee shop.",
+     "Hedendaags hotel naast Trafalgar Square, met een eigen koffiebar.",
+     "Modernes Hotel direct am Trafalgar Square, mit eigenem Café.",
+     "Hotel contemporáneo junto a Trafalgar Square, con cafetería propia.",
+     51.50941,
+     -0.12628,
+     ""
+    ],
+    [
+     "AMANO Covent Garden",
+     "34-43 Russell Street",
+     "Hôtel design près des théâtres, avec bar sur le toit. Sélection du Guide Michelin.",
+     "Design hotel near the theatres, with a rooftop bar. Michelin Guide selection.",
+     "Designhotel vlak bij de theaters, met een rooftopbar. Selectie van de Michelin Gids.",
+     "Designhotel nahe den Theatern, mit Rooftop-Bar. Auswahl des Guide Michelin.",
+     "Hotel de diseño cerca de los teatros, con bar en la azotea. Selección de la Guía Michelin.",
+     51.51369,
+     -0.12038,
+     ""
+    ]
+   ],
+   "westminster": [
+    [
+     "The Guardsman",
+     "1 Vandon Street",
+     "Hôtel intime façon club privé, près de Buckingham Palace ; restaurant réservé aux résidents. Sélection du Guide Michelin.",
+     "Intimate, club-style hotel near Buckingham Palace, with a residents-only restaurant. Michelin Guide selection.",
+     "Intiem hotel in clubstijl bij Buckingham Palace, met een restaurant voor hotelgasten. Selectie van de Michelin Gids.",
+     "Kleines Hotel im Clubstil nahe dem Buckingham-Palast, Restaurant nur für Hotelgäste. Auswahl des Guide Michelin.",
+     "Hotel íntimo con aire de club privado, cerca del palacio de Buckingham; restaurante solo para huéspedes. Selección de la Guía Michelin.",
+     51.49875,
+     -0.13695,
+     ""
+    ],
+    [
+     "The July – London Victoria",
+     "282 Vauxhall Bridge Road",
+     "Appart-hôtel près de Victoria : logements avec cuisine ou kitchenette, sauna et salle de sport.",
+     "Aparthotel near Victoria: rooms with a kitchen or kitchenette, plus a sauna and gym.",
+     "Aparthotel bij Victoria: kamers met keuken of kitchenette, sauna en fitnessruimte.",
+     "Aparthotel nahe Victoria: Zimmer mit Küche oder Kochnische, dazu Sauna und Fitnessraum.",
+     "Apartahotel cerca de Victoria: alojamientos con cocina o cocina americana, sauna y gimnasio.",
+     51.49506,
+     -0.14134,
+     "https://www.thejuly.com/properties/london-victoria"
+    ]
+   ],
+   "city": [
+    [
+     "Vintry & Mercer",
+     "19-20 Garlick Hill",
+     "Hôtel de charme de la City, avec restaurant sur le toit et bar en sous-sol. Sélection du Guide Michelin.",
+     "Boutique hotel in the City, with a rooftop restaurant and a basement bar. Michelin Guide selection.",
+     "Boetiekhotel in de City, met restaurant op het dak en bar in de kelder. Selectie van de Michelin Gids.",
+     "Boutiquehotel in der City, mit Dachrestaurant und Kellerbar. Auswahl des Guide Michelin.",
+     "Hotel boutique en la City, con restaurante en la azotea y bar en el sótano. Selección de la Guía Michelin.",
+     51.511412,
+     -0.093854,
+     ""
+    ],
+    [
+     "art’otel London Hoxton",
+     "1-3 Rivington Street",
+     "Hôtel tourné vers l’art à Shoreditch, avec piscine intérieure, sauna et salle de sport.",
+     "Art-led hotel in Shoreditch, with an indoor pool, sauna and gym.",
+     "Kunsthotel in Shoreditch, met binnenzwembad, sauna en fitnessruimte.",
+     "Kunsthotel in Shoreditch, mit Hallenbad, Sauna und Fitnessraum.",
+     "Hotel dedicado al arte en Shoreditch, con piscina cubierta, sauna y gimnasio.",
+     51.526286,
+     -0.083369,
+     ""
+    ]
+   ],
+   "southwark": [
+    [
+     "The Hoxton, Southwark",
+     "40 Blackfriars Road",
+     "Hôtel au style industriel près de la Tate Modern, avec restaurant sur le toit. Sélection du Guide Michelin.",
+     "Industrial-style hotel near Tate Modern, with a rooftop restaurant. Michelin Guide selection.",
+     "Hotel in industriële stijl bij Tate Modern, met restaurant op het dak. Selectie van de Michelin Gids.",
+     "Hotel im Industriestil nahe der Tate Modern, mit Dachrestaurant. Auswahl des Guide Michelin.",
+     "Hotel de estilo industrial cerca de la Tate Modern, con restaurante en la azotea. Selección de la Guía Michelin.",
+     51.506246,
+     -0.105235,
+     "https://thehoxton.com/london/southwark/"
+    ],
+    [
+     "citizenM London Bankside",
+     "20 Lavington Street",
+     "Hôtel moderne à petit budget, à quelques pas de la Tate Modern ; grands lits et café ouvert jour et nuit. Sélection du Guide Michelin.",
+     "Modern, budget-minded hotel a short walk from Tate Modern, with king-size beds and a 24-hour café. Michelin Guide selection.",
+     "Modern en budgetvriendelijk hotel op wandelafstand van Tate Modern, met kingsize bedden en een café dat dag en nacht open is. Selectie van de Michelin Gids.",
+     "Modernes, preisbewusstes Hotel unweit der Tate Modern, mit Kingsize-Betten und rund um die Uhr geöffnetem Café. Auswahl des Guide Michelin.",
+     "Hotel moderno y económico a pocos pasos de la Tate Modern, con camas king size y cafetería abierta las 24 horas. Selección de la Guía Michelin.",
+     null,
+     null,
+     ""
+    ]
+   ],
+   "kensington": [
+    [
+     "The Milestone Hotel",
+     "1-2 Kensington Court",
+     "Bâtiment victorien classé à Kensington, à distance de marche du Royal Albert Hall.",
+     "Listed Victorian building in Kensington, within walking distance of the Royal Albert Hall.",
+     "Beschermd victoriaans gebouw in Kensington, op wandelafstand van de Royal Albert Hall.",
+     "Denkmalgeschütztes viktorianisches Haus in Kensington, die Royal Albert Hall ist zu Fuß erreichbar.",
+     "Edificio victoriano protegido en Kensington, a un paseo del Royal Albert Hall.",
+     51.501581,
+     -0.18672,
+     "https://milestonehotel.com/"
+    ],
+    [
+     "The Pilgrm",
+     "25 London Street",
+     "Petites chambres soignées près de la gare de Paddington et de Hyde Park, avec café et bar. Sélection du Guide Michelin.",
+     "Small, well-designed rooms near Paddington station and Hyde Park, with a café and bar. Michelin Guide selection.",
+     "Kleine, verzorgde kamers bij het station Paddington en Hyde Park, met café en bar. Selectie van de Michelin Gids.",
+     "Kleine, stilvolle Zimmer nahe dem Bahnhof Paddington und dem Hyde Park, mit Café und Bar. Auswahl des Guide Michelin.",
+     "Habitaciones pequeñas y cuidadas cerca de la estación de Paddington y Hyde Park, con cafetería y bar. Selección de la Guía Michelin.",
+     51.515718,
+     -0.174322,
+     "https://thepilgrm.com"
+    ]
+   ],
+   "camden": [
+    [
+     "The Standard, London",
+     "10 Argyle Street",
+     "Immeuble brutaliste des années 1970 face à la gare de St Pancras, avec bar sur le toit. Sélection du Guide Michelin.",
+     "1970s Brutalist building opposite St Pancras station, with a rooftop bar. Michelin Guide selection.",
+     "Brutalistisch gebouw uit de jaren 70 tegenover het station St Pancras, met rooftopbar. Selectie van de Michelin Gids.",
+     "Brutalistischer Bau aus den 1970ern gegenüber dem Bahnhof St Pancras, mit Rooftop-Bar. Auswahl des Guide Michelin.",
+     "Edificio brutalista de los años setenta frente a la estación de St Pancras, con bar en la azotea. Selección de la Guía Michelin.",
+     51.529424,
+     -0.124182,
+     "https://www.standardhotels.com/en-GB/london/properties/london"
+    ],
+    [
+     "Kimpton Fitzroy London",
+     "1-8 Russell Square",
+     "Grand hôtel de 1900 à Bloomsbury, avec colonnes et sol en mosaïque d’origine. Sélection du Guide Michelin.",
+     "Grand Bloomsbury hotel from 1900, with its original columns and mosaic floor. Michelin Guide selection.",
+     "Statig hotel uit 1900 in Bloomsbury, met originele zuilen en mozaïekvloer. Selectie van de Michelin Gids.",
+     "Grandhotel von 1900 in Bloomsbury, mit originalen Säulen und Mosaikboden. Auswahl des Guide Michelin.",
+     "Gran hotel de 1900 en Bloomsbury, con columnas y suelo de mosaico originales. Selección de la Guía Michelin.",
+     51.522634,
+     -0.125024,
+     "https://www.kimptonfitzroylondon.com/"
+    ]
+   ],
+   "east": [
+    [
+     "Town Hall Hotel",
+     "8 Patriot Square",
+     "Ancien hôtel de ville de Bethnal Green, avec piscine intérieure et salle de sport. Sélection du Guide Michelin.",
+     "Bethnal Green’s former town hall, with an indoor pool and gym. Michelin Guide selection.",
+     "Voormalig stadhuis van Bethnal Green, met binnenzwembad en fitnessruimte. Selectie van de Michelin Gids.",
+     "Ehemaliges Rathaus von Bethnal Green, mit Hallenbad und Fitnessraum. Auswahl des Guide Michelin.",
+     "Antiguo ayuntamiento de Bethnal Green, con piscina cubierta y gimnasio. Selección de la Guía Michelin.",
+     51.53048,
+     -0.055728,
+     ""
+    ],
+    [
+     "The Stratford, Autograph Collection",
+     "20 International Way",
+     "Tour moderne près du parc olympique, chambres d’esprit loft avec vue sur la ville. Sélection du Guide Michelin.",
+     "Modern tower by the Olympic Park, with loft-style rooms and skyline views. Michelin Guide selection.",
+     "Moderne toren bij het Olympisch Park, met kamers in loftstijl en uitzicht op de skyline. Selectie van de Michelin Gids.",
+     "Moderner Turm am Olympiapark, Zimmer im Loftstil mit Blick auf die Skyline. Auswahl des Guide Michelin.",
+     "Torre moderna junto al Parque Olímpico, con habitaciones tipo loft y vistas a la ciudad. Selección de la Guía Michelin.",
+     51.54533,
+     -0.00768,
+     ""
+    ]
+   ],
+   "greenwich": [
+    [
+     "InterContinental London – The O2",
+     "1 Waterview Drive",
+     "Grand hôtel au bord de la Tamise, près de la salle The O2, avec spa et piscine intérieure.",
+     "Large Thames-side hotel near The O2 arena, with a spa and indoor pool.",
+     "Groot hotel aan de Theems, vlak bij The O2, met spa en binnenzwembad.",
+     "Großes Hotel an der Themse nahe der O2-Arena, mit Spa und Hallenbad.",
+     "Gran hotel a orillas del Támesis, cerca del O2, con spa y piscina cubierta.",
+     null,
+     null,
+     ""
+    ],
+    [
+     "Good Hotel London",
+     "Western Gateway, Royal Victoria Dock",
+     "Hôtel flottant des Docklands à vocation sociale, avec terrasse sur le toit. Sélection du Guide Michelin.",
+     "Floating Docklands hotel with a social mission and a rooftop terrace. Michelin Guide selection.",
+     "Drijvend hotel in de Docklands met een sociale missie en een dakterras. Selectie van de Michelin Gids.",
+     "Schwimmendes Hotel in den Docklands mit sozialem Auftrag und Dachterrasse. Auswahl des Guide Michelin.",
+     "Hotel flotante en los Docklands con vocación social y terraza en la azotea. Selección de la Guía Michelin.",
+     51.50755,
+     0.019549,
+     ""
+    ]
+   ],
+   "west": [
+    [
+     "The Portobello Hotel",
+     "22 Stanley Gardens",
+     "Petit hôtel bohème de Notting Hill, à deux pas du marché de Portobello Road. Sélection du Guide Michelin.",
+     "Small, bohemian Notting Hill hotel, steps from Portobello Road Market. Michelin Guide selection.",
+     "Klein bohemien hotel in Notting Hill, vlak bij de markt van Portobello Road. Selectie van de Michelin Gids.",
+     "Kleines Hotel mit Boheme-Flair in Notting Hill, nur wenige Schritte vom Portobello Road Market. Auswahl des Guide Michelin.",
+     "Pequeño hotel bohemio en Notting Hill, a un paso del mercado de Portobello Road. Selección de la Guía Michelin.",
+     51.512295,
+     -0.203465,
+     ""
+    ],
+    [
+     "Bingham Riverhouse",
+     "61-63 Petersham Road",
+     "Hôtel de charme élégant à Richmond, avec jardin, restaurant, sauna et cours de yoga.",
+     "Elegant boutique hotel in Richmond, with a garden, restaurant, sauna and yoga classes.",
+     "Elegant boetiekhotel in Richmond, met tuin, restaurant, sauna en yogalessen.",
+     "Elegantes Boutiquehotel in Richmond, mit Garten, Restaurant, Sauna und Yogakursen.",
+     "Elegante hotel boutique en Richmond, con jardín, restaurante, sauna y clases de yoga.",
+     null,
+     null,
+     ""
+    ]
+   ],
+   "wembley": [
+    [
+     "Novotel London Wembley",
+     "5 Olympic Way",
+     "Hôtel 4 étoiles sur l’allée menant au stade, avec restaurant, salle de sport et parking.",
+     "Four-star hotel on the approach to the stadium, with a restaurant, gym and car park.",
+     "Viersterrenhotel aan de laan naar het stadion, met restaurant, fitnessruimte en parking.",
+     "Vier-Sterne-Hotel an der Allee zum Stadion, mit Restaurant, Fitnessraum und Parkplatz.",
+     "Hotel de cuatro estrellas en la avenida que lleva al estadio, con restaurante, gimnasio y aparcamiento.",
+     51.56129,
+     -0.279293,
+     "https://all.accor.com/hotel/9389/index.en.shtml"
+    ],
+    [
+     "Hilton London Wembley",
+     "Lakeside Way",
+     "Hôtel avec piscine intérieure, sauna, bar sur le toit et parking.",
+     "Hotel with an indoor pool, sauna, rooftop bar and parking.",
+     "Hotel met binnenzwembad, sauna, rooftopbar en parking.",
+     "Hotel mit Hallenbad, Sauna, Rooftop-Bar und Parkplätzen.",
+     "Hotel con piscina cubierta, sauna, bar en la azotea y aparcamiento.",
+     null,
+     null,
+     "https://www.hilton.com/en/hotels/lonlwhi-hilton-london-wembley/"
+    ]
+   ]
+  }
+ },
+ "bruxelles": {
+  "mois": "2026-12",
+  "C": {
+   "centre": [
+    [
+     "Hôtel Amigo",
+     "Rue de l’Amigo 1-3",
+     "Grand hôtel de 171 chambres dans une ancienne prison, tout près de la Grand-Place. Une Clef au Guide Michelin.",
+     "Grand 171-room hotel in a former prison, moments from the Grand-Place. One Michelin Key.",
+     "Groot hotel met 171 kamers in een voormalige gevangenis, vlak bij de Grote Markt. Eén Michelin-sleutel.",
+     "Grandhotel mit 171 Zimmern in einem ehemaligen Gefängnis, ganz nah an der Grand-Place. Ein Michelin Key.",
+     "Gran hotel de 171 habitaciones en una antigua prisión, muy cerca de la Grand-Place. Una Llave Michelin.",
+     50.846097884632,
+     4.351387917995453,
+     "https://www.roccofortehotels.com/hotels-and-resorts/hotel-amigo/"
+    ],
+    [
+     "Hôtel des Galeries",
+     "Rue des Bouchers 38",
+     "Quatre étoiles de 23 chambres dans les Galeries Royales Saint-Hubert. Sélection du Guide Michelin.",
+     "Four-star hotel with 23 rooms in the Galeries Royales Saint-Hubert. Michelin Guide selection.",
+     "Viersterrenhotel met 23 kamers in de Koninklijke Sint-Hubertusgalerijen. Selectie van de Michelingids.",
+     "Vier-Sterne-Hotel mit 23 Zimmern in den Galeries Royales Saint-Hubert. Auswahl des Guide Michelin.",
+     "Cuatro estrellas con 23 habitaciones en las Galerías Reales Saint-Hubert. Selección de la Guía Michelin.",
+     50.847925,
+     4.35487,
+     "https://www.hoteldesgaleries.be/nl"
+    ],
+    [
+     "OPO Hotel",
+     "Rue Sainte-Catherine 1-3",
+     "Petite adresse moderne du quartier Sainte-Catherine, avec ascenseur, climatisation et chambres insonorisées.",
+     "Modern little place in the Sainte-Catherine area, with a lift, air conditioning and soundproofed rooms.",
+     "Modern adresje in de Sint-Katelijnewijk, met lift, airconditioning en geluiddichte kamers.",
+     "Kleine, moderne Adresse im Viertel Sainte-Catherine, mit Aufzug, Klimaanlage und schallisolierten Zimmern.",
+     "Pequeño hotel moderno en el barrio de Sainte-Catherine, con ascensor, aire acondicionado y habitaciones insonorizadas.",
+     50.8497278,
+     4.3489704,
+     ""
+    ]
+   ],
+   "montdesarts": [
+    [
+     "NH Collection Brussels Grand Sablon",
+     "Rue Bodenbroek 2-4",
+     "Grand hôtel de 217 chambres modernes, au cœur du quartier des antiquaires et des chocolatiers. Sélection du Guide Michelin.",
+     "Large hotel with 217 modern rooms, in the heart of the antiques and chocolate district. Michelin Guide selection.",
+     "Groot hotel met 217 moderne kamers, midden in de wijk van antiquairs en chocolatiers. Selectie van de Michelingids.",
+     "Großes Hotel mit 217 modernen Zimmern, mitten im Viertel der Antiquitätenhändler und Chocolatiers. Auswahl des Guide Michelin.",
+     "Gran hotel de 217 habitaciones modernas, en pleno barrio de anticuarios y chocolaterías. Selección de la Guía Michelin.",
+     50.84085,
+     4.3558,
+     ""
+    ],
+    [
+     "9Hotel Sablon",
+     "Rue de la Paille 2-8",
+     "Quatre étoiles de 34 chambres, entre Sablon et Mont des Arts. Piscine intérieure, sauna et hammam.",
+     "Four-star hotel with 34 rooms, between the Sablon and the Mont des Arts. Indoor pool, sauna and steam room.",
+     "Viersterrenhotel met 34 kamers, tussen de Zavel en de Kunstberg. Binnenzwembad, sauna en stoombad.",
+     "Vier-Sterne-Hotel mit 34 Zimmern zwischen Sablon und Mont des Arts. Hallenbad, Sauna und Dampfbad.",
+     "Cuatro estrellas con 34 habitaciones, entre el Sablon y el Mont des Arts. Piscina cubierta, sauna y baño de vapor.",
+     null,
+     null,
+     "https://www.9-hotel-sablon-brussels.be/nl/"
+    ],
+    [
+     "Pillows City Hotel Brussels Centre",
+     "Rue des Paroissiens 15-27",
+     "Quatre étoiles de 70 chambres près de la gare Centrale, avec bar-bistrot et terrasse.",
+     "Four-star hotel with 70 rooms near Central Station, with a bar-bistro and terrace.",
+     "Viersterrenhotel met 70 kamers bij het Centraal Station, met bar-bistro en terras.",
+     "Vier-Sterne-Hotel mit 70 Zimmern nahe dem Zentralbahnhof, mit Bar-Bistro und Terrasse.",
+     "Cuatro estrellas con 70 habitaciones cerca de la estación Central, con bar-bistró y terraza.",
+     50.847097075403255,
+     4.359474778175354,
+     ""
+    ]
+   ],
+   "kanal": [
+    [
+     "Fishmarket B&B",
+     "Rue du Grand Hospice 15",
+     "Maison d’hôtes entre l’ancien marché aux poissons et le canal. Sauna et petit-déjeuner inclus, sans ascenseur.",
+     "Guest house between the old fish market and the canal. Sauna and breakfast included, no lift.",
+     "B&B tussen de oude vismarkt en het kanaal. Met sauna en inbegrepen ontbijt, zonder lift.",
+     "Pension zwischen dem alten Fischmarkt und dem Kanal. Sauna vorhanden, Frühstück inklusive, kein Aufzug.",
+     "Casa de huéspedes entre el antiguo mercado de pescado y el canal. Con sauna y desayuno incluido, sin ascensor.",
+     50.853683,
+     4.34829,
+     ""
+    ]
+   ],
+   "cinquantenaire": [
+    [
+     "Sofitel Brussels Europe",
+     "Place Jourdan 1",
+     "Cinq étoiles de 149 chambres sur la place Jourdan, avec toit-terrasse. Sélection du Guide Michelin.",
+     "Five-star hotel with 149 rooms on Place Jourdan, with a rooftop terrace. Michelin Guide selection.",
+     "Vijfsterrenhotel met 149 kamers op het Jourdanplein, met dakterras. Selectie van de Michelingids.",
+     "Fünf-Sterne-Hotel mit 149 Zimmern an der Place Jourdan, mit Dachterrasse. Auswahl des Guide Michelin.",
+     "Cinco estrellas con 149 habitaciones en la Place Jourdan, con terraza en la azotea. Selección de la Guía Michelin.",
+     50.8376,
+     4.381565,
+     "https://all.accor.com/hotel/5282/index.fr.shtml"
+    ]
+   ],
+   "forest": [
+    [
+     "B&B Brigitte & Alain",
+     "Rue Joseph Bens 191",
+     "Deux chambres chez l’habitant, avec jardin. Arrivée entre 17 h et 20 h, sans ascenseur.",
+     "Two rooms in a private home with a garden. Check-in from 5pm to 8pm, no lift.",
+     "Twee kamers bij particulieren, met tuin. Inchecken tussen 17 en 20 uur, geen lift.",
+     "Zwei Zimmer in einem Privathaus mit Garten. Anreise zwischen 17 und 20 Uhr, kein Aufzug.",
+     "Dos habitaciones en casa particular, con jardín. Llegada entre las 17 y las 20 h, sin ascensor.",
+     50.80657,
+     4.32857,
+     ""
+    ]
+   ]
+  }
+ },
+ "lyon": {
+  "mois": "2026-12",
+  "C": {
+   "presquile": [
+    [
+     "InterContinental Lyon – Hotel Dieu",
+     "20 quai Jules Courmont",
+     "Grand hôtel installé dans l’ancien Hôtel-Dieu, au bord du Rhône, avec spa. Une Clef au Guide Michelin.",
+     "Grand hotel in the former Hôtel-Dieu hospital beside the Rhône, with a spa. One Michelin Key.",
+     "Groot hotel in het vroegere ziekenhuis Hôtel-Dieu aan de Rhône, met spa. Eén Michelinsleutel.",
+     "Grandhotel im ehemaligen Krankenhaus Hôtel-Dieu an der Rhône, mit Spa. Ein Michelin Key.",
+     "Gran hotel en el antiguo hospital Hôtel-Dieu, junto al Ródano, con spa. Una Llave Michelin.",
+     45.75865,
+     4.83692,
+     "https://lyon.intercontinental.com/bienvenue/"
+    ],
+    [
+     "Hôtel de l’Abbaye",
+     "20 rue de l’Abbaye d’Ainay",
+     "Petit hôtel 4 étoiles de 21 chambres, à côté de la basilique d’Ainay. Sélection du Guide Michelin.",
+     "Small 4-star hotel with 21 rooms, next to the Ainay basilica. Michelin Guide selection.",
+     "Klein viersterrenhotel met 21 kamers, naast de basiliek van Ainay. Selectie van de Michelingids.",
+     "Kleines 4-Sterne-Hotel mit 21 Zimmern neben der Basilika von Ainay. Auswahl des Guide Michelin.",
+     "Pequeño hotel de 4 estrellas con 21 habitaciones, junto a la basílica de Ainay. Selección de la Guía Michelin.",
+     45.75368,
+     4.82678,
+     "https://hotelabbayelyon.com/"
+    ],
+    [
+     "Loge de l’Opéra",
+     "20 rue Joseph Serlin",
+     "Chambres d’hôtes avec cuisine équipée et salle de bains privée, dans le quartier de l’Opéra.",
+     "Guest rooms with a fitted kitchen and private bathroom, in the Opera district.",
+     "Gastenkamers met ingerichte keuken en eigen badkamer, in de operawijk.",
+     "Gästezimmer mit ausgestatteter Küche und eigenem Bad im Opernviertel.",
+     "Habitaciones de huéspedes con cocina equipada y baño privado, en el barrio de la Ópera.",
+     45.767532,
+     4.83713,
+     ""
+    ]
+   ],
+   "vieux": [
+    [
+     "Villa Florentine",
+     "25 montée Saint-Barthélémy",
+     "Ancien couvent avec terrasses sur la ville, piscines et spa, métro Vieux-Lyon. Une Clef au Guide Michelin.",
+     "Former convent with terraces over the city, pools and a spa, near Vieux-Lyon metro. One Michelin Key.",
+     "Voormalig klooster met terrassen boven de stad, zwembaden en spa, metro Vieux-Lyon. Eén Michelinsleutel.",
+     "Ehemaliges Kloster mit Terrassen über der Stadt, Pools und Spa, Metro Vieux-Lyon. Ein Michelin Key.",
+     "Antiguo convento con terrazas sobre la ciudad, piscinas y spa, metro Vieux-Lyon. Una Llave Michelin.",
+     45.76314,
+     4.82581,
+     "https://www.villaflorentine.com/fr/"
+    ],
+    [
+     "Académie Hôtel",
+     "6 rue Lainerie",
+     "Douze chambres et suites dans un bâtiment du XVe siècle à cour classée, avec bar à cocktails. Sélection du Guide Michelin.",
+     "Twelve rooms and suites in a 15th-century building with a listed courtyard and a cocktail bar. Michelin Guide selection.",
+     "Twaalf kamers en suites in een 15e-eeuws gebouw met beschermde binnenplaats en cocktailbar. Selectie van de Michelingids.",
+     "Zwölf Zimmer und Suiten in einem Gebäude aus dem 15. Jahrhundert mit denkmalgeschütztem Hof und Cocktailbar. Auswahl des Guide Michelin.",
+     "Doce habitaciones y suites en un edificio del siglo XV con patio protegido y coctelería. Selección de la Guía Michelin.",
+     45.765265,
+     4.827853,
+     "https://www.academie-hotel.com/fr/"
+    ],
+    [
+     "Loge du Vieux Lyon",
+     "8 rue Saint-Georges",
+     "Petite maison d’hôtes dans la rue Saint-Georges, avec petit-déjeuner continental.",
+     "Small guest house on Rue Saint-Georges, with continental breakfast.",
+     "Klein gastenverblijf in de Rue Saint-Georges, met continentaal ontbijt.",
+     "Kleine Pension in der Rue Saint-Georges, mit kontinentalem Frühstück.",
+     "Pequeña casa de huéspedes en la Rue Saint-Georges, con desayuno continental.",
+     45.758949,
+     4.82546,
+     ""
+    ]
+   ],
+   "partdieu": [
+    [
+     "Pullman Lyon",
+     "14 place Charles Béraudier",
+     "Hôtel 4 étoiles près de la gare de la Part-Dieu, avec restaurant, patio et grande salle de sport.",
+     "4-star hotel near Part-Dieu station, with a restaurant, patio and large gym.",
+     "Viersterrenhotel bij het station Part-Dieu, met restaurant, patio en grote fitnessruimte.",
+     "4-Sterne-Hotel nahe dem Bahnhof Part-Dieu, mit Restaurant, Patio und großem Fitnessraum.",
+     "Hotel de 4 estrellas cerca de la estación de Part-Dieu, con restaurante, patio y amplio gimnasio.",
+     45.760826,
+     4.858232,
+     "https://all.accor.com/hotel/C177/index.fr.shtml"
+    ],
+    [
+     "Mercure Lyon Centre – Gare Part Dieu",
+     "50 rue de la Villette",
+     "Hôtel 4 étoiles près de la gare de la Part-Dieu, avec restaurant et bar.",
+     "4-star hotel near Part-Dieu station, with a restaurant and bar.",
+     "Viersterrenhotel bij het station Part-Dieu, met restaurant en bar.",
+     "4-Sterne-Hotel nahe dem Bahnhof Part-Dieu, mit Restaurant und Bar.",
+     "Hotel de 4 estrellas cerca de la estación de Part-Dieu, con restaurante y bar.",
+     45.759757,
+     4.861475,
+     "https://all.accor.com/hotel/7360/index.fr.shtml"
+    ],
+    [
+     "Campanile Prime Lyon Centre – Gare Part-Dieu",
+     "31 rue Maurice Flandin",
+     "Hôtel 3 étoiles avec terrasse, jardin, restaurant et parking couvert.",
+     "3-star hotel with a terrace, garden, restaurant and covered car park.",
+     "Driesterrenhotel met terras, tuin, restaurant en overdekte parking.",
+     "3-Sterne-Hotel mit Terrasse, Garten, Restaurant und überdachtem Parkplatz.",
+     "Hotel de 3 estrellas con terraza, jardín, restaurante y aparcamiento cubierto.",
+     null,
+     null,
+     "https://lyon-centre-gare-part-dieu.campanile.com/en-us"
+    ]
+   ],
+   "confluence": [
+    [
+     "MOB Hotel Lyon Confluence",
+     "55 quai Rambaud",
+     "Hôtel 3 étoiles de 99 chambres sur les quais de la Confluence, avec terrasse et parking. Sélection du Guide Michelin.",
+     "3-star hotel with 99 rooms on the Confluence quays, with a terrace and parking. Michelin Guide selection.",
+     "Driesterrenhotel met 99 kamers aan de kaaien van Confluence, met terras en parking. Selectie van de Michelingids.",
+     "3-Sterne-Hotel mit 99 Zimmern an den Kais von Confluence, mit Terrasse und Parkplatz. Auswahl des Guide Michelin.",
+     "Hotel de 3 estrellas con 99 habitaciones en los muelles de Confluence, con terraza y aparcamiento. Selección de la Guía Michelin.",
+     45.734443,
+     4.816076,
+     ""
+    ],
+    [
+     "ibis Styles Lyon Gerland",
+     "68 avenue Leclerc",
+     "Hôtel 3 étoiles près des berges du Rhône, avec piscine, restaurant et parking fermé.",
+     "3-star hotel near the banks of the Rhône, with a pool, restaurant and enclosed car park.",
+     "Driesterrenhotel bij de oevers van de Rhône, met zwembad, restaurant en afgesloten parking.",
+     "3-Sterne-Hotel nahe dem Rhôneufer, mit Pool, Restaurant und geschlossenem Parkplatz.",
+     "Hotel de 3 estrellas cerca de las orillas del Ródano, con piscina, restaurante y aparcamiento cerrado.",
+     45.733239,
+     4.822805,
+     "https://all.accor.com/hotel/0778/index.fr.shtml"
+    ]
+   ],
+   "monplaisir": [
+    [
+     "Hôtel Maison Lacassagne",
+     "245 avenue Lacassagne",
+     "Hôtel 4 étoiles climatisé avec parking, à deux minutes du tram T6.",
+     "Air-conditioned 4-star hotel with parking, two minutes from the T6 tram.",
+     "Viersterrenhotel met airco en parking, op twee minuten van tram T6.",
+     "Klimatisiertes 4-Sterne-Hotel mit Parkplatz, zwei Minuten von der Tram T6.",
+     "Hotel de 4 estrellas con aire acondicionado y aparcamiento, a dos minutos del tranvía T6.",
+     45.744381,
+     4.892517,
+     "https://hotel-maisonlacassagne.fr"
+    ],
+    [
+     "Lagrange Apart’hotel Lyon Lumière",
+     "81-85 cours Albert Thomas",
+     "Appart’hôtel 4 étoiles avec kitchenettes et jardin, à trois minutes du métro Monplaisir-Lumière.",
+     "4-star aparthotel with kitchenettes and a garden, three minutes from Monplaisir-Lumière metro.",
+     "Viersterrenaparthotel met kitchenettes en tuin, op drie minuten van metro Monplaisir-Lumière.",
+     "4-Sterne-Aparthotel mit Kitchenettes und Garten, drei Minuten von der Metro Monplaisir-Lumière.",
+     "Apartahotel de 4 estrellas con cocina americana y jardín, a tres minutos del metro Monplaisir-Lumière.",
+     45.74649,
+     4.86886,
+     ""
+    ]
+   ],
+   "villeurbanne": [
+    [
+     "ibis Styles Lyon Villeurbanne Parc de la Tête d’Or",
+     "130 boulevard du 11 Novembre 1918",
+     "Hôtel 3 étoiles rénové en 2025, avec bar à jeux de société et parking souterrain.",
+     "3-star hotel refurbished in 2025, with a board-game bar and underground car park.",
+     "Driesterrenhotel, gerenoveerd in 2025, met bordspellenbar en ondergrondse parking.",
+     "2025 renoviertes 3-Sterne-Hotel mit Brettspielbar und Tiefgarage.",
+     "Hotel de 3 estrellas renovado en 2025, con bar de juegos de mesa y aparcamiento subterráneo.",
+     45.779291,
+     4.874588,
+     "https://all.accor.com/hotel/9012/index.fr.shtml"
+    ]
+   ],
+   "vaulx": [
+    [
+     "ibis Lyon Carré de Soie",
+     "20 avenue des Canuts",
+     "Hôtel 3 étoiles au Carré de Soie, avec terrasse, bar et parking couvert.",
+     "3-star hotel at Carré de Soie, with a terrace, bar and covered car park.",
+     "Driesterrenhotel in Carré de Soie, met terras, bar en overdekte parking.",
+     "3-Sterne-Hotel im Viertel Carré de Soie, mit Terrasse, Bar und überdachtem Parkplatz.",
+     "Hotel de 3 estrellas en Carré de Soie, con terraza, bar y aparcamiento cubierto.",
+     45.761031,
+     4.922847,
+     "https://all.accor.com/hotel/A0D8/index.fr.shtml"
+    ]
+   ],
+   "decines": [
+    [
+     "Kopster Hotel Lyon Groupama Stadium",
+     "12 avenue Simone Veil",
+     "Hôtel 4 étoiles près du Groupama Stadium, avec restaurant, salle de sport et tram T7.",
+     "4-star hotel near Groupama Stadium, with a restaurant, gym and the T7 tram.",
+     "Viersterrenhotel bij het Groupama Stadium, met restaurant, fitnessruimte en tram T7.",
+     "4-Sterne-Hotel nahe dem Groupama Stadium, mit Restaurant, Fitnessraum und Tram T7.",
+     "Hotel de 4 estrellas cerca del Groupama Stadium, con restaurante, gimnasio y tranvía T7.",
+     45.767762,
+     4.982897,
+     "https://www.kopsterhotels.com/lyon/"
+    ]
+   ]
+  }
+ },
+ "strasbourg": {
+  "mois": "2026-12",
+  "C": {
+   "centre": [
+    [
+     "Léonor",
+     "11 rue de la Nuée-Bleue",
+     "4 étoiles design dans un bâtiment du XVIIIe siècle, avec bar, pâtisserie et restaurant. Sélection du Guide Michelin.",
+     "Four-star design hotel in an 18th-century building, with a bar, pastry shop and restaurant. Michelin Guide selection.",
+     "Viersterrendesignhotel in een 18e-eeuws gebouw, met bar, patisserie en restaurant. Selectie van de Michelingids.",
+     "Vier-Sterne-Designhotel in einem Gebäude aus dem 18. Jahrhundert, mit Bar, Patisserie und Restaurant. Auswahl des Guide Michelin.",
+     "Hotel de diseño de 4 estrellas en un edificio del siglo XVIII, con bar, pastelería y restaurante. Selección de la Guía Michelin.",
+     null,
+     null,
+     "https://leonor-hotel.com/fr/"
+    ],
+    [
+     "Madame C",
+     "10 rue des Sœurs",
+     "4 étoiles intime de 12 chambres d’esprit Belle Époque dans une maison de ville, avec bar à cocktails. Sélection du Guide Michelin.",
+     "Intimate four-star townhouse with 12 Belle Époque-inspired rooms and a cocktail bar. Michelin Guide selection.",
+     "Intiem viersterrenhotel in een herenhuis, met 12 kamers in belle-époquestijl en een cocktailbar. Selectie van de Michelingids.",
+     "Kleines Vier-Sterne-Hotel in einem Stadthaus mit 12 Zimmern im Belle-Époque-Stil und Cocktailbar. Auswahl des Guide Michelin.",
+     "Íntimo hotel de 4 estrellas en una casa urbana, con 12 habitaciones de aire Belle Époque y coctelería. Selección de la Guía Michelin.",
+     null,
+     null,
+     ""
+    ],
+    [
+     "Hôtel Rohan",
+     "17-19 rue du Maroquin",
+     "4 étoiles dans une rue du quartier de la cathédrale, avec bar et terrasse. Pas de parking sur place.",
+     "Four-star hotel on a street in the cathedral quarter, with a bar and terrace. No on-site parking.",
+     "Viersterrenhotel in een straat in de kathedraalwijk, met bar en terras. Geen parking ter plaatse.",
+     "Vier-Sterne-Hotel in einer Straße des Münsterviertels, mit Bar und Terrasse. Keine Parkplätze am Haus.",
+     "Hotel de 4 estrellas en una calle del barrio de la catedral, con bar y terraza. Sin aparcamiento propio.",
+     null,
+     null,
+     ""
+    ]
+   ],
+   "petitefrance": [
+    [
+     "Les Haras",
+     "23 rue des Glacières",
+     "4 étoiles design dans d’anciennes écuries royales du XVIIIe siècle, avec spa et piscine de 17 mètres. Une Clef au Guide Michelin.",
+     "Four-star design hotel in 18th-century former royal stables, with a spa and 17-metre pool. One Michelin Key.",
+     "Viersterrendesignhotel in voormalige koninklijke stallen uit de 18e eeuw, met spa en zwembad van 17 meter. Eén Michelin-sleutel.",
+     "Vier-Sterne-Designhotel in ehemaligen königlichen Stallungen des 18. Jahrhunderts, mit Spa und 17-Meter-Pool. Ein Michelin Key.",
+     "Hotel de diseño de 4 estrellas en unas antiguas caballerizas reales del siglo XVIII, con spa y piscina de 17 metros. Una Llave Michelin.",
+     null,
+     null,
+     "https://les-haras-hotel.com/fr/"
+    ],
+    [
+     "Régent Petite France",
+     "5 rue des Moulins",
+     "5 étoiles avec spa dans un ancien moulin du XVIIe siècle ; certaines chambres donnent sur les canaux. Sélection du Guide Michelin.",
+     "Five-star hotel with a spa in a 17th-century former mill; some rooms overlook the canals. Michelin Guide selection.",
+     "Vijfsterrenhotel met spa in een voormalige 17e-eeuwse molen; sommige kamers kijken uit op de kanalen. Selectie van de Michelingids.",
+     "Fünf-Sterne-Hotel mit Spa in einer ehemaligen Mühle aus dem 17. Jahrhundert; einige Zimmer mit Blick auf die Kanäle. Auswahl des Guide Michelin.",
+     "Hotel de 5 estrellas con spa en un antiguo molino del siglo XVII; algunas habitaciones dan a los canales. Selección de la Guía Michelin.",
+     null,
+     null,
+     "https://www.regent-petite-france.com/"
+    ],
+    [
+     "Hôtel Tandem",
+     "2 place de la Gare",
+     "4 étoiles écoresponsable à côté de la gare, avec restaurant bio et régional, bar et cave à vins.",
+     "Eco-minded four-star hotel next to the station, with an organic, regional restaurant, bar and wine cellar.",
+     "Milieubewust viersterrenhotel naast het station, met een biologisch streekrestaurant, bar en wijnkelder.",
+     "Umweltbewusstes Vier-Sterne-Hotel neben dem Bahnhof, mit regionalem Bio-Restaurant, Bar und Weinkeller.",
+     "Hotel ecorresponsable de 4 estrellas junto a la estación, con restaurante ecológico y regional, bar y bodega.",
+     null,
+     null,
+     "https://hotel-tandem.fr/"
+    ],
+    [
+     "Graffalgar",
+     "17 rue Déserte",
+     "3 étoiles près de la gare : 38 chambres décorées par des artistes locaux, restaurant et vélos à disposition. Sélection du Guide Michelin.",
+     "Three-star hotel near the station: 38 rooms decorated by local artists, a restaurant and bikes for guests. Michelin Guide selection.",
+     "Driesterrenhotel bij het station: 38 kamers ingericht door lokale kunstenaars, restaurant en fietsen voor de gasten. Selectie van de Michelingids.",
+     "Drei-Sterne-Hotel in Bahnhofsnähe: 38 von lokalen Künstlern gestaltete Zimmer, Restaurant und Räder für Gäste. Auswahl des Guide Michelin.",
+     "Hotel de 3 estrellas cerca de la estación: 38 habitaciones decoradas por artistas locales, restaurante y bicicletas para los huéspedes. Selección de la Guía Michelin.",
+     null,
+     null,
+     ""
+    ]
+   ],
+   "krutenau": [
+    [
+     "Cour du Corbeau – MGallery",
+     "6-8 rue des Couples",
+     "4 étoiles dans un ensemble Renaissance à colombages classé monument historique, autour d’une cour pavée. Sélection du Guide Michelin.",
+     "Four-star hotel in a listed half-timbered Renaissance ensemble around a cobbled courtyard. Michelin Guide selection.",
+     "Viersterrenhotel in een beschermd renaissancecomplex met vakwerk rond een geplaveide binnenplaats. Selectie van de Michelingids.",
+     "Vier-Sterne-Hotel in einem denkmalgeschützten Renaissance-Fachwerkensemble rund um einen gepflasterten Hof. Auswahl des Guide Michelin.",
+     "Hotel de 4 estrellas en un conjunto renacentista protegido, con entramado de madera y patio empedrado. Selección de la Guía Michelin.",
+     48.579353,
+     7.752091,
+     "https://www.cour-corbeau.com/"
+    ],
+    [
+     "Hôtel Beaucour",
+     "5 rue des Bouchers",
+     "4 étoiles avec jardin, terrasse et bar. Parking couvert et location de vélos.",
+     "Four-star hotel with a garden, terrace and bar. Covered parking and bike hire.",
+     "Viersterrenhotel met tuin, terras en bar. Overdekte parking en fietsverhuur.",
+     "Vier-Sterne-Hotel mit Garten, Terrasse und Bar. Überdachte Parkplätze und Fahrradverleih.",
+     "Hotel de 4 estrellas con jardín, terraza y bar. Aparcamiento cubierto y alquiler de bicicletas.",
+     null,
+     null,
+     ""
+    ],
+    [
+     "Hôtel de l’Ill",
+     "8 rue des Bateliers",
+     "3 étoiles avec terrasse, climatisation et ascenseur.",
+     "Three-star hotel with a terrace, air conditioning and a lift.",
+     "Driesterrenhotel met terras, airco en lift.",
+     "Drei-Sterne-Hotel mit Terrasse, Klimaanlage und Aufzug.",
+     "Hotel de 3 estrellas con terraza, aire acondicionado y ascensor.",
+     null,
+     null,
+     ""
+    ]
+   ],
+   "neustadt": [
+    [
+     "Hôtel Régent Contades",
+     "8 avenue de la Liberté",
+     "4 étoiles Art déco sur une avenue de la Neustadt, avec sauna, hammam et bar.",
+     "Four-star Art Deco hotel on an avenue in the Neustadt, with a sauna, steam room and bar.",
+     "Viersterrenhotel in art-decostijl aan een laan in de Neustadt, met sauna, hammam en bar.",
+     "Vier-Sterne-Art-déco-Hotel an einer Allee der Neustadt, mit Sauna, Dampfbad und Bar.",
+     "Hotel art déco de 4 estrellas en una avenida de la Neustadt, con sauna, baño de vapor y bar.",
+     null,
+     null,
+     ""
+    ],
+    [
+     "ibis Styles Strasbourg Centre République",
+     "6 rue de Bitche",
+     "3 étoiles climatisé avec bar et parking. Animaux acceptés.",
+     "Air-conditioned three-star hotel with a bar and parking. Pets welcome.",
+     "Driesterrenhotel met airco, bar en parking. Huisdieren welkom.",
+     "Klimatisiertes Drei-Sterne-Hotel mit Bar und Parkplatz. Haustiere willkommen.",
+     "Hotel de 3 estrellas con aire acondicionado, bar y aparcamiento. Admite mascotas.",
+     48.591193,
+     7.753319,
+     "https://all.accor.com/hotel/c0h9/index.fr.shtml"
+    ],
+    [
+     "ibis budget Strasbourg Centre République",
+     "23A rue Oberlin",
+     "2 étoiles simple et climatisé, avec chambres familiales jusqu’à quatre personnes et local à vélos.",
+     "Simple, air-conditioned two-star hotel with family rooms for up to four and a bike store.",
+     "Eenvoudig tweesterrenhotel met airco, familiekamers voor maximaal vier personen en een fietsenberging.",
+     "Einfaches, klimatisiertes Zwei-Sterne-Hotel mit Familienzimmern für bis zu vier Personen und Fahrradraum.",
+     "Hotel sencillo de 2 estrellas con aire acondicionado, habitaciones familiares para hasta cuatro personas y local para bicicletas.",
+     48.591522,
+     7.754599,
+     "https://all.accor.com/hotel/B6A3/index.fr.shtml"
+    ]
+   ],
+   "robertsau": [
+    [
+     "Château de Pourtalès",
+     "161 rue Mélanie",
+     "3 étoiles de 25 chambres dans un château à la Robertsau, avec jardin, sauna et parking gratuit.",
+     "Three-star hotel with 25 rooms in a château in Robertsau, with a garden, sauna and free parking.",
+     "Driesterrenhotel met 25 kamers in een kasteel in Robertsau, met tuin, sauna en gratis parking.",
+     "Drei-Sterne-Hotel mit 25 Zimmern in einem Schloss in der Robertsau, mit Garten, Sauna und kostenlosem Parkplatz.",
+     "Hotel de 3 estrellas con 25 habitaciones en un castillo de la Robertsau, con jardín, sauna y aparcamiento gratuito.",
+     null,
+     null,
+     ""
+    ],
+    [
+     "Residence Inn by Marriott Strasbourg",
+     "4-6 boulevard de Dresde",
+     "4 étoiles au Wacken : suites avec cuisine, salle de sport et restaurant sur le toit.",
+     "Four-star hotel in Wacken: suites with kitchens, a gym and a rooftop restaurant.",
+     "Viersterrenhotel in de wijk Wacken: suites met keuken, fitnessruimte en restaurant op het dak.",
+     "Vier-Sterne-Hotel im Viertel Wacken: Suiten mit Küche, Fitnessraum und Restaurant auf dem Dach.",
+     "Hotel de 4 estrellas en Wacken: suites con cocina, gimnasio y restaurante en la azotea.",
+     48.599003,
+     7.76196,
+     "https://www.marriott.com/fr/hotels/sxbri-residence-inn-strasbourg/overview/"
+    ]
+   ],
+   "neudorf": [
+    [
+     "Aloft Strasbourg City Centre",
+     "2 avenue du Rhin",
+     "4 étoiles contemporain avec bar et salle de sport. Pas de parking sur place.",
+     "Contemporary four-star hotel with a bar and gym. No on-site parking.",
+     "Eigentijds viersterrenhotel met bar en fitnessruimte. Geen parking ter plaatse.",
+     "Modernes Vier-Sterne-Hotel mit Bar und Fitnessraum. Keine Parkplätze am Haus.",
+     "Hotel contemporáneo de 4 estrellas con bar y gimnasio. Sin aparcamiento propio.",
+     48.5731,
+     7.755583,
+     "https://www.marriott.com/fr/hotels/sxbal-aloft-strasbourg-city-centre/"
+    ],
+    [
+     "ibis Styles Strasbourg Avenue du Rhin",
+     "29 avenue Aristide Briand",
+     "3 étoiles climatisé avec terrasse, bar ouvert jour et nuit et parking souterrain.",
+     "Air-conditioned three-star hotel with a terrace, round-the-clock bar and underground parking.",
+     "Driesterrenhotel met airco, terras, dag en nacht geopende bar en ondergrondse parking.",
+     "Klimatisiertes Drei-Sterne-Hotel mit Terrasse, rund um die Uhr geöffneter Bar und Tiefgarage.",
+     "Hotel de 3 estrellas con aire acondicionado, terraza, bar abierto día y noche y aparcamiento subterráneo.",
+     48.569196,
+     7.777569,
+     "https://all.accor.com/hotel/9568/index.fr.shtml"
+    ]
+   ],
+   "meinau": [
+    [
+     "ibis Styles Strasbourg Stade de la Meinau",
+     "222 avenue de Colmar",
+     "3 étoiles climatisé avec terrasse, bar, salle de sport et parking.",
+     "Air-conditioned three-star hotel with a terrace, bar, gym and parking.",
+     "Driesterrenhotel met airco, terras, bar, fitnessruimte en parking.",
+     "Klimatisiertes Drei-Sterne-Hotel mit Terrasse, Bar, Fitnessraum und Parkplatz.",
+     "Hotel de 3 estrellas con aire acondicionado, terraza, bar, gimnasio y aparcamiento.",
+     48.55611,
+     7.746123,
+     "https://all.accor.com/hotel/6202/index.fr.shtml"
+    ]
+   ],
+   "schiltigheim": [
+    [
+     "Au Merlenchanteur",
+     "10 rue Principale",
+     "Maison d’hôtes de deux chambres avec coin cuisine. Petit-déjeuner local en supplément.",
+     "Two-room guest house with kitchen facilities. Local breakfast available at extra cost.",
+     "Gastenverblijf met twee kamers en kookgelegenheid. Ontbijt met streekproducten tegen betaling.",
+     "Gästehaus mit zwei Zimmern und Kochgelegenheit. Regionales Frühstück gegen Aufpreis.",
+     "Casa de huéspedes de dos habitaciones con cocina. Desayuno local con suplemento.",
+     null,
+     null,
+     ""
+    ],
+    [
+     "Holiday Inn Strasbourg – Nord",
+     "2 avenue de l’Europe",
+     "4 étoiles dans l’Espace Européen de l’Entreprise, avec restaurant, terrasse, salle de sport et parking gratuit.",
+     "Four-star hotel in the Espace Européen de l’Entreprise business park, with a restaurant, terrace, gym and free parking.",
+     "Viersterrenhotel in het bedrijvenpark Espace Européen de l’Entreprise, met restaurant, terras, fitnessruimte en gratis parking.",
+     "Vier-Sterne-Hotel im Gewerbepark Espace Européen de l’Entreprise, mit Restaurant, Terrasse, Fitnessraum und kostenlosem Parkplatz.",
+     "Hotel de 4 estrellas en el parque empresarial Espace Européen de l’Entreprise, con restaurante, terraza, gimnasio y aparcamiento gratuito.",
+     null,
+     null,
+     ""
+    ]
+   ],
+   "illkirch": [
+    [
+     "7Hotel&Spa",
+     "550 boulevard Sébastien Brant",
+     "4 étoiles avec piscine intérieure, sauna, hammam, brasserie et parking gratuit. Distingué par Gault&Millau.",
+     "Four-star hotel with an indoor pool, sauna, steam room, brasserie and free parking. Recognised by Gault&Millau.",
+     "Viersterrenhotel met binnenzwembad, sauna, hammam, brasserie en gratis parking. Onderscheiden door Gault&Millau.",
+     "Vier-Sterne-Hotel mit Hallenbad, Sauna, Dampfbad, Brasserie und kostenlosem Parkplatz. Von Gault&Millau ausgezeichnet.",
+     "Hotel de 4 estrellas con piscina cubierta, sauna, baño de vapor, brasserie y aparcamiento gratuito. Distinguido por Gault&Millau.",
+     null,
+     null,
+     "https://7hotel.fr/"
+    ],
+    [
+     "La Stoob",
+     "271 route de Lyon",
+     "Chambres d’hôtes avec cuisine à disposition et parking privé gratuit. Animaux acceptés.",
+     "Bed and breakfast with a kitchen for guests and free private parking. Pets welcome.",
+     "B&B met keuken voor de gasten en gratis privéparking. Huisdieren welkom.",
+     "Gästezimmer mit Küche zur Mitbenutzung und kostenlosem Privatparkplatz. Haustiere willkommen.",
+     "Casa de huéspedes con cocina a disposición y aparcamiento privado gratuito. Admite mascotas.",
+     null,
+     null,
+     ""
+    ]
+   ]
+  }
+ },
+ "toulouse": {
+  "mois": "2026-12",
+  "C": {
+   "capitole": [
+    [
+     "Le Grand Balcon",
+     "8-10 rue Romiguières",
+     "Hôtel design 5 étoiles tout près de la place du Capitole, ancienne pension des pilotes de l’Aéropostale. Sélection du Guide Michelin.",
+     "Five-star design hotel just off Place du Capitole, once home to the Aéropostale pilots. Michelin Guide selection.",
+     "Designhotel met vijf sterren vlak bij de Place du Capitole, ooit het logement van de Aéropostale-piloten. Selectie van de Michelin Gids.",
+     "Fünf-Sterne-Designhotel nahe der Place du Capitole, einst Unterkunft der Aéropostale-Piloten. Auswahl des Guide Michelin.",
+     "Hotel de diseño de cinco estrellas junto a la Place du Capitole, antigua residencia de los pilotos de la Aéropostale. Selección de la Guía Michelin.",
+     null,
+     null,
+     "https://grandbalconhotel.com/en/"
+    ],
+    [
+     "Maison Soclo",
+     "34 bis rue Valade",
+     "Hôtel-boutique 5 étoiles de 16 chambres dans une demeure du XVIIIe siècle, avec jardin et piscine en saison. Une Clef au Guide Michelin.",
+     "Five-star boutique hotel with 16 rooms in an 18th-century house, with a garden and seasonal pool. One Michelin Key.",
+     "Boetiekhotel met vijf sterren en 16 kamers in een 18e-eeuws pand, met tuin en zwembad in het seizoen. Eén Michelin-sleutel.",
+     "Fünf-Sterne-Boutiquehotel mit 16 Zimmern in einem Haus aus dem 18. Jahrhundert, mit Garten und saisonalem Pool. Ein Michelin Key.",
+     "Hotel boutique de cinco estrellas con 16 habitaciones en una casa del siglo XVIII, con jardín y piscina de temporada. Una Llave Michelin.",
+     43.60536,
+     1.43826,
+     "https://www.soclo.fr/en/"
+    ],
+    [
+     "Hôtel Albert 1er",
+     "8 rue Rivals",
+     "Hôtel 3 étoiles à taille humaine, près du métro Capitole. Location de vélos et parking à vélos.",
+     "Modest-sized three-star hotel near Capitole metro station. Bike hire and bike parking.",
+     "Kleinschalig driesterrenhotel bij metrostation Capitole. Fietsverhuur en fietsenstalling.",
+     "Überschaubares Drei-Sterne-Hotel nahe der Metrostation Capitole. Fahrradverleih und Fahrradstellplätze.",
+     "Hotel de tres estrellas de tamaño humano, cerca del metro Capitole. Alquiler y aparcamiento de bicicletas.",
+     null,
+     null,
+     "https://hotel-albert1.com/en/"
+    ]
+   ],
+   "carmes": [
+    [
+     "La Cour des Consuls Hotel & Spa",
+     "46 rue des Couteliers",
+     "Hôtel 5 étoiles MGallery dans deux anciens hôtels particuliers des Carmes. Spa, bar et voiturier.",
+     "Five-star MGallery hotel in two historic townhouses in the Carmes district. Spa, bar and valet parking.",
+     "Vijfsterrenhotel van MGallery in twee historische herenhuizen in de wijk Carmes. Spa, bar en valetparking.",
+     "Fünf-Sterne-Hotel von MGallery in zwei historischen Stadtpalais im Viertel Carmes. Spa, Bar und Parkservice.",
+     "Hotel MGallery de cinco estrellas en dos antiguas casas señoriales del barrio de Carmes. Spa, bar y aparcacoches.",
+     43.599411,
+     1.441731,
+     "https://all.accor.com/hotel/A086/index.fr.shtml"
+    ],
+    [
+     "OVYO Hôtel",
+     "22 descente de la Halle aux Poissons",
+     "Hôtel 4 étoiles dans une ruelle du vieux Toulouse, près de la Garonne. Salle de sport et parking privé.",
+     "Four-star hotel on a lane in old Toulouse, close to the Garonne. Gym and private parking.",
+     "Viersterrenhotel in een straatje van het oude Toulouse, vlak bij de Garonne. Fitnessruimte en privéparking.",
+     "Vier-Sterne-Hotel in einer Gasse der Altstadt, nahe der Garonne. Fitnessraum und eigener Parkplatz.",
+     "Hotel de cuatro estrellas en una callejuela del casco antiguo, cerca del Garona. Gimnasio y aparcamiento privado.",
+     43.599388,
+     1.44109,
+     "https://ovyo-hotel.com/"
+    ]
+   ],
+   "saintcyprien": [
+    [
+     "Aparthotel Adagio Toulouse Centre La Grave",
+     "24 rue du Pont Saint-Pierre",
+     "Appart’hôtel 4 étoiles à deux pas du métro Saint-Cyprien – République. Salle de sport et parking.",
+     "Four-star aparthotel a short walk from Saint-Cyprien – République metro station. Gym and parking.",
+     "Aparthotel met vier sterren op wandelafstand van metrostation Saint-Cyprien – République. Fitnessruimte en parking.",
+     "Vier-Sterne-Aparthotel, wenige Schritte von der Metrostation Saint-Cyprien – République. Fitnessraum und Parkplatz.",
+     "Apartahotel de cuatro estrellas a pocos pasos del metro Saint-Cyprien – République. Gimnasio y aparcamiento.",
+     43.599738,
+     1.432924,
+     "https://all.accor.com/hotel/B6Z1/index.fr.shtml"
+    ],
+    [
+     "Aparthotel Adagio Access Toulouse Saint-Cyprien",
+     "37 ter avenue Étienne-Billières",
+     "Appart’hôtel 3 étoiles avec bus et métro au pied de l’immeuble. Parking intérieur sur réservation.",
+     "Three-star aparthotel with buses and the metro on the doorstep. Indoor parking can be booked.",
+     "Aparthotel met drie sterren, met bus en metro voor de deur. Overdekte parking op reservatie.",
+     "Drei-Sterne-Aparthotel mit Bus und Metro direkt vor der Tür. Parkplätze im Haus auf Reservierung.",
+     "Apartahotel de tres estrellas con autobús y metro en la puerta. Aparcamiento interior con reserva previa.",
+     43.597122,
+     1.426929,
+     "https://all.accor.com/hotel/8399/index.fr.shtml"
+    ]
+   ],
+   "matabiau": [
+    [
+     "Mama Shelter Toulouse",
+     "54-56 boulevard Lazare-Carnot",
+     "Hôtel 4 étoiles festif dans un ancien cinéma, avec restaurant, petite salle de projection et toit-terrasse. Sélection du Guide Michelin.",
+     "Lively four-star hotel in a former cinema, with a restaurant, small screening room and rooftop terrace. Michelin Guide selection.",
+     "Levendig viersterrenhotel in een oude bioscoop, met restaurant, filmzaaltje en dakterras. Selectie van de Michelin Gids.",
+     "Lebhaftes Vier-Sterne-Hotel in einem ehemaligen Kino, mit Restaurant, kleinem Kinosaal und Dachterrasse. Auswahl des Guide Michelin.",
+     "Animado hotel de cuatro estrellas en un antiguo cine, con restaurante, pequeña sala de proyección y azotea. Selección de la Guía Michelin.",
+     43.605414,
+     1.449934,
+     "https://fr.mamashelter.com/toulouse/"
+    ],
+    [
+     "Hôtel Les Capitouls Toulouse Centre",
+     "29 allées Jean-Jaurès",
+     "Hôtel-boutique 4 étoiles au décor inspiré du Manchester musical des années 1980, à deux minutes du métro Jean-Jaurès. Sélection du Guide Michelin.",
+     "Four-star boutique hotel inspired by Manchester’s 1980s music scene, two minutes from Jean-Jaurès metro station. Michelin Guide selection.",
+     "Boetiekhotel met vier sterren, geïnspireerd op de muziekscene van Manchester in de jaren 80, op twee minuten van metrostation Jean-Jaurès. Selectie van de Michelin Gids.",
+     "Vier-Sterne-Boutiquehotel im Geist der Musikszene Manchesters der 1980er, zwei Minuten von der Metrostation Jean-Jaurès. Auswahl des Guide Michelin.",
+     "Hotel boutique de cuatro estrellas inspirado en la escena musical de Mánchester de los años 80, a dos minutos del metro Jean-Jaurès. Selección de la Guía Michelin.",
+     null,
+     null,
+     ""
+    ],
+    [
+     "Alfred Hotels Toulouse Centre Wilson",
+     "17 rue Castellane",
+     "Hôtel 3 étoiles rénové, près du métro Jean-Jaurès, au croisement des lignes A et B.",
+     "Refurbished three-star hotel near Jean-Jaurès metro station, where lines A and B meet.",
+     "Gerenoveerd driesterrenhotel bij metrostation Jean-Jaurès, waar lijnen A en B samenkomen.",
+     "Renoviertes Drei-Sterne-Hotel nahe der Metrostation Jean-Jaurès, wo sich die Linien A und B kreuzen.",
+     "Hotel de tres estrellas renovado, cerca del metro Jean-Jaurès, donde se cruzan las líneas A y B.",
+     null,
+     null,
+     "https://alfredhotels.com/fr/hotel/toulouse/toulouse-centre-wilson"
+    ]
+   ],
+   "compans": [
+    [
+     "Mercure Toulouse Centre Compans",
+     "8 esplanade Compans-Caffarelli",
+     "Hôtel 4 étoiles avec le métro au pied de l’immeuble. Salle de sport, bar et parking privé.",
+     "Four-star hotel with the metro on the doorstep. Gym, bar and private parking.",
+     "Viersterrenhotel met de metro voor de deur. Fitnessruimte, bar en privéparking.",
+     "Vier-Sterne-Hotel mit der Metro direkt vor der Tür. Fitnessraum, Bar und eigener Parkplatz.",
+     "Hotel de cuatro estrellas con el metro en la puerta. Gimnasio, bar y aparcamiento privado.",
+     43.610705,
+     1.434822,
+     "https://all.accor.com/hotel/1585/index.fr.shtml"
+    ],
+    [
+     "Appart’hôtel Odalys City Compans Caffarelli",
+     "39 rue du Béarnais",
+     "Appart’hôtel 3 étoiles avec kitchenettes, terrasse et laverie. Réception ouverte jour et nuit.",
+     "Three-star aparthotel with kitchenettes, a terrace and a laundry room. Reception open day and night.",
+     "Aparthotel met drie sterren, met kitchenettes, terras en wasruimte. Receptie dag en nacht open.",
+     "Drei-Sterne-Aparthotel mit Kochnischen, Terrasse und Waschküche. Rezeption rund um die Uhr besetzt.",
+     "Apartahotel de tres estrellas con cocina básica, terraza y lavandería. Recepción abierta día y noche.",
+     null,
+     null,
+     ""
+    ]
+   ],
+   "montaudran": [
+    [
+     "ibis Styles Toulouse Cité de l’Espace",
+     "19 avenue Marcel-Dassault",
+     "Hôtel 3 étoiles du parc d’activités de la Plaine, côté Cité de l’espace. Piscine extérieure et parking gratuit.",
+     "Three-star hotel in the La Plaine business park, on the Cité de l’espace side of town. Outdoor pool and free parking.",
+     "Driesterrenhotel in het bedrijvenpark La Plaine, aan de kant van de Cité de l’espace. Buitenzwembad en gratis parking.",
+     "Drei-Sterne-Hotel im Gewerbepark La Plaine, auf der Seite der Cité de l’espace. Außenpool und kostenloser Parkplatz.",
+     "Hotel de tres estrellas en el parque empresarial La Plaine, por la zona de la Cité de l’espace. Piscina exterior y aparcamiento gratuito.",
+     43.577906,
+     1.496384,
+     "https://all.accor.com/hotel/7476/index.fr.shtml"
+    ]
+   ],
+   "blagnac": [
+    [
+     "Mercure Toulouse Aéroport Blagnac",
+     "4 rue Dieudonné-Costes",
+     "Hôtel 4 étoiles à quelques minutes à pied de l’aéroport. Restaurant, salle de sport et parking.",
+     "Four-star hotel a few minutes’ walk from the airport. Restaurant, gym and parking.",
+     "Viersterrenhotel op enkele minuten wandelen van de luchthaven. Restaurant, fitnessruimte en parking.",
+     "Vier-Sterne-Hotel, wenige Gehminuten vom Flughafen. Restaurant, Fitnessraum und Parkplatz.",
+     "Hotel de cuatro estrellas a pocos minutos a pie del aeropuerto. Restaurante, gimnasio y aparcamiento.",
+     43.631424,
+     1.379918,
+     "https://all.accor.com/hotel/B9J4/index.fr.shtml"
+    ],
+    [
+     "ibis Styles Toulouse-Blagnac Aéroport",
+     "45 rue de Bordebasse",
+     "Hôtel 3 étoiles à dix minutes à pied du tramway. Bar, parking et bornes de recharge électrique.",
+     "Three-star hotel ten minutes’ walk from the tram. Bar, parking and electric charging points.",
+     "Driesterrenhotel op tien minuten wandelen van de tram. Bar, parking en laadpalen.",
+     "Drei-Sterne-Hotel, zehn Gehminuten von der Tram. Bar, Parkplatz und Ladestationen.",
+     "Hotel de tres estrellas a diez minutos a pie del tranvía. Bar, aparcamiento y puntos de recarga eléctrica.",
+     43.637997,
+     1.375188,
+     "https://all.accor.com/hotel/A5I1/index.fr.shtml"
+    ]
+   ]
+  }
+ },
+ "bordeaux": {
+  "mois": "2026-12",
+  "C": {
+   "centre": [
+    [
+     "InterContinental Bordeaux – Le Grand Hôtel",
+     "2-5 place de la Comédie",
+     "Hôtel historique face au Grand-Théâtre, avec spa Guerlain et bar sur le toit en été. Sélection du Guide Michelin.",
+     "Historic hotel facing the Grand Théâtre, with a Guerlain spa and a summer rooftop bar. In the Michelin Guide selection.",
+     "Historisch hotel tegenover het Grand Théâtre, met Guerlain-spa en in de zomer een dakbar. In de selectie van de Michelingids.",
+     "Historisches Hotel gegenüber dem Grand Théâtre, mit Guerlain-Spa und Dachbar im Sommer. In der Auswahl des Guide Michelin.",
+     "Hotel histórico frente al Grand Théâtre, con spa Guerlain y bar en la azotea en verano. En la selección de la Guía Michelin.",
+     44.84241,
+     -0.57492,
+     ""
+    ],
+    [
+     "Villas Foch",
+     "25 cours du Maréchal Foch",
+     "Petit hôtel 5 étoiles dans un immeuble du XIXe siècle, avec piscine intérieure chauffée et sauna. Sélection du Guide Michelin.",
+     "Small five-star hotel in a 19th-century building, with a heated indoor pool and sauna. In the Michelin Guide selection.",
+     "Klein vijfsterrenhotel in een 19e-eeuws pand, met verwarmd binnenzwembad en sauna. In de selectie van de Michelingids.",
+     "Kleines Fünf-Sterne-Hotel in einem Gebäude aus dem 19. Jahrhundert, mit beheiztem Innenpool und Sauna. In der Auswahl des Guide Michelin.",
+     "Pequeño hotel de cinco estrellas en un edificio del siglo XIX, con piscina interior climatizada y sauna. En la selección de la Guía Michelin.",
+     44.84727,
+     -0.57543,
+     "https://www.villasfoch.fr"
+    ],
+    [
+     "Hôtel Majestic",
+     "2 rue de Condé",
+     "Hôtel 4 étoiles de 45 chambres et suites, près du Grand-Théâtre. Labellisé Clef Verte.",
+     "Four-star hotel with 45 rooms and suites near the Grand Théâtre. Green Key certified.",
+     "Viersterrenhotel met 45 kamers en suites vlak bij het Grand Théâtre. Green Key-label.",
+     "Vier-Sterne-Hotel mit 45 Zimmern und Suiten nahe dem Grand Théâtre. Mit Green-Key-Siegel.",
+     "Hotel de cuatro estrellas con 45 habitaciones y suites, cerca del Grand Théâtre. Certificado Green Key.",
+     null,
+     null,
+     "http://www.hotel-majestic.com"
+    ]
+   ],
+   "saintpierre": [
+    [
+     "Quality Hotel Bordeaux Centre",
+     "27 rue du Parlement Sainte-Catherine",
+     "Hôtel 3 étoiles de 86 chambres avec ascenseur, au cœur du vieux Bordeaux. Parking public à proximité.",
+     "Three-star hotel with 86 rooms and a lift, in the heart of old Bordeaux. Public car park nearby.",
+     "Driesterrenhotel met 86 kamers en lift, in het hart van het oude Bordeaux. Openbare parking in de buurt.",
+     "Drei-Sterne-Hotel mit 86 Zimmern und Aufzug, mitten in der Altstadt. Öffentliches Parkhaus in der Nähe.",
+     "Hotel de tres estrellas con 86 habitaciones y ascensor, en pleno casco antiguo. Aparcamiento público cercano.",
+     null,
+     null,
+     "https://www.choicehotels.com/fr-us/france/bordeaux/quality-inn-hotels/fr160"
+    ]
+   ],
+   "chartrons": [
+    [
+     "Mondrian Bordeaux Les Carmes",
+     "81 cours du Médoc",
+     "Hôtel 5 étoiles dans une ancienne maison de vin, décoré par Philippe Starck, avec spa et piscine. Sélection du Guide Michelin.",
+     "Five-star hotel in a former wine merchant’s house, designed by Philippe Starck, with a spa and pool. In the Michelin Guide selection.",
+     "Vijfsterrenhotel in een voormalig wijnhuis, ingericht door Philippe Starck, met spa en zwembad. In de selectie van de Michelingids.",
+     "Fünf-Sterne-Hotel in einem ehemaligen Weinhandelshaus, gestaltet von Philippe Starck, mit Spa und Pool. In der Auswahl des Guide Michelin.",
+     "Hotel de cinco estrellas en una antigua casa de vinos, diseñado por Philippe Starck, con spa y piscina. En la selección de la Guía Michelin.",
+     null,
+     null,
+     "https://book.ennismore.com/hotels/mondrian/bordeaux"
+    ],
+    [
+     "Hôtel Indigo Bordeaux Centre Chartrons",
+     "18 parvis des Chartrons",
+     "Hôtel de 100 chambres à deux pas de la Garonne, avec restaurant de la mer sur le toit et parking. Sélection du Guide Michelin.",
+     "100-room hotel a short walk from the Garonne, with a rooftop seafood restaurant and parking. In the Michelin Guide selection.",
+     "Hotel met 100 kamers vlak bij de Garonne, met visrestaurant op het dak en parking. In de selectie van de Michelingids.",
+     "Hotel mit 100 Zimmern unweit der Garonne, mit Fischrestaurant auf dem Dach und Parkplatz. In der Auswahl des Guide Michelin.",
+     "Hotel de 100 habitaciones a un paso del Garona, con restaurante marinero en la azotea y aparcamiento. En la selección de la Guía Michelin.",
+     44.8499643,
+     -0.5708221,
+     ""
+    ],
+    [
+     "L’Esprit des Chartrons",
+     "17 bis rue Borie",
+     "Maison d’hôtes de 3 chambres, à quelques minutes à pied du tram Chartrons. Parking sur place en supplément.",
+     "Three-room B&B a few minutes’ walk from the Chartrons tram stop. On-site parking at extra cost.",
+     "B&B met 3 kamers, op enkele minuten wandelen van tramhalte Chartrons. Parking ter plaatse tegen betaling.",
+     "Pension mit 3 Zimmern, wenige Gehminuten von der Tramhaltestelle Chartrons. Parkplatz am Haus gegen Aufpreis.",
+     "Casa de huéspedes con 3 habitaciones, a pocos minutos a pie del tranvía Chartrons. Aparcamiento propio de pago.",
+     null,
+     null,
+     ""
+    ]
+   ],
+   "bassins": [
+    [
+     "Renaissance Bordeaux",
+     "16 rue de Gironde",
+     "Hôtel 4 étoiles ouvert en 2021 dans le quartier des Bassins à flot, avec piscine et salle de fitness.",
+     "Four-star hotel opened in 2021 in the Bassins à Flot district, with a pool and gym.",
+     "Viersterrenhotel uit 2021 in de wijk Bassins à Flot, met zwembad en fitnessruimte.",
+     "Vier-Sterne-Hotel von 2021 im Viertel Bassins à Flot, mit Pool und Fitnessraum.",
+     "Hotel de cuatro estrellas abierto en 2021 en el barrio de Bassins à Flot, con piscina y gimnasio.",
+     null,
+     null,
+     "https://www.marriott.com/fr/hotels/bodbr-renaissance-bordeaux-hotel/overview/"
+    ]
+   ],
+   "bastide": [
+    [
+     "Le Clos des Queyries",
+     "38 rue André Degain",
+     "Maison d’hôtes de 5 chambres dans une demeure du XVIIIe siècle, au milieu d’un parc arboré. Parking payant.",
+     "Five-room B&B in an 18th-century house set in wooded grounds. Paid parking.",
+     "B&B met 5 kamers in een 18e-eeuws landhuis, in een park met bomen. Betalende parking.",
+     "Pension mit 5 Zimmern in einem Anwesen aus dem 18. Jahrhundert, umgeben von einem baumbestandenen Park. Parkplatz gegen Gebühr.",
+     "Casa de huéspedes con 5 habitaciones en una casona del siglo XVIII, en un parque arbolado. Aparcamiento de pago.",
+     null,
+     null,
+     ""
+    ],
+    [
+     "ibis Bordeaux Centre Bastide",
+     "16 allée Serr",
+     "Hôtel 3 étoiles rive droite, à quelques minutes à pied des trams A et E. Parking couvert payant.",
+     "Three-star hotel on the right bank, a few minutes’ walk from tram lines A and E. Paid covered parking.",
+     "Driesterrenhotel op de rechteroever, op enkele minuten wandelen van tram A en E. Overdekte betaalparking.",
+     "Drei-Sterne-Hotel am rechten Ufer, wenige Gehminuten von den Tramlinien A und E. Überdachter Parkplatz gegen Gebühr.",
+     "Hotel de tres estrellas en la orilla derecha, a pocos minutos a pie de los tranvías A y E. Aparcamiento cubierto de pago.",
+     44.843083,
+     -0.559133,
+     "https://all.accor.com/hotel/6177/index.fr.shtml"
+    ]
+   ],
+   "victoire": [
+    [
+     "La Zoologie",
+     "151 cours de la Marne",
+     "Hôtel 4 étoiles dans l’ancien institut de zoologie, avec spa, restaurant et terrasse sur le toit en été. Sélection du Guide Michelin.",
+     "Four-star hotel in the former zoology institute, with a spa, restaurant and summer roof terrace. In the Michelin Guide selection.",
+     "Viersterrenhotel in het vroegere instituut voor zoölogie, met spa, restaurant en in de zomer een dakterras. In de selectie van de Michelingids.",
+     "Vier-Sterne-Hotel im ehemaligen Zoologischen Institut, mit Spa, Restaurant und Dachterrasse im Sommer. In der Auswahl des Guide Michelin.",
+     "Hotel de cuatro estrellas en el antiguo instituto de zoología, con spa, restaurante y terraza en la azotea en verano. En la selección de la Guía Michelin.",
+     null,
+     null,
+     "https://www.hotelzoologie.com/fr/"
+    ],
+    [
+     "Hôtel Life Bordeaux Gare",
+     "34 rue de Tauzia",
+     "Hôtel 2 étoiles entre les Capucins et la gare Saint-Jean. Parking couvert payant, sur réservation.",
+     "Two-star hotel between Les Capucins and Saint-Jean station. Paid covered parking, to be booked ahead.",
+     "Tweesterrenhotel tussen Les Capucins en het station Saint-Jean. Overdekte betaalparking, te reserveren.",
+     "Zwei-Sterne-Hotel zwischen Les Capucins und dem Bahnhof Saint-Jean. Überdachter Parkplatz gegen Gebühr, mit Reservierung.",
+     "Hotel de dos estrellas entre Les Capucins y la estación Saint-Jean. Aparcamiento cubierto de pago, con reserva.",
+     null,
+     null,
+     ""
+    ]
+   ],
+   "saintjean": [
+    [
+     "Hôtel 56",
+     "56 quai de Paludate",
+     "Hôtel de 89 chambres sur les quais, avec œuvres d’Hervé Di Rosa et terrasse panoramique au 6e étage. Sélection du Guide Michelin.",
+     "89-room hotel on the riverfront, with art by Hervé Di Rosa and a sixth-floor terrace with views. In the Michelin Guide selection.",
+     "Hotel met 89 kamers aan de kade, met werk van Hervé Di Rosa en een panoramaterras op de zesde verdieping. In de selectie van de Michelingids.",
+     "Hotel mit 89 Zimmern am Flussufer, mit Werken von Hervé Di Rosa und Aussichtsterrasse im sechsten Stock. In der Auswahl des Guide Michelin.",
+     "Hotel de 89 habitaciones junto al río, con obras de Hervé Di Rosa y terraza panorámica en la sexta planta. En la selección de la Guía Michelin.",
+     44.827773,
+     -0.552404,
+     "https://all.accor.com/hotel/C6L0/index.fr.shtml"
+    ],
+    [
+     "Mercure Bordeaux Centre Gare Atlantic",
+     "69 rue Eugène Le Roy",
+     "Hôtel 4 étoiles près de la gare Saint-Jean, à une minute à pied du tram. Parking public payant dans la rue.",
+     "Four-star hotel near Saint-Jean station, a minute’s walk from the tram. Paid public car park on the same street.",
+     "Viersterrenhotel bij het station Saint-Jean, op een minuut wandelen van de tram. Openbare betaalparking in de straat.",
+     "Vier-Sterne-Hotel nahe dem Bahnhof Saint-Jean, eine Gehminute von der Tram. Öffentliches Parkhaus in der Straße, gebührenpflichtig.",
+     "Hotel de cuatro estrellas cerca de la estación Saint-Jean, a un minuto a pie del tranvía. Aparcamiento público de pago en la calle.",
+     44.825893,
+     -0.557473,
+     "https://all.accor.com/hotel/B3F7/index.fr.shtml"
+    ],
+    [
+     "ibis Styles Bordeaux Centre Gare",
+     "6-8 rue Charles Domercq",
+     "Hôtel 3 étoiles à 100 mètres de la gare Saint-Jean et du tram. Parking souterrain payant, sur réservation.",
+     "Three-star hotel 100 metres from Saint-Jean station and the tram. Paid underground parking, to be booked ahead.",
+     "Driesterrenhotel op 100 meter van het station Saint-Jean en de tram. Ondergrondse betaalparking, te reserveren.",
+     "Drei-Sterne-Hotel, 100 Meter vom Bahnhof Saint-Jean und der Tram entfernt. Tiefgarage gegen Gebühr, mit Reservierung.",
+     "Hotel de tres estrellas a 100 metros de la estación Saint-Jean y del tranvía. Aparcamiento subterráneo de pago, con reserva.",
+     44.828773,
+     -0.55553,
+     "https://all.accor.com/hotel/C1R6/index.fr.shtml"
+    ]
+   ],
+   "lac": [
+    [
+     "Pullman Bordeaux Lac",
+     "avenue Jean-Gabriel Domergue",
+     "Hôtel 4 étoiles près du lac, avec restaurant et salle de fitness. Tram C vers le centre, face à l’hôtel.",
+     "Four-star hotel near the lake, with a restaurant and gym. Tram C to the centre stops opposite.",
+     "Viersterrenhotel bij het meer, met restaurant en fitnessruimte. Tram C naar het centrum stopt tegenover het hotel.",
+     "Vier-Sterne-Hotel nahe dem See, mit Restaurant und Fitnessraum. Tram C ins Zentrum hält gegenüber.",
+     "Hotel de cuatro estrellas cerca del lago, con restaurante y gimnasio. El tranvía C al centro para enfrente.",
+     44.889686,
+     -0.566151,
+     "https://all.accor.com/hotel/0669/index.fr.shtml"
+    ],
+    [
+     "Novotel Bordeaux Lac",
+     "avenue Jean-Gabriel Domergue",
+     "Hôtel 4 étoiles avec parking, près du lac. Arrêt de tram devant l’hôtel, direct pour le centre.",
+     "Four-star hotel with parking, near the lake. Tram stop outside, direct to the centre.",
+     "Viersterrenhotel met parking, bij het meer. Tramhalte voor de deur, rechtstreeks naar het centrum.",
+     "Vier-Sterne-Hotel mit Parkplatz, nahe dem See. Tramhaltestelle vor der Tür, direkt ins Zentrum.",
+     "Hotel de cuatro estrellas con aparcamiento, cerca del lago. Parada de tranvía en la puerta, directo al centro.",
+     44.890755,
+     -0.565941,
+     "https://all.accor.com/hotel/0403/index.fr.shtml"
+    ]
+   ],
+   "merignac": [
+    [
+     "greet Hôtel Bordeaux Aéroport",
+     "99 avenue John Fitzgerald Kennedy",
+     "Hôtel 2 étoiles dans le secteur de l’aéroport, avec parking sécurisé gratuit.",
+     "Two-star hotel in the airport area, with free secure parking.",
+     "Tweesterrenhotel in de buurt van de luchthaven, met gratis beveiligde parking.",
+     "Zwei-Sterne-Hotel im Flughafengebiet, mit kostenlosem gesichertem Parkplatz.",
+     "Hotel de dos estrellas en la zona del aeropuerto, con aparcamiento vigilado gratuito.",
+     44.835321,
+     -0.690203,
+     "https://all.accor.com/hotel/B7B1/index.fr.shtml"
+    ],
+    [
+     "Mercure Bordeaux Aéroport",
+     "1 avenue Charles Lindbergh",
+     "Hôtel 4 étoiles avec parking privé et navette gratuite pour l’aéroport. Tram F à 100 mètres.",
+     "Four-star hotel with private parking and a free airport shuttle. Tram F is 100 metres away.",
+     "Viersterrenhotel met privéparking en gratis pendelbus naar de luchthaven. Tram F op 100 meter.",
+     "Vier-Sterne-Hotel mit eigenem Parkplatz und kostenlosem Flughafenshuttle. Tram F in 100 Metern Entfernung.",
+     "Hotel de cuatro estrellas con aparcamiento privado y traslado gratuito al aeropuerto. Tranvía F a 100 metros.",
+     44.835513,
+     -0.691978,
+     "https://all.accor.com/hotel/1508/index.fr.shtml"
+    ]
+   ]
+  }
+ },
+ "nantes": {
+  "mois": "2026-12",
+  "C": {
+   "centre": [
+    [
+     "Hôtel La Pérouse",
+     "3 allée Duquesne",
+     "Quatre étoiles, 46 chambres dans un bâtiment du XXe siècle sur le cours des 50 Otages, avec bar. Sélection du Guide Michelin.",
+     "Four-star hotel with 46 rooms in a 20th-century building on Cours des 50 Otages, with a bar. MICHELIN Guide selection.",
+     "Viersterrenhotel met 46 kamers in een 20e-eeuws gebouw aan de Cours des 50 Otages, met bar. Selectie van de Michelingids.",
+     "Vier-Sterne-Hotel mit 46 Zimmern in einem Gebäude des 20. Jahrhunderts am Cours des 50 Otages, mit Bar. Auswahl des Guide Michelin.",
+     "Hotel de cuatro estrellas con 46 habitaciones en un edificio del siglo XX, en el Cours des 50 Otages, con bar. Selección de la Guía Michelin.",
+     null,
+     null,
+     "https://www.hotel-laperouse.fr/fr/"
+    ],
+    [
+     "Surprenantes – Jules Verne",
+     "86 quai de la Fosse",
+     "Neuf chambres sur le quai de la Fosse, certaines inspirées des romans de Jules Verne. Sélection du Guide Michelin.",
+     "Nine rooms on Quai de la Fosse, some inspired by Jules Verne’s novels. MICHELIN Guide selection.",
+     "Negen kamers aan de Quai de la Fosse, waarvan enkele geïnspireerd op de romans van Jules Verne. Selectie van de Michelingids.",
+     "Neun Zimmer am Quai de la Fosse, einige davon inspiriert von den Romanen Jules Vernes. Auswahl des Guide Michelin.",
+     "Nueve habitaciones en el Quai de la Fosse, algunas inspiradas en las novelas de Julio Verne. Selección de la Guía Michelin.",
+     47.208589,
+     -1.569074,
+     "https://surprenantes.com/"
+    ],
+    [
+     "Hôtel Voltaire Opéra",
+     "10 rue Gresset",
+     "Trois étoiles dans le quartier Graslin, avec ascenseur et garage à vélos. Labels Clef verte et Accueil Vélo.",
+     "Three-star hotel in the Graslin district, with a lift and bicycle parking. Green Key and Accueil Vélo labels.",
+     "Driesterrenhotel in de wijk Graslin, met lift en fietsenstalling. Labels Green Key en Accueil Vélo.",
+     "Drei-Sterne-Hotel im Viertel Graslin mit Aufzug und Fahrradstellplatz. Labels Green Key und Accueil Vélo.",
+     "Hotel de tres estrellas en el barrio de Graslin, con ascensor y aparcamiento para bicicletas. Sellos Green Key y Accueil Vélo.",
+     null,
+     null,
+     "https://www.hotelvoltaireoperanantes.com/"
+    ]
+   ],
+   "chateau": [
+    [
+     "Okko Hotels Nantes Château",
+     "15 rue de Strasbourg",
+     "Quatre étoiles face au château des ducs de Bretagne, avec salle de sport et sauna. Sélection du Guide Michelin.",
+     "Four-star hotel facing the Château des Ducs de Bretagne, with a gym and sauna. MICHELIN Guide selection.",
+     "Viersterrenhotel tegenover het kasteel van de hertogen van Bretagne, met fitnessruimte en sauna. Selectie van de Michelingids.",
+     "Vier-Sterne-Hotel gegenüber dem Schloss der Herzöge der Bretagne, mit Fitnessraum und Sauna. Auswahl des Guide Michelin.",
+     "Hotel de cuatro estrellas frente al castillo de los duques de Bretaña, con gimnasio y sauna. Selección de la Guía Michelin.",
+     null,
+     null,
+     "https://www.okkohotels.com/en"
+    ],
+    [
+     "Sōzō Hôtel",
+     "16 rue Frédéric Cailliaud",
+     "Quatre étoiles dans une ancienne chapelle du XIXe siècle, près du Jardin des plantes, avec spa. Sélection du Guide Michelin.",
+     "Four-star hotel in a former 19th-century chapel near the Jardin des Plantes, with a spa. MICHELIN Guide selection.",
+     "Viersterrenhotel in een voormalige 19e-eeuwse kapel vlak bij de Jardin des Plantes, met spa. Selectie van de Michelingids.",
+     "Vier-Sterne-Hotel in einer ehemaligen Kapelle aus dem 19. Jahrhundert nahe dem Jardin des Plantes, mit Spa. Auswahl des Guide Michelin.",
+     "Hotel de cuatro estrellas en una antigua capilla del siglo XIX, cerca del Jardin des Plantes, con spa. Selección de la Guía Michelin.",
+     null,
+     null,
+     "http://www.sozohotel.fr/en/"
+    ],
+    [
+     "Chachacha Hôtel",
+     "9 allée du Commandant Charcot",
+     "Trois étoiles entièrement rénové en 2025, avec climatisation et salon commun. Sans ascenseur.",
+     "Three-star hotel fully renovated in 2025, with air conditioning and a shared lounge. No lift.",
+     "Driesterrenhotel, volledig gerenoveerd in 2025, met airconditioning en gemeenschappelijke salon. Geen lift.",
+     "2025 vollständig renoviertes Drei-Sterne-Hotel mit Klimaanlage und Gemeinschaftslounge. Kein Aufzug.",
+     "Hotel de tres estrellas totalmente renovado en 2025, con aire acondicionado y salón común. Sin ascensor.",
+     null,
+     null,
+     ""
+    ]
+   ],
+   "ile": [
+    [
+     "Eklo Hotels Nantes Île de Nantes",
+     "63 bis boulevard de la Prairie au Duc",
+     "Hôtel et dortoirs, avec restaurant, bar et terrasse. Local à vélos sécurisé à deux minutes.",
+     "Hotel rooms and dormitories, with a restaurant, bar and terrace. Secure bicycle storage two minutes away.",
+     "Hotelkamers en slaapzalen, met restaurant, bar en terras. Beveiligde fietsenstalling op twee minuten.",
+     "Hotelzimmer und Schlafsäle mit Restaurant, Bar und Terrasse. Gesicherter Fahrradraum zwei Minuten entfernt.",
+     "Habitaciones de hotel y dormitorios compartidos, con restaurante, bar y terraza. Local seguro para bicicletas a dos minutos.",
+     null,
+     null,
+     "https://www.eklohotels.com/nantes"
+    ],
+    [
+     "Seven Urban Suites Nantes Centre",
+     "10 rue Konrad Adenauer",
+     "Appart’hôtel quatre étoiles avec kitchenettes, bar et terrasse. Parking couvert payant.",
+     "Four-star aparthotel with kitchenettes, a bar and a terrace. Covered car park at extra charge.",
+     "Viersterrenaparthotel met kitchenettes, bar en terras. Overdekte parking tegen betaling.",
+     "Vier-Sterne-Aparthotel mit Kitchenettes, Bar und Terrasse. Überdachter Parkplatz gegen Gebühr.",
+     "Apartahotel de cuatro estrellas con cocina pequeña, bar y terraza. Aparcamiento cubierto de pago.",
+     null,
+     null,
+     ""
+    ]
+   ],
+   "erdre": [
+    [
+     "Best Western Plus Hôtel de la Régate",
+     "155 route de Gachet",
+     "Au bord de l’Erdre, 42 chambres, jardin et terrasse. Parking privé gratuit.",
+     "On the banks of the Erdre, with 42 rooms, a garden and a terrace. Free private parking.",
+     "Aan de oever van de Erdre, met 42 kamers, tuin en terras. Gratis privéparking.",
+     "Am Ufer der Erdre, mit 42 Zimmern, Garten und Terrasse. Kostenloser Privatparkplatz.",
+     "A orillas del Erdre, con 42 habitaciones, jardín y terraza. Aparcamiento privado gratuito.",
+     null,
+     null,
+     "https://www.bestwestern.com/en_US/book/hotels-in-nantes/best-western-plus-hotel-de-la-regate/propertyCode.93683.html"
+    ]
+   ],
+   "beaujoire": [
+    [
+     "ibis Nantes La Beaujoire Parc Expo",
+     "5 rue du Moulin de la Halvêque",
+     "Trois étoiles climatisé, avec restaurant et bar. Parking privé fermé.",
+     "Air-conditioned three-star hotel with a restaurant and bar. Enclosed private car park.",
+     "Driesterrenhotel met airconditioning, restaurant en bar. Afgesloten privéparking.",
+     "Klimatisiertes Drei-Sterne-Hotel mit Restaurant und Bar. Geschlossener Privatparkplatz.",
+     "Hotel de tres estrellas con aire acondicionado, restaurante y bar. Aparcamiento privado cerrado.",
+     47.254202,
+     -1.516808,
+     "https://all.accor.com/hotel/0855/index.fr.shtml"
+    ]
+   ],
+   "saintherblain": [
+    [
+     "Mercure Zénith Nantes Saint-Herblain",
+     "Esplanade Ella Fitzgerald",
+     "Quatre étoiles près du Zénith, avec parking et salle de sport. Sauna et hammam sur réservation, en supplément.",
+     "Four-star hotel near the Zénith, with parking and a gym. Sauna and hammam by reservation, at extra charge.",
+     "Viersterrenhotel bij de Zénith, met parking en fitnessruimte. Sauna en hamam op reservatie, tegen betaling.",
+     "Vier-Sterne-Hotel nahe dem Zénith mit Parkplatz und Fitnessraum. Sauna und Hamam auf Reservierung, gegen Aufpreis.",
+     "Hotel de cuatro estrellas cerca del Zénith, con aparcamiento y gimnasio. Sauna y hammam con reserva, de pago.",
+     47.227961,
+     -1.624509,
+     "https://all.accor.com/hotel/b262/index.fr.shtml"
+    ],
+    [
+     "ibis Styles Nantes Saint-Herblain",
+     "29 bis rue Bobby Sands",
+     "Trois étoiles, 54 chambres, avec sauna, hammam et salle de sport. Parking gratuit et petit-déjeuner compris.",
+     "Three-star hotel with 54 rooms, a sauna, hammam and gym. Free parking and breakfast included.",
+     "Driesterrenhotel met 54 kamers, sauna, hamam en fitnessruimte. Gratis parking en ontbijt inbegrepen.",
+     "Drei-Sterne-Hotel mit 54 Zimmern, Sauna, Hamam und Fitnessraum. Kostenloser Parkplatz und Frühstück inklusive.",
+     "Hotel de tres estrellas con 54 habitaciones, sauna, hammam y gimnasio. Aparcamiento gratuito y desayuno incluido.",
+     47.234333,
+     -1.653651,
+     "https://all.accor.com/hotel/C3U3/index.fr.shtml"
+    ]
+   ],
+   "reze": [
+    [
+     "Akena Nantes Rezé Aéroport",
+     "Rue des Bruyères",
+     "Trois étoiles construit en 2021, 79 chambres climatisées, bar et terrasse. Parking gratuit.",
+     "Three-star hotel built in 2021, with 79 air-conditioned rooms, a bar and a terrace. Free parking.",
+     "Driesterrenhotel uit 2021 met 79 kamers met airconditioning, bar en terras. Gratis parking.",
+     "2021 erbautes Drei-Sterne-Hotel mit 79 klimatisierten Zimmern, Bar und Terrasse. Kostenloser Parkplatz.",
+     "Hotel de tres estrellas construido en 2021, con 79 habitaciones climatizadas, bar y terraza. Aparcamiento gratuito.",
+     null,
+     null,
+     ""
+    ],
+    [
+     "ibis budget Nantes Rezé Aéroport",
+     "1 rue de l’Île Macé",
+     "Deux étoiles climatisé, avec restaurant, bar et parking.",
+     "Air-conditioned two-star hotel with a restaurant, bar and car park.",
+     "Tweesterrenhotel met airconditioning, restaurant, bar en parking.",
+     "Klimatisiertes Zwei-Sterne-Hotel mit Restaurant, Bar und Parkplatz.",
+     "Hotel de dos estrellas con aire acondicionado, restaurante, bar y aparcamiento.",
+     47.194076,
+     -1.555357,
+     "https://all.accor.com/hotel/7070/index.fr.shtml"
+    ]
+   ]
+  }
  }
 }
