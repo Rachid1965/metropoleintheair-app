@@ -76,6 +76,20 @@ METROS = {
             'saint clement de riviere': 'stclement', 'assas': 'assas',
         },
     },
+    # Limoges : appli communale LimogesInTheAir, avec les 20 communes de Limoges Métropole et quelques bourgs proches
+    'limoges': {
+        'geo': '45.8336,1.2611,20km',
+        'bbox': '45.66,1.02,46.00,1.52',
+        'communes': {
+            'limoges': 'limoges', 'aureil': 'aureil', 'boisseuil': 'boisseuil', 'bonnac la cote': 'bonnac', 'chaptelat': 'chaptelat',
+            'condat sur vienne': 'condat', 'couzeix': 'couzeix', 'eyjeaux': 'eyjeaux', 'feytiat': 'feytiat', 'isle': 'isle',
+            'le palais sur vienne': 'palais', 'le vigen': 'vigen', 'panazol': 'panazol', 'peyrilhac': 'peyrilhac',
+            'rilhac rancon': 'rilhac', 'saint gence': 'stgence', 'saint just le martel': 'stjust', 'solignac': 'solignac',
+            'verneuil sur vienne': 'verneuil', 'veyrac': 'veyrac', 'aixe sur vienne': 'aixe', 'ambazac': 'ambazac',
+            'saint leonard de noblat': 'stleonard', 'nieul': 'nieul', 'saint priest taurion': 'stpriest', 'bosmie l aiguille': 'bosmie',
+            'pierre buffiere': 'pierrebuffiere', 'saint yrieix sous aixe': 'styrieixaixe',
+        },
+    },
     # Lyon et Paris : éditions découpées en quartiers -> quartier le plus proche (à moins de 'maxd' mètres)
     'lyon': {
         'geo': '45.76,4.86,12km',
