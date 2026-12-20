@@ -472,18 +472,18 @@
 ["2027-12-10","20:00","Bouss","n_zenith","dès 45 €",0,0,"spec",0,"","Bouss","Bouss"]
 ],
 "K":[
-["Le Voyage en hiver : le plus grand marché de Noël de l'Ouest, plus de 150 chalets places Royale et du Commerce.","n_royale","jusqu'au 27/12","entrée libre",1,1,"fete"]
+["Le Voyage en hiver : le plus grand marché de Noël de l'Ouest, plus de 150 chalets places Royale et du Commerce.","n_royale","jusqu'au 27/12","entrée libre",1,1,"fete",0,"2026-12-27"]
 ],
 "X":[
-["« Surréelles » : le surréalisme au féminin, de Leonor Fini à Hélène Delprat, près de 180 œuvres","n_musee_arts","jusqu'au 21 mars · 11 h – 19 h, fermé le mardi, nocturne gratuite le jeudi 19 h – 21 h"],
-["« Plants and People » : le végétal dans les collections du Musée d'arts et du Frac","n_musee_arts","jusqu'au 3 janvier"]
+["« Surréelles » : le surréalisme au féminin, de Leonor Fini à Hélène Delprat, près de 180 œuvres","n_musee_arts","jusqu'au 21 mars · 11 h – 19 h, fermé le mardi, nocturne gratuite le jeudi 19 h – 21 h",0,"2027-03-21"],
+["« Plants and People » : le végétal dans les collections du Musée d'arts et du Frac","n_musee_arts","jusqu'au 3 janvier",0,"2027-01-03"]
 ],
 "R":{"centre":[["La Cigale","4 place Graslin","Brasserie Belle Époque classée, face au théâtre Graslin.",47.2129,-1.5625],["Crêperie Heb-Ken","5 rue de Guérande","Crêpes et galettes bretonnes dans une petite salle du centre.",47.2147,-1.5617]],"chateau":[["Le Lieu unique (bar-restaurant)","Quai Ferdinand-Favre","Dans l'ancienne biscuiterie LU, cuisine de saison et ambiance de scène nationale.",47.2153,-1.5452]]},
 "TF":[
-["centre","Le Voyage en hiver, marché de Noël","Plus de 150 chalets places Royale et du Commerce : le plus grand marché de Noël de l'Ouest.","jusqu'au dimanche 27/12 · entrée libre",1],
-["chateau","« Surréelles » au Musée d'arts","Une autre histoire du surréalisme, racontée par les femmes artistes, en près de 180 œuvres.","jusqu'au 21 mars · fermé le mardi",0],
-["chateau","La Folle Journée « Galaxies Beethoven »","Le grand festival de musique classique fête le bicentenaire de Beethoven : 300 concerts à la Cité des congrès et dans la ville.","du 27 au 31 janvier 2027 · billetterie ouverte",0],
-["ile","Le retour du Grand Éléphant","La machine géante reprend ses voyages sur l'île de Nantes. D'ici là, la Galerie des Machines et le Carrousel des Mondes marins restent ouverts.","samedi 27 février 2027 · 12 €",0]
+["centre","Le Voyage en hiver, marché de Noël","Plus de 150 chalets places Royale et du Commerce : le plus grand marché de Noël de l'Ouest.","jusqu'au dimanche 27/12 · entrée libre",1,"2026-12-27"],
+["chateau","« Surréelles » au Musée d'arts","Une autre histoire du surréalisme, racontée par les femmes artistes, en près de 180 œuvres.","jusqu'au 21 mars · fermé le mardi",0,"2027-03-21"],
+["chateau","La Folle Journée « Galaxies Beethoven »","Le grand festival de musique classique fête le bicentenaire de Beethoven : 300 concerts à la Cité des congrès et dans la ville.","du 27 au 31 janvier 2027 · billetterie ouverte",0,"2027-01-31"],
+["ile","Le retour du Grand Éléphant","La machine géante reprend ses voyages sur l'île de Nantes. D'ici là, la Galerie des Machines et le Carrousel des Mondes marins restent ouverts.","samedi 27 février 2027 · 12 €",0,"2027-02-27"]
 ],
 "LA":[47.17,47.27],
 "LO":[-1.66,-1.5],

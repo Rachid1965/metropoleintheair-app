@@ -451,21 +451,21 @@
 ["2027-12-15","20:00","Forever 90s","mp_arena","dès 39 €",0,0,"spec",0,"","Forever 90s","Forever 90s"]
 ],
 "K":[
-["Le marché de Noël de Montpellier, ses chalets d'artisans et de gourmandises sur la promenade royale du Peyrou.","mp_peyrou","jusqu'au 30/12 · 10 h 30 – 21 h 30, ven. et sam. jusqu'à 22 h 30 ; fermé le 25/12, fermeture à 18 h le 24 et le 30","entrée libre",1,1,"fete"],
-["« Jingle Lez », le marché de Noël des week-ends au Marché du Lez, sur le thème nature, vintage et rétro.","mp_lez","samedis et dimanches jusqu'au 27/12 · 10 h – 18 h","entrée libre",1,1,"fete"]
+["Le marché de Noël de Montpellier, ses chalets d'artisans et de gourmandises sur la promenade royale du Peyrou.","mp_peyrou","jusqu'au 30/12 · 10 h 30 – 21 h 30, ven. et sam. jusqu'à 22 h 30 ; fermé le 25/12, fermeture à 18 h le 24 et le 30","entrée libre",1,1,"fete",0,"2026-12-30"],
+["« Jingle Lez », le marché de Noël des week-ends au Marché du Lez, sur le thème nature, vintage et rétro.","mp_lez","samedis et dimanches jusqu'au 27/12 · 10 h – 18 h","entrée libre",1,1,"fete",0,"2026-12-27"]
 ],
 "X":[
-["« Les mystères d'Hérodiade, enquête au musée Fabre » : qui se cache derrière le « maître de l'Hérodiade de Montpellier » ?","mp_fabre","jusqu'au 18 avril 2027"],
-["« Lucien Hervé. Dialogue avec le soleil » : 150 tirages du grand photographe de l'architecture, entrée libre","mp_pavillon","jusqu'au 11 avril 2027"],
-["« Je suis le fantôme de mon propre opéra » : art brut et art contemporain autour du récit de soi","mp_moco","jusqu'au 2 mai 2027"],
-["« Guimet+ Monde indien » : chefs-d'œuvre du musée Guimet, les mercredis, samedis et dimanches","mp_cabrieres","jusqu'au 31 octobre 2027"]
+["« Les mystères d'Hérodiade, enquête au musée Fabre » : qui se cache derrière le « maître de l'Hérodiade de Montpellier » ?","mp_fabre","jusqu'au 18 avril 2027",0,"2027-04-18"],
+["« Lucien Hervé. Dialogue avec le soleil » : 150 tirages du grand photographe de l'architecture, entrée libre","mp_pavillon","jusqu'au 11 avril 2027",0,"2027-04-11"],
+["« Je suis le fantôme de mon propre opéra » : art brut et art contemporain autour du récit de soi","mp_moco","jusqu'au 2 mai 2027",0,"2027-05-02"],
+["« Guimet+ Monde indien » : chefs-d'œuvre du musée Guimet, les mercredis, samedis et dimanches","mp_cabrieres","jusqu'au 31 octobre 2027",0,"2027-10-31"]
 ],
 "R":{"montpellier":[["Les Halles du Lez","1348 avenue Raymond-Dugrand (Marché du Lez)","Halles gourmandes sur trois niveaux au bord du Lez, avec un rooftop.",43.5967,3.9007],["Les Halles Castellane","Rue de la Loge","Les halles historiques de l'Écusson : produits du marché et comptoirs pour manger sur le pouce.",43.6098,3.877],["Halle Nova Market","50 rue Lady-Ada-Lovelace","Nouvelle halle gourmande : comptoirs de cuisine et café, ouverte tard en semaine.",43.6046,3.8987]]},
 "TF":[
-["montpellier","Le marché de Noël du Peyrou","Une centaine de chalets sous les arbres de la promenade royale du Peyrou, au pied de l'arc de triomphe.","jusqu'au mercredi 30/12 · entrée libre",1],
-["montpellier","Lucien Hervé au Pavillon Populaire","La première grande rétrospective du photographe de Le Corbusier : ombres, lumière et architecture.","jusqu'au 11 avril · entrée libre",1],
-["montpellier","L'hiver du MO.CO.","Art brut et art contemporain se répondent dans la grande exposition d'hiver du MO.CO.","jusqu'au 2 mai",0],
-["montpellier","Le concert du Nouvel An de l'Opéra Orchestre","L'Orchestre national Montpellier Occitanie fête la nouvelle année à l'Opéra Berlioz du Corum, programme « Made in USA ».","31/12 et 1er janvier · dès 28 €",0]
+["montpellier","Le marché de Noël du Peyrou","Une centaine de chalets sous les arbres de la promenade royale du Peyrou, au pied de l'arc de triomphe.","jusqu'au mercredi 30/12 · entrée libre",1,"2026-12-30"],
+["montpellier","Lucien Hervé au Pavillon Populaire","La première grande rétrospective du photographe de Le Corbusier : ombres, lumière et architecture.","jusqu'au 11 avril · entrée libre",1,"2027-04-11"],
+["montpellier","L'hiver du MO.CO.","Art brut et art contemporain se répondent dans la grande exposition d'hiver du MO.CO.","jusqu'au 2 mai",0,"2027-05-02"],
+["montpellier","Le concert du Nouvel An de l'Opéra Orchestre","L'Orchestre national Montpellier Occitanie fête la nouvelle année à l'Opéra Berlioz du Corum, programme « Made in USA ».","31/12 et 1er janvier · dès 28 €",0,"2027-01-01"]
 ],
 "LA":[43.5,43.76],
 "LO":[3.68,4.1],

@@ -27,6 +27,11 @@ for ed in [e for e in ORDRE if (D / (e + '.json')).exists()] + AUTRES:
         if k not in d:
             sys.exit('ERREUR %s.json : clé %s absente' % (ed, k))
     g['DS'][ed] = d
+# dates de fin de « En ce moment », « Expositions » et temps forts : complétées ici, appliquées à l'ouverture de la page (tools/fins.py)
+import fins
+for ed, d in [('lille', g)] + list(g['DS'].items()):
+    for k, t in fins.completer(D / (ed + '.json'), d):
+        if k != 'TF': print('Sans date de fin, restera affiché : %s %s %s' % (ed, k, t[:70]))
 # sélection de restaurants de la semaine (_restos_semaine.json) : remplace R (carte, liste, traductions) jusqu'à la date « au »
 try:
     import datetime as _dt
@@ -51,7 +56,7 @@ for name, P, E in [('lille', g['P'], g['E'])] + [(e, g['DS'][e]['P'], g['DS'][e]
             sys.exit('ERREUR %s : ligne E mal formée %r' % (name, r))
         if r[3] not in P:
             print('ATTENTION %s : lieu inconnu %r (%s)' % (name, r[3], r[2]))
-out = 'window.ITA_G=' + json.dumps(g, ensure_ascii=False, separators=(',', ':')) + ';\n'
+out = 'window.ITA_G=' + json.dumps(g, ensure_ascii=False, separators=(',', ':')) + ';\n' + fins.FILTRE
 # compteur de rendez-vous au-dessus du choix de la métropole (data/guide/compteur.js)
 out += "(function(){var s=document.createElement('script');s.src='https://app.metropoleintheair.com/data/guide/compteur.js';s.async=true;document.head.appendChild(s)})();\n"
 # guide allégé (adopté par Christophe le 20/12/2026) : style posé tout de suite pour éviter un clignotement, puis data/guide/allege.js

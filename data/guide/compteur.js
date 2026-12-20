@@ -14,6 +14,8 @@ var J=null;
 (function(){var s=document.createElement('script');s.src=B+'data/guide/recherche.js';s.async=true;document.head.appendChild(s)})();
 /* recherche dans toute la base : temps forts, restaurants, hôtels, lieux (recherche_tout.js) */
 (function(){var s=document.createElement('script');s.src=B+'data/guide/recherche_tout.js';s.async=true;document.head.appendChild(s)})();
+/* événements de plusieurs jours, affichés chaque jour où ils sont en cours (duree.js) */
+(function(){var s=document.createElement('script');s.src=B+'data/guide/duree.js';s.async=true;document.head.appendChild(s)})();
 /* recherche par mot en haut du guide, à la place du titre (recherche_haut.js) */
 (function(){var s=document.createElement('script');s.src=B+'data/guide/recherche_haut.js';s.async=true;document.head.appendChild(s)})();
 function put(){if(!J)return;var L=lg(),t=TX[L],F=function(n){return n.toLocaleString(t[2],{useGrouping:'always'})};

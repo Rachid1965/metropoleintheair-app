@@ -3,6 +3,7 @@
 Demande de Christophe (20/12/2026) : métropole lilloise seulement, même présentation, 8 territoires officiels de la MEL, rouge / blanc / bleu nuit.
 Le guide d'origine n'est pas modifié. Si sa structure change trop, ce script s'arrête et l'ancienne version de lille/ reste en ligne."""
 import hashlib, json, pathlib, re, sys
+from fins import FILTRE  # retire « En ce moment », expositions et temps forts terminés
 R = pathlib.Path(__file__).resolve().parent.parent
 S, O = R / 'tools' / 'lille', R / 'lille'
 O.mkdir(exist_ok=True)
@@ -35,7 +36,7 @@ autres = textes(G['DS'], set()); ici = textes({k: G[k] for k in 'C P E K X R TF'
 page = lire('index.html')
 for l in G['TRAD']: G['TRAD'][l] = {k: v for k, v in G['TRAD'][l].items() if k in ici or k not in autres or k in page}
 G['DS'] = {}; G['ST'] = {'lille': G['ST'].get('lille', {'p': {}, 'r': {}})}
-(O / 'guide-data.js').write_text('window.ITA_G=' + json.dumps(G, ensure_ascii=False, separators=(',', ':')) + ';\nwindow.itaTER=' + json.dumps(ter, ensure_ascii=False, separators=(',', ':')) + ';\n', encoding='utf-8')
+(O / 'guide-data.js').write_text('window.ITA_G=' + json.dumps(G, ensure_ascii=False, separators=(',', ':')) + ';\nwindow.itaTER=' + json.dumps(ter, ensure_ascii=False, separators=(',', ':')) + ';\n' + FILTRE, encoding='utf-8')
 
 # --- scripts du guide, copiés et adaptés
 h = lire('data/guide/recherche_haut.js')
@@ -81,7 +82,7 @@ p = rep(p, 'const _ra=renderAll;renderAll=function(){_ra();renderPV()};', "windo
 p = sub(r"const LIVE=\[[^\]]*\]\.concat\(.*?\);try", "const LIVE=['lille'];try", p)
 p = rep(p, "fetch(BASE+'data/live/'+m+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null)", "fetch('/data/live/mel.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{places:{},events:[]}).then(window.itaAJ)")
 p = rep(p, "location.pathname+(m==='lille'?", "location.pathname.replace(/index\\.html$/,'')+(m==='lille'?")
-fin = ''.join(f'<script src="{x}" defer></script>\n' for x in ('recherche_haut.js', '/data/guide/recherche.js', 'recherche_tout.js', '/data/guide/allege.js'))
+fin = ''.join(f'<script src="{x}" defer></script>\n' for x in ('recherche_haut.js', '/data/guide/recherche.js', 'recherche_tout.js', '/data/guide/duree.js', '/data/guide/allege.js'))
 p = rep(p, '<!--GUIDE:END-->', '<!--GUIDE:END-->\n' + fin)
 p = rep(p, 'r[7],r[8]||1,', 'r[7],r[8]===0?0:(r[8]||1),')  # ajouts vérifiés à la main : pas de mention DATAtourisme
 # doublons : même règle que le guide (même commune, ou à moins de 1,5 km) ; en plus, deux ajouts vérifiés à la main à des heures différentes sont deux séances

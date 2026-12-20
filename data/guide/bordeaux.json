@@ -904,24 +904,24 @@
 ["2027-06-11","","Madame Loyal","b_parcexpo","dès 90 €",0,0,"spec",0,"2027-06-13","Madame Loyal (festival)","Madame Loyal (festival)"]
 ],
 "K":[
-["Le marché de Noël de Bordeaux, place des Quinconces, et le carrousel des allées de Tourny face au Grand-Théâtre.","b_quinconces","jusqu'au 27/12","entrée libre",1,1,"fete"],
-["« Essentiel », le nouveau spectacle du cirque Arlette Gruss, sous son chapiteau.","b_quinconces","jusqu'au 24/01/2027","dès 19,20 €",0,1,"spec"],
-["« Sonarela, dans les yeux de Mozart » : spectacle immersif, deux séances par jour.","b_femina","jusqu'au 3/01/2027 (sauf 24, 25, 28/12 et 1/01)","dès 9,99 €",0,1,"spec"]
+["Le marché de Noël de Bordeaux, place des Quinconces, et le carrousel des allées de Tourny face au Grand-Théâtre.","b_quinconces","jusqu'au 27/12","entrée libre",1,1,"fete",0,"2026-12-27"],
+["« Essentiel », le nouveau spectacle du cirque Arlette Gruss, sous son chapiteau.","b_quinconces","jusqu'au 24/01/2027","dès 19,20 €",0,1,"spec",0,"2027-01-24"],
+["« Sonarela, dans les yeux de Mozart » : spectacle immersif, deux séances par jour.","b_femina","jusqu'au 3/01/2027 (sauf 24, 25, 28/12 et 1/01)","dès 9,99 €",0,1,"spec",0,"2027-01-03"]
 ],
 "X":[
-["« Matisse, la symphonie des couleurs » : exposition numérique immersive dans l'ancienne base sous-marine","b_bassins","jusqu'au 2 janvier · 10 h – 18 h · 16 €"],
-["« Dinosaures, l'expérience immersive » : 66 millions d'années en arrière, projetées sur les murs et l'eau des bassins","b_bassins","depuis le 3 octobre"],
-["« Tremblez tremblez ! Les sorcières sont parmi nous » : la figure de la sorcière, de l'Antiquité aux mouvements féministes","b_aquitaine","jusqu'au 23 mai 2027"],
-["« Félins » : 38 espèces de la famille des félins, dont 23 spécimens naturalisés","b_museum","jusqu'au 19 septembre 2027 · 9 €, réduit 5 €"],
-["« Pollen » : la collection du CAPC face aux milieux naturels, plantes, animaux et minéraux","b_capc","jusqu'au 20 juin 2027 · 11 h – 18 h, fermé le lundi · 8 €, réduit 4,50 €"]
+["« Matisse, la symphonie des couleurs » : exposition numérique immersive dans l'ancienne base sous-marine","b_bassins","jusqu'au 2 janvier · 10 h – 18 h · 16 €",0,"2027-01-02"],
+["« Dinosaures, l'expérience immersive » : 66 millions d'années en arrière, projetées sur les murs et l'eau des bassins","b_bassins","depuis le 3 octobre",0,""],
+["« Tremblez tremblez ! Les sorcières sont parmi nous » : la figure de la sorcière, de l'Antiquité aux mouvements féministes","b_aquitaine","jusqu'au 23 mai 2027",0,"2027-05-23"],
+["« Félins » : 38 espèces de la famille des félins, dont 23 spécimens naturalisés","b_museum","jusqu'au 19 septembre 2027 · 9 €, réduit 5 €",0,"2027-09-19"],
+["« Pollen » : la collection du CAPC face aux milieux naturels, plantes, animaux et minéraux","b_capc","jusqu'au 20 juin 2027 · 11 h – 18 h, fermé le lundi · 8 €, réduit 4,50 €",0,"2027-06-20"]
 ],
 "R":{"centre":[["Brasserie Le Noailles","12 allées de Tourny","Brasserie Art nouveau face au Grand-Théâtre, fruits de mer et classiques bordelais.",44.8433,-0.5763]],"saintpierre":[["La Brasserie Bordelaise","50 rue Saint-Rémi","Côte de bœuf, charcuteries et vins du Bordelais, près de la place de la Bourse.",44.841,-0.5718],["Le Petit Commerce","22 rue du Parlement-Saint-Pierre","Poissons et fruits de mer du jour, terrasse animée à Saint-Pierre.",44.8401,-0.5717]],"victoire":[["Marché des Capucins","Place des Capucins","« Le ventre de Bordeaux » : huîtres, comptoirs et petites tables au cœur des halles.",44.8283,-0.568]]},
 "TF":[
-["centre","Le marché de Noël des Quinconces","Chalets, gourmandises et manèges sur l'une des plus grandes places d'Europe, et le carrousel des allées de Tourny.","jusqu'au dimanche 27/12 · entrée libre",1],
-["bassins","Matisse aux Bassins des Lumières","Derniers jours pour plonger dans les couleurs de Matisse, projetées dans l'ancienne base sous-marine.","jusqu'au 2 janvier · 16 €",0],
-["bassins","Van Gogh aux Bassins des Lumières","Un nouveau parcours immersif consacré à Vincent van Gogh ouvre en février.","dès le 4 février 2027",0],
-["centre","Voiles & Vignobles : Bordeaux Fête le Vin 2027","Les grands voiliers de la Tall Ships Races accostent le long des quais pendant la fête du vin. Départ de la flotte le 11 juillet.","du 7 au 11 juillet 2027 · quais et voiliers gratuits",1],
-["lac","Les demi-finales du Top 14","Deux jours de rugby pour désigner les finalistes du championnat de France, au Stade Atlantique.","vendredi 18 et samedi 19 juin 2027",0]
+["centre","Le marché de Noël des Quinconces","Chalets, gourmandises et manèges sur l'une des plus grandes places d'Europe, et le carrousel des allées de Tourny.","jusqu'au dimanche 27/12 · entrée libre",1,"2026-12-27"],
+["bassins","Matisse aux Bassins des Lumières","Derniers jours pour plonger dans les couleurs de Matisse, projetées dans l'ancienne base sous-marine.","jusqu'au 2 janvier · 16 €",0,"2027-01-02"],
+["bassins","Van Gogh aux Bassins des Lumières","Un nouveau parcours immersif consacré à Vincent van Gogh ouvre en février.","dès le 4 février 2027",0,""],
+["centre","Voiles & Vignobles : Bordeaux Fête le Vin 2027","Les grands voiliers de la Tall Ships Races accostent le long des quais pendant la fête du vin. Départ de la flotte le 11 juillet.","du 7 au 11 juillet 2027 · quais et voiliers gratuits",1,"2027-07-11"],
+["lac","Les demi-finales du Top 14","Deux jours de rugby pour désigner les finalistes du championnat de France, au Stade Atlantique.","vendredi 18 et samedi 19 juin 2027",0,"2027-06-19"]
 ],
 "LA":[44.8,44.91],
 "LO":[-0.68,-0.5],
