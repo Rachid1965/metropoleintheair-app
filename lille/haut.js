@@ -43,7 +43,14 @@ function ui(){var mets=document.getElementById('mets');if(!mets||document.getEle
  // commune sans événement ce jour-là : proposer tout le territoire
  var res=document.getElementById('res');if(res)new MutationObserver(vide).observe(res,{childList:true})}
 function vide(){var A=window.itaL,res=document.getElementById('res');if(!A||!A.city||!res||res.children.length)return;var k=TER[A.city]?'':terOf(A.city);if(k&&TER[k].k.length<2)k='';
- var li=el('li','lilT'),b=el('button',null,k?t[9]+' ('+TER[k].n+')':'↩ '+t[7]);b.type='button';b.addEventListener('click',function(){A.setCity(k)});li.appendChild(b);res.appendChild(li)}
+ var li=el('li','lilT'),b=el('button',null,k?t[9]+' ('+TER[k].n+')':'↩ '+t[7]);b.type='button';b.addEventListener('click',function(){A.setCity(k)});suivant(A,li);li.appendChild(b);res.appendChild(li)}
+/* rien ce jour-là : bouton vers le prochain rendez-vous de la commune ou du territoire */
+var PRO={fr:'Prochain rendez-vous : ',en:'Next event: ',nl:'Volgende activiteit: ',de:'Nächster Termin: ',es:'Próximo evento: '};
+function suivant(A,li){var fd=document.getElementById('fd');if(!fd)return;var v=fd.value,de=v.indexOf('M:')===0?v.slice(2)+'-99':v==='W'?A.day:v,m='';
+ A.E.forEach(function(e){if(e[0]>de&&(!m||e[0]<m)){var c=A.cityOf(e[3]);if(c===A.city||(TER[A.city]&&TER[A.city].k.indexOf(c)>=0))m=e[0]}});if(!m)return;
+ var o=[].filter.call(fd.options,function(x){return x.value===m||x.value==='M:'+m.slice(0,7)})[0];if(!o)return;
+ var b=el('button','pro',PRO[L]+new Date(m+'T12:00:00').toLocaleDateString(t[10],{weekday:'long',day:'numeric',month:'long',year:m.slice(0,4)===A.day.slice(0,4)?undefined:'numeric'}));b.type='button';
+ b.addEventListener('click',function(){fd.value=o.value;fd.dispatchEvent(new Event('change',{bubbles:true}))});li.appendChild(b)}
 function draw(){var A=window.itaL;if(!A)return;L=TX[A.LANG]?A.LANG:'fr';t=TX[L];count();ui();var f=document.getElementById('metF');if(!f)return;
  document.querySelector('.cptT').innerHTML='<b>'+F(TOT)+'</b> '+t[0]+' <i>'+t[1]+'</i>';
  var c=A.city,k=TER[c]?c:terOf(c),nm=!c?t[3]:TER[c]?TER[c].n:A.C[c][0],sb=!c?'Lille, Roubaix, Tourcoing…':TER[c]?TER[c].k.map(function(x){return A.C[x][0]}).join(', '):TER[k].n;
