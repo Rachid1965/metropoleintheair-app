@@ -55,10 +55,10 @@ p = re.sub(r"<script>/\* Accueil de l'appli[\s\S]*?</script>", '<meta name="robo
 if 'noindex' not in p: sys.exit('lille_build : script d’accueil introuvable')
 p = sub(r'<title>[^<]*</title>', '<title>MetropoleInTheAir-Lille – les sorties de la métropole lilloise</title>', p)
 p = sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="Les sorties des 95 communes de la métropole lilloise, jour par jour. Appli indépendante.">', p)
-p = rep(p, '<meta name="theme-color" content="#0b1d3a">', '<meta name="theme-color" content="#b5121b">')
+p = rep(p, '<meta name="theme-color" content="#0b1d3a">', '<meta name="theme-color" content="#7a1633">')
 p = rep(p, '<meta name="apple-mobile-web-app-title" content="InTheAir">', '<meta name="apple-mobile-web-app-title" content="InTheAir-Lille">')
 p = rep(p, "k=h==='app'?'metropole':h", "k=h==='app'?'lille-essai':h")
-p = rep(p, '<script src="/data/guide/compteur.js" async></script>', '<style>.app-bar{background:#b5121b!important}.app-bar b{color:#fff!important}.app-bar i{color:#ffe3a0}</style>')
+p = rep(p, '<script src="/data/guide/compteur.js" async></script>', '<style>.app-bar{background:#7a1633!important}.app-bar b{color:#fff!important}.app-bar i{color:#ffe3a0}</style>')
 p = rep(p, '<b>Metropole</b><i>InTheAir</i></span>', '<b>Metropole</b><i>InTheAir</i><b>-Lille</b></span>')
 p = rep(p, '<h1>Metropole<i>InTheAir</i></h1>', '<h1>Metropole<i>InTheAir</i><wbr>-Lille</h1>')
 p = sub(r'(Bienvenue dans|Welcome to|Welkom bij|Willkommen bei|Bienvenido a) Metropole<i>InTheAir</i>', r'\1 Metropole<wbr><i>InTheAir</i><wbr>-Lille', p, 5)
@@ -90,7 +90,7 @@ p = rep(p, "&&(pr(t)||r[7]!=='cine'&&MT2(t,r)))", "&&(pr(t)||r[7]!=='cine'&&MT2(
 for f in ('guide-data.js', 'haut.js', 'recherche_haut.js', 'recherche_tout.js'):  # numéro de version : un fichier modifié n'est jamais repris du cache
     p = rep(p, f'src="{f}"', f'src="{f}?v={hashlib.sha1((O / f).read_bytes()).hexdigest()[:8]}"')
 (O / 'index.html').write_text(p, encoding='utf-8')
-m = json.loads(lire('manifest.json')); m.update(name='MetropoleInTheAir-Lille', short_name='InTheAir-Lille', description='Les sorties de la métropole lilloise', theme_color='#b5121b', id='/lille/')
+m = json.loads(lire('manifest.json')); m.update(name='MetropoleInTheAir-Lille', short_name='InTheAir-Lille', description='Les sorties de la métropole lilloise', theme_color='#7a1633', id='/lille/')
 (O / 'manifest.json').write_text(json.dumps(m, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
 v = hashlib.sha1(b''.join((O / f).read_bytes() for f in ('index.html', 'haut.js', 'recherche_haut.js', 'recherche_tout.js'))).hexdigest()[:8]
 (O / 'sw.js').write_text((S / 'sw.js').read_text(encoding='utf-8').replace('@@V@@', v), encoding='utf-8')
