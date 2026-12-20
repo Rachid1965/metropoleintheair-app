@@ -218,6 +218,77 @@
 "mois": "2026-12",
 "Z": [
 [
+"Dunkerque centre",
+[
+{
+"n": "Boutique Hôtel Cargo",
+"a": "37 rue du Président-Poincaré, Dunkerque",
+"d": {
+"fr": "Rénové en 2023 sur le thème de la navigation, près du beffroi — Gault&Millau",
+"en": "Renovated in 2023 on a seafaring theme, near the belfry — Gault&Millau",
+"nl": "In 2023 vernieuwd in scheepvaartstijl, bij het belfort — Gault&Millau",
+"de": "2023 im Seefahrtsstil renoviert, nahe dem Belfried — Gault&Millau",
+"es": "Renovado en 2023 con temática náutica, junto al campanario — Gault&Millau"
+},
+"lat": 51.03529,
+"lon": 2.38007,
+"site": "https://www.bestwestern.fr/fr/hotel-Dunkerque-Best-Western-Plus-Hotel-Cargo-93972"
+},
+{
+"n": "Logis Hôtel Borel",
+"a": "6 rue l'Hermitte, Dunkerque",
+"d": {
+"fr": "Hôtel 4 étoiles face au port, au cœur de la ville",
+"en": "4-star hotel facing the harbour, in the heart of town",
+"nl": "4-sterrenhotel aan de haven, midden in de stad",
+"de": "4-Sterne-Hotel am Hafen, mitten in der Stadt",
+"es": "Hotel de 4 estrellas frente al puerto, en pleno centro"
+},
+"lat": 51.04042,
+"lon": 2.37568
+},
+{
+"n": "Mercure Dunkerque Centre Gare",
+"a": "81 rue Florence-Arthaud, Dunkerque",
+"d": {
+"fr": "Hôtel 4 étoiles face au port de plaisance, près de la gare",
+"en": "4-star hotel facing the marina, near the station",
+"nl": "4-sterrenhotel aan de jachthaven, bij het station",
+"de": "4-Sterne-Hotel am Jachthafen, nahe dem Bahnhof",
+"es": "Hotel de 4 estrellas frente al puerto deportivo, junto a la estación"
+},
+"lat": 51.03368,
+"lon": 2.36908
+},
+{
+"n": "ibis Dunkerque Centre",
+"a": "13 rue du Leughenaer, Dunkerque",
+"d": {
+"fr": "Près du Leughenaer et du musée portuaire",
+"en": "Near the Leughenaer tower and the port museum",
+"nl": "Bij de Leughenaer en het havenmuseum",
+"de": "Nahe dem Leughenaer und dem Hafenmuseum",
+"es": "Junto al Leughenaer y el museo portuario"
+},
+"lat": 51.04074,
+"lon": 2.38007
+},
+{
+"n": "All Suites Appart Hôtel",
+"a": "Quai Freycinet, 1 avenue de l'Université, Dunkerque",
+"d": {
+"fr": "Appartements avec kitchenette au bord des bassins, pratique pour les longs séjours",
+"en": "Apartments with kitchenette by the docks, handy for longer stays",
+"nl": "Appartementen met kitchenette aan de dokken, handig voor langere verblijven",
+"de": "Apartments mit Kochnische an den Hafenbecken, praktisch für längere Aufenthalte",
+"es": "Apartamentos con cocina junto a las dársenas, prácticos para estancias largas"
+},
+"lat": 51.03873,
+"lon": 2.37098
+}
+]
+],
+[
 "Malo-les-Bains",
 [
 {
@@ -246,43 +317,104 @@
 },
 "lat": 51.05082,
 "lon": 2.39902
+},
+{
+"n": "Hôtel L'Hirondelle",
+"a": "46-48 avenue Faidherbe, Malo-les-Bains",
+"d": {
+"fr": "Hôtel-restaurant à deux pas de la plage",
+"en": "Hotel and restaurant a step from the beach",
+"nl": "Hotel-restaurant vlak bij het strand",
+"de": "Hotel mit Restaurant nahe dem Strand",
+"es": "Hotel-restaurante a un paso de la playa"
+},
+"lat": 51.04714,
+"lon": 2.3938
 }
 ]
 ],
 [
-"Dunkerque centre",
+"Ouest : Gravelines",
 [
 {
-"n": "Boutique Hôtel Cargo",
-"a": "37 rue du Président-Poincaré, Dunkerque",
+"n": "Hôtel du Beffroi",
+"a": "2 place Albert-Denvers, Gravelines",
 "d": {
-"fr": "Rénové en 2023 sur le thème de la navigation, près du beffroi — Gault&Millau",
-"en": "Renovated in 2023 on a seafaring theme, near the belfry — Gault&Millau",
-"nl": "In 2023 vernieuwd in scheepvaartstijl, bij het belfort — Gault&Millau",
-"de": "2023 im Seefahrtsstil renoviert, nahe dem Belfried — Gault&Millau",
-"es": "Renovado en 2023 con temática náutica, junto al campanario — Gault&Millau"
+"fr": "Sur la grand-place de la ville fortifiée, avec restaurant",
+"en": "On the main square of the fortified town, with restaurant",
+"nl": "Aan de grote markt van de vestingstad, met restaurant",
+"de": "Am Marktplatz der Festungsstadt, mit Restaurant",
+"es": "En la plaza mayor de la ciudad fortificada, con restaurante"
 },
-"lat": 51.03529,
-"lon": 2.38007,
-"site": "https://www.bestwestern.fr/fr/hotel-Dunkerque-Best-Western-Plus-Hotel-Cargo-93972"
-},
-{
-"n": "Mercure Dunkerque Centre Gare",
-"a": "81 rue Florence-Arthaud, Dunkerque",
-"d": {
-"fr": "Hôtel 4 étoiles face au port de plaisance, près de la gare",
-"en": "4-star hotel facing the marina, near the station",
-"nl": "4-sterrenhotel aan de jachthaven, bij het station",
-"de": "4-Sterne-Hotel am Jachthafen, nahe dem Bahnhof",
-"es": "Hotel de 4 estrellas frente al puerto deportivo, junto a la estación"
-},
-"lat": 51.03368,
-"lon": 2.36908
+"lat": 50.98687,
+"lon": 2.12611
 }
 ]
 ],
 [
-"Bergues",
+"Sud : Bourbourg et Téteghem",
+[
+{
+"n": "Château le Withof",
+"a": "11 rue du Château, Bourbourg",
+"d": {
+"fr": "Chambres d'hôtes et gîtes dans un château du XIIIᵉ siècle, en pleine campagne",
+"en": "B&B rooms and cottages in a 13th-century castle, in the countryside",
+"nl": "Gastenkamers en gîtes in een 13e-eeuws kasteel, op het platteland",
+"de": "Gästezimmer und Ferienhäuser in einem Schloss aus dem 13. Jahrhundert, auf dem Land",
+"es": "Habitaciones y casas rurales en un castillo del siglo XIII, en pleno campo"
+},
+"lat": 50.93795,
+"lon": 2.1861
+},
+{
+"n": "La Grange du Veld",
+"a": "60 rue du Moulin, Téteghem",
+"d": {
+"fr": "Gîtes à la campagne avec piscine d'été, à 8 km de Dunkerque",
+"en": "Country cottages with a summer pool, 8 km from Dunkirk",
+"nl": "Gîtes op het platteland met zomerzwembad, 8 km van Duinkerke",
+"de": "Landhäuser mit Sommerpool, 8 km von Dünkirchen",
+"es": "Casas rurales con piscina de verano, a 8 km de Dunkerque"
+},
+"lat": 51.02015,
+"lon": 2.45277
+}
+]
+],
+[
+"Est : Bray-Dunes",
+[
+{
+"n": "Evancy Étoile de Mer",
+"a": "322 rue des Goélands, Bray-Dunes",
+"d": {
+"fr": "Appartements à 100 m de la plage",
+"en": "Apartments 100 m from the beach",
+"nl": "Appartementen op 100 m van het strand",
+"de": "Apartments 100 m vom Strand",
+"es": "Apartamentos a 100 m de la playa"
+},
+"lat": 51.08181,
+"lon": 2.5232
+},
+{
+"n": "Evancy Villa les Margats",
+"a": "163-173 rue des Margats, Bray-Dunes",
+"d": {
+"fr": "Appartements dans une villa près du centre et de la plage",
+"en": "Apartments in a villa near the centre and the beach",
+"nl": "Appartementen in een villa bij het centrum en het strand",
+"de": "Apartments in einer Villa nahe Zentrum und Strand",
+"es": "Apartamentos en una villa cerca del centro y la playa"
+},
+"lat": 51.07791,
+"lon": 2.51616
+}
+]
+],
+[
+"Bergues (autour)",
 [
 {
 "n": "Chambres d'hôtes Les Capucins",
