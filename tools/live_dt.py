@@ -689,6 +689,14 @@ def build(slug, m, key):
         if best and best[2] <= 1300:
             st[pk] = [best[0], best[1], max(1, round(best[2] * 1.3 / 80))]
     stats['rendez_vous'] = len(events); stats['lieux'] = len(places)
+    # 20/12/2026 (Christophe, protection des données) : marque invisible pour prouver une copie.
+    # Un caractère « gluon de mots » (U+2060, invisible, sans effet sur l'affichage ni la recherche)
+    # est ajouté à la fin d'environ 1 titre sur 40, choisi par une empreinte du titre et de la date.
+    # Un site qui recopie l'agenda en bloc emporte ces marques ; l'historique Git date leur présence ici.
+    for r in events:
+        if r[2] and not r[2].endswith('\u2060') and int(hashlib.md5(('ita|' + r[0] + '|' + r[2]).encode()).hexdigest()[:4], 16) % 40 == 0:
+            r[2] = r[2] + '\u2060'
+    stats['marques'] = sum(1 for r in events if r[2].endswith('\u2060'))
     stats['communes_hors_edition'] = dict(sorted(outside.items(), key=lambda x: -x[1])[:15])
     out = {'generated': dt.datetime.now(dt.timezone.utc).isoformat(timespec='minutes'), 'metro': slug,
            'source': src, 'events': events, 'places': places, 'st': st,
