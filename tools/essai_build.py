@@ -76,6 +76,10 @@ def ville(m, ST, TRAD):
     for x in {(e[0], e[2], e[3]) for e in A + B if not e[7] and e[0] > jour}:
         if x[0][:7] in {e[0][:7] for e in B[:1]} or x[0] > limite: mois[x[0][:7]] = mois.get(x[0][:7], 0) + 1
     base = {'fin': limite, 'C': d['C'], 'E': A, 'P': PA, 'K': K, 'X': X, 'TF': d.get('TF', []), 'M': tables, 'S': SRC, 'mois': mois}
+    if m == 'lille':  # blasons dessinés dans le guide
+        g = re.search(r'const BLS=(\{.*?\});?\n', (R / 'guide' / '_guide_script.js').read_text(encoding='utf-8'))
+        try: base['B'] = {k: v for k, v in json.JSONDecoder().raw_decode(g[1])[0].items() if k in d['C']}
+        except (TypeError, ValueError): print('blasons non lus')
     ecrire(m, base); ecrire(m + '-suite', {'E': B, 'P': PB})
     # textes à traduire
     txt = {c[0] for c in d['C'].values()} | {p[0] for p in PA.values()} | {p[0] for p in PB.values()}
