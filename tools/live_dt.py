@@ -192,6 +192,10 @@ def est_programme(titre):
     return bool(PROGRAMME.search(titre or '')) and not re.search(r'no[ëe]l|\d{1,2}/\d{1,2}', titre, re.I)
 
 
+# Fiches automatiques remplacées par des séances vérifiées à la main dans data/ajouts/<ville>.json : (ville, titre exact).
+REMPLACEES = {('limoges', "La tournée d'été")}  # 20/12/2026, accord de Christophe : la fiche affichait une période continue sans heures
+
+
 def titres(fr, en, nl):
     """Titres EN et NL d'un rendez-vous (20/12/2026, Christophe) : jamais l'un sans l'autre.
     Le guide affiche les deux dès que l'anglais existe : un néerlandais vide donnait une fiche sans titre.
@@ -633,7 +637,9 @@ def build(slug, m, key):
         print('  agenda open data ÉCHEC', e)
     n0 = len(events)
     events = [r for r in events if not est_programme(r[2])]
-    stats['programmes_masques'] = n0 - len(events)
+    n1 = len(events)
+    events = [r for r in events if (slug, (r[2] or '').replace('’', "'").strip()) not in REMPLACEES]
+    stats['programmes_masques'] = n0 - n1
     used = {r[3] for r in events}
     places = {k: v for k, v in places.items() if k in used}
     for r in events:  # toutes sources : aucun titre EN ou NL vide isolé
