@@ -5,8 +5,9 @@
 <script>/* Accueil de l'appli : au premier lancement (ou sans métropole dans l'adresse), on montre l'accueil ; ensuite la dernière métropole choisie */
 (function(){try{var q=new URLSearchParams(location.search);if(q.has('m')||q.has('c')||location.hash)return;
 var vu=localStorage.getItem('ita-app-ed'),m=localStorage.getItem('ita-metro'),l=q.get('lang');
-if(!vu||!m){location.replace('accueil.html'+(l?'?lang='+l:''));return}
-q.set('m',m);window.itaMAuto=1;history.replaceState(null,'',location.pathname+'?'+q)}catch(e){}})();</script>
+/* 20/12/2026 (Christophe) : plus d'écran des éditions, même au premier lancement ; l'appli ouvre le guide et la localisation choisit la métropole la plus proche */
+try{localStorage.setItem('ita-app-ed','1')}catch(e){}
+q.set('m',/^[a-z]+$/.test(m||'')?m:'lille');window.itaMAuto=1;history.replaceState(null,'',location.pathname+'?'+q)}catch(e){}})();</script>
 
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>MetropoleInTheAir – l'air du temps dans votre ville</title>
@@ -30,7 +31,7 @@ html{scroll-padding-top:calc(48px + env(safe-area-inset-top))}
 .app-bar a{color:#f5ecd6;font:13px system-ui,sans-serif;opacity:.85}
 #odr-app{margin-left:auto;background:#e9c46a;color:#0b1d3a;opacity:1;font-weight:700;padding:3px 9px;border-radius:14px;text-decoration:none;white-space:nowrap}
 @media(max-width:480px){.app-bar a.site{display:none}}
-/* 20/12/2026 : bouton « ← Éditions » retiré (Christophe) ; le logo ramène à l'accueil des éditions */
+/* 20/12/2026 : bouton « ← Éditions » retiré, logo sans lien (Christophe) */
 #logo-app{font:inherit;color:inherit;opacity:1;text-decoration:none}
 @media(max-width:480px){.app-bar img{display:none}.app-bar{gap:6px;padding-left:8px!important;padding-right:8px!important;font-size:13.5px}#odr-app{font-size:12px}#odr-app{padding:3px 7px}}
 .app-bar>*{flex-shrink:0}.app-bar>span{flex-shrink:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -51,7 +52,7 @@ addEventListener('appinstalled',function(){try{window.goatcounter.count({path:'i
 <script src="/data/guide/compteur.js" async></script>
 </head>
 <body>
-<div class="app-bar"><img src="apple-touch-icon.png" alt=""><a id="logo-app" href="accueil.html" translate="no" class="notranslate" aria-label="MetropoleInTheAir – accueil"><b>Metropole</b><i>InTheAir</i></a><a id="odr-app" href="index.html?dormir=1">🛏 Où dormir</a><a class="site" href="https://www.metropoleintheair.com/" target="_blank" rel="noopener" translate="no">metropoleintheair.com</a></div>
+<div class="app-bar"><img src="apple-touch-icon.png" alt=""><span id="logo-app" translate="no" class="notranslate"><b>Metropole</b><i>InTheAir</i></span><a id="odr-app" href="index.html?dormir=1">🛏 Où dormir</a><a class="site" href="https://www.metropoleintheair.com/" target="_blank" rel="noopener" translate="no">metropoleintheair.com</a></div>
 <div id="off">Hors connexion : vous consultez la dernière version enregistrée. · Offline · Offline</div>
 <!--GUIDE:START-->
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -818,7 +819,7 @@ if(document.readyState!=='loading')start();else document.addEventListener('DOMCo
 var LB={fr:'🛏 Où dormir',en:'🛏 Where to stay',nl:'🛏 Overnachten',de:'🛏 Übernachten',es:'🛏 Dónde dormir'};
 function lg(){var q=null;try{q=new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')}catch(e){}q=(q||'fr').slice(0,2);return LB[q]?q:'fr'}
 function mt(){var m=null;try{m=localStorage.getItem('ita-metro')}catch(e){}return /^(lille|lyon|bruxelles|paris|londres|strasbourg|nantes|toulouse|bordeaux)$/.test(m||'')?m:'lille'}
-var ED={fr:'← Éditions',en:'← Editions',nl:'← Edities',de:'← Ausgaben',es:'← Ediciones'};function upd(){var e=document.getElementById('logo-app');if(e){var l0=lg();e.href='accueil.html'+(l0!=='fr'?'?lang='+l0:'')}var a=document.getElementById('odr-app');if(!a)return;var l=lg();var cm=null;try{cm=localStorage.getItem('ita-metro')}catch(x){}a.textContent=LB[l];a.href='index.html?m='+mt()+'&lang='+l+'&dormir=1'}
+var ED={fr:'← Éditions',en:'← Editions',nl:'← Edities',de:'← Ausgaben',es:'← Ediciones'};function upd(){var a=document.getElementById('odr-app');if(!a)return;var l=lg();var cm=null;try{cm=localStorage.getItem('ita-metro')}catch(x){}a.textContent=LB[l];a.href='index.html?m='+mt()+'&lang='+l+'&dormir=1'}
 document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('#odr-app'))upd()},true);
 setInterval(upd,1500);upd();
 // noms de marque protégés de la traduction automatique
