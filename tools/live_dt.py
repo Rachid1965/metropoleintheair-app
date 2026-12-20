@@ -181,6 +181,16 @@ def lang_text(v, lang):
     return ''
 
 
+def titres(fr, en, nl):
+    """Titres EN et NL d'un rendez-vous (20/12/2026, Christophe) : jamais l'un sans l'autre.
+    Le guide affiche les deux dès que l'anglais existe : un néerlandais vide donnait une fiche sans titre.
+    Sans titre néerlandais : l'anglais ; néerlandais sans anglais : le titre français sert d'anglais."""
+    fr, en, nl = (fr or '').strip(), (en or '').strip(), (nl or '').strip()
+    if en in ('', fr) and nl in ('', fr):
+        return '', ''
+    return en or fr, nl or en
+
+
 def get(o, *path):
     for p in path:
         if o is None:
@@ -554,6 +564,7 @@ def build(slug, m, key):
             stats['sans_date'] += 1; continue
         en = lang_text(o.get('rdfs:label') or o.get('label'), 'en')
         nl = lang_text(o.get('rdfs:label') or o.get('label'), 'nl')
+        en, nl = titres(title, en, nl)
         price, free = price_of(o)
         fam = family(o, title)
         ty = kind(o, title, any((dt.date.fromisoformat(e2) - dt.date.fromisoformat(s2)).days > 10 for s2, e2, _ in per if re.match(r'\d{4}-\d\d-\d\d$', s2) and re.match(r'\d{4}-\d\d-\d\d$', e2)))
@@ -583,8 +594,7 @@ def build(slug, m, key):
                 if k in seen:
                     stats['doublons'] += 1; continue
                 seen.add(k)
-                events.append([d.isoformat(), t, title, pk, price, free, fam, ty, 1, end, en if en != title else '',
-                               nl if nl != title else '', who])
+                events.append([d.isoformat(), t, title, pk, price, free, fam, ty, 1, end, en, nl, who])
                 rows += 1
                 if rows >= 40:
                     break
@@ -610,6 +620,9 @@ def build(slug, m, key):
             src += ' ; ' + live_odm.rows(slug, m, events, places, seen_t, stats, today, horizon, zone_of, norm, ZoneInfo('Europe/Paris'))
     except Exception as e:  # noqa: BLE001
         print('  agenda open data ÉCHEC', e)
+    for r in events:  # toutes sources : aucun titre EN ou NL vide isolé
+        if len(r) > 11 and bool(r[10]) != bool(r[11]):
+            r[10], r[11] = titres(r[2], r[10], r[11])
     events.sort(key=lambda r: (r[0], r[1] or '99', r[2]))
     st_list = stations(m, slug)
     st = {}
