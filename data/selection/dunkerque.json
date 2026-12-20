@@ -1,0 +1,304 @@
+{
+"maj": "2026-12-21",
+"manger": {
+"du": "2026-12-21",
+"au": "2026-12-27",
+"Z": [
+[
+"Dunkerque centre",
+[
+{
+"n": "La Gourmandière",
+"a": "10 rue de l'Amiral-Ronarc'h, Dunkerque",
+"d": {
+"fr": "Cuisine du Nord (carbonade, andouillette), en salle ou en terrasse — sélection Gault&Millau",
+"en": "Northern French cooking (carbonade, andouillette), indoors or on the terrace — Gault&Millau selection",
+"nl": "Noord-Franse keuken (stoofvlees, andouillette), binnen of op het terras — selectie van Gault&Millau",
+"de": "Nordfranzösische Küche (Carbonade, Andouillette), drinnen oder auf der Terrasse — Auswahl von Gault&Millau",
+"es": "Cocina del norte (carbonada, andouillette), en sala o terraza — selección Gault&Millau"
+},
+"lat": 51.03555,
+"lon": 2.37539
+},
+{
+"n": "La Table de Cha'",
+"a": "4 place des Nations, Dunkerque",
+"d": {
+"fr": "Table du centre-ville — sélection Gault&Millau",
+"en": "City-centre restaurant — Gault&Millau selection",
+"nl": "Restaurant in het centrum — selectie van Gault&Millau",
+"de": "Restaurant im Zentrum — Auswahl von Gault&Millau",
+"es": "Restaurante del centro — selección Gault&Millau"
+},
+"lat": 51.03699,
+"lon": 2.37061
+},
+{
+"n": "L'Estaminet Flamand",
+"a": "6 rue des Fusiliers-Marins, Dunkerque",
+"d": {
+"fr": "Le vrai estaminet : carbonade, potjevleesch, tarte au Maroilles — sélection Gault&Millau",
+"en": "A true estaminet: carbonade, potjevleesch, Maroilles tart — Gault&Millau selection",
+"nl": "Een echte estaminet: stoofvlees, potjevleesch, Maroilles-taart — selectie van Gault&Millau",
+"de": "Echtes Estaminet: Carbonade, Potjevleesch, Maroilles-Tarte — Auswahl von Gault&Millau",
+"es": "Un auténtico estaminet: carbonada, potjevleesch, tarta de Maroilles — selección Gault&Millau"
+},
+"lat": 51.03231,
+"lon": 2.37205
+},
+{
+"n": "L'Informel",
+"a": "29 rue Albert-Ier, Dunkerque",
+"d": {
+"fr": "Burgers maison aux produits locaux (le « Champignol » au Maroilles)",
+"en": "Home-made burgers with local produce (try the Maroilles 'Champignol')",
+"nl": "Huisgemaakte burgers met lokale producten (de 'Champignol' met Maroilles)",
+"de": "Hausgemachte Burger mit regionalen Produkten (der „Champignol“ mit Maroilles)",
+"es": "Hamburguesas caseras con productos locales (el «Champignol» con Maroilles)"
+},
+"lat": 51.03046,
+"lon": 2.37672
+}
+]
+],
+[
+"Malo-les-Bains",
+[
+{
+"n": "Renée",
+"a": "12 place Paul-Asseman, Dunkerque",
+"d": {
+"fr": "Bib Gourmand du Guide Michelin : cuisine traditionnelle du chef dunkerquois Charles Bruneval",
+"en": "Michelin Guide Bib Gourmand: traditional cooking by Dunkirk-born chef Charles Bruneval",
+"nl": "Bib Gourmand van de Michelingids: traditionele keuken van de Duinkerkse chef Charles Bruneval",
+"de": "Bib Gourmand im Guide Michelin: traditionelle Küche des Dünkirchener Kochs Charles Bruneval",
+"es": "Bib Gourmand de la Guía Michelin: cocina tradicional del chef dunkerquiano Charles Bruneval"
+},
+"lat": 51.04821,
+"lon": 2.38588
+},
+{
+"n": "Comme Vous Voulez",
+"a": "58 Digue de Mer, Malo-les-Bains",
+"d": {
+"fr": "Table gourmande face à la mer — sélection Gault&Millau",
+"en": "Fine dining facing the sea — Gault&Millau selection",
+"nl": "Gastronomisch restaurant aan zee — selectie van Gault&Millau",
+"de": "Feine Küche mit Blick aufs Meer — Auswahl von Gault&Millau",
+"es": "Restaurante gastronómico frente al mar — selección Gault&Millau"
+},
+"lat": 51.05053,
+"lon": 2.39723
+},
+{
+"n": "Maison Jouve",
+"a": "7 avenue de la Mer, Malo-les-Bains",
+"d": {
+"fr": "À deux pas de la digue — sélection Gault&Millau",
+"en": "A stone's throw from the promenade — Gault&Millau selection",
+"nl": "Vlak bij de dijk — selectie van Gault&Millau",
+"de": "Wenige Schritte von der Promenade — Auswahl von Gault&Millau",
+"es": "A dos pasos del paseo marítimo — selección Gault&Millau"
+},
+"lat": 51.05081,
+"lon": 2.40094
+},
+{
+"n": "Le Roi de la Moule",
+"a": "129 Digue de Mer, Malo-les-Bains",
+"d": {
+"fr": "Moules-frites face à la plage, une dizaine de recettes",
+"en": "Mussels and fries facing the beach, around ten recipes",
+"nl": "Mosselen met friet aan het strand, een tiental recepten",
+"de": "Muscheln mit Pommes am Strand, rund zehn Rezepte",
+"es": "Mejillones con patatas frente a la playa, una decena de recetas"
+},
+"lat": 51.05163,
+"lon": 2.404,
+"des": "2027-01-02"
+}
+]
+],
+[
+"Bray-Dunes",
+[
+{
+"n": "L'Art de l'Eau",
+"a": "989 avenue du Général-de-Gaulle, Bray-Dunes",
+"d": {
+"fr": "Poissons, fruits de mer et produits locaux — sélection Gault&Millau",
+"en": "Fish, seafood and local produce — Gault&Millau selection",
+"nl": "Vis, zeevruchten en lokale producten — selectie van Gault&Millau",
+"de": "Fisch, Meeresfrüchte und regionale Produkte — Auswahl von Gault&Millau",
+"es": "Pescados, mariscos y productos locales — selección Gault&Millau"
+},
+"lat": 51.07858,
+"lon": 2.51293
+},
+{
+"n": "La Voile Bleue",
+"a": "63 place de l'Esplanade, Bray-Dunes",
+"d": {
+"fr": "Cuisine française, à deux pas de la plage",
+"en": "French cooking, a step from the beach",
+"nl": "Franse keuken, vlak bij het strand",
+"de": "Französische Küche, nah am Strand",
+"es": "Cocina francesa, a un paso de la playa"
+},
+"lat": 51.08016,
+"lon": 2.51808
+}
+]
+],
+[
+"Zuydcoote",
+[
+{
+"n": "Le Kotje",
+"a": "169 rue du Général-de-Gaulle, Zuydcoote",
+"d": {
+"fr": "Restaurant, brunch du week-end, épicerie et salon de thé sur la place du village",
+"en": "Restaurant, weekend brunch, grocery and tearoom on the village square",
+"nl": "Restaurant, weekendbrunch, kruidenier en theesalon op het dorpsplein",
+"de": "Restaurant, Wochenend-Brunch, Laden und Teestube am Dorfplatz",
+"es": "Restaurante, brunch de fin de semana, tienda y salón de té en la plaza del pueblo"
+},
+"lat": 51.06456,
+"lon": 2.48918
+},
+{
+"n": "La Grande Marée",
+"a": "147 rue de Valenciennes, Zuydcoote",
+"d": {
+"fr": "Vue sur la mer — dans le guide Le Fooding",
+"en": "Sea view — listed in Le Fooding",
+"nl": "Uitzicht op zee — opgenomen in Le Fooding",
+"de": "Meerblick — im Guide Le Fooding",
+"es": "Vistas al mar — en la guía Le Fooding"
+},
+"lat": 51.07135,
+"lon": 2.48605
+}
+]
+],
+[
+"Gravelines",
+[
+{
+"n": "La Citadelle",
+"a": "9 place de l'Esplanade, Gravelines",
+"d": {
+"fr": "Au cœur de la ville fortifiée par Vauban",
+"en": "In the heart of the town fortified by Vauban",
+"nl": "In het hart van de door Vauban versterkte stad",
+"de": "Im Herzen der von Vauban befestigten Stadt",
+"es": "En el corazón de la ciudad fortificada por Vauban"
+},
+"lat": 50.9855,
+"lon": 2.12971
+},
+{
+"n": "L'Imprévu",
+"a": "31 place du Docteur-Calmette, Gravelines",
+"d": {
+"fr": "Bistrot 100 % maison : moules, recettes du Nord",
+"en": "100% home-made bistro: mussels, northern recipes",
+"nl": "Bistro, alles huisgemaakt: mosselen, Noord-Franse gerechten",
+"de": "Bistro, alles hausgemacht: Muscheln, Rezepte aus dem Norden",
+"es": "Bistró 100 % casero: mejillones, recetas del norte"
+},
+"lat": null,
+"lon": null
+}
+]
+]
+]
+},
+"dormir": {
+"mois": "2026-12",
+"Z": [
+[
+"Malo-les-Bains",
+[
+{
+"n": "Radisson Blu Grand Hotel & Spa",
+"a": "4 rue Marcel-Sailly, Malo-les-Bains",
+"d": {
+"fr": "Sur la digue face à la mer du Nord, spa et piscine — Gault&Millau",
+"en": "On the promenade facing the North Sea, spa and pool — Gault&Millau",
+"nl": "Op de dijk aan de Noordzee, spa en zwembad — Gault&Millau",
+"de": "An der Promenade mit Blick auf die Nordsee, Spa und Pool — Gault&Millau",
+"es": "En el paseo frente al mar del Norte, spa y piscina — Gault&Millau"
+},
+"lat": 51.04837,
+"lon": 2.3822,
+"site": "https://www.radissonhotels.com/fr-fr/hotels/radisson-blu-malo-les-bains"
+},
+{
+"n": "Hôtel Merveilleux Côté Mer",
+"a": "77 Digue de Mer, Malo-les-Bains",
+"d": {
+"fr": "Sur la digue de Malo — Gault&Millau",
+"en": "On the Malo promenade — Gault&Millau",
+"nl": "Op de dijk van Malo — Gault&Millau",
+"de": "An der Promenade von Malo — Gault&Millau",
+"es": "En el paseo de Malo — Gault&Millau"
+},
+"lat": 51.05082,
+"lon": 2.39902
+}
+]
+],
+[
+"Dunkerque centre",
+[
+{
+"n": "Boutique Hôtel Cargo",
+"a": "37 rue du Président-Poincaré, Dunkerque",
+"d": {
+"fr": "Rénové en 2023 sur le thème de la navigation, près du beffroi — Gault&Millau",
+"en": "Renovated in 2023 on a seafaring theme, near the belfry — Gault&Millau",
+"nl": "In 2023 vernieuwd in scheepvaartstijl, bij het belfort — Gault&Millau",
+"de": "2023 im Seefahrtsstil renoviert, nahe dem Belfried — Gault&Millau",
+"es": "Renovado en 2023 con temática náutica, junto al campanario — Gault&Millau"
+},
+"lat": 51.03529,
+"lon": 2.38007,
+"site": "https://www.bestwestern.fr/fr/hotel-Dunkerque-Best-Western-Plus-Hotel-Cargo-93972"
+}
+]
+],
+[
+"Bergues",
+[
+{
+"n": "Chambres d'hôtes Les Capucins",
+"a": "14 rue des Capucins, Bergues",
+"d": {
+"fr": "Maison historique avec jardin et terrasse, au cœur de Bergues",
+"en": "Historic house with garden and terrace, in the heart of Bergues",
+"nl": "Historisch huis met tuin en terras, in het hart van Bergues",
+"de": "Historisches Haus mit Garten und Terrasse im Herzen von Bergues",
+"es": "Casa histórica con jardín y terraza, en el centro de Bergues"
+},
+"lat": 50.96984,
+"lon": 2.43384
+},
+{
+"n": "Le Carillon",
+"a": "26 rue du Gouvernement, Bergues",
+"d": {
+"fr": "Trois chambres d'hôtes près du beffroi",
+"en": "Three guest rooms near the belfry",
+"nl": "Drie gastenkamers bij het belfort",
+"de": "Drei Gästezimmer nahe dem Belfried",
+"es": "Tres habitaciones de huéspedes junto al campanario"
+},
+"lat": 50.96852,
+"lon": 2.43472
+}
+]
+]
+]
+}
+}
