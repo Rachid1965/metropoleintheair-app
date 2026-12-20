@@ -2,6 +2,8 @@
    Chargé par guide-data.js (guide du site et de l'appli) et par accueil.html. Chiffres : _compteurs.json (tools/compteurs.py). */
 (function(){
 if(window.itaCPT)return;window.itaCPT=1;
+/* masque tout de suite l'ancien haut de page (évite qu'il apparaisse avant la mise en place par recherche_haut.js) */
+(function(){if(document.getElementById('itaEarly'))return;var s=document.createElement('style');s.id='itaEarly';s.textContent='header.top h1,header.top #sub,header.top #dt,header.top .algs{display:none!important}html:not(.ita-ok) #recherche,html:not(.ita-ok) #pour-vous,html:not(.ita-ok) #prefb{visibility:hidden}';(document.head||document.documentElement).appendChild(s);setTimeout(function(){document.documentElement.classList.add('ita-ok')},5000)})();
 var B=/^app\./.test(location.hostname)?'/':'https://app.metropoleintheair.com/';
 function lg(){var q=null;try{q=new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')}catch(e){}
  q=String(q||navigator.language||'fr').slice(0,2);return TX[q]?q:'fr'}

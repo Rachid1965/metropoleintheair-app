@@ -4,6 +4,7 @@
    Chargé par compteur.js : site ET appli. */
 (function(){
 if(window.itaHQ)return;window.itaHQ=1;
+(function(){if(document.getElementById('itaEarly'))return;var s=document.createElement('style');s.id='itaEarly';s.textContent='header.top h1,header.top #sub,header.top #dt,header.top .algs{display:none!important}html:not(.ita-ok) #recherche,html:not(.ita-ok) #pour-vous,html:not(.ita-ok) #prefb{visibility:hidden}';(document.head||document.documentElement).appendChild(s);setTimeout(function(){document.documentElement.classList.add('ita-ok')},5000)})();
 function go(){var h=document.querySelector('header.top h1'),mets=document.getElementById('mets'),r=document.getElementById('recherche');
  if(!h||!mets||!r)return false;
  h.style.display='none';['sub','dt'].forEach(function(id){var e=document.getElementById(id);if(e)e.style.display='none'});
@@ -21,6 +22,7 @@ function go(){var h=document.querySelector('header.top h1'),mets=document.getEle
  if(g&&!g.itaShort){g.itaShort=1;var SH={fr:"Dans l'appli, la ville se choisit toute seule.",en:'In the app, your town is picked automatically.',nl:'In de app wordt uw stad automatisch gekozen.',de:'In der App wird Ihre Stadt automatisch gewählt.',es:'En la app, su ciudad se elige sola.'};
   var fix=function(){var l='fr';try{l=String((typeof LANG!=='undefined'&&LANG)||new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')||document.documentElement.lang||'fr').slice(0,2)}catch(e){}var t=SH[l]||SH.fr;if(g.textContent!==t)g.textContent=t};
   fix();new MutationObserver(fix).observe(g,{childList:true,characterData:true,subtree:true})}
+ document.documentElement.classList.add('ita-ok');
  return true}
 if(!go()){var n=0,iv=setInterval(function(){if(go()||++n>60)clearInterval(iv)},250)}
 })();
