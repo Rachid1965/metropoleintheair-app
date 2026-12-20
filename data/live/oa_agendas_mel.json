@@ -1036,13 +1036,6 @@
 "hits": 4
 },
 {
-"uid": 59870096,
-"title": "Atelier Lyrique de Tourcoing",
-"slug": "atelier-lyrique-de-tourcoing",
-"official": false,
-"hits": 3
-},
-{
 "uid": 71316580,
 "title": "Groupe Local Hauts-de-France",
 "slug": "groupe-local-hauts-de-france",
@@ -1134,6 +1127,13 @@
 "hits": 2
 },
 {
+"uid": 36338561,
+"title": "Office de Tourisme du Val de Deûle",
+"slug": "office-de-tourisme-du-val-de-deule",
+"official": false,
+"hits": 2
+},
+{
 "uid": 49078735,
 "title": "Centre Social Le Parc, Ville d'Haubourdin, Séjour Ados Nature et Biodiversité , Base d'Amaury à hergnies",
 "slug": "centre-social-le-parc-ville-dhaubourdin-sejour-ados-nature-et-biodiversite-base-damaury-a-hergnies",
@@ -1162,6 +1162,13 @@
 "hits": 2
 },
 {
+"uid": 59870096,
+"title": "Atelier Lyrique de Tourcoing",
+"slug": "atelier-lyrique-de-tourcoing",
+"official": false,
+"hits": 2
+},
+{
 "uid": 60785711,
 "title": "Weekend théâtre à Houplin Ancoisne ( 9,10,11 septembre)",
 "slug": "weekend-theatre-a-houplin-ancoisne-91011-septembre",
@@ -1179,13 +1186,6 @@
 "uid": 65043799,
 "title": "Mons en Baroeul, les rendez-vous de la Petite Enfance!",
 "slug": "mons-en-baroeul-les-rendez-vous-de-la-petite-enfance",
-"official": false,
-"hits": 2
-},
-{
-"uid": 66128617,
-"title": "MUSEE DE LA GAUFRE   HOUPLINES",
-"slug": "musee-de-la-gaufre-houplines",
 "official": false,
 "hits": 2
 }
