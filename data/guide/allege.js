@@ -12,6 +12,7 @@ var s=document.createElement('style');s.textContent=
 '.sec.alg>h2 button::after{content:"";margin-left:auto;margin-right:6px;width:10px;height:10px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-3px) rotate(45deg);flex:none}.sec.alg.ouv>h2 button::after{transform:translateY(3px) rotate(225deg)}'+
 '.sec.alg:not(.ouv)>:not(h2){display:none!important}.sec.alg.ouv{padding-bottom:22px}.sec.alg.ouv>h2{margin-bottom:14px}#recherche{padding-top:22px;padding-bottom:22px}'+
 '.sr{padding:18px 16px}#recherche .f{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}#recherche .ck{gap:0 16px!important}.sr select{text-overflow:ellipsis;padding:0 4px 0 10px}}'+
+'footer.ft{padding:16px 0!important;margin-top:28px!important}footer.ft p{font-size:11px!important;line-height:1.4!important;margin:3px 0!important}footer.ft p b{font-size:13px!important}'+
 '@media(min-width:701px){.sec.alg>h2 button{all:unset}}';
 document.head.appendChild(s);
 // villes ou quartiers : menu déroulant relié aux boutons d'origine (masqués)
