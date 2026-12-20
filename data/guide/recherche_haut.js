@@ -5,6 +5,51 @@
 (function(){
 if(window.itaHQ)return;window.itaHQ=1;
 (function(){if(document.getElementById('itaEarly'))return;var s=document.createElement('style');s.id='itaEarly';s.textContent='header.top .mk,header.top h1,header.top #sub,header.top #dt,header.top .algs,#temps-forts,#q1,#q2,#frl,#cities{display:none!important}html:not(.ita-ok) #recherche,html:not(.ita-ok) #pour-vous,html:not(.ita-ok) #prefb,html:not(.ita-ok) header.top .geo,html:not(.ita-ok) section.sec,html:not(.ita-ok) footer{display:none!important}html:not(.ita-ok),html:not(.ita-ok) body,html:not(.ita-ok) .mita{background:#0b1d3a!important}html:not(.ita-ok) header.top .w{visibility:hidden}';(document.head||document.documentElement).appendChild(s);var G=(/^app\./.test(location.hostname)&&/^\/(index\.html)?$/.test(location.pathname))||/^\/metropoleintheair/.test(location.pathname);if(!G)document.documentElement.classList.add('ita-ok');setTimeout(function(){document.documentElement.classList.add('ita-ok')},5000)})();
+function lgx(){var l='fr';try{l=String((typeof LANG!=='undefined'&&LANG)||new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')||document.documentElement.lang||'fr').slice(0,2)}catch(e){}return l}
+var SN={londres:{en:'London',nl:'Londen',de:'London'},bruxelles:{en:'Brussels',nl:'Brussel',de:'Brüssel',es:'Bruselas'}};
+var CN={paris:'Paris',londres:'Londres',bruxelles:'Bruxelles',lille:'Lille',lyon:'Lyon',strasbourg:'Strasbourg',toulouse:'Toulouse',bordeaux:'Bordeaux',nantes:'Nantes'};
+var GEO={paris:[48.8566,2.3522],londres:[51.5074,-0.1278],bruxelles:[50.8503,4.3517],lille:[50.6292,3.0573],lyon:[45.764,4.8357],strasbourg:[48.5734,7.7521],toulouse:[43.6047,1.4442],bordeaux:[44.8378,-0.5792],nantes:[47.2184,-1.5536]};
+function mf(mets){var eg=mets.querySelector('.eg:not(.sx)');if(!eg){if(!mets.itaMFw){mets.itaMFw=1;window.itaGeoW=window.itaGeoW||3;var k=0,iv=setInterval(function(){if(mets.querySelector('.eg:not(.sx)')||++k>80){clearInterval(iv);if(window.itaGeoW===3)window.itaGeoW=0;mf(mets)}},50)}return}if(eg.itaMF)return;eg.itaMF=1;
+ if(!document.getElementById('itaMF')){var st=document.createElement('style');st.id='itaMF';st.textContent=
+  '#mets .eg:not(.sx){grid-template-columns:repeat(4,1fr)!important;gap:6px!important}'+
+  '#mets .eg:not(.sx) button[aria-pressed=true]{display:none!important}'+
+  '#mets .eg:not(.sx) button{align-items:center!important;text-align:center!important;padding:7px 4px 6px!important;border-radius:11px!important}'+
+  '#mets .eg:not(.sx) .sb,#mets .eg:not(.sx) .cw{display:none!important}'+
+  '#mets .eg:not(.sx) .fl{font-size:17px!important}#mets .eg:not(.sx) .nm{font-size:12.5px!important;margin-top:3px!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}'+
+  '#mets .eg:not(.sx) .cptN{margin-top:2px!important;font-size:11.5px!important}'+
+  '#metF{display:flex;align-items:center;gap:12px;margin:0 0 8px;padding:11px 14px;border-radius:14px;border:1px solid #e9c46a;background:rgba(233,196,106,.2);color:#f5ecd6}'+
+  '#metF .fl{font-size:28px;line-height:1}#metF .tx{flex:1;min-width:0}#metF .nm{font:700 17px/1.2 Georgia,serif;color:#e9c46a}'+
+  '#metF .sbw{overflow:hidden;white-space:nowrap;font-size:12.5px;opacity:.85;margin-top:3px}#metF .sbw span{display:inline-block;padding-right:40px}'+
+  '#metF .sbw.mv span{animation:itaMQ var(--d,12s) linear infinite}@keyframes itaMQ{from{transform:translateX(0)}to{transform:translateX(-100%)}}'+
+  '#metF .ct{text-align:right;font:700 12.5px/1.2 system-ui,sans-serif;color:#e9c46a;white-space:nowrap}#metF .ct b{display:block;font:700 22px/1.1 Georgia,serif}'+
+  '@media(prefers-reduced-motion:reduce){#metF .sbw.mv span{animation:none}}';document.head.appendChild(st)}
+ var F=document.createElement('div');F.id='metF';F.setAttribute('translate','no');eg.parentNode.insertBefore(F,eg);
+ var last='';
+ function draw(){var l=lgx();
+  eg.querySelectorAll('button[data-m]').forEach(function(b){var k=b.dataset.m,nm=b.querySelector('.nm');if(!nm||!CN[k])return;var v=(SN[k]&&SN[k][l])||CN[k];if(!b.itaFull)b.itaFull=nm.textContent;if(nm.textContent!==v)nm.textContent=v;
+   var c=b.querySelector('.cptN');if(c&&!c.querySelector('.cw')){var t=c.textContent,i=t.search(/\s[^\d\s\u00a0\u202f]/);if(i>0)c.innerHTML=t.slice(0,i)+'<span class="cw">'+t.slice(i)+'</span>'}});
+  var b=eg.querySelector('button[aria-pressed=true]');if(!b){F.style.display='none';return}F.style.display='';
+  var fl=b.querySelector('.fl'),sb=b.querySelector('.sb'),c=b.querySelector('.cptN'),n=c?c.textContent.replace(/\s*[^\d\s\u00a0\u202f].*$/,''):'',w=c&&c.querySelector('.cw')?c.querySelector('.cw').textContent:'';
+  var key=[b.dataset.m,b.itaFull,sb&&sb.textContent,n,w].join('|');if(key===last)return;last=key;
+  F.innerHTML='<span class="fl">'+(fl?fl.innerHTML:'')+'</span><div class="tx"><div class="nm"></div><div class="sbw"><span></span></div></div>'+(n?'<div class="ct"><b></b></div>':'');
+  F.querySelector('.nm').textContent=b.itaFull||'';F.querySelector('.sbw span').textContent=sb?sb.textContent:'';
+  if(n){F.querySelector('.ct b').textContent=n;F.querySelector('.ct').appendChild(document.createTextNode(w.trim()))}
+  var sw=F.querySelector('.sbw'),sp=sw.firstChild;requestAnimationFrame(function(){if(sp.scrollWidth-40>sw.clientWidth){sp.textContent=sp.textContent;var sp2=sp.cloneNode(true);sw.appendChild(sp2);sw.classList.add('mv');sw.style.setProperty('--d',Math.max(8,sp.scrollWidth/30)+'s')}})}
+ var busy=0;new MutationObserver(function(){if(busy)return;busy=1;try{draw()}finally{busy=0}}).observe(mets,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['aria-pressed']});draw();
+ geo(eg)}
+// dans l'appli : la métropole la plus proche de l'endroit où l'on se trouve s'ouvre toute seule
+// (sauf lien partagé vers une métropole précise, ou choix fait à la main entre-temps)
+function geo(eg){if(!/^app\./.test(location.hostname)||!navigator.geolocation)return;
+ try{var q=new URLSearchParams(location.search);if((q.get('m')&&!window.itaMAuto)||q.get('c')||location.hash.length>1)return}catch(e){}
+ var manual=0;eg.addEventListener('click',function(e){if(e.isTrusted)manual=1},true);
+ var ask=function(){window.itaGeoW=2;setTimeout(function(){window.itaGeoW=0},1500);
+  navigator.geolocation.getCurrentPosition(function(p){window.itaGeoW=0;if(manual)return;var la=p.coords.latitude,lo=p.coords.longitude,best='',bd=1e9;
+   for(var k in GEO){var t=Math.PI/180,x=(GEO[k][1]-lo)*t*Math.cos((GEO[k][0]+la)/2*t),y=(GEO[k][0]-la)*t,d=Math.sqrt(x*x+y*y);if(d<bd){bd=d;best=k}}
+   var b=best&&eg.querySelector('button[data-m="'+best+'"]');if(b&&b.getAttribute('aria-pressed')!=='true')b.click()},function(){window.itaGeoW=0},{maximumAge:3600000,timeout:10000,enableHighAccuracy:false})};
+ // si l'autorisation est déjà donnée, on attend la position (1,5 s au plus) avant d'afficher ; sinon on affiche d'abord, puis on demande
+ try{if(navigator.permissions&&navigator.permissions.query){window.itaGeoW=1;setTimeout(function(){if(window.itaGeoW===1)window.itaGeoW=0},1500);
+  navigator.permissions.query({name:'geolocation'}).then(function(r){if(r.state==='granted')ask();else{window.itaGeoW=0;if(r.state==='prompt')setTimeout(ask,600)}}).catch(function(){window.itaGeoW=0;setTimeout(ask,600)});return}}catch(e){}
+ setTimeout(ask,600)}
 function go(){var h=document.querySelector('header.top h1'),mets=document.getElementById('mets'),r=document.getElementById('recherche');
  if(!h||!mets||!r)return false;
  h.style.display='none';['sub','dt'].forEach(function(id){var e=document.getElementById(id);if(e)e.style.display='none'});
@@ -25,8 +70,11 @@ function go(){var h=document.querySelector('header.top h1'),mets=document.getEle
  var fv=document.getElementById('fv');if(fv&&!fv.itaMet){fv.itaMet=1;var MT={fr:'Métropole',en:'Metro area',nl:'Metropool',de:'Metropole',es:'Metrópoli'};
   var setm=function(){var o=fv.options[0];if(!o||o.value!=='')return;var l='fr';try{l=String((typeof LANG!=='undefined'&&LANG)||new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')||document.documentElement.lang||'fr').slice(0,2)}catch(e){}var t=MT[l]||MT.fr;if(o.text!==t)o.text=t};
   setm();new MutationObserver(setm).observe(fv,{childList:true,subtree:true,characterData:true})}
+ // métropoles (Christophe, 20/12/2026) : celle où l'on est en grand au-dessus (toutes les infos, texte qui défile),
+ // les 8 autres en petits pavés, 4 par ligne (icône, nom de la ville, nombre de rendez-vous)
+ mf(mets);
  // tout s'affiche d'un coup quand le compteur du haut est en place (sinon il fait remonter/descendre la recherche), au plus tard après 1,5 s
- var t0=Date.now(),rd=function(){if(document.querySelector('.cptT')||Date.now()-t0>1500)document.documentElement.classList.add('ita-ok');else setTimeout(rd,80)};rd();
+ var t0=Date.now(),rd=function(){if((document.querySelector('.cptT')&&!window.itaGeoW)||Date.now()-t0>1500)document.documentElement.classList.add('ita-ok');else setTimeout(rd,80)};rd();
  return true}
 if(!go()){var n=0,iv=setInterval(function(){if(go()||++n>60)clearInterval(iv)},250)}
 })();

@@ -6,7 +6,7 @@
 (function(){try{var q=new URLSearchParams(location.search);if(q.has('m')||q.has('c')||location.hash)return;
 var vu=localStorage.getItem('ita-app-ed'),m=localStorage.getItem('ita-metro'),l=q.get('lang');
 if(!vu||!m){location.replace('accueil.html'+(l?'?lang='+l:''));return}
-q.set('m',m);history.replaceState(null,'',location.pathname+'?'+q)}catch(e){}})();</script>
+q.set('m',m);window.itaMAuto=1;history.replaceState(null,'',location.pathname+'?'+q)}catch(e){}})();</script>
 
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>MetropoleInTheAir – l'air du temps dans votre ville</title>
