@@ -17,6 +17,10 @@ if len(sys.argv) < 2 or sys.argv[1] == 'etat':
             print('  %s (%s) : %s' % (q, n[0], ' ; '.join('%s, %s [%s]' % (r[0], r[1], r[9] or 'site inconnu') for r in v['C'].get(q, [])) or 'aucune adresse'))
     sys.exit()
 N = json.loads(Path(sys.argv[1]).read_text('utf-8')); err, avert = [], []
+# nouvelle métropole : acceptée si son fichier data/guide/<métropole>.json existe
+for e in N:
+    if e not in Q and (D / (e + '.json')).exists():
+        Q[e] = json.loads((D / (e + '.json')).read_text('utf-8'))['C']; H[e] = {'mois': '', 'C': {}}
 INTERDIT = re.compile(r'\d[,.]\d\s*/\s*\d|/\s*(5|10|20)\b|\bavis\b|meilleur|\bthe best\b|\b(der|die|das|de|het) beste|\b(el|la|los|las) mejor|reviews|booking|tripadvisor|[€£]', re.I)
 for e, C in N.items():
     if e not in H: err.append('métropole inconnue : ' + e); continue
