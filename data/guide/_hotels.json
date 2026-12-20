@@ -1,0 +1,187 @@
+{
+ "lille": {
+  "mois": "2026-12",
+  "C": {
+   "lille": [
+    [
+     "Clarance",
+     "32 rue de la Barre",
+     "Hôtel 5 étoiles dans une maison de ville du XVIIIe siècle, avec jardin. Sélection du Guide Michelin.",
+     "Five-star hotel in an 18th-century townhouse with a garden. Michelin Guide selection.",
+     "Vijfsterrenhotel in een herenhuis uit de 18e eeuw, met tuin. Selectie van de Michelin Gids.",
+     "Fünf-Sterne-Hotel in einem Stadthaus aus dem 18. Jahrhundert mit Garten. Auswahl des Guide Michelin.",
+     "Hotel de 5 estrellas en una casa señorial del siglo XVIII, con jardín. Selección de la Guía Michelin.",
+     50.638731,
+     3.057084,
+     "https://www.clarancehotel.com/"
+    ],
+    [
+     "L’Hermitage Gantois",
+     "224 rue Pierre Mauroy",
+     "Ancien hospice du XVe siècle, avec spa et piscine couverte. Sélection du Guide Michelin.",
+     "Former 15th-century hospice with a spa and indoor pool. Michelin Guide selection.",
+     "Voormalig godshuis uit de 15e eeuw, met spa en binnenzwembad. Selectie van de Michelin Gids.",
+     "Ehemaliges Hospiz aus dem 15. Jahrhundert mit Spa und Hallenbad. Auswahl des Guide Michelin.",
+     "Antiguo hospicio del siglo XV, con spa y piscina cubierta. Selección de la Guía Michelin.",
+     null,
+     null,
+     "https://www.hotelhermitagegantois.com/"
+    ],
+    [
+     "Mama Shelter Lille",
+     "97 place Saint-Hubert",
+     "Hôtel coloré près des gares, avec restaurant et toit-terrasse. Sélection du Guide Michelin.",
+     "Colourful hotel near the stations, with a restaurant and rooftop. Michelin Guide selection.",
+     "Kleurrijk hotel vlak bij de stations, met restaurant en dakterras. Selectie van de Michelin Gids.",
+     "Farbenfrohes Hotel nahe den Bahnhöfen mit Restaurant und Dachterrasse. Auswahl des Guide Michelin.",
+     "Hotel colorido cerca de las estaciones, con restaurante y azotea. Selección de la Guía Michelin.",
+     50.638688,
+     3.071528,
+     "https://fr.mamashelter.com/lille/"
+    ],
+    [
+     "CENTRAL Hostel",
+     "10 rue du Maréchal-de-Lattre-de-Tassigny",
+     "Auberge en plein centre, pour les petits budgets.",
+     "Hostel right in the centre, for smaller budgets.",
+     "Hostel midden in het centrum, voor een klein budget.",
+     "Hostel mitten im Zentrum, für kleines Budget.",
+     "Albergue en pleno centro, para presupuestos ajustados.",
+     50.6347745,
+     3.0550666,
+     ""
+    ]
+   ],
+   "roubaix": [
+    [
+     "La Villa Barbieux",
+     "3 rue de Barbieux",
+     "Chambres d’hôtes dans une villa, près du parc Barbieux. Parking privé.",
+     "B&B in a villa near Barbieux park. Private parking.",
+     "B&B in een villa bij het Barbieuxpark. Privéparking.",
+     "Gästezimmer in einer Villa nahe dem Barbieux-Park. Eigener Parkplatz.",
+     "Habitaciones de huéspedes en una villa, cerca del parque Barbieux. Aparcamiento privado.",
+     50.68267,
+     3.17385,
+     "https://www.lavillabarbieux.com/"
+    ],
+    [
+     "La Porte Rouge",
+     "26 rue de la Poste",
+     "Chambres d’hôtes et studio à deux pas du centre.",
+     "B&B rooms and a studio a short walk from the centre.",
+     "B&B-kamers en een studio vlak bij het centrum.",
+     "Gästezimmer und ein Studio, nur wenige Schritte vom Zentrum.",
+     "Habitaciones de huéspedes y un estudio a un paso del centro.",
+     50.68951,
+     3.17702,
+     "https://www.laporterougerbx.fr/"
+    ],
+    [
+     "Abri du Passant",
+     "14 rue Vauban",
+     "Cinq chambres d’hôtes, tout près du métro Épeule – Montesquieu.",
+     "Five B&B rooms, close to Épeule – Montesquieu metro station.",
+     "Vijf gastenkamers, vlak bij metrostation Épeule – Montesquieu.",
+     "Fünf Gästezimmer, ganz nahe der Metrostation Épeule – Montesquieu.",
+     "Cinco habitaciones de huéspedes, muy cerca del metro Épeule – Montesquieu.",
+     50.68386,
+     3.16513,
+     "https://www.abridupassant.fr/"
+    ],
+    [
+     "Mercure Lille Roubaix Grand Hôtel",
+     "22 avenue Jean Lebas",
+     "Hôtel 4 étoiles dans un bâtiment Art déco, à 200 m de La Piscine.",
+     "Four-star hotel in an Art Deco building, 200 m from La Piscine museum.",
+     "Viersterrenhotel in een art-decogebouw, op 200 m van museum La Piscine.",
+     "Vier-Sterne-Hotel in einem Art-déco-Gebäude, 200 m vom Museum La Piscine.",
+     "Hotel de 4 estrellas en un edificio art déco, a 200 m del museo La Piscine.",
+     50.692593,
+     3.170813,
+     "https://all.accor.com/hotel/7951/index.fr.shtml"
+    ]
+   ],
+   "tourcoing": [
+    [
+     "Quai Central",
+     "42 avenue Alfred Lefrançois",
+     "Hôtel 3 étoiles au pied de la gare, avec restaurant et terrasse.",
+     "Three-star hotel beside the station, with a restaurant and terrace.",
+     "Driesterrenhotel naast het station, met restaurant en terras.",
+     "Drei-Sterne-Hotel direkt am Bahnhof, mit Restaurant und Terrasse.",
+     "Hotel de 3 estrellas junto a la estación, con restaurante y terraza.",
+     50.71665,
+     3.16688,
+     "https://www.quaicentral.najeti.fr/"
+    ]
+   ],
+   "vda": [
+    [
+     "Babel Community",
+     "1 rue Papin",
+     "Chambres avec coin cuisine et salle de sport, à 5 min à pied du métro Les Prés.",
+     "Rooms with a kitchenette and a gym, 5 min on foot from Les Prés metro station.",
+     "Kamers met kitchenette en een fitnesszaal, op 5 min lopen van metrostation Les Prés.",
+     "Zimmer mit Kochnische und ein Fitnessraum, 5 Min. zu Fuß von der Metrostation Les Prés.",
+     "Habitaciones con cocina americana y gimnasio, a 5 min a pie del metro Les Prés.",
+     50.64749,
+     3.12756,
+     "https://www.thebabelcommunity.com/"
+    ],
+    [
+     "ibis Styles Lille Villeneuve d’Ascq",
+     "35 rue de la Cousinerie",
+     "Hôtel 3 étoiles, petit-déjeuner compris et parking gratuit.",
+     "Three-star hotel, breakfast included and free parking.",
+     "Driesterrenhotel, ontbijt inbegrepen en gratis parking.",
+     "Drei-Sterne-Hotel, Frühstück inklusive und kostenloser Parkplatz.",
+     "Hotel de 3 estrellas, desayuno incluido y aparcamiento gratuito.",
+     50.642261,
+     3.145086,
+     "https://all.accor.com/hotel/C2M8/index.fr.shtml"
+    ]
+   ],
+   "croix": [
+    [
+     "Le Domaine des Diamants Blancs",
+     "1 rue Mallet Stevens",
+     "Deux hébergements avec piscine intérieure et parking privé.",
+     "Two places to stay, with an indoor pool and private parking.",
+     "Twee verblijven met binnenzwembad en privéparking.",
+     "Zwei Unterkünfte mit Innenpool und eigenem Parkplatz.",
+     "Dos alojamientos con piscina interior y aparcamiento privado.",
+     null,
+     null,
+     ""
+    ]
+   ],
+   "marcq": [
+    [
+     "Hôtel du Croisé",
+     "191 rue de la Rianderie",
+     "Onze chambres de plain-pied avec terrasse sur jardin. Parking gratuit.",
+     "Eleven ground-floor rooms with a terrace on the garden. Free parking.",
+     "Elf gelijkvloerse kamers met terras aan de tuin. Gratis parking.",
+     "Elf ebenerdige Zimmer mit Terrasse zum Garten. Kostenloser Parkplatz.",
+     "Once habitaciones a pie de calle con terraza al jardín. Aparcamiento gratuito.",
+     50.6669619,
+     3.100443,
+     "https://www.hotelducroise.com/fr"
+    ],
+    [
+     "Mercure Lille Marcq-en-Barœul",
+     "157 avenue de la Marne",
+     "Hôtel 4 étoiles rénové, avec restaurant, salle de sport et parking gratuit.",
+     "Renovated four-star hotel with a restaurant, gym and free parking.",
+     "Gerenoveerd viersterrenhotel met restaurant, fitnesszaal en gratis parking.",
+     "Renoviertes Vier-Sterne-Hotel mit Restaurant, Fitnessraum und kostenlosem Parkplatz.",
+     "Hotel de 4 estrellas renovado, con restaurante, gimnasio y aparcamiento gratuito.",
+     50.678404,
+     3.110665,
+     "https://all.accor.com/hotel/1099/index.fr.shtml"
+    ]
+   ]
+  }
+ }
+}
