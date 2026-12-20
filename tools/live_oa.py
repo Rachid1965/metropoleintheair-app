@@ -113,7 +113,7 @@ def agendas(slug, key):
         bad = re.compile(bad.pattern.replace('^Saint|^Sainte|', '').replace('|Toulouse', '|Toulouse|Saint-Étienne-du-Rouvray|Loire-Atlantique|Haute-Loire|Loiret|Loir-et-Cher|Pays de la Loire|Indre-et-Loire|Maine-et-Loire|Sa[oô]ne-et-Loire|Centre-Val de Loire'), re.I)
     KEEP = {'montpellier': r'montpell|h[ée]rault|castelnau.le.lez|lattes|p[ée]rols|palavas|mauguio|carnon|grande.motte|juvignac|pic saint.loup|occitanie|\b34\b',
             'cornouaille': r'quimper|audierne|cap.sizun|douarnenez|pont.l.abb|bigouden|concarneau|fouesnant|b[ée]nodet|locronan|penmarc|guilvinec|loctudy|plogoff|pont.croix|plouhinec|cornouaille|finist[eè]re|\b29\b',
-            'dunkerque': r'dunkerque|dunkirk|grande.synthe|gravelines|coudekerque|malo|rosenda[eë]l|bergues|bray.dunes|zuydcoote|leffrinckoucke|t[ée]teghem|loon.plage|bourbourg|flandre|westhoek|duinkerke',
+            'dunkerque': r'dunkerque|dunkirk|grande.synthe|gravelines|coudekerque|malo.les.bains|rosenda[eë]l|bergues|bray.dunes|zuydcoote|leffrinckoucke|t[ée]teghem|loon.plage|bourbourg|flandre|westhoek|duinkerke',
             'limoges': r'limoges|haute-vienne|panazol|\bisle\b|couzeix|feytiat|noblat|aixe|ambazac|condat|rilhac|palais-sur-vienne|limousin|\b87\b',
             'strasbourg': r'strasbourg|eurom[ée]tropole de strasbourg|bas-rhin|schiltigheim|illkirch|bischheim|lingolsheim|ostwald|hoenheim|\b67\b',
             'nantes': r'nantes|rez[ée]|herblain|loire-atlantique|orvault|vertou|saint-s[ée]bastien|bouguenais|carquefou',
