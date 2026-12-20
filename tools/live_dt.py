@@ -181,6 +181,17 @@ def lang_text(v, lang):
     return ''
 
 
+# Programmes et agendas (20/12/2026, accord de Christophe) : une liste d'activités sur un mois ou une saison n'est pas un rendez-vous.
+# Les programmes d'un jour précis et ceux de Noël (« Programme du 20/12 au Village de Noël ») sont gardés.
+PROGRAMME = re.compile(
+    r"\bprogramm(?:e|ation)s?\b.*\b(?:automne|hiver|printemps|[ée]t[ée]|trimestre|mois de|janvier|f[ée]vrier|mars|avril|mai|juin|juillet|"
+    r"ao[uû]t|septembre|octobre|novembre|d[ée]cembre)\b|: tout le programme$|^points paris emploi\b|^l['’]agenda d[ue]\b", re.I)
+
+
+def est_programme(titre):
+    return bool(PROGRAMME.search(titre or '')) and not re.search(r'no[ëe]l|\d{1,2}/\d{1,2}', titre, re.I)
+
+
 def titres(fr, en, nl):
     """Titres EN et NL d'un rendez-vous (20/12/2026, Christophe) : jamais l'un sans l'autre.
     Le guide affiche les deux dès que l'anglais existe : un néerlandais vide donnait une fiche sans titre.
@@ -620,6 +631,11 @@ def build(slug, m, key):
             src += ' ; ' + live_odm.rows(slug, m, events, places, seen_t, stats, today, horizon, zone_of, norm, ZoneInfo('Europe/Paris'))
     except Exception as e:  # noqa: BLE001
         print('  agenda open data ÉCHEC', e)
+    n0 = len(events)
+    events = [r for r in events if not est_programme(r[2])]
+    stats['programmes_masques'] = n0 - len(events)
+    used = {r[3] for r in events}
+    places = {k: v for k, v in places.items() if k in used}
     for r in events:  # toutes sources : aucun titre EN ou NL vide isolé
         if len(r) > 11 and bool(r[10]) != bool(r[11]):
             r[10], r[11] = titres(r[2], r[10], r[11])
