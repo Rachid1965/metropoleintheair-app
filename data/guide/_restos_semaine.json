@@ -11,7 +11,9 @@
      "Northern French cooking in Vieux-Lille.",
      "Noord-Franse keuken in Vieux-Lille.",
      "Nordfranzösische Küche in Vieux-Lille.",
-     "Cocina del norte de Francia, en Vieux-Lille."
+     "Cocina del norte de Francia, en Vieux-Lille.",
+     null,
+     null
     ],
     [
      "Tumi",
@@ -20,7 +22,9 @@
      "Peruvian cooking.",
      "Peruaanse keuken.",
      "Peruanische Küche.",
-     "Cocina peruana."
+     "Cocina peruana.",
+     null,
+     null
     ],
     [
      "Pulpe",
@@ -29,7 +33,9 @@
      "Modern, seasonal, local cooking. Michelin Guide selection.",
      "Moderne keuken met lokale seizoensproducten. Selectie van de Michelingids.",
      "Moderne, saisonale und regionale Küche. Auswahl des Guide Michelin.",
-     "Cocina moderna, local y de temporada. Selección de la Guía Michelin."
+     "Cocina moderna, local y de temporada. Selección de la Guía Michelin.",
+     50.64322,
+     3.05941
     ],
     [
      "Rouge Barre",
@@ -38,10 +44,23 @@
      "Bistro gastronomy. Michelin Guide selection. Closed Sunday and Monday.",
      "Bistronomie. Selectie van de Michelingids. Gesloten op zondag en maandag.",
      "Bistronomie. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
-     "Bistronomía. Selección de la Guía Michelin. Cerrado domingo y lunes."
+     "Bistronomía. Selección de la Guía Michelin. Cerrado domingo y lunes.",
+     50.64436,
+     3.0594
     ]
    ],
    "roubaix": [
+    [
+     "Au Café Jean",
+     "230 boulevard Gambetta",
+     "Une institution : cuisine maison, carbonade et welsh.",
+     "A local institution: home cooking, carbonade and welsh.",
+     "Een begrip: huisgemaakte gerechten, stoofvlees en welsh.",
+     "Eine Institution: Hausmannskost, Carbonade und Welsh.",
+     "Toda una institución: cocina casera, carbonade y welsh.",
+     50.6927,
+     3.18792
+    ],
     [
      "La Baraka",
      "20 rue de Sébastopol",
@@ -49,7 +68,9 @@
      "Cooperative restaurant: organic, local, vegetarian, low prices.",
      "Coöperatief restaurant: bio, lokaal, vegetarisch, kleine prijzen.",
      "Genossenschaftliches Restaurant: bio, regional, vegetarisch, kleine Preise.",
-     "Restaurante cooperativo: ecológico, local, vegetariano, buenos precios."
+     "Restaurante cooperativo: ecológico, local, vegetariano, buenos precios.",
+     50.68932,
+     3.17071
     ],
     [
      "Tocca a té",
@@ -58,7 +79,9 @@
      "White and red pizzas, in a restaurant that trains people back into work.",
      "Witte en rode pizza’s, in een sociaal restaurant.",
      "Weiße und rote Pizzen in einem sozialen Restaurant.",
-     "Pizzas blancas y rojas, en un restaurante de inserción laboral."
+     "Pizzas blancas y rojas, en un restaurante de inserción laboral.",
+     null,
+     null
     ],
     [
      "La Palmeraie",
@@ -67,16 +90,9 @@
      "Moroccan cooking: couscous and tagines.",
      "Marokkaanse keuken: couscous en tajines.",
      "Marokkanische Küche: Couscous und Tajines.",
-     "Cocina marroquí: cuscús y tajines."
-    ],
-    [
-     "Koï Sushi",
-     "7 avenue Jean-Lebas",
-     "Sushis et cuisine japonaise, en centre-ville.",
-     "Sushi and Japanese cooking in the town centre.",
-     "Sushi en Japanse keuken in het centrum.",
-     "Sushi und japanische Küche im Zentrum.",
-     "Sushi y cocina japonesa, en el centro."
+     "Cocina marroquí: cuscús y tajines.",
+     50.68649,
+     3.17411
     ]
    ],
    "tourcoing": [
@@ -87,7 +103,9 @@
      "Traditional cooking. Michelin Guide selection. Closed Monday and Tuesday.",
      "Traditionele keuken. Selectie van de Michelingids. Gesloten op maandag en dinsdag.",
      "Traditionelle Küche. Auswahl des Guide Michelin. Montag und Dienstag geschlossen.",
-     "Cocina tradicional. Selección de la Guía Michelin. Cerrado lunes y martes."
+     "Cocina tradicional. Selección de la Guía Michelin. Cerrado lunes y martes.",
+     50.7257,
+     3.12984
     ],
     [
      "Les Oliviers",
@@ -96,7 +114,9 @@
      "North African cooking in a former town mansion. Closed Monday.",
      "Noord-Afrikaanse keuken in een voormalig herenhuis. Gesloten op maandag.",
      "Nordafrikanische Küche in einem ehemaligen Herrenhaus. Montag geschlossen.",
-     "Cocina magrebí en una antigua casa señorial. Cerrado los lunes."
+     "Cocina magrebí en una antigua casa señorial. Cerrado los lunes.",
+     50.71185,
+     3.15971
     ],
     [
      "Le Studio",
@@ -105,7 +125,9 @@
      "French cooking, short menu, home-made dishes.",
      "Franse keuken, korte kaart en huisgemaakte gerechten.",
      "Französische Küche, kleine Karte, hausgemachte Gerichte.",
-     "Cocina francesa, carta corta y platos caseros."
+     "Cocina francesa, carta corta y platos caseros.",
+     50.72356,
+     3.15849
     ],
     [
      "Au Feu de Cèdres",
@@ -114,7 +136,9 @@
      "Lebanese cooking: meze and grills. Closed Sunday.",
      "Libanese keuken: mezze en grillgerechten. Gesloten op zondag.",
      "Libanesische Küche: Mezze und Grillgerichte. Sonntag geschlossen.",
-     "Cocina libanesa: mezze y parrilla. Cerrado los domingos."
+     "Cocina libanesa: mezze y parrilla. Cerrado los domingos.",
+     null,
+     null
     ]
    ],
    "vda": [
@@ -125,7 +149,9 @@
      "French cooking, opposite the Pierre-Mauroy stadium.",
      "Franse keuken, tegenover het Pierre-Mauroystadion.",
      "Französische Küche, gegenüber dem Stadion Pierre-Mauroy.",
-     "Cocina francesa, frente al estadio Pierre-Mauroy."
+     "Cocina francesa, frente al estadio Pierre-Mauroy.",
+     50.61262,
+     3.13213
     ],
     [
      "L’Instant Présent",
@@ -134,7 +160,9 @@
      "Vegetarian bistro on an organic farm. Closed Sunday.",
      "Vegetarische bistro op een bioboerderij. Gesloten op zondag.",
      "Vegetarisches Bistro auf einem Biohof. Sonntag geschlossen.",
-     "Bistró vegetariano en una granja ecológica. Cerrado los domingos."
+     "Bistró vegetariano en una granja ecológica. Cerrado los domingos.",
+     50.60965,
+     3.16426
     ],
     [
      "Estaminet Quanta",
@@ -143,7 +171,9 @@
      "Community-run estaminet and arts venue. Closed Monday and Saturday.",
      "Estaminet van een vereniging en cultuurplek. Gesloten op maandag en zaterdag.",
      "Vereinsgeführtes Estaminet und Kulturort. Montag und Samstag geschlossen.",
-     "Estaminet asociativo y espacio cultural. Cerrado lunes y sábado."
+     "Estaminet asociativo y espacio cultural. Cerrado lunes y sábado.",
+     50.6373,
+     3.17351
     ],
     [
      "L’Avenir",
@@ -152,7 +182,9 @@
      "Affordable French brasserie. Closed Monday.",
      "Franse brasserie met kleine prijzen. Gesloten op maandag.",
      "Günstige französische Brasserie. Montag geschlossen.",
-     "Brasserie francesa a buen precio. Cerrado los lunes."
+     "Brasserie francesa a buen precio. Cerrado los lunes.",
+     50.62639,
+     3.15011
     ]
    ],
    "croix": [
@@ -163,7 +195,9 @@
      "Creative cooking. One Michelin star. Closed Monday and Tuesday.",
      "Creatieve keuken. Eén Michelinster. Gesloten op maandag en dinsdag.",
      "Kreative Küche. Ein Michelin-Stern. Montag und Dienstag geschlossen.",
-     "Cocina creativa. Una estrella Michelin. Cerrado lunes y martes."
+     "Cocina creativa. Una estrella Michelin. Cerrado lunes y martes.",
+     50.67692,
+     3.14182
     ],
     [
      "Au 52",
@@ -172,7 +206,9 @@
      "Wood-fired pizzas, pasta and burgers. Closed Sunday.",
      "Pizza’s uit de houtoven, pasta en burgers. Gesloten op zondag.",
      "Holzofenpizza, Pasta und Burger. Sonntag geschlossen.",
-     "Pizzas al horno de leña, pasta y hamburguesas. Cerrado los domingos."
+     "Pizzas al horno de leña, pasta y hamburguesas. Cerrado los domingos.",
+     50.67388,
+     3.14634
     ]
    ],
    "marcq": [
@@ -183,7 +219,9 @@
      "Michelin Bib Gourmand. Modern brasserie. Closed Saturday and Sunday.",
      "Bib Gourmand van de Michelingids. Moderne brasserie. Gesloten op zaterdag en zondag.",
      "Bib Gourmand des Guide Michelin. Moderne Brasserie. Samstag und Sonntag geschlossen.",
-     "Bib Gourmand de la Guía Michelin. Brasserie moderna. Cerrado sábado y domingo."
+     "Bib Gourmand de la Guía Michelin. Brasserie moderna. Cerrado sábado y domingo.",
+     50.66236,
+     3.09756
     ],
     [
      "La Passerelle",
@@ -192,7 +230,9 @@
      "Wine bar and bistro with a terrace, near the river Marque.",
      "Wijnbar en bistro met terras, vlak bij de Marque.",
      "Weinbar und Bistro mit Terrasse, nahe der Marque.",
-     "Bar de vinos y bistró con terraza, cerca del río Marque."
+     "Bar de vinos y bistró con terraza, cerca del río Marque.",
+     null,
+     null
     ],
     [
      "Rozó",
@@ -201,7 +241,9 @@
      "Creative cooking in a former printing works. Two Michelin stars. Closed Sunday and Monday.",
      "Creatieve keuken in een voormalige drukkerij. Twee Michelinsterren. Gesloten op zondag en maandag.",
      "Kreative Küche in einer ehemaligen Druckerei. Zwei Michelin-Sterne. Sonntag und Montag geschlossen.",
-     "Cocina creativa en una antigua imprenta. Dos estrellas Michelin. Cerrado domingo y lunes."
+     "Cocina creativa en una antigua imprenta. Dos estrellas Michelin. Cerrado domingo y lunes.",
+     50.6752,
+     3.09095
     ]
    ],
    "wattrelos": [
@@ -212,7 +254,9 @@
      "Couscous, tagines and grills, a local fixture since 1977. Closed Tuesday.",
      "Couscous, tajines en grillgerechten, een begrip sinds 1977. Gesloten op dinsdag.",
      "Couscous, Tajines und Grillgerichte, eine Institution seit 1977. Dienstag geschlossen.",
-     "Cuscús, tajines y parrilla, toda una institución desde 1977. Cerrado los martes."
+     "Cuscús, tajines y parrilla, toda una institución desde 1977. Cerrado los martes.",
+     50.70317,
+     3.20861
     ],
     [
      "Jim Sushi",
@@ -221,7 +265,9 @@
      "Sushi, Japanese and Thai cooking.",
      "Sushi, Japanse en Thaise keuken.",
      "Sushi, japanische und thailändische Küche.",
-     "Sushi, cocina japonesa y tailandesa."
+     "Sushi, cocina japonesa y tailandesa.",
+     null,
+     null
     ]
    ],
    "lambersart": [
@@ -232,7 +278,9 @@
      "Modern cooking near the Citadel. Michelin Guide selection. Closed Monday and Tuesday.",
      "Moderne keuken bij de Citadel. Selectie van de Michelingids. Gesloten op maandag en dinsdag.",
      "Moderne Küche nahe der Zitadelle. Auswahl des Guide Michelin. Montag und Dienstag geschlossen.",
-     "Cocina moderna cerca de la Ciudadela. Selección de la Guía Michelin. Cerrado lunes y martes."
+     "Cocina moderna cerca de la Ciudadela. Selección de la Guía Michelin. Cerrado lunes y martes.",
+     50.63986,
+     3.0329
     ],
     [
      "Limpide",
@@ -241,7 +289,9 @@
      "Modern cooking. Michelin Guide selection. Closed Tuesday and Wednesday.",
      "Moderne keuken. Selectie van de Michelingids. Gesloten op dinsdag en woensdag.",
      "Moderne Küche. Auswahl des Guide Michelin. Dienstag und Mittwoch geschlossen.",
-     "Cocina moderna. Selección de la Guía Michelin. Cerrado martes y miércoles."
+     "Cocina moderna. Selección de la Guía Michelin. Cerrado martes y miércoles.",
+     50.64099,
+     3.03199
     ],
     [
      "La Table du Colysée",
@@ -250,7 +300,9 @@
      "French cooking beside the river Deûle. Closed Monday and Tuesday.",
      "Franse keuken aan de Deûle. Gesloten op maandag en dinsdag.",
      "Französische Küche an der Deûle. Montag und Dienstag geschlossen.",
-     "Cocina francesa junto al Deûle. Cerrado lunes y martes."
+     "Cocina francesa junto al Deûle. Cerrado lunes y martes.",
+     50.63899,
+     3.03484
     ]
    ]
   }

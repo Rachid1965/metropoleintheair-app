@@ -33,14 +33,13 @@ new MutationObserver(sync).observe(cb,{childList:true,subtree:true,attributes:tr
 (function(){var d=Object.getOwnPropertyDescriptor(Element.prototype,'innerHTML');if(!d||!d.set)return;
  function fix(b){if(b.itaFix)return;b.itaFix=1;var v=null;Object.defineProperty(b,'innerHTML',{configurable:true,get:function(){return d.get.call(this)},set:function(h){if(h===v)return;v=h;d.set.call(this,h)}})}
  function all(){[].forEach.call(document.querySelectorAll('.tyz'),fix)}all();new MutationObserver(all).observe(document.body,{childList:true,subtree:true})})();
-// « Où manger » : sélection de la semaine (_restos_semaine.json). Aperçu avec ?restos=1 ; hors période, la liste habituelle reste affichée.
-(function(){var ap=false;try{ap=/[?&]restos=1/.test(performance.getEntriesByType('navigation')[0].name);if(ap)sessionStorage.setItem('ita-restos','1');ap=ap||!!sessionStorage.getItem('ita-restos')}catch(e){}
- var e=$('eat');if(!ap||!e)return;var J=null,B=/^app\./.test(location.hostname)?'/':'https://app.metropoleintheair.com/';
+// « Où manger » : sélection de la semaine (_restos_semaine.json). Affichée jusqu’à la date « au » ; ensuite, la liste habituelle revient.
+(function(){var e=$('eat');if(!e)return;var J=null,B=/^app\./.test(location.hostname)?'/':'https://app.metropoleintheair.com/';
  var TX={fr:['Sélection du {a} au {b}','Choisie d’après les avis publics, les guides et la presse. Appelez avant de venir, surtout entre le 24 décembre et le 1er janvier.','Y aller'],en:['Selection for {a} to {b}','Chosen from public reviews, guides and the press. Call before you go, especially between 24 December and 1 January.','Get there'],nl:['Selectie van {a} tot {b}','Gekozen op basis van openbare beoordelingen, gidsen en de pers. Bel vooraf, zeker tussen 24 december en 1 januari.','Erheen'],de:['Auswahl vom {a} bis {b}','Ausgewählt nach öffentlichen Bewertungen, Restaurantführern und Presse. Rufen Sie vorher an, besonders zwischen dem 24. Dezember und dem 1. Januar.','Hinkommen'],es:['Selección del {a} al {b}','Elegida según opiniones públicas, guías y prensa. Llame antes de ir, sobre todo entre el 24 de diciembre y el 1 de enero.','Cómo llegar']},
   LO={fr:'fr-FR',en:'en-GB',nl:'nl-BE',de:'de-DE',es:'es-ES'},LI=['fr','en','nl','de','es'];
  var x=function(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML};
  function put(){try{ // métropole, ville et langue lues dans la page (les variables du guide ne sont pas accessibles)
-  var mb=document.querySelector('#mets [data-m][aria-pressed=true]'),metro=mb?mb.dataset.m:'',s=J&&J[metro];if(!s||e.querySelector('.rsem'))return;
+  var mb=document.querySelector('#mets [data-m][aria-pressed=true]'),metro=mb?mb.dataset.m:'',s=J&&J[metro];if(!s||e.querySelector('.rsem'))return;var n=new Date(),au=s.au.split('-');if(n>new Date(+au[0],au[1]-1,+au[2],23,59))return;
   var G=window.ITA_G||{},C0=(metro==='lille'?G.C:(G.DS&&G.DS[metro]||{}).C)||{},cbs=[].slice.call(cb.querySelectorAll('button')),city=(cbs.filter(function(z){return z.getAttribute('aria-pressed')==='true'})[0]||{dataset:{}}).dataset.c||'',nm=function(c){var z=cbs.filter(function(q){return q.dataset.c===c})[0];return z?z.textContent.trim():C0[c][0]};
   var LG=document.documentElement.lang,l=LO[LG]?LG:'fr',t=TX[l],k=LI.indexOf(l);
   var f=function(d,o){return new Intl.DateTimeFormat(LO[l],o).format(new Date(d+'T12:00'))},mm=s.du.slice(0,7)===s.au.slice(0,7);

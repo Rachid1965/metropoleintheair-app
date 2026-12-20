@@ -27,6 +27,20 @@ for ed in [e for e in ORDRE if (D / (e + '.json')).exists()] + AUTRES:
         if k not in d:
             sys.exit('ERREUR %s.json : clé %s absente' % (ed, k))
     g['DS'][ed] = d
+# sélection de restaurants de la semaine (_restos_semaine.json) : remplace R (carte, liste, traductions) jusqu'à la date « au »
+try:
+    import datetime as _dt
+    SEM = json.loads((D / '_restos_semaine.json').read_text(encoding='utf-8')) if (D / '_restos_semaine.json').exists() else {}
+    for ed, w in SEM.items():
+        cible = g if ed == 'lille' else g['DS'].get(ed)
+        if not cible or _dt.date.today().isoformat() > w['au']: continue
+        cible['R'] = {q: [[r[0], r[1], r[2], r[7], r[8]] for r in v] for q, v in w['C'].items() if q in cible['C']}
+        g['ST'].setdefault(ed, {'p': {}})['r'] = {}  # les stations étaient rangées par numéro de ligne de l'ancienne liste
+        for v in w['C'].values():
+            for r in v:
+                for i, l in enumerate(('en', 'nl', 'de', 'es')): g['TRAD'][l].setdefault(r[2], r[3 + i])
+except Exception as e:
+    print('ATTENTION : sélection de restaurants ignorée :', e)
 # contrôles de cohérence
 if len(g['E']) < 50 or any(len(g['DS'][e]['E']) < MINI.get(e, 0) for e in g['DS']):
     sys.exit('ERREUR : trop peu de rendez-vous, fichier non écrit')
