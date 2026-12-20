@@ -9,7 +9,7 @@ function go(){var h=document.querySelector('header.top h1'),mets=document.getEle
  h.style.display='none';['sub','dt'].forEach(function(id){var e=document.getElementById(id);if(e)e.style.display='none'});
  var old=document.getElementById('hq');if(old&&old.form)old.form.remove();
  if(r.previousElementSibling!==mets){
-  var st=document.createElement('style');st.textContent='header.top #recherche{margin:16px 0 8px;padding:0;max-width:none}header.top #recherche>.sr{margin:0}';document.head.appendChild(st);
+  var st=document.createElement('style');st.textContent='header.top #recherche{margin:16px 0 8px;padding:0;max-width:none}header.top #recherche>.sr{margin:0}header.top #recherche h2{font-size:clamp(20px,6vw,28px)!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:10px}';document.head.appendChild(st);
   mets.parentNode.insertBefore(r,mets.nextSibling)}
  // menu « Toute la métropole » (créé par allege.js) : doublon du champ « Où ? » de la recherche -> masqué ;
  // la phrase sur le choix de la ville passe sous le champ « Où ? »
