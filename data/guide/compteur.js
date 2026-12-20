@@ -8,6 +8,8 @@ function lg(){var q=null;try{q=new URLSearchParams(location.search).get('lang')|
 var TX={fr:['rendez-vous à venir','dans nos {n} métropoles','fr-FR','rendez\u2011vous'],en:['upcoming events','across our {n} cities','en-GB','events'],
  nl:['komende activiteiten','in onze {n} steden','nl-BE','activiteiten'],de:['kommende Termine','in unseren {n} Metropolen','de-DE','Termine'],es:['próximos eventos','en nuestras {n} metrópolis','es-ES','eventos']};
 var J=null;
+/* recherche sur téléphone : ferme le clavier (recherche.js) */
+(function(){var s=document.createElement('script');s.src=B+'data/guide/recherche.js';s.async=true;document.head.appendChild(s)})();
 function put(){if(!J)return;var L=lg(),t=TX[L],F=function(n){return n.toLocaleString(t[2],{useGrouping:'always'})};
  document.querySelectorAll('#mets .eg,.edx .eg:not(.sx)').forEach(function(g){
   var w=g.parentNode;
