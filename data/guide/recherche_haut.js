@@ -40,7 +40,7 @@ function mf(mets){var eg=mets.querySelector('.eg:not(.sx)');if(!eg){if(!mets.ita
  if(!eg.querySelector('button.itaSoon')){var l0=lgx();
   var BT={fr:'Bientôt',en:'Soon',nl:'Binnenkort',de:'Bald',es:'Pronto'},MA={fr:'Dès mardi',en:'From Tuesday',nl:'Vanaf dinsdag',de:'Ab Dienstag',es:'Desde el martes'};
   var NX={montpellier:{n:'Montpellier'},marseille:{n:'Marseille',es:'Marsella'},nice:{n:'Nice',es:'Niza'},gand:{n:'Gand',en:'Ghent',nl:'Gent',de:'Gent',es:'Gante'}};
-  var IC={montpellier:'⛲',marseille:'⛵',nice:'🌴',gand:'🏰'},before22=new Date()<new Date('2026-12-22T00:00:00+01:00');
+  var IC={montpellier:'⛲',marseille:'⛵',nice:'🌴',gand:'🏰'},before22=false;
   ['montpellier','marseille','nice','gand'].forEach(function(k){if(eg.querySelector('button[data-m="'+k+'"]'))return;var nm=NX[k][l0]||NX[k].n,lb=(k==='montpellier'&&before22)?(MA[l0]||MA.fr):(BT[l0]||BT.fr);
    var b=document.createElement('button');b.type='button';b.className='itaSoon';b.dataset.s=k;b.dataset.n=nm;b.setAttribute('translate','no');
    b.innerHTML='<span class="fl">'+IC[k]+'</span><span class="nm">'+nm+'</span><span class="bt">'+lb+'</span>';
