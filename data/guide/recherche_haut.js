@@ -4,7 +4,7 @@
    Chargé par compteur.js : site ET appli. */
 (function(){
 if(window.itaHQ)return;window.itaHQ=1;
-(function(){if(document.getElementById('itaEarly'))return;var s=document.createElement('style');s.id='itaEarly';s.textContent='header.top h1,header.top #sub,header.top #dt,header.top .algs,#temps-forts,#q1,#q2,#frl,#cities{display:none!important}html:not(.ita-ok) #recherche,html:not(.ita-ok) #pour-vous,html:not(.ita-ok) #prefb,html:not(.ita-ok) header.top .geo,html:not(.ita-ok) section.sec,html:not(.ita-ok) footer{display:none!important}html:not(.ita-ok),html:not(.ita-ok) body,html:not(.ita-ok) .mita{background:#0b1d3a!important}';(document.head||document.documentElement).appendChild(s);var G=(/^app\./.test(location.hostname)&&/^\/(index\.html)?$/.test(location.pathname))||/^\/metropoleintheair/.test(location.pathname);if(!G)document.documentElement.classList.add('ita-ok');setTimeout(function(){document.documentElement.classList.add('ita-ok')},5000)})();
+(function(){if(document.getElementById('itaEarly'))return;var s=document.createElement('style');s.id='itaEarly';s.textContent='header.top h1,header.top #sub,header.top #dt,header.top .algs,#temps-forts,#q1,#q2,#frl,#cities{display:none!important}html:not(.ita-ok) #recherche,html:not(.ita-ok) #pour-vous,html:not(.ita-ok) #prefb,html:not(.ita-ok) header.top .geo,html:not(.ita-ok) section.sec,html:not(.ita-ok) footer{display:none!important}html:not(.ita-ok),html:not(.ita-ok) body,html:not(.ita-ok) .mita{background:#0b1d3a!important}html:not(.ita-ok) header.top .w{visibility:hidden}';(document.head||document.documentElement).appendChild(s);var G=(/^app\./.test(location.hostname)&&/^\/(index\.html)?$/.test(location.pathname))||/^\/metropoleintheair/.test(location.pathname);if(!G)document.documentElement.classList.add('ita-ok');setTimeout(function(){document.documentElement.classList.add('ita-ok')},5000)})();
 function go(){var h=document.querySelector('header.top h1'),mets=document.getElementById('mets'),r=document.getElementById('recherche');
  if(!h||!mets||!r)return false;
  h.style.display='none';['sub','dt'].forEach(function(id){var e=document.getElementById(id);if(e)e.style.display='none'});
@@ -25,7 +25,8 @@ function go(){var h=document.querySelector('header.top h1'),mets=document.getEle
  var fv=document.getElementById('fv');if(fv&&!fv.itaMet){fv.itaMet=1;var MT={fr:'Métropole',en:'Metro area',nl:'Metropool',de:'Metropole',es:'Metrópoli'};
   var setm=function(){var o=fv.options[0];if(!o||o.value!=='')return;var l='fr';try{l=String((typeof LANG!=='undefined'&&LANG)||new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')||document.documentElement.lang||'fr').slice(0,2)}catch(e){}var t=MT[l]||MT.fr;if(o.text!==t)o.text=t};
   setm();new MutationObserver(setm).observe(fv,{childList:true,subtree:true,characterData:true})}
- document.documentElement.classList.add('ita-ok');
+ // tout s'affiche d'un coup quand le compteur du haut est en place (sinon il fait remonter/descendre la recherche), au plus tard après 2,5 s
+ var t0=Date.now(),rd=function(){if(document.querySelector('.cptT')||Date.now()-t0>2500)document.documentElement.classList.add('ita-ok');else setTimeout(rd,80)};rd();
  return true}
 if(!go()){var n=0,iv=setInterval(function(){if(go()||++n>60)clearInterval(iv)},250)}
 })();
