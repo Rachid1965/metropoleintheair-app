@@ -8,9 +8,6 @@ function lg(){var q=null;try{q=new URLSearchParams(location.search).get('lang')|
 var TX={fr:['rendez-vous à venir','dans nos {n} métropoles','fr-FR','rendez\u2011vous'],en:['upcoming events','across our {n} cities','en-GB','events'],
  nl:['komende activiteiten','in onze {n} steden','nl-BE','activiteiten'],de:['kommende Termine','in unseren {n} Metropolen','de-DE','Termine'],es:['próximos eventos','en nuestras {n} metrópolis','es-ES','eventos']};
 var J=null;
-/* guide allégé : aperçu avec ?apercu=1, gardé jusqu'à la fermeture de l'onglet (allege.js) */
-(function(){var v=/[?&]apercu=1/.test(location.search);try{/* le guide réécrit l'adresse : on relit celle d'arrivée */v=v||/[?&]apercu=1/.test(performance.getEntriesByType('navigation')[0].name)}catch(e){}try{if(v)sessionStorage.setItem('ita-apercu','1');v=v||sessionStorage.getItem('ita-apercu')}catch(e){}
- if(!v)return;var s=document.createElement('script');s.src=B+'data/guide/allege.js';document.head.appendChild(s)})();
 /* recherche sur téléphone : ferme le clavier (recherche.js) */
 (function(){var s=document.createElement('script');s.src=B+'data/guide/recherche.js';s.async=true;document.head.appendChild(s)})();
 function put(){if(!J)return;var L=lg(),t=TX[L],F=function(n){return n.toLocaleString(t[2],{useGrouping:'always'})};

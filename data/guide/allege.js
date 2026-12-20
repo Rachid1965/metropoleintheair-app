@@ -1,5 +1,5 @@
 /* Guide allégé (demande de Christophe, 20/12/2026) : phrase d'accroche et temps forts retirés, villes et quartiers
-   en menu déroulant, rubriques du bas repliées sur téléphone. Chargé par compteur.js, en aperçu seulement (?apercu=1). */
+   en menu déroulant, rubriques du bas repliées sur téléphone. Chargé par guide-data.js (tools/guide_build.py) sur le site et dans l'appli. */
 (function(){
 if(window.itaALG)return;window.itaALG=1;
 function go(){
