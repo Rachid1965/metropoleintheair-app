@@ -13,8 +13,11 @@ function go(){var h=document.querySelector('header.top h1'),mets=document.getEle
   mets.parentNode.insertBefore(r,mets.nextSibling)}
  // menu « Toute la métropole » (créé par allege.js) : doublon du champ « Où ? » de la recherche -> masqué ;
  // la phrase sur le choix de la ville passe sous le champ « Où ? »
- if(!document.getElementById('itaHQs')){var s2=document.createElement('style');s2.id='itaHQs';s2.textContent='header.top .algs{display:none!important}#recherche .geo{margin:6px 0 2px;font-size:13px;opacity:.85}';document.head.appendChild(s2)}
- var g=document.querySelector('header.top .geo'),f=r.querySelector('.f');if(g&&f)f.parentNode.insertBefore(g,f.nextSibling);
+ if(!document.getElementById('itaHQs')){var s2=document.createElement('style');s2.id='itaHQs';s2.textContent='header.top .algs{display:none!important}#recherche .geo{margin:6px 0 2px;font-size:13px;opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}';document.head.appendChild(s2)}
+ var g=document.querySelector('header.top .geo')||r.querySelector('.geo'),f=r.querySelector('.f');if(g&&f&&g.previousElementSibling!==f)f.parentNode.insertBefore(g,f.nextSibling);
+ if(g&&!g.itaShort){g.itaShort=1;var SH={fr:"Dans l'appli, la ville se choisit toute seule.",en:'In the app, your town is picked automatically.',nl:'In de app wordt uw stad automatisch gekozen.',de:'In der App wird Ihre Stadt automatisch gewählt.',es:'En la app, su ciudad se elige sola.'};
+  var fix=function(){var l='fr';try{l=String((typeof LANG!=='undefined'&&LANG)||new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')||document.documentElement.lang||'fr').slice(0,2)}catch(e){}var t=SH[l]||SH.fr;if(g.textContent!==t)g.textContent=t};
+  fix();new MutationObserver(fix).observe(g,{childList:true,characterData:true,subtree:true})}
  return true}
 if(!go()){var n=0,iv=setInterval(function(){if(go()||++n>60)clearInterval(iv)},250)}
 })();
