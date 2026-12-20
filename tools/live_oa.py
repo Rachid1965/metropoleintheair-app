@@ -10,6 +10,7 @@ import json
 import os
 import re
 import time
+import unicodedata
 import urllib.parse
 import urllib.request
 
@@ -36,6 +37,26 @@ TERMS = {
               'Hauts-de-Seine', 'Paris'],
 }
 MAX_AGENDAS = 60
+# Métropole Européenne de Lille entière : mêmes mots que « lille » + le nom de chacune des 95 communes
+_MEL = [c['nom'] for c in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'communes_mel.json'), encoding='utf-8'))]
+TERMS['mel'] = TERMS['lille'] + [n for n in _MEL if n not in TERMS['lille']] + ['Weppes', 'Val de Deûle et Lys', 'Mélantois', 'Pévèle', 'Ferrain']
+MAX_MEL = 170
+
+
+def _n(s):
+    s = unicodedata.normalize('NFKD', str(s or '').replace('œ', 'oe').replace('Œ', 'Oe')).encode('ascii', 'ignore').decode().lower()
+    return ' ' + re.sub(r'[^a-z0-9]+', ' ', s).strip() + ' '
+
+
+_COURTS = {'croix', 'hem', 'don', 'salome', 'loos', 'illies', 'santes', 'comines'}  # noms aussi très courants : avec « ville de… » seulement
+_LONGS = [_n(n) for n in _MEL if _n(n).strip() not in _COURTS]
+
+
+def agenda_mel(titre):
+    t = _n(titre)
+    if any(x in t for x in _LONGS) or re.search(r' (mel|lilloise?|lillois|hauts de france|haute deule|weppes|val de deule|melantois|pevele|ferrain|tourquennois|roubaisien) ', t):
+        return True
+    return any(t.strip() == c or re.search(r' (ville|mairie|commune|mediatheque|bibliotheque|culture|agenda) (culturel )?(municipale? )?(a |de |d )?%s ' % c, t) for c in _COURTS)
 # Agendas choisis à la main (19/12/2026), toujours lus en plus de la recherche par mots
 PICK = {
     'montpellier': ['montpellier-events'],
@@ -83,6 +104,7 @@ def agendas(slug, key):
             found.setdefault(a['uid'], {'uid': a['uid'], 'title': a.get('title'), 'slug': a.get('slug'),
                                         'official': bool(a.get('official')), 'hits': 0})
             found[a['uid']]['hits'] += 1
+    trouves = dict(found)
     bad = re.compile(r'[ée]conomie|entrepreneur|\bCCI\b|French Tech|Campus Cyber|Aide vacances|Catalogue|Colos|Info Jeunes|douane|'
                      r'M[ée]diation Num|CODEV|Habitat Durable|Formations?\b|^Saint|^Sainte|paroisse|dioc[eè]se|[ée]glise|Fr[eè]res de|'
                      r'Solidarit|Fraternit|J[ée]rusalem|D[ée]cider pour|recherche et de l.innovation|Haute-Garonne|Seine-Maritime|Bouches-du-Rh|Rouen|Toulouse|Nantes|Brest|Pouliguen|Balma|Bessenay|Dizier|R[ée]union|Herblain', re.I)
@@ -105,6 +127,14 @@ def agendas(slug, key):
         keep = re.compile(r'saint.?chamond|couramiaud|st.?chamond|saint.?[ée]tienne(?!.du)|st.?[ée]tienne(?!.du)|st[ée]phanois|st[ée]phanais|\bgier\b|pilat|jarez|firminy|ondaine|\bloire\b', re.I)
         found = {k: v for k, v in found.items() if keep.search(v.get('title') or '') and not re.search(r'rennes|rouvray|du mont|paris', v.get('title') or '', re.I)}
     lst = sorted(found.values(), key=lambda a: (not a['official'], -a['hits'], a['uid']))[:MAX_AGENDAS]
+    if slug == 'mel':  # agendas de l'édition Lille d'abord, puis ceux qui portent le nom d'une commune de la métropole
+        base = os.path.join(OUT, 'oa_agendas_lille.json')
+        lst = json.load(open(base)) if os.path.exists(base) else []
+        vus = {a['uid'] for a in lst}
+        lst += sorted((a for a in trouves.values() if a['uid'] not in vus and agenda_mel(a.get('title')) and not re.search(
+            r'[ée]conomie|entrepreneur|\bCCI\b|French Tech|Formations?\b|paroisse|dioc[eè]se|recherche et de l.innovation', a.get('title') or '', re.I)),
+            key=lambda a: (not a['official'], -a['hits'], a['uid']))
+        lst = lst[:MAX_MEL]
     # Notre agenda ouvert aux organisateurs (modéré par Christophe), toujours lu en premier
     try:
         j = get('/agendas', key, {'slug[]': OWN, 'includeFields[]': ['uid', 'title', 'slug', 'official']})

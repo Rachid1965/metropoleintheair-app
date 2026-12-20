@@ -158,6 +158,18 @@ METROS = {
 SAMPLE = os.environ.get('SAMPLE') == '1'
 
 
+# Métropole Européenne de Lille entière (20/12/2026, demande de Christophe) : les 95 communes, dans un fichier à part (data/live/mel.json).
+# L'édition « lille » du guide et les applis Roubaix / Annœullin gardent data/live/lille.json (9 communes).
+_MEL = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'communes_mel.json'), encoding='utf-8'))
+METROS['mel'] = {
+    'geo': '50.64,3.03,26km',
+    'bbox': '50.50,2.77,50.80,3.30',
+    'communes': dict({c['norm']: c['cle'] for c in _MEL}, **{
+        'lomme': 'lille', 'hellemmes': 'lille', 'hellemmes lille': 'lille', 'lille lomme': 'lille', 'lille hellemmes': 'lille',
+        'saint andre': 'saintandrelezlille', 'st andre lez lille': 'saintandrelezlille', 'faches': 'fachesthumesnil'}),
+}
+
+
 def norm(s):
     s = str(s or '').replace('œ', 'oe').replace('Œ', 'Oe')
     s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower()
