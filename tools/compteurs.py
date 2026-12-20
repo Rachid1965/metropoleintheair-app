@@ -26,14 +26,18 @@ def sim(a, b):
     if b[0] in a[0] or a[0] in b[0]: return True
     if not a[1] or not b[2]: return False
     return sum(w in b[2] for w in a[1]) / min(len(a[1]), len(b[2])) >= .5
+GEN = re.compile(r'^(l |la |le |les )?(marche|heure|concert|atelier|conte|don du sang|collecte|loto|bingo|brocante|vide|braderie|cine|visite|stage|spectacle|club|raconte|portes ouvertes|fete|noel|village|ceremonie|voeux|audition|repas|carnaval|lecture)')
+def meme(a, b):  # même titre (l'un contient l'autre), hors titres passe-partout
+    s, l = sorted((a[0], b[0]), key=len)
+    return len(s) >= 8 and s in l and not GEN.match(s)
 def dist(a, b, c, d):
     return math.hypot((d - b) * math.cos((a + c) * math.pi / 360), c - a) * 111195
 def compter(m, jour):
     d = json.loads((R / 'guide' / (m + '.json')).read_text(encoding='utf-8'))
     iso = lambda x: x if len(x) > 2 else '2026-12-' + x.zfill(2)
-    E = [(iso(e[0]), e[9] if len(e) > 9 else '', prep(e[2])) for e in d['E']]
+    E = [(iso(e[0]), e[9] if len(e) > 9 else '', prep(e[2]), e[3], e[1]) for e in d['E']]
     by = {}
-    for e in E: by.setdefault(e[0], []).append(e[2])
+    for e in E: by.setdefault(e[0], []).append((e[2], e[3], e[4]))
     f = R / 'live' / (m + '.json')
     if f.exists():
         j = json.loads(f.read_text(encoding='utf-8')); P = dict(d['P']); cle = {}
@@ -50,9 +54,13 @@ def compter(m, jour):
             k = cle.get(r[3])
             if not k or P[k][1] not in d['C']: continue
             t = prep(r[2]); fin = r[9] if len(r) > 9 else ''
-            if any(sim(x, t) for x in by.get(r[0], [])): continue
+            def proche(q):  # doublon seulement dans la même commune, ou à moins de 1,5 km
+                a, b = P.get(q), P[k]
+                if not a or a[1] == b[1]: return True
+                return len(a) > 3 and isinstance(a[2], (int, float)) and dist(a[2], a[3], b[2], b[3]) < 1500
+            if any(sim(x, t) and (proche(q) or r[7] != 'cine' and r[1] and h == r[1] and meme(x, t)) for x, q, h in by.get(r[0], [])): continue
             if fin and any(sim(x, t) for x in longs): continue
-            E.append((r[0], fin, t)); by.setdefault(r[0], []).append(t)
+            E.append((r[0], fin, t)); by.setdefault(r[0], []).append((t, k, r[1]))
     return sum((e[1] or e[0]) >= jour for e in E)
 
 def main():
