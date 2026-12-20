@@ -265,6 +265,20 @@
 "lat": 51.03529,
 "lon": 2.38007,
 "site": "https://www.bestwestern.fr/fr/hotel-Dunkerque-Best-Western-Plus-Hotel-Cargo-93972"
+},
+{
+"n": "Mercure Dunkerque Centre Gare",
+"a": "81 rue Florence-Arthaud, Dunkerque",
+"d": {
+"fr": "Hôtel 4 étoiles face au port de plaisance, près de la gare",
+"en": "4-star hotel facing the marina, near the station",
+"nl": "4-sterrenhotel aan de jachthaven, bij het station",
+"de": "4-Sterne-Hotel am Jachthafen, nahe dem Bahnhof",
+"es": "Hotel de 4 estrellas frente al puerto deportivo, junto a la estación"
+},
+"lat": 51.03368,
+"lon": 2.36908,
+"site": "https://all.accor.com/hotel/B6X6/index.fr.shtml"
 }
 ]
 ],
