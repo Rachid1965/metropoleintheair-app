@@ -54,11 +54,15 @@ function mf(mets){var eg=mets.querySelector('.eg:not(.sx)');if(!eg){if(!mets.ita
   var H=document.createElement('button');H.type='button';H.id='metH';H.setAttribute('translate','no');H.textContent=HT[lgx()]||HT.fr;F.parentNode.insertBefore(H,F.nextSibling);
   var st3=document.createElement('style');st3.textContent='#mets.itaCol .eg:not(.sx){display:none!important}#metH{display:none}#mets.itaCol #metH{display:block;margin:2px 0 0 auto!important;font:600 12.5px/1.2 system-ui,-apple-system,sans-serif!important;color:#e9c46a!important;background:none!important;border:0!important;padding:2px!important;min-height:0!important;height:auto!important;cursor:pointer}header.top #mets.itaCol{margin-bottom:0!important;padding-bottom:0!important}#metF{cursor:pointer}'+
    // « Je cherche une sortie » collé sous « Autres métropoles » ; boutons rapides : Ce soir, Demain, Ce week-end sur une ligne, Autour de moi centré dessous (Christophe, 20/12/2026)
-   'header.top #mets.itaCol+#recherche{margin-top:4px!important}@media(max-width:700px){#recherche .qk{display:grid!important;grid-template-columns:repeat(3,auto);justify-content:center;gap:6px!important}#recherche .qk button{font-size:14px!important;padding:0 12px!important;min-height:40px!important}#recherche .qk button[data-q=am]{grid-column:1/-1;justify-self:center}}';document.head.appendChild(st3);
+   'header.top #mets.itaCol+#recherche{margin-top:4px!important}@media(max-width:700px){#recherche .qk{display:grid!important;grid-template-columns:repeat(3,auto);justify-content:center;gap:6px!important}#recherche .qk button{font-size:14px!important;padding:0 12px!important;min-height:40px!important}#recherche .qk button[data-q=am]{grid-column:1/-1;justify-self:center}'+
+   // tout « Je cherche une sortie » sur un écran de téléphone : marges resserrées ; dans l'appli, la phrase « la ville se choisit toute seule » est inutile
+   'header.top #mets.itaCol+#recherche>.sr{padding-top:14px!important;padding-bottom:12px!important}#recherche .qk{margin:2px 0 8px!important}#recherche .kw{margin-top:4px!important}#recherche h2{margin-bottom:6px!important}#recherche .ck{margin-top:6px!important;row-gap:2px!important}#recherche .ck label{min-height:36px!important}#recherche .f{gap:8px!important}#recherche .f label{margin-bottom:2px!important}}'+(/^app\./.test(location.hostname)?'#recherche .geo{display:none!important}':'');document.head.appendChild(st3);
   var col=function(on){mets.classList.toggle('itaCol',on)};
   H.addEventListener('click',function(e){e.stopPropagation();col(false)});
   F.addEventListener('click',function(){col(!mets.classList.contains('itaCol'))});
-  eg.addEventListener('click',function(e){var b=e.target.closest('button[data-m]');if(b&&e.isTrusted)setTimeout(function(){col(true)},0)})}
+  eg.addEventListener('click',function(e){var b=e.target.closest('button[data-m]');if(b&&e.isTrusted)setTimeout(function(){col(true)},0)})
+  // dès l'ouverture : seule la métropole du lieu (ou la dernière choisie) est affichée, la recherche est tout de suite à l'écran (Christophe, 20/12/2026, 16 h 24)
+  col(true)}
  var busy=0;new MutationObserver(function(){if(busy)return;busy=1;try{draw()}finally{busy=0}}).observe(mets,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['aria-pressed']});draw();
  geo(eg)}
 // dans l'appli : la métropole la plus proche de l'endroit où l'on se trouve s'ouvre toute seule
