@@ -475,20 +475,27 @@ fetch('https://app.metropoleintheair.com/data/selection/'+CFG.key+'.json',{cache
 const R=window.render;window.render=function(){R.apply(this,arguments);try{draw()}catch(x){}};})();</script>
 <script>/* Menu « Où ? » : les 17 communes officielles de la Communauté urbaine de Dunkerque (Banatic). Filtre agenda, Pour vous, expos, recherche et compteur. */
 (function(){const CUD=['dunkerque','armbouts','bourbourg','braydunes','cappelle','coudekerque','craywick','ghyvelde','grandfort','grandesynthe','gravelines','leffrinckoucke','loonplage','stgeorgesaa','spycker','teteghem','zuydcoote'];
-const X={fr:{l:'📍 Où ?',a:'Dunkerque et alentours',c:'Les 17 communes de la Communauté urbaine',ag:'Agenda : '},en:{l:'📍 Where?',a:'Dunkirk and around',c:'All 17 towns of the Urban Community',ag:'What’s on: '},nl:{l:'📍 Waar?',a:'Duinkerke en omgeving',c:'De 17 gemeenten van de stadsgemeenschap',ag:'Agenda: '},de:{l:'📍 Wo?',a:'Dünkirchen und Umgebung',c:'Alle 17 Gemeinden der Stadtgemeinschaft',ag:'Kalender: '},es:{l:'📍 ¿Dónde?',a:'Dunkerque y alrededores',c:'Los 17 municipios de la Comunidad urbana',ag:'Agenda: '}};
-let W=store.get('ou','');if(W&&W!=='cud'&&!CUD.includes(W))W='';
+const G={ouest:['gravelines','grandfort','loonplage','craywick','stgeorgesaa','bourbourg'],centre:['dunkerque','grandesynthe','coudekerque','cappelle','armbouts','spycker'],est:['leffrinckoucke','zuydcoote','braydunes','ghyvelde','teteghem']};
+const X={fr:{l:'📍 Où ?',a:'Dunkerque et alentours',t:'Tout le territoire',c:'Les 17 communes de la Communauté urbaine',s:'Par secteur',v:'Ville par ville',ouest:'Ouest : Gravelines, Bourbourg, Loon-Plage…',centre:'Centre : Dunkerque, Grande-Synthe, Coudekerque…',est:'Est : la côte jusqu’à Bray-Dunes',go:'Secteur ',ag:'Agenda : '},
+en:{l:'📍 Where?',a:'Dunkirk and around',t:'Whole area',c:'All 17 towns of the Urban Community',s:'By area',v:'Town by town',ouest:'West: Gravelines, Bourbourg, Loon-Plage…',centre:'Centre: Dunkirk, Grande-Synthe, Coudekerque…',est:'East: the coast to Bray-Dunes',go:'',ag:'What’s on: '},
+nl:{l:'📍 Waar?',a:'Duinkerke en omgeving',t:'Het hele gebied',c:'De 17 gemeenten van de stadsgemeenschap',s:'Per sector',v:'Per gemeente',ouest:'West: Gravelines, Bourbourg, Loon-Plage…',centre:'Centrum: Duinkerke, Grande-Synthe, Coudekerque…',est:'Oost: de kust tot Bray-Dunes',go:'',ag:'Agenda: '},
+de:{l:'📍 Wo?',a:'Dünkirchen und Umgebung',t:'Gesamtes Gebiet',c:'Alle 17 Gemeinden der Stadtgemeinschaft',s:'Nach Sektor',v:'Gemeinde für Gemeinde',ouest:'West: Gravelines, Bourbourg, Loon-Plage…',centre:'Mitte: Dünkirchen, Grande-Synthe, Coudekerque…',est:'Ost: die Küste bis Bray-Dunes',go:'',ag:'Kalender: '},
+es:{l:'📍 ¿Dónde?',a:'Dunkerque y alrededores',t:'Todo el territorio',c:'Los 17 municipios de la Comunidad urbana',s:'Por sector',v:'Municipio por municipio',ouest:'Oeste: Gravelines, Bourbourg, Loon-Plage…',centre:'Centro: Dunkerque, Grande-Synthe, Coudekerque…',est:'Este: la costa hasta Bray-Dunes',go:'',ag:'Agenda: '}};
+let W=store.get('ou','');if(W&&W!=='cud'&&!CUD.includes(W)&&!(W.startsWith('g:')&&G[W.slice(2)]))W='';
+const IN=e=>W==='cud'?CUD.includes(e.key):W.startsWith('g:')?G[W.slice(2)].includes(e.key):e.key===W;
+const NOM=()=>{const x=X[L]||X.fr;return W==='cud'?x.c:W.startsWith('g:')?x[W.slice(2)].split(':')[0]:COMM[W]};
 let ALL=null,FILT=null,agH=null;
 function opts(){const x=X[L]||X.fr,sel=$('ou');$('ouL').textContent=x.l;
  const names=CUD.slice(1).map(k=>[k,COMM[k]]).sort((a,b)=>a[1].localeCompare(b[1],'fr'));
- sel.innerHTML=`<option value="">${x.a}</option><option value="cud">${x.c}</option><option value="dunkerque">${COMM.dunkerque}</option>`+names.map(([k,n])=>`<option value="${k}">${n.replace(/</g,'')}</option>`).join('');sel.value=W}
+ sel.innerHTML=`<option value="">${x.a}</option><optgroup label="${x.t}"><option value="cud">${x.c}</option></optgroup><optgroup label="${x.s}">`+['ouest','centre','est'].map(g=>`<option value="g:${g}">${x[g]}</option>`).join('')+`</optgroup><optgroup label="${x.v}"><option value="dunkerque">${COMM.dunkerque}</option>`+names.map(([k,n])=>`<option value="${k}">${n.replace(/</g,'')}</option>`).join('')+'</optgroup>';sel.value=W}
 const R=window.render;window.render=function(){
  if(EVS!==FILT)ALL=EVS;
- FILT=!W?ALL:ALL.filter(e=>W==='cud'?CUD.includes(e.key):e.key===W).map(e=>e.key===CFG.key?e:Object.assign({},e,{key:CFG.key}));
- EVS=FILT;const oc=CFG.commune,oa=CFG.a;if(W&&W!=='cud'){CFG.commune=COMM[W];CFG.a=(/^[AEIOUÉ]/.test(COMM[W])?'à ':'à ')+COMM[W]}
+ FILT=!W?ALL:ALL.filter(IN).map(e=>e.key===CFG.key?e:Object.assign({},e,{key:CFG.key}));
+ EVS=FILT;const oc=CFG.commune,oa=CFG.a;if(W&&W!=='cud'&&!W.startsWith('g:')){CFG.commune=COMM[W];CFG.a=(/^[AEIOUÉ]/.test(COMM[W])?'à ':'à ')+COMM[W]}
  try{R.apply(this,arguments)}finally{CFG.commune=oc;CFG.a=oa}
  try{opts();const pl=$('pas-loin');if(pl)pl.style.display=W?'none':'';
   if(W)document.querySelectorAll('.cpt span').forEach(x=>x.remove());
-  const h=document.querySelector('#agenda summary .h');if(h)h.textContent=W?(X[L]||X.fr).ag+(W==='cud'?(X[L]||X.fr).c:COMM[W]):T('Agenda de Dunkerque, jour par jour')}catch(e){}};
+  const h=document.querySelector('#agenda summary .h');if(h)h.textContent=W?(X[L]||X.fr).ag+NOM():T('Agenda de Dunkerque, jour par jour')}catch(e){}};
 $('ou').onchange=ev=>{W=ev.target.value;store.set('ou',W);try{window.goatcounter&&window.goatcounter.count({path:'ou-'+CFG.key+'-'+(W||'defaut'),title:'Où ?',event:true})}catch(e){}render();const a=$('agenda');if(W&&a){a.open=true}};
 opts()})();</script>
 <!-- PARTAGE : bouton « Partagez l'appli » sous les langues (20/12/2026, à garder dans toutes les applis) -->
