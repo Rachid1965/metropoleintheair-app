@@ -90,6 +90,27 @@ METROS = {
             'pierre buffiere': 'pierrebuffiere', 'saint yrieix sous aixe': 'styrieixaixe',
         },
     },
+    # Cornouaille (Finistère sud) : appli CornouailleInTheAir (20/12/2026) — Quimper et son agglomération, Cap Sizun (Audierne),
+    # Douarnenez, Pays bigouden, Bénodet, Fouesnant, La Forêt-Fouesnant, Concarneau
+    'cornouaille': {
+        'geo': '47.97,-4.25,35km',
+        'bbox': '47.76,-4.78,48.20,-3.80',
+        'communes': {
+            'quimper': 'quimper', 'ergue gaberic': 'ergue', 'plomelin': 'plomelin', 'pluguffan': 'pluguffan', 'ploneis': 'ploneis',
+            'guengat': 'guengat', 'plogonnec': 'plogonnec', 'locronan': 'locronan', 'quemeneven': 'quemeneven', 'briec': 'briec',
+            'landrevarzec': 'landrevarzec', 'langolen': 'langolen', 'edern': 'edern', 'landudal': 'landudal',
+            'audierne': 'audierne', 'esquibien': 'audierne', 'plouhinec': 'plouhinec', 'pont croix': 'pontcroix', 'primelin': 'primelin',
+            'plogoff': 'plogoff', 'cleden cap sizun': 'cleden', 'goulien': 'goulien', 'beuzec cap sizun': 'beuzec',
+            'confort meilars': 'confort', 'mahalon': 'mahalon',
+            'douarnenez': 'douarnenez', 'treboul': 'douarnenez', 'ploare': 'douarnenez', 'poullan sur mer': 'poullan', 'kerlaz': 'kerlaz',
+            'le juch': 'lejuch',
+            'pont l abbe': 'pontlabbe', 'ploneour lanvern': 'ploneour', 'pouldreuzic': 'pouldreuzic', 'plozevet': 'plozevet',
+            'loctudy': 'loctudy', 'le guilvinec': 'guilvinec', 'guilvinec': 'guilvinec', 'penmarch': 'penmarch', 'penmarc h': 'penmarch',
+            'treffiagat': 'treffiagat', 'plobannalec lesconil': 'plobannalec', 'combrit': 'combrit', 'ile tudy': 'iletudy', 'plomeur': 'plomeur',
+            'benodet': 'benodet', 'fouesnant': 'fouesnant', 'la foret fouesnant': 'laforet', 'concarneau': 'concarneau',
+            'clohars fouesnant': 'clohars', 'gouesnach': 'gouesnach', 'pleuven': 'pleuven',
+        },
+    },
     # Lyon et Paris : éditions découpées en quartiers -> quartier le plus proche (à moins de 'maxd' mètres)
     'lyon': {
         'geo': '45.76,4.86,12km',
