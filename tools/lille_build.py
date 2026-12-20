@@ -84,6 +84,11 @@ p = rep(p, "location.pathname+(m==='lille'?", "location.pathname.replace(/index\
 fin = ''.join(f'<script src="{x}" defer></script>\n' for x in ('recherche_haut.js', '/data/guide/recherche.js', 'recherche_tout.js', '/data/guide/allege.js'))
 p = rep(p, '<!--GUIDE:END-->', '<!--GUIDE:END-->\n' + fin)
 p = rep(p, 'r[7],r[8]||1,', 'r[7],r[8]===0?0:(r[8]||1),')  # ajouts vérifiés à la main : pas de mention DATAtourisme
+# même titre le même jour : doublon seulement dans la même commune, ou à moins de 1,5 km (« Billie » à Seclin ne cache plus « Billie » à Wasquehal) ;
+# deux ajouts vérifiés à la main à des heures différentes sont deux séances
+p = rep(p, "(byD[e[0]]=byD[e[0]]||[]).push(e[2])", "(byD[e[0]]=byD[e[0]]||[]).push([e[2],e[3],e[1],1])")
+p = rep(p, "if((byD[r[0]]||[]).some(t=>SIM(t,r[2])))return;", "const pr=t=>{const a=d.P[t[1]],b=d.P[k];return !a||a[1]===b[1]||DI(a[2],a[3],b[2],b[3])<1500};if((byD[r[0]]||[]).some(t=>SIM(t[0],r[2])&&pr(t)&&!(t[3]===0&&r[8]===0&&t[2]!==r[1])))return;")
+p = rep(p, "(byD[r[0]]=byD[r[0]]||[]).push(r[2]);n++", "(byD[r[0]]=byD[r[0]]||[]).push([r[2],k,r[1],r[8]]);n++")
 (O / 'index.html').write_text(p, encoding='utf-8')
 m = json.loads(lire('manifest.json')); m.update(name='LilleMetropoleInTheAir', short_name='LilleInTheAir', description='Les sorties de la métropole lilloise', theme_color='#b5121b', id='/lille/')
 (O / 'manifest.json').write_text(json.dumps(m, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')

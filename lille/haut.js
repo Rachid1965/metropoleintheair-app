@@ -59,7 +59,7 @@ window.itaLdraw=draw;
 /* rendez-vous vérifiés à la main (applis Annœullin et Roubaix), ajoutés au flux automatique */
 window.itaAJ=function(j){var C=window.ITA_G.C,TR=window.ITA_G.TRAD,key={};function nz(s){return String(s||'').toLowerCase().replace(/œ/g,'oe').normalize('NFD').replace(/[^a-z0-9]/g,'')}
  for(var k in C)key[nz(C[k][0])]=k;
- return Promise.all(['annoeullin','roubaix'].map(function(a){return fetch('/data/ajouts/'+a+'.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():[]}).catch(function(){return []})})).then(function(R){
+ return Promise.all(['annoeullin','roubaix','mel'].map(function(a){return fetch('/data/ajouts/'+a+'.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():[]}).catch(function(){return []})})).then(function(R){
   var ev=[];[].concat.apply([],R).forEach(function(x){var c=key[nz(x.commune)];if(!c||typeof x.lat!=='number')return;var p='aj_'+nz(x.lieu||x.commune)+'_'+c;
    if(!j.places[p])j.places[p]=[x.lieu||x.commune,c,x.lat,x.lng];
    if(x.de&&TR.de)TR.de[x.t]=x.de;if(x.es&&TR.es)TR.es[x.t]=x.es;
