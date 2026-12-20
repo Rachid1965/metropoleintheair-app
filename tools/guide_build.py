@@ -33,7 +33,7 @@ try:
     SEM = json.loads((D / '_restos_semaine.json').read_text(encoding='utf-8')) if (D / '_restos_semaine.json').exists() else {}
     for ed, w in SEM.items():
         cible = g if ed == 'lille' else g['DS'].get(ed)
-        if not cible or _dt.date.today().isoformat() > w['au']: continue
+        if not cible or w.get('apercu') or _dt.date.today().isoformat() > w['au']: continue  # apercu : visible seulement avec ?restos=1
         cible['R'] = {q: [[r[0], r[1], r[2], r[7], r[8]] for r in v] for q, v in w['C'].items() if q in cible['C']}
         g['ST'].setdefault(ed, {'p': {}})['r'] = {}  # les stations étaient rangées par numéro de ligne de l'ancienne liste
         for v in w['C'].values():
