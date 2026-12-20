@@ -1,0 +1,10 @@
+{
+"t_lille":{"n":"Lillois","i":"🏙️","r":"Lille, Lomme, Hellemmes","c":"Lille"},
+"t_roubaix":{"n":"Roubaisien","i":"🧵","r":"Roubaix, Wattrelos, Hem","c":"Roubaix, Croix, Hem, Lannoy, Leers, Lys-lez-Lannoy, Toufflers, Wasquehal, Wattrelos"},
+"t_tourcoing":{"n":"Tourquennois","i":"🎷","r":"Tourcoing, Halluin, Comines","c":"Tourcoing, Bondues, Bousbecque, Comines, Halluin, Linselles, Mouvaux, Neuville-en-Ferrain, Roncq, Wervicq-Sud"},
+"t_est":{"n":"Est","i":"🌳","r":"Villeneuve-d'Ascq, Mons","c":"Villeneuve-d'Ascq, Anstaing, Baisieux, Bouvines, Chéreng, Forest-sur-Marque, Gruson, Mons-en-Barœul, Péronne-en-Mélantois, Sailly-lez-Lannoy, Sainghin-en-Mélantois, Tressin, Willems"},
+"t_nord":{"n":"Couronne Nord","i":"🚣","r":"Marcq, Lambersart, La Madeleine","c":"Marcq-en-Barœul, Lambersart, La Madeleine, Capinghem, Lompret, Marquette-lez-Lille, Pérenchies, Prémesques, Saint-André-lez-Lille, Verlinghem, Wambrechies"},
+"t_sud":{"n":"Couronne Sud","i":"✈️","r":"Seclin, Loos, Annœullin","c":"Seclin, Loos, Annœullin, Allennes-les-Marais, Bauvin, Carnin, Emmerin, Faches-Thumesnil, Fretin, Houplin-Ancoisne, Lesquin, Lezennes, Noyelles-lès-Seclin, Provin, Ronchin, Templemars, Vendeville, Wattignies"},
+"t_weppes":{"n":"Weppes","i":"🌾","r":"Haubourdin, La Bassée, Wavrin","c":"Haubourdin, La Bassée, Wavrin, Aubers, Beaucamps-Ligny, Don, Englos, Ennetières-en-Weppes, Erquinghem-le-Sec, Escobecques, Fournes-en-Weppes, Fromelles, Hallennes-lez-Haubourdin, Hantay, Herlies, Illies, Le Maisnil, Marquillies, Radinghem-en-Weppes, Sainghin-en-Weppes, Salomé, Santes, Sequedin, Wicres"},
+"t_lys":{"n":"Armentiérois","i":"🔔","r":"Armentières, Houplines","c":"Armentières, Bois-Grenier, Deûlémont, Erquinghem-Lys, Frelinghien, Houplines, La Chapelle-d'Armentières, Quesnoy-sur-Deûle, Warneton"}
+}

@@ -1,0 +1,92 @@
+#!/usr/bin/env python3
+"""Fabrique l'appli d'essai « LilleMetropoleInTheAir » (dossier lille/) à partir du guide MetropoleInTheAir (index.html et data/guide).
+Demande de Christophe (20/12/2026) : métropole lilloise seulement, même présentation, 8 territoires officiels de la MEL, rouge / blanc / bleu nuit.
+Le guide d'origine n'est pas modifié. Si sa structure change trop, ce script s'arrête et l'ancienne version de lille/ reste en ligne."""
+import hashlib, json, pathlib, re, sys
+R = pathlib.Path(__file__).resolve().parent.parent
+S, O = R / 'tools' / 'lille', R / 'lille'
+O.mkdir(exist_ok=True)
+lire = lambda p: (R / p).read_text(encoding='utf-8')
+
+def rep(s, a, b, n=1):
+    if s.count(a) != n: sys.exit(f'lille_build : {s.count(a)} fois au lieu de {n} : {a[:90]}')
+    return s.replace(a, b)
+
+def sub(pat, b, s, mini=1):
+    s, n = re.subn(pat, b, s)
+    if n < mini: sys.exit(f'lille_build : motif introuvable : {pat[:90]}')
+    return s
+
+# --- données : Lille seule
+com = json.loads(lire('tools/communes_mel.json')); cle = {c['nom']: c['cle'] for c in com}
+ter = json.loads((S / 'territoires.json').read_text(encoding='utf-8'))
+for t in ter.values(): t['k'] = [cle[n] for n in t.pop('c').split(', ')]
+tous = [k for t in ter.values() for k in t['k']]
+assert len(tous) == len(set(tous)) == 95 == len(com), 'les 8 territoires doivent couvrir les 95 communes'
+src = lire('data/guide/guide-data.js'); G, _ = json.JSONDecoder().raw_decode(src[src.index('{'):])
+for c in com: G['C'].setdefault(c['cle'], [c['nom'], round(c['lat'], 5), round(c['lon'], 5)])
+G['C'] = {k: G['C'][k] for k in tous}
+def textes(x, a):
+    if isinstance(x, str): a.add(x)
+    elif isinstance(x, (list, tuple)): [textes(y, a) for y in x]
+    elif isinstance(x, dict): [textes(y, a) for y in x.values()]
+    return a
+autres = textes(G['DS'], set()); ici = textes({k: G[k] for k in 'C P E K X R TF'.split()}, set())
+page = lire('index.html')
+for l in G['TRAD']: G['TRAD'][l] = {k: v for k, v in G['TRAD'][l].items() if k in ici or k not in autres or k in page}
+G['DS'] = {}; G['ST'] = {'lille': G['ST'].get('lille', {'p': {}, 'r': {}})}
+(O / 'guide-data.js').write_text('window.ITA_G=' + json.dumps(G, ensure_ascii=False, separators=(',', ':')) + ';\nwindow.itaTER=' + json.dumps(ter, ensure_ascii=False, separators=(',', ':')) + ';\n', encoding='utf-8')
+
+# --- scripts du guide, copiés et adaptés
+h = lire('data/guide/recherche_haut.js')
+h = rep(h, '\n mf(mets);\n', '\n')
+h = rep(h, "var u='https://app.metropoleintheair.com/'+", "var u='https://app.metropoleintheair.com/lille/'+")
+h = rep(h, "title:'MetropoleInTheAir'", "title:'LilleMetropoleInTheAir'")
+(O / 'recherche_haut.js').write_text(h, encoding='utf-8')
+t = lire('data/guide/recherche_tout.js')
+t = rep(t, 'if(window.itaTOUT)return;', 'if(window.itaTOUT)return;var IN=function(k,c){return k===c||!!(window.itaTER[c]&&window.itaTER[c].k.indexOf(k)>=0)};')
+t = sub(r'v&&(f\[0\]|c)!==v', r'v&&!IN(\1,v)', t, 3); t = rep(t, 'P[p][1]===v', 'IN(P[p][1],v)')
+(O / 'recherche_tout.js').write_text(t, encoding='utf-8')
+(O / 'haut.js').write_text((S / 'haut.js').read_text(encoding='utf-8'), encoding='utf-8')
+
+# --- la page
+p = re.sub(r"<script>/\* Accueil de l'appli[\s\S]*?</script>", '<meta name="robots" content="noindex">\n<script>window.itaCPT=1</script>', page, count=1)
+if 'noindex' not in p: sys.exit('lille_build : script d’accueil introuvable')
+p = sub(r'<title>[^<]*</title>', '<title>LilleMetropoleInTheAir – les sorties de la métropole lilloise</title>', p)
+p = sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="Les sorties des 95 communes de la métropole lilloise, jour par jour. Appli indépendante.">', p)
+p = rep(p, '<meta name="theme-color" content="#0b1d3a">', '<meta name="theme-color" content="#b5121b">')
+p = rep(p, '<meta name="apple-mobile-web-app-title" content="InTheAir">', '<meta name="apple-mobile-web-app-title" content="LilleInTheAir">')
+p = rep(p, "k=h==='app'?'metropole':h", "k=h==='app'?'lille-essai':h")
+p = rep(p, '<script src="/data/guide/compteur.js" async></script>', '<style>.app-bar{background:#b5121b!important}.app-bar b{color:#fff!important}.app-bar i{color:#ffe3a0}</style>')
+p = rep(p, '<b>Metropole</b><i>InTheAir</i></span>', '<b>LilleMetropole</b><i>InTheAir</i></span>')
+p = rep(p, '<h1>Metropole<i>InTheAir</i></h1>', '<h1>LilleMetropole<i>InTheAir</i></h1>')
+p = sub(r'(Bienvenue dans|Welcome to|Welkom bij|Willkommen bei|Bienvenido a) Metropole<i>', r'\1 LilleMetropole<wbr><i>', p, 5)
+p = sub(r'"MetropoleInTheAir (sur votre|on your|op uw|auf Ihrem|en su)', r'"LilleMetropoleInTheAir \1', p, 5)
+p = re.sub(r"(['\"])(ita-metro|ita-inst-x|ita-app-ed|mita-vu)\1", lambda m: m[1] + 'lil-' + m[2].split('ita-')[1] + m[1], p)
+p = sub(r'<script src="https://app\.metropoleintheair\.com/data/guide/guide-data\.js"></script>', '<script src="guide-data.js"></script>\n<script src="haut.js"></script>', p)
+p = sub(r"<script>if\(!window\.ITA_G\)document\.write\('<script src=\"https://cdn[^\n]*\n", '', p)
+# moteur : une seule métropole, filtre par commune OU par territoire
+p = sub(r"const MT=\{paris:.*\};", "const MT={lille:['Métropole de Lille']};const IN=(k,c)=>k===c||!!(window.itaTER[c]&&window.itaTER[c].k.includes(k));const CNM=c=>window.itaTER[c]?window.itaTER[c].n:C[c][0];", p)
+p = sub(r'((?:cityOf|cy)\([a-z]\[\d\]\))===(city|v|o\.v)(?![\w.])', r'IN(\1,\2)', p, 10)
+p = rep(p, '!city||t[0]===city', '!city||IN(t[0],city)')
+p = rep(p, '!city||k===city)', '!city||IN(k,city))', 2)
+p = rep(p, 'city&&P[k][1]===city', 'city&&IN(P[k][1],city)'); p = rep(p, 'city&&k===city)sel', 'city&&IN(k,city))sel')
+p = rep(p, 'esc(C[city][0])', 'esc(CNM(city))')
+p = rep(p, 'if(qc&&C[qc])setCity(qc)', 'if(qc&&(C[qc]||window.itaTER[qc]))setCity(qc)')
+p = sub(r"fv\.innerHTML='<option value=\"\">'\+T\('Toute la métropole'\)\+'</option>'\+Object\.keys\(C\)\.map\(k=>`<option value=\"\$\{k\}\">\$\{esc\(C\[k\]\[0\]\)\}</option>`\)\.join\(''\);", 'fv.innerHTML=window.itaFV(C,esc,LANG);', p, 2)
+p = rep(p, "concat(Object.keys(C).map(k=>[k,C[k][0]]))", "concat(Object.keys(window.itaTER).map(k=>[k,window.itaTER[k].n]),Object.keys(C).map(k=>[k,C[k][0]]))")
+p = rep(p, "Object.keys(C).forEach(k=>{const la=C[k][1]", "Object.keys(C).filter(k=>window.itaVis(k)).forEach(k=>{const la=C[k][1]")
+p = rep(p, 's+=Object.keys(C).map(k=>{const [x,y]=OFF', 's+=Object.keys(C).filter(k=>window.itaVis(k)).map(k=>{const [x,y]=OFF')
+p = rep(p, 'const _ra=renderAll;renderAll=function(){_ra();renderPV()};', "window.itaL={get E(){return E},get C(){return C},get city(){return city},cityOf,ND,LANG,day:D[0],setCity:c=>setCity(c)};const _ra=renderAll;renderAll=function(){window.itaLdraw();_ra();renderPV()};window.itaLdraw();")
+p = sub(r"const LIVE=\[[^\]]*\]\.concat\(.*?\);try", "const LIVE=['lille'];try", p)
+p = rep(p, "fetch(BASE+'data/live/'+m+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null)", "fetch('/data/live/mel.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{places:{},events:[]}).then(window.itaAJ)")
+p = rep(p, "location.pathname+(m==='lille'?", "location.pathname.replace(/index\\.html$/,'')+(m==='lille'?")
+fin = ''.join(f'<script src="{x}" defer></script>\n' for x in ('recherche_haut.js', '/data/guide/recherche.js', 'recherche_tout.js', '/data/guide/allege.js'))
+p = rep(p, '<!--GUIDE:END-->', '<!--GUIDE:END-->\n' + fin)
+p = rep(p, 'r[7],r[8]||1,', 'r[7],r[8]===0?0:(r[8]||1),')  # ajouts vérifiés à la main : pas de mention DATAtourisme
+(O / 'index.html').write_text(p, encoding='utf-8')
+m = json.loads(lire('manifest.json')); m.update(name='LilleMetropoleInTheAir', short_name='LilleInTheAir', description='Les sorties de la métropole lilloise', theme_color='#b5121b', id='/lille/')
+(O / 'manifest.json').write_text(json.dumps(m, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+v = hashlib.sha1(b''.join((O / f).read_bytes() for f in ('index.html', 'haut.js', 'recherche_haut.js', 'recherche_tout.js'))).hexdigest()[:8]
+(O / 'sw.js').write_text((S / 'sw.js').read_text(encoding='utf-8').replace('@@V@@', v), encoding='utf-8')
+print('lille/ :', {f.name: f.stat().st_size for f in O.iterdir()})
