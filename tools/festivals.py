@@ -14,7 +14,9 @@ import urllib.request
 
 URL = 'https://static.data.gouv.fr/resources/liste-des-festivals-en-france/20250827-132958/festivals-global-festivals-pl.csv'
 CENTRES = {'lille': (50.64, 3.10, 14), 'lyon': (45.76, 4.85, 10), 'paris': (48.86, 2.345, 10), 'strasbourg': (48.58, 7.75, 9),
-           'nantes': (47.215, -1.55, 9), 'toulouse': (43.60, 1.44, 9), 'bordeaux': (44.84, -0.575, 9)}
+           'nantes': (47.215, -1.55, 9), 'toulouse': (43.60, 1.44, 9), 'bordeaux': (44.84, -0.575, 9),
+           # 20/12/2026 : édition Montpellier et applis affiliées Limoges et Cornouaille (leurs ajouts vont dans data/ajouts/<cle>.json)
+           'montpellier': (43.61, 3.877, 12), 'limoges': (45.83, 1.26, 18), 'cornouaille': (47.97, -4.25, 35)}
 
 
 def dist(a, b, c, d):
