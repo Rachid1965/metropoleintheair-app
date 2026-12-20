@@ -422,6 +422,9 @@ var u='/prevenez-moi?auto=1&e='+encodeURIComponent(v)+'&m='+encodeURIComponent(k
 if(/(^|\.)metropoleintheair\.com$/.test(location.hostname)&&!/^app\./.test(location.hostname)){busy=true;fm.querySelector('.go').disabled=true;ms.className='ms';ms.textContent=X.w;var f=document.createElement('iframe');f.id='itapm-fr';f.src=u;f.setAttribute('aria-hidden','true');f.style.cssText='position:absolute;width:1px;height:1px;opacity:0;border:0;left:-9999px';document.body.appendChild(f);setTimeout(function(){if(busy)done(false)},20000)}
 else{window.open('https://www.metropoleintheair.com'+u,'_blank','noopener');fm.style.display='none';ms.className='ms ok';ms.textContent=X.oka}})};
 
+// 20/12 : nouvelles éditions décrites dans leurs données (DS[k].meta) : nom, icône, sous-titre, ville, pays, flux automatique, date d'ouverture.
+// Une nouvelle métropole n'a plus besoin de modifier ce bloc. Avant la date d'ouverture : visible seulement avec ?apercu=1.
+const XED={};try{const G=(window.ITA_G&&window.ITA_G.DS)||{};for(const k in G){const x=G[k]&&G[k].meta;if(!x||(MT[k]&&!MT[k][2]))continue;if(x.from&&new Date()<new Date(x.from)&&!/[?&]apercu=1/.test(location.search))continue;MT[k]=[x.name];ICO[k]=x.ico||'✦';for(const l in MSB)MSB[l][k]=(x.sb&&(x.sb[l]||x.sb.fr))||'';XED[k]=x}}catch(e){}
 const PMG=k=>window.itaPM(T(MT[k][0]),k,LANG);
 const mtile=(k,sb)=>'<button type="button" data-m="'+k+'" aria-pressed="'+(k===metro)+'"><span class="fl">'+(ICO[k]||'✦')+'</span><span class="nm">'+esc(T(MT[k][0]))+'</span><span class="sb">'+esc(sb)+'</span></button>';
 mets.insertAdjacentHTML('beforeend','<div class="eg">'+Object.keys(MT).filter(k=>!MT[k][2]).map(k=>mtile(k,MSL[k]||'')).join('')+'</div>');
@@ -520,8 +523,8 @@ const ST=window.ITA_G.ST;
 const STX=s=>s?` <span class="stn">${s[1]==='m'?'🚇':'🚋'} ${esc(s[0])} · ${s[2]} ${T('min à pied')}</span>`:'';
 const STP=s=>s?`<p class="stn" style="margin-top:8px">${s[1]==='m'?'🚇 '+T('Métro'):'🚋 Tram'} ${esc(s[0])} · ${s[2]} ${T('min à pied')}</p>`:'';
 const TOWNX={villeurbanne:'Villeurbanne',vaulx:'Vaulx-en-Velin',decines:'Décines-Charpieu',forest:'Forest',saintdenis:'Saint-Denis',defense:'Nanterre',schiltigheim:'Schiltigheim',illkirch:'Illkirch-Graffenstaden',saintherblain:'Saint-Herblain',reze:'Rezé',blagnac:'Blagnac',merignac:'Mérignac'};const CITYN={lyon:'Lyon',paris:'Paris',londres:'London',strasbourg:'Strasbourg',nantes:'Nantes',toulouse:'Toulouse',bordeaux:'Bordeaux'};
-const townOf=c=>{const d=DS[metro];return metro==='lille'?d.C[c][0]:(TOWNX[c]||CITYN[metro]||'Bruxelles')};
-const CTRY={lille:'France',lyon:'France',bruxelles:'Belgique',paris:'France',londres:'Royaume-Uni',strasbourg:'France',nantes:'France',toulouse:'France',bordeaux:'France'};
+const townOf=c=>{const d=DS[metro];return (metro==='lille'||(XED[metro]&&XED[metro].comm&&d.C[c]))?d.C[c][0]:(TOWNX[c]||CITYN[metro]||(XED[metro]&&XED[metro].city)||'Bruxelles')};
+const CTRY={lille:'France',lyon:'France',bruxelles:'Belgique',paris:'France',londres:'Royaume-Uni',strasbourg:'France',nantes:'France',toulouse:'France',bordeaux:'France'};for(const k in XED)CTRY[k]=XED[k].country||'France';
 const gmap=q=>'https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(q)+'&travelmode=transit';
 const GO=k=>{const d=DS[metro];if(!d||!d.P[k])return '';return STX(ST[metro]&&ST[metro].p[k])+` <a class="go" href="${gmap(d.P[k][0]+', '+townOf(d.P[k][1])+', '+CTRY[metro])}" target="_blank" rel="noopener">${T('↗ Y aller')}</a>`};
 const GOR=(k,i)=>{const d=DS[metro];const r=d&&d.R[k]&&d.R[k][i];if(!r)return '';return STX(ST[metro]&&ST[metro].r[k+'|'+i])+` <a class="go" href="${gmap(r[0]+', '+r[1].replace(/\s*\(.*\)$/,'')+', '+townOf(k)+', '+CTRY[metro])}" target="_blank" rel="noopener">${T('↗ Y aller')}</a>`};
@@ -755,7 +758,7 @@ try{const a=document.querySelector('.mita a.addev');if(a&&LANG!=='fr')a.href='ht
 /* TYZ:END */
 /* LIVE:START — rendez-vous DATAtourisme chargés à l'ouverture (fichier mis à jour 3 fois par jour) */
 (function(){
-const LIVE=['lille','lyon','paris','strasbourg','nantes','toulouse','bordeaux'];try{TRAD.en['Source : OpenAgenda']='Source: OpenAgenda';TRAD.nl['Source : OpenAgenda']='Bron: OpenAgenda';if(TRAD.de)TRAD.de['Source : OpenAgenda']='Quelle: OpenAgenda';if(TRAD.es)TRAD.es['Source : OpenAgenda']='Fuente: OpenAgenda'}catch(e){}
+const LIVE=['lille','lyon','paris','strasbourg','nantes','toulouse','bordeaux'].concat(Object.keys(XED).filter(k=>XED[k].live));try{TRAD.en['Source : OpenAgenda']='Source: OpenAgenda';TRAD.nl['Source : OpenAgenda']='Bron: OpenAgenda';if(TRAD.de)TRAD.de['Source : OpenAgenda']='Quelle: OpenAgenda';if(TRAD.es)TRAD.es['Source : OpenAgenda']='Fuente: OpenAgenda'}catch(e){}
 const BASE=/(^|\.)metropoleintheair\.com$/.test(location.hostname)&&!/^app\./.test(location.hostname)?'https://app.metropoleintheair.com/':(/^app\./.test(location.hostname)?'':'https://app.metropoleintheair.com/');
 const W=s=>NQ(s).replace(/[^a-z0-9 ]+/g,' ').split(/\s+/).filter(w=>w.length>3);
 const SIM=(a,b)=>{const A=NQ(a).replace(/[^a-z0-9]+/g,' ').trim(),B=NQ(b).replace(/[^a-z0-9]+/g,' ').trim();if(!A||!B)return false;if(A.includes(B)||B.includes(A))return true;const x=W(a),y=new Set(W(b));if(!x.length||!y.size)return false;const c=x.filter(w=>y.has(w)).length;return c/Math.min(x.length,y.size)>=0.5};
