@@ -67,6 +67,7 @@ h2 small{font-family:Inter,sans-serif;font-size:12.5px;color:var(--muted);font-w
 .card .m{font-size:13px;color:var(--muted);line-height:1.45}
 .card .acts{display:flex;gap:8px;margin-top:9px;flex-wrap:wrap}
 .card .acts a,.card .acts button{font:500 12.5px Inter,sans-serif;text-decoration:none;border:1px solid var(--line);background:var(--cream);border-radius:14px;padding:5px 10px;color:var(--ink);cursor:pointer}
+.ouBox{display:flex;align-items:center;gap:10px;margin:12px 0 4px;background:#fff;border:1px solid #d6e5eb;border-radius:14px;padding:8px 12px}.ouBox label{font:600 14px Inter,sans-serif;color:var(--navy);white-space:nowrap}.ouBox select{flex:1;font:500 15px Inter,sans-serif;border:0;background:transparent;color:var(--navy);padding:4px 0;min-width:0}
 .zn{font:600 12px Inter,sans-serif;letter-spacing:1.2px;text-transform:uppercase;color:var(--navy2);margin:14px 2px 2px}
 .card .src{font-size:11px;color:#7d969e;margin-top:7px}
 details.day{background:#fff;border-radius:14px;margin:8px 0;border:1px solid #d6e5eb;overflow:hidden}
@@ -125,6 +126,7 @@ details.sec.vp{border:2px solid var(--gold)}details.sec.vp>summary{background:li
 </div>
 
 <main>
+ <div class="ouBox" translate="no"><label for="ou" id="ouL">📍 Où ?</label><select id="ou"></select></div>
  <details class="sec" id="chercher" translate="no" open><summary><span class="ic">🔎</span><span class="h" id="qH">Chercher</span><span class="c" id="qN"></span></summary><div class="body"><div class="qbox"><input id="q" type="search" autocomplete="off" enterkeyhint="search"><button type="button" id="qX" aria-label="Effacer">✕</button></div><div class="qhint" id="qHint"></div><div id="qR"></div></div></details>
 
  <details class="sec" id="pour-vous" open><summary><span class="ic">💛</span><span class="h">Pour vous</span><span class="c" id="pvN"></span></summary><div class="body"><p class="intro">Selon vos envies, à Dunkerque d'abord, puis tout autour.</p><div id="pv"></div></div></details>
@@ -471,6 +473,24 @@ function draw(){if(!S)return;const x=X[L]||X.fr,t=new Date().toISOString().slice
  if(S.dormir){const n=cards(S.dormir.Z,'dr','drN');$('dormir').style.display=n?'':'none';$('drH').textContent=x.d;$('drI').textContent=x.di}}
 fetch('https://app.metropoleintheair.com/data/selection/'+CFG.key+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{S=j;draw()}).catch(()=>{});
 const R=window.render;window.render=function(){R.apply(this,arguments);try{draw()}catch(x){}};})();</script>
+<script>/* Menu « Où ? » : les 17 communes officielles de la Communauté urbaine de Dunkerque (Banatic). Filtre agenda, Pour vous, expos, recherche et compteur. */
+(function(){const CUD=['dunkerque','armbouts','bourbourg','braydunes','cappelle','coudekerque','craywick','ghyvelde','grandfort','grandesynthe','gravelines','leffrinckoucke','loonplage','stgeorgesaa','spycker','teteghem','zuydcoote'];
+const X={fr:{l:'📍 Où ?',a:'Dunkerque et alentours',c:'Les 17 communes de la Communauté urbaine',ag:'Agenda : '},en:{l:'📍 Where?',a:'Dunkirk and around',c:'All 17 towns of the Urban Community',ag:'What’s on: '},nl:{l:'📍 Waar?',a:'Duinkerke en omgeving',c:'De 17 gemeenten van de stadsgemeenschap',ag:'Agenda: '},de:{l:'📍 Wo?',a:'Dünkirchen und Umgebung',c:'Alle 17 Gemeinden der Stadtgemeinschaft',ag:'Kalender: '},es:{l:'📍 ¿Dónde?',a:'Dunkerque y alrededores',c:'Los 17 municipios de la Comunidad urbana',ag:'Agenda: '}};
+let W=store.get('ou','');if(W&&W!=='cud'&&!CUD.includes(W))W='';
+let ALL=null,FILT=null,agH=null;
+function opts(){const x=X[L]||X.fr,sel=$('ou');$('ouL').textContent=x.l;
+ const names=CUD.slice(1).map(k=>[k,COMM[k]]).sort((a,b)=>a[1].localeCompare(b[1],'fr'));
+ sel.innerHTML=`<option value="">${x.a}</option><option value="cud">${x.c}</option><option value="dunkerque">${COMM.dunkerque}</option>`+names.map(([k,n])=>`<option value="${k}">${n.replace(/</g,'')}</option>`).join('');sel.value=W}
+const R=window.render;window.render=function(){
+ if(EVS!==FILT)ALL=EVS;
+ FILT=!W?ALL:ALL.filter(e=>W==='cud'?CUD.includes(e.key):e.key===W).map(e=>e.key===CFG.key?e:Object.assign({},e,{key:CFG.key}));
+ EVS=FILT;const oc=CFG.commune,oa=CFG.a;if(W&&W!=='cud'){CFG.commune=COMM[W];CFG.a=(/^[AEIOUÉ]/.test(COMM[W])?'à ':'à ')+COMM[W]}
+ try{R.apply(this,arguments)}finally{CFG.commune=oc;CFG.a=oa}
+ try{opts();const pl=$('pas-loin');if(pl)pl.style.display=W?'none':'';
+  if(W)document.querySelectorAll('.cpt span').forEach(x=>x.remove());
+  const h=document.querySelector('#agenda summary .h');if(h)h.textContent=W?(X[L]||X.fr).ag+(W==='cud'?(X[L]||X.fr).c:COMM[W]):T('Agenda de Dunkerque, jour par jour')}catch(e){}};
+$('ou').onchange=ev=>{W=ev.target.value;store.set('ou',W);try{window.goatcounter&&window.goatcounter.count({path:'ou-'+CFG.key+'-'+(W||'defaut'),title:'Où ?',event:true})}catch(e){}render();const a=$('agenda');if(W&&a){a.open=true}};
+opts()})();</script>
 <!-- PARTAGE : bouton « Partagez l'appli » sous les langues (20/12/2026, à garder dans toutes les applis) -->
 <style>#itaShr{display:block;margin:-4px auto 12px;font:600 13px/1.2 Inter,system-ui,sans-serif;color:var(--ink,#0b1d3a);background:var(--gold,#e9c46a);border:0;border-radius:16px;padding:6px 14px;min-height:32px;cursor:pointer}#itaShr:focus-visible{outline:3px solid #fff;outline-offset:2px}</style>
 <script>(function(){var TX={fr:["📲 Partagez l'appli","✓ Lien copié !","Les sorties près de chez vous, chaque jour"],en:['📲 Share the app','✓ Link copied!','What’s on near you, every day'],nl:['📲 Deel de app','✓ Link gekopieerd!','Wat er te doen is bij u in de buurt, elke dag'],de:['📲 App teilen','✓ Link kopiert!','Was in Ihrer Nähe los ist, jeden Tag'],es:['📲 Comparte la app','✓ ¡Enlace copiado!','Qué hacer cerca de usted, cada día']};
