@@ -1,0 +1,3176 @@
+{
+ "lille": {
+  "lille": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Estaminet Al’ Fameuse Franquette",
+     "42 rue de Gand",
+     "Cuisine du Nord, dans le Vieux-Lille.",
+     "Northern French cooking in Vieux-Lille.",
+     "Noord-Franse keuken in Vieux-Lille.",
+     "Nordfranzösische Küche in Vieux-Lille.",
+     "Cocina del norte de Francia, en Vieux-Lille.",
+     null,
+     null
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Tumi",
+     "4 rue d’Inkermann",
+     "Cuisine péruvienne.",
+     "Peruvian cooking.",
+     "Peruaanse keuken.",
+     "Peruanische Küche.",
+     "Cocina peruana.",
+     null,
+     null
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Pulpe",
+     "7 rue Saint-André",
+     "Cuisine moderne, de saison et locale. Sélection du Guide Michelin.",
+     "Modern, seasonal, local cooking. Michelin Guide selection.",
+     "Moderne keuken met lokale seizoensproducten. Selectie van de Michelingids.",
+     "Moderne, saisonale und regionale Küche. Auswahl des Guide Michelin.",
+     "Cocina moderna, local y de temporada. Selección de la Guía Michelin.",
+     50.64322,
+     3.05941
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Rouge Barre",
+     "50 rue de la Halle",
+     "Bistronomie. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+     "Bistro gastronomy. Michelin Guide selection. Closed Sunday and Monday.",
+     "Bistronomie. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+     "Bistronomie. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+     "Bistronomía. Selección de la Guía Michelin. Cerrado domingo y lunes.",
+     50.64436,
+     3.0594
+    ]
+   }
+  ],
+  "roubaix": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Au Café Jean",
+     "230 boulevard Gambetta",
+     "Une institution : cuisine maison, carbonade et welsh.",
+     "A local institution: home cooking, carbonade and welsh.",
+     "Een begrip: huisgemaakte gerechten, stoofvlees en welsh.",
+     "Eine Institution: Hausmannskost, Carbonade und Welsh.",
+     "Toda una institución: cocina casera, carbonade y welsh.",
+     50.6927,
+     3.18792
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "La Baraka",
+     "20 rue de Sébastopol",
+     "Restaurant coopératif : bio, local, végétarien, petits prix.",
+     "Cooperative restaurant: organic, local, vegetarian, low prices.",
+     "Coöperatief restaurant: bio, lokaal, vegetarisch, kleine prijzen.",
+     "Genossenschaftliches Restaurant: bio, regional, vegetarisch, kleine Preise.",
+     "Restaurante cooperativo: ecológico, local, vegetariano, buenos precios.",
+     50.68932,
+     3.17071
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Tocca a té",
+     "135 rue Édouard-Vaillant",
+     "Pizzas blanches et rouges, dans un restaurant d’insertion.",
+     "White and red pizzas, in a restaurant that trains people back into work.",
+     "Witte en rode pizza’s, in een sociaal restaurant.",
+     "Weiße und rote Pizzen in einem sozialen Restaurant.",
+     "Pizzas blancas y rojas, en un restaurante de inserción laboral.",
+     null,
+     null
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "La Palmeraie",
+     "29 boulevard du Général-de-Gaulle",
+     "Cuisine marocaine : couscous et tajines.",
+     "Moroccan cooking: couscous and tagines.",
+     "Marokkaanse keuken: couscous en tajines.",
+     "Marokkanische Küche: Couscous und Tajines.",
+     "Cocina marroquí: cuscús y tajines.",
+     50.68649,
+     3.17411
+    ]
+   }
+  ],
+  "tourcoing": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "La Baratte",
+     "395 rue du Clinquet",
+     "Cuisine traditionnelle. Sélection du Guide Michelin. Fermé lundi et mardi.",
+     "Traditional cooking. Michelin Guide selection. Closed Monday and Tuesday.",
+     "Traditionele keuken. Selectie van de Michelingids. Gesloten op maandag en dinsdag.",
+     "Traditionelle Küche. Auswahl des Guide Michelin. Montag und Dienstag geschlossen.",
+     "Cocina tradicional. Selección de la Guía Michelin. Cerrado lunes y martes.",
+     50.7257,
+     3.12984
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Les Oliviers",
+     "189 boulevard Gambetta",
+     "Cuisine du Maghreb, dans une ancienne maison de maître. Fermé le lundi.",
+     "North African cooking in a former town mansion. Closed Monday.",
+     "Noord-Afrikaanse keuken in een voormalig herenhuis. Gesloten op maandag.",
+     "Nordafrikanische Küche in einem ehemaligen Herrenhaus. Montag geschlossen.",
+     "Cocina magrebí en una antigua casa señorial. Cerrado los lunes.",
+     50.71185,
+     3.15971
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Le Studio",
+     "7 rue du Haze",
+     "Cuisine française, carte courte et plats maison.",
+     "French cooking, short menu, home-made dishes.",
+     "Franse keuken, korte kaart en huisgemaakte gerechten.",
+     "Französische Küche, kleine Karte, hausgemachte Gerichte.",
+     "Cocina francesa, carta corta y platos caseros.",
+     50.72356,
+     3.15849
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Au Feu de Cèdres",
+     "17 rue Nationale",
+     "Cuisine libanaise : mezzés et grillades. Fermé le dimanche.",
+     "Lebanese cooking: meze and grills. Closed Sunday.",
+     "Libanese keuken: mezze en grillgerechten. Gesloten op zondag.",
+     "Libanesische Küche: Mezze und Grillgerichte. Sonntag geschlossen.",
+     "Cocina libanesa: mezze y parrilla. Cerrado los domingos.",
+     null,
+     null
+    ]
+   }
+  ],
+  "vda": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "La Table",
+     "237 boulevard de Tournai",
+     "Cuisine française, face au stade Pierre-Mauroy.",
+     "French cooking, opposite the Pierre-Mauroy stadium.",
+     "Franse keuken, tegenover het Pierre-Mauroystadion.",
+     "Französische Küche, gegenüber dem Stadion Pierre-Mauroy.",
+     "Cocina francesa, frente al estadio Pierre-Mauroy.",
+     50.61262,
+     3.13213
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "L’Instant Présent",
+     "270 rue des Fusillés",
+     "Bistrot végétarien dans une ferme bio. Fermé le dimanche.",
+     "Vegetarian bistro on an organic farm. Closed Sunday.",
+     "Vegetarische bistro op een bioboerderij. Gesloten op zondag.",
+     "Vegetarisches Bistro auf einem Biohof. Sonntag geschlossen.",
+     "Bistró vegetariano en una granja ecológica. Cerrado los domingos.",
+     50.60965,
+     3.16426
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Estaminet Quanta",
+     "7 chemin du Grand-Marais",
+     "Estaminet associatif et lieu culturel. Fermé lundi et samedi.",
+     "Community-run estaminet and arts venue. Closed Monday and Saturday.",
+     "Estaminet van een vereniging en cultuurplek. Gesloten op maandag en zaterdag.",
+     "Vereinsgeführtes Estaminet und Kulturort. Montag und Samstag geschlossen.",
+     "Estaminet asociativo y espacio cultural. Cerrado lunes y sábado.",
+     50.6373,
+     3.17351
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "L’Avenir",
+     "1 place de la République",
+     "Brasserie française à petit prix. Fermé le lundi.",
+     "Affordable French brasserie. Closed Monday.",
+     "Franse brasserie met kleine prijzen. Gesloten op maandag.",
+     "Günstige französische Brasserie. Montag geschlossen.",
+     "Brasserie francesa a buen precio. Cerrado los lunes.",
+     50.62639,
+     3.15011
+    ]
+   }
+  ],
+  "croix": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Arborescence",
+     "76 rue de la Gare",
+     "Cuisine créative. Une étoile au Guide Michelin. Fermé lundi et mardi.",
+     "Creative cooking. One Michelin star. Closed Monday and Tuesday.",
+     "Creatieve keuken. Eén Michelinster. Gesloten op maandag en dinsdag.",
+     "Kreative Küche. Ein Michelin-Stern. Montag und Dienstag geschlossen.",
+     "Cocina creativa. Una estrella Michelin. Cerrado lunes y martes.",
+     50.67692,
+     3.14182
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Au 52",
+     "4 rue du Professeur-Perrin",
+     "Pizzas au feu de bois, pâtes et burgers. Fermé le dimanche.",
+     "Wood-fired pizzas, pasta and burgers. Closed Sunday.",
+     "Pizza’s uit de houtoven, pasta en burgers. Gesloten op zondag.",
+     "Holzofenpizza, Pasta und Burger. Sonntag geschlossen.",
+     "Pizzas al horno de leña, pasta y hamburguesas. Cerrado los domingos.",
+     50.67388,
+     3.14634
+    ]
+   }
+  ],
+  "marcq": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Rēpu",
+     "944 avenue de la République",
+     "Bib Gourmand du Guide Michelin. Brasserie moderne. Fermé samedi et dimanche.",
+     "Michelin Bib Gourmand. Modern brasserie. Closed Saturday and Sunday.",
+     "Bib Gourmand van de Michelingids. Moderne brasserie. Gesloten op zaterdag en zondag.",
+     "Bib Gourmand des Guide Michelin. Moderne Brasserie. Samstag und Sonntag geschlossen.",
+     "Bib Gourmand de la Guía Michelin. Brasserie moderna. Cerrado sábado y domingo.",
+     50.66236,
+     3.09756
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "La Passerelle",
+     "56 rue Raymond-Derain",
+     "Bar à vin et bistrot avec terrasse, près de la Marque.",
+     "Wine bar and bistro with a terrace, near the river Marque.",
+     "Wijnbar en bistro met terras, vlak bij de Marque.",
+     "Weinbar und Bistro mit Terrasse, nahe der Marque.",
+     "Bar de vinos y bistró con terraza, cerca del río Marque.",
+     null,
+     null
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Rozó",
+     "34 rue Raymond-Derain",
+     "Cuisine créative, dans une ancienne imprimerie. Deux étoiles au Guide Michelin. Fermé dimanche et lundi.",
+     "Creative cooking in a former printing works. Two Michelin stars. Closed Sunday and Monday.",
+     "Creatieve keuken in een voormalige drukkerij. Twee Michelinsterren. Gesloten op zondag en maandag.",
+     "Kreative Küche in einer ehemaligen Druckerei. Zwei Michelin-Sterne. Sonntag und Montag geschlossen.",
+     "Cocina creativa en una antigua imprenta. Dos estrellas Michelin. Cerrado domingo y lunes.",
+     50.6752,
+     3.09095
+    ]
+   }
+  ],
+  "wattrelos": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Le Kabylia",
+     "14 rue Henri-Briffaut",
+     "Couscous, tajines et grillades, une institution depuis 1977. Fermé le mardi.",
+     "Couscous, tagines and grills, a local fixture since 1977. Closed Tuesday.",
+     "Couscous, tajines en grillgerechten, een begrip sinds 1977. Gesloten op dinsdag.",
+     "Couscous, Tajines und Grillgerichte, eine Institution seit 1977. Dienstag geschlossen.",
+     "Cuscús, tajines y parrilla, toda una institución desde 1977. Cerrado los martes.",
+     50.70317,
+     3.20861
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Jim Sushi",
+     "45 rue Jean-Jaurès",
+     "Sushis, cuisine japonaise et thaïlandaise.",
+     "Sushi, Japanese and Thai cooking.",
+     "Sushi, Japanse en Thaise keuken.",
+     "Sushi, japanische und thailändische Küche.",
+     "Sushi, cocina japonesa y tailandesa.",
+     null,
+     null
+    ]
+   }
+  ],
+  "lambersart": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "La Laiterie",
+     "138 avenue de l’Hippodrome",
+     "Cuisine moderne, près de la Citadelle. Sélection du Guide Michelin. Fermé lundi et mardi.",
+     "Modern cooking near the Citadel. Michelin Guide selection. Closed Monday and Tuesday.",
+     "Moderne keuken bij de Citadel. Selectie van de Michelingids. Gesloten op maandag en dinsdag.",
+     "Moderne Küche nahe der Zitadelle. Auswahl des Guide Michelin. Montag und Dienstag geschlossen.",
+     "Cocina moderna cerca de la Ciudadela. Selección de la Guía Michelin. Cerrado lunes y martes.",
+     50.63986,
+     3.0329
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Limpide",
+     "170 avenue de l’Hippodrome",
+     "Cuisine moderne. Sélection du Guide Michelin. Fermé mardi et mercredi.",
+     "Modern cooking. Michelin Guide selection. Closed Tuesday and Wednesday.",
+     "Moderne keuken. Selectie van de Michelingids. Gesloten op dinsdag en woensdag.",
+     "Moderne Küche. Auswahl des Guide Michelin. Dienstag und Mittwoch geschlossen.",
+     "Cocina moderna. Selección de la Guía Michelin. Cerrado martes y miércoles.",
+     50.64099,
+     3.03199
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "La Table du Colysée",
+     "201 avenue du Colysée",
+     "Cuisine française, au bord de la Deûle. Fermé lundi et mardi.",
+     "French cooking beside the river Deûle. Closed Monday and Tuesday.",
+     "Franse keuken aan de Deûle. Gesloten op maandag en dinsdag.",
+     "Französische Küche an der Deûle. Montag und Dienstag geschlossen.",
+     "Cocina francesa junto al Deûle. Cerrado lunes y martes.",
+     50.63899,
+     3.03484
+    ]
+   }
+  ]
+ },
+ "paris": {
+  "centre": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Mắm From Hanoï",
+     "39 rue de Cléry",
+     "Petite table vietnamienne du Nord : nems et phở. Bib Gourmand du Guide Michelin, fermé le dimanche.",
+     "Small northern Vietnamese spot for nem rolls and phở. Bib Gourmand in the Michelin Guide, closed on Sunday.",
+     "Kleine Noord-Vietnamese zaak met nems en phở. Bib Gourmand in de Michelingids, gesloten op zondag.",
+     "Kleines nordvietnamesisches Lokal mit Nem und Phở. Bib Gourmand im Guide Michelin, Sonntag geschlossen.",
+     "Pequeño vietnamita del norte: nem y phở. Bib Gourmand de la Guía Michelin, cierra los domingos.",
+     48.868479,
+     2.3480425
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Zen",
+     "8 rue de l’Échelle",
+     "Cuisine japonaise près du Louvre : sushis, gyozas et tempuras. Sélection du Guide Michelin.",
+     "Japanese cooking near the Louvre: sushi, gyoza and tempura. Listed in the Michelin Guide.",
+     "Japanse keuken vlak bij het Louvre: sushi, gyoza en tempura. Opgenomen in de Michelingids.",
+     "Japanische Küche nahe dem Louvre: Sushi, Gyoza und Tempura. Im Guide Michelin empfohlen.",
+     "Cocina japonesa cerca del Louvre: sushi, gyozas y tempura. Seleccionado por la Guía Michelin.",
+     null,
+     null
+    ]
+   }
+  ],
+  "marais": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Jip",
+     "112 rue de la Roquette",
+     "Cuisine franco-coréenne dans une petite salle épurée. Bib Gourmand du Guide Michelin.",
+     "Franco-Korean cooking in a small, minimalist room. Bib Gourmand in the Michelin Guide.",
+     "Frans-Koreaanse keuken in een klein, sober zaaltje. Bib Gourmand in de Michelingids.",
+     "Französisch-koreanische Küche in einem kleinen, schlichten Raum. Bib Gourmand im Guide Michelin.",
+     "Cocina franco-coreana en una sala pequeña y minimalista. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Lissit",
+     "48 rue de la Folie-Méricourt",
+     "Bistrot français généreux, porté sur les terrines et pâtés en croûte. Bib Gourmand du Guide Michelin.",
+     "Hearty French bistro, big on terrines and pâté en croûte. Bib Gourmand in the Michelin Guide.",
+     "Gulle Franse bistro met terrines en pâté en croûte. Bib Gourmand in de Michelingids.",
+     "Herzhaftes französisches Bistro mit Terrinen und Pasteten. Bib Gourmand im Guide Michelin.",
+     "Bistró francés generoso, con terrinas y pâté en croûte. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ]
+   }
+  ],
+  "rivegauche": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "La Table de Mee",
+     "6 rue des Ciseaux",
+     "Cuisine coréenne à Saint-Germain : poulet frit, ssams et plancha au comptoir. Bib Gourmand du Guide Michelin, fermé dimanche et lundi.",
+     "Korean cooking in Saint-Germain: fried chicken, ssam and a counter by the plancha. Bib Gourmand in the Michelin Guide, closed Sunday and Monday.",
+     "Koreaanse keuken in Saint-Germain: gefrituurde kip, ssam en een toog aan de bakplaat. Bib Gourmand in de Michelingids, gesloten op zondag en maandag.",
+     "Koreanische Küche in Saint-Germain: frittiertes Hähnchen, Ssam und Plätze am Tresen. Bib Gourmand im Guide Michelin, Sonntag und Montag geschlossen.",
+     "Cocina coreana en Saint-Germain: pollo frito, ssam y barra frente a la plancha. Bib Gourmand de la Guía Michelin, cierra domingo y lunes.",
+     48.8530426,
+     2.3340394
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Kodawari Ramen – Yokochō",
+     "29 rue Mazarine",
+     "Bols de ramen dans un décor de ruelle tokyoïte, à petit prix. Bib Gourmand du Guide Michelin.",
+     "Affordable bowls of ramen in a Tokyo back-street setting. Bib Gourmand in the Michelin Guide.",
+     "Betaalbare ramen in het decor van een steegje in Tokio. Bib Gourmand in de Michelingids.",
+     "Günstige Ramen in der Kulisse einer Tokioter Gasse. Bib Gourmand im Guide Michelin.",
+     "Ramen a buen precio en un decorado de callejuela de Tokio. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Capsule",
+     "2 rue Cassini",
+     "Bistrot rétro vers Montparnasse : cuisine familiale et île flottante au caramel. Bib Gourmand du Guide Michelin.",
+     "Retro bistro near Montparnasse: home-style cooking and caramel floating island. Bib Gourmand in the Michelin Guide.",
+     "Retrobistro bij Montparnasse: huiselijke keuken en île flottante met karamel. Bib Gourmand in de Michelingids.",
+     "Retro-Bistro nahe Montparnasse: Hausmannskost und Île flottante mit Karamell. Bib Gourmand im Guide Michelin.",
+     "Bistró retro cerca de Montparnasse: cocina casera e isla flotante con caramelo. Bib Gourmand de la Guía Michelin.",
+     48.8367478,
+     2.3382366
+    ]
+   }
+  ],
+  "opera": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Mandoobar",
+     "7 rue d’Édimbourg",
+     "Petit comptoir coréen dédié aux raviolis mandu et aux tartares. Bib Gourmand du Guide Michelin, fermé dimanche et lundi.",
+     "Small Korean counter devoted to mandu dumplings and tartares. Bib Gourmand in the Michelin Guide, closed Sunday and Monday.",
+     "Kleine Koreaanse toog met mandu-dumplings en tartaar. Bib Gourmand in de Michelingids, gesloten op zondag en maandag.",
+     "Kleiner koreanischer Tresen für Mandu-Teigtaschen und Tatar. Bib Gourmand im Guide Michelin, Sonntag und Montag geschlossen.",
+     "Pequeña barra coreana dedicada a los mandu y los tartares. Bib Gourmand de la Guía Michelin, cierra domingo y lunes.",
+     48.87939,
+     2.3211699
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Aux 2 K",
+     "5 rue Louise-Émilie-de-la-Tour-d’Auvergne",
+     "Cuisine moderne à quatre mains : une cheffe au salé, une autre au sucré. Bib Gourmand du Guide Michelin, fermé le lundi.",
+     "Modern cooking by two women chefs, one savoury, one sweet. Bib Gourmand in the Michelin Guide, closed on Monday.",
+     "Moderne keuken van twee vrouwelijke chefs: de ene hartig, de andere zoet. Bib Gourmand in de Michelingids, gesloten op maandag.",
+     "Moderne Küche von zwei Köchinnen: eine herzhaft, eine süß. Bib Gourmand im Guide Michelin, Montag geschlossen.",
+     "Cocina moderna de dos chefs: una en lo salado, otra en lo dulce. Bib Gourmand de la Guía Michelin, cierra los lunes.",
+     48.8788232,
+     2.3449245
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Le Savarin",
+     "4 rue de Navarin",
+     "Bistrot français classique, avec quelques touches inventives. Bib Gourmand du Guide Michelin.",
+     "Classic French bistro with a few inventive touches. Bib Gourmand in the Michelin Guide.",
+     "Klassieke Franse bistro met enkele inventieve accenten. Bib Gourmand in de Michelingids.",
+     "Klassisches französisches Bistro mit einigen kreativen Akzenten. Bib Gourmand im Guide Michelin.",
+     "Bistró francés clásico con algunos toques creativos. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ]
+   }
+  ],
+  "eiffel": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "20 Eiffel",
+     "20 rue de Monttessuy",
+     "Cuisine traditionnelle à deux pas de la tour, soufflé compris. Bib Gourmand du Guide Michelin, fermé dimanche et lundi.",
+     "Traditional French cooking a short walk from the tower, soufflé included. Bib Gourmand in the Michelin Guide, closed Sunday and Monday.",
+     "Traditionele Franse keuken vlak bij de toren, soufflé inbegrepen. Bib Gourmand in de Michelingids, gesloten op zondag en maandag.",
+     "Traditionelle französische Küche nahe dem Turm, Soufflé inklusive. Bib Gourmand im Guide Michelin, Sonntag und Montag geschlossen.",
+     "Cocina tradicional a un paso de la torre, con suflé incluido. Bib Gourmand de la Guía Michelin, cierra domingo y lunes.",
+     48.8594686,
+     2.2985472
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Le CasseNoix",
+     "56 rue de la Fédération",
+     "Plats traditionnels copieux dans un décor rétro peuplé de casse-noix. Bib Gourmand du Guide Michelin, fermé samedi et dimanche.",
+     "Hearty traditional dishes amid vintage decor and nutcrackers. Bib Gourmand in the Michelin Guide, closed Saturday and Sunday.",
+     "Stevige traditionele gerechten in een retrodecor vol notenkrakers. Bib Gourmand in de Michelingids, gesloten op zaterdag en zondag.",
+     "Deftige traditionelle Gerichte in Retro-Ambiente mit Nussknackern. Bib Gourmand im Guide Michelin, Samstag und Sonntag geschlossen.",
+     "Platos tradicionales abundantes entre decoración retro y cascanueces. Bib Gourmand de la Guía Michelin, cierra sábado y domingo.",
+     48.8534357,
+     2.2952113
+    ]
+   }
+  ],
+  "montmartre": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Fana",
+     "14 rue Ferdinand-Flocon",
+     "Menu de saison en plusieurs plats, cuisiné par un duo de chefs. Bib Gourmand du Guide Michelin.",
+     "Seasonal multi-course menu cooked by a pair of chefs. Bib Gourmand in the Michelin Guide.",
+     "Seizoensmenu in meerdere gangen van een chefsduo. Bib Gourmand in de Michelingids.",
+     "Saisonales Mehrgangmenü von einem Küchenduo. Bib Gourmand im Guide Michelin.",
+     "Menú de temporada en varios platos, obra de dos chefs. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Ose",
+     "3 rue Durantin",
+     "Bistrot à cuisine ouverte aux Abbesses, ardoise renouvelée chaque jour. Bib Gourmand du Guide Michelin.",
+     "Open-kitchen bistro in Abbesses with a daily changing blackboard. Bib Gourmand in the Michelin Guide.",
+     "Bistro met open keuken in Abbesses en elke dag een nieuw krijtbord. Bib Gourmand in de Michelingids.",
+     "Bistro mit offener Küche in Abbesses und täglich neuer Tafel. Bib Gourmand im Guide Michelin.",
+     "Bistró de cocina abierta en Abbesses, con pizarra que cambia a diario. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "a.lea",
+     "39 rue Lamarck",
+     "Bistrot moderne de la cheffe Léa Lestage, plus élaboré le soir. Sélection du Guide Michelin.",
+     "Modern bistro by chef Léa Lestage, more elaborate in the evening. Listed in the Michelin Guide.",
+     "Moderne bistro van chef Léa Lestage, ’s avonds verfijnder. Opgenomen in de Michelingids.",
+     "Modernes Bistro der Köchin Léa Lestage, abends aufwendiger. Im Guide Michelin empfohlen.",
+     "Bistró moderno de la chef Léa Lestage, más elaborado por la noche. Seleccionado por la Guía Michelin.",
+     null,
+     null
+    ]
+   }
+  ],
+  "est": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Lao Siam",
+     "49 rue de Belleville",
+     "Cuisine thaïe et laotienne, en famille depuis 1985. Bib Gourmand du Guide Michelin.",
+     "Thai and Lao cooking, family-run since 1985. Bib Gourmand in the Michelin Guide.",
+     "Thaise en Laotiaanse keuken, een familiezaak sinds 1985. Bib Gourmand in de Michelingids.",
+     "Thailändische und laotische Küche, seit 1985 in Familienhand. Bib Gourmand im Guide Michelin.",
+     "Cocina tailandesa y laosiana, negocio familiar desde 1985. Bib Gourmand de la Guía Michelin.",
+     48.8730687,
+     2.3807795
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Double Dragon",
+     "52 rue Saint-Maur",
+     "Petites assiettes asiatiques relevées, signées par deux sœurs. Bib Gourmand du Guide Michelin, fermé le dimanche.",
+     "Punchy Asian small plates by two sisters. Bib Gourmand in the Michelin Guide, closed on Sunday.",
+     "Pittige Aziatische gerechtjes van twee zussen. Bib Gourmand in de Michelingids, gesloten op zondag.",
+     "Würzige asiatische kleine Teller von zwei Schwestern. Bib Gourmand im Guide Michelin, Sonntag geschlossen.",
+     "Platillos asiáticos con carácter, de dos hermanas. Bib Gourmand de la Guía Michelin, cierra los domingos.",
+     48.8626799,
+     2.3797202
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Brigade du Tigre",
+     "38 rue du Faubourg-Poissonnière",
+     "Bistrot en duplex et petites assiettes d’inspiration asiatique. Bib Gourmand du Guide Michelin.",
+     "Two-level bistro serving Asian-inspired small plates. Bib Gourmand in the Michelin Guide.",
+     "Bistro op twee niveaus met Aziatisch geïnspireerde gerechtjes. Bib Gourmand in de Michelingids.",
+     "Bistro auf zwei Ebenen mit asiatisch inspirierten kleinen Tellern. Bib Gourmand im Guide Michelin.",
+     "Bistró de dos plantas con platillos de inspiración asiática. Bib Gourmand de la Guía Michelin.",
+     48.8734847,
+     2.3479937
+    ]
+   }
+  ],
+  "bercy": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Impérial Choisy",
+     "32 avenue de Choisy",
+     "Table cantonaise animée du quartier chinois : canard laqué et porc croustillant, sans réservation. Bib Gourmand du Guide Michelin.",
+     "Lively Cantonese place in Chinatown: roast duck and crispy pork, no bookings. Bib Gourmand in the Michelin Guide.",
+     "Levendige Kantonese zaak in Chinatown: gelakte eend en krokant varkensvlees, zonder reservatie. Bib Gourmand in de Michelingids.",
+     "Lebhaftes kantonesisches Lokal in Chinatown: Ente und knuspriges Schwein, ohne Reservierung. Bib Gourmand im Guide Michelin.",
+     "Animado cantonés del barrio chino: pato laqueado y cerdo crujiente, sin reserva. Bib Gourmand de la Guía Michelin.",
+     48.8220951,
+     2.3631496
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Jouvence",
+     "172 bis rue du Faubourg-Saint-Antoine",
+     "Cuisine moderne et généreuse dans une ancienne pharmacie 1900. Bib Gourmand du Guide Michelin, fermé dimanche et lundi.",
+     "Generous modern cooking in a former 1900s pharmacy. Bib Gourmand in the Michelin Guide, closed Sunday and Monday.",
+     "Gulle moderne keuken in een voormalige apotheek uit 1900. Bib Gourmand in de Michelingids, gesloten op zondag en maandag.",
+     "Großzügige moderne Küche in einer ehemaligen Apotheke um 1900. Bib Gourmand im Guide Michelin, Sonntag und Montag geschlossen.",
+     "Cocina moderna y generosa en una antigua farmacia de 1900. Bib Gourmand de la Guía Michelin, cierra domingo y lunes.",
+     48.8502663,
+     2.3822709
+    ]
+   }
+  ],
+  "ouest": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Baca’v – Boulogne",
+     "33 avenue du Général-Leclerc",
+     "Bistrot moderne à Boulogne-Billancourt : classiques généreux, accent limousin. Bib Gourmand du Guide Michelin, fermé le dimanche soir.",
+     "Modern bistro in Boulogne-Billancourt: generous classics with a Limousin accent. Bib Gourmand in the Michelin Guide, closed Sunday evening.",
+     "Moderne bistro in Boulogne-Billancourt: gulle klassiekers met een toets uit de Limousin. Bib Gourmand in de Michelingids, gesloten op zondagavond.",
+     "Modernes Bistro in Boulogne-Billancourt: üppige Klassiker mit Limousin-Akzent. Bib Gourmand im Guide Michelin, Sonntagabend geschlossen.",
+     "Bistró moderno en Boulogne-Billancourt: clásicos generosos con acento lemosín. Bib Gourmand de la Guía Michelin, cierra el domingo por la noche.",
+     48.83182,
+     2.2383199
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Osmossi – Maison Mavrommatis",
+     "70 avenue Paul-Doumer",
+     "Mezzés, poulpe et moussaka à l’étage d’une épicerie grecque, au déjeuner. Sélection du Guide Michelin, fermé dimanche et lundi.",
+     "Meze, octopus and moussaka above a Greek deli, at lunchtime. Listed in the Michelin Guide, closed Sunday and Monday.",
+     "Mezze, octopus en moussaka boven een Griekse traiteur, ’s middags. Opgenomen in de Michelingids, gesloten op zondag en maandag.",
+     "Meze, Oktopus und Moussaka über einem griechischen Feinkostladen, mittags. Im Guide Michelin empfohlen, Sonntag und Montag geschlossen.",
+     "Mezes, pulpo y musaca sobre una tienda griega, a mediodía. Seleccionado por la Guía Michelin, cierra domingo y lunes.",
+     48.8598676,
+     2.2790358
+    ]
+   }
+  ],
+  "saintdenis": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "O’Grand Breton",
+     "18 rue de la Légion-d’Honneur",
+     "Brasserie du centre-ville : cuisine française de saison, faite maison. Fermé le dimanche.",
+     "Town-centre brasserie serving home-made seasonal French food. Closed on Sunday.",
+     "Brasserie in het centrum met huisgemaakte Franse seizoenskeuken. Gesloten op zondag.",
+     "Brasserie im Zentrum mit hausgemachter französischer Saisonküche. Sonntag geschlossen.",
+     "Brasserie céntrica de cocina francesa casera y de temporada. Cierra los domingos.",
+     48.933925,
+     2.357802
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Majâz",
+     "2 passage de l’Aqueduc",
+     "Cuisine marocaine : tajines et couscous, dans un décor de mosaïques. Fermé le lundi.",
+     "Moroccan cooking: tagines and couscous amid colourful mosaics. Closed on Monday.",
+     "Marokkaanse keuken: tajines en couscous tussen kleurrijke mozaïeken. Gesloten op maandag.",
+     "Marokkanische Küche: Tajines und Couscous zwischen bunten Mosaiken. Montag geschlossen.",
+     "Cocina marroquí: tajines y cuscús entre mosaicos de colores. Cierra los lunes.",
+     null,
+     null
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Pizzeria Mirabella",
+     "9 boulevard Marcel-Sembat",
+     "Pizzas au feu de bois et pâtes fraîches, à un quart d’heure à pied du Stade de France. Fermé le lundi.",
+     "Wood-fired pizzas and fresh pasta, 15 minutes’ walk from the Stade de France. Closed on Monday.",
+     "Pizza uit de houtoven en verse pasta, op een kwartier stappen van het Stade de France. Gesloten op maandag.",
+     "Holzofenpizza und frische Pasta, 15 Gehminuten vom Stade de France. Montag geschlossen.",
+     "Pizzas al horno de leña y pasta fresca, a 15 minutos a pie del Stade de France. Cierra los lunes.",
+     48.93081,
+     2.354307
+    ]
+   }
+  ],
+  "defense": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Cabane",
+     "8 rue du Docteur-Foucault",
+     "Bistronomie généreuse à Nanterre, par un ancien du George V. Bib Gourmand du Guide Michelin, fermé du dimanche au mardi.",
+     "Generous bistro cooking in Nanterre by a former George V chef. Bib Gourmand in the Michelin Guide, closed Sunday to Tuesday.",
+     "Gulle bistrokeuken in Nanterre van een oud-chef van de George V. Bib Gourmand in de Michelingids, gesloten van zondag tot en met dinsdag.",
+     "Großzügige Bistroküche in Nanterre von einem früheren George-V-Koch. Bib Gourmand im Guide Michelin, Sonntag bis Dienstag geschlossen.",
+     "Bistronomía generosa en Nanterre, de un antiguo chef del George V. Bib Gourmand de la Guía Michelin, cierra de domingo a martes.",
+     48.8918373,
+     2.1947908
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Saperlipopette",
+     "9 place du Théâtre",
+     "Bistrot contemporain à Puteaux, connu pour sa côte de bœuf. Table retenue par Gault&Millau.",
+     "Contemporary bistro in Puteaux, known for its rib of beef. Listed by Gault&Millau.",
+     "Eigentijdse bistro in Puteaux, bekend om zijn côte à l’os. Opgenomen in Gault&Millau.",
+     "Modernes Bistro in Puteaux, bekannt für sein Rinderkotelett. Im Gault&Millau gelistet.",
+     "Bistró contemporáneo en Puteaux, conocido por su chuletón. Recomendado por Gault&Millau.",
+     48.880367,
+     2.239347
+    ]
+   }
+  ]
+ },
+ "londres": {
+  "westend": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Kiln",
+     "58 Brewer Street",
+     "Cuisine thaïe au feu de bois, à savourer au comptoir face aux cuisiniers. Sans réservation. Bib Gourmand du Guide Michelin.",
+     "Thai cooking over fire, best enjoyed at the counter facing the chefs. No bookings. Michelin Guide Bib Gourmand.",
+     "Thais op houtvuur, het leukst aan de toog tegenover de koks. Reserveren kan niet. Bib Gourmand in de Michelingids.",
+     "Thailändische Küche vom Feuer, am schönsten am Tresen vor den Köchen. Keine Reservierung. Bib Gourmand im Guide Michelin.",
+     "Cocina tailandesa al fuego, ideal en la barra frente a los cocineros. Sin reservas. Bib Gourmand de la Guía Michelin.",
+     51.5113695,
+     -0.1360059
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Imad’s Syrian Kitchen",
+     "2.14-2.16 Kingly Court, Carnaby Street",
+     "Cuisine syrienne généreuse à partager : houmous, falafels et agneau fondant, au dernier étage de Kingly Court. Bib Gourmand du Guide Michelin.",
+     "Generous Syrian sharing food: hummus, falafel and tender lamb, at the top of Kingly Court. Michelin Guide Bib Gourmand.",
+     "Gulle Syrische deelgerechten: hummus, falafel en mals lamsvlees, boven in Kingly Court. Bib Gourmand in de Michelingids.",
+     "Großzügige syrische Gerichte zum Teilen: Hummus, Falafel und zartes Lamm, ganz oben im Kingly Court. Bib Gourmand im Guide Michelin.",
+     "Generosa cocina siria para compartir: hummus, falafel y cordero tierno, en lo alto de Kingly Court. Bib Gourmand de la Guía Michelin.",
+     51.5125388,
+     -0.1387052
+    ]
+   }
+  ],
+  "westminster": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Anchor & Hope",
+     "36 The Cut",
+     "Pub animé près du théâtre Young Vic, avec une cuisine britannique rustique et copieuse. Sélection du Guide Michelin.",
+     "Lively pub near the Young Vic theatre, serving rustic, hearty British cooking. Michelin Guide selection.",
+     "Levendige pub vlak bij het Young Vic-theater, met rustieke, stevige Britse keuken. Selectie van de Michelingids.",
+     "Lebhafter Pub beim Young Vic Theatre mit rustikaler, herzhafter britischer Küche. Auswahl des Guide Michelin.",
+     "Pub animado junto al teatro Young Vic, con cocina británica rústica y abundante. Selección de la Guía Michelin.",
+     51.5034152,
+     -0.1066414
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Lasdun",
+     "National Theatre, Upper Ground",
+     "Brasserie du National Theatre, dans un décor de béton brut : cuisine britannique de saison et tourtes à partager. Sélection du Guide Michelin. Fermé dimanche.",
+     "The National Theatre’s brasserie, amid raw concrete: seasonal British cooking and pies to share. Michelin Guide selection. Closed Sunday.",
+     "Brasserie van het National Theatre, tussen ruw beton: Britse seizoenskeuken en pasteien om te delen. Selectie van de Michelingids. Gesloten op zondag.",
+     "Brasserie des National Theatre inmitten von Sichtbeton: saisonale britische Küche und Pies zum Teilen. Auswahl des Guide Michelin. Sonntag geschlossen.",
+     "Brasserie del National Theatre, entre hormigón visto: cocina británica de temporada y pasteles salados para compartir. Selección de la Guía Michelin. Cerrado el domingo.",
+     51.50687,
+     -0.11409
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "The Cinnamon Club",
+     "30-32 Great Smith Street",
+     "Cuisine indienne contemporaine parmi les livres de l’ancienne bibliothèque de Westminster. Une table chic.",
+     "Contemporary Indian cooking among the books of the old Westminster library. A smart address.",
+     "Hedendaagse Indiase keuken tussen de boeken van de oude bibliotheek van Westminster. Een chique adres.",
+     "Moderne indische Küche zwischen den Büchern der alten Bibliothek von Westminster. Eine schicke Adresse.",
+     "Cocina india contemporánea entre los libros de la antigua biblioteca de Westminster. Un lugar elegante.",
+     null,
+     null
+    ]
+   }
+  ],
+  "city": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "St. JOHN Bread and Wine",
+     "94-96 Commercial Street",
+     "Cuisine britannique de saison à partager, abats compris, et madeleines cuites à la commande. Bib Gourmand du Guide Michelin.",
+     "Seasonal British sharing plates, nose-to-tail cuts included, and madeleines baked to order. Michelin Guide Bib Gourmand.",
+     "Britse seizoensgerechten om te delen, ook met orgaanvlees, en versgebakken madeleines. Bib Gourmand in de Michelingids.",
+     "Saisonale britische Teller zum Teilen, auch mit Innereien, dazu frisch gebackene Madeleines. Bib Gourmand im Guide Michelin.",
+     "Platos británicos de temporada para compartir, casquería incluida, y magdalenas francesas recién horneadas. Bib Gourmand de la Guía Michelin.",
+     51.5196914,
+     -0.0743226
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Smokestak",
+     "35 Sclater Street",
+     "Barbecue décontracté près de Brick Lane, connu pour sa poitrine de bœuf fumée toute la nuit. Bib Gourmand du Guide Michelin.",
+     "Laid-back barbecue near Brick Lane, known for beef brisket smoked overnight. Michelin Guide Bib Gourmand.",
+     "Ongedwongen barbecue vlak bij Brick Lane, bekend om zijn runderborst die een nacht lang wordt gerookt. Bib Gourmand in de Michelingids.",
+     "Lockeres Barbecue nahe der Brick Lane, bekannt für über Nacht geräucherte Rinderbrust. Bib Gourmand im Guide Michelin.",
+     "Barbacoa informal cerca de Brick Lane, conocida por su pecho de ternera ahumado toda la noche. Bib Gourmand de la Guía Michelin.",
+     51.5236675,
+     -0.072901
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Gunpowder Spitalfields",
+     "11 White’s Row",
+     "Petite salle indienne pleine de vie : assiettes à partager inspirées de recettes familiales, à prix doux. Bib Gourmand du Guide Michelin. Fermé dimanche.",
+     "Small, buzzing Indian dining room: sharing plates inspired by family recipes, at gentle prices. Michelin Guide Bib Gourmand. Closed Sunday.",
+     "Klein, bruisend Indiaas restaurant: deelgerechten naar familierecepten, zacht geprijsd. Bib Gourmand in de Michelingids. Gesloten op zondag.",
+     "Kleines, lebhaftes indisches Lokal: Teller zum Teilen nach Familienrezepten, zu günstigen Preisen. Bib Gourmand im Guide Michelin. Sonntag geschlossen.",
+     "Pequeño y animado comedor indio: platos para compartir inspirados en recetas familiares, a buen precio. Bib Gourmand de la Guía Michelin. Cerrado el domingo.",
+     51.5182811,
+     -0.0747543
+    ]
+   }
+  ],
+  "southwark": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Padella",
+     "6 Southwark Street",
+     "Pâtes fraîches faites chaque matin, à petit prix, au bord de Borough Market. Venez tôt : la file est virtuelle. Bib Gourmand du Guide Michelin.",
+     "Fresh pasta made every morning, at low prices, beside Borough Market. Come early to join the virtual queue. Michelin Guide Bib Gourmand.",
+     "Verse pasta, elke ochtend gemaakt en goedkoop, naast Borough Market. Kom vroeg voor de virtuele wachtrij. Bib Gourmand in de Michelingids.",
+     "Jeden Morgen frisch gemachte Pasta zu kleinen Preisen, direkt am Borough Market. Früh kommen: Die Warteschlange ist virtuell. Bib Gourmand im Guide Michelin.",
+     "Pasta fresca hecha cada mañana, a buen precio, junto a Borough Market. Ven pronto: la cola es virtual. Bib Gourmand de la Guía Michelin.",
+     51.505121,
+     -0.0898596
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Kolae",
+     "6 Park Street",
+     "Cuisine du sud de la Thaïlande près de Borough Market : currys et petits plats à partager, menu végane possible. Bib Gourmand du Guide Michelin.",
+     "Southern Thai cooking near Borough Market: curries and small plates to share, with a vegan set menu. Michelin Guide Bib Gourmand.",
+     "Zuid-Thaise keuken vlak bij Borough Market: curry’s en kleine deelgerechten, ook een veganistisch menu. Bib Gourmand in de Michelingids.",
+     "Südthailändische Küche nahe Borough Market: Currys und kleine Teller zum Teilen, auch als veganes Menü. Bib Gourmand im Guide Michelin.",
+     "Cocina del sur de Tailandia cerca de Borough Market: currys y platillos para compartir, con menú vegano. Bib Gourmand de la Guía Michelin.",
+     51.5054308,
+     -0.091596
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Akara",
+     "Arch 208, 18 Stoney Street",
+     "Saveurs d’Afrique de l’Ouest et du Brésil sous les arches : goûtez l’akara, beignet de haricots garni. Bib Gourmand du Guide Michelin.",
+     "West African and Brazilian flavours under the arches: try the akara, a filled black-eyed pea fritter. Michelin Guide Bib Gourmand.",
+     "West-Afrikaanse en Braziliaanse smaken onder de spoorbogen: proef de akara, een gevulde bonenbeignet. Bib Gourmand in de Michelingids.",
+     "Westafrikanische und brasilianische Aromen unter den Bahnbögen: Probieren Sie Akara, gefüllte Bohnenkrapfen. Bib Gourmand im Guide Michelin.",
+     "Sabores de África Occidental y Brasil bajo los arcos: prueba el akara, un buñuelo de alubias relleno. Bib Gourmand de la Guía Michelin.",
+     51.5067203,
+     -0.0915221
+    ]
+   }
+  ],
+  "kensington": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Josephine Bouchon",
+     "315 Fulham Road",
+     "Bouchon lyonnais animé à Chelsea : vol-au-vent, grenouilles et plat du jour à prix raisonnable. Bib Gourmand du Guide Michelin.",
+     "Lively Lyon-style bistro in Chelsea: vol-au-vent, frogs’ legs and a good-value dish of the day. Michelin Guide Bib Gourmand.",
+     "Levendige bouchon uit Lyon in Chelsea: vol-au-vent, kikkerbilletjes en een betaalbare dagschotel. Bib Gourmand in de Michelingids.",
+     "Lebhaftes Lyoner Bistro in Chelsea: Vol-au-vent, Froschschenkel und ein preiswertes Tagesgericht. Bib Gourmand im Guide Michelin.",
+     "Animado bistró lionés en Chelsea: vol-au-vent, ancas de rana y plato del día a buen precio. Bib Gourmand de la Guía Michelin.",
+     51.4866083,
+     -0.1795928
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "The Sea, The Sea",
+     "243 Pavilion Road",
+     "Poissonnerie et petite salle intime : poissons crus, marinés ou cuisinés, selon l’arrivage du jour. Sélection du Guide Michelin.",
+     "Fishmonger and intimate dining room: raw, cured or cooked fish, changing daily. Michelin Guide selection.",
+     "Viswinkel met intieme eetzaal: rauwe, gepekelde of bereide vis, elke dag anders. Selectie van de Michelingids.",
+     "Fischgeschäft mit kleinem Gastraum: Fisch roh, gebeizt oder gekocht, täglich wechselnd. Auswahl des Guide Michelin.",
+     "Pescadería con comedor íntimo: pescado crudo, curado o cocinado, distinto cada día. Selección de la Guía Michelin.",
+     null,
+     null
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "The Chalk Freehouse",
+     "27 Tryon Street",
+     "Pub gourmand moderne aux accents britanniques ; gardez une place pour le dessert inspiré du Chelsea bun. Sélection du Guide Michelin.",
+     "Modern dining pub with a British accent; save room for the dessert based on a Chelsea bun. Michelin Guide selection.",
+     "Moderne eetpub met Britse inslag; hou plaats voor het dessert geïnspireerd op de Chelsea bun. Selectie van de Michelingids.",
+     "Moderner Gastropub mit britischer Note; lassen Sie Platz für das Dessert nach Art des Chelsea Bun. Auswahl des Guide Michelin.",
+     "Pub gastronómico moderno de acento británico; deja sitio para el postre inspirado en el Chelsea bun. Selección de la Guía Michelin.",
+     null,
+     null
+    ]
+   }
+  ],
+  "camden": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Honey & Co",
+     "54 Lamb’s Conduit Street",
+     "Cuisine du Moyen-Orient à Bloomsbury, dans des salles claires : houmous, tajines et assiettes à partager. Sélection du Guide Michelin. Fermé dimanche.",
+     "Middle Eastern cooking in bright Bloomsbury rooms: hummus, tagines and sharing plates. Michelin Guide selection. Closed Sunday.",
+     "Keuken uit het Midden-Oosten in lichte zalen in Bloomsbury: hummus, tajines en deelgerechten. Selectie van de Michelingids. Gesloten op zondag.",
+     "Nahöstliche Küche in hellen Räumen in Bloomsbury: Hummus, Tajines und Teller zum Teilen. Auswahl des Guide Michelin. Sonntag geschlossen.",
+     "Cocina de Oriente Medio en luminosas salas de Bloomsbury: hummus, tajines y platos para compartir. Selección de la Guía Michelin. Cerrado el domingo.",
+     51.5219433,
+     -0.1184051
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Tamila King’s Cross",
+     "8 Caledonian Road",
+     "Adresse indienne décontractée près de la gare : dosas, currys et rotis, avec un bon choix végétarien.",
+     "Relaxed Indian spot near the station: dosas, curries and rotis, with plenty for vegetarians.",
+     "Ongedwongen Indiaas adres vlak bij het station: dosa’s, curry’s en roti’s, met veel vegetarische keuze.",
+     "Entspanntes indisches Lokal nahe dem Bahnhof: Dosas, Currys und Rotis, mit viel Auswahl für Vegetarier.",
+     "Local indio informal junto a la estación: dosas, currys y rotis, con buena oferta vegetariana.",
+     null,
+     null
+    ]
+   }
+  ],
+  "east": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Miga",
+     "1 Mare Street",
+     "Restaurant coréen familial : le père en cuisine ouverte, les enfants en salle, et des plats modernes à partager. Bib Gourmand du Guide Michelin. Fermé lundi.",
+     "Family-run Korean: father in the open kitchen, the younger generation out front, and modern dishes to share. Michelin Guide Bib Gourmand. Closed Monday.",
+     "Koreaans familierestaurant: vader in de open keuken, de kinderen in de zaal, en moderne deelgerechten. Bib Gourmand in de Michelingids. Gesloten op maandag.",
+     "Koreanischer Familienbetrieb: der Vater in der offenen Küche, die Kinder im Service, moderne Gerichte zum Teilen. Bib Gourmand im Guide Michelin. Montag geschlossen.",
+     "Restaurante coreano familiar: el padre en la cocina abierta, los hijos en la sala y platos modernos para compartir. Bib Gourmand de la Guía Michelin. Cerrado el lunes.",
+     51.5345354,
+     -0.0576208
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Mambow",
+     "78 Lower Clapton Road",
+     "Recettes malaisiennes de famille et vins nature à Clapton, sur une carte qui change souvent. Bib Gourmand du Guide Michelin. Fermé dimanche, lundi et mardi.",
+     "Malaysian family recipes and natural wines in Clapton, on a menu that changes often. Michelin Guide Bib Gourmand. Closed Sunday to Tuesday.",
+     "Maleisische familierecepten en natuurwijnen in Clapton, met een kaart die vaak wisselt. Bib Gourmand in de Michelingids. Gesloten van zondag tot dinsdag.",
+     "Malaysische Familienrezepte und Naturweine in Clapton, auf einer oft wechselnden Karte. Bib Gourmand im Guide Michelin. Sonntag bis Dienstag geschlossen.",
+     "Recetas familiares malasias y vinos naturales en Clapton, con una carta que cambia a menudo. Bib Gourmand de la Guía Michelin. Cerrado de domingo a martes.",
+     51.5528237,
+     -0.0527759
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Cafe Cecilia",
+     "Canal Place, 32 Andrews Road",
+     "Salle lumineuse et cuisine de saison sans chichis ; le pain à la Guinness est la signature. Sélection du Guide Michelin. Fermé lundi et mardi.",
+     "Bright dining room and unfussy seasonal cooking; Guinness bread is the signature. Michelin Guide selection. Closed Monday and Tuesday.",
+     "Lichte zaal en seizoenskeuken zonder poespas; het Guinnessbrood is de specialiteit. Selectie van de Michelingids. Gesloten op maandag en dinsdag.",
+     "Heller Gastraum und schnörkellose Saisonküche; das Guinness-Brot ist das Markenzeichen. Auswahl des Guide Michelin. Montag und Dienstag geschlossen.",
+     "Sala luminosa y cocina de temporada sin florituras; el pan de Guinness es la especialidad. Selección de la Guía Michelin. Cerrado lunes y martes.",
+     51.5343681,
+     -0.0597475
+    ]
+   }
+  ],
+  "greenwich": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Kinkao",
+     "8-42 St Davids Square, Westferry Road",
+     "Table thaïe au bord de la Tamise, sur l’Isle of Dogs : ambiance détendue et prix doux.",
+     "Riverside Thai on the Isle of Dogs, with a relaxed mood and gentle prices.",
+     "Thais restaurant aan de Theems op het Isle of Dogs, met een ontspannen sfeer en zachte prijzen.",
+     "Thai-Restaurant an der Themse auf der Isle of Dogs, entspannt und preiswert.",
+     "Tailandés a orillas del Támesis, en la Isle of Dogs, con ambiente relajado y buenos precios.",
+     null,
+     null
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Amerigo Vespucci",
+     "25 Cabot Square, Mackenzie Walk",
+     "Italien indépendant de longue date à Canary Wharf : pâtes, viandes et poissons face aux docks.",
+     "Long-standing independent Italian in Canary Wharf: pasta, meat and fish overlooking the docks.",
+     "Onafhankelijke Italiaan met jarenlange traditie in Canary Wharf: pasta, vlees en vis met zicht op de dokken.",
+     "Alteingesessener, unabhängiger Italiener in Canary Wharf: Pasta, Fleisch und Fisch mit Blick auf die Docks.",
+     "Italiano independiente con larga historia en Canary Wharf: pasta, carne y pescado frente a los muelles.",
+     null,
+     null
+    ]
+   }
+  ],
+  "west": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Canteen",
+     "310 Portobello Road",
+     "Italien simple et savoureux sur Portobello Road, réputé pour ses pâtes maison. Sans réservation. Bib Gourmand du Guide Michelin.",
+     "Simple, flavourful Italian on Portobello Road, known for its homemade pasta. No bookings. Michelin Guide Bib Gourmand.",
+     "Eenvoudige, smaakvolle Italiaan in Portobello Road, bekend om zijn huisgemaakte pasta. Reserveren kan niet. Bib Gourmand in de Michelingids.",
+     "Schlichter, aromatischer Italiener an der Portobello Road, bekannt für hausgemachte Pasta. Keine Reservierung. Bib Gourmand im Guide Michelin.",
+     "Italiano sencillo y sabroso en Portobello Road, conocido por su pasta casera. Sin reservas. Bib Gourmand de la Guía Michelin.",
+     51.5210841,
+     -0.2095293
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "The Pelican",
+     "45 All Saints Road",
+     "Pub victorien rénové à Notting Hill : cuisine britannique franche, tourtes et viandes. Mieux vaut réserver. Bib Gourmand du Guide Michelin.",
+     "Revamped Victorian pub in Notting Hill: honest British cooking, pies and meats. Best to book. Michelin Guide Bib Gourmand.",
+     "Gerenoveerde victoriaanse pub in Notting Hill: eerlijke Britse keuken, pasteien en vlees. Reserveren aangeraden. Bib Gourmand in de Michelingids.",
+     "Renovierter viktorianischer Pub in Notting Hill: ehrliche britische Küche, Pies und Fleisch. Reservierung empfohlen. Bib Gourmand im Guide Michelin.",
+     "Pub victoriano renovado en Notting Hill: cocina británica sincera, pasteles salados y carnes. Mejor reservar. Bib Gourmand de la Guía Michelin.",
+     51.5188298,
+     -0.2046482
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Mignonette",
+     "109 Kew Road",
+     "Bistrot français de quartier à Richmond, avec pain maison et menu du midi avantageux. Bib Gourmand du Guide Michelin. Fermé lundi.",
+     "Neighbourhood French bistro in Richmond, with homemade bread and a good-value lunch menu. Michelin Guide Bib Gourmand. Closed Monday.",
+     "Franse buurtbistro in Richmond, met huisgebakken brood en een voordelig lunchmenu. Bib Gourmand in de Michelingids. Gesloten op maandag.",
+     "Französisches Nachbarschaftsbistro in Richmond mit hausgemachtem Brot und günstigem Mittagsmenü. Bib Gourmand im Guide Michelin. Montag geschlossen.",
+     "Bistró francés de barrio en Richmond, con pan casero y menú de mediodía a buen precio. Bib Gourmand de la Guía Michelin. Cerrado el lunes.",
+     51.4653019,
+     -0.2994571
+    ]
+   }
+  ],
+  "wembley": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Masalchi by Atul Kochhar",
+     "2 Wembley Park Boulevard",
+     "Street food de toute l’Inde, en petites assiettes à partager, à deux pas du stade.",
+     "Street food from across India, in small plates to share, a short walk from the stadium.",
+     "Streetfood uit heel India, in kleine deelgerechten, op een boogscheut van het stadion.",
+     "Streetfood aus ganz Indien, als kleine Teller zum Teilen, nur wenige Schritte vom Stadion.",
+     "Comida callejera de toda la India, en platillos para compartir, a un paso del estadio.",
+     null,
+     null
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Asher’s Africana",
+     "224 Ealing Road",
+     "Cantine gujaratie sans façon : thalis, currys réconfortants et rotis. Prévoyez des espèces.",
+     "No-frills Gujarati canteen: thalis, comforting curries and rotis. Bring cash.",
+     "Eenvoudige Gujarati-kantine: thali’s, hartverwarmende curry’s en roti’s. Neem cash mee.",
+     "Schlichte Gujarati-Kantine: Thalis, wohltuende Currys und Rotis. Bargeld mitbringen.",
+     "Sencilla cantina guyaratí: thalis, currys reconfortantes y rotis. Lleva efectivo.",
+     51.543979,
+     -0.297179
+    ]
+   }
+  ]
+ },
+ "bruxelles": {
+  "centre": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Selecto",
+     "95 rue de Flandre",
+     "Bistrot de cuisine française moderne, avec menu à deux ou trois plats. Bib Gourmand du Guide Michelin. Fermé dimanche et lundi.",
+     "Bistro serving modern French cooking, with a two- or three-course menu. Michelin Guide Bib Gourmand. Closed Sunday and Monday.",
+     "Bistro met moderne Franse keuken en een menu met twee of drie gangen. Bib Gourmand in de Michelingids. Gesloten op zondag en maandag.",
+     "Bistro mit moderner französischer Küche und Menü in zwei oder drei Gängen. Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen.",
+     "Bistró de cocina francesa moderna, con menú de dos o tres platos. Bib Gourmand de la Guía Michelin. Cierra domingo y lunes.",
+     50.8527231,
+     4.3458751
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Strofilia",
+     "11 rue du Marché aux Porcs",
+     "Mezzés grecs à partager et vins de Grèce, près du Marché aux Poissons. Bib Gourmand du Guide Michelin. Fermé dimanche.",
+     "Greek mezze to share and Greek wines, near the old fish market. Michelin Guide Bib Gourmand. Closed Sunday.",
+     "Griekse mezze om te delen en Griekse wijnen, vlak bij de Vismarkt. Bib Gourmand in de Michelingids. Gesloten op zondag.",
+     "Griechische Meze zum Teilen und griechische Weine, nahe dem alten Fischmarkt. Bib Gourmand im Guide Michelin. Sonntag geschlossen.",
+     "Mezes griegos para compartir y vinos de Grecia, cerca del antiguo mercado de pescado. Bib Gourmand de la Guía Michelin. Cierra el domingo.",
+     50.8530943,
+     4.3459406
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Alley Mian",
+     "45 rue de l’Écuyer",
+     "Nouilles de Lanzhou étirées à la main, près de la Monnaie ; petits prix, sans réservation. Bib Gourmand du Guide Michelin.",
+     "Hand-pulled Lanzhou noodles near La Monnaie; low prices, no bookings. Michelin Guide Bib Gourmand.",
+     "Handgetrokken noedels uit Lanzhou, vlak bij de Munt; zachte prijzen, zonder reservatie. Bib Gourmand in de Michelingids.",
+     "Handgezogene Lanzhou-Nudeln nahe der Oper La Monnaie; günstig, ohne Reservierung. Bib Gourmand im Guide Michelin.",
+     "Fideos de Lanzhou estirados a mano, cerca de La Monnaie; precios bajos, sin reserva. Bib Gourmand de la Guía Michelin.",
+     50.8489266,
+     4.3547243
+    ]
+   }
+  ],
+  "montdesarts": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Au Vieux Saint Martin",
+     "38 place du Grand Sablon",
+     "Brasserie animée sur la place du Sablon : classiques belges, steak tartare et vol-au-vent. Sélection du Guide Michelin.",
+     "Lively brasserie on the Sablon square: Belgian classics, steak tartare and vol-au-vent. Michelin Guide selection.",
+     "Levendige brasserie op de Grote Zavel: Belgische klassiekers, filet americain en vol-au-vent. Selectie van de Michelingids.",
+     "Lebhafte Brasserie am Sablon-Platz: belgische Klassiker, Tatar und Vol-au-vent. Auswahl des Guide Michelin.",
+     "Animada brasserie en la plaza del Sablon: clásicos belgas, steak tartar y vol-au-vent. Selección de la Guía Michelin.",
+     50.8409123,
+     4.3544938
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Lola",
+     "33 place du Grand Sablon",
+     "Brasserie claire et moderne, installée depuis 1994 : classiques français et cuisine de saison. Sélection du Guide Michelin.",
+     "Bright, modern brasserie, here since 1994: French classics and seasonal cooking. Michelin Guide selection.",
+     "Lichte, moderne brasserie, hier sinds 1994: Franse klassiekers en seizoenskeuken. Selectie van de Michelingids.",
+     "Helle, moderne Brasserie, seit 1994 am Platz: französische Klassiker und saisonale Küche. Auswahl des Guide Michelin.",
+     "Brasserie luminosa y moderna, abierta desde 1994: clásicos franceses y cocina de temporada. Selección de la Guía Michelin.",
+     50.8406137,
+     4.354837
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Pois Chiche",
+     "15 place de la Chapelle",
+     "Cuisine libanaise simple et abordable, entre Sablon et Marolles : galettes garnies et plats.",
+     "Simple, affordable Lebanese food between the Sablon and the Marolles: filled flatbreads and main dishes.",
+     "Eenvoudige, betaalbare Libanese keuken tussen Zavel en Marollen: belegde platbroden en hoofdgerechten.",
+     "Einfache, günstige libanesische Küche zwischen Sablon und Marollen: gefüllte Fladenbrote und Hauptgerichte.",
+     "Cocina libanesa sencilla y asequible, entre el Sablon y las Marolles: panes planos rellenos y platos.",
+     null,
+     null
+    ]
+   }
+  ],
+  "kanal": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Barge",
+     "33 boulevard d’Ypres",
+     "Menu surprise autour des produits de Bruxelles et de sa région, au fil des micro-saisons. Une étoile au Guide Michelin. Fermé dimanche et lundi.",
+     "Surprise menu built on produce from Brussels and its region, following micro-seasons. One Michelin star. Closed Sunday and Monday.",
+     "Verrassingsmenu met producten uit Brussel en omgeving, op het ritme van microseizoenen. Eén ster in de Michelingids. Gesloten op zondag en maandag.",
+     "Überraschungsmenü mit Produkten aus Brüssel und Umgebung, im Rhythmus der Mikrosaisons. Ein Stern im Guide Michelin. Sonntag und Montag geschlossen.",
+     "Menú sorpresa con productos de Bruselas y su región, al ritmo de las microestaciones. Una estrella en la Guía Michelin. Cierra domingo y lunes.",
+     50.8568731,
+     4.3469912
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Kline",
+     "162 rue de Flandre",
+     "Assiettes à partager, produits locaux et nombreuses options végétariennes, le soir. Bib Gourmand du Guide Michelin. Fermé dimanche et lundi.",
+     "Sharing plates, local produce and plenty of vegetarian options, evenings only. Michelin Guide Bib Gourmand. Closed Sunday and Monday.",
+     "Gerechten om te delen, lokale producten en veel vegetarische opties, enkel ’s avonds. Bib Gourmand in de Michelingids. Gesloten op zondag en maandag.",
+     "Gerichte zum Teilen, lokale Produkte und viele vegetarische Optionen, nur abends. Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen.",
+     "Platos para compartir, productos locales y muchas opciones vegetarianas, solo por la noche. Bib Gourmand de la Guía Michelin. Cierra domingo y lunes.",
+     50.8529685,
+     4.3435641
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Koul",
+     "7 quai du Hainaut",
+     "Café au bord du canal, en journée : brunch, petits plats salés et douceurs, avec options végétariennes.",
+     "Daytime café by the canal: brunch, small savoury dishes and sweet treats, with vegetarian options.",
+     "Café aan het kanaal, overdag open: brunch, kleine hartige gerechten en zoetigheden, met vegetarische opties.",
+     "Tagescafé am Kanal: Brunch, kleine herzhafte Gerichte und Süßes, mit vegetarischen Optionen.",
+     "Café de día junto al canal: brunch, platos salados ligeros y dulces, con opciones vegetarianas.",
+     null,
+     null
+    ]
+   }
+  ],
+  "heysel": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Brussels Royal Yacht Club",
+     "1 chaussée de Vilvorde",
+     "Bistrot du port de plaisance, avec poissons et fruits de mer. Fermé lundi.",
+     "Bistro at the marina, with fish and seafood. Closed Monday.",
+     "Bistro aan de jachthaven, met vis en zeevruchten. Gesloten op maandag.",
+     "Bistro am Jachthafen mit Fisch und Meeresfrüchten. Montag geschlossen.",
+     "Bistró del puerto deportivo, con pescados y mariscos. Cierra el lunes.",
+     null,
+     null
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Café Palto",
+     "8 place Saint-Lambert",
+     "Café de quartier à petits prix : phở, croque-monsieur et planches apéro. Fermé lundi et mardi.",
+     "Low-cost neighbourhood café: phở, croque-monsieur and sharing boards. Closed Monday and Tuesday.",
+     "Buurtcafé met zachte prijzen: phở, croque-monsieur en aperitiefplanken. Gesloten op maandag en dinsdag.",
+     "Günstiges Nachbarschaftscafé: Phở, Croque-Monsieur und Aperitifplatten. Montag und Dienstag geschlossen.",
+     "Café de barrio a precios bajos: phở, croque-monsieur y tablas de aperitivo. Cierra lunes y martes.",
+     null,
+     null
+    ]
+   }
+  ],
+  "cinquantenaire": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Le Buone Maniere",
+     "59 avenue de Tervueren",
+     "Classiques italiens revisités dans une maison de maître avec terrasse. Sélection du Guide Michelin. Fermé dimanche.",
+     "Updated Italian classics in a townhouse with a terrace. Michelin Guide selection. Closed Sunday.",
+     "Italiaanse klassiekers in een nieuw jasje, in een herenhuis met terras. Selectie van de Michelingids. Gesloten op zondag.",
+     "Neu interpretierte italienische Klassiker in einem Stadthaus mit Terrasse. Auswahl des Guide Michelin. Sonntag geschlossen.",
+     "Clásicos italianos renovados en una casa señorial con terraza. Selección de la Guía Michelin. Cierra el domingo.",
+     50.8382941,
+     4.4017884
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Origine",
+     "36 rue Général Leman",
+     "Table de quartier au décor coloré, menu renouvelé chaque mois, végétarien, viande ou poisson. Sélection du Guide Michelin. Fermé du jeudi au dimanche.",
+     "Colourful neighbourhood restaurant with a monthly menu: vegetarian, meat or fish. Michelin Guide selection. Closed Thursday to Sunday.",
+     "Kleurrijk buurtrestaurant met elke maand een nieuw menu: vegetarisch, vlees of vis. Selectie van de Michelingids. Gesloten van donderdag tot en met zondag.",
+     "Farbenfrohes Nachbarschaftslokal mit monatlich neuem Menü: vegetarisch, Fleisch oder Fisch. Auswahl des Guide Michelin. Donnerstag bis Sonntag geschlossen.",
+     "Restaurante de barrio de decoración colorida, con menú mensual: vegetariano, carne o pescado. Selección de la Guía Michelin. Cierra de jueves a domingo.",
+     50.8367672,
+     4.3833184
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Hanoi Station",
+     "6 avenue des Celtes",
+     "Cuisine vietnamienne abordable, dont le phở. Fermé lundi.",
+     "Affordable Vietnamese cooking, including phở. Closed Monday.",
+     "Betaalbare Vietnamese keuken, met onder meer phở. Gesloten op maandag.",
+     "Günstige vietnamesische Küche, unter anderem Phở. Montag geschlossen.",
+     "Cocina vietnamita asequible, con phở entre otros platos. Cierra el lunes.",
+     null,
+     null
+    ]
+   }
+  ],
+  "forest": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Brugmann",
+     "52 avenue Brugmann",
+     "Brasserie élégante avec art moderne et grande terrasse à l’arrière : plats français aux touches asiatiques. Sélection du Guide Michelin.",
+     "Elegant brasserie with modern art and a large rear terrace: French dishes with Asian touches. Michelin Guide selection.",
+     "Elegante brasserie met moderne kunst en een groot terras achteraan: Franse gerechten met Aziatische toetsen. Selectie van de Michelingids.",
+     "Elegante Brasserie mit moderner Kunst und großer Terrasse hinter dem Haus: französische Gerichte mit asiatischen Akzenten. Auswahl des Guide Michelin.",
+     "Brasserie elegante con arte moderno y gran terraza trasera: platos franceses con toques asiáticos. Selección de la Guía Michelin.",
+     50.8200241,
+     4.3521426
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Mangiavino",
+     "96 avenue Oscar Van Goidtsnoven",
+     "Table italienne du soir : antipasti, charcuteries et pâtes. Fermé lundi et mardi.",
+     "Evening Italian spot: antipasti, cured meats and pasta. Closed Monday and Tuesday.",
+     "Italiaans adres voor ’s avonds: antipasti, charcuterie en pasta. Gesloten op maandag en dinsdag.",
+     "Italienisches Abendlokal: Antipasti, Wurstwaren und Pasta. Montag und Dienstag geschlossen.",
+     "Italiano para la noche: antipasti, embutidos y pasta. Cierra lunes y martes.",
+     50.8159113,
+     4.337284
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "L’Altitude",
+     "2 avenue Molière",
+     "Bistrot de quartier aux assiettes à partager, avec brunch le week-end. Fermé lundi et mardi.",
+     "Neighbourhood bistro with sharing plates and a weekend brunch. Closed Monday and Tuesday.",
+     "Buurtbistro met gerechten om te delen en brunch in het weekend. Gesloten op maandag en dinsdag.",
+     "Nachbarschaftsbistro mit Gerichten zum Teilen und Brunch am Wochenende. Montag und Dienstag geschlossen.",
+     "Bistró de barrio con platos para compartir y brunch de fin de semana. Cierra lunes y martes.",
+     null,
+     null
+    ]
+   }
+  ]
+ },
+ "lyon": {
+  "presquile": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "La Meunière",
+     "11 rue Neuve",
+     "Bouchon de 1921 au décor rétro : tablier de sapeur, quenelle aux escargots. Bib Gourmand du Guide Michelin. Fermé dimanche et lundi.",
+     "Retro bouchon dating from 1921, serving breaded tripe and quenelles with snails. Michelin Guide Bib Gourmand. Closed Sunday and Monday.",
+     "Bouchon uit 1921 met retrodecor: gepaneerde pens en quenelle met slakken. Bib Gourmand in de Michelingids. Gesloten op zondag en maandag.",
+     "Bouchon von 1921 im Retro-Stil: panierte Kutteln und Quenelle mit Schnecken. Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen.",
+     "Bouchon de 1921 con decoración retro: callos empanados y quenelle con caracoles. Bib Gourmand de la Guía Michelin. Cierra domingo y lunes.",
+     45.7652884,
+     4.8352244
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Le Garet",
+     "7 rue du Garet",
+     "Bouchon typique : tête de veau, quenelles, andouillettes et ardoise du jour. Sélection du Guide Michelin. Fermé samedi et dimanche.",
+     "Classic bouchon with calf’s head, quenelles, andouillette sausages and a daily blackboard. Michelin Guide selection. Closed Saturday and Sunday.",
+     "Typische bouchon: kalfskop, quenelles, andouillettes en dagsuggesties op het krijtbord. Selectie van de Michelingids. Gesloten op zaterdag en zondag.",
+     "Typischer Bouchon: Kalbskopf, Quenelles, Andouillettes und Tagesgerichte auf der Tafel. Auswahl des Guide Michelin. Samstag und Sonntag geschlossen.",
+     "Bouchon típico: cabeza de ternera, quenelles, andouillettes y pizarra del día. Selección de la Guía Michelin. Cierra sábado y domingo.",
+     null,
+     null
+    ]
+   }
+  ],
+  "vieux": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Cinq Mains",
+     "12 rue Monseigneur-Lavarenne",
+     "Petit bistrot moderne sur deux niveaux : cuisine de saison et vins nature. Bib Gourmand du Guide Michelin. Fermé dimanche et lundi.",
+     "Small modern bistro on two floors, with seasonal cooking and natural wines. Michelin Guide Bib Gourmand. Closed Sunday and Monday.",
+     "Kleine moderne bistro op twee verdiepingen: seizoenskeuken en natuurwijnen. Bib Gourmand in de Michelingids. Gesloten op zondag en maandag.",
+     "Kleines modernes Bistro auf zwei Etagen: saisonale Küche und Naturweine. Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen.",
+     "Pequeño bistró moderno en dos plantas: cocina de temporada y vinos naturales. Bib Gourmand de la Guía Michelin. Cierra domingo y lunes.",
+     45.7589251,
+     4.8266981
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Daniel et Denise Saint-Jean",
+     "36 rue Tramassac",
+     "Bouchon près de la cathédrale Saint-Jean, connu pour sa quenelle de brochet. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+     "Bouchon near Saint-Jean Cathedral, known for its pike quenelle. Michelin Guide selection. Closed Sunday and Monday.",
+     "Bouchon vlak bij de kathedraal Saint-Jean, bekend om zijn snoekquenelle. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+     "Bouchon nahe der Kathedrale Saint-Jean, bekannt für Hechtklößchen. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+     "Bouchon cerca de la catedral de Saint-Jean, conocido por su quenelle de lucio. Selección de la Guía Michelin. Cierra domingo y lunes.",
+     null,
+     null
+    ]
+   }
+  ],
+  "partdieu": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Danton",
+     "8 rue Danton",
+     "Néobistrot convivial à carte courte, aux desserts soignés. Bib Gourmand du Guide Michelin. Fermé samedi et dimanche.",
+     "Friendly neo-bistro with a short menu and carefully made desserts. Michelin Guide Bib Gourmand. Closed Saturday and Sunday.",
+     "Gezellige neobistro met een korte kaart en verzorgde desserts. Bib Gourmand in de Michelingids. Gesloten op zaterdag en zondag.",
+     "Geselliges Neobistro mit kurzer Karte und sorgfältigen Desserts. Bib Gourmand im Guide Michelin. Samstag und Sonntag geschlossen.",
+     "Neobistró acogedor de carta corta y postres cuidados. Bib Gourmand de la Guía Michelin. Cierra sábado y domingo.",
+     45.7560642,
+     4.8573024
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Agastache",
+     "134 rue Duguesclin",
+     "Bistrot contemporain à la cuisine de saison inventive. Bib Gourmand du Guide Michelin. Fermé samedi et dimanche.",
+     "Contemporary bistro with inventive seasonal cooking. Michelin Guide Bib Gourmand. Closed Saturday and Sunday.",
+     "Eigentijdse bistro met een inventieve seizoenskeuken. Bib Gourmand in de Michelingids. Gesloten op zaterdag en zondag.",
+     "Zeitgenössisches Bistro mit einfallsreicher Saisonküche. Bib Gourmand im Guide Michelin. Samstag und Sonntag geschlossen.",
+     "Bistró contemporáneo con cocina de temporada ingeniosa. Bib Gourmand de la Guía Michelin. Cierra sábado y domingo.",
+     null,
+     null
+    ]
+   }
+  ],
+  "confluence": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Bergamote",
+     "123 rue de Gerland",
+     "Bistronomie de saison à Gerland, dans un cadre cosy ; menus surprise le soir. Bib Gourmand du Guide Michelin. Fermé samedi et dimanche.",
+     "Seasonal bistro cooking in a cosy Gerland setting, with surprise menus in the evening. Michelin Guide Bib Gourmand. Closed Saturday and Sunday.",
+     "Bistronomie met seizoensproducten in een gezellig kader in Gerland; ’s avonds verrassingsmenu’s. Bib Gourmand in de Michelingids. Gesloten op zaterdag en zondag.",
+     "Saisonale Bistroküche in gemütlichem Rahmen in Gerland, abends Überraschungsmenüs. Bib Gourmand im Guide Michelin. Samstag und Sonntag geschlossen.",
+     "Bistronomía de temporada en un local acogedor de Gerland; menús sorpresa por la noche. Bib Gourmand de la Guía Michelin. Cierra sábado y domingo.",
+     45.7341669,
+     4.839592
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Accentué",
+     "97 rue de Gerland",
+     "Cuisine créative aux saveurs d’Inde, d’Asie et d’Afrique, avec petite terrasse. Bib Gourmand du Guide Michelin. Fermé samedi, dimanche et lundi.",
+     "Creative cooking with Indian, Asian and African flavours, plus a small terrace. Michelin Guide Bib Gourmand. Closed Saturday, Sunday and Monday.",
+     "Creatieve keuken met smaken uit India, Azië en Afrika, met klein terras. Bib Gourmand in de Michelingids. Gesloten op zaterdag, zondag en maandag.",
+     "Kreative Küche mit Aromen aus Indien, Asien und Afrika, dazu eine kleine Terrasse. Bib Gourmand im Guide Michelin. Samstag bis Montag geschlossen.",
+     "Cocina creativa con sabores de la India, Asia y África, y una pequeña terraza. Bib Gourmand de la Guía Michelin. Cierra sábado, domingo y lunes.",
+     null,
+     null
+    ]
+   }
+  ],
+  "monplaisir": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Marguerite",
+     "57 avenue des Frères-Lumière",
+     "Cuisine française classique dans une ancienne demeure de la famille Lumière.",
+     "Classic French cooking in a former Lumière family mansion.",
+     "Klassieke Franse keuken in een voormalig herenhuis van de familie Lumière.",
+     "Klassische französische Küche in einer ehemaligen Villa der Familie Lumière.",
+     "Cocina francesa clásica en una antigua mansión de la familia Lumière.",
+     null,
+     null
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Monplaisir Côté Cour",
+     "64 avenue des Frères-Lumière",
+     "Cuisine française, sur l’avenue principale de Monplaisir.",
+     "French cooking on Monplaisir’s main avenue.",
+     "Franse keuken aan de hoofdlaan van Monplaisir.",
+     "Französische Küche an der Hauptstraße von Monplaisir.",
+     "Cocina francesa en la avenida principal de Monplaisir.",
+     null,
+     null
+    ]
+   }
+  ],
+  "villeurbanne": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Café Lobut",
+     "50 cours Tolstoï",
+     "Bouchon lyonnais à Villeurbanne, pour goûter les classiques hors du centre.",
+     "Lyonnais bouchon in Villeurbanne, for local classics away from the centre.",
+     "Lyonese bouchon in Villeurbanne, voor lokale klassiekers buiten het centrum.",
+     "Lyoner Bouchon in Villeurbanne für lokale Klassiker abseits des Zentrums.",
+     "Bouchon lionés en Villeurbanne, para probar los clásicos lejos del centro.",
+     null,
+     null
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Bruits de couloir",
+     "88 rue Magenta",
+     "Crêperie, une option simple pour manger breton à Villeurbanne.",
+     "Crêperie: a simple option for Breton-style food in Villeurbanne.",
+     "Crêperie: een eenvoudig adres om Bretons te eten in Villeurbanne.",
+     "Crêperie: eine unkomplizierte Adresse für bretonische Küche in Villeurbanne.",
+     "Crepería: una opción sencilla para comer al estilo bretón en Villeurbanne.",
+     null,
+     null
+    ]
+   }
+  ]
+ },
+ "strasbourg": {
+  "centre": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Au Coin des Pucelles",
+     "12 rue des Pucelles",
+     "Winstub conviviale, plats alsaciens et bistrot. Bib Gourmand du Guide Michelin. Fermé dimanche et lundi.",
+     "Friendly winstub with Alsatian and bistro dishes. Bib Gourmand in the Michelin Guide. Closed Sunday and Monday.",
+     "Gezellige winstub met Elzasser gerechten en bistrokeuken. Bib Gourmand in de Michelingids. Gesloten op zondag en maandag.",
+     "Gesellige Winstub mit Elsässer Küche und Bistrogerichten. Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen.",
+     "Winstub acogedora con platos alsacianos y de bistró. Bib Gourmand en la Guía Michelin. Cerrado domingo y lunes.",
+     48.584233,
+     7.7536932
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "In Vino Veritas",
+     "25 place de la Cathédrale",
+     "Courte carte italienne et beaux vins au pied de la cathédrale. Sélection du Guide Michelin. Fermé dimanche.",
+     "Short Italian menu and fine wines beside the cathedral. Michelin Guide selection. Closed Sunday.",
+     "Korte Italiaanse kaart en mooie wijnen aan de voet van de kathedraal. Selectie van de Michelingids. Gesloten op zondag.",
+     "Kleine italienische Karte und gute Weine direkt am Münster. Auswahl des Guide Michelin. Sonntag geschlossen.",
+     "Carta italiana breve y buenos vinos al pie de la catedral. Selección de la Guía Michelin. Cerrado domingo.",
+     48.5822823,
+     7.7506033
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Bistrot Coco",
+     "8 rue de l’Écurie",
+     "Cuisine moderne en menu surprise, dans un décor industriel. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+     "Modern surprise menu in an industrial-style setting. Michelin Guide selection. Closed Sunday and Monday.",
+     "Modern verrassingsmenu in een industrieel interieur. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+     "Moderne Küche als Überraschungsmenü in industriellem Ambiente. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+     "Cocina moderna con menú sorpresa en un ambiente industrial. Selección de la Guía Michelin. Cerrado domingo y lunes.",
+     48.5796599,
+     7.7487445
+    ]
+   }
+  ],
+  "petitefrance": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "La Vieille Tour",
+     "1 rue Adolphe-Seyboth",
+     "Auberge tenue en couple, cuisine traditionnelle du marché. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+     "Inn run by a couple, serving traditional market cooking. Michelin Guide selection. Closed Sunday and Monday.",
+     "Herberg van een koppel, met traditionele marktkeuken. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+     "Von einem Paar geführtes Gasthaus mit traditioneller Marktküche. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+     "Casa llevada por una pareja, con cocina tradicional de mercado. Selección de la Guía Michelin. Cerrado domingo y lunes.",
+     48.5812902,
+     7.739377
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Brasserie des Haras",
+     "23 rue des Glacières",
+     "Brasserie dans un ancien haras du XVIIIe siècle, recettes régionales et plats de saison. Cité par Gault&Millau.",
+     "Brasserie in an 18th-century former stud farm, with regional recipes and seasonal dishes. Listed in Gault&Millau.",
+     "Brasserie in een voormalige stoeterij uit de 18e eeuw, met streekrecepten en seizoensgerechten. Vermeld in Gault&Millau.",
+     "Brasserie in einem ehemaligen Gestüt aus dem 18. Jahrhundert, mit regionalen und saisonalen Gerichten. Im Gault&Millau vertreten.",
+     "Brasserie en una antigua yeguada del siglo XVIII, con recetas regionales y platos de temporada. Incluido en Gault&Millau.",
+     48.577199,
+     7.742675
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Fink’Stuebel",
+     "26 rue Finkwiller",
+     "Cuisine alsacienne généreuse dans une maison d’angle couverte de lierre. Fermé dimanche et lundi.",
+     "Generous Alsatian cooking in an ivy-covered corner house. Closed Sunday and Monday.",
+     "Royale Elzasser keuken in een hoekhuis vol klimop. Gesloten op zondag en maandag.",
+     "Großzügige Elsässer Küche in einem efeubewachsenen Eckhaus. Sonntag und Montag geschlossen.",
+     "Generosa cocina alsaciana en una casa de esquina cubierta de hiedra. Cerrado domingo y lunes.",
+     48.578773,
+     7.742834
+    ]
+   }
+  ],
+  "krutenau": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Au Pont Corbeau",
+     "21 quai Saint-Nicolas",
+     "Winstub familiale près du Musée alsacien, avec des produits locaux. Bib Gourmand du Guide Michelin. Fermé le samedi, ainsi que le dimanche midi.",
+     "Family-run winstub near the Musée Alsacien, using local produce. Bib Gourmand in the Michelin Guide. Closed all day Saturday and at lunch on Sunday.",
+     "Familiale winstub bij het Musée Alsacien, met lokale producten. Bib Gourmand in de Michelingids. Gesloten op zaterdag (hele dag) en zondagmiddag.",
+     "Familiäre Winstub beim Elsässischen Museum, mit Produkten aus der Region. Bib Gourmand im Guide Michelin. Samstag ganztägig und Sonntagmittag geschlossen.",
+     "Winstub familiar junto al Museo Alsaciano, con productos locales. Bib Gourmand en la Guía Michelin. Cerrado todo el sábado y el domingo a mediodía.",
+     48.5791113,
+     7.750496
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Bistrot des Rosiers",
+     "68 rue de Zurich",
+     "Petit bistrot abordable : cuisine du marché, beaucoup de légumes et vins nature. Sélection du Guide Michelin. Fermé samedi et dimanche.",
+     "Affordable little bistro: market cooking, plenty of vegetables and natural wines. Michelin Guide selection. Closed Saturday and Sunday.",
+     "Betaalbare kleine bistro: marktkeuken, veel groenten en natuurwijnen. Selectie van de Michelingids. Gesloten op zaterdag en zondag.",
+     "Kleines, preiswertes Bistro: Marktküche, viel Gemüse und Naturweine. Auswahl des Guide Michelin. Samstag und Sonntag geschlossen.",
+     "Pequeño bistró asequible: cocina de mercado, muchas verduras y vinos naturales. Selección de la Guía Michelin. Cerrado sábado y domingo.",
+     48.578595,
+     7.7589726
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Le Banquet des Sophistes",
+     "5 rue d’Austerlitz",
+     "Bistrot moderne aux accents fusion, avec une formule du midi. Sélection du Guide Michelin. Fermé samedi et dimanche.",
+     "Modern bistro with fusion touches and a set lunch. Michelin Guide selection. Closed Saturday and Sunday.",
+     "Moderne bistro met fusiontoetsen en een lunchmenu. Selectie van de Michelingids. Gesloten op zaterdag en zondag.",
+     "Modernes Bistro mit Fusion-Akzenten und Mittagsmenü. Auswahl des Guide Michelin. Samstag und Sonntag geschlossen.",
+     "Bistró moderno con toques de fusión y menú de mediodía. Selección de la Guía Michelin. Cerrado sábado y domingo.",
+     48.5788917,
+     7.7518956
+    ]
+   }
+  ],
+  "neustadt": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Chère Amie",
+     "5 avenue de la Marseillaise",
+     "Brasserie traditionnelle dans l’ancien Hôtel des Postes, ouverte tous les jours. Sélection du Guide Michelin.",
+     "Traditional brasserie in the former Hôtel des Postes, open daily. Michelin Guide selection.",
+     "Traditionele brasserie in het voormalige Hôtel des Postes, elke dag open. Selectie van de Michelingids.",
+     "Traditionelle Brasserie im ehemaligen Hôtel des Postes, täglich geöffnet. Auswahl des Guide Michelin.",
+     "Brasserie tradicional en el antiguo Hôtel des Postes, abierta todos los días. Selección de la Guía Michelin.",
+     48.5854808,
+     7.7565387
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Les Funambules",
+     "17 rue Geiler",
+     "Cuisine moderne et soignée, dans une salle sobre. Une étoile au Guide Michelin. Fermé samedi et dimanche.",
+     "Polished modern cooking in an understated dining room. One star in the Michelin Guide. Closed Saturday and Sunday.",
+     "Verzorgde moderne keuken in een sobere zaak. Eén ster in de Michelingids. Gesloten op zaterdag en zondag.",
+     "Feine moderne Küche in schlichtem Rahmen. Ein Stern im Guide Michelin. Samstag und Sonntag geschlossen.",
+     "Cocina moderna y cuidada en una sala sobria. Una estrella en la Guía Michelin. Cerrado sábado y domingo.",
+     48.5869813,
+     7.7678043
+    ]
+   }
+  ],
+  "robertsau": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Le Violon d’Ingres",
+     "1 rue du Chevalier Robert",
+     "Table de quartier à la Robertsau : produits de saison et tradition régionale. Cité par Gault&Millau.",
+     "Neighbourhood restaurant in Robertsau: seasonal produce and regional tradition. Listed in Gault&Millau.",
+     "Buurtrestaurant in de Robertsau: seizoensproducten en streektraditie. Vermeld in Gault&Millau.",
+     "Stadtteilrestaurant in der Robertsau: saisonale Produkte und regionale Tradition. Im Gault&Millau vertreten.",
+     "Restaurante de barrio en la Robertsau: productos de temporada y tradición regional. Incluido en Gault&Millau.",
+     48.603978,
+     7.782168
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Buerehiesel",
+     "4 parc de l’Orangerie",
+     "Cuisine moderne dans une ferme à colombages du XVIIe siècle, au cœur du parc. Sélection du Guide Michelin. Fermé les 24 et 25 décembre.",
+     "Modern cooking in a 17th-century half-timbered farmhouse in the park. Michelin Guide selection. Closed on 24 and 25 December.",
+     "Moderne keuken in een 17e-eeuwse vakwerkhoeve in het park. Selectie van de Michelingids. Gesloten op 24 en 25 december.",
+     "Moderne Küche in einem Fachwerkhof aus dem 17. Jahrhundert im Park. Auswahl des Guide Michelin. Am 24. und 25. Dezember geschlossen.",
+     "Cocina moderna en una granja con entramado de madera del siglo XVII, en el parque. Selección de la Guía Michelin. Cerrado el 24 y el 25 de diciembre.",
+     48.5914793,
+     7.7753964
+    ]
+   }
+  ],
+  "neudorf": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Blue Flamingo",
+     "Presqu’île André-Malraux",
+     "Restaurant flottant, cuisine moderne aux saveurs du monde. Sélection du Guide Michelin. Fermé samedi et dimanche.",
+     "Floating restaurant serving modern food with global flavours. Michelin Guide selection. Closed Saturday and Sunday.",
+     "Drijvend restaurant met moderne keuken en wereldse smaken. Selectie van de Michelingids. Gesloten op zaterdag en zondag.",
+     "Schwimmendes Restaurant mit moderner Küche und Aromen aus aller Welt. Auswahl des Guide Michelin. Samstag und Sonntag geschlossen.",
+     "Restaurante flotante de cocina moderna con sabores del mundo. Selección de la Guía Michelin. Cerrado sábado y domingo.",
+     48.5742494,
+     7.759257
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "S’Musauer Stuebel",
+     "11 rue de Murbach",
+     "Cuisine actuelle et soignée au calme, avec un menu du midi abordable. Cité par Gault&Millau. Fermé lundi et mardi.",
+     "Refined contemporary cooking in a quiet spot, with an affordable set lunch. Listed in Gault&Millau. Closed Monday and Tuesday.",
+     "Verzorgde eigentijdse keuken op een rustige plek, met een betaalbaar lunchmenu. Vermeld in Gault&Millau. Gesloten op maandag en dinsdag.",
+     "Feine zeitgemäße Küche in ruhiger Lage, mit preiswertem Mittagsmenü. Im Gault&Millau vertreten. Montag und Dienstag geschlossen.",
+     "Cocina actual y cuidada en un lugar tranquilo, con menú de mediodía asequible. Incluido en Gault&Millau. Cerrado lunes y martes.",
+     48.563638,
+     7.783831
+    ]
+   }
+  ],
+  "meinau": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Les Garnements",
+     "36 A route de la Meinau",
+     "Bistrot et cave à vins : carte courte et plats du jour. Fermé samedi et dimanche.",
+     "Bistro and wine shop with a short menu and daily specials. Closed Saturday and Sunday.",
+     "Bistro en wijnwinkel met een korte kaart en dagschotels. Gesloten op zaterdag en zondag.",
+     "Bistro und Weinhandlung mit kleiner Karte und Tagesgerichten. Samstag und Sonntag geschlossen.",
+     "Bistró y tienda de vinos, con carta breve y platos del día. Cerrado sábado y domingo.",
+     48.552708,
+     7.749003
+    ]
+   }
+  ],
+  "schiltigheim": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Gourmand – Bistrot de Plaisirs",
+     "35 route du Général-de-Gaulle",
+     "Bistrot chaleureux aux plats traditionnels, avec terrasse à l’arrière. Sélection du Guide Michelin.",
+     "Cosy bistro with traditional dishes and a rear terrace. Michelin Guide selection.",
+     "Gezellige bistro met traditionele gerechten en een terras achteraan. Selectie van de Michelingids.",
+     "Gemütliches Bistro mit traditionellen Gerichten und Terrasse hinter dem Haus. Auswahl des Guide Michelin.",
+     "Bistró acogedor de platos tradicionales, con terraza trasera. Selección de la Guía Michelin.",
+     48.6005622,
+     7.7391941
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "L’Imaginaire",
+     "42 rue Principale",
+     "Cuisine moderne de saison, en menu surprise ou à la carte. Sélection du Guide Michelin. Fermé dimanche ; ouvert le lundi 21 décembre.",
+     "Modern seasonal cooking, as a surprise menu or à la carte. Michelin Guide selection. Closed Sunday; open on Monday 21 December.",
+     "Moderne seizoenskeuken, als verrassingsmenu of à la carte. Selectie van de Michelingids. Gesloten op zondag; open op maandag 21 december.",
+     "Moderne Saisonküche, als Überraschungsmenü oder à la carte. Auswahl des Guide Michelin. Sonntag geschlossen; am Montag, 21. Dezember, geöffnet.",
+     "Cocina moderna de temporada, con menú sorpresa o a la carta. Selección de la Guía Michelin. Cerrado domingo; abierto el lunes 21 de diciembre.",
+     48.6046618,
+     7.7506628
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Brasserie Michel Debus",
+     "85 route de Bischwiller",
+     "Brasserie contemporaine abordable : tartes flambées et choucroute à la bière locale. Cité par Gault&Millau.",
+     "Affordable contemporary brasserie: tartes flambées and sauerkraut cooked with local beer. Listed in Gault&Millau.",
+     "Betaalbare eigentijdse brasserie: flammekueche en zuurkool met lokaal bier. Vermeld in Gault&Millau.",
+     "Preiswerte moderne Brasserie: Flammkuchen und Sauerkraut mit Bier aus der Region. Im Gault&Millau vertreten.",
+     "Brasserie contemporánea asequible: tartas flambeadas y chucrut con cerveza local. Incluido en Gault&Millau.",
+     48.608624,
+     7.749515
+    ]
+   }
+  ],
+  "illkirch": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Le Bouchon & l’Assiette",
+     "132 route de Lyon",
+     "Cuisine française créative, esprit bistronomique. Fermé dimanche et lundi.",
+     "Creative French cooking in a relaxed bistronomic style. Closed Sunday and Monday.",
+     "Creatieve Franse keuken in bistronomische stijl. Gesloten op zondag en maandag.",
+     "Kreative französische Küche im Bistronomie-Stil. Sonntag und Montag geschlossen.",
+     "Cocina francesa creativa de estilo bistronómico. Cerrado domingo y lunes.",
+     48.530325,
+     7.7120165
+    ]
+   }
+  ]
+ },
+ "toulouse": {
+  "capitole": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "L’Air de Famille",
+     "6 rue Jules-Chalande",
+     "Cuisine traditionnelle de saison à l’ardoise, dans un décor rétro. Bib Gourmand du Guide Michelin. Fermé dimanche et lundi.",
+     "Traditional seasonal cooking chalked up daily, in a vintage setting. Michelin Guide Bib Gourmand. Closed Sunday and Monday.",
+     "Traditionele seizoenskeuken op het krijtbord, in een retro-interieur. Bib Gourmand in de Michelin-gids. Gesloten op zondag en maandag.",
+     "Traditionelle Saisonküche von der Schiefertafel, in Retro-Ambiente. Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen.",
+     "Cocina tradicional de temporada en pizarra, con decoración retro. Bib Gourmand de la Guía Michelin. Cierra domingo y lunes.",
+     43.6022865,
+     1.4441196
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "L’Alouette",
+     "24 place Victor-Hugo",
+     "Bistrot face au marché Victor-Hugo, avec viandes à partager et légumes de saison. Sélection du Guide Michelin. Fermé lundi et mardi.",
+     "Bistro facing the Victor-Hugo market, with meats to share and seasonal vegetables. Listed in the Michelin Guide. Closed Monday and Tuesday.",
+     "Bistro tegenover de Victor-Hugomarkt, met vlees om te delen en seizoensgroenten. Geselecteerd in de Michelin-gids. Gesloten op maandag en dinsdag.",
+     "Bistro gegenüber der Markthalle Victor-Hugo, mit Fleisch zum Teilen und Saisongemüse. Im Guide Michelin empfohlen. Montag und Dienstag geschlossen.",
+     "Bistró frente al mercado Victor-Hugo, con carnes para compartir y verduras de temporada. Seleccionado por la Guía Michelin. Cierra lunes y martes.",
+     43.6068118,
+     1.4469779
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Le Parisien",
+     "29 bis boulevard de Strasbourg",
+     "Bistrot à comptoir et banquettes, cuisine traditionnelle et régionale à prix doux. Sélection du Guide Michelin. Ouvert tous les jours.",
+     "Bistro with a counter and banquettes, serving affordable traditional and regional food. Listed in the Michelin Guide. Open daily.",
+     "Bistro met toog en zitbanken, met betaalbare traditionele en regionale gerechten. Geselecteerd in de Michelin-gids. Elke dag open.",
+     "Bistro mit Tresen und Sitzbänken, preiswerte traditionelle und regionale Küche. Im Guide Michelin empfohlen. Täglich geöffnet.",
+     "Bistró con barra y banquetas, cocina tradicional y regional a buen precio. Seleccionado por la Guía Michelin. Abre todos los días.",
+     43.6078179,
+     1.4461199
+    ]
+   }
+  ],
+  "carmes": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Une Table à Deux",
+     "10 rue de la Pleau",
+     "Cuisine moderne et joueuse, entre Méditerranée et saveurs tropicales. Bib Gourmand du Guide Michelin. Fermé samedi et dimanche.",
+     "Playful modern cooking, between the Mediterranean and the tropics. Michelin Guide Bib Gourmand. Closed Saturday and Sunday.",
+     "Speelse moderne keuken, tussen mediterrane en tropische smaken. Bib Gourmand in de Michelin-gids. Gesloten op zaterdag en zondag.",
+     "Verspielte moderne Küche zwischen Mittelmeer und Tropen. Bib Gourmand im Guide Michelin. Samstag und Sonntag geschlossen.",
+     "Cocina moderna y desenfadada, entre el Mediterráneo y los sabores tropicales. Bib Gourmand de la Guía Michelin. Cierra sábado y domingo.",
+     43.5968455,
+     1.4469377
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Les Volets Rouges",
+     "1 rue Vélane",
+     "Bistrot aux accents basques tenu par deux frères, carte très changeante. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+     "Basque-accented bistro run by two brothers, with an ever-changing menu. Listed in the Michelin Guide. Closed Sunday and Monday.",
+     "Bistro met Baskische toets van twee broers, met een vaak wisselende kaart. Geselecteerd in de Michelin-gids. Gesloten op zondag en maandag.",
+     "Baskisch angehauchtes Bistro zweier Brüder mit ständig wechselnder Karte. Im Guide Michelin empfohlen. Sonntag und Montag geschlossen.",
+     "Bistró de acento vasco llevado por dos hermanos, con una carta muy cambiante. Seleccionado por la Guía Michelin. Cierra domingo y lunes.",
+     43.5971461,
+     1.448019
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Hito",
+     "26 rue de la Fonderie",
+     "Cuisine française créative aux touches japonaises, signée par un chef seul aux fourneaux. Sélection du Guide Michelin. Fermé samedi et dimanche.",
+     "Creative French cooking with Japanese touches, from a chef working solo. Listed in the Michelin Guide. Closed Saturday and Sunday.",
+     "Creatieve Franse keuken met Japanse toetsen, van een chef die alleen kookt. Geselecteerd in de Michelin-gids. Gesloten op zaterdag en zondag.",
+     "Kreative französische Küche mit japanischen Akzenten, von einem allein kochenden Chef. Im Guide Michelin empfohlen. Samstag und Sonntag geschlossen.",
+     "Cocina francesa creativa con toques japoneses, obra de un chef que trabaja solo. Seleccionado por la Guía Michelin. Cierra sábado y domingo.",
+     43.5952419,
+     1.4432416
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Les Têtes d’Ail",
+     "6 rue de la Fonderie",
+     "Bistrot moderne aux accents du Sud-Ouest, produits locaux. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+     "Modern bistro with south-western flavours and local produce. Michelin Guide selection. Closed Sunday and Monday.",
+     "Moderne bistro met smaken uit het zuidwesten en lokale producten. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+     "Modernes Bistro mit südwestfranzösischen Akzenten und regionalen Produkten. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+     "Bistró moderno con acentos del suroeste y productos locales. Selección de la Guía Michelin. Cerrado domingo y lunes.",
+     43.5946982,
+     1.4435657
+    ]
+   }
+  ],
+  "saintcyprien": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Chez Loustic",
+     "19 rue Réclusane",
+     "Bistrot moderne au décor industriel, cuisine du marché et petite terrasse. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+     "Modern bistro with an industrial look, market cooking and a small terrace. Listed in the Michelin Guide. Closed Sunday and Monday.",
+     "Moderne bistro in industriële stijl, met marktkeuken en een klein terras. Geselecteerd in de Michelin-gids. Gesloten op zondag en maandag.",
+     "Modernes Bistro im Industriestil mit Marktküche und kleiner Terrasse. Im Guide Michelin empfohlen. Sonntag und Montag geschlossen.",
+     "Bistró moderno de aire industrial, cocina de mercado y pequeña terraza. Seleccionado por la Guía Michelin. Cierra domingo y lunes.",
+     43.598755,
+     1.43292
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Le Servant",
+     "34 rue des Teinturiers",
+     "Bistrot traditionnel attaché aux beaux produits, avec des vins bien choisis. Sélection du Guide Michelin.",
+     "Traditional bistro built around fine ingredients, with well-chosen wines. Listed in the Michelin Guide.",
+     "Traditionele bistro met mooie producten en goed gekozen wijnen. Geselecteerd in de Michelin-gids.",
+     "Traditionelles Bistro mit guten Produkten und sorgfältig ausgewählten Weinen. Im Guide Michelin empfohlen.",
+     "Bistró tradicional centrado en el buen producto, con vinos bien elegidos. Seleccionado por la Guía Michelin.",
+     null,
+     null
+    ]
+   }
+  ],
+  "matabiau": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Cartouches",
+     "38 rue Pierre-Paul-Riquet",
+     "Bistrot de poche à Saint-Aubin : carte renouvelée chaque semaine, viandes à partager et vins nature. Bib Gourmand du Guide Michelin. Fermé samedi et dimanche.",
+     "Tiny Saint-Aubin bistro with a weekly menu, meats to share and natural wines. Michelin Guide Bib Gourmand. Closed Saturday and Sunday.",
+     "Piepkleine bistro in Saint-Aubin met een wekelijks wisselende kaart, vlees om te delen en natuurwijnen. Bib Gourmand in de Michelin-gids. Gesloten op zaterdag en zondag.",
+     "Winziges Bistro in Saint-Aubin mit wöchentlich neuer Karte, Fleisch zum Teilen und Naturweinen. Bib Gourmand im Guide Michelin. Samstag und Sonntag geschlossen.",
+     "Bistró diminuto en Saint-Aubin, con carta semanal, carnes para compartir y vinos naturales. Bib Gourmand de la Guía Michelin. Cierra sábado y domingo.",
+     43.60474,
+     1.4542
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Mantesino",
+     "8 rue Maury",
+     "Petit bistrot italien à prix doux, inspiré de la Campanie et des Pouilles. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+     "Small, affordable Italian bistro inspired by Campania and Puglia. Listed in the Michelin Guide. Closed Sunday and Monday.",
+     "Kleine, betaalbare Italiaanse bistro, geïnspireerd door Campanië en Apulië. Geselecteerd in de Michelin-gids. Gesloten op zondag en maandag.",
+     "Kleines, preiswertes italienisches Bistro, inspiriert von Kampanien und Apulien. Im Guide Michelin empfohlen. Sonntag und Montag geschlossen.",
+     "Pequeño bistró italiano a buen precio, inspirado en Campania y Apulia. Seleccionado por la Guía Michelin. Cierra domingo y lunes.",
+     43.6050452,
+     1.4535606
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Bistrot August",
+     "62 rue Pierre-Paul-Riquet",
+     "Cuisine traditionnelle de saison dans une ancienne cave à vin, avec un menu du midi abordable. Sélection du Guide Michelin. Fermé lundi et mardi.",
+     "Traditional seasonal cooking in a former wine cellar, with an affordable set lunch. Listed in the Michelin Guide. Closed Monday and Tuesday.",
+     "Traditionele seizoenskeuken in een voormalige wijnkelder, met een betaalbaar lunchmenu. Geselecteerd in de Michelin-gids. Gesloten op maandag en dinsdag.",
+     "Traditionelle Saisonküche in einem früheren Weinkeller, mit günstigem Mittagsmenü. Im Guide Michelin empfohlen. Montag und Dienstag geschlossen.",
+     "Cocina tradicional de temporada en una antigua bodega, con menú de mediodía asequible. Seleccionado por la Guía Michelin. Cierra lunes y martes.",
+     43.6060011,
+     1.4541422
+    ]
+   }
+  ],
+  "compans": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Les Planeurs",
+     "56 boulevard des Minimes",
+     "Cuisine franco-japonaise à l’ardoise, dans un décor bohème au bord du canal. Sélection du Guide Michelin. Ouvert le soir, fermé dimanche.",
+     "Franco-Japanese cooking in a bohemian canalside setting. Listed in the Michelin Guide. Evenings only, closed Sunday.",
+     "Frans-Japanse keuken in een bohemien decor aan het kanaal. Geselecteerd in de Michelin-gids. Alleen ’s avonds open, gesloten op zondag.",
+     "Französisch-japanische Küche in unkonventionellem Ambiente am Kanal. Im Guide Michelin empfohlen. Nur abends geöffnet, Sonntag geschlossen.",
+     "Cocina francojaponesa en un local bohemio junto al canal. Seleccionado por la Guía Michelin. Solo cenas, cierra domingo.",
+     43.6163202,
+     1.4395142
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Tête en l’Air",
+     "19 avenue Emmanuel-Maignan",
+     "Bistrot des Minimes : cuisine du marché à prix raisonnables, produits frais et souvent locaux. Fermé samedi et dimanche.",
+     "Minimes bistro serving reasonably priced market cooking with fresh, often local produce. Closed Saturday and Sunday.",
+     "Bistro in Les Minimes met een betaalbare marktkeuken en verse, vaak lokale producten. Gesloten op zaterdag en zondag.",
+     "Bistro im Viertel Les Minimes mit preiswerter Marktküche aus frischen, oft regionalen Produkten. Samstag und Sonntag geschlossen.",
+     "Bistró de Les Minimes con cocina de mercado a precios razonables y producto fresco, a menudo local. Cierra sábado y domingo.",
+     null,
+     null
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Michel Sarran",
+     "21 boulevard Armand-Duportal",
+     "Cuisine moderne aux accents du Sud, parfois teintée d’Asie ou du Maghreb. Une étoile au Guide Michelin. Fermé samedi et dimanche.",
+     "Modern southern French cooking, sometimes with Asian or North African notes. One Michelin star. Closed Saturday and Sunday.",
+     "Moderne zuiderse keuken, soms met Aziatische of Noord-Afrikaanse toetsen. Eén ster in de Michelin-gids. Gesloten op zaterdag en zondag.",
+     "Moderne südfranzösische Küche, mitunter mit asiatischen oder nordafrikanischen Noten. Ein Stern im Guide Michelin. Samstag und Sonntag geschlossen.",
+     "Cocina moderna del sur de Francia, a veces con notas asiáticas o magrebíes. Una estrella en la Guía Michelin. Cierra sábado y domingo.",
+     43.6072744,
+     1.4345204
+    ]
+   }
+  ],
+  "ramier": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Llum",
+     "7 rue Saint-Léon",
+     "À Saint-Michel, près de l’île : cuisine du marché et de saison, grande carte des vins et terrasse à l’arrière. Sélection du Guide Michelin.",
+     "In Saint-Michel, near the island: seasonal market cooking, a long wine list and a rear terrace. Listed in the Michelin Guide.",
+     "In Saint-Michel, vlak bij het eiland: marktkeuken met seizoensproducten, een ruime wijnkaart en een terras achteraan. Geselecteerd in de Michelin-gids.",
+     "In Saint-Michel, nahe der Insel: saisonale Marktküche, große Weinkarte und Terrasse hinter dem Haus. Im Guide Michelin empfohlen.",
+     "En Saint-Michel, cerca de la isla: cocina de mercado y de temporada, amplia carta de vinos y terraza trasera. Seleccionado por la Guía Michelin.",
+     43.5852673,
+     1.4448914
+    ]
+   }
+  ],
+  "montaudran": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "L’Instant T",
+     "19 avenue Marcel-Dassault",
+     "Au parc de la Plaine, cuisine créative de saison, entre infusions et fumaisons. Fermé samedi et dimanche.",
+     "In the Parc de la Plaine, creative seasonal cooking that plays with infusions and smoking. Closed Saturday and Sunday.",
+     "In het Parc de la Plaine: creatieve seizoenskeuken met infusies en rooktechnieken. Gesloten op zaterdag en zondag.",
+     "Im Parc de la Plaine: kreative Saisonküche mit Infusionen und Räucheraromen. Samstag und Sonntag geschlossen.",
+     "En el Parc de la Plaine, cocina creativa de temporada con infusiones y ahumados. Cierra sábado y domingo.",
+     null,
+     null
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Pizza de l’Ormeau",
+     "345 avenue Jean-Rieux",
+     "Pizzeria de quartier à prix doux, avec un grand choix de pizzas. Vente à emporter uniquement.",
+     "Affordable neighbourhood pizzeria with a wide choice of pizzas. Takeaway only.",
+     "Betaalbare buurtpizzeria met een ruime keuze aan pizza’s. Alleen afhalen.",
+     "Preiswerte Pizzeria im Viertel mit großer Pizza-Auswahl. Nur zum Mitnehmen.",
+     "Pizzería de barrio a buen precio, con gran variedad de pizzas. Solo para llevar.",
+     43.5791567,
+     1.4840783
+    ]
+   }
+  ],
+  "blagnac": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Les Temps Modernes",
+     "5 boulevard Firmin-Pons",
+     "Dans le vieux Blagnac, plats traditionnels revisités au fil des saisons, avec terrasse. Fermé dimanche et lundi.",
+     "In old Blagnac, traditional dishes reworked with the seasons, plus a terrace. Closed Sunday and Monday.",
+     "In het oude Blagnac: traditionele gerechten in een seizoensgebonden versie, met terras. Gesloten op zondag en maandag.",
+     "Im alten Blagnac: traditionelle Gerichte, saisonal neu interpretiert, mit Terrasse. Sonntag und Montag geschlossen.",
+     "En el casco antiguo de Blagnac, platos tradicionales reinventados según la temporada, con terraza. Cierra domingo y lunes.",
+     null,
+     null
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Comme à la Maison",
+     "2 cheminement des Sophoras",
+     "Cuisine maison de produits frais, sur une ardoise qui change à chaque repas. Fermé samedi et dimanche.",
+     "Home cooking with fresh produce, on a slate menu that changes at every meal. Closed Saturday and Sunday.",
+     "Huisbereide gerechten met verse producten, op een krijtbord dat bij elke maaltijd wisselt. Gesloten op zaterdag en zondag.",
+     "Hausgemachtes aus frischen Produkten, auf einer Tafel, die zu jeder Mahlzeit wechselt. Samstag und Sonntag geschlossen.",
+     "Cocina casera con producto fresco, en una pizarra que cambia en cada comida. Cierra sábado y domingo.",
+     null,
+     null
+    ]
+   }
+  ]
+ },
+ "bordeaux": {
+  "centre": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Mets Mots",
+     "98 rue Fondaudège",
+     "Cuisine du marché dans une ancienne imprimerie, petits plats et vins le soir. Bib Gourmand du Guide Michelin. Fermé mercredi et dimanche.",
+     "Market cooking in a former printworks, with small plates and wine in the evening. Michelin Guide Bib Gourmand. Closed Wednesday and Sunday.",
+     "Marktkeuken in een oude drukkerij, ’s avonds kleine gerechten en wijn. Bib Gourmand in de Michelingids. Gesloten op woensdag en zondag.",
+     "Marktküche in einer ehemaligen Druckerei, abends kleine Gerichte und Wein. Bib Gourmand im Guide Michelin. Mittwoch und Sonntag geschlossen.",
+     "Cocina de mercado en una antigua imprenta, con platillos y vinos por la noche. Bib Gourmand de la Guía Michelin. Cerrado miércoles y domingo.",
+     44.8484093,
+     -0.5826356
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Racines by Daniel Gallacher",
+     "59 rue Georges-Bonnac",
+     "Cuisine créative d’un chef écossais, menu renouvelé chaque mois. Bib Gourmand du Guide Michelin. Fermé dimanche et lundi.",
+     "Creative cooking from a Scottish chef, with a menu that changes monthly. Michelin Guide Bib Gourmand. Closed Sunday and Monday.",
+     "Creatieve keuken van een Schotse chef, met elke maand een nieuw menu. Bib Gourmand in de Michelingids. Gesloten op zondag en maandag.",
+     "Kreative Küche eines schottischen Kochs, das Menü wechselt monatlich. Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen.",
+     "Cocina creativa de un chef escocés, con un menú que cambia cada mes. Bib Gourmand de la Guía Michelin. Cerrado domingo y lunes.",
+     44.8402677,
+     -0.584089
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Le Quatrième Mur",
+     "2 place de la Comédie",
+     "Brasserie moderne dans le Grand-Théâtre, menu changé chaque semaine. Réservation indispensable. Sélection du Guide Michelin.",
+     "Modern brasserie inside the Grand-Théâtre, with a weekly changing menu. Booking essential. Michelin Guide selection.",
+     "Moderne brasserie in het Grand-Théâtre, met een wekelijks wisselend menu. Reserveren is noodzakelijk. Selectie van de Michelingids.",
+     "Moderne Brasserie im Grand-Théâtre mit wöchentlich wechselndem Menü. Reservierung erforderlich. Auswahl des Guide Michelin.",
+     "Brasserie moderna en el Grand-Théâtre, con un menú que cambia cada semana. Reserva imprescindible. Selección de la Guía Michelin.",
+     44.8426779,
+     -0.5741434
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Il Vicolo Rosso",
+     "6 rue Saint-Sernin",
+     "Petite cantine italienne et cave à vins à prix doux, ouverte en journée. Sélection du Guide Michelin. Fermé samedi et dimanche.",
+     "Small, affordable Italian canteen and wine shop, open during the day. Michelin Guide selection. Closed Saturday and Sunday.",
+     "Kleine, betaalbare Italiaanse eetzaak met wijnwinkel, overdag open. Selectie van de Michelingids. Gesloten op zaterdag en zondag.",
+     "Kleine, günstige italienische Kantine mit Weinhandlung, tagsüber geöffnet. Auswahl des Guide Michelin. Samstag und Sonntag geschlossen.",
+     "Pequeña cantina italiana con bodega, asequible y abierta durante el día. Selección de la Guía Michelin. Cerrado sábado y domingo.",
+     44.8393576,
+     -0.5818819
+    ]
+   }
+  ],
+  "saintpierre": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Arcada",
+     "13 rue de la Rousselle",
+     "Bistronomie de producteurs dans une salle voûtée, formule de midi plus abordable. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+     "Producer-led bistro cooking in a vaulted room, with a more affordable lunch menu. Michelin Guide selection. Closed Sunday and Monday.",
+     "Bistronomie met producten van kleine telers in een gewelfde zaal, ’s middags voordeliger. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+     "Bistronomie mit Produkten kleiner Erzeuger im Gewölbesaal, mittags günstiger. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+     "Bistronomía de pequeños productores en una sala abovedada, más asequible al mediodía. Selección de la Guía Michelin. Cerrado domingo y lunes.",
+     44.83762,
+     -0.56906
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "C’Yusha",
+     "12 rue Ausone",
+     "Petite table intime, cuisine moderne aux épices et aux herbes du jardin du chef. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+     "Small, intimate spot for modern cooking with spices and herbs from the chef’s garden. Michelin Guide selection. Closed Sunday and Monday.",
+     "Klein, intiem restaurant met moderne gerechten, specerijen en kruiden uit de tuin van de chef. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+     "Kleines, intimes Lokal mit moderner Küche, Gewürzen und Kräutern aus dem Garten des Kochs. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+     "Mesa pequeña e íntima de cocina moderna, con especias y hierbas del huerto del chef. Selección de la Guía Michelin. Cerrado domingo y lunes.",
+     44.838173,
+     -0.5683508
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Bo-tannique",
+     "2 rue Tustal",
+     "Cuisine moderne aux accents voyageurs et vins surtout bio ou nature, le midi. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+     "Modern, travel-inspired lunches with mostly organic or natural wines. Michelin Guide selection. Closed Sunday and Monday.",
+     "Moderne lunchkeuken met wereldse invloeden en vooral bio- of natuurwijnen. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+     "Moderne, von Reisen inspirierte Mittagsküche mit überwiegend Bio- und Naturweinen. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+     "Cocina moderna de inspiración viajera y vinos sobre todo ecológicos o naturales, al mediodía. Selección de la Guía Michelin. Cerrado domingo y lunes.",
+     44.8384731,
+     -0.5743791
+    ]
+   }
+  ],
+  "chartrons": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Symbiose",
+     "4 quai des Chartrons",
+     "Assiettes modernes à partager et bar à cocktails caché, le soir. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+     "Modern sharing plates and a hidden cocktail bar, evenings only. Michelin Guide selection. Closed Sunday and Monday.",
+     "Moderne gerechten om te delen en een verborgen cocktailbar, alleen ’s avonds. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+     "Moderne Gerichte zum Teilen und versteckte Cocktailbar, nur abends. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+     "Platos modernos para compartir y un bar de cócteles oculto, solo por la noche. Selección de la Guía Michelin. Cerrado domingo y lunes.",
+     44.8491003,
+     -0.5706489
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Gabarre",
+     "12 rue Sicard",
+     "Bistrot à vins sur la place du marché des Chartrons, assiettes à partager et formules abordables. Fermé dimanche.",
+     "Wine bistro on the Chartrons market square, with sharing plates and affordable set menus. Closed Sunday.",
+     "Wijnbistro op het marktplein van Chartrons, met deelgerechten en betaalbare menu’s. Gesloten op zondag.",
+     "Weinbistro am Marktplatz von Chartrons mit Tellern zum Teilen und günstigen Menüs. Sonntag geschlossen.",
+     "Bistró de vinos en la plaza del mercado de Chartrons, con platos para compartir y menús asequibles. Cerrado los domingos.",
+     44.85211,
+     -0.5731
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Luna",
+     "15 rue Albert-Pitres",
+     "Bistrot contemporain aux touches japonaises, poissons de la criée. Sélection du Guide Michelin. Fermé lundi.",
+     "Contemporary bistro with Japanese touches and fish from the local auction. Michelin Guide selection. Closed Monday.",
+     "Hedendaagse bistro met Japanse toetsen en vis van de veiling. Selectie van de Michelingids. Gesloten op maandag.",
+     "Zeitgenössisches Bistro mit japanischen Akzenten und Fisch von der Auktion. Auswahl des Guide Michelin. Montag geschlossen.",
+     "Bistró contemporáneo con toques japoneses y pescado de lonja. Selección de la Guía Michelin. Cerrado los lunes.",
+     null,
+     null
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Cent33",
+     "133 rue du Jardin-Public",
+     "Cuisine créative et voyageuse, grillades au charbon à la japonaise. Une étoile au Guide Michelin. Fermé dimanche et lundi.",
+     "Creative, well-travelled cooking with Japanese-style charcoal grilling. One star in the Michelin Guide. Closed Sunday and Monday.",
+     "Creatieve wereldkeuken met gerechten van de Japanse houtskoolgrill. Eén ster in de Michelingids. Gesloten op zondag en maandag.",
+     "Kreative, weltoffene Küche mit Gerichten vom japanischen Holzkohlegrill. Ein Stern im Guide Michelin. Sonntag und Montag geschlossen.",
+     "Cocina creativa y viajera, con parrilla de carbón al estilo japonés. Una estrella en la Guía Michelin. Cerrado domingo y lunes.",
+     44.8550026,
+     -0.573945
+    ]
+   }
+  ],
+  "bassins": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Le 7 Restaurant Panoramique",
+     "Esplanade de Pontac",
+     "Produits du Sud-Ouest et large choix de vins, avec vue sur la Garonne depuis la Cité du Vin. Sélection du Guide Michelin.",
+     "South-west produce and a wide choice of wines, with Garonne views from the Cité du Vin. Michelin Guide selection.",
+     "Producten uit het zuidwesten en veel wijnen, met zicht op de Garonne vanuit de Cité du Vin. Selectie van de Michelingids.",
+     "Produkte aus dem Südwesten und große Weinauswahl, mit Garonne-Blick aus der Cité du Vin. Auswahl des Guide Michelin.",
+     "Productos del suroeste y amplia carta de vinos, con vistas al Garona desde la Cité du Vin. Selección de la Guía Michelin.",
+     44.8624169,
+     -0.5500702
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Café Maritime",
+     "1 quai Armand-Lalande",
+     "Grande brasserie au bord des Bassins à flot, cuisine française de saison. Fermé dimanche.",
+     "Large brasserie beside the Bassins à flot, serving seasonal French food. Closed Sunday.",
+     "Grote brasserie aan de Bassins à flot, met Franse seizoenskeuken. Gesloten op zondag.",
+     "Große Brasserie an den Bassins à flot mit französischer Saisonküche. Sonntag geschlossen.",
+     "Gran brasserie junto a los Bassins à flot, con cocina francesa de temporada. Cerrado los domingos.",
+     44.86174,
+     -0.553865
+    ]
+   }
+  ],
+  "bastide": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "L’Oiseau Bleu",
+     "127 avenue Thiers",
+     "Cuisine précise et belles sauces dans une maison en pierre avec jardin. Une étoile au Guide Michelin. Fermé dimanche et lundi.",
+     "Precise cooking and fine sauces in a stone house with a garden. One star in the Michelin Guide. Closed Sunday and Monday.",
+     "Verfijnde keuken en mooie sauzen in een stenen huis met tuin. Eén ster in de Michelingids. Gesloten op zondag en maandag.",
+     "Präzise Küche und feine Saucen in einem Steinhaus mit Garten. Ein Stern im Guide Michelin. Sonntag und Montag geschlossen.",
+     "Cocina precisa y buenas salsas en una casa de piedra con jardín. Una estrella en la Guía Michelin. Cerrado domingo y lunes.",
+     44.8442594,
+     -0.552961
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "La Belle Saison",
+     "75 quai des Queyries",
+     "Cuisine française simple, huîtres et poissons, face à la Garonne dans le parc aux Angéliques.",
+     "Simple French cooking, oysters and fish, by the Garonne in the Parc aux Angéliques.",
+     "Eenvoudige Franse keuken, oesters en vis, aan de Garonne in het Parc aux Angéliques.",
+     "Einfache französische Küche, Austern und Fisch, an der Garonne im Parc aux Angéliques.",
+     "Cocina francesa sencilla, ostras y pescado, junto al Garona en el Parc aux Angéliques.",
+     44.848602,
+     -0.563175
+    ]
+   }
+  ],
+  "victoire": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Kedem",
+     "16 rue Jean-Burguet",
+     "Bistrot du Levant avec comptoir, pains maison et produits de saison. Bib Gourmand du Guide Michelin. Fermé samedi et dimanche.",
+     "Levantine bistro with a counter, homemade breads and seasonal produce. Michelin Guide Bib Gourmand. Closed Saturday and Sunday.",
+     "Levantijnse bistro met toog, huisgemaakt brood en seizoensproducten. Bib Gourmand in de Michelingids. Gesloten op zaterdag en zondag.",
+     "Levantinisches Bistro mit Theke, hausgemachtem Brot und saisonalen Produkten. Bib Gourmand im Guide Michelin. Samstag und Sonntag geschlossen.",
+     "Bistró levantino con barra, panes caseros y productos de temporada. Bib Gourmand de la Guía Michelin. Cerrado sábado y domingo.",
+     44.8340709,
+     -0.5781446
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Au Bistrot",
+     "61 place des Capucins",
+     "Cuisine traditionnelle généreuse face au marché : garbure, charcuteries, plats mijotés. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+     "Hearty traditional food facing the market: garbure soup, charcuterie and slow-cooked dishes. Michelin Guide selection. Closed Sunday and Monday.",
+     "Stevige traditionele keuken tegenover de markt: garbure, charcuterie en stoofgerechten. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+     "Herzhafte traditionelle Küche gegenüber dem Markt: Garbure, Wurstwaren und Schmorgerichte. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+     "Cocina tradicional generosa frente al mercado: garbure, embutidos y guisos. Selección de la Guía Michelin. Cerrado domingo y lunes.",
+     44.8314006,
+     -0.5672805
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "La Tupina",
+     "6 rue Porte-de-la-Monnaie",
+     "Auberge du Sud-Ouest, viandes rôties à la cheminée et frites à la graisse de canard. Sélection du Guide Michelin.",
+     "South-west inn with fire-roasted meats and chips cooked in duck fat. Michelin Guide selection.",
+     "Herberg uit het zuidwesten met vlees van het haardvuur en frieten in eendenvet. Selectie van de Michelingids.",
+     "Südwestfranzösisches Gasthaus mit Fleisch vom Kaminfeuer und Pommes in Entenfett. Auswahl des Guide Michelin.",
+     "Posada del suroeste con carnes asadas en la chimenea y patatas fritas en grasa de pato. Selección de la Guía Michelin.",
+     44.8329101,
+     -0.5620775
+    ]
+   }
+  ],
+  "saintjean": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Point Rouge",
+     "1 quai de Paludate",
+     "Cuisine moderne, longue carte des vins et cocktails dans le château Descas, le soir. Sélection du Guide Michelin. Fermé dimanche.",
+     "Modern cooking, a long wine list and cocktails in Château Descas, evenings only. Michelin Guide selection. Closed Sunday.",
+     "Moderne keuken, uitgebreide wijnkaart en cocktails in Château Descas, alleen ’s avonds. Selectie van de Michelingids. Gesloten op zondag.",
+     "Moderne Küche, lange Weinkarte und Cocktails im Château Descas, nur abends. Auswahl des Guide Michelin. Sonntag geschlossen.",
+     "Cocina moderna, extensa carta de vinos y cócteles en el Château Descas, solo por la noche. Selección de la Guía Michelin. Cerrado los domingos.",
+     44.83098,
+     -0.55831
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "La Zoologie",
+     "151 cours de la Marne",
+     "Bistrot de marché et cocktails dans l’ancien institut de zoologie, près de la gare.",
+     "Market bistro and cocktails in the former zoology institute, near the station.",
+     "Marktbistro en cocktails in het voormalige instituut voor zoölogie, dicht bij het station.",
+     "Marktbistro und Cocktails im ehemaligen Zoologie-Institut, in Bahnhofsnähe.",
+     "Bistró de mercado y cócteles en el antiguo instituto de zoología, cerca de la estación.",
+     44.828522,
+     -0.562828
+    ]
+   }
+  ],
+  "merignac": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "La Tête de Mûle",
+     "6 place Jean-Jaurès",
+     "Bistronomie française et tapas à partager.",
+     "French bistro cooking and tapas to share.",
+     "Franse bistrokeuken en tapas om te delen.",
+     "Französische Bistroküche und Tapas zum Teilen.",
+     "Cocina francesa de bistró y tapas para compartir.",
+     44.8518452,
+     -0.6446616
+    ]
+   }
+  ]
+ },
+ "nantes": {
+  "centre": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "OBBO",
+     "10 allée des Tanneurs",
+     "Cave à manger où un ancien pâtissier cuisine local, avec des desserts soignés. Bib Gourmand du Guide Michelin. Fermé dimanche et lundi. Congés dès le 24 décembre.",
+     "Wine bar and restaurant where a former pastry chef cooks local produce, with carefully made desserts. Michelin Guide Bib Gourmand. Closed Sunday and Monday. On holiday from 24 December.",
+     "Wijnkelder en restaurant waar een voormalige patissier met lokale producten kookt, met verzorgde desserts. Bib Gourmand in de Michelingids. Gesloten op zondag en maandag. Met vakantie vanaf 24 december.",
+     "Weinkeller mit Küche: Ein früherer Patissier kocht regional und verwöhnt mit feinen Desserts. Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen. Betriebsferien ab 24. Dezember.",
+     "Vinoteca con cocina donde un antiguo pastelero trabaja el producto local, con postres muy cuidados. Bib Gourmand de la Guía Michelin. Cierra domingo y lunes. De vacaciones desde el 24 de diciembre.",
+     47.2192044,
+     -1.5571918
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Song, Saveurs & Sens",
+     "5 rue Santeuil",
+     "Cuisine d’Asie du Sud-Est aux accents français, servie seulement le midi. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+     "South-East Asian cooking with a French accent, served at lunchtime only. Michelin Guide selection. Closed Sunday and Monday.",
+     "Zuidoost-Aziatische keuken met een Franse toets, enkel ’s middags. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+     "Südostasiatische Küche mit französischem Einschlag, nur mittags. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+     "Cocina del sudeste asiático con acento francés, solo al mediodía. Selección de la Guía Michelin. Cierra domingo y lunes.",
+     47.2132855,
+     -1.5603502
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Le Coin des Crêpes",
+     "2 rue Armand-Brossard",
+     "Crêperie au décor scandinave : galettes de sarrasin, crêpes maison et cidres. Adresse abordable, fermée le 25 décembre.",
+     "Crêperie with Scandinavian-style décor: buckwheat galettes, homemade crêpes and ciders. Affordable; closed on 25 December.",
+     "Crêperie met Scandinavisch interieur: boekweitgaletten, huisgemaakte pannenkoeken en ciders. Betaalbaar, gesloten op 25 december.",
+     "Crêperie in skandinavischem Stil: Buchweizengalettes, hausgemachte Crêpes und Cidre. Preiswert, am 25. Dezember geschlossen.",
+     "Crepería de estilo escandinavo: galettes de trigo sarraceno, crepes caseras y sidras. Asequible; cierra el 25 de diciembre.",
+     47.216599,
+     -1.556293
+    ]
+   }
+  ],
+  "chateau": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "P’tite Pomme",
+     "18 rue de Mayence",
+     "Néobistrot près de la Cité des Congrès, cuisine de saison et produits locaux. Bib Gourmand du Guide Michelin. Fermé dimanche et lundi.",
+     "Neo-bistro near the Cité des Congrès, with seasonal cooking and local produce. Michelin Guide Bib Gourmand. Closed Sunday and Monday.",
+     "Neobistro vlak bij de Cité des Congrès, seizoenskeuken met lokale producten. Bib Gourmand in de Michelingids. Gesloten op zondag en maandag.",
+     "Neo-Bistro nahe der Cité des Congrès, saisonale Küche mit regionalen Produkten. Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen.",
+     "Neobistró cerca de la Cité des Congrès, cocina de temporada y producto local. Bib Gourmand de la Guía Michelin. Cierra domingo y lunes.",
+     47.211325,
+     -1.545328
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Reminis",
+     "10 rue Crucy",
+     "Petit bistrot à cuisine ouverte, plats de saison renouvelés toutes les deux semaines. Sélection du Guide Michelin.",
+     "Small open-kitchen bistro with seasonal dishes that change every fortnight. Michelin Guide selection.",
+     "Kleine bistro met open keuken en seizoensgerechten die om de twee weken wisselen. Selectie van de Michelingids.",
+     "Kleines Bistro mit offener Küche, die saisonalen Gerichte wechseln alle zwei Wochen. Auswahl des Guide Michelin.",
+     "Pequeño bistró de cocina abierta, con platos de temporada que cambian cada dos semanas. Selección de la Guía Michelin.",
+     47.214293,
+     -1.547818
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Sources",
+     "22 rue de Verdun",
+     "À deux pas du château, cuisine moderne de saison et menu du midi à prix doux. Service le midi uniquement. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+     "A short walk from the castle, modern seasonal cooking and a gently priced set lunch. Lunch only. Michelin Guide selection. Closed Sunday and Monday.",
+     "Op een steenworp van het kasteel: moderne seizoenskeuken en een zacht geprijsd lunchmenu. Enkel ’s middags. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+     "Nur wenige Schritte vom Schloss: moderne Saisonküche und günstiges Mittagsmenü. Nur mittags geöffnet. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+     "A dos pasos del castillo, cocina moderna de temporada y menú de mediodía a buen precio. Solo al mediodía. Selección de la Guía Michelin. Cierra domingo y lunes.",
+     47.2169062,
+     -1.5526212
+    ]
+   }
+  ],
+  "ile": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Lulu le Bistrot",
+     "6 mail du Front-Populaire",
+     "Bistrot traditionnel près des Machines de l’île : œuf mayonnaise, steak au poivre, mousse au chocolat. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+     "Traditional bistro near the Machines de l’Île: egg mayonnaise, pepper steak, chocolate mousse. Michelin Guide selection. Closed Sunday and Monday.",
+     "Traditionele bistro vlak bij de Machines de l’Île: ei met mayonaise, pepersteak, chocolademousse. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+     "Traditionelles Bistro nahe den Machines de l’Île: Eier mit Mayonnaise, Pfeffersteak, Mousse au Chocolat. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+     "Bistró tradicional cerca de las Machines de l’Île: huevo con mayonesa, filete a la pimienta, mousse de chocolate. Selección de la Guía Michelin. Cierra domingo y lunes.",
+     47.2064307,
+     -1.5630505
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Le Petit Nakama",
+     "2 place François-II",
+     "Esprit izakaya et vins nature : cuisine franco-asiatique le midi, petits plats japonais à partager le soir.",
+     "Izakaya spirit and natural wines: French-Asian cooking at lunch, Japanese small plates to share in the evening.",
+     "Izakayasfeer en natuurwijnen: Frans-Aziatisch ’s middags, Japanse gerechtjes om te delen ’s avonds.",
+     "Izakaya-Stimmung und Naturweine: mittags französisch-asiatisch, abends japanische Kleinigkeiten zum Teilen.",
+     "Espíritu izakaya y vinos naturales: cocina franco-asiática al mediodía y platillos japoneses para compartir por la noche.",
+     47.2065331,
+     -1.5563713
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Bibou",
+     "4 quai Hoche",
+     "Café-restaurant avec terrasse : ardoise de saison qui change chaque jour, assiettes à partager et vins locaux. Adresse abordable.",
+     "Café-restaurant with a terrace: a seasonal board that changes daily, sharing plates and local wines. Affordable.",
+     "Café-restaurant met terras: dagelijks wisselende seizoenskaart, gerechtjes om te delen en lokale wijnen. Betaalbaar.",
+     "Café-Restaurant mit Terrasse: täglich wechselnde Saisonkarte, Teller zum Teilen und Weine aus der Region. Preiswert.",
+     "Café-restaurante con terraza: pizarra de temporada que cambia a diario, platos para compartir y vinos locales. Asequible.",
+     null,
+     null
+    ]
+   }
+  ],
+  "erdre": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Sauge",
+     "70 rue Desaix",
+     "Côté Saint-Donatien, cuisine moderne de saison préparée sous vos yeux, menu du midi renouvelé chaque semaine. Sélection du Guide Michelin.",
+     "In the Saint-Donatien area, modern seasonal cooking prepared in front of you, with a weekly set lunch. Michelin Guide selection.",
+     "In de wijk Saint-Donatien: moderne seizoenskeuken, voor uw ogen bereid, met een wekelijks lunchmenu. Selectie van de Michelingids.",
+     "Im Viertel Saint-Donatien: moderne Saisonküche, vor Ihren Augen zubereitet, mit wöchentlichem Mittagsmenü. Auswahl des Guide Michelin.",
+     "En la zona de Saint-Donatien, cocina moderna de temporada preparada a la vista, con menú de mediodía semanal. Selección de la Guía Michelin.",
+     47.2279337,
+     -1.5486765
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Les Filles de la Côte",
+     "13 place Victor-Richard",
+     "Bistrot de quartier avec terrasse : plats frais le midi, tapas le soir. Adresse abordable. Congés dès le 24 décembre.",
+     "Neighbourhood bistro with a terrace: fresh dishes at lunch, tapas in the evening. Affordable. On holiday from 24 December.",
+     "Buurtbistro met terras: verse gerechten ’s middags, tapas ’s avonds. Betaalbaar. Met vakantie vanaf 24 december.",
+     "Nachbarschaftsbistro mit Terrasse: mittags frische Gerichte, abends Tapas. Preiswert. Betriebsferien ab 24. Dezember.",
+     "Bistró de barrio con terraza: platos frescos al mediodía, tapas por la noche. Asequible. De vacaciones desde el 24 de diciembre.",
+     47.2287649,
+     -1.5333762
+    ]
+   }
+  ],
+  "chantenay": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Les Lapins de la Butte",
+     "2 rue des Garennes",
+     "Ancien bar PMU devenu bistrot : pâté en croûte, joue de bœuf, tarte au chocolat. Fermé les 24 et 25 décembre.",
+     "Former betting bar turned bistro: pâté en croûte, beef cheek, chocolate tart. Closed on 24 and 25 December.",
+     "Vroeger een gokcafé, nu een bistro: paté in korstdeeg, runderwang, chocoladetaart. Gesloten op 24 en 25 december.",
+     "Früher Wettbar, heute Bistro: Pastete im Teigmantel, Rinderbacke, Schokoladentarte. Am 24. und 25. Dezember geschlossen.",
+     "Antiguo bar de apuestas convertido en bistró: paté en costra, carrillera de ternera, tarta de chocolate. Cierra el 24 y 25 de diciembre.",
+     47.2021219,
+     -1.5789115
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Bistrot de la Comédie",
+     "36 boulevard de Launay",
+     "Cuisine bistrot à la française, sauces soignées et belle carte des vins, petite terrasse à l’étage.",
+     "French bistro cooking with well-made sauces, a fine wine list and a small first-floor terrace.",
+     "Franse bistrokeuken met verzorgde sauzen, een mooie wijnkaart en een klein terras op de eerste verdieping.",
+     "Französische Bistroküche mit feinen Saucen, schöner Weinkarte und kleiner Terrasse im ersten Stock.",
+     "Cocina de bistró francesa, salsas cuidadas, buena carta de vinos y pequeña terraza en la primera planta.",
+     47.2112665,
+     -1.5756544
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Le Bistrot LAB",
+     "1 place Catinat",
+     "Bistrot de quartier près de la Gare maritime, cuisine française généreuse et grand comptoir. Formule du midi abordable.",
+     "Neighbourhood bistro near the Gare Maritime, with hearty French cooking and a big counter. Affordable set lunch.",
+     "Buurtbistro vlak bij de Gare Maritime, met gulle Franse keuken en een grote toog. Betaalbare lunchformule.",
+     "Nachbarschaftsbistro nahe der Gare Maritime, herzhafte französische Küche und große Theke. Preiswertes Mittagsmenü.",
+     "Bistró de barrio cerca de la Gare Maritime, cocina francesa generosa y gran barra. Menú de mediodía asequible.",
+     47.2121344,
+     -1.5728534
+    ]
+   }
+  ],
+  "beaujoire": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Le Manoir de la Régate",
+     "155 route de Gachet",
+     "Près de l’Erdre, cuisine créative de légumes et de poissons d’eau douce. Une étoile au Guide Michelin. Fermé dimanche et lundi.",
+     "Near the Erdre, creative cooking based on vegetables and freshwater fish. One Michelin star. Closed Sunday and Monday.",
+     "Vlak bij de Erdre: creatieve keuken met groenten en zoetwatervis. Eén ster in de Michelingids. Gesloten op zondag en maandag.",
+     "Nahe der Erdre: kreative Küche mit Gemüse und Süßwasserfisch. Ein Stern im Guide Michelin. Sonntag und Montag geschlossen.",
+     "Cerca del Erdre, cocina creativa de verduras y pescado de agua dulce. Una estrella en la Guía Michelin. Cierra domingo y lunes.",
+     47.293636,
+     -1.5265172
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Restaurant BON",
+     "19 avenue du Marché-Commun",
+     "Cantine bio dans un magasin Biocoop : plat du jour avec viande ou végétarien, galettes. Le midi, du lundi au vendredi, à prix doux.",
+     "Organic canteen inside a Biocoop shop: daily meat or vegetarian dish, plus galettes. Weekday lunches at gentle prices.",
+     "Biokantine in een Biocoop-winkel: dagschotel met vlees of vegetarisch, en galettes. ’s Middags van maandag tot vrijdag, zacht geprijsd.",
+     "Bio-Kantine in einem Biocoop-Markt: Tagesgericht mit Fleisch oder vegetarisch, dazu Galettes. Montag bis Freitag mittags, günstig.",
+     "Comedor ecológico dentro de una tienda Biocoop: plato del día con carne o vegetariano, y galettes. De lunes a viernes al mediodía, a buen precio.",
+     47.258939,
+     -1.500746
+    ]
+   }
+  ],
+  "saintherblain": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Les Caudalies",
+     "229 route de Vannes",
+     "Cuisine française raffinée de produits frais, avec plus de trois cents bouteilles en cave.",
+     "Refined French cooking with fresh produce and a cellar of over three hundred bottles.",
+     "Verfijnde Franse keuken met verse producten en meer dan driehonderd flessen in de kelder.",
+     "Feine französische Küche mit frischen Produkten und über dreihundert Flaschen im Keller.",
+     "Cocina francesa refinada con producto fresco y más de trescientas botellas en bodega.",
+     null,
+     null
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Les Pieds Sous la Table",
+     "12 place de la Révolution-Française",
+     "Restaurant de cuisine française, place de la Révolution-Française.",
+     "French cooking, on Place de la Révolution-Française.",
+     "Restaurant met Franse keuken, aan de Place de la Révolution-Française.",
+     "Restaurant mit französischer Küche an der Place de la Révolution-Française.",
+     "Restaurante de cocina francesa, en la Place de la Révolution-Française.",
+     null,
+     null
+    ]
+   }
+  ],
+  "reze": [
+   {
+    "sem": [
+     "2026-12-21"
+    ],
+    "r": [
+     "Café du Vélo",
+     "7 place Pierre-Sémard",
+     "Café-restaurant de cuisine française, avec terrasse.",
+     "Café-restaurant serving French food, with a terrace.",
+     "Café-restaurant met Franse keuken en terras.",
+     "Café-Restaurant mit französischer Küche und Terrasse.",
+     "Café-restaurante de cocina francesa, con terraza.",
+     null,
+     null
+    ]
+   }
+  ]
+ }
+}
