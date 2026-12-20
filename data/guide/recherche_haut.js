@@ -35,6 +35,19 @@ function mf(mets){var eg=mets.querySelector('.eg:not(.sx)');if(!eg){if(!mets.ita
   F.querySelector('.nm').textContent=b.itaFull||'';F.querySelector('.sbw span').textContent=sb?sb.textContent:'';
   if(n){F.querySelector('.ct b').textContent=n;F.querySelector('.ct').appendChild(document.createTextNode(w.trim()))}
   var sw=F.querySelector('.sbw'),sp=sw.firstChild;requestAnimationFrame(function(){if(sp.scrollWidth-40>sw.clientWidth){sp.textContent=sp.textContent;var sp2=sp.cloneNode(true);sw.appendChild(sp2);sw.classList.add('mv');sw.style.setProperty('--d',Math.max(8,sp.scrollWidth/30)+'s')}})}
+ // éditions à venir (Christophe, 20/12/2026) : Montpellier dès mardi 22/12, puis Marseille, Nice, Gand — un toucher ouvre « Prévenez-moi »
+ if(!document.getElementById('metS')){var S=document.createElement('div');S.id='metS';S.setAttribute('translate','no');var l0=lgx();
+  var BT={fr:'Bientôt',en:'Soon',nl:'Binnenkort',de:'Bald',es:'Pronto'},MA={fr:'Dès mardi',en:'From Tuesday',nl:'Vanaf dinsdag',de:'Ab Dienstag',es:'Desde el martes'};
+  var NX={montpellier:{n:'Montpellier'},marseille:{n:'Marseille',es:'Marsella'},nice:{n:'Nice',es:'Niza'},gand:{n:'Gand',en:'Ghent',nl:'Gent',de:'Gent',es:'Gante'}};
+  var IC={montpellier:'⛲',marseille:'⛵',nice:'🌴',gand:'🏰'},before22=new Date()<new Date('2026-12-22T00:00:00+01:00');
+  S.innerHTML=['montpellier','marseille','nice','gand'].map(function(k){var nm=NX[k][l0]||NX[k].n,lb=(k==='montpellier'&&before22)?(MA[l0]||MA.fr):(BT[l0]||BT.fr);
+   return '<button type="button" data-s="'+k+'" data-n="'+nm+'"><span class="fl">'+IC[k]+'</span><span class="nm">'+nm+'</span><span class="bt">'+lb+'</span></button>'}).join('');
+  eg.parentNode.insertBefore(S,eg.nextSibling);
+  S.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;e.stopPropagation();if(window.itaPM)window.itaPM(b.dataset.n,b.dataset.s,l0)});
+  var st2=document.createElement('style');st2.textContent='#metS{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:6px}'+
+   '#metS button{display:flex;flex-direction:column;align-items:center;text-align:center;font:inherit;padding:6px 4px 5px;border-radius:11px;border:1px dashed rgba(233,196,106,.45);background:rgba(255,255,255,.03);color:#f5ecd6;cursor:pointer}'+
+   '#metS .fl{font-size:15px;line-height:1;opacity:.9}#metS .nm{font:700 12px/1.2 Georgia,serif;margin-top:3px;color:#fff;opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}'+
+   '#metS .bt{font-size:10px;margin-top:2px;color:#e9c46a;opacity:.85}#metS button[data-s=montpellier] .bt{opacity:1;font-weight:700}';document.head.appendChild(st2)}
  var busy=0;new MutationObserver(function(){if(busy)return;busy=1;try{draw()}finally{busy=0}}).observe(mets,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['aria-pressed']});draw();
  geo(eg)}
 // dans l'appli : la métropole la plus proche de l'endroit où l'on se trouve s'ouvre toute seule
