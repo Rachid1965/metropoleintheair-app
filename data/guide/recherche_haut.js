@@ -21,6 +21,10 @@ function go(){var h=document.querySelector('header.top h1'),mets=document.getEle
  if(g&&!g.itaShort){g.itaShort=1;var SH={fr:"Dans l'appli, la ville se choisit toute seule.",en:'In the app, your town is picked automatically.',nl:'In de app wordt uw stad automatisch gekozen.',de:'In der App wird Ihre Stadt automatisch gewählt.',es:'En la app, su ciudad se elige sola.'};
   var fix=function(){var l='fr';try{l=String((typeof LANG!=='undefined'&&LANG)||new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')||document.documentElement.lang||'fr').slice(0,2)}catch(e){}var t=SH[l]||SH.fr;if(g.textContent!==t)g.textContent=t};
   fix();new MutationObserver(fix).observe(g,{childList:true,characterData:true,subtree:true})}
+ // « Où ? » : première option « Toute la métropole » raccourcie en « Métropole » (Christophe, 20/12/2026)
+ var fv=document.getElementById('fv');if(fv&&!fv.itaMet){fv.itaMet=1;var MT={fr:'Métropole',en:'Metro area',nl:'Metropool',de:'Metropole',es:'Metrópoli'};
+  var setm=function(){var o=fv.options[0];if(!o||o.value!=='')return;var l='fr';try{l=String((typeof LANG!=='undefined'&&LANG)||new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')||document.documentElement.lang||'fr').slice(0,2)}catch(e){}var t=MT[l]||MT.fr;if(o.text!==t)o.text=t};
+  setm();new MutationObserver(setm).observe(fv,{childList:true,subtree:true,characterData:true})}
  document.documentElement.classList.add('ita-ok');
  return true}
 if(!go()){var n=0,iv=setInterval(function(){if(go()||++n>60)clearInterval(iv)},250)}
