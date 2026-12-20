@@ -109,6 +109,7 @@ METROS = {
             'treffiagat': 'treffiagat', 'plobannalec lesconil': 'plobannalec', 'combrit': 'combrit', 'ile tudy': 'iletudy', 'plomeur': 'plomeur',
             'benodet': 'benodet', 'fouesnant': 'fouesnant', 'la foret fouesnant': 'laforet', 'concarneau': 'concarneau',
             'clohars fouesnant': 'clohars', 'gouesnach': 'gouesnach', 'pleuven': 'pleuven',
+            'plogastel saint germain': 'plogastel', 'landudec': 'landudec', 'treguennec': 'treguennec', 'tregunc': 'tregunc',
         },
     },
     # Lyon et Paris : éditions découpées en quartiers -> quartier le plus proche (à moins de 'maxd' mètres)
