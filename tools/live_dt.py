@@ -185,7 +185,7 @@ def lang_text(v, lang):
 # Les programmes d'un jour précis et ceux de Noël (« Programme du 20/12 au Village de Noël ») sont gardés.
 PROGRAMME = re.compile(
     r"\bprogramm(?:e|ation)s?\b.*\b(?:automne|hiver|printemps|[ée]t[ée]|trimestre|mois de|janvier|f[ée]vrier|mars|avril|mai|juin|juillet|"
-    r"ao[uû]t|septembre|octobre|novembre|d[ée]cembre)\b|: tout le programme$|^points paris emploi\b|^l['’]agenda d[ue]\b", re.I)
+    r"ao[uû]t|septembre|octobre|novembre|d[ée]cembre)\b|: tout le programme$|^points paris emploi\b|^la programmation de la fabrique\b|^piscines parisiennes\b.*programme|: (?:le )?programme (?:dans le \d+e|[àa] l['’]occasion)\b|^l['’]agenda d[ue]\b", re.I)
 
 
 def est_programme(titre):
