@@ -486,5 +486,17 @@ function show(){if(!A)return;if(document.querySelector('.ov.on:not(#ovA)')){setT
  $('ovA').classList.add('on')}
 $('anOk').onclick=()=>{$('ovA').classList.remove('on');try{localStorage.setItem('lim_an_'+A.id,'1')}catch(e){}};
 fetch('https://app.metropoleintheair.com/data/annonces/'+CFG.key+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(a=>{if(!a||!a.actif||!a.id)return;const t=today;if(a.du&&t<a.du)return;if(a.au&&t>a.au)return;try{if(localStorage.getItem('lim_an_'+a.id))return}catch(e){}A=a;setTimeout(show,1200)}).catch(()=>{})})();</script>
+<!-- PARTAGE : bouton « Partagez l'appli » sous les langues (20/12/2026, à garder dans toutes les applis) -->
+<style>#itaShr{display:block;margin:-4px auto 12px;font:600 13px/1.2 Inter,system-ui,sans-serif;color:var(--ink,#0b1d3a);background:var(--gold,#e9c46a);border:0;border-radius:16px;padding:6px 14px;min-height:32px;cursor:pointer}#itaShr:focus-visible{outline:3px solid #fff;outline-offset:2px}</style>
+<script>(function(){var TX={fr:["📲 Partagez l'appli","✓ Lien copié !","Les sorties près de chez vous, chaque jour"],en:['📲 Share the app','✓ Link copied!','What’s on near you, every day'],nl:['📲 Deel de app','✓ Link gekopieerd!','Wat er te doen is bij u in de buurt, elke dag'],de:['📲 App teilen','✓ Link kopiert!','Was in Ihrer Nähe los ist, jeden Tag'],es:['📲 Comparte la app','✓ ¡Enlace copiado!','Qué hacer cerca de usted, cada día']};
+function lg(){var l='fr';try{l=(typeof L!=='undefined'&&L)||document.documentElement.lang||'fr'}catch(e){}l=String(l).slice(0,2);return TX[l]?l:'fr'}
+function go(){var w=document.querySelector('.langs');if(!w){setTimeout(go,300);return}if(document.getElementById('itaShr'))return;
+ var b=document.createElement('button');b.type='button';b.id='itaShr';b.setAttribute('translate','no');var lab=function(){b.textContent=TX[lg()][0]};lab();
+ w.parentNode.insertBefore(b,w.nextSibling);w.addEventListener('click',function(){setTimeout(lab,50)});
+ b.addEventListener('click',function(){var l=lg(),u=location.origin+location.pathname+(l!=='fr'?'?lang='+l:''),t=(typeof CFG!=='undefined'&&CFG.app)||document.title;
+  if(navigator.share){navigator.share({title:t,text:TX[l][2],url:u}).catch(function(){})}
+  else if(navigator.clipboard){navigator.clipboard.writeText(u).then(function(){b.textContent=TX[l][1];setTimeout(lab,2000)},function(){prompt('',u)})}else prompt('',u)})}
+if(document.readyState!=='loading')go();else document.addEventListener('DOMContentLoaded',go)})();</script>
+<!-- /PARTAGE -->
 </body>
 </html>
