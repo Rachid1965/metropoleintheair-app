@@ -91,6 +91,22 @@ METROS = {
             'pierre buffiere': 'pierrebuffiere', 'saint yrieix sous aixe': 'styrieixaixe',
         },
     },
+    # Dunkerque : appli communale DunkerqueInTheAir (20/12/2026) — Dunkerque et ses communes associées, la CUD, Bergues et le Westhoek proche
+    'dunkerque': {
+        'geo': '51.02,2.35,20km',
+        'bbox': '50.90,2.05,51.10,2.62',
+        'communes': {
+            'dunkerque': 'dunkerque', 'malo les bains': 'dunkerque', 'rosendael': 'dunkerque', 'petite synthe': 'dunkerque',
+            'saint pol sur mer': 'dunkerque', 'fort mardyck': 'dunkerque', 'mardyck': 'dunkerque', 'dunkirk': 'dunkerque',
+            'coudekerque branche': 'coudekerque', 'grande synthe': 'grandesynthe', 'gravelines': 'gravelines', 'bray dunes': 'braydunes',
+            'zuydcoote': 'zuydcoote', 'leffrinckoucke': 'leffrinckoucke', 'teteghem': 'teteghem', 'teteghem coudekerque village': 'teteghem',
+            'coudekerque village': 'teteghem', 'ghyvelde': 'ghyvelde', 'les moeres': 'ghyvelde', 'cappelle la grande': 'cappelle',
+            'armbouts cappel': 'armbouts', 'spycker': 'spycker', 'craywick': 'craywick', 'loon plage': 'loonplage',
+            'grand fort philippe': 'grandfort', 'saint georges sur l aa': 'stgeorgesaa', 'bourbourg': 'bourbourg',
+            'bergues': 'bergues', 'hoymille': 'hoymille', 'uxem': 'uxem', 'warhem': 'warhem', 'hondschoote': 'hondschoote',
+            'socx': 'socx', 'quaedypre': 'quaedypre', 'bierne': 'bierne', 'coudekerque': 'coudekerque',
+        },
+    },
     # Cornouaille (Finistère sud) : appli CornouailleInTheAir (20/12/2026) — Quimper et son agglomération, Cap Sizun (Audierne),
     # Douarnenez, Pays bigouden, Bénodet, Fouesnant, La Forêt-Fouesnant, Concarneau
     'cornouaille': {
