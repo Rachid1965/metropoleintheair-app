@@ -331,6 +331,15 @@ def family(o, title):
     return 1 if re.search(r'[Ff]amil|[Ee]nfant|[Jj]eune public|Children|Kids|[Bb][eé]b[eé]', blob) else 0
 
 
+def heure_texte(txt):
+    """Première heure de début lisible dans un texte d'horaires : « 20h30 », « 20 h », « 20:30 »."""
+    txt = re.sub(r'(dur[ée]e|pendant|environ)\s*:?\s*\d+\s*h\s*\d*', ' ', txt or '', flags=re.I)  # durées, pas des heures
+    for m in re.finditer(r'(?<![\d:/])([01]?\d|2[0-3])\s*(?:h|H|:)\s*([0-5]\d)?(?![\d/])', txt):
+        if 7 <= int(m.group(1)) <= 23:  # « 1h30 » ou « 2h » sont presque toujours des durées
+            return '%02d:%s' % (int(m.group(1)), m.group(2) or '00')
+    return ''
+
+
 def periods(o):
     out = []
     for p in (o.get('takesPlaceAt') or []):
@@ -341,6 +350,8 @@ def periods(o):
             continue
         t = first(p.get('startTime')) or ''
         t = t[:5] if re.match(r'^\d\d:\d\d', t or '') else ''
+        if not t:  # 20/12/2026 : beaucoup d'offices de tourisme écrivent l'heure seulement en texte (« Jeudi 4 février 2027 à partir de 20h30. »)
+            t = heure_texte(lang_text(p.get('openingDetails'), 'fr') if isinstance(p.get('openingDetails'), dict) else str(p.get('openingDetails') or ''))
         out.append((s[:10], e[:10], t))
     return out
 
