@@ -4,6 +4,7 @@
 - bordeaux : « Agenda Bordeaux Métropole » (opendata.bordeaux-metropole.fr, Licence Ouverte) ; agendas OpenAgenda de la métropole,
              avec seulement la première et la dernière date de chaque événement.
 """
+import seances
 import datetime as dt
 import hashlib
 import html
@@ -119,7 +120,9 @@ def rows(slug, m, events, places, seen_t, stats, today, horizon, zone_of, norm, 
             dates = sorted({(x['date'], (x.get('heure_debut') or '')[:5]) for x in rs if x.get('date')})
             if not dates:
                 continue
-            if len(dates) > 8 and (dt.date.fromisoformat(dates[-1][0]) - dt.date.fromisoformat(dates[0][0])).days > 10:
+            tags = _s(r.get('types_libelles')) + ' ' + _s(r.get('themes_libelles'))
+            if seances.regrouper(len(dates), (dt.date.fromisoformat(dates[-1][0]) - dt.date.fromisoformat(dates[0][0])).days,
+                                 any(re.match(r'\d\d:\d\d$', t) and t not in ('00:00', '23:59') for _, t in dates), _kind(tags, title)):
                 out = [(dates[0][0], '', dates[-1][0])]
             else:
                 out = [(d, t if re.match(r'\d\d:\d\d$', t) and t not in ('00:00', '23:59') else '', '') for d, t in dates[:40]]

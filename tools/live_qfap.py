@@ -4,6 +4,7 @@ Source : https://opendata.paris.fr/explore/dataset/que-faire-a-paris-/ (Directio
 Appelé par live_dt.py pour l'édition Paris ; les lignes portent la marque 3 (index 8) : « ◆ Que faire à Paris ».
 Licence ODbL : le fichier data/live/paris.json qui en dérive est lui aussi diffusé sous ODbL (mention dans le fichier).
 """
+import seances
 import datetime as dt
 import hashlib
 import html
@@ -119,7 +120,7 @@ def rows(m, events, places, seen_t, stats, today, horizon, zone_of, norm, tz):
         if not tims:
             continue
         out = []
-        if len(tims) > 8 and (tims[-1][1].date() - max(tims[0][0].date(), today)).days > 10:
+        if seances.regrouper(len(tims), (tims[-1][1].date() - max(tims[0][0].date(), today)).days, any(b.strftime('%H:%M') not in ('00:00', '00:01', '23:59') for b, _ in tims), ty):
             out.append((max(tims[0][0].date(), today), '', tims[-1][1].date().isoformat()))
         else:
             for b, e in tims[:40]:

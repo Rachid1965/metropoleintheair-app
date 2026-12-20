@@ -12,6 +12,7 @@ Chaque ligne E a le format du guide :
    date de fin ISO ou "", titre EN, titre NL, créateur de la fiche]
 Données sous Licence Ouverte Etalab 2.0 : le guide cite DATAtourisme et l'organisme créateur.
 """
+import seances
 import datetime as dt
 import hashlib
 import json
@@ -486,7 +487,7 @@ def oa_rows(slug, m, events, places, seen_t, stats, today, horizon):
         if not tims:
             continue
         rows = []
-        if len(tims) > 8 and (tims[-1][1].date() - max(tims[0][0].date(), today)).days > 10:
+        if seances.regrouper(len(tims), (tims[-1][1].date() - max(tims[0][0].date(), today)).days, any(b.hour or b.minute for b, _ in tims), ty):
             rows.append((max(tims[0][0].date(), today), '', tims[-1][1].date().isoformat()))
         else:
             for b, e in tims[:40]:
@@ -556,6 +557,12 @@ def build(slug, m, key):
         for o in raw[:3]:
             o2 = {k: v for k, v in o.items() if k not in ('hasDescription',)}
             print('ECHANTILLON', json.dumps(o2, ensure_ascii=False)[:5000])
+    n_diag = 0
+    for o in raw:  # diagnostic des horaires : fiches dont aucune période n'a d'heure de début
+        tp = o.get('takesPlaceAt') or []
+        if tp and not any(first(p.get('startTime')) for p in tp if isinstance(p, dict)) and n_diag < 4:
+            n_diag += 1
+            print('SANS_HEURE', slug, json.dumps({k: o.get(k) for k in ('rdfs:label', 'label', 'type', 'takesPlaceAt')}, ensure_ascii=False)[:2500])
     events, places, seen = [], {}, set()
     stats = {'fiches': len(raw), 'hors_villes': 0, 'sans_lieu': 0, 'sans_date': 0, 'passees': 0, 'doublons': 0}
     outside = {}
@@ -588,8 +595,10 @@ def build(slug, m, key):
         fut = sorted(x for x in per if x[1] >= today.isoformat() and x[0] <= horizon.isoformat())
         if len(fut) > 8:
             a, b = max(fut[0][0], today.isoformat()), max(x[1] for x in fut)
-            if (dt.date.fromisoformat(b) - dt.date.fromisoformat(a)).days > 10:
+            if seances.regrouper(len(fut), (dt.date.fromisoformat(b) - dt.date.fromisoformat(a)).days, any(x[2] for x in fut), ty):
                 per = [(a, b, '')]
+            else:
+                per = fut  # spectacles : chaque date avec son heure
         for s, e, t in sorted(per):
             try:
                 ds, de = dt.date.fromisoformat(s), dt.date.fromisoformat(e)
