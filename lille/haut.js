@@ -59,8 +59,10 @@ function draw(){var A=window.itaL;if(!A)return;L=TX[A.LANG]?A.LANG:'fr';t=TX[L];
  var g=document.getElementById('terG');g.textContent='';
  if(c){var a=el('button','all','↩ '+t[7]);a.type='button';a.dataset.t='';g.appendChild(a)}
  for(var q in TER){var b=el('button');b.type='button';b.dataset.t=q;b.setAttribute('aria-pressed',String(q===c));b.appendChild(el('span','fl',TER[q].i));var y=el('span','b');y.appendChild(el('span','nm',TER[q].n));y.appendChild(el('span','sb',TER[q].r));b.appendChild(y);b.appendChild(el('span','n',F(N[q])));g.appendChild(b)}
+ // « Où ? » : une fois un territoire choisi, seulement ses communes
+ var fv=document.getElementById('fv');if(fv){var kk=c?(k||''):'',ks=kk+'|'+L;if(fv.dataset.ter!==ks){var E=function(x){return String(x).replace(/[&<>"]/g,function(m){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]})};fv.innerHTML=!kk?window.itaFV(A.C,E,L):'<option value="">↩ '+E(t[7])+'</option>'+(TER[kk].k.length>1?'<option value="'+kk+'">'+E(TER[kk].n)+' · '+E(TX[L][8].toLowerCase())+'</option>':'')+TER[kk].k.map(function(x){return '<option value="'+x+'">'+E(A.C[x][0])+'</option>'}).join('');fv.dataset.ter=ks}fv.value=c||''}
  // nombres dans « Où ? »
- var fv=document.getElementById('fv');if(fv)[].forEach.call(fv.options,function(o){if(!o.value)return;if(!o.dataset.b)o.dataset.b=o.textContent;var w=o.dataset.b+(N[o.value]?' ('+F(N[o.value])+')':'');if(o.textContent!==w)o.textContent=w});
+ if(fv)[].forEach.call(fv.options,function(o){if(!o.value)return;if(!o.dataset.b)o.dataset.b=o.textContent;var w=o.dataset.b+(N[o.value]?' ('+F(N[o.value])+')':'');if(o.textContent!==w)o.textContent=w});
  vide()}
 window.itaLdraw=draw;
 /* rendez-vous vérifiés à la main (applis Annœullin et Roubaix), ajoutés au flux automatique */
