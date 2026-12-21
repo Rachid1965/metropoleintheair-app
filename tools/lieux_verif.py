@@ -161,6 +161,15 @@ def main():
             else:
                 e['etat'] = 'à vérifier'
                 e['raison'] = 'introuvable dans OpenStreetMap'
+                try:  # ce qu'il y a au point enregistré : aide à juger d'un coup d'œil (rue, commune)
+                    r = get('https://photon.komoot.io/reverse?' + urllib.parse.urlencode({'lat': la, 'lon': lo, 'limit': 1})).get('features', [])
+                    if r:
+                        p = r[0]['properties']
+                        e['au_point'] = ', '.join(x for x in (p.get('name'), ' '.join(y for y in (p.get('housenumber'), p.get('street')) if y), p.get('city') or p.get('county')) if x)
+                        if ed in ('lille', 'montpellier') and isinstance(c0, list) and p.get('city') and norm(c0[0]) not in norm(p['city']) and norm(p['city']) not in norm(c0[0]):
+                            e['raison'] = 'introuvable, et le point tombe dans une autre commune (%s)' % p['city']
+                except Exception as x:
+                    print('  reverse :', x)
             e['sig'] = '%s|%.5f|%.5f' % (nom, e['point'][0], e['point'][1])
             R[k] = e
             resume[e['etat']] += 1
