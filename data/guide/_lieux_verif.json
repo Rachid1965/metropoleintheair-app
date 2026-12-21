@@ -1041,8 +1041,8 @@
     4.34853
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : Rue Dieudonné Lefèvre 4, 1020 Laeken (quefaire.be, brussels.be), même adresse que le point",
    "au_point": "4 Rue Dieudonné Lefèvre, Bruxelles",
    "sig": "La Source et Be-Here|50.87098|4.34853"
   },
@@ -1073,8 +1073,8 @@
     4.39808
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : le long de la rue de Ransbeek, Neder-Over-Heembeek, complexe du Petit Chemin Vert (brussels.be), point rue de Ransbeek",
    "au_point": "227 Rue de Ransbeek, Bruxelles",
    "sig": "Centre sportif Nelson Mandela|50.90019|4.39808"
   },
@@ -3307,7 +3307,8 @@
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "35 Rue de l'Herrengrie, Marcq-en-Barœul",
-   "sig": "Danse Création|50.66681|3.10682"
+   "sig": "Danse Création|50.66681|3.10682",
+   "note": "21/12/2026 : adresse de Danse Création introuvable (guide des pratiques artistiques de Marcq) ; point non modifié"
   },
   "equestre_marcq": {
    "nom": "Centre équestre régional René-Dujardin",
@@ -15672,7 +15673,8 @@
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Caisse d'Épargne, Rue de la Brigade Alsace-Lorraine, Strasbourg",
-   "sig": "Salle de la Bourse|48.57750|7.75350"
+   "sig": "Salle de la Bourse|48.57750|7.75350",
+   "note": "21/12/2026 : adresse officielle 1 place du Maréchal-de-Lattre-de-Tassigny (strasbourg.eu) ; point actuel rapporté rue de la Brigade Alsace-Lorraine, écart non mesurable sans point GPS publié ; non modifié"
   },
   "s_parlement": {
    "nom": "Parlement européen",
