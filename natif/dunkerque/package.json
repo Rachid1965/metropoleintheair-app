@@ -1,0 +1,15 @@
+{
+  "name": "dunkerqueintheair-android",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Version Android (coque Capacitor) de DunkerqueInTheAir",
+  "dependencies": {
+    "@capacitor/android": "9.2.0",
+    "@capacitor/core": "9.2.0",
+    "@capacitor/status-bar": "9.0.2",
+    "@capacitor/splash-screen": "9.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "9.2.0"
+  }
+}
