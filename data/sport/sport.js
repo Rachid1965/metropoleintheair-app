@@ -5,8 +5,11 @@
    Pas d'horaires ni de tarifs (absents de la source) : renvoi vers le site du lieu. */
 (function(){
 if(window.__itaSport)return;window.__itaSport=1;
-const C=window.ITA_SPORT||(typeof CFG!=='undefined'&&CFG?{key:CFG.key,home:CFG.home,commune:CFG.commune}:null);
-if(!C||!C.key)return;
+let C=window.ITA_SPORT||(typeof CFG!=='undefined'&&CFG&&CFG.key?{key:CFG.key,home:CFG.home,commune:CFG.commune}:null);
+// Guide MetropoleInTheAir (plusieurs métropoles) : la rubrique suit la métropole choisie ; seulement celles qui ont des données
+const MULTI=['lyon','lille'];
+const curM=()=>{const b=document.querySelector('#mets button[aria-pressed="true"]');let m=b&&b.dataset.m;if(!m)try{m=localStorage.getItem('ita-metro')}catch(e){}return m||''};
+const multi=!C;
 const BASE='https://app.metropoleintheair.com/data/sport/';
 const CATS=[['piscine','🏊'],['raquettes','🎾'],['golf','⛳'],['glisse','⛸️'],['escalade','🧗'],['nautique','🛶'],['equitation','🐴'],['nature','🥾'],['libre','🏀'],['loisirs','🎳'],['forme','💪']];
 const TX={
@@ -23,7 +26,7 @@ es:{h:'Deporte y ocio',i:'Lugares abiertos al público, del más cercano al más
 const L=()=>{const l=(document.documentElement.lang||'fr').slice(0,2);return TX[l]?l:'fr'};
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const km=(a,b,c,d)=>{const r=Math.PI/180,x=(d-b)*r*Math.cos((a+c)/2*r);return 6371*Math.hypot(x,(c-a)*r)};
-const OK=()=>{if(typeof window.itaOK==='function')return window.itaOK;const g=window.itaL;if(g&&g.city){const c=g.city,T=window.itaTER||{};return k=>k===c||!!(T[c]&&T[c].k.includes(k))}return()=>true};
+const OK=()=>{if(multi)return()=>true;if(typeof window.itaOK==='function')return window.itaOK;const g=window.itaL;if(g&&g.city){const c=g.city,T=window.itaTER||{};return k=>k===c||!!(T[c]&&T[c].k.includes(k))}return()=>true};
 let D=null,cat='',n=20,sig='';
 const st=document.createElement('style');
 st.textContent='#sport .spg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:6px 0 4px}#sport .spg button{display:flex;align-items:center;gap:8px;text-align:left;padding:10px;border-radius:12px;border:1px solid var(--line,#ddd);background:var(--card,#fff);color:inherit;font:inherit;font-size:14px;cursor:pointer}#sport .spg b{margin-left:auto;font-size:12px;opacity:.7}#sport .spc{border:1px solid var(--line,#ddd);border-radius:12px;padding:10px 12px;margin:8px 0;background:var(--card,#fff)}#sport .spc h4{margin:0 0 3px;font-size:15px}#sport .spc .t{font-size:12.5px;opacity:.8}#sport .spc .w{font-size:13px;margin:4px 0 6px}#sport .spc a{display:inline-block;margin-right:12px;font-size:13.5px;font-weight:600}#sport .sph{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:4px 0}#sport .sph button,#sport .spm{border:0;background:none;color:inherit;font:inherit;font-weight:600;cursor:pointer;padding:4px 0;text-decoration:underline}#sport .src{font-size:11.5px;opacity:.65;margin-top:8px}#sport .intro{font-size:13px}#sport.alg #spBody{padding:0 2px 6px}#sport.alg .spg button,#sport.alg .spc{color:#14213d}';
@@ -58,5 +61,13 @@ function draw(force){
  const ic=(CATS.find(c=>c[0]===cat)||['',''])[1],L2=LI.filter(p=>p.cat.includes(cat));
  B.innerHTML=`<div class="sph"><strong>${ic} ${esc(x.c[cat])} · ${L2.length}</strong><button type="button" data-sp="-">${x.back}</button></div>`+
   (L2.length?L2.slice(0,n).map(p=>`<div class="spc"><h4>${esc(p.n)}</h4><div class="t">${esc(p.t.join(' · '))}</div><div class="w">📍 ${esc(p.a||p.c)} · ${p.d<1?Math.round(p.d*1000)+' m':p.d.toFixed(p.d<10?1:0).replace('.',l==='en'?'.':',')+' km'}</div><a href="https://www.google.com/maps/dir/?api=1&destination=${p.la},${p.lo}" target="_blank" rel="noopener">${x.go}</a>${p.u?`<a href="${esc(p.u)}" target="_blank" rel="noopener">${x.site}</a>`:''}</div>`).join('')+(L2.length>n?`<button type="button" class="spm" data-sp="+">${x.more} (${L2.length-n})</button>`:''):`<p>${x.none}</p>`)}
-fetch(BASE+C.key+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.lieux||!j.lieux.length)return;D=j;draw(true);setInterval(()=>draw(false),1000)}).catch(()=>{});
+const CACHE={};
+function load(k){if(CACHE[k])return Promise.resolve(CACHE[k]);return fetch(BASE+k+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.lieux&&j.lieux.length)CACHE[k]=j;return CACHE[k]||null}).catch(()=>null)}
+if(!multi){load(C.key).then(j=>{if(!j)return;D=j;draw(true);setInterval(()=>draw(false),1000)})}
+else{let cur=null,busy=false;
+ const tick=()=>{if(busy||!document.getElementById('manger')||!document.getElementById('mets'))return;const m=curM();if(m===cur)return draw(false);
+  cur=m;const el=document.getElementById('sport');
+  if(!MULTI.includes(m)){D=null;if(el)el.style.display='none';return}
+  busy=true;load(m).then(j=>{busy=false;if(!j||cur!==m)return;D=j;C={key:m,home:j.centre};cat='';n=20;const e=place();e.style.display='';draw(true)})};
+ setInterval(tick,1000);tick()}
 })();

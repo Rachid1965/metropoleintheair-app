@@ -22,6 +22,8 @@ CIBLES = {
     'annoeullin': {'centre': (50.5313, 2.9340), 'rayon': 13, 'communes': None},
     'dunkerque': {'centre': (51.03775, 2.37666), 'rayon': 22, 'communes': METROS['dunkerque']['communes']},
     'lille': {'centre': (50.64, 3.03), 'rayon': 26, 'communes': METROS['mel']['communes']},  # appli lilloise : les communes de la MEL
+    # édition lyonnaise du guide : les 59 communes de la Métropole de Lyon (EPCI 200046977) ; centre = place Bellecour
+    'lyon': {'centre': (45.7578, 4.8320), 'rayon': 30, 'communes': None, 'epci': '200046977'},
 }
 if len(sys.argv) > 1:
     CIBLES = {k: v for k, v in CIBLES.items() if k in sys.argv[1:]}
@@ -92,8 +94,10 @@ def dist(a, b, c, d):
     return 6371 * math.hypot(x, (c - a) * r)
 
 
-def charger(lat, lon, rayon):
+def charger(lat, lon, rayon, epci=None):
     w = f"within_distance(equip_coordonnees, geom'POINT({lon} {lat})', {rayon}km) and inst_hs_bool=\"Non\""
+    if epci:
+        w += f' and epci_code="{epci}"'
     sel = ','.join(['inst_numero', 'inst_nom', 'inst_adresse', 'inst_cp', 'new_name', 'equip_nom', 'equip_type_name',
                     'equip_type_famille', 'equip_utilisateur', 'equip_acc_libre', 'equip_url', 'equip_coordonnees'])
     url = API + '?' + urllib.parse.urlencode({'where': w, 'select': sel})
@@ -103,7 +107,7 @@ def charger(lat, lon, rayon):
 
 def construire(cle, c):
     lat, lon = c['centre']
-    rows = charger(lat, lon, c['rayon'])
+    rows = charger(lat, lon, c['rayon'], c.get('epci'))
     sites = {}
     stats = {'equipements': len(rows), 'hors_type': 0, 'non_public': 0, 'exclus_nom': 0, 'hors_communes': 0}
     for r in rows:
@@ -151,7 +155,7 @@ def construire(cle, c):
     for s in lieux:
         for x in s['cat']:
             stats['par_categorie'][x] = stats['par_categorie'].get(x, 0) + 1
-    return {'generated': dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%MZ'),
+    return {'generated': dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%MZ'), 'centre': [lat, lon],
             'source': "Data ES – recensement des équipements sportifs, ministère chargé des Sports (Licence Ouverte 2.0)",
             'stats': stats, 'lieux': lieux}
 
