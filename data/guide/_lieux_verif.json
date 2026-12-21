@@ -8365,8 +8365,8 @@
    "nom": "Cité Internationale (Amphithéâtre)",
    "quartier": "partdieu",
    "point": [
-    45.78511,
-    4.8586
+    45.785168,
+    4.852888
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -8378,10 +8378,13 @@
    ],
    "ecart_m": 374,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
-   "sig": "Cité Internationale (Amphithéâtre)|45.78511|4.85860",
-   "note": "21/12/2026 : adresse officielle 50 ou 80 quai Charles-de-Gaulle selon les sources : point à confirmer sur place"
+   "etat": "corrigé",
+   "raison": "vérifié à la main (21/12/2026) : Centre de Congrès / Amphithéâtre 3000, 50 quai Charles-de-Gaulle ; GPS publié par le Centre de Congrès (ccc-lyon.com)",
+   "sig": "Cité Internationale (Amphithéâtre)|45.78517|4.85289",
+   "ancien": [
+    45.78511,
+    4.8586
+   ]
   },
   "n_theatre_de_la_croix_ro": {
    "nom": "Théâtre de la Croix-Rousse",
