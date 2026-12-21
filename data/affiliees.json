@@ -155,8 +155,8 @@
   {
    "cle": "niort",
    "nom": "NiortInTheAir",
-   "adresse": "https://app.metropoleintheair.com/niort/ (provisoire ; prévue : https://niort.metropoleintheair.com)",
-   "depot": "Hub Rachid1965/metropoleintheair-app, dossier niort/",
+   "adresse": "https://niort.metropoleintheair.com (en ligne le 21/12/2026 ; ancienne adresse provisoire app.metropoleintheair.com/niort/)",
+   "depot": "Rachid1965/niort-app",
    "donnees": "niort",
    "commune": "Niort",
    "rayon_km": 30,
@@ -174,8 +174,8 @@
   {
    "cle": "bergerac",
    "nom": "BergeracInTheAir",
-   "adresse": "https://app.metropoleintheair.com/bergerac/ (provisoire ; prévue : https://bergerac.metropoleintheair.com)",
-   "depot": "Hub Rachid1965/metropoleintheair-app, dossier bergerac/",
+   "adresse": "https://bergerac.metropoleintheair.com (en ligne le 21/12/2026 ; ancienne adresse provisoire app.metropoleintheair.com/bergerac/)",
+   "depot": "Rachid1965/bergerac-app",
    "donnees": "bergerac",
    "commune": "Bergerac",
    "rayon_km": 30,
