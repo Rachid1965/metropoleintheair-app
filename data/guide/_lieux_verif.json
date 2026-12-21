@@ -575,8 +575,8 @@
     -0.558
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : 106 quai Lawton (fiches du lieu), point à 118 m",
    "au_point": "La Péniche Bistrot Régent, Quai Armand Lalande, Bordeaux",
    "sig": "Ublo|44.86500|-0.55800"
   },
@@ -1190,8 +1190,8 @@
     4.3518
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : Arduinkaai 9, point à 51 m",
    "au_point": "146 Rue de Laeken, Bruxelles",
    "sig": "KVS (Box)|50.85547|4.35180"
   },
@@ -2026,8 +2026,8 @@
     4.378
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : rue Gray 154, Ixelles (Kaaitheater), point à 71 m",
    "au_point": "2 Rue de la Natation, Ixelles",
    "sig": "Studio Varia|50.83250|4.37800"
   },
@@ -2286,8 +2286,8 @@
     4.372
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : boulevard Lambermont 1 (fiches du lieu), point à 161 m",
    "au_point": "Place Godin, Bruxelles",
    "sig": "Docks Dôme|50.87900|4.37200"
   },
@@ -3713,8 +3713,8 @@
     3.16343
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : 54-56 quai de Boulogne, Roubaix (billetterie), point à 20 m",
    "au_point": "Mémé gameuse, 54 Quai de Boulogne, Roubaix",
    "sig": "Sportcube|50.70334|3.16343"
   },
@@ -3726,8 +3726,8 @@
     3.20492
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : 59 avenue Alexander-Fleming, Roubaix (France Vélo Tourisme)",
    "au_point": "Vélodrome Couvert Régional Jean Stablinski, 59 Rue Alexandre Fleming, Roubaix",
    "sig": "Stab Vélodrome|50.67993|3.20492"
   },
@@ -6221,8 +6221,8 @@
    ],
    "ecart_m": 251,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : lieu étendu (parcours, quartier, parc ou lac), point indicatif volontaire",
    "sig": "The Mall (arrivée du marathon)|51.50300|-0.13600"
   },
   "p_royal_hospital_chelsea": {
@@ -9183,8 +9183,8 @@
     4.8738
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : lieu étendu (parcours, quartier, parc ou lac), point indicatif volontaire",
    "au_point": "14 Avenue des Arts, Villeurbanne",
    "sig": "Campus de la Doua|45.78400|4.87380"
   },
@@ -9196,8 +9196,8 @@
     4.83
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : 267 rue Marcel Mérieux (lyon.fr), point à 114 m",
    "au_point": "Pharmacie des Pavillons, 2 Place des Pavillons, Lyon",
    "sig": "Ninkasi Gerland, Kao|45.72910|4.83000"
   },
@@ -10029,8 +10029,8 @@
    ],
    "ecart_m": 22028,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "écart de plus de 3 km",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : 18 rue Sainte-Ursule, point à 105 m",
    "sig": "Agora, cité internationale de la danse|43.61490|3.87870"
   },
   "mp_13vents": {
@@ -10879,8 +10879,8 @@
    ],
    "ecart_m": 21224,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : 2 bis rue du Souvenir-Français, Saint-Herblain (acceslibre), point à 70 m",
    "sig": "La Carrière (Saint-Herblain)|47.21051|-1.62837"
   },
   "n_barakason": {
@@ -10997,8 +10997,8 @@
    ],
    "ecart_m": 710,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : 1 place du Trocadéro, point à 51 m",
    "sig": "Chaillot – Théâtre national de la Danse|48.86289|2.28904"
   },
   "p_floral": {
@@ -11980,8 +11980,8 @@
    ],
    "ecart_m": 2634,
    "score": 0.5,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : lieu étendu (parcours, quartier, parc ou lac), point indicatif volontaire",
    "sig": "Quartier asiatique (avenue de Choisy / avenue d'Ivry)|48.82464|2.36309"
   },
   "p_musee_du_louvre": {
@@ -12261,8 +12261,8 @@
    ],
    "ecart_m": 1751,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : lieu étendu (parcours, quartier, parc ou lac), point indicatif volontaire",
    "sig": "Bois de Vincennes – Plaine de la Belle Étoile|48.82549|2.45623"
   },
   "p_tout_paris": {
@@ -13868,8 +13868,8 @@
    ],
    "ecart_m": 730,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : 15 rue Malte-Brun, point à 98 m",
    "sig": "La Colline – Théâtre national|48.86450|2.39900"
   },
   "p_athenee": {
@@ -14369,8 +14369,8 @@
    "nom": "Maillon, Théâtre de Strasbourg",
    "quartier": "robertsau",
    "point": [
-    48.5972,
-    7.7565
+    48.599462,
+    7.761474
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -14382,9 +14382,13 @@
    ],
    "ecart_m": 427,
    "score": 0.5,
-   "etat": "à vérifier",
-   "raison": "nom approchant seulement",
-   "sig": "Maillon, Théâtre de Strasbourg|48.59720|7.75650"
+   "etat": "corrigé",
+   "raison": "vérifié à la main (21/12/2026) : 1 boulevard de Dresde (strasbourg.eu) ; point de l'adresse (Base Adresse Nationale ou OSM)",
+   "sig": "Maillon, Théâtre de Strasbourg|48.59946|7.76147",
+   "ancien": [
+    48.5972,
+    7.7565
+   ]
   },
   "s_rhenus": {
    "nom": "Rhénus Sport",
@@ -14457,8 +14461,8 @@
    "nom": "Le Brassin, Schiltigheim",
    "quartier": "schiltigheim",
    "point": [
-    48.6119,
-    7.7442
+    48.607588,
+    7.745374
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -14470,9 +14474,13 @@
    ],
    "ecart_m": 15986,
    "score": 0.5,
-   "etat": "à vérifier",
-   "raison": "écart de plus de 3 km",
-   "sig": "Le Brassin, Schiltigheim|48.61190|7.74420"
+   "etat": "corrigé",
+   "raison": "vérifié à la main (21/12/2026) : 38 rue de Vendenheim, Schiltigheim (strasbourg.eu) ; point de l'adresse (Base Adresse Nationale ou OSM)",
+   "sig": "Le Brassin, Schiltigheim|48.60759|7.74537",
+   "ancien": [
+    48.6119,
+    7.7442
+   ]
   },
   "s_espacek": {
    "nom": "Espace K",
@@ -14836,14 +14844,18 @@
    "nom": "Théâtre du Cube Noir",
    "quartier": "petitefrance",
    "point": [
-    48.577,
-    7.708
+    48.57481,
+    7.710989
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "corrigé",
+   "raison": "vérifié à la main (21/12/2026) : 4 allée du Sommerhof (strasbourg.eu) ; point de l'adresse (Base Adresse Nationale ou OSM)",
    "au_point": "Clara - Allegro Musique, Rue de la Filature, Strasbourg",
-   "sig": "Théâtre du Cube Noir|48.57700|7.70800"
+   "sig": "Théâtre du Cube Noir|48.57481|7.71099",
+   "ancien": [
+    48.577,
+    7.708
+   ]
   },
   "s_tapsl": {
    "nom": "TAPS Laiterie",
@@ -14929,8 +14941,8 @@
    "nom": "Théâtre de Hautepierre",
    "quartier": "petitefrance",
    "point": [
-    48.5925,
-    7.704
+    48.591967,
+    7.69706
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -14942,9 +14954,13 @@
    ],
    "ecart_m": 497,
    "score": 0.5,
-   "etat": "à vérifier",
-   "raison": "nom approchant seulement",
-   "sig": "Théâtre de Hautepierre|48.59250|7.70400"
+   "etat": "corrigé",
+   "raison": "vérifié à la main (21/12/2026) : 13 place André Maurois (Opéra du Rhin) ; point de l'adresse (Base Adresse Nationale ou OSM)",
+   "sig": "Théâtre de Hautepierre|48.59197|7.69706",
+   "ancien": [
+    48.5925,
+    7.704
+   ]
   },
   "s_karmen": {
    "nom": "Karmen Camina",
@@ -15262,14 +15278,18 @@
    "nom": "Maison des Arts, Lingolsheim",
    "quartier": "illkirch",
    "point": [
-    48.5575,
-    7.683
+    48.555317,
+    7.6817
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "corrigé",
+   "raison": "vérifié à la main (21/12/2026) : 8 rue du Château, Lingolsheim (strasbourg.eu) ; point de l'adresse (Base Adresse Nationale ou OSM)",
    "au_point": "77 Rue du Maréchal Foch, Lingolsheim",
-   "sig": "Maison des Arts, Lingolsheim|48.55750|7.68300"
+   "sig": "Maison des Arts, Lingolsheim|48.55532|7.68170",
+   "ancien": [
+    48.5575,
+    7.683
+   ]
   },
   "s_medlingo": {
    "nom": "Médiathèque Gisèle Halimi, Lingolsheim",
@@ -15591,8 +15611,8 @@
     7.74987
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : lieu étendu (parcours, quartier, parc ou lac), point indicatif volontaire",
    "au_point": "The Dubliners, 7 Rue du Vieux Marché aux Poissons, Strasbourg",
    "sig": "Place de la Grande-Boucherie et rues voisines|48.58003|7.74987"
   },
@@ -15928,8 +15948,8 @@
    ],
    "ecart_m": 1688,
    "score": 0.5,
-   "etat": "à vérifier",
-   "raison": "nom approchant seulement",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : 35 allées Jules-Guesde, point à 87 m",
    "sig": "Muséum de Toulouse|43.59350|1.44950"
   },
   "t_bemberg": {
@@ -16226,14 +16246,18 @@
    "nom": "Le Sing Sing",
    "quartier": "saintcyprien",
    "point": [
-    43.6115,
-    1.396
+    43.611833,
+    1.392381
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "corrigé",
+   "raison": "vérifié à la main (21/12/2026) : 90 chemin de la Flambère (fiches du lieu) ; point de l'adresse (Base Adresse Nationale ou OSM)",
    "au_point": "15 Rue Bernard de Ventadour, Toulouse",
-   "sig": "Le Sing Sing|43.61150|1.39600"
+   "sig": "Le Sing Sing|43.61183|1.39238",
+   "ancien": [
+    43.6115,
+    1.396
+   ]
   },
   "t_cabane": {
    "nom": "La Cabane (Halles de la Cartoucherie)",
@@ -16742,14 +16766,18 @@
    "nom": "L'Étoile Club",
    "quartier": "matabiau",
    "point": [
-    43.639,
-    1.469
+    43.641526,
+    1.467717
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "corrigé",
+   "raison": "vérifié à la main (21/12/2026) : 2 avenue d'Atlanta (fiches du lieu) ; point de l'adresse (Base Adresse Nationale ou OSM)",
    "au_point": "62 Rue Luchet, Toulouse",
-   "sig": "L'Étoile Club|43.63900|1.46900"
+   "sig": "L'Étoile Club|43.64153|1.46772",
+   "ancien": [
+    43.639,
+    1.469
+   ]
   },
   "t_nine": {
    "nom": "NINE (lac de Sesquières)",
@@ -16768,8 +16796,8 @@
    ],
    "ecart_m": 911,
    "score": 0.67,
-   "etat": "à vérifier",
-   "raison": "nom approchant seulement",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : lieu étendu (parcours, quartier, parc ou lac), point indicatif volontaire",
    "sig": "NINE (lac de Sesquières)|43.65700|1.41100"
   },
   "t_esmeralda": {
@@ -16789,8 +16817,8 @@
    ],
    "ecart_m": 979,
    "score": 0.67,
-   "etat": "à vérifier",
-   "raison": "nom approchant seulement",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : lieu étendu (parcours, quartier, parc ou lac), point indicatif volontaire",
    "sig": "Esméralda (lac de Sesquières)|43.65750|1.41050"
   },
   "t_oclub": {
