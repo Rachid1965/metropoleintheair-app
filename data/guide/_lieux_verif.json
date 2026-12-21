@@ -630,8 +630,8 @@
     -0.55966
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : 18 rue des Ateliers (Hôtel JOST), point à 132 m",
    "au_point": "63 Rue Amédée Saint-Germain, Bordeaux",
    "sig": "Lieu Chéri|44.82221|-0.55966"
   },
@@ -685,8 +685,8 @@
     -0.54443
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : 17 rue Édouard-Faure, point à 33 m",
    "au_point": "Espace DS, Rue Édouard Faure, Bordeaux",
    "sig": "Hangar DS|44.88574|-0.54443"
   },
@@ -694,14 +694,18 @@
    "nom": "Club L'Entrepôt",
    "quartier": "bassins",
    "point": [
-    44.88,
-    -0.553
+    44.883691,
+    -0.541669
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "corrigé",
+   "raison": "vérifié à la main (21/12/2026) : 36 avenue du Docteur-Schinazi",
    "au_point": "Rue du Professeur Denigés, Bordeaux",
-   "sig": "Club L'Entrepôt|44.88000|-0.55300"
+   "sig": "Club L'Entrepôt|44.88369|-0.54167",
+   "ancien": [
+    44.88,
+    -0.553
+   ]
   },
   "b_ladame": {
    "nom": "La Dame",
@@ -758,8 +762,8 @@
     -0.57334
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : 170 cours du Médoc, point à 60 m",
    "au_point": "Fitness Park Bordeaux - Chartons, 170 Cours du Médoc, Bordeaux",
    "sig": "Alcazar|44.86280|-0.57334"
   },
@@ -2437,14 +2441,18 @@
    "nom": "Salle Arsenal",
    "quartier": "cinquantenaire",
    "point": [
-    50.832,
-    4.3985
+    50.825755,
+    4.39918
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "corrigé",
+   "raison": "vérifié à la main (21/12/2026) : site de l'Arsenal, chaussée de Wavre 950 (venues.be)",
    "au_point": "22 Place du Roi Vainqueur, Etterbeek",
-   "sig": "Salle Arsenal|50.83200|4.39850"
+   "sig": "Salle Arsenal|50.82576|4.39918",
+   "ancien": [
+    50.832,
+    4.3985
+   ]
   },
   "caferue": {
    "nom": "Café de la Rue",
@@ -2829,8 +2837,8 @@
     3.21556
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : 10 rue Gustave-Delory, Wattrelos, point à 39 m",
    "au_point": "Rue Gustave Delory, Wattrelos",
    "sig": "Centre socio-éducatif (CSE)|50.70238|3.21556"
   },
@@ -3159,8 +3167,8 @@
     3.13751
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : Stadium, Villeneuve-d'Ascq (OSM), point à 0 m",
    "au_point": "Le Stadium, Allée des Brouillards, Villeneuve-d'Ascq",
    "sig": "Stadium Lille Métropole|50.63115|3.13751"
   },
@@ -3559,8 +3567,8 @@
     3.07814
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : Lille Grand Palais, 1 bd des Cités-Unies, point à 0 m",
    "au_point": "Lille Grand Palais, 1 Boulevard des Cités Unies, Lille",
    "sig": "Théâtre Louis Pasteur|50.63254|3.07814"
   },
@@ -3680,8 +3688,8 @@
     3.16265
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : 33 rue de l'Épeule, Roubaix, point à 0 m",
    "au_point": "33 Rue de l'Épeule, Roubaix",
    "sig": "Ballet du Nord|50.69097|3.16265"
   },
@@ -3758,8 +3766,8 @@
     3.17833
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : 47 Grande-Rue, Roubaix (IMAX, Lille Tourisme), point à 50 m",
    "au_point": "Le Duplexe, Rue Jean Monnet, Roubaix",
    "sig": "Mégarama|50.69295|3.17833"
   },
@@ -3780,8 +3788,8 @@
    ],
    "ecart_m": 2755,
    "score": 0.67,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : 3 bis rue du Chemin-de-Fer, Roubaix, point à 13 m",
    "sig": "Office de Tourisme (antenne de Roubaix)|50.69406|3.16682"
   },
   "jouret": {
@@ -4144,14 +4152,18 @@
    "nom": "80 rue de Lille",
    "quartier": "roubaix",
    "point": [
-    50.683695,
-    3.162866
+    50.686993,
+    3.169492
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "corrigé",
+   "raison": "vérifié à la main (21/12/2026) : 80 rue de Lille, Roubaix ; point de l'adresse (Base Adresse Nationale)",
    "au_point": "Rue de Lille, Roubaix",
-   "sig": "80 rue de Lille|50.68370|3.16287"
+   "sig": "80 rue de Lille|50.68699|3.16949",
+   "ancien": [
+    50.683695,
+    3.162866
+   ]
   },
   "slalom": {
    "nom": "Slalom",
@@ -4176,14 +4188,18 @@
    "nom": "Slay Club",
    "quartier": "lille",
    "point": [
-    50.644,
-    3.064
+    50.645867,
+    3.060145
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "corrigé",
+   "raison": "vérifié à la main (21/12/2026) : 9 rue Maracci (fiches du lieu)",
    "au_point": "37 Rue de Thionville, Lille",
-   "sig": "Slay Club|50.64400|3.06400"
+   "sig": "Slay Club|50.64587|3.06014",
+   "ancien": [
+    50.644,
+    3.064
+   ]
   },
   "imperial": {
    "nom": "L'Impérial",
@@ -4350,8 +4366,8 @@
     3.05
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : 52-54 rue des Sarrazins, point à 79 m",
    "au_point": "My Fix, Rue des Sarrazins, Lille",
    "sig": "Les Sarrazins|50.62550|3.05000"
   },
@@ -4671,8 +4687,8 @@
     -0.0958
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : 161-169 Essex Road (ancien Carlton), point à 96 m",
    "au_point": "Richmond Court, 53-60 Melville Place, Londres",
    "sig": "Gracepoint (ancien cinéma Carlton)|51.54030|-0.09580"
   },
@@ -6599,8 +6615,8 @@
    "nom": "Corner Corner, Canada Water",
    "quartier": "southwark",
    "point": [
-    51.4985,
-    -0.044
+    51.496338,
+    -0.047572
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -6612,9 +6628,13 @@
    ],
    "ecart_m": 345,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
-   "sig": "Corner Corner, Canada Water|51.49850|-0.04400"
+   "etat": "corrigé",
+   "raison": "vérifié à la main (21/12/2026) : Corner Corner, Canada Water (OSM)",
+   "sig": "Corner Corner, Canada Water|51.49634|-0.04757",
+   "ancien": [
+    51.4985,
+    -0.044
+   ]
   },
   "p_dulwich_orch": {
    "nom": "Dulwich Orchard",
@@ -7188,8 +7208,8 @@
     -0.124
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : Playhouse Theatre, Northumberland Avenue (OSM), point à 34 m",
    "au_point": "Northumberland Avenue, Northumberland Avenue, Londres",
    "sig": "Kit Kat Club (Playhouse Theatre)|51.50680|-0.12400"
   },
@@ -7391,8 +7411,8 @@
     -0.1342
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : 224 Piccadilly Circus (OSM), point à 39 m",
    "au_point": "Piccadilly Circus, Piccadilly Circus, Londres",
    "sig": "Criterion Theatre|51.50990|-0.13420"
   },
@@ -7673,7 +7693,8 @@
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "OVO Arena Wembley, Engineers Way, Londres",
-   "sig": "Troubadour Wembley Park Theatre|51.55800|-0.28300"
+   "sig": "Troubadour Wembley Park Theatre|51.55800|-0.28300",
+   "note": "21/12/2026 : 3 Fulton Road, Wembley HA9 0SP : pas de point au numéro dans OSM"
   },
   "p_abba": {
    "nom": "ABBA Arena",
@@ -8068,8 +8089,8 @@
     4.848
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : 249 rue Vendôme (lyon.fr), point à 144 m",
    "au_point": "21 Rue Edison, Lyon",
    "sig": "MPT Les Rancy|45.75730|4.84800"
   },
@@ -8359,7 +8380,8 @@
    "score": 1.0,
    "etat": "à vérifier",
    "raison": "plusieurs lieux possibles",
-   "sig": "Cité Internationale (Amphithéâtre)|45.78511|4.85860"
+   "sig": "Cité Internationale (Amphithéâtre)|45.78511|4.85860",
+   "note": "21/12/2026 : adresse officielle 50 ou 80 quai Charles-de-Gaulle selon les sources : point à confirmer sur place"
   },
   "n_theatre_de_la_croix_ro": {
    "nom": "Théâtre de la Croix-Rousse",
@@ -9395,8 +9417,8 @@
     4.8345
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : 22 rue Pouteau (visiterlyon.com), point à 101 m",
    "au_point": "38 Rue Burdeau, Lyon",
    "sig": "Le Sacré Cœur des Pentes|45.77050|4.83450"
   },
@@ -9850,8 +9872,8 @@
     3.8755
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : 14 rue de Belfort (acceslibre), point à 119 m",
    "au_point": "Rondelet, Rue Catalan, Montpellier",
    "sig": "Théâtre Le Carré Rondelet|43.60330|3.87550"
   },
@@ -10589,8 +10611,8 @@
     -1.56403
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : 9 rue Descartes (metropole.nantes.fr), point à 72 m",
    "au_point": "Joséphine B., Rue Descartes, Nantes",
    "sig": "Salle Joséphine B.|47.21741|-1.56403"
   },
@@ -11400,8 +11422,8 @@
    "nom": "Parc de la Villette – Place de la Fontaine-aux-Lions",
    "quartier": "est",
    "point": [
-    48.89224,
-    2.38782
+    48.889656,
+    2.391643
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -11413,9 +11435,13 @@
    ],
    "ecart_m": 401,
    "score": 0.6,
-   "etat": "à vérifier",
-   "raison": "nom approchant seulement",
-   "sig": "Parc de la Villette – Place de la Fontaine-aux-Lions|48.89224|2.38782"
+   "etat": "corrigé",
+   "raison": "vérifié à la main (21/12/2026) : place de la Fontaine-aux-Lions (OSM)",
+   "sig": "Parc de la Villette – Place de la Fontaine-aux-Lions|48.88966|2.39164",
+   "ancien": [
+    48.89224,
+    2.38782
+   ]
   },
   "p_theatre_du_chatelet": {
    "nom": "Théâtre du Châtelet",
@@ -12736,8 +12762,8 @@
    "nom": "Chalet du Lac",
    "quartier": "bercy",
    "point": [
-    48.839,
-    2.415
+    48.842822,
+    2.422173
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -12749,9 +12775,13 @@
    ],
    "ecart_m": 675,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
-   "sig": "Chalet du Lac|48.83900|2.41500"
+   "etat": "corrigé",
+   "raison": "vérifié à la main (21/12/2026) : Chalet du Lac, lac de Saint-Mandé (OSM)",
+   "sig": "Chalet du Lac|48.84282|2.42217",
+   "ancien": [
+    48.839,
+    2.415
+   ]
   },
   "p_nv_bridge": {
    "nom": "Bridge Club",
@@ -12893,8 +12923,8 @@
    "nom": "Château de Longchamp",
    "quartier": "ouest",
    "point": [
-    48.86,
-    2.231
+    48.86461,
+    2.237508
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -12906,9 +12936,13 @@
    ],
    "ecart_m": 700,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
-   "sig": "Château de Longchamp|48.86000|2.23100"
+   "etat": "corrigé",
+   "raison": "vérifié à la main (21/12/2026) : Château de Longchamp (OSM)",
+   "sig": "Château de Longchamp|48.86461|2.23751",
+   "ancien": [
+    48.86,
+    2.231
+   ]
   },
   "p_nv_angie": {
    "nom": "Angie",
@@ -14455,7 +14489,8 @@
    "score": 0.5,
    "etat": "à vérifier",
    "raison": "nom approchant seulement",
-   "sig": "La Briqueterie, Schiltigheim|48.61187|7.74408"
+   "sig": "La Briqueterie, Schiltigheim|48.61187|7.74408",
+   "note": "21/12/2026 : avenue de la 2e Division blindée, Schiltigheim, sans numéro"
   },
   "s_brassin": {
    "nom": "Le Brassin, Schiltigheim",
@@ -14697,14 +14732,18 @@
    "nom": "TAPS Scala",
    "quartier": "neudorf",
    "point": [
-    48.562,
-    7.764
+    48.565533,
+    7.75927
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "corrigé",
+   "raison": "vérifié à la main (21/12/2026) : 96 route du Polygone (strasbourg.eu) ; point de l'adresse (Base Adresse Nationale)",
    "au_point": "6 Rue Traversière, Strasbourg",
-   "sig": "TAPS Scala|48.56200|7.76400"
+   "sig": "TAPS Scala|48.56553|7.75927",
+   "ancien": [
+    48.562,
+    7.764
+   ]
   },
   "s_tjp": {
    "nom": "TJP, Grande scène",
@@ -14874,8 +14913,8 @@
    "nom": "Bains municipaux",
    "quartier": "krutenau",
    "point": [
-    48.5825,
-    7.7637
+    48.583331,
+    7.759634
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -14887,9 +14926,13 @@
    ],
    "ecart_m": 313,
    "score": 0.67,
-   "etat": "à vérifier",
-   "raison": "nom approchant seulement",
-   "sig": "Bains municipaux|48.58250|7.76370"
+   "etat": "corrigé",
+   "raison": "vérifié à la main (21/12/2026) : Bains municipaux, 10 bd de la Victoire (OSM)",
+   "sig": "Bains municipaux|48.58333|7.75963",
+   "ancien": [
+    48.5825,
+    7.7637
+   ]
   },
   "s_fosse13": {
    "nom": "Centre socioculturel du Fossé des Treize",
@@ -14932,8 +14975,8 @@
     7.76
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : 7 rue de l'Abreuvoir (strasbourg.eu), point à 149 m",
    "au_point": "4 Rue Paul Janet, Strasbourg",
    "sig": "CEAAC, centre d'art contemporain|48.58030|7.76000"
   },
@@ -15295,8 +15338,8 @@
    "nom": "Médiathèque Gisèle Halimi, Lingolsheim",
    "quartier": "illkirch",
    "point": [
-    48.558,
-    7.6835
+    48.562426,
+    7.692028
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -15308,9 +15351,13 @@
    ],
    "ecart_m": 798,
    "score": 0.75,
-   "etat": "à vérifier",
-   "raison": "nom approchant seulement",
-   "sig": "Médiathèque Gisèle Halimi, Lingolsheim|48.55800|7.68350"
+   "etat": "corrigé",
+   "raison": "vérifié à la main (21/12/2026) : Médiathèque Gisèle-Halimi, Lingolsheim (OSM)",
+   "sig": "Médiathèque Gisèle Halimi, Lingolsheim|48.56243|7.69203",
+   "ancien": [
+    48.558,
+    7.6835
+   ]
   },
   "s_med_meinau": {
    "nom": "Médiathèque Meinau",
@@ -15505,8 +15552,8 @@
     7.7372
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : 33 rue Kageneck (strasbourg.eu), point à 116 m",
    "au_point": "8 Boulevard du Président Wilson, Strasbourg",
    "sig": "Stimultania|48.58620|7.73720"
   },
@@ -15785,8 +15832,8 @@
    ],
    "ecart_m": 20999,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : église protestante Sainte-Aurélie (OSM), point à 112 m",
    "sig": "Église Sainte-Aurélie|48.58200|7.73450"
   },
   "s_chambre": {
@@ -16760,7 +16807,8 @@
    "score": 1.0,
    "etat": "à vérifier",
    "raison": "plusieurs lieux possibles",
-   "sig": "Poney Club (aéroport de Toulouse-Blagnac, parking P3)|43.63000|1.37400"
+   "sig": "Poney Club (aéroport de Toulouse-Blagnac, parking P3)|43.63000|1.37400",
+   "note": "21/12/2026 : parking P3 de l'aéroport, avenue de Londres, Blagnac : pas d'adresse précise"
   },
   "t_etoile": {
    "nom": "L'Étoile Club",
@@ -16832,7 +16880,8 @@
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Allée Suzanne Deilhes-Sorano, Toulouse",
-   "sig": "O Club by Charleston|43.62100|1.48000"
+   "sig": "O Club by Charleston|43.62100|1.48000",
+   "note": "21/12/2026 : adresse non trouvée (O'Club Toulouse est au 101 route d'Agde, à confirmer que c'est le même lieu)"
   },
   "t_downtown": {
    "nom": "Downtown Factory",
