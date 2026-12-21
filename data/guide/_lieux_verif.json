@@ -1162,8 +1162,8 @@
     4.34867
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : 6 rue des Ursulines, 1000 Bruxelles (conservatoire.be) ; point dans la rue des Ursulines",
    "au_point": "Bruxelles-Chapelle, Rue des Ursulines, Bruxelles",
    "sig": "Chapelle des Ursulines|50.84136|4.34867"
   },
@@ -7686,15 +7686,19 @@
    "nom": "Troubadour Wembley Park Theatre",
    "quartier": "wembley",
    "point": [
-    51.558,
-    -0.283
+    51.5609,
+    -0.28144
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "corrigé",
+   "raison": "vérifié à la main (21/12/2026) : 128 Wembley Park Drive, Wembley HA9 8HP (entrée Fulton Road) (point GPS publié par london-theatreland.co.uk)",
    "au_point": "OVO Arena Wembley, Engineers Way, Londres",
-   "sig": "Troubadour Wembley Park Theatre|51.55800|-0.28300",
-   "note": "21/12/2026 : 3 Fulton Road, Wembley HA9 0SP : pas de point au numéro dans OSM"
+   "sig": "Troubadour Wembley Park Theatre|51.56090|-0.28144",
+   "note": "21/12/2026 : 3 Fulton Road, Wembley HA9 0SP : pas de point au numéro dans OSM",
+   "ancien": [
+    51.558,
+    -0.283
+   ]
   },
   "p_abba": {
    "nom": "ABBA Arena",
@@ -14530,8 +14534,8 @@
    "nom": "La Briqueterie, Schiltigheim",
    "quartier": "schiltigheim",
    "point": [
-    48.61187,
-    7.74408
+    48.61082,
+    7.72965
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -14543,10 +14547,14 @@
    ],
    "ecart_m": 1068,
    "score": 0.5,
-   "etat": "à vérifier",
-   "raison": "nom approchant seulement",
-   "sig": "La Briqueterie, Schiltigheim|48.61187|7.74408",
-   "note": "21/12/2026 : avenue de la 2e Division blindée, Schiltigheim, sans numéro ; 21/12 14 h : Songkick place le lieu à 48.60714, 7.74451 (≈ 530 m au sud), OSM à 48.6108, 7.7296 : sources contradictoires, point non modifié"
+   "etat": "corrigé",
+   "raison": "vérifié à la main (21/12/2026) : avenue de la 2e Division blindée, 67300 Schiltigheim (strasbourg.eu ; point OSM du rapport)",
+   "sig": "La Briqueterie, Schiltigheim|48.61082|7.72965",
+   "note": "21/12/2026 : avenue de la 2e Division blindée, Schiltigheim, sans numéro ; 21/12 14 h : Songkick place le lieu à 48.60714, 7.74451 (≈ 530 m au sud), OSM à 48.6108, 7.7296 : sources contradictoires, point non modifié",
+   "ancien": [
+    48.61187,
+    7.74408
+   ]
   },
   "s_brassin": {
    "nom": "Le Brassin, Schiltigheim",
@@ -16848,8 +16856,8 @@
    "nom": "Poney Club (aéroport de Toulouse-Blagnac, parking P3)",
    "quartier": "blagnac",
    "point": [
-    43.63,
-    1.374
+    43.63452,
+    1.37168
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -16861,10 +16869,14 @@
    ],
    "ecart_m": 1267,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
-   "sig": "Poney Club (aéroport de Toulouse-Blagnac, parking P3)|43.63000|1.37400",
-   "note": "21/12/2026 : parking P3 de l'aéroport, avenue de Londres, Blagnac : pas d'adresse précise"
+   "etat": "corrigé",
+   "raison": "vérifié à la main (21/12/2026) : Parking P3 / Res@P3 de l'aéroport Toulouse-Blagnac, 31700 Blagnac (point de la fiche Shotgun de l'organisateur)",
+   "sig": "Poney Club (aéroport de Toulouse-Blagnac, parking P3)|43.63452|1.37168",
+   "note": "21/12/2026 : parking P3 de l'aéroport, avenue de Londres, Blagnac : pas d'adresse précise",
+   "ancien": [
+    43.63,
+    1.374
+   ]
   },
   "t_etoile": {
    "nom": "L'Étoile Club",
@@ -16937,7 +16949,7 @@
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Allée Suzanne Deilhes-Sorano, Toulouse",
    "sig": "O Club by Charleston|43.62100|1.48000",
-   "note": "21/12/2026 : adresse non trouvée (O'Club Toulouse est au 101 route d'Agde, à confirmer que c'est le même lieu)"
+   "note": "21/12/2026 : adresse officielle introuvable (xceed, nightflow : « à proximité du métro » seulement) ; point non modifié"
   },
   "t_downtown": {
    "nom": "Downtown Factory",
