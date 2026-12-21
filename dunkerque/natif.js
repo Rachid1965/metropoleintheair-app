@@ -1,11 +1,10 @@
 /* DunkerqueInTheAir – fonctions réservées à l'appli Android/iPhone (ajouté seulement dans la version native).
    Notifications locales : chaque matin à 10 h, les sorties du jour qui correspondent à « Mes envies » et au choix « Où ? ».
-   Programmées sur le téléphone, 14 jours à l'avance, recalculées à chaque ouverture. Aucun serveur. */
+   Programmées sur le téléphone, 14 jours à l'avance, recalculées à chaque ouverture. Aucun serveur.
+   Ce fichier est chargé par la page en ligne (dunkerque/natif.js) : sur le web, il ne fait rien. */
 (function(){
  var C=window.Capacitor;if(!C||!C.isNativePlatform||!C.isNativePlatform())return;
  var LN=C.Plugins&&C.Plugins.LocalNotifications;
- // Pas de service worker dans l'appli native : les fichiers sont déjà sur le téléphone.
- try{if(navigator.serviceWorker){navigator.serviceWorker.getRegistrations().then(function(r){r.forEach(function(x){x.unregister()})});if(window.caches)caches.keys().then(function(k){k.forEach(function(n){caches.delete(n)})})}}catch(e){}
  if(!LN)return;
  var K='cor_notif';function get(){try{return localStorage.getItem(K)}catch(e){return null}}function set(v){try{localStorage.setItem(K,v)}catch(e){}}
  var TX={

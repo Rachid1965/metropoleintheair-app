@@ -3,10 +3,27 @@
   "appName": "DunkerqueInTheAir",
   "webDir": "www",
   "backgroundColor": "#16414d",
-  "android": { "backgroundColor": "#16414d" },
+  "android": {
+    "backgroundColor": "#16414d"
+  },
   "plugins": {
-    "SplashScreen": { "launchShowDuration": 1200, "backgroundColor": "#16414d", "showSpinner": false },
-    "LocalNotifications": { "smallIcon": "ic_stat_dk", "iconColor": "#16414D" },
-    "StatusBar": { "backgroundColor": "#16414d", "style": "DARK", "overlaysWebView": false }
+    "SplashScreen": {
+      "launchShowDuration": 1200,
+      "backgroundColor": "#16414d",
+      "showSpinner": false
+    },
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_dk",
+      "iconColor": "#16414D"
+    },
+    "StatusBar": {
+      "backgroundColor": "#16414d",
+      "style": "DARK",
+      "overlaysWebView": false
+    }
+  },
+  "server": {
+    "url": "https://app.metropoleintheair.com/dunkerque/",
+    "errorPath": "index.html"
   }
 }

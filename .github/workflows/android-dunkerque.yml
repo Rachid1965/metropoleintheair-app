@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['natif/dunkerque/**', 'dunkerque/**', '.github/workflows/android-dunkerque.yml']
+    paths: ['natif/dunkerque/**', 'dunkerque/natif.js', '.github/workflows/android-dunkerque.yml']
 permissions: { contents: write }
 concurrency: { group: android-dunkerque, cancel-in-progress: true }
 jobs:
@@ -21,15 +21,13 @@ jobs:
         run: |
           npm install --no-audit --no-fund
           rm -rf www && mkdir www && cp -r ../../dunkerque/. www/
-          cp natif.js www/natif.js
-          # version native : pas de service worker, et ajout des fonctions du téléphone (notifications)
+          # copie de secours (premier lancement sans réseau) ; l'appli charge normalement la version en ligne
           python3 - <<'PY'
           p='www/index.html';s=open(p,encoding='utf-8').read()
           s=s.replace("if('serviceWorker' in navigator){","if(false){",1)
-          s=s.replace('</body>','<script src="natif.js"></script></body>',1)
           open(p,'w',encoding='utf-8').write(s)
           PY
-          grep -c 'natif.js' www/index.html
+          grep -c 'natif.js' www/index.html; grep -A3 '"server"' capacitor.config.json
           npx cap add android
           pip install --quiet pillow
           python3 res.py www android/app/src/main/res
