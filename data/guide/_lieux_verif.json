@@ -10183,8 +10183,8 @@
     3.875928
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (2026-12-21) : 12 rue Anatole-France, Montpellier (point GPS publié par Spectable, Shotgun et Songkick, à moins de 10 m)",
    "au_point": "12 Rue Anatole France, Montpellier",
    "sig": "L'Antirouille|43.60535|3.87593"
   }
