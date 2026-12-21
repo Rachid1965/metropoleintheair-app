@@ -272,6 +272,8 @@ def construire_osm(cle, c):
         cat = cat_osm(t)
         if cat in RETIREES:
             cat = None
+        if cat == 'escalade' and t.get('leisure') not in ('sports_centre', 'high_ropes_course'):
+            cat = None  # falaises et voies d'escalade : trop nombreuses ; seulement salles et accrobranches
         if not cat:
             stats['hors_type'] += 1
             continue
