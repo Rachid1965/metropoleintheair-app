@@ -151,6 +151,42 @@
     "Kursaal (via JDS / billetteries)",
     "dunkerque-sorties.fr = agenda officiel de la Ville et de la CUD : NE PAS recopier sans accord de la CUD (proposition de partenariat)"
    ]
+  },
+  {
+   "cle": "niort",
+   "nom": "NiortInTheAir",
+   "adresse": "https://app.metropoleintheair.com/niort/ (provisoire ; prévue : https://niort.metropoleintheair.com)",
+   "depot": "Hub Rachid1965/metropoleintheair-app, dossier niort/",
+   "donnees": "niort",
+   "commune": "Niort",
+   "rayon_km": 30,
+   "sources": [
+    "lemoulinduroc.fr (Le Moulin du Roc, scène nationale)",
+    "Camji (scène de musiques actuelles)",
+    "L'Acclameur et Le Hangar (concerts)",
+    "agenda.niortagglo.fr (agenda de Niort Agglo : médiathèques, conservatoire, musées)",
+    "vivre-a-niort.com (agenda de la Ville de Niort)",
+    "Villa Pérochon et Pavillon Grappelli (expositions)",
+    "Niort Jazz Festival (parc de Pré-Leroy, juin)",
+    "Office de tourisme Niort-Marais poitevin (déjà dans DATAtourisme)"
+   ]
+  },
+  {
+   "cle": "bergerac",
+   "nom": "BergeracInTheAir",
+   "adresse": "https://app.metropoleintheair.com/bergerac/ (provisoire ; prévue : https://bergerac.metropoleintheair.com)",
+   "depot": "Hub Rachid1965/metropoleintheair-app, dossier bergerac/",
+   "donnees": "bergerac",
+   "commune": "Bergerac",
+   "rayon_km": 30,
+   "sources": [
+    "la-cab.fr (Centre culturel Michel Manet et Espace François Mitterrand : saison culturelle)",
+    "La Gare Mondiale (théâtre, 13 rue Sergent-Rey)",
+    "Le Rocksane (scène de musiques actuelles)",
+    "dordogne-perigord-tourisme.fr (offices de tourisme ; déjà dans DATAtourisme)",
+    "Ville de Bergerac (agenda municipal)",
+    "Château de Monbazillac et Maison des vins (animations)"
+   ]
   }
  ]
 }

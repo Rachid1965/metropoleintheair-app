@@ -107,6 +107,41 @@ METROS = {
             'socx': 'socx', 'quaedypre': 'quaedypre', 'bierne': 'bierne', 'coudekerque': 'coudekerque',
         },
     },
+    # Niort : appli NiortInTheAir (21/12/2026) — Niort et Niort Agglo, Marais poitevin (Coulon, Arçais, Magné, Damvix, Maillezais), La Crèche
+    'niort': {
+        'geo': '46.3237,-0.4588,28km',
+        'bbox': '46.15,-0.85,46.50,-0.15',
+        'communes': {
+            'niort': 'niort', 'aiffres': 'aiffres', 'amure': 'amure', 'arcais': 'arcais', 'beauvoir sur niort': 'beauvoirsurnio',
+            'bessines': 'bessines', 'brulain': 'brulain', 'chauray': 'chauray', 'coulon': 'coulon', 'echire': 'echire',
+            'epannes': 'epannes', 'fors': 'fors', 'frontenay rohan rohan': 'frontenayrohan', 'germond rouvre': 'germondrouvre', 'granzay gript': 'granzaygript',
+            'juscorps': 'juscorps', 'la foye monjault': 'lafoyemonjault', 'la rochenard': 'larochenard', 'le bourdet': 'lebourdet', 'le vanneau irleau': 'levanneauirlea',
+            'magne': 'magne', 'marigny': 'marigny', 'mauze sur le mignon': 'mauzesurlemign', 'prahecq': 'prahecq', 'prin deyrancon': 'prindeyrancon',
+            'priaires': 'priaires', 'saint gelais': 'saintgelais', 'saint georges de rex': 'saintgeorgesde', 'saint hilaire la palud': 'sainthilairela', 'saint martin de bernegoue': 'saintmartindeb',
+            'saint maxire': 'saintmaxire', 'saint remy': 'saintremy', 'saint romans des champs': 'saintromansdes', 'saint symphorien': 'saintsymphorie', 'sansais': 'sansais',
+            'sciecq': 'sciecq', 'val du mignon': 'valdumignon', 'vallans': 'vallans', 'villiers en plaine': 'villiersenplai', 'vouille': 'vouille',
+            'la creche': 'lacreche', 'cherveux': 'cherveux', 'champdeniers': 'champdeniers', 'benet': 'benet', 'damvix': 'damvix',
+            'maillezais': 'maillezais', 'saint liguaire': 'niort', 'souche': 'niort', 'sainte pezenne': 'niort',
+        },
+    },
+    # Bergerac : appli BergeracInTheAir (21/12/2026) — Bergerac et l'agglomération bergeracoise, Monbazillac, Lalinde, Eymet, Issigeac, Sainte-Foy-la-Grande
+    'bergerac': {
+        'geo': '44.8530,0.4839,26km',
+        'bbox': '44.62,0.10,45.08,0.88',
+        'communes': {
+            'bergerac': 'bergerac', 'bouniagues': 'bouniagues', 'colombier': 'colombier', 'cours de pile': 'coursdepile', 'creysse': 'creysse',
+            'cuneges': 'cuneges', 'le fleix': 'lefleix', 'fraisse': 'fraisse', 'gageac et rouillac': 'gageacetrouill', 'gardonne': 'gardonne',
+            'ginestet': 'ginestet', 'lamonzie montastruc': 'lamonziemontas', 'lamonzie saint martin': 'lamonziesaintm', 'lembras': 'lembras', 'mescoules': 'mescoules',
+            'monbazillac': 'monbazillac', 'monestier': 'monestier', 'mouleydier': 'mouleydier', 'pomport': 'pomport', 'prigonrieux': 'prigonrieux',
+            'queyssac': 'queyssac', 'ribagnac': 'ribagnac', 'rouffignac de sigoules': 'rouffignacdesi', 'saint georges blancaneix': 'saintgeorgesbl', 'saint germain et mons': 'saintgermainet',
+            'saint laurent des vignes': 'saintlaurentde', 'saint nexans': 'saintnexans', 'saint pierre d eyraud': 'saintpierredey', 'saint sauveur': 'saintsauveur', 'sigoules et flaugeac': 'sigoulesetflau',
+            'thenac': 'thenac', 'la force': 'laforce', 'lunas': 'lunas', 'saint gery': 'saintgery', 'les leches': 'lesleches',
+            'razac de saussignac': 'razacdesaussig', 'saussignac': 'saussignac', 'lalinde': 'lalinde', 'eymet': 'eymet', 'issigeac': 'issigeac',
+            'sainte foy la grande': 'saintefoylagra', 'port sainte foy et ponchapt': 'portsaintefoye', 'lanquais': 'lanquais', 'couze et saint front': 'couzeetsaintfr', 'beaumont du perigord': 'beaumontduperi',
+            'villamblard': 'villamblard', 'mussidan': 'mussidan', 'saint capraise de lalinde': 'saintcapraised', 'verdon': 'verdon', 'faux': 'faux',
+            'montcaret': 'montcaret', 'velines': 'velines', 'la madeleine': 'bergerac',
+        },
+    },
     # Cornouaille (Finistère sud) : appli CornouailleInTheAir (20/12/2026) — Quimper et son agglomération, Cap Sizun (Audierne),
     # Douarnenez, Pays bigouden, Bénodet, Fouesnant, La Forêt-Fouesnant, Concarneau
     'cornouaille': {
