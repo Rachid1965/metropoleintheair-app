@@ -194,7 +194,8 @@ def construire(cle, c):
 
 
 # --- Suisse (Martigny) : OpenStreetMap (© contributeurs OpenStreetMap, ODbL) ---
-OVERPASS = ('https://overpass-api.de/api/interpreter', 'https://overpass.private.coffee/api/interpreter')
+OVERPASS = ('https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter',
+            'https://maps.mail.ru/osm/tools/overpass/api/interpreter', 'https://overpass.private.coffee/api/interpreter')
 
 
 def cat_osm(t):
@@ -233,7 +234,8 @@ def construire_osm(cle, c):
     data = None
     for u in OVERPASS:
         try:
-            req = urllib.request.Request(u, data=urllib.parse.urlencode({'data': q}).encode(), headers=UA)
+            req = urllib.request.Request(u, data=urllib.parse.urlencode({'data': q}).encode(),
+                                         headers=dict(UA, Accept='application/json', **{'Content-Type': 'application/x-www-form-urlencoded'}))
             with urllib.request.urlopen(req, timeout=180) as f:
                 data = json.load(f)
             break
@@ -282,8 +284,14 @@ def construire_osm(cle, c):
 
 def main():
     os.makedirs(OUT, exist_ok=True)
-    for cle, c in CIBLES.items():
-        d = construire(cle, c)
+    echecs = []
+    for cle, c in CIBLES.items():  # une ville en échec ne bloque pas les autres (son ancien fichier est gardé)
+        try:
+            d = construire(cle, c)
+        except BaseException as e:  # noqa: BLE001
+            print('::warning::', cle, 'non mis à jour :', e)
+            echecs.append(cle)
+            continue
         with open(os.path.join(OUT, cle + '.json'), 'w', encoding='utf-8') as f:
             json.dump(d, f, ensure_ascii=False, separators=(',', ':'))
         print(cle, json.dumps(d['stats'], ensure_ascii=False))
