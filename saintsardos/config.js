@@ -7,6 +7,6 @@ const CFG={
  near:25,                        // rayon « Pas loin » en km
  data:'https://app.metropoleintheair.com/data/live/saintsardos.json', // agenda mis à jour 3 fois par jour
  email:'contact@metropoleintheair.com',
- exclure:/aide aux devoirs|formation professionnelle|conseil municipal|don du sang/i,
+ exclure:/aide aux devoirs|formation professionnelle|conseil municipal|don du sang|parcours : j|parcours attentionn/i,
  lieux:[]
 };
