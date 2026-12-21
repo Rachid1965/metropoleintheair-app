@@ -426,5 +426,23 @@
   "prix": "dès 36 €",
   "enfants": false,
   "source": "infoconcert.com"
+ },
+ {
+  "d": "2027-05-20",
+  "h": "20:00",
+  "t": "« Oh putain Laurent ! », Laurent Baffie",
+  "en": "“Oh putain Laurent!”, Laurent Baffie",
+  "nl": "“Oh putain Laurent!”, Laurent Baffie",
+  "de": "„Oh putain Laurent!“, Laurent Baffie",
+  "es": "«Oh putain Laurent!», Laurent Baffie",
+  "lieu": "Opéra de Limoges – Grand Théâtre, 48 rue Jean-Jaurès",
+  "commune": "Limoges",
+  "key": "limoges",
+  "lat": 45.83221,
+  "lng": 1.2588,
+  "type": "spec",
+  "prix": "dès 39 €",
+  "enfants": false,
+  "source": "infoconcert.com"
  }
 ]
