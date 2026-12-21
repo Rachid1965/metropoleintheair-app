@@ -45,6 +45,26 @@ var again=false;function apply(){if(busy)return;busy=true;again=false;try{
   var bt=bar.querySelector('button');if(bt)bt.onclick=function(){window.itaLarge=!window.itaLarge;if(z.src==='ou')redraw();setTimeout(apply,250);
    setTimeout(function(){var s=box.closest('section');if(s)s.scrollIntoView({behavior:'smooth',block:'start'})},120)}});
 }catch(e){console.warn('filtre_lieux',e)}finally{setTimeout(function(){busy=false;if(again)setTimeout(apply,250)},0)}}
+
+// Nom de ville tapé dans la recherche (Christophe, 21/12/2026) : après une courte pause, la ville passe dans « Où ? »
+// et disparaît du texte. Les autres critères (Quand ?, type…) s'appliquent alors normalement, et les listes restent courtes.
+var EXCL={' centre ':1,' forest ':1,' est ':1,' ouest ':1};
+var HT={fr:'📍 {v} choisi dans « Où ? »',en:'📍 {v} selected in “Where?”',nl:'📍 {v} gekozen bij “Waar?”',de:'📍 {v} bei „Wo?“ gewählt',es:'📍 {v} elegido en «¿Dónde?»'};
+function strip(o,name){var nc=[],ix=[];for(var i=0;i<o.length;i++){var b=o[i].normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();if(b==='œ')b='oe';if(b==='æ')b='ae';
+  b=b.replace(/[^a-z0-9]/g,' ');for(var j=0;j<b.length;j++){nc.push(b[j]);ix.push(i)}}
+ var ns=' '+nc.join('')+' ',t=N(name),k=ns.indexOf(t);if(k<0)return null;
+ var a=ix[k]||0,e=(ix[k+t.length-2]||o.length-1)+1;var before=o.slice(0,a).replace(/(^|\s)(à|a|au|in|en|dans|de|du|d'|d’|te|nach|im|op|van|of)\s*$/i,' '),after=o.slice(e);
+ return (before+' '+after).replace(/\s+/g,' ').trim()}
+var tq=null;
+function bascule(){var fv=document.getElementById('fv'),fq=document.getElementById('fq');if(!fv||!fq||fv.value)return;var q=N(fq.value);if(q.length<4)return;
+ var C=communes(),best=null;Object.keys(C).forEach(function(c){var n=N(C[c][0]);if(n.length>4&&!EXCL[n]&&q.indexOf(n)>=0&&(!best||n.length>best.n.length))best={c:c,n:n}});if(!best)return;
+ if(![].some.call(fv.options,function(o){return o.value===best.c}))return;
+ var rest=strip(fq.value,C[best.c][0]);if(rest===null)return;
+ fv.value=best.c;fv.dispatchEvent(new Event('change',{bubbles:true}));fq.value=rest;fq.dispatchEvent(new Event('input',{bubbles:true}));
+ var h=document.getElementById('itaOuH');if(!h){h=document.createElement('p');h.id='itaOuH';h.style.cssText='margin:6px 0 0;font-size:13px;opacity:.9';fv.parentNode.appendChild(h)}
+ h.textContent=HT[lg()].replace('{v}',nom(best.c));clearTimeout(h.tm);h.tm=setTimeout(function(){h.textContent=''},6000)}
+document.addEventListener('input',function(e){if(e.target&&e.target.id==='fq'){clearTimeout(tq);tq=setTimeout(bascule,700)}});
+document.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target&&e.target.id==='fq'){clearTimeout(tq);bascule()}},true);
 function soon(){clearTimeout(tm);tm=setTimeout(apply,80)}
 function hook(){var e=document.getElementById('eat'),fv=document.getElementById('fv'),fq=document.getElementById('fq');if(!e||!fv||!fq)return false;
  var st=document.createElement('style');st.textContent='.itaz{margin:0 0 12px!important;font-size:14px;column-span:all}.itaz button{margin-left:6px;font:inherit;font-size:13px;padding:4px 12px;border-radius:16px;border:1px solid currentColor;background:none;color:inherit;cursor:pointer}';document.head.appendChild(st);
