@@ -125,6 +125,7 @@ def construire(cle, c):
             stats['exclus_nom'] += 1
             continue
         commune = r.get('new_name') or ''
+        commune = re.sub(r'\s+Arrondissement$', '', commune)  # « Lyon 7e Arrondissement » → « Lyon 7e »
         if c['communes'] is not None:
             k = c['communes'].get(norm(commune))
             if not k:
