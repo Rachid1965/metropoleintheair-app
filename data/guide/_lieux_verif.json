@@ -8,8 +8,16 @@
     -0.56119
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "osm": [
+    "TnBA",
+    44.831629,
+    -0.561318,
+    "photon",
+    "Bordeaux"
+   ],
+   "ecart_m": 27,
+   "score": 1.0,
+   "etat": "ok",
    "sig": "TnBA – Théâtre national Bordeaux Aquitaine|44.83140|-0.56119"
   },
   "b_glob": {
@@ -96,8 +104,16 @@
     -0.5745
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "osm": [
+    "Grand Théâtre",
+    44.842624,
+    -0.573675,
+    "photon",
+    "Bordeaux"
+   ],
+   "ecart_m": 66,
+   "score": 1.0,
+   "etat": "ok",
    "sig": "Grand-Théâtre (Opéra national de Bordeaux)|44.84250|-0.57450"
   },
   "b_auditorium": {
@@ -452,6 +468,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Espace Vert des Quais, Bordeaux",
    "sig": "Quais de la Garonne|44.84409|-0.57010"
   },
   "b_museum": {
@@ -462,8 +479,16 @@
     -0.58017
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "osm": [
+    "Fondaudège Museum",
+    44.846645,
+    -0.580056,
+    "photon",
+    "Bordeaux"
+   ],
+   "ecart_m": 193,
+   "score": 0.5,
+   "etat": "ok",
    "sig": "Muséum de Bordeaux – sciences et nature|44.84838|-0.58017"
   },
   "b_pingalant": {
@@ -552,6 +577,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "La Péniche Bistrot Régent, Quai Armand Lalande, Bordeaux",
    "sig": "Ublo|44.86500|-0.55800"
   },
   "b_estrade": {
@@ -606,6 +632,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "63 Rue Amédée Saint-Germain, Bordeaux",
    "sig": "Lieu Chéri|44.82221|-0.55966"
   },
   "b_deus": {
@@ -660,6 +687,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Espace DS, Rue Édouard Faure, Bordeaux",
    "sig": "Hangar DS|44.88574|-0.54443"
   },
   "b_entrepot": {
@@ -672,6 +700,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Rue du Professeur Denigés, Bordeaux",
    "sig": "Club L'Entrepôt|44.88000|-0.55300"
   },
   "b_ladame": {
@@ -731,6 +760,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Fitness Park Bordeaux - Chartons, 170 Cours du Médoc, Bordeaux",
    "sig": "Alcazar|44.86280|-0.57334"
   },
   "b_bourbon": {
@@ -743,6 +773,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "18 Rue Bourbon, Bordeaux",
    "sig": "18 Bourbon Street|44.86006|-0.55687"
   },
   "b_grandparc": {
@@ -976,6 +1007,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "146 Rue de Laeken, Bruxelles",
    "sig": "KVS (Bol)|50.85547|4.35180"
   },
   "poche": {
@@ -1007,6 +1039,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "4 Rue Dieudonné Lefèvre, Bruxelles",
    "sig": "La Source et Be-Here|50.87098|4.34853"
   },
   "montagnemag": {
@@ -1038,6 +1071,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "227 Rue de Ransbeek, Bruxelles",
    "sig": "Centre sportif Nelson Mandela|50.90019|4.39808"
   },
   "tnwb": {
@@ -1126,6 +1160,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Bruxelles-Chapelle, Rue des Ursulines, Bruxelles",
    "sig": "Chapelle des Ursulines|50.84136|4.34867"
   },
   "n_la_madeleine": {
@@ -1157,6 +1192,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "146 Rue de Laeken, Bruxelles",
    "sig": "KVS (Box)|50.85547|4.35180"
   },
   "n_flagey": {
@@ -1188,6 +1224,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Église Notre-Dame aux Riches Claires, Rue des Riches Claires, Bruxelles",
    "sig": "Centre culturel des Riches-Claires|50.84716|4.34661"
   },
   "n_stade_joseph_marien": {
@@ -1275,8 +1312,16 @@
     4.37215
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "osm": [
+    "Flagey",
+    50.827816,
+    4.372314,
+    "photon",
+    "Ixelles"
+   ],
+   "ecart_m": 13,
+   "score": 1.0,
+   "etat": "ok",
    "sig": "Flagey, Marni et autres lieux|50.82786|4.37215"
   },
   "n_ing_arena": {
@@ -1591,8 +1636,17 @@
     4.3518
    ],
    "vu": "2026-12-21",
+   "osm": [
+    "Théatre Royal de la Monnaie",
+    50.8496,
+    4.354241,
+    "photon",
+    "Bruxelles"
+   ],
+   "ecart_m": 675,
+   "score": 0.5,
    "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "raison": "plusieurs lieux possibles",
    "sig": "KVS – Théâtre royal flamand|50.85547|4.35180"
   },
   "lepublic": {
@@ -1713,13 +1767,25 @@
    "nom": "La Raffinerie – Charleroi danse",
    "quartier": "kanal",
    "point": [
+    50.848255,
+    4.328603
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "La Raffinerie",
+    50.848255,
+    4.328603,
+    "photon",
+    "Molenbeek-Saint-Jean"
+   ],
+   "ecart_m": 788,
+   "score": 1.0,
+   "etat": "corrigé",
+   "ancien": [
     50.8553,
     4.3298
    ],
-   "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
-   "sig": "La Raffinerie – Charleroi danse|50.85530|4.32980"
+   "sig": "La Raffinerie – Charleroi danse|50.84826|4.32860"
   },
   "kriekelaar": {
    "nom": "De Kriekelaar",
@@ -1806,8 +1872,16 @@
     4.3855
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "osm": [
+    "Boghossian Foundation",
+    50.807387,
+    4.384046,
+    "photon",
+    "Bruxelles"
+   ],
+   "ecart_m": 123,
+   "score": 0.5,
+   "etat": "ok",
    "sig": "Fondation Boghossian – Villa Empain|50.80800|4.38550"
   },
   "ateliers_monnaie": {
@@ -1818,8 +1892,16 @@
     4.3546
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "osm": [
+    "Ateliers de la Monnaie",
+    50.849474,
+    4.355142,
+    "photon",
+    "Bruxelles"
+   ],
+   "ecart_m": 89,
+   "score": 1.0,
+   "etat": "ok",
    "sig": "Ateliers de la Monnaie (salles Malibran et Fiocco)|50.85020|4.35460"
   },
   "arthistoire": {
@@ -1946,6 +2028,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "2 Rue de la Natation, Ixelles",
    "sig": "Studio Varia|50.83250|4.37800"
   },
   "rideau": {
@@ -2140,8 +2223,16 @@
     4.4305
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "osm": [
+    "W:Halll",
+    50.837411,
+    4.427734,
+    "photon",
+    "Woluwe-Saint-Pierre"
+   ],
+   "ecart_m": 229,
+   "score": 1.0,
+   "etat": "ok",
    "sig": "W:Halll (Woluwe-Saint-Pierre)|50.83850|4.43050"
   },
   "bloody": {
@@ -2197,6 +2288,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Place Godin, Bruxelles",
    "sig": "Docks Dôme|50.87900|4.37200"
   },
   "jalousy": {
@@ -2351,6 +2443,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "22 Place du Roi Vainqueur, Etterbeek",
    "sig": "Salle Arsenal|50.83200|4.39850"
   },
   "caferue": {
@@ -2528,8 +2621,16 @@
     3.15061
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "osm": [
+    "salle Claude Debussy",
+    50.676614,
+    3.150241,
+    "photon",
+    "Croix"
+   ],
+   "ecart_m": 50,
+   "score": 0.5,
+   "etat": "ok",
    "sig": "Conservatoire de Croix – salle Debussy|50.67623|3.15061"
   },
   "croix_martyrs": {
@@ -2560,8 +2661,16 @@
     3.15357
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "osm": [
+    "Place de la Liberté",
+    50.684447,
+    3.153573,
+    "photon",
+    "Croix"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
    "sig": "Place de la Liberté (marché Saint-Pierre)|50.68445|3.15357"
   },
   "usine_rbx": {
@@ -2593,6 +2702,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Théâtre municipal, Place du Théâtre, Tourcoing",
    "sig": "Théâtre municipal Raymond Devos|50.72078|3.15357"
   },
   "roussel_tcg": {
@@ -2603,8 +2713,16 @@
     3.16234
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "osm": [
+    "Conservatoire",
+    50.724243,
+    3.16253,
+    "photon",
+    "Tourcoing"
+   ],
+   "ecart_m": 67,
+   "score": 1.0,
+   "etat": "ok",
    "sig": "Conservatoire – auditorium Albert-Roussel|50.72365|3.16234"
   },
   "minorelle": {
@@ -2713,6 +2831,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Rue Gustave Delory, Wattrelos",
    "sig": "Centre socio-éducatif (CSE)|50.70238|3.21556"
   },
   "stpaul_marcq": {
@@ -2953,6 +3072,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Allée Henri Léon Lizot, Croix",
    "sig": "MJC de Croix – salle Cocteau|50.67900|3.15300"
   },
   "n_kino_cine": {
@@ -3041,6 +3161,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Le Stadium, Allée des Brouillards, Villeneuve-d'Ascq",
    "sig": "Stadium Lille Métropole|50.63115|3.13751"
   },
   "n_amicale_laique_d_ascq": {
@@ -3073,6 +3194,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "2 Rue de Wasquehal, Roubaix",
    "sig": "Monastère des Clarisses|50.68824|3.15715"
   },
   "n_velodrome_andre_petrie": {
@@ -3108,6 +3230,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Lille, Nord",
    "sig": "Lille et toute la métropole|50.63660|3.06350"
   },
   "lamb_malraux": {
@@ -3120,6 +3243,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Salle des Fêtes André Malraux, 15 Place Félix Clouet des Pesruches, Lambersart",
    "sig": "Salle André Malraux|50.65107|3.02766"
   },
   "lamb_colysee": {
@@ -3174,6 +3298,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "35 Rue de l'Herrengrie, Marcq-en-Barœul",
    "sig": "Danse Création|50.66681|3.10682"
   },
   "equestre_marcq": {
@@ -3186,6 +3311,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "108 Rue de la Rianderie, Marcq-en-Barœul",
    "sig": "Centre équestre régional René-Dujardin|50.67067|3.09481"
   },
   "rihour": {
@@ -3198,6 +3324,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Place Rihour, Lille",
    "sig": "Village de Noël, place Rihour|50.63578|3.06323"
   },
   "gpl": {
@@ -3288,6 +3415,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Hôtel Casino Barrière Lille, 777 Pont de Flandres, Lille",
    "sig": "Casino Barrière|50.63627|3.07741"
   },
   "moulins": {
@@ -3433,6 +3561,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Lille Grand Palais, 1 Boulevard des Cités Unies, Lille",
    "sig": "Théâtre Louis Pasteur|50.63254|3.07814"
   },
   "gpr": {
@@ -3502,6 +3631,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "2 Rue Pierre Motte, Roubaix",
    "sig": "Médiathèque La Grand-Plage|50.69051|3.17528"
   },
   "colisee": {
@@ -3552,6 +3682,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "33 Rue de l'Épeule, Roubaix",
    "sig": "Ballet du Nord|50.69097|3.16265"
   },
   "conserv": {
@@ -3584,6 +3715,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Mémé gameuse, 54 Quai de Boulogne, Roubaix",
    "sig": "Sportcube|50.70334|3.16343"
   },
   "stab": {
@@ -3596,6 +3728,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Vélodrome Couvert Régional Jean Stablinski, 59 Rue Alexandre Fleming, Roubaix",
    "sig": "Stab Vélodrome|50.67993|3.20492"
   },
   "manuf": {
@@ -3627,6 +3760,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Le Duplexe, Rue Jean Monnet, Roubaix",
    "sig": "Mégarama|50.69295|3.17833"
   },
   "ot": {
@@ -3637,8 +3771,17 @@
     3.16682
    ],
    "vu": "2026-12-21",
+   "osm": [
+    "Office de Tourisme de Wattrelos",
+    50.697385,
+    3.205576,
+    "photon",
+    "Wattrelos"
+   ],
+   "ecart_m": 2755,
+   "score": 0.67,
    "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "raison": "plusieurs lieux possibles",
    "sig": "Office de Tourisme (antenne de Roubaix)|50.69406|3.16682"
   },
   "jouret": {
@@ -3708,6 +3851,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Médiathèque municipale André Malraux, Rue Famelart, Tourcoing",
    "sig": "Médiathèque André Malraux|50.71663|3.15968"
   },
   "fresnoy": {
@@ -4006,6 +4150,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Rue de Lille, Roubaix",
    "sig": "80 rue de Lille|50.68370|3.16287"
   },
   "slalom": {
@@ -4037,6 +4182,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "37 Rue de Thionville, Lille",
    "sig": "Slay Club|50.64400|3.06400"
   },
   "imperial": {
@@ -4049,6 +4195,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "38 Rue Fénelon, Lille",
    "sig": "L'Impérial|50.61900|3.06800"
   },
   "nulille": {
@@ -4118,6 +4265,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "1 2 3 soleil, Rue d'Austerlitz, Tourcoing",
    "sig": "Matériaux Authentiques|50.72000|3.15000"
   },
   "bulle": {
@@ -4153,6 +4301,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Parvis Ludovic Boumbas, Lille",
    "sig": "Le Flow|50.62247|3.06756"
   },
   "grandmix": {
@@ -4203,6 +4352,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "My Fix, Rue des Sarrazins, Lille",
    "sig": "Les Sarrazins|50.62550|3.05000"
   },
   "gymnase": {
@@ -4277,6 +4427,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "13 Rue Camille Guérin, Lille",
    "sig": "Espace Chapiteau, Cours Saint-So|50.62700|3.07400"
   },
   "boisblancs": {
@@ -4441,8 +4592,16 @@
     -0.1003
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "osm": [
+    "Great Hall",
+    51.517782,
+    -0.100354,
+    "photon",
+    "Londres"
+   ],
+   "ecart_m": 25,
+   "score": 0.67,
+   "etat": "ok",
    "sig": "Barts Great Hall (hôpital St Bartholomew)|51.51800|-0.10030"
   },
   "p_rcn": {
@@ -4453,8 +4612,16 @@
     -0.1458
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "osm": [
+    "The Royal College of Nursing",
+    51.515969,
+    -0.146154,
+    "photon",
+    "Londres"
+   ],
+   "ecart_m": 64,
+   "score": 1.0,
+   "etat": "ok",
    "sig": "Royal College of Nursing, 20 Cavendish Square|51.51650|-0.14580"
   },
   "p_novelty": {
@@ -4506,6 +4673,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Richmond Court, 53-60 Melville Place, Londres",
    "sig": "Gracepoint (ancien cinéma Carlton)|51.54030|-0.09580"
   },
   "p_ltm_acton": {
@@ -4573,8 +4741,16 @@
     -0.1096
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "osm": [
+    "Barnards Inn Hall",
+    51.517544,
+    -0.109756,
+    "photon",
+    "Londres"
+   ],
+   "ecart_m": 12,
+   "score": 0.67,
+   "etat": "ok",
    "sig": "Barnard's Inn Hall (Gresham College)|51.51760|-0.10960"
   },
   "p_canary": {
@@ -4682,6 +4858,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Hyde Park, Rotten Row, Londres",
    "sig": "Hyde Park Winter Wonderland|51.50393|-0.16114"
   },
   "p_leicester_square": {
@@ -5554,6 +5731,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Imperial War Museum, Lambeth Road, Londres",
    "sig": "IWM London|51.49694|-0.10981"
   },
   "p_museum_of_the_home": {
@@ -6003,6 +6181,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Putney Embankment, Embankment, Londres",
    "sig": "Tamise, de Putney à Mortlake|51.46968|-0.21998"
   },
   "p_the_mall": {
@@ -6033,8 +6212,17 @@
     -0.136
    ],
    "vu": "2026-12-21",
+   "osm": [
+    "The Mall",
+    51.502304,
+    -0.139454,
+    "photon",
+    "Londres"
+   ],
+   "ecart_m": 251,
+   "score": 1.0,
    "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "raison": "plusieurs lieux possibles",
    "sig": "The Mall (arrivée du marathon)|51.50300|-0.13600"
   },
   "p_royal_hospital_chelsea": {
@@ -6415,8 +6603,17 @@
     -0.044
    ],
    "vu": "2026-12-21",
+   "osm": [
+    "Corner Corner",
+    51.496338,
+    -0.047572,
+    "nominatim",
+    ""
+   ],
+   "ecart_m": 345,
+   "score": 1.0,
    "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "raison": "plusieurs lieux possibles",
    "sig": "Corner Corner, Canada Water|51.49850|-0.04400"
   },
   "p_dulwich_orch": {
@@ -6491,6 +6688,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Tom Stoppard Theatre, 104 St. Martin's Lane, Londres",
    "sig": "Blue Note London|51.51030|-0.12720"
   },
   "p_jazzcafe": {
@@ -6992,6 +7190,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Northumberland Avenue, Northumberland Avenue, Londres",
    "sig": "Kit Kat Club (Playhouse Theatre)|51.50680|-0.12400"
   },
   "p_duchess": {
@@ -7194,6 +7393,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Piccadilly Circus, Piccadilly Circus, Londres",
    "sig": "Criterion Theatre|51.50990|-0.13420"
   },
   "p_shaftesbury": {
@@ -7472,6 +7672,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "OVO Arena Wembley, Engineers Way, Londres",
    "sig": "Troubadour Wembley Park Theatre|51.55800|-0.28300"
   },
   "p_abba": {
@@ -7733,8 +7934,16 @@
     -0.12
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "osm": [
+    "Scala",
+    51.530606,
+    -0.120663,
+    "photon",
+    "Londres"
+   ],
+   "ecart_m": 51,
+   "score": 1.0,
+   "etat": "ok",
    "sig": "Scala, King's Cross|51.53080|-0.12000"
   },
   "p_heaven": {
@@ -7766,6 +7975,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Charing Cross Road, Londres",
    "sig": "Outernet Live (HERE at Outernet)|51.51600|-0.13030"
   },
   "p_earth": {
@@ -7860,6 +8070,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "21 Rue Edison, Lyon",
    "sig": "MPT Les Rancy|45.75730|4.84800"
   },
   "planetarium": {
@@ -8022,8 +8233,16 @@
     4.84822
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "osm": [
+    "Bourse du Travail",
+    45.759205,
+    4.848223,
+    "nominatim",
+    ""
+   ],
+   "ecart_m": 1,
+   "score": 0.5,
+   "etat": "ok",
    "sig": "Salle Albert Thomas (Bourse du Travail)|45.75921|4.84822"
   },
   "n_place_des_cordeliers": {
@@ -8129,8 +8348,17 @@
     4.8586
    ],
    "vu": "2026-12-21",
+   "osm": [
+    "Cité Internationale",
+    45.784932,
+    4.85378,
+    "photon",
+    "Lyon"
+   ],
+   "ecart_m": 374,
+   "score": 1.0,
    "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "raison": "plusieurs lieux possibles",
    "sig": "Cité Internationale (Amphithéâtre)|45.78511|4.85860"
   },
   "n_theatre_de_la_croix_ro": {
@@ -8181,6 +8409,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "29 Rue de la Bourse, Lyon",
    "sig": "Chapelle de la Trinité|45.76563|4.83696"
   },
   "n_lieux_divers": {
@@ -8193,6 +8422,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "18 bis Rue de la République, Lyon",
    "sig": "Lieux divers|45.76400|4.83570"
   },
   "n_eurexpo_lyon": {
@@ -8260,8 +8490,16 @@
     4.8266
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "osm": [
+    "Place Saint-Jean",
+    45.760827,
+    4.826598,
+    "photon",
+    "Lyon"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
    "sig": "Place Saint-Jean (départ)|45.76083|4.82660"
   },
   "n_palais_de_la_bourse_et": {
@@ -8274,6 +8512,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Chambre de Commerce, Place des Cordeliers, Lyon",
    "sig": "Palais de la Bourse et lieux divers|45.76393|4.83635"
   },
   "n_les_grandes_locos": {
@@ -8305,6 +8544,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "6 Rue de l'Antiquaille, Lyon",
    "sig": "Grand Théâtre de Fourvière|45.75903|4.82111"
   },
   "n_toute_la_ville": {
@@ -8317,6 +8557,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "18 bis Rue de la République, Lyon",
    "sig": "Toute la ville|45.76400|4.83570"
   },
   "carnot": {
@@ -8856,13 +9097,25 @@
    "nom": "Musée d'art contemporain (macLYON)",
    "quartier": "partdieu",
    "point": [
+    45.783946,
+    4.853107
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Musée d'Art Contemporain",
+    45.783946,
+    4.853107,
+    "photon",
+    "Lyon"
+   ],
+   "ecart_m": 265,
+   "score": 1.0,
+   "etat": "corrigé",
+   "ancien": [
     45.7842,
     4.8565
    ],
-   "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
-   "sig": "Musée d'art contemporain (macLYON)|45.78420|4.85650"
+   "sig": "Musée d'art contemporain (macLYON)|45.78395|4.85311"
   },
   "bullukian": {
    "nom": "Fondation Bullukian",
@@ -8932,6 +9185,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "14 Avenue des Arts, Villeurbanne",
    "sig": "Campus de la Doua|45.78400|4.87380"
   },
   "kao": {
@@ -8944,6 +9198,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Pharmacie des Pavillons, 2 Place des Pavillons, Lyon",
    "sig": "Ninkasi Gerland, Kao|45.72910|4.83000"
   },
   "douanes": {
@@ -8956,6 +9211,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "La Sucrière, Petite Place des Mariniers, Lyon",
    "sig": "Bâtiment des Douanes|45.73700|4.81500"
   },
   "lesucre": {
@@ -8989,7 +9245,8 @@
     "Parilly - Université - Hippodrome",
     45.72208,
     4.915202,
-    "photon"
+    "photon",
+    "Bron"
    ],
    "ecart_m": 1099,
    "score": 0.67,
@@ -9140,6 +9397,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "38 Rue Burdeau, Lyon",
    "sig": "Le Sacré Cœur des Pentes|45.77050|4.83450"
   },
   "hotclub": {
@@ -9487,6 +9745,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Rue Joffre, Montpellier",
    "sig": "Le Rockstore|43.60660|3.87910"
   },
   "mp_domaine_o": {
@@ -9557,6 +9816,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Theâtre Kawa, Rue Fouques, Montpellier",
    "sig": "Comédie Kawa|43.60263|3.86830"
   },
   "mp_pointcomedie": {
@@ -9588,6 +9848,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Rondelet, Rue Catalan, Montpellier",
    "sig": "Théâtre Le Carré Rondelet|43.60330|3.87550"
   },
   "mp_ndt": {
@@ -9656,8 +9917,17 @@
     3.87369
    ],
    "vu": "2026-12-21",
+   "osm": [
+    "Faculté de Médecine",
+    43.633865,
+    3.848416,
+    "photon",
+    "Montpellier"
+   ],
+   "ecart_m": 3105,
+   "score": 1.0,
    "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "raison": "plusieurs lieux possibles",
    "sig": "Faculté de médecine, amphithéâtre d'anatomie|43.61277|3.87369"
   },
   "mp_tropisme": {
@@ -9687,8 +9957,16 @@
     3.85324
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "osm": [
+    "Salle Victoire 2",
+    43.573599,
+    3.853352,
+    "photon",
+    "Saint-Jean-de-Védas"
+   ],
+   "ecart_m": 70,
+   "score": 1.0,
+   "etat": "ok",
    "sig": "Victoire 2 (Saint-Jean-de-Védas)|43.57422|3.85324"
   },
   "mp_jeanvilar": {
@@ -9718,8 +9996,16 @@
     3.92714
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "osm": [
+    "Salle Bleue",
+    43.531994,
+    3.927139,
+    "photon",
+    "Palavas-les-Flots"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
    "sig": "Salle Bleue (Palavas-les-Flots)|43.53199|3.92714"
   },
   "mp_agora": {
@@ -9730,8 +10016,17 @@
     3.8787
    ],
    "vu": "2026-12-21",
+   "osm": [
+    "Agora",
+    43.688594,
+    4.132843,
+    "photon",
+    "Lunel"
+   ],
+   "ecart_m": 22028,
+   "score": 1.0,
    "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "raison": "écart de plus de 3 km",
    "sig": "Agora, cité internationale de la danse|43.61490|3.87870"
   },
   "mp_13vents": {
@@ -9742,8 +10037,16 @@
     3.9312
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "osm": [
+    "Théâtre des Treize Vents",
+    43.616935,
+    3.930983,
+    "photon",
+    "Montpellier"
+   ],
+   "ecart_m": 161,
+   "score": 0.5,
+   "etat": "ok",
    "sig": "Théâtre des 13 vents (domaine de Grammont)|43.61550|3.93120"
   },
   "mp_septeo": {
@@ -9832,8 +10135,16 @@
     -1.5627
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "osm": [
+    "Théâtre Graslin",
+    47.213651,
+    -1.562225,
+    "photon",
+    "Nantes"
+   ],
+   "ecart_m": 53,
+   "score": 1.0,
+   "etat": "ok",
    "sig": "Théâtre Graslin (Angers Nantes Opéra)|47.21330|-1.56270"
   },
   "n_passage": {
@@ -10036,6 +10347,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Conservatoire de Nantes, Rue Gaëtan Rondeau, Nantes",
    "sig": "Auditorium Debussy (Conservatoire de Nantes)|47.20760|-1.53250"
   },
   "n_warehouse": {
@@ -10137,13 +10449,25 @@
    "nom": "Le Laps (Parc des expositions)",
    "quartier": "beaujoire",
    "point": [
+    47.256813,
+    -1.532566
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Le LAPS",
+    47.256813,
+    -1.532566,
+    "photon",
+    "Nantes"
+   ],
+   "ecart_m": 358,
+   "score": 1.0,
+   "etat": "corrigé",
+   "ancien": [
     47.25569,
     -1.52812
    ],
-   "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
-   "sig": "Le Laps (Parc des expositions)|47.25569|-1.52812"
+   "sig": "Le Laps (Parc des expositions)|47.25681|-1.53257"
   },
   "n_semaphore": {
    "nom": "Théâtre Sémaphore",
@@ -10155,6 +10479,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "9 Boulevard Vincent Gâche, Nantes",
    "sig": "Théâtre Sémaphore|47.20606|-1.54267"
   },
   "n_cafetheatre": {
@@ -10262,6 +10587,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Joséphine B., Rue Descartes, Nantes",
    "sig": "Salle Joséphine B.|47.21741|-1.56403"
   },
   "n_trempo": {
@@ -10540,8 +10866,17 @@
     -1.62837
    ],
    "vu": "2026-12-21",
+   "osm": [
+    "La Carrière",
+    47.242671,
+    -1.905412,
+    "photon",
+    "Frossay"
+   ],
+   "ecart_m": 21224,
+   "score": 1.0,
    "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "raison": "plusieurs lieux possibles",
    "sig": "La Carrière (Saint-Herblain)|47.21051|-1.62837"
   },
   "n_barakason": {
@@ -10649,8 +10984,17 @@
     2.28904
    ],
    "vu": "2026-12-21",
+   "osm": [
+    "Chaillot",
+    48.868949,
+    2.2921,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 710,
+   "score": 1.0,
    "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "raison": "plusieurs lieux possibles",
    "sig": "Chaillot – Théâtre national de la Danse|48.86289|2.28904"
   },
   "p_floral": {
@@ -10892,6 +11236,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "La Défense - Grande Arche, Le Parvis, Puteaux",
    "sig": "Parvis de La Défense|48.89190|2.23850"
   },
   "p_chapiteau_des_folies_g": {
@@ -10904,6 +11249,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Carrefour des Cascades, Paris",
    "sig": "Chapiteau des Folies Gruss|48.85849|2.25795"
   },
   "p_conservatoire_a_rayonn": {
@@ -10914,8 +11260,16 @@
     2.32071
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "osm": [
+    "Conservatoire à rayonnement régional de Paris",
+    48.878667,
+    2.32067,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 18,
+   "score": 1.0,
+   "etat": "ok",
    "sig": "Conservatoire à rayonnement régional de Paris – Auditorium Marcel Landowski|48.87851|2.32071"
   },
   "p_opera_bastille": {
@@ -10986,9 +11340,16 @@
     2.39316
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
-   "au_point": "Le Zénith, 211 Avenue Jean Jaurès, Paris",
+   "osm": [
+    "Le Zénith",
+    48.894208,
+    2.393178,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 3,
+   "score": 0.5,
+   "etat": "ok",
    "sig": "Zénith Paris – La Villette|48.89418|2.39316"
   },
   "p_l_olympia": {
@@ -11019,9 +11380,16 @@
     2.34754
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
-   "au_point": "Square René Viviani, Paris",
+   "osm": [
+    "Square René Viviani",
+    48.852122,
+    2.347539,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
    "sig": "Square René-Viviani (Notre-Dame)|48.85212|2.34754"
   },
   "p_parc_de_la_villette_pl": {
@@ -11093,9 +11461,16 @@
     2.40691
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
-   "au_point": "Pelouse de Reuilly, Paris",
+   "osm": [
+    "Pelouse de Reuilly",
+    48.829997,
+    2.406908,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
    "sig": "Cirque Phénix – Pelouse de Reuilly|48.83000|2.40691"
   },
   "p_cirque_d_hiver_bouglio": {
@@ -11592,9 +11967,17 @@
     2.36309
    ],
    "vu": "2026-12-21",
+   "osm": [
+    "Traiteur Asiatique",
+    48.847254,
+    2.352367,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 2634,
+   "score": 0.5,
    "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
-   "au_point": "Avenue d'Ivry, Paris",
+   "raison": "plusieurs lieux possibles",
    "sig": "Quartier asiatique (avenue de Choisy / avenue d'Ivry)|48.82464|2.36309"
   },
   "p_musee_du_louvre": {
@@ -11865,9 +12248,17 @@
     2.45623
    ],
    "vu": "2026-12-21",
+   "osm": [
+    "Bois de Vincennes",
+    48.831548,
+    2.434148,
+    "photon",
+    "Saint-Maurice"
+   ],
+   "ecart_m": 1751,
+   "score": 1.0,
    "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
-   "au_point": "Route de la Pyramide, Paris",
+   "raison": "plusieurs lieux possibles",
    "sig": "Bois de Vincennes – Plaine de la Belle Étoile|48.82549|2.45623"
   },
   "p_tout_paris": {
@@ -12089,9 +12480,16 @@
     2.38934
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
-   "au_point": "Pavillons de Bercy, 53 Avenue des Terroirs de France, Paris",
+   "osm": [
+    "Pavillons de Bercy",
+    48.832766,
+    2.389338,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
    "sig": "Pavillons de Bercy – Musée des Arts forains|48.83277|2.38934"
   },
   "p_casino": {
@@ -12203,9 +12601,16 @@
     2.34779
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
-   "au_point": "2 Place du Châtelet, Paris",
+   "osm": [
+    "Théâtre de la Ville",
+    48.857285,
+    2.34807,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 22,
+   "score": 1.0,
+   "etat": "ok",
    "sig": "Théâtre de la Ville – Sarah Bernhardt|48.85735|2.34779"
   },
   "p_opera_comique": {
@@ -12433,9 +12838,17 @@
     2.378
    ],
    "vu": "2026-12-21",
+   "osm": [
+    "Le Bateau phare",
+    48.833386,
+    2.379282,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 522,
+   "score": 0.5,
    "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
-   "au_point": "Patinoire Sonja Henie, 222 Quai de Bercy, Paris",
+   "raison": "plusieurs lieux possibles",
    "sig": "Bateau L'Événement, quai de Bercy|48.83800|2.37800"
   },
   "p_nv_henjo": {
@@ -13442,9 +13855,17 @@
     2.399
    ],
    "vu": "2026-12-21",
+   "osm": [
+    "La Colline",
+    48.870638,
+    2.395477,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 730,
+   "score": 1.0,
    "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
-   "au_point": "Le pain de Tharsan, Place Gambetta, Paris",
+   "raison": "plusieurs lieux possibles",
    "sig": "La Colline – Théâtre national|48.86450|2.39900"
   },
   "p_athenee": {
@@ -13710,9 +14131,16 @@
     7.7523
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
-   "au_point": "Palais Rohan, Cour du Palais Rohan, Strasbourg",
+   "osm": [
+    "Palais Rohan",
+    48.580967,
+    7.752282,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 4,
+   "score": 1.0,
+   "etat": "ok",
    "sig": "Palais Rohan – Galerie Heitz|48.58100|7.75230"
   },
   "s_oeuvre": {
@@ -14029,9 +14457,17 @@
     7.7442
    ],
    "vu": "2026-12-21",
+   "osm": [
+    "Le Brassin des Frangins",
+    48.468419,
+    7.730611,
+    "photon",
+    "Plobsheim"
+   ],
+   "ecart_m": 15986,
+   "score": 0.5,
    "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
-   "au_point": "18 Rue de Saverne, Schiltigheim",
+   "raison": "écart de plus de 3 km",
    "sig": "Le Brassin, Schiltigheim|48.61190|7.74420"
   },
   "s_espacek": {
@@ -14111,14 +14547,25 @@
    "nom": "L'Illiade, Illkirch-Graffenstaden",
    "quartier": "illkirch",
    "point": [
+    48.528949,
+    7.707082
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "L'Illiade",
+    48.528949,
+    7.707082,
+    "photon",
+    "Illkirch-Graffenstaden"
+   ],
+   "ecart_m": 308,
+   "score": 1.0,
+   "etat": "corrigé",
+   "ancien": [
     48.52691,
     7.70991
    ],
-   "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
-   "au_point": "LCL, Route de Lyon, Illkirch-Graffenstaden",
-   "sig": "L'Illiade, Illkirch-Graffenstaden|48.52691|7.70991"
+   "sig": "L'Illiade, Illkirch-Graffenstaden|48.52895|7.70708"
   },
   "s_munsterhof": {
    "nom": "Salle du Münsterhof",
@@ -14361,14 +14808,25 @@
    "nom": "La Maison Bleue (salle de concert)",
    "quartier": "neudorf",
    "point": [
+    48.559535,
+    7.768052
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "La Maison Bleue",
+    48.559535,
+    7.768052,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 525,
+   "score": 1.0,
+   "etat": "corrigé",
+   "ancien": [
     48.5625,
     7.7625
    ],
-   "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
-   "au_point": "140 Route du Polygone, Strasbourg",
-   "sig": "La Maison Bleue (salle de concert)|48.56250|7.76250"
+   "sig": "La Maison Bleue (salle de concert)|48.55953|7.76805"
   },
   "s_cubenoir": {
    "nom": "Théâtre du Cube Noir",
@@ -14999,9 +15457,16 @@
     7.7625
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
-   "au_point": "Palais Universitaire, Place de l'Université, Strasbourg",
+   "osm": [
+    "Palais Universitaire",
+    48.5848,
+    7.762594,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 7,
+   "score": 1.0,
+   "etat": "ok",
    "sig": "Palais universitaire, salle Pasteur|48.58480|7.76250"
   },
   "s_stimultania": {
@@ -15487,9 +15952,16 @@
     1.4295
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
-   "au_point": "Les Quatre Acrobates, Allées Charles de Fitte, Toulouse",
+   "osm": [
+    "Les Abattoirs",
+    43.600813,
+    1.42933,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 19,
+   "score": 1.0,
+   "etat": "ok",
    "sig": "Les Abattoirs, musée – Frac Occitanie|43.60070|1.42950"
   },
   "t_zenith": {
@@ -15684,9 +16156,16 @@
     1.48568
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
-   "au_point": "Le Bikini, Rue Théodore Monod, Ramonville-Saint-Agne",
+   "osm": [
+    "Le Bikini",
+    43.547948,
+    1.485678,
+    "photon",
+    "Ramonville-Saint-Agne"
+   ],
+   "ecart_m": 6,
+   "score": 1.0,
+   "etat": "ok",
    "sig": "Le Bikini (Ramonville-Saint-Agne)|43.54800|1.48568"
   },
   "t_rex": {
@@ -16230,9 +16709,17 @@
     1.374
    ],
    "vu": "2026-12-21",
+   "osm": [
+    "Poney Club",
+    43.638246,
+    1.363126,
+    "photon",
+    "Blagnac"
+   ],
+   "ecart_m": 1267,
+   "score": 1.0,
    "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
-   "au_point": "Maxipharma, NH Toulouse  Airport Driveway, Blagnac",
+   "raison": "plusieurs lieux possibles",
    "sig": "Poney Club (aéroport de Toulouse-Blagnac, parking P3)|43.63000|1.37400"
   },
   "t_etoile": {
@@ -16395,9 +16882,16 @@
     1.4282
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
-   "au_point": "Avenue Paul Séjourné, Toulouse",
+   "osm": [
+    "Frankie La Nuit",
+    43.607718,
+    1.426924,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 145,
+   "score": 1.0,
+   "etat": "ok",
    "sig": "Frankie la nuit (péniche, canal de Brienne)|43.60680|1.42820"
   },
   "t_manine": {
