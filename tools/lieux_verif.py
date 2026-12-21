@@ -21,6 +21,7 @@ RAP = D / '_lieux_verif.json'
 UA = 'MetropoleInTheAir-lieux/1.0 (contact@metropoleintheair.com)'
 CORRIGER = '--corriger' in sys.argv
 TOUT = '--tout' in sys.argv
+REVOIR = '--revoir' in sys.argv  # recherche de nouveau les lieux « à vérifier »
 MAX = int(sys.argv[sys.argv.index('--max') + 1]) if '--max' in sys.argv else 400
 VILLE = {'lille': 'France', 'paris': 'Paris', 'londres': 'London', 'bruxelles': 'Bruxelles', 'lyon': 'Lyon', 'strasbourg': 'Strasbourg',
          'nantes': 'Nantes', 'toulouse': 'Toulouse', 'bordeaux': 'Bordeaux', 'montpellier': 'Montpellier'}
@@ -46,6 +47,16 @@ def proche(a, b):
 
 
 GENERIQUES = set('conservatoire place gymnase mediatheque bibliotheque eglise temple chapelle parc jardin stade piscine mairie hotel ville marche halle halles auditorium cinema musee gare port plage parvis square esplanade grand grande nouveau'.split())
+
+
+def variantes(nom):
+    """Formes du nom à essayer, de la plus complète à la plus courte."""
+    v = [nom]
+    for coupe in (r'\s*\(.*?\)', r'\s+[–—-]\s+.*$', r',.*$', r'^.*?\s+[–—-]\s+'):
+        x = re.sub(coupe, '', nom).strip()
+        if x and x not in v and len(mots(x)) >= 1:
+            v.append(x)
+    return v
 
 
 def generique(nom):
@@ -129,7 +140,7 @@ def main():
             nom, q, la, lo = v[0], v[1], float(v[2]), float(v[3])
             sig = '%s|%.5f|%.5f' % (nom, la, lo)
             old = R.get(k)
-            if old and old.get('sig') == sig and not TOUT:
+            if old and old.get('sig') == sig and not TOUT and not (REVOIR and old.get('etat') == 'à vérifier' and not old.get('raison', '').startswith('vérifié')):
                 resume[old['etat']] = resume.get(old['etat'], 0) + 1
                 continue
             if faits >= MAX: continue
@@ -137,16 +148,24 @@ def main():
             c0 = C.get(q)
             lat0, lon0 = (c0[1], c0[2]) if isinstance(c0, list) and len(c0) >= 3 else (la, lo)
             ville = (c0[0] if ed in ('lille', 'montpellier') and isinstance(c0, list) else VILLE.get(ed, ''))
-            cands = [c for c in chercher(nom, lat0, lon0, ville) if dist(lat0, lon0, c[1], c[2]) < 25000]
-            best = max(cands, key=lambda c: (proche(nom, c[0]), -dist(la, lo, c[1], c[2])), default=None)
+            cands, best = [], None
+            for v_nom in variantes(nom):  # « Le Bikini (Ramonville-Saint-Agne) » → « Le Bikini », « TnBA – Théâtre… » → « TnBA »…
+                cands = [c for c in chercher(v_nom, lat0, lon0, ville) if dist(lat0, lon0, c[1], c[2]) < 25000]
+                best = max(cands, key=lambda c: (proche(v_nom, c[0]), -dist(la, lo, c[1], c[2])), default=None)
+                if best and proche(v_nom, best[0]) >= 0.5:
+                    nom_q = v_nom
+                    break
+            else:
+                nom_q = nom
+            nom_eval = nom_q
             e = {'nom': nom, 'quartier': q, 'point': [la, lo], 'vu': datetime.date.today().isoformat()}
-            if best and proche(nom, best[0]) >= 0.5:
+            if best and proche(nom_eval, best[0]) >= 0.5:
                 ecart = dist(la, lo, best[1], best[2])
-                e.update(osm=[best[0], round(best[1], 6), round(best[2], 6), best[4], best[3]], ecart_m=round(ecart), score=round(proche(nom, best[0]), 2))
-                autres = [c for c in cands if proche(nom, c[0]) >= 0.5 and dist(best[1], best[2], c[1], c[2]) > 400]
+                e.update(osm=[best[0], round(best[1], 6), round(best[2], 6), best[4], best[3]], ecart_m=round(ecart), score=round(proche(nom_eval, best[0]), 2))
+                autres = [c for c in cands if proche(nom_eval, c[0]) >= 0.5 and dist(best[1], best[2], c[1], c[2]) > 400]
                 if ecart <= 250:
                     e['etat'] = 'ok'
-                elif proche(nom, best[0]) >= 0.8 and not autres and ecart < 3000 and not generique(nom) and meme_ville(ed, c0, best):
+                elif proche(nom_eval, best[0]) >= 0.8 and not autres and ecart < 3000 and not generique(nom_eval) and meme_ville(ed, c0, best):
                     e['etat'] = 'corrigé'
                     if CORRIGER:
                         e['ancien'] = [la, lo]
@@ -156,7 +175,7 @@ def main():
                         modifs += 1
                 else:
                     e['etat'] = 'à vérifier'
-                    e['raison'] = ('plusieurs lieux possibles' if autres else 'nom trop courant' if generique(nom) else
+                    e['raison'] = ('plusieurs lieux possibles' if autres else 'nom trop courant' if generique(nom_eval) else
                                    'écart de plus de 3 km' if ecart >= 3000 else 'autre commune' if not meme_ville(ed, c0, best) else 'nom approchant seulement')
             else:
                 e['etat'] = 'à vérifier'

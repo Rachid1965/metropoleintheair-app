@@ -10,6 +10,7 @@ on:
     inputs:
       corriger: { description: 'Corriger les points sûrs (oui/non)', default: 'oui' }
       tout: { description: 'Tout revérifier (oui/non)', default: 'non' }
+      revoir: { description: 'Rechercher de nouveau les lieux à vérifier (oui/non)', default: 'non' }
 permissions: { contents: write }
 concurrency: { group: guide-build, cancel-in-progress: false }
 jobs:
@@ -25,6 +26,7 @@ jobs:
           ARGS="--max 600"
           if [ "${{ github.event.inputs.corriger }}" != "non" ]; then ARGS="$ARGS --corriger"; fi
           if [ "${{ github.event.inputs.tout }}" = "oui" ]; then ARGS="$ARGS --tout"; fi
+          if [ "${{ github.event.inputs.revoir }}" = "oui" ] || [ "${{ github.event_name }}" = "schedule" ]; then ARGS="$ARGS --revoir"; fi
           python3 tools/lieux_verif.py $ARGS
       - name: Assembler et publier
         run: |
