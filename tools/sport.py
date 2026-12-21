@@ -78,8 +78,10 @@ PETITS = {'de', 'du', 'des', 'la', 'le', 'les', 'et', 'à', 'au', 'aux', "d'", "
 
 def joli(s):
     s = re.sub(r'\s+', ' ', (s or '').strip())
-    if not s or s != s.upper():
+    if not s:
         return s
+    if s != s.upper():
+        return s[:1].upper() + s[1:]
     mots = s.lower().split(' ')
     return ' '.join(m if (i and m in PETITS) else m[:1].upper() + m[1:] for i, m in enumerate(mots))
 

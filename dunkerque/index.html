@@ -492,7 +492,7 @@ nl:{l:'📍 Waar?',a:'Duinkerke en omgeving',t:'Het hele gebied',c:'De 17 gemeen
 de:{l:'📍 Wo?',a:'Dünkirchen und Umgebung',t:'Gesamtes Gebiet',c:'Alle 17 Gemeinden der Stadtgemeinschaft',s:'Nach Sektor',v:'Gemeinde für Gemeinde',ouest:'West: Gravelines, Loon-Plage, Grand-Fort-Philippe…',centre:'Mitte: Dünkirchen, Grande-Synthe, Coudekerque-Branche',sud:'Süd: Cappelle-la-Grande, Bourbourg, Téteghem…',est:'Ost: die Küste bis Bray-Dunes',go:'',ag:'Kalender: '},
 es:{l:'📍 ¿Dónde?',a:'Dunkerque y alrededores',t:'Todo el territorio',c:'Los 17 municipios de la Comunidad urbana',s:'Por sector',v:'Municipio por municipio',ouest:'Oeste: Gravelines, Loon-Plage, Grand-Fort-Philippe…',centre:'Centro: Dunkerque, Grande-Synthe, Coudekerque-Branche',sud:'Sur: Cappelle-la-Grande, Bourbourg, Téteghem…',est:'Este: la costa hasta Bray-Dunes',go:'',ag:'Agenda: '}};
 let W=store.get('ou','');if(W&&W!=='cud'&&!CUD.includes(W)&&!(W.startsWith('g:')&&G[W.slice(2)]))W='';
-const IN=e=>W==='cud'?CUD.includes(e.key):W.startsWith('g:')?G[W.slice(2)].includes(e.key):e.key===W;
+const IN=e=>W==='cud'?CUD.includes(e.key):W.startsWith('g:')?G[W.slice(2)].includes(e.key):e.key===W;window.itaOK=k=>!W||IN({key:k});
 const NOM=()=>{const x=X[L]||X.fr;return W==='cud'?x.c:W.startsWith('g:')?x[W.slice(2)].split(':')[0].trim():COMM[W]};
 let ALL=null,FILT=null,agH=null;
 function opts(){const x=X[L]||X.fr,sel=$('ou');$('ouL').textContent=x.l;
@@ -520,5 +520,6 @@ function go(){var w=document.querySelector('.langs');if(!w){setTimeout(go,300);r
   else if(navigator.clipboard){navigator.clipboard.writeText(u).then(function(){b.textContent=TX[l][1];setTimeout(lab,2000)},function(){prompt('',u)})}else prompt('',u)})}
 if(document.readyState!=='loading')go();else document.addEventListener('DOMContentLoaded',go)})();</script>
 <!-- /PARTAGE -->
-<script src="natif.js" defer></script></body>
+<script src="natif.js" defer></script><script src="https://app.metropoleintheair.com/data/sport/sport.js" defer></script>
+</body>
 </html>
