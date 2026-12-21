@@ -2,7 +2,7 @@ name: Sport et loisirs (Data ES)
 on:
   push:
     branches: [main]
-    paths: ['tools/sport.py']
+    paths: ['tools/sport.py', 'tools/contacts.py']
   workflow_dispatch:
   schedule:
     - cron: '37 3 * * 1'   # chaque lundi (Martigny : OpenStreetMap parfois indisponible ; les autres zones changent peu)
@@ -17,10 +17,12 @@ jobs:
         with: { python-version: '3.12' }
       - name: Lieux de sport et de loisirs
         run: python3 tools/sport.py
+      - name: Téléphones des restaurants et hôtels du guide (OpenStreetMap)
+        run: python3 tools/contacts.py || echo "::warning::contacts du guide non mis à jour"
       - name: Publication
         run: |
           git config user.name "MetropoleInTheAir"; git config user.email "contact@metropoleintheair.com"
-          git add -A data/sport
+          git add -A data/sport data/guide/_contacts.json
           git diff --cached --quiet && echo "Rien de nouveau" && exit 0
           git commit -m "Sport et loisirs (Data ES) $(date -u +%F)"
           git pull --rebase -X theirs -q && git push

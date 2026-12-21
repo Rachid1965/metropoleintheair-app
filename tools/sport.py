@@ -11,6 +11,7 @@ Les horaires et tarifs ne sont pas dans la source : l'appli renvoie vers le site
 import json, math, os, re, sys, unicodedata, urllib.parse, urllib.request, datetime as dt
 
 sys.path.insert(0, os.path.dirname(__file__))
+from contacts import enrichir, tel_propre  # noqa: E402  (téléphones d'après OpenStreetMap)
 from live_dt import METROS  # noqa: E402  (zones et communes déjà utilisées par le flux)
 
 API = 'https://equipements.sports.gouv.fr/api/explore/v2.1/catalog/datasets/data-es/exports/json'
@@ -304,7 +305,8 @@ def construire_osm(cle, c):
             'n': nom, 'c': ville, 'k': k,
             'a': ' '.join(x for x in (t.get('addr:street', ''), t.get('addr:housenumber', ''), t.get('addr:postcode', ''), ville) if x),
             'la': round(g['lat'], 5), 'lo': round(g['lon'], 5),
-            'u': t.get('website') or t.get('contact:website') or '', 'cat': [], 't': []})
+            'u': t.get('website') or t.get('contact:website') or '', 'cat': [], 't': [],
+            'tel': tel_propre(t.get('phone') or t.get('contact:phone') or ''), 'mail': (t.get('email') or t.get('contact:email') or '').split(';')[0]})
         if cat not in s['cat']:
             s['cat'].append(cat)
         for x in (t.get('sport', '').replace(';', ', '), t.get('leisure', '')):
@@ -330,6 +332,15 @@ def main():
             print('::warning::', cle, 'non mis à jour :', e)
             echecs.append(cle)
             continue
+        try:  # téléphones et e-mails (OpenStreetMap) ; sans eux la rubrique reste publiée
+            la0, lo0 = c['centre']
+            d['stats']['telephones'] = enrichir(d['lieux'], la0, lo0, c['rayon'])
+        except Exception as e:  # noqa: BLE001
+            print('::warning::', cle, 'téléphones non mis à jour :', e)
+        for p in d['lieux']:
+            for k in ('tel', 'mail'):
+                if not p.get(k):
+                    p.pop(k, None)
         with open(os.path.join(OUT, cle + '.json'), 'w', encoding='utf-8') as f:
             json.dump(d, f, ensure_ascii=False, separators=(',', ':'))
         print(cle, json.dumps(d['stats'], ensure_ascii=False))
