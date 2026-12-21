@@ -1,7 +1,7 @@
 {
  "name": "MetropoleInTheAir",
  "short_name": "InTheAir",
- "description": "Le guide des sorties de Paris, Londres, Bruxelles, Lille et Lyon",
+ "description": "Le guide des sorties de 10 métropoles : Lille, Paris, Londres, Bruxelles, Lyon, Strasbourg, Nantes, Toulouse, Bordeaux et Montpellier",
  "lang": "fr",
  "start_url": "./?source=app",
  "scope": "./",

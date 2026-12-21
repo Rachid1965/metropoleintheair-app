@@ -1,0 +1,29 @@
+{
+  "appId": "com.metropoleintheair.app",
+  "appName": "MetropoleInTheAir",
+  "webDir": "www",
+  "backgroundColor": "#0b1d3a",
+  "android": {
+    "backgroundColor": "#0b1d3a"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1200,
+      "backgroundColor": "#0b1d3a",
+      "showSpinner": false
+    },
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_ita",
+      "iconColor": "#0B1D3A"
+    },
+    "StatusBar": {
+      "backgroundColor": "#0b1d3a",
+      "style": "DARK",
+      "overlaysWebView": false
+    }
+  },
+  "server": {
+    "url": "https://app.metropoleintheair.com/?source=android",
+    "errorPath": "index.html"
+  }
+}

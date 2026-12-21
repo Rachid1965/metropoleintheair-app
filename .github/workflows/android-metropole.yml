@@ -1,0 +1,42 @@
+name: Appli Android MetropoleInTheAir
+# Fabrique la version Android (APK de test) de MetropoleInTheAir et la dépose dans android/
+# L'appli charge la version en ligne app.metropoleintheair.com : les mises à jour du guide arrivent sans réinstaller.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['natif/metropole/**', '.github/workflows/android-metropole.yml']
+permissions: { contents: write }
+concurrency: { group: android-metropole, cancel-in-progress: true }
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 21 }
+      - name: Préparer le projet
+        working-directory: natif/metropole
+        run: |
+          npm install --no-audit --no-fund
+          rm -rf www && mkdir www && cp hors-ligne/index.html www/
+          cp ../../icon-512.png ../../icon-maskable-512.png ../../icon-192.png www/
+          npx cap add android
+          pip install --quiet pillow
+          python3 res.py www android/app/src/main/res
+          npx cap sync android
+          sed -i "s/versionCode [0-9]*/versionCode ${{ github.run_number }}/; s/versionName \"[^\"]*\"/versionName \"0.1.${{ github.run_number }}\"/" android/app/build.gradle
+      - name: Compiler l'APK
+        working-directory: natif/metropole/android
+        run: chmod +x gradlew && ./gradlew assembleDebug --no-daemon -q
+      - name: Déposer l'APK
+        run: |
+          mkdir -p android
+          cp natif/metropole/android/app/build/outputs/apk/debug/app-debug.apk android/MetropoleInTheAir.apk
+          ls -l android
+          git config user.name "MetropoleInTheAir"; git config user.email "contact@metropoleintheair.com"
+          git add android/MetropoleInTheAir.apk
+          git commit -m "Appli Android MetropoleInTheAir : APK de test n°${{ github.run_number }}"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

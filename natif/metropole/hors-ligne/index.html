@@ -1,0 +1,11 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MetropoleInTheAir</title>
+<style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0b1d3a;color:#fff;font-family:system-ui,sans-serif;text-align:center}
+main{padding:24px;max-width:420px}img{width:96px;height:96px;border-radius:22px}h1{font-size:22px;margin:16px 0 8px}p{opacity:.85;line-height:1.5;margin:6px 0}
+button{margin-top:18px;background:#fff;color:#0b1d3a;border:0;border-radius:22px;padding:10px 22px;font-size:16px;font-weight:600}</style></head>
+<body><main><img src="icon-512.png" alt=""><h1>MetropoleInTheAir</h1>
+<p id="t">Pas de connexion Internet pour le moment.</p><p id="u">Le guide s'ouvrira dès que le téléphone sera connecté.</p>
+<button id="b" onclick="location.href='https://app.metropoleintheair.com/?source=android'">Réessayer</button></main>
+<script>var T={en:['No Internet connection at the moment.','The guide will open as soon as your phone is connected.','Try again'],nl:['Op dit moment geen internetverbinding.','De gids opent zodra uw telefoon verbonden is.','Opnieuw proberen'],de:['Zurzeit keine Internetverbindung.','Der Guide öffnet sich, sobald Ihr Telefon verbunden ist.','Erneut versuchen'],es:['No hay conexión a Internet en este momento.','La guía se abrirá en cuanto el teléfono esté conectado.','Reintentar']};
+var l=(navigator.language||'fr').slice(0,2);if(T[l]){t.textContent=T[l][0];u.textContent=T[l][1];b.textContent=T[l][2]}
+addEventListener('online',function(){b.click()})</script></body></html>
