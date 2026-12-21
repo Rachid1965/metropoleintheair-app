@@ -15690,11 +15690,10 @@
     7.7535
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : 1 place du Maréchal-de-Lattre-de-Tassigny (strasbourg.eu), point BAN 48.57626, 7.75336 à environ 140 m du point",
    "au_point": "Caisse d'Épargne, Rue de la Brigade Alsace-Lorraine, Strasbourg",
-   "sig": "Salle de la Bourse|48.57750|7.75350",
-   "note": "21/12/2026 : adresse officielle 1 place du Maréchal-de-Lattre-de-Tassigny (strasbourg.eu) ; point actuel rapporté rue de la Brigade Alsace-Lorraine, écart non mesurable sans point GPS publié ; non modifié"
+   "sig": "Salle de la Bourse|48.57750|7.75350"
   },
   "s_parlement": {
    "nom": "Parlement européen",
