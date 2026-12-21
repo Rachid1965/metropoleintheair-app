@@ -32,7 +32,9 @@ const st=document.createElement('style');
 st.textContent='#sport .spg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:6px 0 4px}#sport .spg button{display:flex;align-items:center;gap:8px;text-align:left;padding:10px;border-radius:12px;border:1px solid var(--line,#ddd);background:var(--card,#fff);color:inherit;font:inherit;font-size:14px;cursor:pointer}#sport .spg b{margin-left:auto;font-size:12px;opacity:.7}#sport .spc{border:1px solid var(--line,#ddd);border-radius:12px;padding:10px 12px;margin:8px 0;background:var(--card,#fff)}#sport .spc h4{margin:0 0 3px;font-size:15px}#sport .spc .t{font-size:12.5px;opacity:.8}#sport .spc .w{font-size:13px;margin:4px 0 6px}#sport .spc a{display:inline-block;margin-right:12px;font-size:13.5px;font-weight:600}#sport .sph{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:4px 0}#sport .sph button,#sport .spm{border:0;background:none;color:inherit;font:inherit;font-weight:600;cursor:pointer;padding:4px 0;text-decoration:underline}#sport .src{font-size:11.5px;opacity:.65;margin-top:8px}#sport .intro{font-size:13px}#sport.alg #spBody{padding:0 2px 6px}#sport.alg .spg button,#sport.alg .spc{color:#14213d}';
 document.head.appendChild(st);
 function place(){
- if(document.getElementById('sport'))return document.getElementById('sport');
+ const ex=document.getElementById('sport');
+ if(ex&&!(ex.tagName==='DETAILS'&&document.querySelector('section.alg')))return ex;
+ if(ex){const w=document.getElementById('sport-w');(w||ex).remove()}
  if(document.querySelector('section.alg')){ // appli lilloise : même présentation que « Où manger »
   const g=document.createElement('section');g.className='sec w alg';g.id='sport';g.setAttribute('translate','no');
   g.innerHTML='<h2><button type="button" aria-expanded="false"><span>✦</span> <span id="spH"></span> <small id="spN" style="font-size:.55em;opacity:.7"></small></button></h2><div id="spBody"><p class="lead" id="spI"></p><div id="spB"></div><p class="src" id="spS"></p></div>';
@@ -51,7 +53,7 @@ function place(){
  return d}
 function draw(force){
  if(!D)return;const l=L(),x=TX[l],ok=OK();
- const s=l+'|'+(document.getElementById('ou')||{}).value+'|'+(window.itaL&&window.itaL.city)+'|'+cat+'|'+n;if(!force&&s===sig)return;sig=s;
+ const s=l+'|'+(document.getElementById('ou')||{}).value+'|'+(window.itaL&&window.itaL.city)+'|'+cat+'|'+n+'|'+!!document.querySelector('section.alg')+'|'+!!document.getElementById('sport');if(!force&&s===sig)return;sig=s;
  const el=place(),h=C.home||[D.lieux[0]?.la,D.lieux[0]?.lo];
  const LI=D.lieux.filter(p=>!p.k||ok(p.k)).map(p=>Object.assign({d:km(h[0],h[1],p.la,p.lo)},p)).sort((a,b)=>a.d-b.d);
  el.querySelector('#spH').textContent=x.h;el.querySelector('#spN').textContent=LI.length;el.querySelector('#spI').textContent=x.i;el.querySelector('#spS').textContent=/OpenStreetMap/.test(D.source||'')?({fr:'Source : © contributeurs OpenStreetMap (ODbL).',en:'Source: © OpenStreetMap contributors (ODbL).',nl:'Bron: © OpenStreetMap-bijdragers (ODbL).',de:'Quelle: © OpenStreetMap-Mitwirkende (ODbL).',es:'Fuente: © colaboradores de OpenStreetMap (ODbL).'})[l]:x.src;
