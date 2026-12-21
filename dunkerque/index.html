@@ -15,7 +15,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <script>/* Statistiques : une ligne par appli (nom tiré de l'adresse) et par mode (appli installée ou navigateur) ; installations comptées à part. Bloc identique dans toutes les applis. */
 (function(){var h=location.hostname.split('.')[0],k=(h==='app'||h==='dunkerque')?'dunkerque':h,m='navigateur';
-try{if(navigator.standalone===true||['standalone','fullscreen','minimal-ui'].some(function(d){return matchMedia('(display-mode: '+d+')').matches}))m='appli'}catch(e){}
+try{if((window.Capacitor&&Capacitor.isNativePlatform&&Capacitor.isNativePlatform())||navigator.standalone===true||['standalone','fullscreen','minimal-ui'].some(function(d){return matchMedia('(display-mode: '+d+')').matches}))m='appli'}catch(e){}
 var e='';if(k==='metropole'){var q=new URLSearchParams(location.search);e='/'+(/accueil/.test(location.pathname)?'accueil':((q.get('m')||(q.has('c')?'lille':'guide')).replace(/[^a-z0-9-]/gi,'').slice(0,30)||'guide'))}
 window.goatcounter={path:function(){return '/'+k+e+'/'+m},title:k+(m==='appli'?' : appli installée':' : navigateur')};
 addEventListener('appinstalled',function(){try{window.goatcounter.count({path:'installation-'+k,title:k+' : installation',event:true})}catch(e){}})})();</script>
@@ -141,7 +141,7 @@ details.sec.vp{border:2px solid var(--gold)}details.sec.vp>summary{background:li
  <div id="maj"></div>
  <div id="indep">Appli indépendante, non éditée par la Ville de Dunkerque. Blason dessiné d'après les armes de la ville.</div>
  <div>Données : DATAtourisme (Licence Ouverte Etalab 2.0), OpenAgenda et programmes des organisateurs. Vérifiez les horaires avant de vous déplacer.</div>
- <div id="instFoot" style="margin-top:8px"><a href="#" id="inst">Installer l'appli sur mon téléphone</a></div><script>/* Appli installée : on masque les invitations à l'installer */try{if(navigator.standalone===true||['standalone','fullscreen','minimal-ui'].some(function(d){return matchMedia('(display-mode: '+d+')').matches})){document.documentElement.classList.add('installee')}}catch(e){}</script>
+ <div id="instFoot" style="margin-top:8px"><a href="#" id="inst">Installer l'appli sur mon téléphone</a></div><script>/* Appli installée : on masque les invitations à l'installer */try{if((window.Capacitor&&Capacitor.isNativePlatform&&Capacitor.isNativePlatform())||navigator.standalone===true||['standalone','fullscreen','minimal-ui'].some(function(d){return matchMedia('(display-mode: '+d+')').matches})){document.documentElement.classList.add('installee')}}catch(e){}</script>
 </footer>
 <div class="ov" id="ov"><div class="sheet">
  <h3>Qu'est-ce qui vous fait <em>sortir</em> ?</h3>
@@ -392,7 +392,7 @@ $('btnProf').onclick=()=>openProf();
 $('inst').onclick=e=>{e.preventDefault();if(window._bip){window._bip.prompt();window._bip=null}else $('ovI').classList.add('on')};
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();window._bip=e;$('instBox').style.display='block'});
 window.addEventListener('appinstalled',()=>{$('instBox').style.display='none';window._bip=null});
-if(!matchMedia('(display-mode: standalone)').matches&&/iphone|ipad/i.test(navigator.userAgent))$('instBox').style.display='block';
+if(!document.documentElement.classList.contains('installee')&&!matchMedia('(display-mode: standalone)').matches&&/iphone|ipad/i.test(navigator.userAgent))$('instBox').style.display='block';
 $('instBtn').onclick=async()=>{if(window._bip){window._bip.prompt();try{await window._bip.userChoice}catch(e){}window._bip=null;$('instBox').style.display='none'}else $('ovI').classList.add('on')};
 // data
 async function load(){
