@@ -196,6 +196,24 @@ METROS = {
             'merles': 'merles',
         },
     },
+    # Martigny (Valais, Suisse) : appli MartignyInTheAir (21/12/2026) — Martigny, plaine du Rhône (Fully, Saxon, Saillon, Leytron),
+    # Saint-Maurice et Salvan, Entremont (Verbier, Champex). DATAtourisme ne couvre pas la Suisse : le fichier sert surtout de support aux ajouts manuels.
+    'martigny': {
+        'geo': '46.10,7.07,30km',
+        'bbox': '45.98,6.90,46.25,7.32',
+        'communes': {
+            'martigny': 'martigny', 'fully': 'fully', 'saxon': 'saxon', 'saillon': 'saillon', 'leytron': 'leytron',
+            'riddes': 'riddes', 'iserables': 'iserables', 'chamoson': 'chamoson', 'vernayaz': 'vernayaz', 'salvan': 'salvan',
+            'finhaut': 'finhaut', 'evionnaz': 'evionnaz', 'collonges': 'collonges', 'dorenaz': 'dorenaz', 'saint maurice': 'saintmaurice',
+            'massongex': 'massongex', 'mex': 'mex', 'verossaz': 'verossaz', 'martigny combe': 'martignycombe', 'bovernier': 'bovernier',
+            'trient': 'trient', 'val de bagnes': 'valdebagnes', 'sembrancher': 'sembrancher', 'orsieres': 'orsieres', 'liddes': 'liddes',
+            'bourg saint pierre': 'bourgsaintpier', 'martigny ville': 'martigny', 'martigny bourg': 'martigny', 'charrat': 'martigny', 'la batiaz': 'martigny',
+            'martigny croix': 'martignycombe', 'ravoire': 'martignycombe', 'verbier': 'valdebagnes', 'le chable': 'valdebagnes', 'bagnes': 'valdebagnes',
+            'lourtier': 'valdebagnes', 'vollèges': 'valdebagnes', 'volleges': 'valdebagnes', 'champex': 'orsieres', 'champex lac': 'orsieres',
+            'la fouly': 'orsieres', 'praz de fort': 'orsieres', 'ovronnaz': 'leytron', 'les marecottes': 'salvan', 'les granges': 'salvan',
+            'le chatelard': 'finhaut', 'branson': 'fully', 'mazembroz': 'fully',
+        },
+    },
     # Cornouaille (Finistère sud) : appli CornouailleInTheAir (20/12/2026) — Quimper et son agglomération, Cap Sizun (Audierne),
     # Douarnenez, Pays bigouden, Bénodet, Fouesnant, La Forêt-Fouesnant, Concarneau
     'cornouaille': {

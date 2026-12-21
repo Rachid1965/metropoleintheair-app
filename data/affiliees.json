@@ -218,6 +218,24 @@
     "Office de tourisme de Montauban (déjà dans DATAtourisme)",
     "Attention : homonyme Saint-Sardos (47, Lot-et-Garonne) à écarter"
    ]
+  },
+  {
+   "cle": "martigny",
+   "nom": "MartignyInTheAir",
+   "adresse": "https://app.metropoleintheair.com/martigny/ (adresse provisoire, 21/12/2026)",
+   "depot": "Rachid1965/metropoleintheair-app (dossier martigny/)",
+   "donnees": "martigny",
+   "commune": "Martigny",
+   "rayon_km": 30,
+   "sources": [
+    "Fondation Pierre Gianadda (gianadda.ch : expositions, concerts, visites)",
+    "Manoir de la Ville et Caves du Manoir (manoir-martigny.ch, cavesdumanoir.ch)",
+    "Médiathèque Valais – Martigny (mediatheque.ch/agenda/martigny)",
+    "Théâtre du Martolet, Saint-Maurice (martolet.com)",
+    "CERM (Foire du Valais, octobre)",
+    "Agenda de Martigny Tourisme : NON repris, autorisation demandée (brouillon à info@martigny.com)",
+    "Suisse : pas de DATAtourisme ; prix en CHF"
+   ]
   }
  ]
 }
