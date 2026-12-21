@@ -1,0 +1,21 @@
+name: Géocodage (vérification des lieux)
+on:
+  workflow_dispatch:
+    inputs:
+      adresses:
+        description: "Adresses séparées par ;; (préfixe FR: pour la Base Adresse Nationale)"
+        required: true
+jobs:
+  geo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Géocoder
+        env:
+          ADR: ${{ github.event.inputs.adresses }}
+        run: |
+          python3 - <<'PY'
+          import os, subprocess
+          a = [x.strip() for x in os.environ['ADR'].split(';;') if x.strip()]
+          subprocess.run(['python3', 'tools/geocode.py'] + a, check=True)
+          PY
