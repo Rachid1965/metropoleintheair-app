@@ -10134,6 +10134,59 @@
    "score": 0.67,
    "etat": "ok",
    "sig": "Parc des Expositions (Pérols)|43.57155|3.95076"
+  },
+  "mp_jacquescoeur": {
+   "nom": "Théâtre Jacques-Cœur",
+   "quartier": "lattes",
+   "point": [
+    43.5746,
+    3.89983
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Théâtre Jacques Coeur",
+    43.574809,
+    3.899542,
+    "photon",
+    "Lattes"
+   ],
+   "ecart_m": 33,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre Jacques-Cœur|43.57460|3.89983"
+  },
+  "mp_pasino": {
+   "nom": "Pasino Partouche de La Grande-Motte",
+   "quartier": "grandemotte",
+   "point": [
+    43.56273,
+    4.08073
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Pasino La Grande-Motte",
+    43.562489,
+    4.08138,
+    "photon",
+    "La Grande-Motte"
+   ],
+   "ecart_m": 59,
+   "score": 0.75,
+   "etat": "ok",
+   "sig": "Pasino Partouche de La Grande-Motte|43.56273|4.08073"
+  },
+  "mp_antirouille": {
+   "nom": "L'Antirouille",
+   "quartier": "montpellier",
+   "point": [
+    43.605353,
+    3.875928
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "12 Rue Anatole France, Montpellier",
+   "sig": "L'Antirouille|43.60535|3.87593"
   }
  },
  "nantes": {
