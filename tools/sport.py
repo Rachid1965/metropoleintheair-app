@@ -18,12 +18,40 @@ OUT = 'data/sport'
 UA = {'User-Agent': 'MetropoleInTheAir-sport/1.0 (contact@metropoleintheair.com)'}
 
 # Applis traitées : centre, rayon (km), communes reconnues (None = toutes celles du rayon)
+def _zone(k, marge=3):
+    la, lo, r = METROS[k]['geo'].split(',')
+    return (float(la), float(lo)), float(r.replace('km', '')) + marge
+
+
+def _metros(k, cle=None):
+    c, r = _zone(k)
+    return {'centre': c, 'rayon': r, 'communes': METROS[k]['communes']}
+
+
+# Applis traitées : centre, rayon (km), communes reconnues (None = toutes celles du rayon),
+# filtre facultatif (epci, dep) ; source 'osm' pour la Suisse (Data ES ne couvre que la France)
 CIBLES = {
+    # applis par ville (data/sport/<CFG.key>.json)
     'annoeullin': {'centre': (50.5313, 2.9340), 'rayon': 13, 'communes': None},
+    'roubaix': {'centre': (50.6900, 3.1817), 'rayon': 12, 'communes': None},
     'dunkerque': {'centre': (51.03775, 2.37666), 'rayon': 22, 'communes': METROS['dunkerque']['communes']},
-    'lille': {'centre': (50.64, 3.03), 'rayon': 26, 'communes': METROS['mel']['communes']},  # appli lilloise : les communes de la MEL
-    # édition lyonnaise du guide : les 59 communes de la Métropole de Lyon (EPCI 200046977) ; centre = place Bellecour
-    'lyon': {'centre': (45.7578, 4.8320), 'rayon': 30, 'communes': None, 'epci': '200046977'},
+    'saintchamond': _metros('saintchamond'),
+    'montpellier': _metros('montpellier'),  # sert aussi à l'édition Montpellier du guide
+    'limoges': _metros('limoges'),
+    'quimper': _metros('cornouaille'),  # appli CornouailleInTheAir (CFG.key = quimper)
+    'niort': _metros('niort'),
+    'bergerac': _metros('bergerac'),
+    'cannes': _metros('cannes'),
+    'saintsardos': _metros('saintsardos'),
+    'martigny': dict(_metros('martigny'), source='osm'),
+    # éditions du guide MetropoleInTheAir (data/sport/<métropole>.json)
+    'lille': {'centre': (50.64, 3.03), 'rayon': 26, 'communes': METROS['mel']['communes']},  # aussi l'appli lilloise
+    'lyon': {'centre': (45.7578, 4.8320), 'rayon': 30, 'communes': None, 'epci': '200046977'},  # place Bellecour
+    'paris': {'centre': (48.8566, 2.3522), 'rayon': 15, 'communes': None, 'dep': '75'},  # Hôtel de Ville ; Paris intra-muros
+    'strasbourg': {'centre': (48.5817, 7.7509), 'rayon': 25, 'communes': None, 'epci': '246700488'},  # place Kléber
+    'toulouse': {'centre': (43.6045, 1.4440), 'rayon': 30, 'communes': None, 'epci': '243100518'},  # Capitole
+    'bordeaux': {'centre': (44.8412, -0.5800), 'rayon': 30, 'communes': None, 'epci': '243300316'},  # place de la Comédie
+    'nantes': {'centre': (47.2133, -1.5582), 'rayon': 30, 'communes': None, 'epci': '244400404'},  # place Royale
 }
 if len(sys.argv) > 1:
     CIBLES = {k: v for k, v in CIBLES.items() if k in sys.argv[1:]}
@@ -94,10 +122,12 @@ def dist(a, b, c, d):
     return 6371 * math.hypot(x, (c - a) * r)
 
 
-def charger(lat, lon, rayon, epci=None):
+def charger(lat, lon, rayon, epci=None, dep=None):
     w = f"within_distance(equip_coordonnees, geom'POINT({lon} {lat})', {rayon}km) and inst_hs_bool=\"Non\""
     if epci:
         w += f' and epci_code="{epci}"'
+    if dep:
+        w += f' and dep_code="{dep}"'
     sel = ','.join(['inst_numero', 'inst_nom', 'inst_adresse', 'inst_cp', 'new_name', 'equip_nom', 'equip_type_name',
                     'equip_type_famille', 'equip_utilisateur', 'equip_acc_libre', 'equip_url', 'equip_coordonnees'])
     url = API + '?' + urllib.parse.urlencode({'where': w, 'select': sel})
@@ -107,7 +137,9 @@ def charger(lat, lon, rayon, epci=None):
 
 def construire(cle, c):
     lat, lon = c['centre']
-    rows = charger(lat, lon, c['rayon'], c.get('epci'))
+    if c.get('source') == 'osm':
+        return construire_osm(cle, c)
+    rows = charger(lat, lon, c['rayon'], c.get('epci'), c.get('dep'))
     sites = {}
     stats = {'equipements': len(rows), 'hors_type': 0, 'non_public': 0, 'exclus_nom': 0, 'hors_communes': 0}
     for r in rows:
@@ -159,6 +191,93 @@ def construire(cle, c):
     return {'generated': dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%MZ'), 'centre': [lat, lon],
             'source': "Data ES – recensement des équipements sportifs, ministère chargé des Sports (Licence Ouverte 2.0)",
             'stats': stats, 'lieux': lieux}
+
+
+# --- Suisse (Martigny) : OpenStreetMap (© contributeurs OpenStreetMap, ODbL) ---
+OVERPASS = ('https://overpass-api.de/api/interpreter', 'https://overpass.private.coffee/api/interpreter')
+
+
+def cat_osm(t):
+    le, sp = t.get('leisure', ''), t.get('sport', '')
+    if le in ('water_park', 'swimming_pool') or 'swimming' in sp:
+        return 'piscine'
+    if any(x in sp for x in ('tennis', 'padel', 'squash', 'badminton')):
+        return 'raquettes'
+    if le == 'golf_course' or sp == 'golf':
+        return 'golf'
+    if le == 'ice_rink' or any(x in sp for x in ('skateboard', 'ice_skating', 'roller_skating')):
+        return 'glisse'
+    if 'climbing' in sp or le == 'high_ropes_course':
+        return 'escalade'
+    if le == 'horse_riding' or 'equestrian' in sp:
+        return 'equitation'
+    if any(x in sp for x in ('canoe', 'sailing', 'rowing', 'kitesurfing', 'water_ski')):
+        return 'nautique'
+    if le in ('bowling_alley', 'trampoline_park', 'miniature_golf') or any(x in sp for x in ('bowling', 'karting')):
+        return 'loisirs'
+    if le == 'fitness_centre' or 'fitness' in sp:
+        return 'forme'
+    return None
+
+
+def construire_osm(cle, c):
+    lat, lon = c['centre']
+    r = int(c['rayon'] * 1000)
+    a = f'(around:{r},{lat},{lon})'
+    q = (f'[out:json][timeout:120];('
+         f'nwr{a}[leisure~"^(sports_centre|water_park|golf_course|ice_rink|horse_riding|fitness_centre|bowling_alley|trampoline_park|miniature_golf|high_ropes_course)$"][name];'
+         f'nwr{a}[leisure=pitch][sport~"tennis|padel|squash|skateboard"][name];'
+         f'nwr{a}[sport~"climbing|karting|swimming"][name];'
+         f'nwr{a}[leisure=swimming_pool][name];'
+         f');out center tags;')
+    data = None
+    for u in OVERPASS:
+        try:
+            req = urllib.request.Request(u, data=urllib.parse.urlencode({'data': q}).encode(), headers=UA)
+            with urllib.request.urlopen(req, timeout=180) as f:
+                data = json.load(f)
+            break
+        except Exception as e:  # noqa: BLE001
+            print('overpass', u, e)
+    if data is None:
+        raise SystemExit('Overpass indisponible')
+    sites, stats = {}, {'elements': len(data.get('elements', [])), 'hors_type': 0, 'prive': 0}
+    for e in data.get('elements', []):
+        t = e.get('tags', {})
+        if t.get('access') in ('private', 'no', 'customers', 'members'):
+            stats['prive'] += 1
+            continue
+        cat = cat_osm(t)
+        if not cat:
+            stats['hors_type'] += 1
+            continue
+        g = e.get('center') or {'lat': e.get('lat'), 'lon': e.get('lon')}
+        if not g.get('lat'):
+            continue
+        nom = t['name']
+        if EXCLU.search(nom):
+            continue
+        ville = t.get('addr:city', '')
+        k = (c['communes'] or {}).get(norm(ville), '')
+        cle_site = norm(nom) + '|' + str(round(g['lat'], 3)) + '|' + str(round(g['lon'], 3))
+        s = sites.setdefault(cle_site, {
+            'n': nom, 'c': ville, 'k': k,
+            'a': ' '.join(x for x in (t.get('addr:street', ''), t.get('addr:housenumber', ''), t.get('addr:postcode', ''), ville) if x),
+            'la': round(g['lat'], 5), 'lo': round(g['lon'], 5),
+            'u': t.get('website') or t.get('contact:website') or '', 'cat': [], 't': []})
+        if cat not in s['cat']:
+            s['cat'].append(cat)
+        for x in (t.get('sport', '').replace(';', ', '), t.get('leisure', '')):
+            if x and x not in s['t'] and len(s['t']) < 4:
+                s['t'].append(x.replace('_', ' '))
+    lieux = sorted(sites.values(), key=lambda s: dist(lat, lon, s['la'], s['lo']))
+    stats['lieux'] = len(lieux)
+    stats['par_categorie'] = {}
+    for s in lieux:
+        for x in s['cat']:
+            stats['par_categorie'][x] = stats['par_categorie'].get(x, 0) + 1
+    return {'generated': dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%MZ'), 'centre': [lat, lon],
+            'source': '© contributeurs OpenStreetMap (ODbL)', 'stats': stats, 'lieux': lieux}
 
 
 def main():

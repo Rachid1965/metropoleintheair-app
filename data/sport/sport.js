@@ -7,7 +7,7 @@
 if(window.__itaSport)return;window.__itaSport=1;
 let C=window.ITA_SPORT||(typeof CFG!=='undefined'&&CFG&&CFG.key?{key:CFG.key,home:CFG.home,commune:CFG.commune}:null);
 // Guide MetropoleInTheAir (plusieurs métropoles) : la rubrique suit la métropole choisie ; seulement celles qui ont des données
-const MULTI=['lyon','lille'];
+const MULTI=['lille','lyon','paris','strasbourg','toulouse','bordeaux','nantes','montpellier'];
 const curM=()=>{const b=document.querySelector('#mets button[aria-pressed="true"]');let m=b&&b.dataset.m;if(!m)try{m=localStorage.getItem('ita-metro')}catch(e){}return m||''};
 const multi=!C;
 const BASE='https://app.metropoleintheair.com/data/sport/';
@@ -54,7 +54,7 @@ function draw(force){
  const s=l+'|'+(document.getElementById('ou')||{}).value+'|'+(window.itaL&&window.itaL.city)+'|'+cat+'|'+n;if(!force&&s===sig)return;sig=s;
  const el=place(),h=C.home||[D.lieux[0]?.la,D.lieux[0]?.lo];
  const LI=D.lieux.filter(p=>ok(p.k)).map(p=>Object.assign({d:km(h[0],h[1],p.la,p.lo)},p)).sort((a,b)=>a.d-b.d);
- el.querySelector('#spH').textContent=x.h;el.querySelector('#spN').textContent=LI.length;el.querySelector('#spI').textContent=x.i;el.querySelector('#spS').textContent=x.src;
+ el.querySelector('#spH').textContent=x.h;el.querySelector('#spN').textContent=LI.length;el.querySelector('#spI').textContent=x.i;el.querySelector('#spS').textContent=/OpenStreetMap/.test(D.source||'')?({fr:'Source : © contributeurs OpenStreetMap (ODbL).',en:'Source: © OpenStreetMap contributors (ODbL).',nl:'Bron: © OpenStreetMap-bijdragers (ODbL).',de:'Quelle: © OpenStreetMap-Mitwirkende (ODbL).',es:'Fuente: © colaboradores de OpenStreetMap (ODbL).'})[l]:x.src;
  const B=el.querySelector('#spB');
  if(!cat){const cnt={};LI.forEach(p=>p.cat.forEach(c=>cnt[c]=(cnt[c]||0)+1));
   B.innerHTML='<div class="spg">'+CATS.filter(([k])=>cnt[k]).map(([k,i])=>`<button type="button" data-sp="${k}">${i} ${esc(x.c[k])}<b>${cnt[k]}</b></button>`).join('')+'</div>';return}
