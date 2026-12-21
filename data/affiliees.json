@@ -222,8 +222,8 @@
   {
    "cle": "martigny",
    "nom": "MartignyInTheAir",
-   "adresse": "https://app.metropoleintheair.com/martigny/ (adresse provisoire, 21/12/2026)",
-   "depot": "Rachid1965/metropoleintheair-app (dossier martigny/)",
+   "adresse": "https://martigny.metropoleintheair.com (en ligne le 21/12/2026 ; ancienne adresse provisoire app.metropoleintheair.com/martigny/)",
+   "depot": "Rachid1965/martigny-app",
    "donnees": "martigny",
    "commune": "Martigny",
    "rayon_km": 30,
