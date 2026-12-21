@@ -701,8 +701,8 @@
    "nom": "La Boca Nova",
    "quartier": "saintjean",
    "point": [
-    44.8215,
-    -0.5505
+    44.827019,
+    -0.549675
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -713,9 +713,13 @@
    ],
    "ecart_m": 617,
    "score": 0.5,
-   "etat": "à vérifier",
-   "raison": "nom approchant seulement",
-   "sig": "La Boca Nova|44.82150|-0.55050"
+   "etat": "corrigé",
+   "raison": "vérifié à la main (21/12/2026)",
+   "sig": "La Boca Nova|44.82702|-0.54968",
+   "ancien": [
+    44.8215,
+    -0.5505
+   ]
   },
   "b_alcazar": {
    "nom": "Alcazar",
@@ -776,8 +780,8 @@
    ],
    "ecart_m": 1266,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : point juste, OSM trouvait un homonyme",
    "sig": "Parc des expositions de Bordeaux|44.88652|-0.56044"
   }
  },
@@ -786,8 +790,8 @@
    "nom": "Planétarium de Bruxelles",
    "quartier": "heysel",
    "point": [
-    50.8961,
-    4.3347
+    50.893336,
+    4.3373
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -798,9 +802,13 @@
    ],
    "ecart_m": 357,
    "score": 0.5,
-   "etat": "à vérifier",
-   "raison": "nom approchant seulement",
-   "sig": "Planétarium de Bruxelles|50.89610|4.33470"
+   "etat": "corrigé",
+   "raison": "vérifié à la main (21/12/2026)",
+   "sig": "Planétarium de Bruxelles|50.89334|4.33730",
+   "ancien": [
+    50.8961,
+    4.3347
+   ]
   },
   "vaudeville": {
    "nom": "Théâtre du Vaudeville",
@@ -1236,8 +1244,8 @@
    ],
    "ecart_m": 649,
    "score": 0.5,
-   "etat": "à vérifier",
-   "raison": "nom approchant seulement",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : point juste, OSM trouvait un homonyme",
    "sig": "Centre-ville|50.84670|4.35250"
   },
   "n_tour_taxis": {
@@ -1729,8 +1737,8 @@
    ],
    "ecart_m": 5925,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : point juste, OSM trouvait un homonyme",
    "sig": "De Kriekelaar|50.86650|4.36870"
   },
   "muntpunt": {
@@ -1986,8 +1994,8 @@
    "nom": "Comédie Royale Claude Volter",
    "quartier": "cinquantenaire",
    "point": [
-    50.8371,
-    4.4268
+    50.825279,
+    4.414316
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -1998,9 +2006,13 @@
    ],
    "ecart_m": 1580,
    "score": 0.75,
-   "etat": "à vérifier",
-   "raison": "nom approchant seulement",
-   "sig": "Comédie Royale Claude Volter|50.83710|4.42680"
+   "etat": "corrigé",
+   "raison": "vérifié à la main (21/12/2026)",
+   "sig": "Comédie Royale Claude Volter|50.82528|4.41432",
+   "ancien": [
+    50.8371,
+    4.4268
+   ]
   },
   "musicvillage": {
    "nom": "The Music Village",
@@ -2155,8 +2167,8 @@
    "nom": "La Fabriek",
    "quartier": "forest",
    "point": [
-    50.827,
-    4.308
+    50.832222,
+    4.321961
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -2167,9 +2179,13 @@
    ],
    "ecart_m": 1140,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
-   "sig": "La Fabriek|50.82700|4.30800"
+   "etat": "corrigé",
+   "raison": "vérifié à la main (21/12/2026)",
+   "sig": "La Fabriek|50.83222|4.32196",
+   "ancien": [
+    50.827,
+    4.308
+   ]
   },
   "docksdome": {
    "nom": "Docks Dôme",
@@ -2305,8 +2321,8 @@
    "nom": "La Scène",
    "quartier": "cinquantenaire",
    "point": [
-    50.857,
-    4.388
+    50.85437,
+    4.385105
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -2317,9 +2333,13 @@
    ],
    "ecart_m": 2926,
    "score": 0.5,
-   "etat": "à vérifier",
-   "raison": "nom approchant seulement",
-   "sig": "La Scène|50.85700|4.38800"
+   "etat": "corrigé",
+   "raison": "vérifié à la main : info-lux.com : av. Dailly 179, Schaerbeek",
+   "sig": "La Scène|50.85437|4.38511",
+   "ancien": [
+    50.857,
+    4.388
+   ]
   },
   "arsenal": {
    "nom": "Salle Arsenal",
@@ -2442,8 +2462,8 @@
    "nom": "Théâtre Colisée Lumière",
    "quartier": "marcq",
    "point": [
-    50.6665,
-    3.0785
+    50.66413,
+    3.072266
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -2454,9 +2474,13 @@
    ],
    "ecart_m": 512,
    "score": 0.67,
-   "etat": "à vérifier",
-   "raison": "nom approchant seulement",
-   "sig": "Théâtre Colisée Lumière|50.66650|3.07850"
+   "etat": "corrigé",
+   "raison": "vérifié à la main (21/12/2026)",
+   "sig": "Théâtre Colisée Lumière|50.66413|3.07227",
+   "ancien": [
+    50.6665,
+    3.0785
+   ]
   },
   "jardinchloro": {
    "nom": "Jardin de Chlorophylle",
@@ -2524,9 +2548,9 @@
    ],
    "ecart_m": 2654,
    "score": 1.0,
-   "etat": "à vérifier",
+   "etat": "ok",
    "sig": "Place des Martyrs de la Résistance|50.67428|3.14665",
-   "raison": "autre commune"
+   "raison": "vérifié à la main (21/12/2026) : point juste, OSM trouvait un homonyme"
   },
   "croix_liberte": {
    "nom": "Place de la Liberté (marché Saint-Pierre)",
@@ -2656,8 +2680,8 @@
    ],
    "ecart_m": 4001,
    "score": 0.5,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : point juste, OSM trouvait un homonyme",
    "sig": "Salle de sport du Lazaro|50.67861|3.08838"
   },
   "rianderie": {
@@ -3035,8 +3059,8 @@
    ],
    "ecart_m": 3135,
    "score": 0.67,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : point juste, OSM trouvait un homonyme",
    "sig": "Amicale laïque d'Ascq|50.61952|3.15994"
   },
   "n_monastere_des_clarisse": {
@@ -3192,8 +3216,8 @@
    ],
    "ecart_m": 9944,
    "score": 0.67,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : point juste, OSM trouvait un homonyme",
    "sig": "Grand'Place de Lille|50.63689|3.06350"
   },
   "cath": {
@@ -3250,8 +3274,8 @@
    ],
    "ecart_m": 10962,
    "score": 0.67,
-   "etat": "à vérifier",
-   "raison": "nom approchant seulement",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : point juste, OSM trouvait un homonyme",
    "sig": "Le Nouveau Siècle|50.63643|3.05983"
   },
   "casino": {
@@ -3546,9 +3570,9 @@
    ],
    "ecart_m": 4171,
    "score": 1.0,
-   "etat": "à vérifier",
+   "etat": "ok",
    "sig": "Conservatoire|50.68699|3.16949",
-   "raison": "écart de plus de 3 km"
+   "raison": "vérifié à la main (21/12/2026) : point juste, OSM trouvait un homonyme"
   },
   "sportcube": {
    "nom": "Sportcube",
@@ -3949,8 +3973,8 @@
    ],
    "ecart_m": 6647,
    "score": 0.67,
-   "etat": "à vérifier",
-   "raison": "nom approchant seulement",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : point juste, OSM trouvait un homonyme",
    "sig": "MUba Eugène Leroy|50.72320|3.16197"
   },
   "havre": {
@@ -4185,8 +4209,8 @@
    "nom": "Le Gymnase CDCN",
    "quartier": "roubaix",
    "point": [
-    50.6951,
-    3.1655
+    50.686506,
+    3.174409
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -4197,9 +4221,13 @@
    ],
    "ecart_m": 1143,
    "score": 0.5,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
-   "sig": "Le Gymnase CDCN|50.69510|3.16550"
+   "etat": "corrigé",
+   "raison": "vérifié à la main (21/12/2026)",
+   "sig": "Le Gymnase CDCN|50.68651|3.17441",
+   "ancien": [
+    50.6951,
+    3.1655
+   ]
   },
   "prato": {
    "nom": "Le Prato",
@@ -4464,8 +4492,8 @@
    ],
    "ecart_m": 1082,
    "score": 0.67,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : point juste, OSM trouvait un homonyme",
    "sig": "St Mary Islington|51.53930|-0.10230"
   },
   "p_carlton": {
@@ -5360,8 +5388,8 @@
    ],
    "ecart_m": 323,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : point juste, OSM trouvait un homonyme",
    "sig": "V&A South Kensington|51.49688|-0.17164"
   },
   "p_v_a_east_museum": {
@@ -5993,8 +6021,8 @@
    ],
    "ecart_m": 358,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : point juste, OSM trouvait un homonyme",
    "sig": "The Mall|51.50470|-0.13540"
   },
   "p_parcours_du_london_mar": {
@@ -6044,8 +6072,8 @@
    ],
    "ecart_m": 352,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : point juste, OSM trouvait un homonyme",
    "sig": "Wembley Stadium|51.55607|-0.27960"
   },
   "p_hyde_park_bst": {
@@ -6395,8 +6423,8 @@
    "nom": "Dulwich Orchard",
    "quartier": "southwark",
    "point": [
-    51.449,
-    -0.088
+    51.446384,
+    -0.081012
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -6407,9 +6435,13 @@
    ],
    "ecart_m": 565,
    "score": 0.67,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
-   "sig": "Dulwich Orchard|51.44900|-0.08800"
+   "etat": "corrigé",
+   "raison": "vérifié à la main (21/12/2026)",
+   "sig": "Dulwich Orchard|51.44638|-0.08101",
+   "ancien": [
+    51.449,
+    -0.088
+   ]
   },
   "p_sbe": {
    "nom": "O2 Shepherd's Bush Empire",
@@ -6572,8 +6604,8 @@
    ],
    "ecart_m": 345,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : point juste, OSM trouvait un homonyme",
    "sig": "E1|51.50650|-0.05800"
   },
   "p_s338": {
@@ -6699,8 +6731,8 @@
    ],
    "ecart_m": 306,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : point juste, OSM trouvait un homonyme",
    "sig": "FOLD|51.52150|0.00600"
   },
   "p_indigo": {
@@ -8417,8 +8449,8 @@
    ],
    "ecart_m": 10134,
    "score": 0.5,
-   "etat": "à vérifier",
-   "raison": "nom approchant seulement",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : point juste, OSM trouvait un homonyme",
    "sig": "Auditorium de Lyon|45.76100|4.85400"
   },
   "halles": {
@@ -8604,8 +8636,8 @@
    "nom": "Salle Édouard Herriot",
    "quartier": "partdieu",
    "point": [
-    45.75826,
-    4.85539
+    45.756658,
+    4.841355
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -8616,9 +8648,13 @@
    ],
    "ecart_m": 1103,
    "score": 0.5,
-   "etat": "à vérifier",
-   "raison": "nom approchant seulement",
-   "sig": "Salle Édouard Herriot|45.75826|4.85539"
+   "etat": "corrigé",
+   "raison": "vérifié à la main (21/12/2026)",
+   "sig": "Salle Édouard Herriot|45.75666|4.84136",
+   "ancien": [
+    45.75826,
+    4.85539
+   ]
   },
   "hugo": {
    "nom": "Salle Victor Hugo",
@@ -8636,9 +8672,9 @@
    ],
    "ecart_m": 6602,
    "score": 1.0,
-   "etat": "à vérifier",
+   "etat": "ok",
    "sig": "Salle Victor Hugo|45.76786|4.85079",
-   "raison": "écart de plus de 3 km"
+   "raison": "vérifié à la main (21/12/2026) : point juste, OSM trouvait un homonyme"
   },
   "ileo": {
    "nom": "L'Île Ô",
@@ -8698,8 +8734,8 @@
    ],
    "ecart_m": 363,
    "score": 0.5,
-   "etat": "à vérifier",
-   "raison": "nom approchant seulement",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : point juste, OSM trouvait un homonyme",
    "sig": "Espace culturel du Vieux Lyon|45.75694|4.82459"
   },
   "ninkc": {
@@ -8882,8 +8918,8 @@
    ],
    "ecart_m": 392,
    "score": 0.67,
-   "etat": "à vérifier",
-   "raison": "nom approchant seulement",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : point juste, OSM trouvait un homonyme",
    "sig": "Bibliothèque de la Part-Dieu|45.76070|4.85530"
   },
   "doua": {
@@ -8965,8 +9001,8 @@
    "nom": "Rock n'Eat",
    "quartier": "vieux",
    "point": [
-    45.774,
-    4.8085
+    45.770976,
+    4.811487
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -8977,9 +9013,13 @@
    ],
    "ecart_m": 408,
    "score": 0.67,
-   "etat": "à vérifier",
-   "raison": "nom approchant seulement",
-   "sig": "Rock n'Eat|45.77400|4.80850"
+   "etat": "corrigé",
+   "raison": "vérifié à la main (21/12/2026)",
+   "sig": "Rock n'Eat|45.77098|4.81149",
+   "ancien": [
+    45.774,
+    4.8085
+   ]
   },
   "rayonne": {
    "nom": "La Rayonne",
@@ -9008,8 +9048,8 @@
    "nom": "Le Petit Salon",
    "quartier": "confluence",
    "point": [
-    45.7365,
-    4.84
+    45.740817,
+    4.848825
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -9020,9 +9060,13 @@
    ],
    "ecart_m": 836,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
-   "sig": "Le Petit Salon|45.73650|4.84000"
+   "etat": "corrigé",
+   "raison": "vérifié à la main (21/12/2026)",
+   "sig": "Le Petit Salon|45.74082|4.84882",
+   "ancien": [
+    45.7365,
+    4.84
+   ]
   },
   "odeoncom": {
    "nom": "Comédie Odéon",
@@ -9059,8 +9103,8 @@
    ],
    "ecart_m": 262,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : point juste, OSM trouvait un homonyme",
    "sig": "Le Complexe|45.77000|4.83600"
   },
   "garcin": {
@@ -9121,8 +9165,8 @@
    "nom": "Cirque Imagine, Vaulx-en-Velin",
    "quartier": "vaulx",
    "point": [
-    45.7625,
-    4.918
+    45.762332,
+    4.924669
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -9133,9 +9177,13 @@
    ],
    "ecart_m": 518,
    "score": 0.5,
-   "etat": "à vérifier",
-   "raison": "nom approchant seulement",
-   "sig": "Cirque Imagine, Vaulx-en-Velin|45.76250|4.91800"
+   "etat": "corrigé",
+   "raison": "vérifié à la main (21/12/2026)",
+   "sig": "Cirque Imagine, Vaulx-en-Velin|45.76233|4.92467",
+   "ancien": [
+    45.7625,
+    4.918
+   ]
   },
   "guignolth": {
    "nom": "Théâtre la Maison de Guignol",
@@ -9352,8 +9400,8 @@
    "nom": "Marché du Lez",
    "quartier": "montpellier",
    "point": [
-    43.5967,
-    3.9007
+    43.592988,
+    3.905788
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -9364,9 +9412,13 @@
    ],
    "ecart_m": 582,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
-   "sig": "Marché du Lez|43.59670|3.90070"
+   "etat": "corrigé",
+   "raison": "vérifié à la main (21/12/2026)",
+   "sig": "Marché du Lez|43.59299|3.90579",
+   "ancien": [
+    43.5967,
+    3.9007
+   ]
   },
   "mp_zenith": {
    "nom": "Zénith Sud",
@@ -9453,8 +9505,8 @@
    ],
    "ecart_m": 291,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : point juste, OSM trouvait un homonyme",
    "sig": "Domaine d'O|43.63501|3.83572"
   },
   "mp_jardin_plantes": {
@@ -9573,8 +9625,8 @@
    ],
    "ecart_m": 8413,
    "score": 0.67,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : point juste, OSM trouvait un homonyme",
    "sig": "Temple de la rue de Maguelone|43.60575|3.88035"
   },
   "mp_jam": {
@@ -10266,8 +10318,8 @@
    ],
    "ecart_m": 21735,
    "score": 0.67,
-   "etat": "à vérifier",
-   "raison": "nom approchant seulement",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : point juste, OSM trouvait un homonyme",
    "sig": "Chapelle de l'Immaculée|47.21804|-1.54709"
   },
   "n_cathedrale": {
@@ -10807,8 +10859,8 @@
    ],
    "ecart_m": 7015,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : point juste, OSM trouvait un homonyme",
    "sig": "Parvis de l'Hôtel de Ville|48.85643|2.35253"
   },
   "p_jardin_des_tuileries": {
