@@ -53,7 +53,7 @@ CIBLES = {
     'bordeaux': {'centre': (44.8412, -0.5800), 'rayon': 30, 'communes': None, 'epci': '243300316'},  # place de la Comédie
     'nantes': {'centre': (47.2133, -1.5582), 'rayon': 30, 'communes': None, 'epci': '244400404'},  # place Royale
     # hors de France (OpenStreetMap), golfs seulement (demande de Christophe du 21/12/2026)
-    'londres': {'centre': (51.5074, -0.1278), 'rayon': 25, 'communes': None, 'source': 'osm', 'golf_seul': True},  # Trafalgar Square ; Grand Londres
+    'londres': {'centre': (51.5074, -0.1278), 'rayon': 15, 'communes': None, 'source': 'osm', 'golf_seul': True},  # Trafalgar Square ; Grand Londres
     'bruxelles': {'centre': (50.8467, 4.3525), 'rayon': 18, 'communes': None, 'source': 'osm', 'golf_seul': True},  # Grand-Place ; Région bruxelloise et proche périphérie
 }
 if len(sys.argv) > 1:
@@ -289,6 +289,12 @@ def construire_osm(cle, c):
         if not g.get('lat'):
             continue
         nom = t['name']
+        if c.get('golf_seul'):
+            if re.search(r"private|priv[ée]|footgolf|putting$|^(championship|old|new|coronation) course$", nom, re.I):
+                continue
+            nom = nom.split(' - ')[0].strip()  # un golf à plusieurs parcours = un seul lieu
+            if any(norm(x['n']) == norm(nom) for x in sites.values()):
+                continue
         if EXCLU.search(nom) or re.search(r'\b(spa|h[oô]tel|hotel|chalet|camping|r[ée]sidence|wellness|appartements?)\b', nom, re.I) or t.get('tourism'):
             continue
         ville = t.get('addr:city', '')
