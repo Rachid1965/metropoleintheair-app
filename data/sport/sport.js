@@ -7,7 +7,7 @@
 if(window.__itaSport)return;window.__itaSport=1;
 let C=window.ITA_SPORT||(typeof CFG!=='undefined'&&CFG&&CFG.key?{key:CFG.key,home:CFG.home,commune:CFG.commune}:null);
 // Guide MetropoleInTheAir (plusieurs métropoles) : la rubrique suit la métropole choisie ; seulement celles qui ont des données
-const MULTI=['lille','lyon','paris','strasbourg','toulouse','bordeaux','nantes','montpellier'];
+const MULTI=['lille','lyon','paris','strasbourg','toulouse','bordeaux','nantes','montpellier','londres','bruxelles'];
 const curM=()=>{const b=document.querySelector('#mets button[aria-pressed="true"]');let m=b&&b.dataset.m;if(!m)try{m=localStorage.getItem('ita-metro')}catch(e){}return m||''};
 const multi=!C;
 const BASE='https://app.metropoleintheair.com/data/sport/';

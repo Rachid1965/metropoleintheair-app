@@ -52,6 +52,9 @@ CIBLES = {
     'toulouse': {'centre': (43.6045, 1.4440), 'rayon': 30, 'communes': None, 'epci': '243100518'},  # Capitole
     'bordeaux': {'centre': (44.8412, -0.5800), 'rayon': 30, 'communes': None, 'epci': '243300316'},  # place de la Comédie
     'nantes': {'centre': (47.2133, -1.5582), 'rayon': 30, 'communes': None, 'epci': '244400404'},  # place Royale
+    # hors de France (OpenStreetMap), golfs seulement (demande de Christophe du 21/12/2026)
+    'londres': {'centre': (51.5074, -0.1278), 'rayon': 25, 'communes': None, 'source': 'osm', 'golf_seul': True},  # Trafalgar Square ; Grand Londres
+    'bruxelles': {'centre': (50.8467, 4.3525), 'rayon': 18, 'communes': None, 'source': 'osm', 'golf_seul': True},  # Grand-Place ; Région bruxelloise et proche périphérie
 }
 if len(sys.argv) > 1:
     CIBLES = {k: v for k, v in CIBLES.items() if k in sys.argv[1:]}
@@ -245,7 +248,10 @@ def construire_osm(cle, c):
     lat, lon = c['centre']
     r = int(c['rayon'] * 1000)
     a = f'(around:{r},{lat},{lon})'
-    q = (f'[out:json][timeout:120];('
+    if c.get('golf_seul'):
+        q = f'[out:json][timeout:120];(nwr{a}[leisure=golf_course][name];);out center tags;'
+    else:
+     q = (f'[out:json][timeout:120];('
          f'nwr{a}[leisure~"^(sports_centre|water_park|golf_course|ice_rink|horse_riding|fitness_centre|bowling_alley|trampoline_park|miniature_golf|high_ropes_course)$"][name];'
          f'nwr{a}[leisure=pitch][sport~"tennis|padel|squash|skateboard"][name];'
          f'nwr{a}[sport~"climbing|karting|swimming"][name];'
@@ -266,10 +272,12 @@ def construire_osm(cle, c):
     sites, stats = {}, {'elements': len(data.get('elements', [])), 'hors_type': 0, 'prive': 0}
     for e in data.get('elements', []):
         t = e.get('tags', {})
-        if t.get('access') in ('private', 'no', 'customers', 'members'):
+        if t.get('access') in (('private', 'no') if c.get('golf_seul') else ('private', 'no', 'customers', 'members')):
             stats['prive'] += 1
             continue
         cat = cat_osm(t)
+        if c.get('golf_seul') and cat != 'golf':
+            cat = None
         if cat in RETIREES:
             cat = None
         if cat == 'escalade' and t.get('leisure') not in ('sports_centre', 'high_ropes_course'):
