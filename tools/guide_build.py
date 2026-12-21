@@ -62,6 +62,13 @@ out += "(function(){var s=document.createElement('script');s.src='https://app.me
 # guide allégé (adopté par Christophe le 20/12/2026) : style posé tout de suite pour éviter un clignotement, puis data/guide/allege.js
 out += "(function(){var c=document.createElement('style');c.textContent='#q1,#q2,#frl,#temps-forts{display:none!important}';document.head.appendChild(c);var s=document.createElement('script');s.src='https://app.metropoleintheair.com/data/guide/allege.js';s.async=true;document.head.appendChild(s)})();\n"
 (D / 'guide-data.js').write_text(out, encoding='utf-8')
+# 21/12/2026 (Christophe) : l'appli ne charge que les traductions de sa langue (guide-data-fr.js… guide-data-es.js) ;
+# le site garde guide-data.js complet. Même contenu, seules les traductions des autres langues sont vides.
+_tr = g['TRAD']
+for _l in ('fr', 'en', 'nl', 'de', 'es'):
+    g['TRAD'] = {l: (_tr.get(l, {}) if l == _l else {}) for l in ('en', 'nl', 'de', 'es')}
+    (D / ('guide-data-%s.js' % _l)).write_text('window.ITA_G=' + json.dumps(g, ensure_ascii=False, separators=(',', ':')) + out[out.index(';\n'):], encoding='utf-8')
+g['TRAD'] = _tr
 import datetime
 (D / '_dernier_assemblage.txt').write_text(datetime.datetime.utcnow().strftime('%Y-%m-%d %H:%M UTC') + ' : %d rendez-vous Lille, %s\n' % (len(g['E']), ', '.join('%s %d' % (e, len(g['DS'][e]['E'])) for e in g['DS'])), encoding='utf-8')
 print('guide-data.js écrit : %d caractères, Lille %d, %s' % (len(out), len(g['E']), ', '.join('%s %d' % (e, len(g['DS'][e]['E'])) for e in g['DS'])))
