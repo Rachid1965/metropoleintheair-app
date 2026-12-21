@@ -45,6 +45,21 @@ def proche(a, b):
     return min(c / len(A), c / len(B)) if c else 0.0
 
 
+GENERIQUES = set('conservatoire place gymnase mediatheque bibliotheque eglise temple chapelle parc jardin stade piscine mairie hotel ville marche halle halles auditorium cinema musee gare port plage parvis square esplanade grand grande nouveau'.split())
+
+
+def generique(nom):
+    """Nom fait seulement de mots courants (« Conservatoire », « Place des Martyrs… ») : homonymes fréquents d'une ville à l'autre."""
+    m = mots(nom)
+    return not m or all(x in GENERIQUES or x.isdigit() for x in m) or (len(m) <= 2 and len(m & GENERIQUES) >= 1 and len(norm(nom)) < 14)
+
+
+def meme_ville(ed, c0, cand):
+    """Éditions faites de communes (Lille, Montpellier) : la commune OSM doit être celle du quartier."""
+    if ed not in ('lille', 'montpellier') or not cand[3]: return True
+    return norm(c0[0]) in norm(cand[3]) or norm(cand[3]) in norm(c0[0])
+
+
 def dist(a, b, c, d):
     p = math.pi / 180
     h = math.sin((c - a) * p / 2) ** 2 + math.cos(a * p) * math.cos(c * p) * math.sin((d - b) * p / 2) ** 2
@@ -90,6 +105,14 @@ def chercher(nom, lat0, lon0, ville):
     return out
 
 
+def place_txt(t, k, la, lo):
+    """Remplace les coordonnées du lieu k dans la clé P du texte JSON, sans toucher au reste."""
+    i = t.index('"P":')
+    m = re.compile(r'("%s"\s*:\s*\[\s*"(?:[^"\\]|\\.)*"\s*,\s*"[^"]*"\s*,\s*)(-?[\d.]+)(\s*,\s*)(-?[\d.]+)' % re.escape(k)).search(t, i)
+    if not m: raise ValueError('lieu introuvable dans le fichier : ' + k)
+    return t[:m.start(2)] + repr(la) + m.group(3) + repr(lo) + t[m.end(4):]
+
+
 def main():
     rap = json.loads(RAP.read_text('utf-8')) if RAP.exists() else {}
     faits = modifs = 0
@@ -100,7 +123,7 @@ def main():
         d = json.loads(f.read_text('utf-8'))
         P, C = d.get('P') or {}, d.get('C') or {}
         R = rap.setdefault(ed, {})
-        change = False
+        change = []
         for k, v in P.items():
             if not (isinstance(v, list) and len(v) >= 4 and isinstance(v[2], (int, float)) and isinstance(v[3], (int, float))): continue
             nom, q, la, lo = v[0], v[1], float(v[2]), float(v[3])
@@ -119,21 +142,22 @@ def main():
             e = {'nom': nom, 'quartier': q, 'point': [la, lo], 'vu': datetime.date.today().isoformat()}
             if best and proche(nom, best[0]) >= 0.5:
                 ecart = dist(la, lo, best[1], best[2])
-                e.update(osm=[best[0], round(best[1], 6), round(best[2], 6), best[4]], ecart_m=round(ecart), score=round(proche(nom, best[0]), 2))
+                e.update(osm=[best[0], round(best[1], 6), round(best[2], 6), best[4], best[3]], ecart_m=round(ecart), score=round(proche(nom, best[0]), 2))
                 autres = [c for c in cands if proche(nom, c[0]) >= 0.5 and dist(best[1], best[2], c[1], c[2]) > 400]
                 if ecart <= 250:
                     e['etat'] = 'ok'
-                elif proche(nom, best[0]) >= 0.8 and not autres and ecart < 20000:
+                elif proche(nom, best[0]) >= 0.8 and not autres and ecart < 3000 and not generique(nom) and meme_ville(ed, c0, best):
                     e['etat'] = 'corrigé'
                     if CORRIGER:
                         e['ancien'] = [la, lo]
                         v[2], v[3] = round(best[1], 6), round(best[2], 6)
                         e['point'] = [v[2], v[3]]
-                        change = True
+                        change.append((k, v[2], v[3]))
                         modifs += 1
                 else:
                     e['etat'] = 'à vérifier'
-                    e['raison'] = 'plusieurs lieux possibles' if autres else 'nom approchant seulement'
+                    e['raison'] = ('plusieurs lieux possibles' if autres else 'nom trop courant' if generique(nom) else
+                                   'écart de plus de 3 km' if ecart >= 3000 else 'autre commune' if not meme_ville(ed, c0, best) else 'nom approchant seulement')
             else:
                 e['etat'] = 'à vérifier'
                 e['raison'] = 'introuvable dans OpenStreetMap'
@@ -144,7 +168,11 @@ def main():
         for k in list(R):
             if k not in P: del R[k]
         if change:
-            f.write_text(json.dumps(d, ensure_ascii=False, separators=(',', ':')), 'utf-8')
+            t = f.read_text('utf-8')  # mise en page du fichier conservée : seules les coordonnées changent
+            for k, la, lo in change:
+                t = place_txt(t, k, la, lo)
+            json.loads(t)
+            f.write_text(t, 'utf-8')
     RAP.write_text(json.dumps(rap, ensure_ascii=False, indent=1), 'utf-8')
     print('\nLieux contrôlés à ce passage : %d ; points corrigés : %d' % (faits, modifs))
     print('Bilan : ' + ', '.join('%s %d' % kv for kv in resume.items()))

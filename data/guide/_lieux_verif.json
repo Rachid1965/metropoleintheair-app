@@ -577,8 +577,8 @@
    "nom": "Bien Public",
    "quartier": "bastide",
    "point": [
-    44.83699,
-    -0.55632
+    44.835122,
+    -0.551791
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -590,7 +590,11 @@
    "ecart_m": 413,
    "score": 1.0,
    "etat": "corrigé",
-   "sig": "Bien Public|44.83699|-0.55632"
+   "sig": "Bien Public|44.83512|-0.55179",
+   "ancien": [
+    44.83699,
+    -0.55632
+   ]
   },
   "b_lieucheri": {
    "nom": "Lieu Chéri",
@@ -627,8 +631,8 @@
    "nom": "Les Vivres de l'Art",
    "quartier": "bassins",
    "point": [
-    44.86976,
-    -0.54767
+    44.864248,
+    -0.549481
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -640,7 +644,11 @@
    "ecart_m": 629,
    "score": 1.0,
    "etat": "corrigé",
-   "sig": "Les Vivres de l'Art|44.86976|-0.54767"
+   "sig": "Les Vivres de l'Art|44.86425|-0.54948",
+   "ancien": [
+    44.86976,
+    -0.54767
+   ]
   },
   "b_hangards": {
    "nom": "Hangar DS",
@@ -670,8 +678,8 @@
    "nom": "La Dame",
    "quartier": "bassins",
    "point": [
-    44.864,
-    -0.5595
+    44.863804,
+    -0.555608
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -683,7 +691,11 @@
    "ecart_m": 308,
    "score": 1.0,
    "etat": "corrigé",
-   "sig": "La Dame|44.86400|-0.55950"
+   "sig": "La Dame|44.86380|-0.55561",
+   "ancien": [
+    44.864,
+    -0.5595
+   ]
   },
   "b_bocanova": {
    "nom": "La Boca Nova",
@@ -889,8 +901,8 @@
    "nom": "Maison Hannon",
    "quartier": "forest",
    "point": [
-    50.8237,
-    4.3556
+    50.820917,
+    4.352063
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -902,7 +914,11 @@
    "ecart_m": 397,
    "score": 1.0,
    "etat": "corrigé",
-   "sig": "Maison Hannon|50.82370|4.35560"
+   "sig": "Maison Hannon|50.82092|4.35206",
+   "ancien": [
+    50.8237,
+    4.3556
+   ]
   },
   "botanique": {
    "nom": "Le Botanique",
@@ -1947,8 +1963,8 @@
    "nom": "Wolubilis",
    "quartier": "cinquantenaire",
    "point": [
-    50.8461,
-    4.4205
+    50.848185,
+    4.438206
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -1960,7 +1976,11 @@
    "ecart_m": 1265,
    "score": 1.0,
    "etat": "corrigé",
-   "sig": "Wolubilis|50.84610|4.42050"
+   "sig": "Wolubilis|50.84819|4.43821",
+   "ancien": [
+    50.8461,
+    4.4205
+   ]
   },
   "volter": {
    "nom": "Comédie Royale Claude Volter",
@@ -2043,8 +2063,8 @@
    "nom": "Centre culturel d'Uccle",
    "quartier": "forest",
    "point": [
-    50.8031,
-    4.339
+    50.801134,
+    4.342402
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -2056,7 +2076,11 @@
    "ecart_m": 324,
    "score": 1.0,
    "etat": "corrigé",
-   "sig": "Centre culturel d'Uccle|50.80310|4.33900"
+   "sig": "Centre culturel d'Uccle|50.80113|4.34240",
+   "ancien": [
+    50.8031,
+    4.339
+   ]
   },
   "bronks": {
    "nom": "BRONKS",
@@ -2182,8 +2206,8 @@
    "nom": "LaVallée",
    "quartier": "kanal",
    "point": [
-    50.8595,
-    4.3345
+    50.858637,
+    4.342306
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -2195,7 +2219,11 @@
    "ecart_m": 556,
    "score": 1.0,
    "etat": "corrigé",
-   "sig": "LaVallée|50.85950|4.33450"
+   "sig": "LaVallée|50.85864|4.34231",
+   "ancien": [
+    50.8595,
+    4.3345
+   ]
   },
   "moustache": {
    "nom": "Madame Moustache",
@@ -2328,8 +2356,8 @@
    "nom": "Cardo Brussels",
    "quartier": "centre",
    "point": [
-    50.8555,
-    4.3535
+    50.856158,
+    4.357726
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -2341,14 +2369,18 @@
    "ecart_m": 306,
    "score": 1.0,
    "etat": "corrigé",
-   "sig": "Cardo Brussels|50.85550|4.35350"
+   "sig": "Cardo Brussels|50.85616|4.35773",
+   "ancien": [
+    50.8555,
+    4.3535
+   ]
   },
   "studioempain": {
    "nom": "Studio Empain",
    "quartier": "centre",
    "point": [
-    50.85,
-    4.363
+    50.849172,
+    4.366492
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -2360,7 +2392,11 @@
    "ecart_m": 262,
    "score": 1.0,
    "etat": "corrigé",
-   "sig": "Studio Empain|50.85000|4.36300"
+   "sig": "Studio Empain|50.84917|4.36649",
+   "ancien": [
+    50.85,
+    4.363
+   ]
   },
   "flageyp": {
    "nom": "Place Flagey",
@@ -2488,8 +2524,9 @@
    ],
    "ecart_m": 2654,
    "score": 1.0,
-   "etat": "corrigé",
-   "sig": "Place des Martyrs de la Résistance|50.67428|3.14665"
+   "etat": "à vérifier",
+   "sig": "Place des Martyrs de la Résistance|50.67428|3.14665",
+   "raison": "autre commune"
   },
   "croix_liberte": {
    "nom": "Place de la Liberté (marché Saint-Pierre)",
@@ -3018,8 +3055,8 @@
    "nom": "Vélodrome André-Pétrieux",
    "quartier": "roubaix",
    "point": [
-    50.6842,
-    3.2018
+    50.678111,
+    3.205546
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -3031,7 +3068,11 @@
    "ecart_m": 727,
    "score": 1.0,
    "etat": "corrigé",
-   "sig": "Vélodrome André-Pétrieux|50.68420|3.20180"
+   "sig": "Vélodrome André-Pétrieux|50.67811|3.20555",
+   "ancien": [
+    50.6842,
+    3.2018
+   ]
   },
   "n_lille_et_toute_la_metr": {
    "nom": "Lille et toute la métropole",
@@ -3080,8 +3121,8 @@
    "nom": "Hippodrome Serge-Charles",
    "quartier": "marcq",
    "point": [
-    50.66439,
-    3.08838
+    50.667065,
+    3.093616
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -3093,7 +3134,11 @@
    "ecart_m": 474,
    "score": 1.0,
    "etat": "corrigé",
-   "sig": "Hippodrome Serge-Charles|50.66439|3.08838"
+   "sig": "Hippodrome Serge-Charles|50.66707|3.09362",
+   "ancien": [
+    50.66439,
+    3.08838
+   ]
   },
   "dansecrea": {
    "nom": "Danse Création",
@@ -3501,8 +3546,9 @@
    ],
    "ecart_m": 4171,
    "score": 1.0,
-   "etat": "corrigé",
-   "sig": "Conservatoire|50.68699|3.16949"
+   "etat": "à vérifier",
+   "sig": "Conservatoire|50.68699|3.16949",
+   "raison": "écart de plus de 3 km"
   },
   "sportcube": {
    "nom": "Sportcube",
@@ -4054,8 +4100,8 @@
    "nom": "La Bulle Café",
    "quartier": "lille",
    "point": [
-    50.62088,
-    3.06594
+    50.622852,
+    3.068194
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -4067,7 +4113,11 @@
    "ecart_m": 271,
    "score": 1.0,
    "etat": "corrigé",
-   "sig": "La Bulle Café|50.62088|3.06594"
+   "sig": "La Bulle Café|50.62285|3.06819",
+   "ancien": [
+    50.62088,
+    3.06594
+   ]
   },
   "flowlille": {
    "nom": "Le Flow",
@@ -4724,8 +4774,8 @@
    "nom": "Royal Botanic Gardens, Kew",
    "quartier": "west",
    "point": [
-    51.48329,
-    -0.29309
+    51.478197,
+    -0.296886
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -4737,7 +4787,11 @@
    "ecart_m": 624,
    "score": 1.0,
    "etat": "corrigé",
-   "sig": "Royal Botanic Gardens, Kew|51.48329|-0.29309"
+   "sig": "Royal Botanic Gardens, Kew|51.47820|-0.29689",
+   "ancien": [
+    51.48329,
+    -0.29309
+   ]
   },
   "p_the_o2": {
    "nom": "The O2",
@@ -6112,8 +6166,8 @@
    "nom": "London Eye",
    "quartier": "westminster",
    "point": [
-    51.50086,
-    -0.11944
+    51.503342,
+    -0.119677
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -6125,7 +6179,11 @@
    "ecart_m": 276,
    "score": 1.0,
    "etat": "corrigé",
-   "sig": "London Eye|51.50086|-0.11944"
+   "sig": "London Eye|51.50334|-0.11968",
+   "ancien": [
+    51.50086,
+    -0.11944
+   ]
   },
   "p_london_bridge_city": {
    "nom": "London Bridge City",
@@ -6283,8 +6341,8 @@
    "nom": "Brick Lane Music Hall",
    "quartier": "greenwich",
    "point": [
-    51.5025,
-    0.029
+    51.502682,
+    0.042932
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -6296,7 +6354,11 @@
    "ecart_m": 965,
    "score": 1.0,
    "etat": "corrigé",
-   "sig": "Brick Lane Music Hall|51.50250|0.02900"
+   "sig": "Brick Lane Music Hall|51.50268|0.04293",
+   "ancien": [
+    51.5025,
+    0.029
+   ]
   },
   "p_swkplay": {
    "nom": "Southwark Playhouse Borough",
@@ -6518,8 +6580,8 @@
    "nom": "Studio 338",
    "quartier": "greenwich",
    "point": [
-    51.493,
-    0.008
+    51.495488,
+    0.004764
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -6531,7 +6593,11 @@
    "ecart_m": 356,
    "score": 1.0,
    "etat": "corrigé",
-   "sig": "Studio 338|51.49300|0.00800"
+   "sig": "Studio 338|51.49549|0.00476",
+   "ancien": [
+    51.493,
+    0.008
+   ]
   },
   "p_steelyard": {
    "nom": "The Steel Yard",
@@ -6556,8 +6622,8 @@
    "nom": "Drumsheds",
    "quartier": "camden",
    "point": [
-    51.6155,
-    -0.048
+    51.608052,
+    -0.046878
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -6569,7 +6635,11 @@
    "ecart_m": 832,
    "score": 1.0,
    "etat": "corrigé",
-   "sig": "Drumsheds|51.61550|-0.04800"
+   "sig": "Drumsheds|51.60805|-0.04688",
+   "ancien": [
+    51.6155,
+    -0.048
+   ]
   },
   "p_colour": {
    "nom": "Colour Factory",
@@ -6594,8 +6664,8 @@
    "nom": "The Cause",
    "quartier": "greenwich",
    "point": [
-    51.506,
-    0.025
+    51.504418,
+    0.016878
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -6607,7 +6677,11 @@
    "ecart_m": 589,
    "score": 1.0,
    "etat": "corrigé",
-   "sig": "The Cause|51.50600|0.02500"
+   "sig": "The Cause|51.50442|0.01688",
+   "ancien": [
+    51.506,
+    0.025
+   ]
   },
   "p_fold": {
    "nom": "FOLD",
@@ -7372,8 +7446,8 @@
    "nom": "ABBA Arena",
    "quartier": "east",
    "point": [
-    51.5285,
-    -0.0065
+    51.532891,
+    -0.013506
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -7385,7 +7459,11 @@
    "ecart_m": 688,
    "score": 1.0,
    "etat": "corrigé",
-   "sig": "ABBA Arena|51.52850|-0.00650"
+   "sig": "ABBA Arena|51.53289|-0.01351",
+   "ancien": [
+    51.5285,
+    -0.0065
+   ]
   },
   "p_orng": {
    "nom": "Old Royal Naval College",
@@ -7721,8 +7799,8 @@
    "nom": "À Thou Bout d'Chant",
    "quartier": "presquile",
    "point": [
-    45.7698,
-    4.8327
+    45.770221,
+    4.836458
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -7734,7 +7812,11 @@
    "ecart_m": 295,
    "score": 1.0,
    "etat": "corrigé",
-   "sig": "À Thou Bout d'Chant|45.76980|4.83270"
+   "sig": "À Thou Bout d'Chant|45.77022|4.83646",
+   "ancien": [
+    45.7698,
+    4.8327
+   ]
   },
   "rancy": {
    "nom": "MPT Les Rancy",
@@ -8381,8 +8463,8 @@
    "nom": "Halle Tony Garnier",
    "quartier": "confluence",
    "point": [
-    45.733,
-    4.827
+    45.731756,
+    4.822838
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -8394,7 +8476,11 @@
    "ecart_m": 351,
    "score": 1.0,
    "etat": "corrigé",
-   "sig": "Halle Tony Garnier|45.73300|4.82700"
+   "sig": "Halle Tony Garnier|45.73176|4.82284",
+   "ancien": [
+    45.733,
+    4.827
+   ]
   },
   "institut": {
    "nom": "Institut Lumière",
@@ -8457,8 +8543,8 @@
    "nom": "LDLC Arena",
    "quartier": "decines",
    "point": [
-    45.763,
-    4.98
+    45.769518,
+    4.979946
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -8470,7 +8556,11 @@
    "ecart_m": 725,
    "score": 1.0,
    "etat": "corrigé",
-   "sig": "LDLC Arena|45.76300|4.98000"
+   "sig": "LDLC Arena|45.76952|4.97995",
+   "ancien": [
+    45.763,
+    4.98
+   ]
   },
   "tnp": {
    "nom": "Théâtre National Populaire (TNP)",
@@ -8546,15 +8636,16 @@
    ],
    "ecart_m": 6602,
    "score": 1.0,
-   "etat": "corrigé",
-   "sig": "Salle Victor Hugo|45.76786|4.85079"
+   "etat": "à vérifier",
+   "sig": "Salle Victor Hugo|45.76786|4.85079",
+   "raison": "écart de plus de 3 km"
   },
   "ileo": {
    "nom": "L'Île Ô",
    "quartier": "presquile",
    "point": [
-    45.7452,
-    4.842
+    45.747503,
+    4.83254
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -8566,7 +8657,11 @@
    "ecart_m": 777,
    "score": 1.0,
    "etat": "corrigé",
-   "sig": "L'Île Ô|45.74520|4.84200"
+   "sig": "L'Île Ô|45.74750|4.83254",
+   "ancien": [
+    45.7452,
+    4.842
+   ]
   },
   "acte2": {
    "nom": "Acte 2 Théâtre",
@@ -8890,8 +8985,8 @@
    "nom": "La Rayonne",
    "quartier": "villeurbanne",
    "point": [
-    45.762,
-    4.908
+    45.756954,
+    4.917029
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -8903,7 +8998,11 @@
    "ecart_m": 897,
    "score": 1.0,
    "etat": "corrigé",
-   "sig": "La Rayonne|45.76200|4.90800"
+   "sig": "La Rayonne|45.75695|4.91703",
+   "ancien": [
+    45.762,
+    4.908
+   ]
   },
   "petitsalon": {
    "nom": "Le Petit Salon",
@@ -8968,8 +9067,8 @@
    "nom": "Salle Paul Garcin",
    "quartier": "presquile",
    "point": [
-    45.7705,
-    4.83
+    45.770597,
+    4.824798
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -8981,7 +9080,11 @@
    "ecart_m": 404,
    "score": 1.0,
    "etat": "corrigé",
-   "sig": "Salle Paul Garcin|45.77050|4.83000"
+   "sig": "Salle Paul Garcin|45.77060|4.82480",
+   "ancien": [
+    45.7705,
+    4.83
+   ]
   },
   "sacrepentes": {
    "nom": "Le Sacré Cœur des Pentes",
@@ -10228,8 +10331,8 @@
    "nom": "Macadam",
    "quartier": "chantenay",
    "point": [
-    47.1985,
-    -1.585
+    47.197367,
+    -1.589059
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -10241,14 +10344,18 @@
    "ecart_m": 331,
    "score": 1.0,
    "etat": "corrigé",
-   "sig": "Macadam|47.19850|-1.58500"
+   "sig": "Macadam|47.19737|-1.58906",
+   "ancien": [
+    47.1985,
+    -1.585
+   ]
   },
   "n_co2": {
    "nom": "CO2 Club Origin",
    "quartier": "chantenay",
    "point": [
-    47.198,
-    -1.582
+    47.19769,
+    -1.586118
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -10260,14 +10367,18 @@
    "ecart_m": 313,
    "score": 1.0,
    "etat": "corrigé",
-   "sig": "CO2 Club Origin|47.19800|-1.58200"
+   "sig": "CO2 Club Origin|47.19769|-1.58612",
+   "ancien": [
+    47.198,
+    -1.582
+   ]
   },
   "n_agronaute": {
    "nom": "L'Agronaute",
    "quartier": "ile",
    "point": [
-    47.201,
-    -1.556
+    47.200118,
+    -1.564442
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -10279,7 +10390,11 @@
    "ecart_m": 645,
    "score": 1.0,
    "etat": "corrigé",
-   "sig": "L'Agronaute|47.20100|-1.55600"
+   "sig": "L'Agronaute|47.20012|-1.56444",
+   "ancien": [
+    47.201,
+    -1.556
+   ]
   },
   "n_lab": {
    "nom": "Little Atlantique Brewery (LAB)",
@@ -10323,8 +10438,8 @@
    "nom": "ZAW",
    "quartier": "chateau",
    "point": [
-    47.2172,
-    -1.5345
+    47.217397,
+    -1.542721
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -10336,14 +10451,18 @@
    "ecart_m": 621,
    "score": 1.0,
    "etat": "corrigé",
-   "sig": "ZAW|47.21720|-1.53450"
+   "sig": "ZAW|47.21740|-1.54272",
+   "ancien": [
+    47.2172,
+    -1.5345
+   ]
   },
   "n_beaulieu": {
    "nom": "Palais des sports de Beaulieu",
    "quartier": "ile",
    "point": [
-    47.2065,
-    -1.5335
+    47.209582,
+    -1.53653
    ],
    "vu": "2026-12-21",
    "osm": [
@@ -10355,7 +10474,11 @@
    "ecart_m": 412,
    "score": 1.0,
    "etat": "corrigé",
-   "sig": "Palais des sports de Beaulieu|47.20650|-1.53350"
+   "sig": "Palais des sports de Beaulieu|47.20958|-1.53653",
+   "ancien": [
+    47.2065,
+    -1.5335
+   ]
   },
   "n_carriere": {
    "nom": "La Carrière (Saint-Herblain)",
