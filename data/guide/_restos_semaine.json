@@ -2268,5 +2268,122 @@
     ]
    ]
   }
+ },
+ "montpellier": {
+  "du": "2026-12-21",
+  "au": "2026-12-27",
+  "C": {
+   "montpellier": [
+    [
+     "L'Artichaut",
+     "15 bis rue Saint-Firmin",
+     "Cuisine de saison autour du marché, préparations maison et vins de la région, dans l'Écusson. Bib Gourmand du Guide Michelin. Fermé dimanche et lundi, le soir seulement le mercredi.",
+     "Seasonal market cooking, house-made dishes and regional wines in the old town (Écusson). Michelin Guide Bib Gourmand. Closed Sunday and Monday; dinner only on Wednesday.",
+     "Seizoenskeuken rond de markt, alles huisgemaakt, met wijnen uit de streek, in de oude stad (Écusson). Bib Gourmand in de Michelin-gids. Gesloten op zondag en maandag; woensdag alleen 's avonds.",
+     "Marktfrische Saisonküche, alles hausgemacht, mit Weinen aus der Region, in der Altstadt (Écusson). Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen, mittwochs nur abends.",
+     "Cocina de temporada de mercado, todo casero y vinos de la región, en el casco antiguo (Écusson). Bib Gourmand de la Guía Michelin. Cierra domingo y lunes; el miércoles solo cena.",
+     null,
+     null
+    ],
+    [
+     "La Canourgue",
+     "Place de la Canourgue (Hôtel Richer de Belleval)",
+     "Le bistrot des frères Pourcel, sous la verrière de la cour de l'hôtel Richer de Belleval : plats traditionnels revisités. Sélection du Guide Michelin. Ouvert tous les jours.",
+     "The Pourcel brothers' bistro under the glass roof of the Hôtel Richer de Belleval courtyard: traditional dishes with a creative twist. Michelin Guide selection. Open every day.",
+     "De bistro van de gebroeders Pourcel, onder het glazen dak van de binnenplaats van het Hôtel Richer de Belleval: traditionele gerechten in een nieuw jasje. Michelin-selectie. Elke dag open.",
+     "Das Bistro der Brüder Pourcel unter dem Glasdach im Innenhof des Hôtel Richer de Belleval: traditionelle Gerichte, neu interpretiert. Auswahl des Guide Michelin. Täglich geöffnet.",
+     "El bistró de los hermanos Pourcel, bajo la cristalera del patio del Hôtel Richer de Belleval: platos tradicionales reinventados. Selección de la Guía Michelin. Abierto todos los días.",
+     43.6118097,
+     3.8747902
+    ],
+    [
+     "Bistro Urbain",
+     "5 rue Alexandre-Cabanel",
+     "Grand bistrot lumineux du centre, cuisine moderne qui fait la part belle aux légumes, menu surprise selon les maraîchers. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+     "Large, bright bistro in the centre, modern cooking that puts vegetables first, with a surprise menu based on what the growers bring. Michelin Guide selection. Closed Sunday and Monday.",
+     "Grote, lichte bistro in het centrum, moderne keuken met de nadruk op groenten en een verrassingsmenu volgens de tuinders. Michelin-selectie. Gesloten op zondag en maandag.",
+     "Großes, helles Bistro im Zentrum, moderne Küche mit viel Gemüse und Überraschungsmenü je nach Angebot der Gemüsebauern. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+     "Bistró amplio y luminoso del centro, cocina moderna centrada en las verduras, con menú sorpresa según los hortelanos. Selección de la Guía Michelin. Cierra domingo y lunes.",
+     43.608369,
+     3.8733614
+    ],
+    [
+     "Umami – La Dame de Séoul",
+     "3 rue de l'Ancien-Courrier",
+     "Bistrot franco-coréen de l'Écusson : bibimbap, barbecue coréen et carte souvent renouvelée. Sélection du Guide Michelin. Fermé dimanche et lundi, le soir seulement mardi et mercredi.",
+     "French-Korean bistro in the old town: bibimbap, Korean barbecue and a menu that changes often. Michelin Guide selection. Closed Sunday and Monday; dinner only on Tuesday and Wednesday.",
+     "Frans-Koreaanse bistro in de oude stad: bibimbap, Koreaanse barbecue en een vaak wisselende kaart. Michelin-selectie. Gesloten op zondag en maandag; dinsdag en woensdag alleen 's avonds.",
+     "Französisch-koreanisches Bistro in der Altstadt: Bibimbap, koreanisches Barbecue und oft wechselnde Karte. Auswahl des Guide Michelin. Sonntag und Montag geschlossen, Di. und Mi. nur abends.",
+     "Bistró franco-coreano en el casco antiguo: bibimbap, barbacoa coreana y carta que cambia a menudo. Selección de la Guía Michelin. Cierra domingo y lunes; martes y miércoles solo cena.",
+     43.609508,
+     3.875633
+    ]
+   ],
+   "castelnau": [
+    [
+     "Marcelle – Domaine de Verchant",
+     "1 boulevard Philippe-Lamour",
+     "À l'entrée du domaine de Verchant, une cuisine méditerranéenne nourrie par le potager du domaine. Sélection du Guide Michelin. Fermé dimanche et lundi, le soir seulement mardi et mercredi.",
+     "At the entrance to the Domaine de Verchant, Mediterranean cooking fed by the estate's kitchen garden. Michelin Guide selection. Closed Sunday and Monday; dinner only on Tuesday and Wednesday.",
+     "Bij de ingang van het Domaine de Verchant, mediterrane keuken met groenten uit de eigen moestuin. Michelin-selectie. Gesloten op zondag en maandag; dinsdag en woensdag alleen 's avonds.",
+     "Am Eingang der Domaine de Verchant, mediterrane Küche mit Gemüse aus dem eigenen Garten. Auswahl des Guide Michelin. Sonntag und Montag geschlossen, Di. und Mi. nur abends.",
+     "A la entrada del Domaine de Verchant, cocina mediterránea con productos de su propio huerto. Selección de la Guía Michelin. Cierra domingo y lunes; martes y miércoles solo cena.",
+     43.6252365,
+     3.9215376
+    ]
+   ],
+   "lattes": [
+    [
+     "Le Temps d'Aime",
+     "2 rue des Consuls",
+     "Adresse familiale, père et fils, au bord de la marina de Port Ariane : ardoise du marché renouvelée chaque semaine. Bib Gourmand du Guide Michelin. Fermé le lundi.",
+     "Family-run (father and son) by the Port Ariane marina, with a market menu that changes every week. Michelin Guide Bib Gourmand. Closed on Monday.",
+     "Familiezaak van vader en zoon aan de jachthaven Port Ariane, met een marktkaart die elke week wisselt. Bib Gourmand in de Michelin-gids. Gesloten op maandag.",
+     "Familienbetrieb von Vater und Sohn am Yachthafen Port Ariane, Marktkarte jede Woche neu. Bib Gourmand im Guide Michelin. Montags geschlossen.",
+     "Negocio familiar de padre e hijo junto al puerto deportivo de Port Ariane, con carta de mercado que cambia cada semana. Bib Gourmand de la Guía Michelin. Cierra el lunes.",
+     43.5727527,
+     3.8982964
+    ]
+   ],
+   "laverune": [
+    [
+     "La Table de Biar",
+     "Chemin du Mas-de-Biar",
+     "Dans un ancien chai du domaine de Biar, demeure du XVIIIe siècle : cuisine de saison en menus surprise. Sélection du Guide Michelin. Fermé le lundi.",
+     "In a former wine store on the 18th-century Domaine de Biar: seasonal cooking served as surprise tasting menus. Michelin Guide selection. Closed on Monday.",
+     "In een voormalige wijnkelder van het 18e-eeuwse Domaine de Biar: seizoenskeuken met verrassingsmenu's. Michelin-selectie. Gesloten op maandag.",
+     "In einem alten Weinkeller der Domaine de Biar aus dem 18. Jahrhundert: Saisonküche als Überraschungsmenü. Auswahl des Guide Michelin. Montags geschlossen.",
+     "En una antigua bodega del Domaine de Biar, del siglo XVIII: cocina de temporada en menús sorpresa. Selección de la Guía Michelin. Cierra el lunes.",
+     43.5969241,
+     3.8145258
+    ]
+   ],
+   "palavas": [
+    [
+     "Le Saint-Georges",
+     "4 boulevard Maréchal-Foch",
+     "Près du casino, une cuisine régionale généreuse et lumineuse, accueil chaleureux. Bib Gourmand du Guide Michelin. Fermé lundi et mardi, le midi seulement le dimanche.",
+     "Near the casino, generous and bright regional cooking with a warm welcome. Michelin Guide Bib Gourmand. Closed Monday and Tuesday; lunch only on Sunday.",
+     "Vlak bij het casino, royale en lichte streekkeuken met een warm onthaal. Bib Gourmand in de Michelin-gids. Gesloten op maandag en dinsdag; zondag alleen 's middags.",
+     "Nahe dem Casino, großzügige, helle Regionalküche und herzlicher Empfang. Bib Gourmand im Guide Michelin. Montag und Dienstag geschlossen, sonntags nur mittags.",
+     "Cerca del casino, cocina regional generosa y luminosa, con una acogida cálida. Bib Gourmand de la Guía Michelin. Cierra lunes y martes; el domingo solo a mediodía.",
+     43.5265905,
+     3.9312468
+    ]
+   ],
+   "stgely": [
+    [
+     "Le Clos des Oliviers",
+     "53 rue de l'Aven",
+     "Salle rénovée, grande terrasse sous les canisses et vins choisis avec le caviste voisin. Sélection du Guide Michelin. Fermé le lundi, le midi seulement le dimanche.",
+     "Renovated dining room, a large terrace under reed shades and wines chosen with the wine shop next door. Michelin Guide selection. Closed on Monday; lunch only on Sunday.",
+     "Gerenoveerde zaal, groot terras onder rietmatten en wijnen gekozen met de wijnhandel ernaast. Michelin-selectie. Gesloten op maandag; zondag alleen 's middags.",
+     "Renovierter Speiseraum, große Terrasse unter Schilfmatten, Weine mit dem Weinhändler nebenan ausgewählt. Auswahl des Guide Michelin. Montags geschlossen, sonntags nur mittags.",
+     "Sala renovada, gran terraza bajo cañizos y vinos elegidos con la vinoteca de al lado. Selección de la Guía Michelin. Cierra el lunes; el domingo solo a mediodía.",
+     43.6782203,
+     3.8154505
+    ]
+   ]
+  }
  }
 }
