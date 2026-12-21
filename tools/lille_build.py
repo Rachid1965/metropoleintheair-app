@@ -85,7 +85,7 @@ p = rep(p, "location.pathname+(m==='lille'?", "location.pathname.replace(/index\
 fin = ''.join(f'<script src="{x}" defer></script>\n' for x in ('recherche_haut.js', '/data/guide/recherche.js', 'recherche_tout.js', '/data/guide/duree.js', '/data/guide/allege.js'))
 p = rep(p, '<!--GUIDE:END-->', '<!--GUIDE:END-->\n' + fin)
 # rubrique « Sport et loisirs » (data/sport/sport.js, données data/sport/lille.json)
-p = rep(p, '</body>', '<script>window.ITA_SPORT={key:"lille",home:[50.6369,3.0635],commune:"Lille"}</script><script src="/data/sport/sport.js" defer></script>\n</body>')
+p = rep(p, '</body>', '<script>window.ITA_SPORT={key:"lille",home:[50.6369,3.0635],commune:"Lille"}</script><script src="/data/sport/sport.js?v=7" defer></script>\n</body>')
 p = rep(p, 'r[7],r[8]||1,', 'r[7],r[8]===0?0:(r[8]||1),')  # ajouts vérifiés à la main : pas de mention DATAtourisme
 # doublons : même règle que le guide (même commune, ou à moins de 1,5 km) ; en plus, deux ajouts vérifiés à la main à des heures différentes sont deux séances
 p = rep(p, "&&(pr(t)||r[7]!=='cine'&&MT2(t,r)))", "&&(pr(t)||r[7]!=='cine'&&MT2(t,r))&&!(t[3]===0&&r[8]===0&&t[2]!==r[1]))")
