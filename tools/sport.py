@@ -103,6 +103,23 @@ def categorie(f, t):
 STRICT = {'raquettes', 'forme', 'libre', 'piscine'}
 EXCLU = re.compile(r"\b(coll[eè]ge|lyc[ée]e|[ée]cole|groupe scolaire|epsm|h[oô]pital|clinique|caserne|centre p[ée]nitentiaire|maison d.arr[eê]t|"
                    r"ehpad|ime\b|iem\b|r[ée]sidence s[ée]niors?|universit[ée]|staps|creps)", re.I)
+# Resserrage (21/12/2026, Christophe : « sinon trop d'info ») : catégories retirées et tri plus strict
+RETIREES = {'libre', 'forme'}  # city-stades / fitness en accès libre, salles de forme : listes longues et peu utiles pour une sortie
+EQUI_OK = re.compile(r"centre [ée]questre|poney|club hippique|[ée]quitation|[ée]questre|[ée]curie|ranch|cheval|chevaux|haras|attelage|manège|manege", re.I)
+EQUI_NON = re.compile(r"pension|[ée]levage|particulier|priv[ée]", re.I)
+GYM = re.compile(r"gymnase|complexe sportif|salle (de sport|des sports|omnisports|polyvalente|municipale)|halle des sports|palais des sports|cosec", re.I)
+
+
+def garder(cat, nom, t):
+    if cat in RETIREES:
+        return False
+    if cat == 'equitation':
+        return (t == 'Structure de tourisme équestre' or bool(EQUI_OK.search(nom))) and not EQUI_NON.search(nom)
+    if cat == 'escalade' and t == "Structure Artificielle d'Escalade" and GYM.search(nom):
+        return False
+    return True
+
+
 PETITS = {'de', 'du', 'des', 'la', 'le', 'les', 'et', 'à', 'au', 'aux', "d'", "l'", 'sur', 'en'}
 
 
@@ -153,6 +170,9 @@ def construire(cle, c):
             stats['non_public'] += 1
             continue
         nom = r.get('inst_nom') or r.get('equip_nom') or ''
+        if not garder(cat, nom, r.get('equip_type_name') or ''):
+            stats['resserre'] = stats.get('resserre', 0) + 1
+            continue
         if EXCLU.search(nom):
             stats['exclus_nom'] += 1
             continue
@@ -250,6 +270,8 @@ def construire_osm(cle, c):
             stats['prive'] += 1
             continue
         cat = cat_osm(t)
+        if cat in RETIREES:
+            cat = None
         if not cat:
             stats['hors_type'] += 1
             continue
