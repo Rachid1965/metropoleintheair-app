@@ -336,7 +336,7 @@ function card(e,i,showDate){const UNTIL={fr:"Jusqu'au ",en:'Until ',nl:'Tot ',de
  const map=typeof e.lat==='number'?`https://www.google.com/maps/dir/?api=1&destination=${e.lat},${e.lng}`:`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(where||'Martigny')}`;
  const ttl=(L==='en'&&e.en)||(L==='nl'&&e.nl)||(L==='de'&&e.de)||(L==='es'&&e.es)||e.t;
  return `<div class="card"><div class="k">${esc(T(TYPES[e.type]||'Sortie'))}${e.kids?'<span class="b">'+T('Enfants')+'</span>':''}${(e.free||/gratuit/i.test(e.price))?'<span class="b f">'+T('Gratuit')+'</span>':''}</div>
- <div class="n">${esc(ttl)}</div><div class="m">${esc(when)}${when?'<br>':''}📍 ${esc(where)}${esc(dist)}${stn}${e.price&&!/^gratuit$/i.test(e.price)?'<br>💶 '+esc(T(e.price)):''}${e.desc?'<br>'+esc(e.desc):''}</div>
+ <div class="n">${esc(ttl)}</div><div class="m">${esc(when)}${when?'<br>':''}📍 ${esc(where)}${esc(dist)}${stn}${e.price&&!/^gratuit$/i.test(e.price)?'<br>🎟️ '+esc(T(e.price)):''}${e.desc?'<br>'+esc(e.desc):''}</div>
  <div class="acts"><a href="${map}" target="_blank" rel="noopener">${T('🧭 Y aller')}</a><button type="button" data-ics="${i}">${T('📅 Ajouter à mon agenda')}</button></div>
  ${e.src?`<div class="src">${T('Source : ')}${esc(T(e.src).replace(/^OpenAgenda – /,'OpenAgenda · '))}</div>`:''}</div>`}
 const TORDER=['spec','fete','atel','expo','cine','sport'],TICON={spec:'🎭',fete:'🎉',atel:'✂️',expo:'🖼️',cine:'🎬',sport:'⚽'},TPL={spec:'Spectacles & concerts',fete:'Fêtes & marchés',atel:'Ateliers',expo:'Expositions',cine:'Cinéma',sport:'Sport'};
