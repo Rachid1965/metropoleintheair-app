@@ -195,7 +195,7 @@ function mkDict(){const c=CFG.commune,de=CFG.de,a=CFG.a;const d={
   "Spectacles, concerts, expos, fêtes, sorties en famille… à Niort et tout autour.":["Shows, concerts, exhibitions, fairs, family outings… in Niort and all around.","Voorstellingen, concerten, tentoonstellingen, feesten, uitjes met het gezin… in Niort en omgeving."],
  "Les temps forts des 10 prochains jours aux alentours, du plus proche au plus loin.":["Highlights of the next 10 days nearby, nearest first.","Hoogtepunten van de komende 10 dagen in de omgeving, de dichtstbijzijnde eerst."],
  "Proposer un événement":["Suggest an event","Een evenement voorstellen"],"gratuit":["free","gratis"],
- "Association, commerçant, école, habitant : votre rendez-vous a sa place ici. Il est publié gratuitement, après vérification.":["Club, shop, school or resident: your event belongs here. It is published for free, after a check.","Vereniging, winkelier, school of bewoner: uw evenement hoort hier. Het wordt gratis gepubliceerd, na controle."],
+ "Association, commerçant, école, habitant : votre événement a sa place ici. Il est publié gratuitement, après vérification.":["Club, shop, school or resident: your event belongs here. It is published for free, after a check.","Vereniging, winkelier, school of bewoner: uw evenement hoort hier. Het wordt gratis gepubliceerd, na controle."],
  "Nom de l'événement *":["Event name *","Naam van het evenement *"],"Date *":["Date *","Datum *"],"Heure":["Time","Uur"],
  "Date de fin (si plusieurs jours)":["End date (if several days)","Einddatum (bij meerdere dagen)"],"Lieu et adresse *":["Venue and address *","Plaats en adres *"],
  "Type":["Type","Soort"],"Spectacle, concert":["Show, concert","Voorstelling, concert"],"Fête, marché, brocante":["Fair, market, flea market","Feest, markt, rommelmarkt"],
@@ -251,7 +251,7 @@ function mkDict(){const c=CFG.commune,de=CFG.de,a=CFG.a;const d={
  "Les temps forts des 10 prochains jours dans la métropole, du plus proche au plus loin.":["Höhepunkte der nächsten 10 Tage in der Metropole, die nächsten zuerst.","Lo más destacado de los próximos 10 días en la metrópolis, de lo más cercano a lo más lejano."],
  "Les temps forts des 10 prochains jours aux alentours, du plus proche au plus loin.":["Höhepunkte der nächsten 10 Tage in der Umgebung, die nächsten zuerst.","Lo más destacado de los próximos 10 días en los alrededores, de lo más cercano a lo más lejano."],
  "Proposer un événement":["Veranstaltung vorschlagen","Proponer un evento"],"gratuit":["kostenlos","gratis"],
- "Association, commerçant, école, habitant : votre rendez-vous a sa place ici. Il est publié gratuitement, après vérification.":["Verein, Geschäft, Schule oder Einwohner: Ihre Veranstaltung gehört hierher. Sie wird nach Prüfung kostenlos veröffentlicht.","Asociación, comercio, escuela o vecino: su evento tiene su sitio aquí. Se publica gratis, tras una comprobación."],
+ "Association, commerçant, école, habitant : votre événement a sa place ici. Il est publié gratuitement, après vérification.":["Verein, Geschäft, Schule oder Einwohner: Ihre Veranstaltung gehört hierher. Sie wird nach Prüfung kostenlos veröffentlicht.","Asociación, comercio, escuela o vecino: su evento tiene su sitio aquí. Se publica gratis, tras una comprobación."],
  "Nom de l'événement *":["Name der Veranstaltung *","Nombre del evento *"],"Date *":["Datum *","Fecha *"],"Heure":["Uhrzeit","Hora"],
  "Date de fin (si plusieurs jours)":["Enddatum (bei mehreren Tagen)","Fecha de fin (si dura varios días)"],"Lieu et adresse *":["Ort und Adresse *","Lugar y dirección *"],
  "Type":["Art","Tipo"],"Spectacle, concert":["Aufführung, Konzert","Espectáculo, concierto"],"Fête, marché, brocante":["Fest, Markt, Flohmarkt","Fiesta, mercado, rastro"],
@@ -343,11 +343,11 @@ const TORDER=['spec','fete','atel','expo','cine','sport'],TICON={spec:'🎭',fet
 function byType(list,showDate){const g={};list.forEach(e=>{(g[e.type]=g[e.type]||[]).push(e)});const ks=TORDER.filter(k=>g[k]);
  if(ks.length<2)return list.map(e=>card(e,EVS.indexOf(e),showDate)).join('');
  return ks.map(k=>`<details class="day"><summary>${TICON[k]} ${T(TPL[k])}<span class="c">${g[k].length}</span></summary><div class="in">${g[k].map(e=>card(e,EVS.indexOf(e),showDate)).join('')}</div></details>`).join('')}
-const CNT=(n,k)=>({idees:{fr:n+' idées',en:n+' ideas',nl:n+' ideeën',de:n+' Ideen',es:n+' ideas'},rdv:{fr:n+' rendez-vous',en:n+' events',nl:n+' activiteiten',de:n+' Termine',es:n+' eventos'},expo:{fr:n+' expo'+(n>1?'s':''),en:n+' exhibition'+(n>1?'s':''),nl:n+' tentoonstelling'+(n>1?'en':''),de:n+' Ausstellung'+(n>1?'en':''),es:n+' exposici'+(n>1?'ones':'ón')}})[k][L];
+const CNT=(n,k)=>({idees:{fr:n+' idées',en:n+' ideas',nl:n+' ideeën',de:n+' Ideen',es:n+' ideas'},rdv:{fr:n+' événement'+(n>1?'s':''),en:n+' events',nl:n+' activiteiten',de:n+' Termine',es:n+' eventos'},expo:{fr:n+' expo'+(n>1?'s':''),en:n+' exhibition'+(n>1?'s':''),nl:n+' tentoonstelling'+(n>1?'en':''),de:n+' Ausstellung'+(n>1?'en':''),es:n+' exposici'+(n>1?'ones':'ón')}})[k][L];
 // Compteur de rendez-vous (60 prochains jours), en haut de l'accueil et avant le choix des envies
 function cpt(l){const s=new Set(),h=new Set();l.forEach(e=>{const k=e.d+'|'+String(e.t).toLowerCase().replace(/[^a-z0-9à-ÿ]+/g,' ').trim();s.add(k);if(e.key===CFG.key)h.add(k)});
  const F=n=>n.toLocaleString({fr:'fr-FR',en:'en-GB',nl:'nl-BE',de:'de-DE',es:'es-ES'}[L],{useGrouping:'always'}),c=esc(CFG.commune);
- const t={fr:['rendez-vous dans les 60 prochains jours','dont {n} '+esc(CFG.a)],en:['events in the next 60 days','including {n} in '+c],nl:['activiteiten in de komende 60 dagen','waarvan {n} in '+c],de:['Termine in den nächsten 60 Tagen','davon {n} in '+c],es:['eventos en los próximos 60 días','{n} de ellos en '+c]}[L];
+ const t={fr:['événements dans les 60 prochains jours','dont {n} '+esc(CFG.a)],en:['events in the next 60 days','including {n} in '+c],nl:['activiteiten in de komende 60 dagen','waarvan {n} in '+c],de:['Termine in den nächsten 60 Tagen','davon {n} in '+c],es:['eventos en los próximos 60 días','{n} de ellos en '+c]}[L];
  document.querySelectorAll('.cpt').forEach(x=>{x.innerHTML=s.size?'<b>'+F(s.size)+'</b> '+t[0]+(h.size?'<br><span>'+t[1].replace('{n}',F(h.size))+'</span>':''):''})}
 /* Agenda compact (Christophe, 21/12/2026 : « éviter de faire glisser l'écran ») : les 7 prochains jours en menus déroulants,
    puis un menu par mois avec « Un jour précis » ; dans un jour chargé (plus de 6 rendez-vous) et dans un mois, les rendez-vous sont rangés par type avec leur nombre. */
@@ -374,7 +374,7 @@ function render(){
  const days={};ann.filter(e=>!(e.end&&e.end>e.d)).forEach(e=>{(days[e.d]=days[e.d]||[]).push(e)});
  const keys=Object.keys(days).sort();
  $('ag').innerHTML=keys.length?AGD(keys,days)
-  :`<div class="empty">${{fr:"Pas encore de rendez-vous annoncé pour les prochaines semaines.",en:"No events announced yet for the coming weeks.",nl:"Nog geen activiteiten aangekondigd voor de komende weken.",de:"Für die kommenden Wochen sind noch keine Termine angekündigt.",es:"Aún no hay eventos anunciados para las próximas semanas."}[L]}</div>`;
+  :`<div class="empty">${{fr:"Pas encore d'événement annoncé pour les prochaines semaines.",en:"No events announced yet for the coming weeks.",nl:"Nog geen activiteiten aangekondigd voor de komende weken.",de:"Für die kommenden Wochen sind noch keine Termine angekündigt.",es:"Aún no hay eventos anunciados para las próximas semanas."}[L]}</div>`;
  $('agN').textContent=CNT(ann.length,'rdv');
  // Expos
  const ex=up.filter(e=>e.type==='expo'&&(e.key===CFG.key||e.dist<=NEAR_KM)&&active(e,today,addDays(today,30))).sort((a,b)=>a.dist-b.dist||a.d.localeCompare(b.d));
@@ -426,7 +426,7 @@ if('serviceWorker' in navigator){/* Mise à jour automatique : vérifie une nouv
 </script>
 <script>/* Recherche par mot clé : titre (5 langues), lieu, commune, prix, type ; sans accents ni majuscules ; 60 prochains jours, commune et rayon « Pas loin ». Bloc identique dans toutes les applis. */
 (function(){const N=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
-const TX={fr:['Chercher','Un mot : concert, loto, cinéma, enfants, gratuit, une salle, une commune…','Tapez au moins 2 lettres.','Aucun rendez-vous trouvé pour « {q} » dans les 60 prochains jours.','résultat','résultats','Effacer'],
+const TX={fr:['Chercher','Un mot : concert, loto, cinéma, enfants, gratuit, une salle, une commune…','Tapez au moins 2 lettres.','Aucun événement trouvé pour « {q} » dans les 60 prochains jours.','résultat','résultats','Effacer'],
 en:['Search','A word: concert, bingo, cinema, children, free, a venue, a town…','Type at least 2 letters.','No events found for “{q}” in the next 60 days.','result','results','Clear'],
 nl:['Zoeken','Een woord: concert, bingo, film, kinderen, gratis, een zaal, een gemeente…','Typ minstens 2 letters.','Geen activiteiten gevonden voor “{q}” in de komende 60 dagen.','resultaat','resultaten','Wissen'],
 de:['Suchen','Ein Wort: Konzert, Lotto, Kino, Kinder, gratis, ein Saal, ein Ort…','Mindestens 2 Buchstaben eingeben.','Keine Termine für „{q}“ in den nächsten 60 Tagen gefunden.','Ergebnis','Ergebnisse','Löschen'],
