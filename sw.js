@@ -1,5 +1,5 @@
 // MetropoleInTheAir – service worker : réseau d'abord pour la page (mises à jour), cache en secours (hors ligne)
-const V='ita-v39';const CORE=['./','./index.html','./accueil.html','./manifest.json','./icon-192.png','./icon-512.png','./apple-touch-icon.png','./favicon-32.png'];
+const V='ita-v40';const CORE=['./','./index.html','./accueil.html','./manifest.json','./icon-192.png','./icon-512.png','./apple-touch-icon.png','./favicon-32.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('ita-')&&k!==V&&k!=='ita-data').map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET')return;const u=new URL(r.url);if(u.origin===location.origin&&/^\/(annoeullin|lille|android)\//.test(u.pathname))return;/* 21/12/2026 : fichiers à télécharger (.apk) jamais interceptés */if(u.origin===location.origin&&/\.(apk|aab|zip|pdf)$/i.test(u.pathname))return;
