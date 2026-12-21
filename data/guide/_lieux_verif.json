@@ -10917,8 +10917,5590 @@
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "sig": "Conservatoire à rayonnement régional de Paris – Auditorium Marcel Landowski|48.87851|2.32071"
+  },
+  "p_opera_bastille": {
+   "nom": "Opéra Bastille",
+   "quartier": "marais",
+   "point": [
+    48.8515,
+    2.37074
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Opéra Bastille",
+    48.851502,
+    2.370742,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Opéra Bastille|48.85150|2.37074"
+  },
+  "p_palais_garnier": {
+   "nom": "Palais Garnier",
+   "quartier": "opera",
+   "point": [
+    48.87209,
+    2.33233
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Palais Garnier",
+    48.871433,
+    2.331965,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 78,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Palais Garnier|48.87209|2.33233"
+  },
+  "p_philharmonie_de_paris": {
+   "nom": "Philharmonie de Paris",
+   "quartier": "est",
+   "point": [
+    48.88989,
+    2.39407
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Philharmonie de Paris",
+    48.891921,
+    2.394139,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 226,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Philharmonie de Paris|48.88989|2.39407"
+  },
+  "p_zenith_paris_la_villet": {
+   "nom": "Zénith Paris – La Villette",
+   "quartier": "est",
+   "point": [
+    48.89418,
+    2.39316
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Zénith Paris – La Villette|48.89418|2.39316"
+  },
+  "p_l_olympia": {
+   "nom": "L'Olympia",
+   "quartier": "opera",
+   "point": [
+    48.87014,
+    2.32837
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "L'Olympia",
+    48.870244,
+    2.328359,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 12,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "L'Olympia|48.87014|2.32837"
+  },
+  "p_marche_de_noel_paris_n": {
+   "nom": "Square René-Viviani (Notre-Dame)",
+   "quartier": "rivegauche",
+   "point": [
+    48.85212,
+    2.34754
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Square René-Viviani (Notre-Dame)|48.85212|2.34754"
+  },
+  "p_parc_de_la_villette_pl": {
+   "nom": "Parc de la Villette – Place de la Fontaine-aux-Lions",
+   "quartier": "est",
+   "point": [
+    48.89224,
+    2.38782
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Place de la Fontaine aux Lions",
+    48.889656,
+    2.391643,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 401,
+   "score": 0.6,
+   "etat": "à vérifier",
+   "raison": "nom approchant seulement",
+   "sig": "Parc de la Villette – Place de la Fontaine-aux-Lions|48.89224|2.38782"
+  },
+  "p_theatre_du_chatelet": {
+   "nom": "Théâtre du Châtelet",
+   "quartier": "centre",
+   "point": [
+    48.85779,
+    2.34626
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Théâtre du Châtelet",
+    48.857794,
+    2.346264,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 1,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre du Châtelet|48.85779|2.34626"
+  },
+  "p_folies_bergere": {
+   "nom": "Folies Bergère",
+   "quartier": "opera",
+   "point": [
+    48.87408,
+    2.3449
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Folies Bergère",
+    48.874489,
+    2.344921,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 45,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Folies Bergère|48.87408|2.34490"
+  },
+  "p_cirque_phenix_pelouse_": {
+   "nom": "Cirque Phénix – Pelouse de Reuilly",
+   "quartier": "bercy",
+   "point": [
+    48.83,
+    2.40691
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Cirque Phénix – Pelouse de Reuilly|48.83000|2.40691"
+  },
+  "p_cirque_d_hiver_bouglio": {
+   "nom": "Cirque d'Hiver Bouglione",
+   "quartier": "marais",
+   "point": [
+    48.86355,
+    2.36758
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Cirque d'Hiver",
+    48.863547,
+    2.367579,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 0,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Cirque d'Hiver Bouglione|48.86355|2.36758"
+  },
+  "p_accor_arena": {
+   "nom": "Accor Arena",
+   "quartier": "bercy",
+   "point": [
+    48.84064,
+    2.37924
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Accor Arena",
+    48.838709,
+    2.378767,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 218,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Accor Arena|48.84064|2.37924"
+  },
+  "p_salle_pleyel": {
+   "nom": "Salle Pleyel",
+   "quartier": "opera",
+   "point": [
+    48.87694,
+    2.301
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Salle Pleyel",
+    48.877012,
+    2.3011,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 11,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Salle Pleyel|48.87694|2.30100"
+  },
+  "p_mediatheque_marguerite": {
+   "nom": "Médiathèque Marguerite Duras",
+   "quartier": "est",
+   "point": [
+    48.85988,
+    2.40314
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Médiathèque Marguerite Duras",
+    48.86011,
+    2.402817,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 35,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Médiathèque Marguerite Duras|48.85988|2.40314"
+  },
+  "p_dome_de_paris_palais_d": {
+   "nom": "Dôme de Paris – Palais des Sports",
+   "quartier": "rivegauche",
+   "point": [
+    48.833,
+    2.28594
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Dôme de Paris - Palais des Sports",
+    48.832764,
+    2.286291,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 37,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Dôme de Paris – Palais des Sports|48.83300|2.28594"
+  },
+  "p_paris_la_defense_arena": {
+   "nom": "Paris La Défense Arena (Plenitude Arena)",
+   "quartier": "defense",
+   "point": [
+    48.89568,
+    2.22966
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Plenitude Arena",
+    48.895088,
+    2.228711,
+    "photon",
+    "Nanterre"
+   ],
+   "ecart_m": 96,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Paris La Défense Arena (Plenitude Arena)|48.89568|2.22966"
+  },
+  "p_bibliotheque_maria_rai": {
+   "nom": "Bibliothèque Maria Rainer Rilke",
+   "quartier": "rivegauche",
+   "point": [
+    48.83947,
+    2.33864
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Bibliothèque Rainer Maria Rilke",
+    48.839406,
+    2.338845,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 17,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Bibliothèque Maria Rainer Rilke|48.83947|2.33864"
+  },
+  "p_eglise_saint_germain_d": {
+   "nom": "Église Saint-Germain-des-Prés",
+   "quartier": "rivegauche",
+   "point": [
+    48.85397,
+    2.33452
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Église Saint-Germain des Prés",
+    48.853968,
+    2.334518,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Église Saint-Germain-des-Prés|48.85397|2.33452"
+  },
+  "p_stade_de_france": {
+   "nom": "Stade de France",
+   "quartier": "saintdenis",
+   "point": [
+    48.92447,
+    2.36013
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Stade de France",
+    48.924473,
+    2.360133,
+    "photon",
+    "Saint-Denis"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Stade de France|48.92447|2.36013"
+  },
+  "p_adidas_arena": {
+   "nom": "Adidas Arena",
+   "quartier": "montmartre",
+   "point": [
+    48.8996,
+    2.36075
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Adidas Arena",
+    48.899599,
+    2.360749,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Adidas Arena|48.89960|2.36075"
+  },
+  "p_eglise_saint_sulpice": {
+   "nom": "Église Saint-Sulpice",
+   "quartier": "rivegauche",
+   "point": [
+    48.85099,
+    2.33487
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Église Saint-Sulpice",
+    48.850987,
+    2.33487,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Église Saint-Sulpice|48.85099|2.33487"
+  },
+  "p_mk2_bibliotheque_centr": {
+   "nom": "mk2 Bibliothèque × Centre Pompidou",
+   "quartier": "bercy",
+   "point": [
+    48.83245,
+    2.37549
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "mk2 Bibliothèque × Centre Pompidou|48.83245|2.37549"
+  },
+  "p_theatre_mogador": {
+   "nom": "Théâtre Mogador",
+   "quartier": "opera",
+   "point": [
+    48.87536,
+    2.33123
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Théâtre Mogador",
+    48.875404,
+    2.330611,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 46,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre Mogador|48.87536|2.33123"
+  },
+  "p_sainte_chapelle": {
+   "nom": "Sainte-Chapelle",
+   "quartier": "centre",
+   "point": [
+    48.85539,
+    2.34499
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Sainte-Chapelle",
+    48.855393,
+    2.344994,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Sainte-Chapelle|48.85539|2.34499"
+  },
+  "p_eglise_saint_louis_en_": {
+   "nom": "Église Saint-Louis-en-l'Île",
+   "quartier": "centre",
+   "point": [
+    48.85128,
+    2.35758
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Église Saint-Louis-en-l'Île",
+    48.851278,
+    2.357576,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Église Saint-Louis-en-l'Île|48.85128|2.35758"
+  },
+  "p_salle_gaveau": {
+   "nom": "Salle Gaveau",
+   "quartier": "opera",
+   "point": [
+    48.87354,
+    2.31419
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Salle Gaveau",
+    48.873506,
+    2.31415,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 5,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Salle Gaveau|48.87354|2.31419"
+  },
+  "p_avenue_des_champs_elys": {
+   "nom": "Avenue des Champs-Élysées – Arc de Triomphe",
+   "quartier": "opera",
+   "point": [
+    48.87378,
+    2.29504
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Champs Élysées (Arc de Triomphe)",
+    48.873456,
+    2.297073,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 153,
+   "score": 0.8,
+   "etat": "ok",
+   "sig": "Avenue des Champs-Élysées – Arc de Triomphe|48.87378|2.29504"
+  },
+  "p_stade_jean_bouin": {
+   "nom": "Stade Jean-Bouin",
+   "quartier": "ouest",
+   "point": [
+    48.84319,
+    2.25487
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Stade Jean-Bouin",
+    48.843319,
+    2.252962,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 140,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Stade Jean-Bouin|48.84319|2.25487"
+  },
+  "p_musees_nationaux_paris": {
+   "nom": "Musées nationaux parisiens (Louvre, Orsay, Orangerie…)",
+   "quartier": "centre",
+   "point": [
+    48.8606,
+    2.3376
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Musées nationaux parisiens (Louvre, Orsay, Orangerie…)|48.86060|2.33760"
+  },
+  "p_salle_cortot": {
+   "nom": "Salle Cortot",
+   "quartier": "opera",
+   "point": [
+    48.88421,
+    2.30925
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Salle Cortot",
+    48.88416,
+    2.3093,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 7,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Salle Cortot|48.88421|2.30925"
+  },
+  "p_ferme_de_paris": {
+   "nom": "Ferme de Paris",
+   "quartier": "bercy",
+   "point": [
+    48.82238,
+    2.44439
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Ferme de Paris",
+    48.822376,
+    2.444389,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Ferme de Paris|48.82238|2.44439"
+  },
+  "p_paris_expo_porte_de_ve": {
+   "nom": "Paris Expo Porte de Versailles",
+   "quartier": "rivegauche",
+   "point": [
+    48.83246,
+    2.28785
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Paris Expo Porte de Versailles",
+    48.832462,
+    2.287854,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Paris Expo Porte de Versailles|48.83246|2.28785"
+  },
+  "p_stade_charlety": {
+   "nom": "Stade Charléty",
+   "quartier": "bercy",
+   "point": [
+    48.81805,
+    2.34614
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Stade Charléty",
+    48.819475,
+    2.345778,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 161,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Stade Charléty|48.81805|2.34614"
+  },
+  "p_musee_du_quai_branly_j": {
+   "nom": "Musée du quai Branly – Jacques Chirac",
+   "quartier": "eiffel",
+   "point": [
+    48.86002,
+    2.29451
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Musée du Quai Branly - Jacques-Chirac",
+    48.860513,
+    2.29753,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 228,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Musée du quai Branly – Jacques Chirac|48.86002|2.29451"
+  },
+  "p_musee_des_arts_decorat": {
+   "nom": "Musée des Arts décoratifs",
+   "quartier": "centre",
+   "point": [
+    48.86317,
+    2.33295
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Musée des Arts Décoratifs",
+    48.863169,
+    2.332951,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Musée des Arts décoratifs|48.86317|2.33295"
+  },
+  "p_quartier_asiatique_ave": {
+   "nom": "Quartier asiatique (avenue de Choisy / avenue d'Ivry)",
+   "quartier": "bercy",
+   "point": [
+    48.82464,
+    2.36309
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Quartier asiatique (avenue de Choisy / avenue d'Ivry)|48.82464|2.36309"
+  },
+  "p_musee_du_louvre": {
+   "nom": "Musée du Louvre",
+   "quartier": "centre",
+   "point": [
+    48.86115,
+    2.33803
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Musée du Louvre",
+    48.861147,
+    2.338028,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Musée du Louvre|48.86115|2.33803"
+  },
+  "p_musee_du_luxembourg": {
+   "nom": "Musée du Luxembourg",
+   "quartier": "rivegauche",
+   "point": [
+    48.8489,
+    2.33408
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Musée du Luxembourg",
+    48.848571,
+    2.334011,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 37,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Musée du Luxembourg|48.84890|2.33408"
+  },
+  "p_petit_palais": {
+   "nom": "Petit Palais",
+   "quartier": "opera",
+   "point": [
+    48.86604,
+    2.31535
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Petit Palais",
+    48.866768,
+    2.315765,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 86,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Petit Palais|48.86604|2.31535"
+  },
+  "p_musee_jacquemart_andre": {
+   "nom": "Musée Jacquemart-André",
+   "quartier": "opera",
+   "point": [
+    48.87525,
+    2.31079
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Musée Jacquemart-André",
+    48.87545,
+    2.310544,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 29,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Musée Jacquemart-André|48.87525|2.31079"
+  },
+  "p_bourse_de_commerce_pin": {
+   "nom": "Bourse de Commerce – Pinault Collection",
+   "quartier": "centre",
+   "point": [
+    48.86282,
+    2.34284
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Bourse de Commerce",
+    48.862817,
+    2.342836,
+    "nominatim",
+    ""
+   ],
+   "ecart_m": 0,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Bourse de Commerce – Pinault Collection|48.86282|2.34284"
+  },
+  "p_esplanade_des_invalide": {
+   "nom": "Esplanade des Invalides",
+   "quartier": "eiffel",
+   "point": [
+    48.85843,
+    2.3139
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Esplanade des Invalides",
+    48.859898,
+    2.314402,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 167,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Esplanade des Invalides|48.85843|2.31390"
+  },
+  "p_musee_d_orsay": {
+   "nom": "Musée d'Orsay",
+   "quartier": "eiffel",
+   "point": [
+    48.85992,
+    2.32658
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Musée d'Orsay",
+    48.859919,
+    2.326582,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Musée d'Orsay|48.85992|2.32658"
+  },
+  "p_musee_d_art_moderne_de": {
+   "nom": "Musée d'Art moderne de Paris",
+   "quartier": "eiffel",
+   "point": [
+    48.86431,
+    2.29786
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Musée d'Art Moderne de Paris",
+    48.864313,
+    2.29786,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Musée d'Art moderne de Paris|48.86431|2.29786"
+  },
+  "p_musee_de_l_orangerie": {
+   "nom": "Musée de l'Orangerie",
+   "quartier": "centre",
+   "point": [
+    48.86377,
+    2.32266
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Musée de l'Orangerie",
+    48.863765,
+    2.32266,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 1,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Musée de l'Orangerie|48.86377|2.32266"
+  },
+  "p_cinematheque_francaise": {
+   "nom": "Cinémathèque française",
+   "quartier": "bercy",
+   "point": [
+    48.83729,
+    2.38264
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Cinémathèque Française",
+    48.836999,
+    2.382635,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 32,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Cinémathèque française|48.83729|2.38264"
+  },
+  "p_fondation_louis_vuitto": {
+   "nom": "Fondation Louis Vuitton",
+   "quartier": "ouest",
+   "point": [
+    48.87665,
+    2.26334
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Fondation Louis Vuitton",
+    48.87665,
+    2.263338,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Fondation Louis Vuitton|48.87665|2.26334"
+  },
+  "p_palais_galliera": {
+   "nom": "Palais Galliera",
+   "quartier": "eiffel",
+   "point": [
+    48.8657,
+    2.29651
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Palais Galliera",
+    48.865703,
+    2.296506,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Palais Galliera|48.86570|2.29651"
+  },
+  "p_stade_roland_garros": {
+   "nom": "Stade Roland-Garros",
+   "quartier": "ouest",
+   "point": [
+    48.84676,
+    2.24897
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Stade Roland-Garros",
+    48.846869,
+    2.248418,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 42,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Stade Roland-Garros|48.84676|2.24897"
+  },
+  "p_bois_de_vincennes_plai": {
+   "nom": "Bois de Vincennes – Plaine de la Belle Étoile",
+   "quartier": "bercy",
+   "point": [
+    48.82549,
+    2.45623
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Bois de Vincennes – Plaine de la Belle Étoile|48.82549|2.45623"
+  },
+  "p_tout_paris": {
+   "nom": "Tout Paris",
+   "quartier": "centre",
+   "point": [
+    48.8566,
+    2.3522
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Le Tout Paris",
+    48.858764,
+    2.342319,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 762,
+   "score": 1.0,
+   "etat": "à vérifier",
+   "raison": "plusieurs lieux possibles",
+   "sig": "Tout Paris|48.85660|2.35220"
+  },
+  "p_parc_des_expositions_p": {
+   "nom": "Parc des expositions Paris-Le Bourget",
+   "quartier": "saintdenis",
+   "point": [
+    48.9431,
+    2.42524
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Parc des Expositions du Bourget",
+    48.943098,
+    2.425245,
+    "photon",
+    "Dugny"
+   ],
+   "ecart_m": 0,
+   "score": 0.75,
+   "etat": "ok",
+   "sig": "Parc des expositions Paris-Le Bourget|48.94310|2.42524"
+  },
+  "p_hippodrome_parislongch": {
+   "nom": "Hippodrome ParisLongchamp",
+   "quartier": "ouest",
+   "point": [
+    48.86113,
+    2.23002
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Hippodrome ParisLongchamp|48.86113|2.23002"
+  },
+  "p_parc_rives_de_seine_ba": {
+   "nom": "Parc Rives de Seine & bassin de la Villette",
+   "quartier": "centre",
+   "point": [
+    48.85843,
+    2.34218
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Parc Rives de Seine - Georges Pompidou",
+    48.858024,
+    2.343445,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 103,
+   "score": 0.6,
+   "etat": "ok",
+   "sig": "Parc Rives de Seine & bassin de la Villette|48.85843|2.34218"
+  },
+  "p_tour_eiffel_champ_de_m": {
+   "nom": "Tour Eiffel – Champ-de-Mars",
+   "quartier": "eiffel",
+   "point": [
+    48.857312,
+    2.290904
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Champ de Mars Tour Eiffel",
+    48.857312,
+    2.290904,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 523,
+   "score": 1.0,
+   "etat": "corrigé",
+   "ancien": [
+    48.85614,
+    2.29782
+   ],
+   "sig": "Tour Eiffel – Champ-de-Mars|48.85731|2.29090"
+  },
+  "p_butte_montmartre": {
+   "nom": "Butte Montmartre",
+   "quartier": "montmartre",
+   "point": [
+    48.88681,
+    2.34302
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Butte Montmartre",
+    48.88692,
+    2.341717,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 96,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Butte Montmartre|48.88681|2.34302"
+  },
+  "p_la_seine_musicale": {
+   "nom": "La Seine Musicale",
+   "quartier": "ouest",
+   "point": [
+    48.82597,
+    2.22983
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "La Seine Musicale",
+    48.825967,
+    2.22983,
+    "photon",
+    "Boulogne-Billancourt"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "La Seine Musicale|48.82597|2.22983"
+  },
+  "p_galeries_lafayette_hau": {
+   "nom": "Galeries Lafayette Haussmann et Printemps Haussmann",
+   "quartier": "opera",
+   "point": [
+    48.87365,
+    2.33213
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Galeries Lafayette Haussmann et Printemps Haussmann|48.87365|2.33213"
+  },
+  "p_village_de_noel_de_l_h": {
+   "nom": "Village de Noël de l'Hôtel de Ville",
+   "quartier": "marais",
+   "point": [
+    48.85643,
+    2.35253
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Hôtel de ville",
+    48.856426,
+    2.352528,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 0,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Village de Noël de l'Hôtel de Ville|48.85643|2.35253"
+  },
+  "p_jardin_d_acclimatation": {
+   "nom": "Jardin d'Acclimatation",
+   "quartier": "ouest",
+   "point": [
+    48.8781,
+    2.26489
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Jardin d'Acclimatation",
+    48.878099,
+    2.264888,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Jardin d'Acclimatation|48.87810|2.26489"
+  },
+  "p_cathedrale_notre_dame_": {
+   "nom": "Cathédrale Notre-Dame de Paris",
+   "quartier": "centre",
+   "point": [
+    48.85294,
+    2.35005
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Cathédrale Notre-Dame de Paris",
+    48.852937,
+    2.35005,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Cathédrale Notre-Dame de Paris|48.85294|2.35005"
+  },
+  "p_pavillons_de_bercy_mus": {
+   "nom": "Pavillons de Bercy – Musée des Arts forains",
+   "quartier": "bercy",
+   "point": [
+    48.83277,
+    2.38934
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Pavillons de Bercy – Musée des Arts forains|48.83277|2.38934"
+  },
+  "p_casino": {
+   "nom": "Casino de Paris",
+   "quartier": "opera",
+   "point": [
+    48.87838,
+    2.33007
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Casino de Paris",
+    48.878444,
+    2.330509,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 33,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Casino de Paris|48.87838|2.33007"
+  },
+  "p_cigale": {
+   "nom": "La Cigale",
+   "quartier": "montmartre",
+   "point": [
+    48.88231,
+    2.34029
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "La Cigale",
+    48.882475,
+    2.34013,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 22,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "La Cigale|48.88231|2.34029"
+  },
+  "p_elysee_mm": {
+   "nom": "Élysée Montmartre",
+   "quartier": "montmartre",
+   "point": [
+    48.8828,
+    2.3439
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Élysée Montmartre",
+    48.883115,
+    2.34342,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 50,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Élysée Montmartre|48.88280|2.34390"
+  },
+  "p_bataclan": {
+   "nom": "Bataclan",
+   "quartier": "marais",
+   "point": [
+    48.86302,
+    2.37062
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Bataclan",
+    48.711988,
+    2.209894,
+    "photon",
+    "Palaiseau"
+   ],
+   "ecart_m": 20511,
+   "score": 1.0,
+   "etat": "à vérifier",
+   "raison": "écart de plus de 3 km",
+   "sig": "Bataclan|48.86302|2.37062"
+  },
+  "p_trianon": {
+   "nom": "Le Trianon",
+   "quartier": "montmartre",
+   "point": [
+    48.88285,
+    2.34306
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Le Trianon",
+    48.883068,
+    2.342933,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 26,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Le Trianon|48.88285|2.34306"
+  },
+  "p_tdv": {
+   "nom": "Théâtre de la Ville – Sarah Bernhardt",
+   "quartier": "centre",
+   "point": [
+    48.85735,
+    2.34779
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Théâtre de la Ville – Sarah Bernhardt|48.85735|2.34779"
+  },
+  "p_opera_comique": {
+   "nom": "Opéra-Comique",
+   "quartier": "opera",
+   "point": [
+    48.871,
+    2.3383
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Théâtre national de l'Opéra Comique",
+    48.871122,
+    2.337847,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 36,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Opéra-Comique|48.87100|2.33830"
+  },
+  "p_comedie_fr": {
+   "nom": "Comédie-Française – Salle Richelieu",
+   "quartier": "centre",
+   "point": [
+    48.8636,
+    2.3361
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Palais Royal - Comédie Française",
+    48.863668,
+    2.33574,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 27,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Comédie-Française – Salle Richelieu|48.86360|2.33610"
+  },
+  "p_vieux_colombier": {
+   "nom": "Théâtre du Vieux-Colombier",
+   "quartier": "rivegauche",
+   "point": [
+    48.85178,
+    2.33028
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Théâtre du Vieux-Colombier",
+    48.851658,
+    2.330287,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 14,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre du Vieux-Colombier|48.85178|2.33028"
+  },
+  "p_nv_bagatelle": {
+   "nom": "Manoir de Bagatelle",
+   "quartier": "ouest",
+   "point": [
+    48.874,
+    2.244
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Château de Bagatelle",
+    48.871738,
+    2.247252,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 346,
+   "score": 0.5,
+   "etat": "à vérifier",
+   "raison": "plusieurs lieux possibles",
+   "sig": "Manoir de Bagatelle|48.87400|2.24400"
+  },
+  "p_nv_wagram": {
+   "nom": "Pavillon Wagram",
+   "quartier": "opera",
+   "point": [
+    48.879,
+    2.2975
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Pavillon Wagram|48.87900|2.29750"
+  },
+  "p_nv_t7": {
+   "nom": "T7",
+   "quartier": "rivegauche",
+   "point": [
+    48.8325,
+    2.285
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "T7",
+    48.827565,
+    2.290018,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 660,
+   "score": 1.0,
+   "etat": "à vérifier",
+   "raison": "plusieurs lieux possibles",
+   "sig": "T7|48.83250|2.28500"
+  },
+  "p_nv_chaletlac": {
+   "nom": "Chalet du Lac",
+   "quartier": "bercy",
+   "point": [
+    48.839,
+    2.415
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Le Chalet du Lac",
+    48.842822,
+    2.422173,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 675,
+   "score": 1.0,
+   "etat": "à vérifier",
+   "raison": "plusieurs lieux possibles",
+   "sig": "Chalet du Lac|48.83900|2.41500"
+  },
+  "p_nv_bridge": {
+   "nom": "Bridge Club",
+   "quartier": "eiffel",
+   "point": [
+    48.864,
+    2.314
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Bridge club Levallois",
+    48.895519,
+    2.277768,
+    "photon",
+    "Levallois-Perret"
+   ],
+   "ecart_m": 4394,
+   "score": 0.67,
+   "etat": "à vérifier",
+   "raison": "écart de plus de 3 km",
+   "sig": "Bridge Club|48.86400|2.31400"
+  },
+  "p_nv_yoyo": {
+   "nom": "YOYO, Palais de Tokyo",
+   "quartier": "eiffel",
+   "point": [
+    48.8645,
+    2.297
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Palais de Tokyo",
+    48.86399,
+    2.296521,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 67,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "YOYO, Palais de Tokyo|48.86450|2.29700"
+  },
+  "p_nv_workshow": {
+   "nom": "WorkshoW",
+   "quartier": "marais",
+   "point": [
+    48.8625,
+    2.352
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Le Workshow Paris",
+    48.862587,
+    2.35198,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 10,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "WorkshoW|48.86250|2.35200"
+  },
+  "p_nv_silencio": {
+   "nom": "Silencio Club",
+   "quartier": "centre",
+   "point": [
+    48.869,
+    2.343
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Silencio Club",
+    48.868884,
+    2.343414,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 33,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Silencio Club|48.86900|2.34300"
+  },
+  "p_nv_evenement": {
+   "nom": "Bateau L'Événement, quai de Bercy",
+   "quartier": "bercy",
+   "point": [
+    48.838,
+    2.378
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Bateau L'Événement, quai de Bercy|48.83800|2.37800"
+  },
+  "p_nv_henjo": {
+   "nom": "Péniche Henjo, quai de la Tournelle",
+   "quartier": "rivegauche",
+   "point": [
+    48.849,
+    2.356
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Péniche Henjo, quai de la Tournelle|48.84900|2.35600"
+  },
+  "p_nv_flow": {
+   "nom": "Le Flow",
+   "quartier": "eiffel",
+   "point": [
+    48.8635,
+    2.311
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Flow Jo",
+    48.90089,
+    2.087439,
+    "photon",
+    "Saint-Germain-en-Laye"
+   ],
+   "ecart_m": 16868,
+   "score": 0.5,
+   "etat": "à vérifier",
+   "raison": "écart de plus de 3 km",
+   "sig": "Le Flow|48.86350|2.31100"
+  },
+  "p_nv_longchamp": {
+   "nom": "Château de Longchamp",
+   "quartier": "ouest",
+   "point": [
+    48.86,
+    2.231
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Château de Longchamp",
+    48.86461,
+    2.237508,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 700,
+   "score": 1.0,
+   "etat": "à vérifier",
+   "raison": "plusieurs lieux possibles",
+   "sig": "Château de Longchamp|48.86000|2.23100"
+  },
+  "p_nv_angie": {
+   "nom": "Angie",
+   "quartier": "opera",
+   "point": [
+    48.872,
+    2.3105
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Angie",
+    48.872436,
+    2.311466,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 86,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Angie|48.87200|2.31050"
+  },
+  "p_nv_debilly": {
+   "nom": "Port Debilly",
+   "quartier": "eiffel",
+   "point": [
+    48.8625,
+    2.296
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Port Debilly",
+    48.863291,
+    2.296981,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 114,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Port Debilly|48.86250|2.29600"
+  },
+  "p_nv_edouard7": {
+   "nom": "Théâtre Édouard VII",
+   "quartier": "opera",
+   "point": [
+    48.8713,
+    2.3295
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Théâtre Édouard VII",
+    48.871407,
+    2.329379,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 15,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre Édouard VII|48.87130|2.32950"
+  },
+  "p_nv_antoine": {
+   "nom": "Théâtre Antoine",
+   "quartier": "centre",
+   "point": [
+    48.8695,
+    2.356
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Théâtre Antoine",
+    48.870577,
+    2.355284,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 131,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre Antoine|48.86950|2.35600"
+  },
+  "p_nv_fontaine": {
+   "nom": "Théâtre Fontaine",
+   "quartier": "montmartre",
+   "point": [
+    48.8805,
+    2.3365
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Théâtre Fontaine",
+    48.881021,
+    2.334822,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 136,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre Fontaine|48.88050|2.33650"
+  },
+  "p_nv_mathurins": {
+   "nom": "Théâtre des Mathurins",
+   "quartier": "opera",
+   "point": [
+    48.873,
+    2.3245
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Théâtre des Mathurins",
+    48.873308,
+    2.325618,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 89,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre des Mathurins|48.87300|2.32450"
+  },
+  "p_nv_madeleine": {
+   "nom": "Théâtre de la Madeleine",
+   "quartier": "opera",
+   "point": [
+    48.8715,
+    2.3235
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Théâtre de la Madeleine",
+    48.870784,
+    2.320307,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 247,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre de la Madeleine|48.87150|2.32350"
+  },
+  "p_nv_varietes": {
+   "nom": "Théâtre des Variétés",
+   "quartier": "centre",
+   "point": [
+    48.8713,
+    2.3422
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Théâtre des Variétés",
+    48.871433,
+    2.342138,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 15,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre des Variétés|48.87130|2.34220"
+  },
+  "p_nv_gaiterg": {
+   "nom": "Théâtre de la Gaîté Rive Gauche",
+   "quartier": "rivegauche",
+   "point": [
+    48.8408,
+    2.3235
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Théâtre Gaîté Rive Gauche",
+    48.840783,
+    2.324323,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 60,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre de la Gaîté Rive Gauche|48.84080|2.32350"
+  },
+  "p_nv_bobino": {
+   "nom": "Bobino",
+   "quartier": "rivegauche",
+   "point": [
+    48.8405,
+    2.3225
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Bobino",
+    48.839947,
+    2.32316,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 78,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Bobino|48.84050|2.32250"
+  },
+  "p_nv_bruyere": {
+   "nom": "Théâtre Actuel La Bruyère",
+   "quartier": "montmartre",
+   "point": [
+    48.8795,
+    2.335
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Théâtre La Bruyère",
+    48.87883,
+    2.336357,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 124,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Théâtre Actuel La Bruyère|48.87950|2.33500"
+  },
+  "p_nv_gaitemp": {
+   "nom": "Gaîté-Montparnasse",
+   "quartier": "rivegauche",
+   "point": [
+    48.8403,
+    2.3243
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Théâtre de la Gaîté-Montparnasse",
+    48.839351,
+    2.323139,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 135,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Gaîté-Montparnasse|48.84030|2.32430"
+  },
+  "p_nv_nouveautes": {
+   "nom": "Théâtre des Nouveautés",
+   "quartier": "centre",
+   "point": [
+    48.8715,
+    2.3455
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Théâtre des Nouveautés",
+    48.871371,
+    2.344875,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 48,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre des Nouveautés|48.87150|2.34550"
+  },
+  "p_nv_deuxanes": {
+   "nom": "Théâtre des Deux Ânes",
+   "quartier": "montmartre",
+   "point": [
+    48.884,
+    2.331
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Théâtre des Deux Ânes",
+    48.884278,
+    2.331634,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 56,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre des Deux Ânes|48.88400|2.33100"
+  },
+  "p_nv_contrescarpe": {
+   "nom": "Théâtre de la Contrescarpe",
+   "quartier": "rivegauche",
+   "point": [
+    48.844,
+    2.3495
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Théâtre de la Contrescarpe",
+    48.844461,
+    2.348883,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 68,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre de la Contrescarpe|48.84400|2.34950"
+  },
+  "p_nv_sceneparis": {
+   "nom": "La Scène Parisienne",
+   "quartier": "opera",
+   "point": [
+    48.875,
+    2.346
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "La Scène Parisienne",
+    48.874119,
+    2.344526,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 146,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "La Scène Parisienne|48.87500|2.34600"
+  },
+  "p_nv_scenemp": {
+   "nom": "La Scène Montparnasse",
+   "quartier": "rivegauche",
+   "point": [
+    48.842,
+    2.326
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "La Consigne - Montparnasse",
+    48.843836,
+    2.324728,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 224,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "La Scène Montparnasse|48.84200|2.32600"
+  },
+  "p_nv_edgar": {
+   "nom": "Théâtre Edgar",
+   "quartier": "rivegauche",
+   "point": [
+    48.8415,
+    2.3245
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Théâtre d'Edgar et Café d'Edgar",
+    48.841516,
+    2.324445,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 4,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Théâtre Edgar|48.84150|2.32450"
+  },
+  "p_nv_oeuvre": {
+   "nom": "Théâtre de l'Œuvre",
+   "quartier": "montmartre",
+   "point": [
+    48.882,
+    2.3285
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Théâtre de l'Œuvre",
+    48.88092,
+    2.328558,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 120,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre de l'Œuvre|48.88200|2.32850"
+  },
+  "p_nv_treizeart": {
+   "nom": "Le 13e Art",
+   "quartier": "bercy",
+   "point": [
+    48.829,
+    2.355
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Le 13e Art",
+    48.830379,
+    2.355375,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 156,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Le 13e Art|48.82900|2.35500"
+  },
+  "p_nv_nouvelleseine": {
+   "nom": "La Nouvelle Seine",
+   "quartier": "rivegauche",
+   "point": [
+    48.8525,
+    2.3475
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "La Nouvelle Seine",
+    48.851697,
+    2.350615,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 245,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "La Nouvelle Seine|48.85250|2.34750"
+  },
+  "p_nv_glaces": {
+   "nom": "Palais des Glaces",
+   "quartier": "est",
+   "point": [
+    48.871,
+    2.3675
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Palais des glaces",
+    48.869393,
+    2.368114,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 184,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Palais des Glaces|48.87100|2.36750"
+  },
+  "p_nv_republique": {
+   "nom": "Le République",
+   "quartier": "est",
+   "point": [
+    48.868,
+    2.364
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Le République",
+    48.867758,
+    2.361901,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 156,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Le République|48.86800|2.36400"
+  },
+  "p_nv_pointvirgule": {
+   "nom": "Le Point Virgule",
+   "quartier": "marais",
+   "point": [
+    48.858,
+    2.357
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Le Point Virgule",
+    48.857895,
+    2.356835,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 17,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Le Point Virgule|48.85800|2.35700"
+  },
+  "p_nv_paname": {
+   "nom": "Paname Art Café",
+   "quartier": "est",
+   "point": [
+    48.87,
+    2.369
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Le Paname Art Café",
+    48.868344,
+    2.369975,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 197,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Paname Art Café|48.87000|2.36900"
+  },
+  "p_nv_apollo": {
+   "nom": "Apollo Théâtre",
+   "quartier": "est",
+   "point": [
+    48.8685,
+    2.368
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Apollo Théâtre",
+    48.868293,
+    2.36613,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 139,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Apollo Théâtre|48.86850|2.36800"
+  },
+  "p_nv_sunset": {
+   "nom": "Sunset-Sunside",
+   "quartier": "centre",
+   "point": [
+    48.8597,
+    2.348
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Sunside",
+    48.859865,
+    2.347728,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 27,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Sunset-Sunside|48.85970|2.34800"
+  },
+  "p_nv_severin": {
+   "nom": "Église Saint-Séverin",
+   "quartier": "rivegauche",
+   "point": [
+    48.852,
+    2.3455
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Église Saint-Séverin",
+    48.852094,
+    2.345712,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 19,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Église Saint-Séverin|48.85200|2.34550"
+  },
+  "p_nv_julien": {
+   "nom": "Église Saint-Julien-le-Pauvre",
+   "quartier": "rivegauche",
+   "point": [
+    48.8521,
+    2.347
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Église Saint-Julien-le-Pauvre",
+    48.85214,
+    2.346894,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 9,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Église Saint-Julien-le-Pauvre|48.85210|2.34700"
+  },
+  "p_nv_eustache": {
+   "nom": "Église Saint-Eustache",
+   "quartier": "centre",
+   "point": [
+    48.8633,
+    2.3452
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Église Saint-Eustache",
+    48.8634,
+    2.345128,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 12,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Église Saint-Eustache|48.86330|2.34520"
+  },
+  "p_nv_galabru": {
+   "nom": "Théâtre Montmartre Galabru",
+   "quartier": "montmartre",
+   "point": [
+    48.887243,
+    2.334531
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Montmartre Galabru",
+    48.887243,
+    2.334531,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 252,
+   "score": 1.0,
+   "etat": "corrigé",
+   "ancien": [
+    48.885,
+    2.335
+   ],
+   "sig": "Théâtre Montmartre Galabru|48.88724|2.33453"
+  },
+  "p_maroquinerie": {
+   "nom": "La Maroquinerie",
+   "quartier": "est",
+   "point": [
+    48.8683,
+    2.3921
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "La Maroquinerie",
+    48.868514,
+    2.392048,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 24,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "La Maroquinerie|48.86830|2.39210"
+  },
+  "p_boulenoire": {
+   "nom": "La Boule Noire",
+   "quartier": "montmartre",
+   "point": [
+    48.8823,
+    2.34017
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "La Boule Noire",
+    48.882343,
+    2.340276,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 9,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "La Boule Noire|48.88230|2.34017"
+  },
+  "p_trabendo": {
+   "nom": "Trabendo",
+   "quartier": "est",
+   "point": [
+    48.892647,
+    2.393962
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Trabendo",
+    48.892647,
+    2.393962,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 254,
+   "score": 1.0,
+   "etat": "corrigé",
+   "ancien": [
+    48.8925,
+    2.3905
+   ],
+   "sig": "Trabendo|48.89265|2.39396"
+  },
+  "p_cafedanse": {
+   "nom": "Café de la Danse",
+   "quartier": "marais",
+   "point": [
+    48.85406,
+    2.37293
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Café de la Danse",
+    48.854112,
+    2.372842,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 9,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Café de la Danse|48.85406|2.37293"
+  },
+  "p_newmorning": {
+   "nom": "New Morning",
+   "quartier": "centre",
+   "point": [
+    48.8731,
+    2.35331
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "New Morning",
+    48.873004,
+    2.353481,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 16,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "New Morning|48.87310|2.35331"
+  },
+  "p_petitbain": {
+   "nom": "Petit Bain",
+   "quartier": "bercy",
+   "point": [
+    48.83549,
+    2.37668
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Petit Bain",
+    48.835426,
+    2.376719,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 8,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Petit Bain|48.83549|2.37668"
+  },
+  "p_gaitelyrique": {
+   "nom": "La Gaîté Lyrique",
+   "quartier": "centre",
+   "point": [
+    48.8667,
+    2.35377
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "La Gaîté lyrique",
+    48.866581,
+    2.353387,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 31,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "La Gaîté Lyrique|48.86670|2.35377"
+  },
+  "p_cabaretsauvage": {
+   "nom": "Cabaret Sauvage",
+   "quartier": "est",
+   "point": [
+    48.8972,
+    2.3931
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Le Cabaret Sauvage",
+    48.895618,
+    2.392346,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 184,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Cabaret Sauvage|48.89720|2.39310"
+  },
+  "p_pointephemere": {
+   "nom": "Point Éphémère",
+   "quartier": "est",
+   "point": [
+    48.8815,
+    2.3685
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Le Point Ephémère",
+    48.881517,
+    2.368573,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 6,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Point Éphémère|48.88150|2.36850"
+  },
+  "p_hasardludique": {
+   "nom": "Le Hasard Ludique",
+   "quartier": "montmartre",
+   "point": [
+    48.8957,
+    2.32852
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Le Hasard Ludique",
+    48.895713,
+    2.328591,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 5,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Le Hasard Ludique|48.89570|2.32852"
+  },
+  "p_machine": {
+   "nom": "La Machine du Moulin Rouge",
+   "quartier": "montmartre",
+   "point": [
+    48.88412,
+    2.33218
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "La Machine du Moulin Rouge",
+    48.884145,
+    2.3322,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 3,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "La Machine du Moulin Rouge|48.88412|2.33218"
+  },
+  "p_alhambra": {
+   "nom": "L'Alhambra",
+   "quartier": "marais",
+   "point": [
+    48.87067,
+    2.36307
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "L'Alhambra|48.87067|2.36307"
+  },
+  "p_ducdeslombards": {
+   "nom": "Duc des Lombards",
+   "quartier": "centre",
+   "point": [
+    48.8598,
+    2.348
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Le Duc des Lombards",
+    48.859693,
+    2.348605,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 46,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Duc des Lombards|48.85980|2.34800"
+  },
+  "p_radiofrance": {
+   "nom": "Maison de la Radio et de la Musique",
+   "quartier": "eiffel",
+   "point": [
+    48.85215,
+    2.27953
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Maison de la Radio et de la Musique",
+    48.852479,
+    2.278671,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 73,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Maison de la Radio et de la Musique|48.85215|2.27953"
+  },
+  "p_scala": {
+   "nom": "La Scala Paris",
+   "quartier": "centre",
+   "point": [
+    48.8703,
+    2.35457
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "La Scala",
+    48.870328,
+    2.354577,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 3,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "La Scala Paris|48.87030|2.35457"
+  },
+  "p_rondpoint": {
+   "nom": "Théâtre du Rond-Point",
+   "quartier": "opera",
+   "point": [
+    48.8681,
+    2.3096
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Théâtre du Rond-Point",
+    48.867767,
+    2.310872,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 100,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre du Rond-Point|48.86810|2.30960"
+  },
+  "p_colline": {
+   "nom": "La Colline – Théâtre national",
+   "quartier": "est",
+   "point": [
+    48.8645,
+    2.399
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "La Colline – Théâtre national|48.86450|2.39900"
+  },
+  "p_athenee": {
+   "nom": "Athénée Théâtre Louis-Jouvet",
+   "quartier": "opera",
+   "point": [
+    48.8712,
+    2.3292
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Théâtre de l'Athénée - Louis-Jouvet",
+    48.87192,
+    2.328894,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 83,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Athénée Théâtre Louis-Jouvet|48.87120|2.32920"
+  },
+  "p_odeon": {
+   "nom": "Odéon – Théâtre de l'Europe",
+   "quartier": "rivegauche",
+   "point": [
+    48.8495,
+    2.3388
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Odéon–Théâtre de l'Europe",
+    48.849449,
+    2.338727,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 8,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Odéon – Théâtre de l'Europe|48.84950|2.33880"
+  },
+  "p_berthier": {
+   "nom": "Odéon – Ateliers Berthier",
+   "quartier": "montmartre",
+   "point": [
+    48.8938,
+    2.3115
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Odéon Theâtre de l'Europe - Ateliers Berthier",
+    48.893851,
+    2.311174,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 24,
+   "score": 0.75,
+   "etat": "ok",
+   "sig": "Odéon – Ateliers Berthier|48.89380|2.31150"
+  },
+  "p_fgo_barbara": {
+   "nom": "FGO-Barbara",
+   "quartier": "montmartre",
+   "point": [
+    48.8853,
+    2.3536
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "FGO-Barbara",
+    48.884294,
+    2.353855,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 113,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "FGO-Barbara|48.88530|2.35360"
+  },
+  "p_bellevilloise": {
+   "nom": "La Bellevilloise",
+   "quartier": "est",
+   "point": [
+    48.86842,
+    2.39216
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "La Bellevilloise",
+    48.86846,
+    2.39216,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 4,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "La Bellevilloise|48.86842|2.39216"
+  },
+  "p_badaboum": {
+   "nom": "Le Badaboum",
+   "quartier": "marais",
+   "point": [
+    48.85343,
+    2.37576
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Le Badaboum|48.85343|2.37576"
   }
  },
- "strasbourg": {},
- "toulouse": {}
+ "strasbourg": {
+  "s_zenith": {
+   "nom": "Zénith de Strasbourg (Eckbolsheim)",
+   "quartier": "petitefrance",
+   "point": [
+    48.593,
+    7.6867
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Zénith Europe Strasbourg",
+    48.593165,
+    7.687133,
+    "nominatim",
+    ""
+   ],
+   "ecart_m": 37,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Zénith de Strasbourg (Eckbolsheim)|48.59300|7.68670"
+  },
+  "s_cmd": {
+   "nom": "Cité de la musique et de la danse",
+   "quartier": "neudorf",
+   "point": [
+    48.5735,
+    7.7565
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Cité de la Musique et de la Danse",
+    48.574329,
+    7.755824,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 105,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Cité de la musique et de la danse|48.57350|7.75650"
+  },
+  "s_choucrouterie": {
+   "nom": "La Choucrouterie",
+   "quartier": "petitefrance",
+   "point": [
+    48.5778,
+    7.7445
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "La Choucrouterie",
+    48.577993,
+    7.745207,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 56,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "La Choucrouterie|48.57780|7.74450"
+  },
+  "s_deuxrives": {
+   "nom": "Jardin des Deux Rives",
+   "quartier": "neudorf",
+   "point": [
+    48.568,
+    7.7985
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Jardin des Deux Rives",
+    48.567543,
+    7.797346,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 99,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Jardin des Deux Rives|48.56800|7.79850"
+  },
+  "s_cathedrale": {
+   "nom": "Cathédrale Notre-Dame",
+   "quartier": "centre",
+   "point": [
+    48.5818,
+    7.7509
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Cathédrale Notre-Dame",
+    48.581888,
+    7.751052,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 15,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Cathédrale Notre-Dame|48.58180|7.75090"
+  },
+  "s_kleber": {
+   "nom": "Place Kléber",
+   "quartier": "centre",
+   "point": [
+    48.5834,
+    7.7457
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Place Kléber",
+    48.583311,
+    7.745962,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 22,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Place Kléber|48.58340|7.74570"
+  },
+  "s_broglie": {
+   "nom": "Place Broglie",
+   "quartier": "centre",
+   "point": [
+    48.5845,
+    7.7499
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Place Broglie",
+    48.584987,
+    7.750318,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 62,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Place Broglie|48.58450|7.74990"
+  },
+  "s_rohan": {
+   "nom": "Palais Rohan – Galerie Heitz",
+   "quartier": "centre",
+   "point": [
+    48.581,
+    7.7523
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Palais Rohan – Galerie Heitz|48.58100|7.75230"
+  },
+  "s_oeuvre": {
+   "nom": "Musée de l'Œuvre Notre-Dame",
+   "quartier": "centre",
+   "point": [
+    48.5812,
+    7.751
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Musée de l'Œuvre Notre-Dame",
+    48.580869,
+    7.751294,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 43,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Musée de l'Œuvre Notre-Dame|48.58120|7.75100"
+  },
+  "s_grimmeissen": {
+   "nom": "Place Grimmeissen",
+   "quartier": "centre",
+   "point": [
+    48.581615,
+    7.740555
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Place Grimmeissen",
+    48.581615,
+    7.740555,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 915,
+   "score": 1.0,
+   "etat": "corrigé",
+   "ancien": [
+    48.5791,
+    7.7524
+   ],
+   "sig": "Place Grimmeissen|48.58161|7.74055"
+  },
+  "s_opera": {
+   "nom": "Opéra national du Rhin",
+   "quartier": "centre",
+   "point": [
+    48.5853,
+    7.7512
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Opéra national du Rhin|48.58530|7.75120"
+  },
+  "s_mamcs": {
+   "nom": "MAMCS – Musée d'art moderne et contemporain",
+   "quartier": "petitefrance",
+   "point": [
+    48.5796,
+    7.7353
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Musée d'Art Moderne et Contemporain",
+    48.57948,
+    7.7361,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 60,
+   "score": 0.8,
+   "etat": "ok",
+   "sig": "MAMCS – Musée d'art moderne et contemporain|48.57960|7.73530"
+  },
+  "s_laiterie": {
+   "nom": "La Laiterie",
+   "quartier": "petitefrance",
+   "point": [
+    48.5754,
+    7.7364
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Délice de la Laiterie",
+    48.575889,
+    7.731658,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 353,
+   "score": 0.5,
+   "etat": "à vérifier",
+   "raison": "plusieurs lieux possibles",
+   "sig": "La Laiterie|48.57540|7.73640"
+  },
+  "s_tomi": {
+   "nom": "Musée Tomi Ungerer",
+   "quartier": "neustadt",
+   "point": [
+    48.5857,
+    7.7551
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Musée Tomi Ungerer",
+    48.585709,
+    7.755037,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 5,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Musée Tomi Ungerer|48.58570|7.75510"
+  },
+  "s_tns": {
+   "nom": "Théâtre national de Strasbourg (TNS)",
+   "quartier": "neustadt",
+   "point": [
+    48.5878,
+    7.7542
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Théâtre National de Strasbourg",
+    48.586383,
+    7.755279,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 176,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Théâtre national de Strasbourg (TNS)|48.58780|7.75420"
+  },
+  "s_zoologique": {
+   "nom": "Musée zoologique",
+   "quartier": "krutenau",
+   "point": [
+    48.5823,
+    7.7652
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Musée Zoologique",
+    48.582943,
+    7.764561,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 86,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Musée zoologique|48.58230|7.76520"
+  },
+  "s_pmc": {
+   "nom": "Palais de la musique et des congrès",
+   "quartier": "robertsau",
+   "point": [
+    48.596,
+    7.7603
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Palais de la Musique et des Congrès",
+    48.5962,
+    7.759142,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 88,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Palais de la musique et des congrès|48.59600|7.76030"
+  },
+  "s_vaisseau": {
+   "nom": "Le Vaisseau",
+   "quartier": "neudorf",
+   "point": [
+    48.5726,
+    7.7699
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Le Vaisseau",
+    48.572992,
+    7.77217,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 173,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Le Vaisseau|48.57260|7.76990"
+  },
+  "s_meinau": {
+   "nom": "Stade de la Meinau",
+   "quartier": "meinau",
+   "point": [
+    48.5601,
+    7.7552
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Stade de la Meinau",
+    48.559948,
+    7.755122,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 18,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Stade de la Meinau|48.56010|7.75520"
+  },
+  "s_maillon": {
+   "nom": "Maillon, Théâtre de Strasbourg",
+   "quartier": "robertsau",
+   "point": [
+    48.5972,
+    7.7565
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Maillon Wacken",
+    48.599588,
+    7.761042,
+    "nominatim",
+    ""
+   ],
+   "ecart_m": 427,
+   "score": 0.5,
+   "etat": "à vérifier",
+   "raison": "nom approchant seulement",
+   "sig": "Maillon, Théâtre de Strasbourg|48.59720|7.75650"
+  },
+  "s_rhenus": {
+   "nom": "Rhénus Sport",
+   "quartier": "robertsau",
+   "point": [
+    48.60028,
+    7.76472
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Rhénus Sport|48.60028|7.76472"
+  },
+  "s_gruber": {
+   "nom": "Espace Grüber (TNS)",
+   "quartier": "petitefrance",
+   "point": [
+    48.5752,
+    7.7325
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Espace Grüber (TNS)|48.57520|7.73250"
+  },
+  "s_chevalblanc": {
+   "nom": "Le Cheval Blanc, Schiltigheim",
+   "quartier": "schiltigheim",
+   "point": [
+    48.607,
+    7.7517
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Le Cheval Blanc",
+    48.6061,
+    7.75202,
+    "photon",
+    "Schiltigheim"
+   ],
+   "ecart_m": 103,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Le Cheval Blanc, Schiltigheim|48.60700|7.75170"
+  },
+  "s_briqueterie": {
+   "nom": "La Briqueterie, Schiltigheim",
+   "quartier": "schiltigheim",
+   "point": [
+    48.61187,
+    7.74408
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "La Briqueterie",
+    48.610817,
+    7.729647,
+    "photon",
+    "Schiltigheim"
+   ],
+   "ecart_m": 1068,
+   "score": 0.5,
+   "etat": "à vérifier",
+   "raison": "nom approchant seulement",
+   "sig": "La Briqueterie, Schiltigheim|48.61187|7.74408"
+  },
+  "s_brassin": {
+   "nom": "Le Brassin, Schiltigheim",
+   "quartier": "schiltigheim",
+   "point": [
+    48.6119,
+    7.7442
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Le Brassin, Schiltigheim|48.61190|7.74420"
+  },
+  "s_espacek": {
+   "nom": "Espace K",
+   "quartier": "petitefrance",
+   "point": [
+    48.57635,
+    7.72949
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Espace K|48.57635|7.72949"
+  },
+  "s_stguillaume": {
+   "nom": "Église Saint-Guillaume",
+   "quartier": "krutenau",
+   "point": [
+    48.58214,
+    7.75734
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Église Saint-Guillaume",
+    48.58209,
+    7.75756,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 17,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Église Saint-Guillaume|48.58214|7.75734"
+  },
+  "s_stthomas": {
+   "nom": "Église Saint-Thomas",
+   "quartier": "centre",
+   "point": [
+    48.5797,
+    7.7455
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Église Saint-Thomas",
+    48.579819,
+    7.745483,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 13,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Église Saint-Thomas|48.57970|7.74550"
+  },
+  "s_planetarium": {
+   "nom": "Planétarium du Jardin des sciences",
+   "quartier": "krutenau",
+   "point": [
+    48.583,
+    7.76415
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Planétarium du Jardin des sciences",
+    48.583234,
+    7.763926,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 31,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Planétarium du Jardin des sciences|48.58300|7.76415"
+  },
+  "s_illiade": {
+   "nom": "L'Illiade, Illkirch-Graffenstaden",
+   "quartier": "illkirch",
+   "point": [
+    48.52691,
+    7.70991
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "L'Illiade, Illkirch-Graffenstaden|48.52691|7.70991"
+  },
+  "s_munsterhof": {
+   "nom": "Salle du Münsterhof",
+   "quartier": "centre",
+   "point": [
+    48.583,
+    7.7527
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Salle du Münsterhof|48.58300|7.75270"
+  },
+  "s_stpaul": {
+   "nom": "Église Saint-Paul",
+   "quartier": "neustadt",
+   "point": [
+    48.5858,
+    7.7602
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Église Saint-Paul",
+    48.586326,
+    7.759902,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 62,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Église Saint-Paul|48.58580|7.76020"
+  },
+  "s_chapelle_hc": {
+   "nom": "Chapelle protestante de l'Hôpital civil",
+   "quartier": "centre",
+   "point": [
+    48.5765,
+    7.7478
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Chapelle protestante de l'Hôpital civil|48.57650|7.74780"
+  },
+  "s_django": {
+   "nom": "Espace Django",
+   "quartier": "meinau",
+   "point": [
+    48.546201,
+    7.767371
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Espace Django",
+    48.546201,
+    7.767371,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 571,
+   "score": 1.0,
+   "etat": "corrigé",
+   "ancien": [
+    48.5513,
+    7.7665
+   ],
+   "sig": "Espace Django|48.54620|7.76737"
+  },
+  "s_scene": {
+   "nom": "La Scène de Strasbourg",
+   "quartier": "meinau",
+   "point": [
+    48.560719,
+    7.745171
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "La Scène de Strasbourg",
+    48.560719,
+    7.745171,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 503,
+   "score": 1.0,
+   "etat": "corrigé",
+   "ancien": [
+    48.5562,
+    7.745
+   ],
+   "sig": "La Scène de Strasbourg|48.56072|7.74517"
+  },
+  "s_schweitzer": {
+   "nom": "Salle Schweitzer, Palais de la musique et des congrès",
+   "quartier": "robertsau",
+   "point": [
+    48.5963,
+    7.7606
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Palais de la Musique et des Congrès",
+    48.5962,
+    7.759142,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 108,
+   "score": 0.75,
+   "etat": "ok",
+   "sig": "Salle Schweitzer, Palais de la musique et des congrès|48.59630|7.76060"
+  },
+  "s_taps": {
+   "nom": "TAPS Scala",
+   "quartier": "neudorf",
+   "point": [
+    48.562,
+    7.764
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "TAPS Scala|48.56200|7.76400"
+  },
+  "s_tjp": {
+   "nom": "TJP, Grande scène",
+   "quartier": "krutenau",
+   "point": [
+    48.5833,
+    7.7597
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "TJP, Grande scène|48.58330|7.75970"
+  },
+  "s_tjp2": {
+   "nom": "TJP, Petite scène",
+   "quartier": "petitefrance",
+   "point": [
+    48.5803,
+    7.7433
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "TJP, Petite scène|48.58030|7.74330"
+  },
+  "s_polesud": {
+   "nom": "Pôle-Sud, CDCN",
+   "quartier": "meinau",
+   "point": [
+    48.54915,
+    7.75071
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Pôle Sud",
+    48.549107,
+    7.750659,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 6,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Pôle-Sud, CDCN|48.54915|7.75071"
+  },
+  "s_parcexpo": {
+   "nom": "Parc des expositions",
+   "quartier": "neustadt",
+   "point": [
+    48.59547,
+    7.75373
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Parc des Expositions",
+    48.596496,
+    7.752421,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 149,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Parc des expositions|48.59547|7.75373"
+  },
+  "s_pokop": {
+   "nom": "La Pokop",
+   "quartier": "krutenau",
+   "point": [
+    48.575997,
+    7.76196
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "La Pokop",
+    48.575997,
+    7.76196,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 981,
+   "score": 1.0,
+   "etat": "corrigé",
+   "ancien": [
+    48.579,
+    7.7745
+   ],
+   "sig": "La Pokop|48.57600|7.76196"
+  },
+  "s_bnu": {
+   "nom": "Bibliothèque nationale et universitaire (BNU)",
+   "quartier": "neustadt",
+   "point": [
+    48.58728,
+    7.75543
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Bibliothèque nationale et universitaire - Bâtiment adminisratif",
+    48.587539,
+    7.756261,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 68,
+   "score": 0.6,
+   "etat": "ok",
+   "sig": "Bibliothèque nationale et universitaire (BNU)|48.58728|7.75543"
+  },
+  "s_maisonbleue": {
+   "nom": "La Maison Bleue (salle de concert)",
+   "quartier": "neudorf",
+   "point": [
+    48.5625,
+    7.7625
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "La Maison Bleue (salle de concert)|48.56250|7.76250"
+  },
+  "s_cubenoir": {
+   "nom": "Théâtre du Cube Noir",
+   "quartier": "petitefrance",
+   "point": [
+    48.577,
+    7.708
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Théâtre du Cube Noir|48.57700|7.70800"
+  },
+  "s_tapsl": {
+   "nom": "TAPS Laiterie",
+   "quartier": "petitefrance",
+   "point": [
+    48.57635,
+    7.72949
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "TAPS Laiterie|48.57635|7.72949"
+  },
+  "s_bains": {
+   "nom": "Bains municipaux",
+   "quartier": "krutenau",
+   "point": [
+    48.5825,
+    7.7637
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Bains municipaux de Strasbourg",
+    48.583331,
+    7.759634,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 313,
+   "score": 0.67,
+   "etat": "à vérifier",
+   "raison": "nom approchant seulement",
+   "sig": "Bains municipaux|48.58250|7.76370"
+  },
+  "s_fosse13": {
+   "nom": "Centre socioculturel du Fossé des Treize",
+   "quartier": "centre",
+   "point": [
+    48.5873,
+    7.7475
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Centre Socio-culturel du Fossé des Treize",
+    48.588968,
+    7.748051,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 190,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Centre socioculturel du Fossé des Treize|48.58730|7.74750"
+  },
+  "s_rotonde": {
+   "nom": "Complexe sportif de la Rotonde",
+   "quartier": "petitefrance",
+   "point": [
+    48.5905,
+    7.7175
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Complexe sportif de la Rotonde|48.59050|7.71750"
+  },
+  "s_ceaac": {
+   "nom": "CEAAC, centre d'art contemporain",
+   "quartier": "krutenau",
+   "point": [
+    48.5803,
+    7.76
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "CEAAC, centre d'art contemporain|48.58030|7.76000"
+  },
+  "s_hautepierre": {
+   "nom": "Théâtre de Hautepierre",
+   "quartier": "petitefrance",
+   "point": [
+    48.5925,
+    7.704
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Allée du Théâtre de Hautepierre",
+    48.592382,
+    7.697251,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 497,
+   "score": 0.5,
+   "etat": "à vérifier",
+   "raison": "nom approchant seulement",
+   "sig": "Théâtre de Hautepierre|48.59250|7.70400"
+  },
+  "s_karmen": {
+   "nom": "Karmen Camina",
+   "quartier": "krutenau",
+   "point": [
+    48.58,
+    7.7612
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Karmen Camina",
+    48.580873,
+    7.758256,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 237,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Karmen Camina|48.58000|7.76120"
+  },
+  "s_saglio": {
+   "nom": "Studio Saglio",
+   "quartier": "meinau",
+   "point": [
+    48.557237,
+    7.738511
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Le Studio Saglio",
+    48.557237,
+    7.738511,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 785,
+   "score": 1.0,
+   "etat": "corrigé",
+   "ancien": [
+    48.5585,
+    7.749
+   ],
+   "sig": "Studio Saglio|48.55724|7.73851"
+  },
+  "s_barco": {
+   "nom": "Le Barco",
+   "quartier": "neudorf",
+   "point": [
+    48.5735,
+    7.762
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Le Barco|48.57350|7.76200"
+  },
+  "s_aedaen": {
+   "nom": "Aedaen Speakeasy",
+   "quartier": "centre",
+   "point": [
+    48.582616,
+    7.742002
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Aedaen Speakeasy",
+    48.582616,
+    7.742002,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 624,
+   "score": 1.0,
+   "etat": "corrigé",
+   "ancien": [
+    48.58,
+    7.7495
+   ],
+   "sig": "Aedaen Speakeasy|48.58262|7.74200"
+  },
+  "s_rafiot": {
+   "nom": "Le Rafiot",
+   "quartier": "krutenau",
+   "point": [
+    48.582,
+    7.759
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Le Rafiot",
+    48.583608,
+    7.758024,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 193,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Le Rafiot|48.58200|7.75900"
+  },
+  "s_molodoi": {
+   "nom": "CAJ Molodoï",
+   "quartier": "petitefrance",
+   "point": [
+    48.5765,
+    7.729
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "CAJ Molodoï",
+    48.575577,
+    7.729335,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 106,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "CAJ Molodoï|48.57650|7.72900"
+  },
+  "s_kalt": {
+   "nom": "KALT",
+   "quartier": "meinau",
+   "point": [
+    48.560805,
+    7.744749
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Kalt",
+    48.560805,
+    7.744749,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 512,
+   "score": 1.0,
+   "etat": "corrigé",
+   "ancien": [
+    48.5562,
+    7.745
+   ],
+   "sig": "KALT|48.56081|7.74475"
+  },
+  "s_next": {
+   "nom": "Next Club",
+   "quartier": "petitefrance",
+   "point": [
+    48.579788,
+    7.743005
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Next Club",
+    48.579788,
+    7.743005,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 259,
+   "score": 1.0,
+   "etat": "corrigé",
+   "ancien": [
+    48.58,
+    7.7395
+   ],
+   "sig": "Next Club|48.57979|7.74301"
+  },
+  "s_meteor": {
+   "nom": "Le Meteor",
+   "quartier": "centre",
+   "point": [
+    48.5825,
+    7.7425
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Le Météor",
+    48.582592,
+    7.740931,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 116,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Le Meteor|48.58250|7.74250"
+  },
+  "s_csc_hautepierre": {
+   "nom": "Centre socioculturel de Hautepierre",
+   "quartier": "petitefrance",
+   "point": [
+    48.5935,
+    7.703
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Centre Sportif de Hautepierre",
+    48.599287,
+    7.69426,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 909,
+   "score": 0.5,
+   "etat": "à vérifier",
+   "raison": "nom approchant seulement",
+   "sig": "Centre socioculturel de Hautepierre|48.59350|7.70300"
+  },
+  "s_ateliers": {
+   "nom": "Les Ateliers Éclairés",
+   "quartier": "neudorf",
+   "point": [
+    48.575271,
+    7.786779
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Les ateliers éclairés",
+    48.575271,
+    7.786779,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 716,
+   "score": 1.0,
+   "etat": "corrigé",
+   "ancien": [
+    48.569,
+    7.789
+   ],
+   "sig": "Les Ateliers Éclairés|48.57527|7.78678"
+  },
+  "s_marais": {
+   "nom": "Place centrale du Marais, Schiltigheim",
+   "quartier": "schiltigheim",
+   "point": [
+    48.614,
+    7.756
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Place centrale du Marais, Schiltigheim|48.61400|7.75600"
+  },
+  "s_quaiscene": {
+   "nom": "Quai de Scène",
+   "quartier": "krutenau",
+   "point": [
+    48.5765,
+    7.7545
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Quai de Scène",
+    48.575449,
+    7.757414,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 244,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Quai de Scène|48.57650|7.75450"
+  },
+  "s_pointdeau": {
+   "nom": "Le Point d'Eau, Ostwald",
+   "quartier": "illkirch",
+   "point": [
+    48.5445,
+    7.71
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Le Point d'Eau",
+    48.55292,
+    7.708628,
+    "photon",
+    "Ostwald"
+   ],
+   "ecart_m": 942,
+   "score": 0.67,
+   "etat": "à vérifier",
+   "raison": "nom approchant seulement",
+   "sig": "Le Point d'Eau, Ostwald|48.54450|7.71000"
+  },
+  "s_preo": {
+   "nom": "Le PréO, Oberhausbergen",
+   "quartier": "schiltigheim",
+   "point": [
+    48.606,
+    7.686
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Centre culturel Le PREO",
+    48.606518,
+    7.684427,
+    "photon",
+    "Oberhausbergen"
+   ],
+   "ecart_m": 129,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Le PréO, Oberhausbergen|48.60600|7.68600"
+  },
+  "s_mda": {
+   "nom": "Maison des Arts, Lingolsheim",
+   "quartier": "illkirch",
+   "point": [
+    48.5575,
+    7.683
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Maison des Arts, Lingolsheim|48.55750|7.68300"
+  },
+  "s_medlingo": {
+   "nom": "Médiathèque Gisèle Halimi, Lingolsheim",
+   "quartier": "illkirch",
+   "point": [
+    48.558,
+    7.6835
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Médiathèque Gisèle Halimi",
+    48.562426,
+    7.692028,
+    "photon",
+    "Lingolsheim"
+   ],
+   "ecart_m": 798,
+   "score": 0.75,
+   "etat": "à vérifier",
+   "raison": "nom approchant seulement",
+   "sig": "Médiathèque Gisèle Halimi, Lingolsheim|48.55800|7.68350"
+  },
+  "s_med_meinau": {
+   "nom": "Médiathèque Meinau",
+   "quartier": "meinau",
+   "point": [
+    48.549037,
+    7.750654
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Médiathèque de la Meinau",
+    48.549037,
+    7.750654,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 1275,
+   "score": 1.0,
+   "etat": "corrigé",
+   "ancien": [
+    48.5605,
+    7.751
+   ],
+   "sig": "Médiathèque Meinau|48.54904|7.75065"
+  },
+  "s_med_neuhof": {
+   "nom": "Médiathèque Neuhof",
+   "quartier": "meinau",
+   "point": [
+    48.546248,
+    7.767178
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Médiathèque du Neuhof",
+    48.546248,
+    7.767178,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 564,
+   "score": 1.0,
+   "etat": "corrigé",
+   "ancien": [
+    48.5513,
+    7.7665
+   ],
+   "sig": "Médiathèque Neuhof|48.54625|7.76718"
+  },
+  "s_med_pourtales": {
+   "nom": "Médiathèque Mélanie de Pourtalès",
+   "quartier": "robertsau",
+   "point": [
+    48.60288,
+    7.78351
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Médiathèque Mélanie de Pourtalès|48.60288|7.78351"
+  },
+  "s_med_gouges": {
+   "nom": "Médiathèque Olympe de Gouges",
+   "quartier": "petitefrance",
+   "point": [
+    48.5838,
+    7.7375
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Médiathèque Olympe de Gouges (Centre ville)",
+    48.584745,
+    7.739481,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 180,
+   "score": 0.75,
+   "etat": "ok",
+   "sig": "Médiathèque Olympe de Gouges|48.58380|7.73750"
+  },
+  "s_med_cronenbourg": {
+   "nom": "Médiathèque Cronenbourg",
+   "quartier": "petitefrance",
+   "point": [
+    48.601175,
+    7.721148
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Médiathèque Cronenbourg",
+    48.601175,
+    7.721148,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 579,
+   "score": 1.0,
+   "etat": "corrigé",
+   "ancien": [
+    48.599,
+    7.714
+   ],
+   "sig": "Médiathèque Cronenbourg|48.60117|7.72115"
+  },
+  "s_med_malraux": {
+   "nom": "Médiathèque André Malraux",
+   "quartier": "neudorf",
+   "point": [
+    48.5745,
+    7.7605
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Médiathèque André Malraux",
+    48.574375,
+    7.760331,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 19,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Médiathèque André Malraux|48.57450|7.76050"
+  },
+  "s_med_neudorf": {
+   "nom": "Médiathèque Neudorf",
+   "quartier": "neudorf",
+   "point": [
+    48.5655,
+    7.76
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Médiathèque de Neudorf",
+    48.566799,
+    7.760459,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 148,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Médiathèque Neudorf|48.56550|7.76000"
+  },
+  "s_jds": {
+   "nom": "Jardin des sciences de l'Université",
+   "quartier": "krutenau",
+   "point": [
+    48.583,
+    7.76415
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Planétarium du Jardin des sciences",
+    48.583234,
+    7.763926,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 31,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Jardin des sciences de l'Université|48.58300|7.76415"
+  },
+  "s_pasteur": {
+   "nom": "Palais universitaire, salle Pasteur",
+   "quartier": "krutenau",
+   "point": [
+    48.5848,
+    7.7625
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Palais universitaire, salle Pasteur|48.58480|7.76250"
+  },
+  "s_stimultania": {
+   "nom": "Stimultania",
+   "quartier": "petitefrance",
+   "point": [
+    48.5862,
+    7.7372
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Stimultania|48.58620|7.73720"
+  },
+  "s_maisonimage": {
+   "nom": "Maison de l'image",
+   "quartier": "petitefrance",
+   "point": [
+    48.586,
+    7.7375
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Maison de l'Image",
+    48.586194,
+    7.738653,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 88,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Maison de l'image|48.58600|7.73750"
+  },
+  "s_brant": {
+   "nom": "Café Brant",
+   "quartier": "krutenau",
+   "point": [
+    48.5846,
+    7.761
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Cafe Brant",
+    48.585928,
+    7.761795,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 159,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Café Brant|48.58460|7.76100"
+  },
+  "s_bourse": {
+   "nom": "Salle de la Bourse",
+   "quartier": "krutenau",
+   "point": [
+    48.5775,
+    7.7535
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Salle de la Bourse|48.57750|7.75350"
+  },
+  "s_parlement": {
+   "nom": "Parlement européen",
+   "quartier": "robertsau",
+   "point": [
+    48.59852,
+    7.76871
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Parlement européen",
+    48.597476,
+    7.769891,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 145,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Parlement européen|48.59852|7.76871"
+  },
+  "s_ot": {
+   "nom": "Office de tourisme, place de la Cathédrale",
+   "quartier": "centre",
+   "point": [
+    48.58161,
+    7.75026
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Office de tourisme Strasbourg",
+    48.581966,
+    7.749962,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 45,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Office de tourisme, place de la Cathédrale|48.58161|7.75026"
+  },
+  "s_brocante": {
+   "nom": "Place de la Grande-Boucherie et rues voisines",
+   "quartier": "centre",
+   "point": [
+    48.58003,
+    7.74987
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Place de la Grande-Boucherie et rues voisines|48.58003|7.74987"
+  },
+  "s_tivoli": {
+   "nom": "Hall Tivoli",
+   "quartier": "neustadt",
+   "point": [
+    48.598106,
+    7.755126
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Hall Tivoli",
+    48.598106,
+    7.755126,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 311,
+   "score": 1.0,
+   "etat": "corrigé",
+   "ancien": [
+    48.59547,
+    7.75373
+   ],
+   "sig": "Hall Tivoli|48.59811|7.75513"
+  },
+  "s_med_hautepierre": {
+   "nom": "Médiathèque Hautepierre",
+   "quartier": "petitefrance",
+   "point": [
+    48.596689,
+    7.700728
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Médiathèque Hautepierre",
+    48.596689,
+    7.700728,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 392,
+   "score": 1.0,
+   "etat": "corrigé",
+   "ancien": [
+    48.5935,
+    7.703
+   ],
+   "sig": "Médiathèque Hautepierre|48.59669|7.70073"
+  },
+  "s_med_elsau": {
+   "nom": "Médiathèque Elsau",
+   "quartier": "meinau",
+   "point": [
+    48.56732,
+    7.724656
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Médiathèque Elsau",
+    48.56732,
+    7.724656,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 496,
+   "score": 1.0,
+   "etat": "corrigé",
+   "ancien": [
+    48.568,
+    7.718
+   ],
+   "sig": "Médiathèque Elsau|48.56732|7.72466"
+  },
+  "s_historique": {
+   "nom": "Musée historique",
+   "quartier": "centre",
+   "point": [
+    48.58,
+    7.7497
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Musée Historique",
+    48.579946,
+    7.750768,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 79,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Musée historique|48.58000|7.74970"
+  },
+  "s_rohanmus": {
+   "nom": "Palais Rohan, musées",
+   "quartier": "centre",
+   "point": [
+    48.58084,
+    7.75253
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Palais Rohan",
+    48.581007,
+    7.752646,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 20,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Palais Rohan, musées|48.58084|7.75253"
+  },
+  "s_5elieu": {
+   "nom": "5e Lieu",
+   "quartier": "centre",
+   "point": [
+    48.5811,
+    7.7518
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Le 5e Lieu",
+    48.580988,
+    7.750877,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 69,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "5e Lieu|48.58110|7.75180"
+  },
+  "s_peniche": {
+   "nom": "Péniche mécanique",
+   "quartier": "neudorf",
+   "point": [
+    48.574,
+    7.76
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Peniche Mécanique",
+    48.574093,
+    7.760213,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 19,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Péniche mécanique|48.57400|7.76000"
+  },
+  "s_aurelie": {
+   "nom": "Église Sainte-Aurélie",
+   "quartier": "petitefrance",
+   "point": [
+    48.582,
+    7.7345
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Église Sainte-Aurélie",
+    48.486807,
+    7.488179,
+    "photon",
+    "Bischoffsheim"
+   ],
+   "ecart_m": 20999,
+   "score": 1.0,
+   "etat": "à vérifier",
+   "raison": "plusieurs lieux possibles",
+   "sig": "Église Sainte-Aurélie|48.58200|7.73450"
+  },
+  "s_chambre": {
+   "nom": "La Chambre",
+   "quartier": "krutenau",
+   "point": [
+    48.5793,
+    7.756
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "La Chambre",
+    48.578383,
+    7.754007,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 179,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "La Chambre|48.57930|7.75600"
+  },
+  "s_louiseweiss": {
+   "nom": "Square Louise Weiss",
+   "quartier": "petitefrance",
+   "point": [
+    48.5797,
+    7.7391
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Square Louise Weiss",
+    48.58073,
+    7.739885,
+    "photon",
+    "Strasbourg"
+   ],
+   "ecart_m": 128,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Square Louise Weiss|48.57970|7.73910"
+  }
+ },
+ "toulouse": {
+  "t_capitole": {
+   "nom": "Place du Capitole",
+   "quartier": "capitole",
+   "point": [
+    43.6045,
+    1.4433
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Place du Capitole",
+    43.604399,
+    1.443352,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 12,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Place du Capitole|43.60450|1.44330"
+  },
+  "t_theatre": {
+   "nom": "Théâtre du Capitole",
+   "quartier": "capitole",
+   "point": [
+    43.6043,
+    1.4427
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Théâtre du Capitole",
+    43.604143,
+    1.444338,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 133,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre du Capitole|43.60430|1.44270"
+  },
+  "t_jaures": {
+   "nom": "Allées Jean-Jaurès",
+   "quartier": "matabiau",
+   "point": [
+    43.607,
+    1.45
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Allées Jean Jaurès",
+    43.607269,
+    1.451192,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 101,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Allées Jean-Jaurès|43.60700|1.45000"
+  },
+  "t_halle_grains": {
+   "nom": "Halle aux Grains",
+   "quartier": "carmes",
+   "point": [
+    43.6003,
+    1.4537
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "La Halle aux Grains",
+    43.599853,
+    1.454429,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 77,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Halle aux Grains|43.60030|1.45370"
+  },
+  "t_quai_savoirs": {
+   "nom": "Quai des Savoirs",
+   "quartier": "carmes",
+   "point": [
+    43.5935,
+    1.4512
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Quai des savoirs",
+    43.594521,
+    1.451081,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 114,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Quai des Savoirs|43.59350|1.45120"
+  },
+  "t_museum": {
+   "nom": "Muséum de Toulouse",
+   "quartier": "carmes",
+   "point": [
+    43.5935,
+    1.4495
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Stadium de Toulouse",
+    43.583226,
+    1.434064,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 1688,
+   "score": 0.5,
+   "etat": "à vérifier",
+   "raison": "nom approchant seulement",
+   "sig": "Muséum de Toulouse|43.59350|1.44950"
+  },
+  "t_bemberg": {
+   "nom": "Fondation Bemberg",
+   "quartier": "carmes",
+   "point": [
+    43.5995,
+    1.4425
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Fondation Bemberg",
+    43.600199,
+    1.442046,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 86,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Fondation Bemberg|43.59950|1.44250"
+  },
+  "t_abattoirs": {
+   "nom": "Les Abattoirs, musée – Frac Occitanie",
+   "quartier": "saintcyprien",
+   "point": [
+    43.6007,
+    1.4295
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Les Abattoirs, musée – Frac Occitanie|43.60070|1.42950"
+  },
+  "t_zenith": {
+   "nom": "Zénith Toulouse Métropole",
+   "quartier": "saintcyprien",
+   "point": [
+    43.59822,
+    1.40925
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Zénith Toulouse Métropole",
+    43.598219,
+    1.409251,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Zénith Toulouse Métropole|43.59822|1.40925"
+  },
+  "t_stadium": {
+   "nom": "Stadium de Toulouse",
+   "quartier": "ramier",
+   "point": [
+    43.5833,
+    1.434
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Stadium de Toulouse",
+    43.583226,
+    1.434064,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 10,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Stadium de Toulouse|43.58330|1.43400"
+  },
+  "t_machine": {
+   "nom": "La Halle de la Machine",
+   "quartier": "montaudran",
+   "point": [
+    43.572572,
+    1.478471
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Halle de la machine",
+    43.572572,
+    1.478471,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 1146,
+   "score": 1.0,
+   "etat": "corrigé",
+   "ancien": [
+    43.5795,
+    1.489
+   ],
+   "sig": "La Halle de la Machine|43.57257|1.47847"
+  },
+  "t_espace": {
+   "nom": "Cité de l'espace",
+   "quartier": "montaudran",
+   "point": [
+    43.5867,
+    1.4934
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Cité de l'Espace",
+    43.586894,
+    1.492386,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 84,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Cité de l'espace|43.58670|1.49340"
+  },
+  "t_cinematheque": {
+   "nom": "Cinémathèque de Toulouse et cinémas de la ville",
+   "quartier": "capitole",
+   "point": [
+    43.6077,
+    1.4417
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Bilbiothèque de la Cinémathèque de Toulouse",
+    43.60696,
+    1.441437,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 85,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Cinémathèque de Toulouse et cinémas de la ville|43.60770|1.44170"
+  },
+  "t_cabanis": {
+   "nom": "Médiathèque José Cabanis",
+   "quartier": "matabiau",
+   "point": [
+    43.61018,
+    1.45584
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Médiathèque José Cabanis",
+    43.610178,
+    1.45584,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Médiathèque José Cabanis|43.61018|1.45584"
+  },
+  "t_casino": {
+   "nom": "Casino Théâtre Barrière",
+   "quartier": "ramier",
+   "point": [
+    43.57203,
+    1.43417
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Casino-Théâtre Barrière",
+    43.571928,
+    1.43416,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 11,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Casino Théâtre Barrière|43.57203|1.43417"
+  },
+  "t_metronum": {
+   "nom": "Le Metronum",
+   "quartier": "compans",
+   "point": [
+    43.6414,
+    1.45014
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Le Metronum",
+    43.641506,
+    1.450599,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 39,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Le Metronum|43.64140|1.45014"
+  },
+  "t_wallon": {
+   "nom": "Stade Ernest-Wallon",
+   "quartier": "compans",
+   "point": [
+    43.6211,
+    1.4163
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Stade Ernest-Wallon",
+    43.621898,
+    1.415367,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 116,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Stade Ernest-Wallon|43.62110|1.41630"
+  },
+  "t_bikini": {
+   "nom": "Le Bikini (Ramonville-Saint-Agne)",
+   "quartier": "montaudran",
+   "point": [
+    43.548,
+    1.48568
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Le Bikini (Ramonville-Saint-Agne)|43.54800|1.48568"
+  },
+  "t_rex": {
+   "nom": "Le Rex",
+   "quartier": "compans",
+   "point": [
+    43.61196,
+    1.43835
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Le Rex",
+    43.635449,
+    1.399232,
+    "photon",
+    "Blagnac"
+   ],
+   "ecart_m": 4091,
+   "score": 1.0,
+   "etat": "à vérifier",
+   "raison": "plusieurs lieux possibles",
+   "sig": "Le Rex|43.61196|1.43835"
+  },
+  "t_interference": {
+   "nom": "Interference (Balma)",
+   "quartier": "matabiau",
+   "point": [
+    43.6125,
+    1.4985
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Interference",
+    43.631489,
+    1.48974,
+    "photon",
+    "Balma"
+   ],
+   "ecart_m": 2226,
+   "score": 0.5,
+   "etat": "à vérifier",
+   "raison": "nom approchant seulement",
+   "sig": "Interference (Balma)|43.61250|1.49850"
+  },
+  "t_singsing": {
+   "nom": "Le Sing Sing",
+   "quartier": "saintcyprien",
+   "point": [
+    43.6115,
+    1.396
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Le Sing Sing|43.61150|1.39600"
+  },
+  "t_cabane": {
+   "nom": "La Cabane (Halles de la Cartoucherie)",
+   "quartier": "saintcyprien",
+   "point": [
+    43.60182,
+    1.40767
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Les Halles de la Cartoucherie",
+    43.600962,
+    1.407387,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 98,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "La Cabane (Halles de la Cartoucherie)|43.60182|1.40767"
+  },
+  "t_3t": {
+   "nom": "Les 3T, café-théâtre",
+   "quartier": "matabiau",
+   "point": [
+    43.60628,
+    1.45565
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Café Théâtre les 3T",
+    43.606073,
+    1.455635,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 23,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Les 3T, café-théâtre|43.60628|1.45565"
+  },
+  "t_comedie": {
+   "nom": "La Comédie de Toulouse",
+   "quartier": "capitole",
+   "point": [
+    43.6057,
+    1.4467
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "La Comédie de Toulouse",
+    43.611663,
+    1.441096,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 802,
+   "score": 1.0,
+   "etat": "à vérifier",
+   "raison": "plusieurs lieux possibles",
+   "sig": "La Comédie de Toulouse|43.60570|1.44670"
+  },
+  "t_roseraie": {
+   "nom": "Comédie de la Roseraie",
+   "quartier": "matabiau",
+   "point": [
+    43.62121,
+    1.46755
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "La Comédie de la Roseraie",
+    43.621058,
+    1.467035,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 45,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Comédie de la Roseraie|43.62121|1.46755"
+  },
+  "t_bijou": {
+   "nom": "Le Bijou",
+   "quartier": "ramier",
+   "point": [
+    43.58451,
+    1.42722
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Le Bijou",
+    43.58441,
+    1.427533,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 28,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Le Bijou|43.58451|1.42722"
+  },
+  "t_taquin": {
+   "nom": "Le Taquin",
+   "quartier": "saintcyprien",
+   "point": [
+    43.60594,
+    1.42788
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Le Taquin",
+    43.6059,
+    1.427874,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 4,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Le Taquin|43.60594|1.42788"
+  },
+  "t_consulaire": {
+   "nom": "Palais consulaire",
+   "quartier": "carmes",
+   "point": [
+    43.6003,
+    1.4452
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Palais consulaire|43.60030|1.44520"
+  },
+  "t_hoteldieu": {
+   "nom": "Hôtel-Dieu Saint-Jacques",
+   "quartier": "saintcyprien",
+   "point": [
+    43.5993,
+    1.4372
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Hôtel-Dieu Saint-Jacques",
+    43.599786,
+    1.436626,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 71,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Hôtel-Dieu Saint-Jacques|43.59930|1.43720"
+  },
+  "t_staubin": {
+   "nom": "Église Saint-Aubin",
+   "quartier": "matabiau",
+   "point": [
+    43.60411,
+    1.45413
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Église Saint-Aubin",
+    43.603604,
+    1.455351,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 113,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Église Saint-Aubin|43.60411|1.45413"
+  },
+  "t_gesu": {
+   "nom": "Église du Gesù",
+   "quartier": "carmes",
+   "point": [
+    43.59441,
+    1.44672
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Église du Gésu",
+    43.594471,
+    1.446923,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 18,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Église du Gesù|43.59441|1.44672"
+  },
+  "t_stjerome": {
+   "nom": "Église Saint-Jérôme",
+   "quartier": "capitole",
+   "point": [
+    43.60343,
+    1.44597
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Église Saint-Jérôme",
+    43.603269,
+    1.44622,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 27,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Église Saint-Jérôme|43.60343|1.44597"
+  },
+  "t_cuisines": {
+   "nom": "Auditorium Saint-Pierre-des-Cuisines",
+   "quartier": "capitole",
+   "point": [
+    43.60437,
+    1.43572
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Auditorium Saint-Pierre des Cuisines",
+    43.604305,
+    1.435634,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 10,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Auditorium Saint-Pierre-des-Cuisines|43.60437|1.43572"
+  },
+  "t_baudis": {
+   "nom": "Centre de congrès Pierre-Baudis",
+   "quartier": "compans",
+   "point": [
+    43.6108,
+    1.4357
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Centre de Congrès Pierre Baudis",
+    43.611264,
+    1.43438,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 118,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Centre de congrès Pierre-Baudis|43.61080|1.43570"
+  },
+  "t_pave": {
+   "nom": "Théâtre du Pavé",
+   "quartier": "ramier",
+   "point": [
+    43.58098,
+    1.44767
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Théâtre du Pavé",
+    43.580646,
+    1.447738,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 38,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre du Pavé|43.58098|1.44767"
+  },
+  "t_studio55": {
+   "nom": "Studio 55",
+   "quartier": "montaudran",
+   "point": [
+    43.577188,
+    1.475529
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Studio 55",
+    43.577188,
+    1.475529,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 282,
+   "score": 1.0,
+   "etat": "corrigé",
+   "ancien": [
+    43.57706,
+    1.47903
+   ],
+   "sig": "Studio 55|43.57719|1.47553"
+  },
+  "t_mazades": {
+   "nom": "Théâtre des Mazades",
+   "quartier": "compans",
+   "point": [
+    43.62396,
+    1.43864
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Théâtre des Mazades",
+    43.624119,
+    1.438485,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 22,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre des Mazades|43.62396|1.43864"
+  },
+  "t_sorano": {
+   "nom": "Théâtre Sorano",
+   "quartier": "carmes",
+   "point": [
+    43.59412,
+    1.44899
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Théatre Sorano",
+    43.593792,
+    1.449159,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 39,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre Sorano|43.59412|1.44899"
+  },
+  "t_senechal": {
+   "nom": "Salle du Sénéchal",
+   "quartier": "capitole",
+   "point": [
+    43.60655,
+    1.44475
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Salle du Sénéchal",
+    43.606176,
+    1.444111,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 66,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Salle du Sénéchal|43.60655|1.44475"
+  },
+  "t_minimes": {
+   "nom": "Centre culturel des Minimes",
+   "quartier": "compans",
+   "point": [
+    43.62007,
+    1.43519
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Centre Culturel des Minimes",
+    43.620124,
+    1.435122,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 8,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Centre culturel des Minimes|43.62007|1.43519"
+  },
+  "t_desbals": {
+   "nom": "Centre culturel Henri-Desbals",
+   "quartier": "ramier",
+   "point": [
+    43.57949,
+    1.41195
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Centre culturel Henri Desbals",
+    43.57939,
+    1.411938,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 11,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Centre culturel Henri-Desbals|43.57949|1.41195"
+  },
+  "t_cavepoesie": {
+   "nom": "Cave Poésie",
+   "quartier": "capitole",
+   "point": [
+    43.60719,
+    1.44212
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "La Cave Poésie",
+    43.607176,
+    1.442103,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 2,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Cave Poésie|43.60719|1.44212"
+  },
+  "t_mama": {
+   "nom": "Mama Shelter Toulouse",
+   "quartier": "capitole",
+   "point": [
+    43.60488,
+    1.44983
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Mama Shelter",
+    43.604948,
+    1.449894,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 9,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Mama Shelter Toulouse|43.60488|1.44983"
+  },
+  "t_cosmo": {
+   "nom": "Cosmopolitain",
+   "quartier": "capitole",
+   "point": [
+    43.603,
+    1.4475
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Cosmopolitain",
+    43.604883,
+    1.44829,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 219,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Cosmopolitain|43.60300|1.44750"
+  },
+  "t_oclock": {
+   "nom": "Little O'Clock",
+   "quartier": "matabiau",
+   "point": [
+    43.6085,
+    1.4535
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Little O'Clock",
+    43.609114,
+    1.453125,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 75,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Little O'Clock|43.60850|1.45350"
+  },
+  "t_poney": {
+   "nom": "Poney Club (aéroport de Toulouse-Blagnac, parking P3)",
+   "quartier": "blagnac",
+   "point": [
+    43.63,
+    1.374
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Poney Club (aéroport de Toulouse-Blagnac, parking P3)|43.63000|1.37400"
+  },
+  "t_etoile": {
+   "nom": "L'Étoile Club",
+   "quartier": "matabiau",
+   "point": [
+    43.639,
+    1.469
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "L'Étoile Club|43.63900|1.46900"
+  },
+  "t_nine": {
+   "nom": "NINE (lac de Sesquières)",
+   "quartier": "compans",
+   "point": [
+    43.657,
+    1.411
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Lac de Sesquières",
+    43.651179,
+    1.418975,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 911,
+   "score": 0.67,
+   "etat": "à vérifier",
+   "raison": "nom approchant seulement",
+   "sig": "NINE (lac de Sesquières)|43.65700|1.41100"
+  },
+  "t_esmeralda": {
+   "nom": "Esméralda (lac de Sesquières)",
+   "quartier": "compans",
+   "point": [
+    43.6575,
+    1.4105
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Lac de Sesquières",
+    43.651179,
+    1.418975,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 979,
+   "score": 0.67,
+   "etat": "à vérifier",
+   "raison": "nom approchant seulement",
+   "sig": "Esméralda (lac de Sesquières)|43.65750|1.41050"
+  },
+  "t_oclub": {
+   "nom": "O Club by Charleston",
+   "quartier": "matabiau",
+   "point": [
+    43.621,
+    1.48
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "O Club by Charleston|43.62100|1.48000"
+  },
+  "t_downtown": {
+   "nom": "Downtown Factory",
+   "quartier": "matabiau",
+   "point": [
+    43.605,
+    1.4555
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Downtown Factory",
+    43.604123,
+    1.456459,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 124,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Downtown Factory|43.60500|1.45550"
+  },
+  "t_chorus": {
+   "nom": "Le Chorus",
+   "quartier": "ramier",
+   "point": [
+    43.584,
+    1.427
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Le Chorus",
+    43.585177,
+    1.429023,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 209,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Le Chorus|43.58400|1.42700"
+  },
+  "t_urbanlab": {
+   "nom": "Urban Lab",
+   "quartier": "montaudran",
+   "point": [
+    43.565185,
+    1.491053
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Urban Lab",
+    43.565185,
+    1.491053,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 1169,
+   "score": 1.0,
+   "etat": "corrigé",
+   "ancien": [
+    43.572,
+    1.48
+   ],
+   "sig": "Urban Lab|43.56518|1.49105"
+  },
+  "t_cri": {
+   "nom": "Le Cri de la mouette",
+   "quartier": "capitole",
+   "point": [
+    43.607,
+    1.4285
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Le Cri de la Mouette",
+    43.607515,
+    1.427457,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 102,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Le Cri de la mouette|43.60700|1.42850"
+  },
+  "t_frankie": {
+   "nom": "Frankie la nuit (péniche, canal de Brienne)",
+   "quartier": "capitole",
+   "point": [
+    43.6068,
+    1.4282
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Frankie la nuit (péniche, canal de Brienne)|43.60680|1.42820"
+  },
+  "t_manine": {
+   "nom": "Café Manine",
+   "quartier": "saintcyprien",
+   "point": [
+    43.5975,
+    1.431
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Café Manine",
+    43.59744,
+    1.430458,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 44,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Café Manine|43.59750|1.43100"
+  },
+  "t_seins": {
+   "nom": "Le Saint des Seins",
+   "quartier": "capitole",
+   "point": [
+    43.604,
+    1.437
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Le Saint des Seins",
+    43.603488,
+    1.436466,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 71,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Le Saint des Seins|43.60400|1.43700"
+  },
+  "t_cite": {
+   "nom": "Théâtre de la Cité",
+   "quartier": "capitole",
+   "point": [
+    43.604,
+    1.4498
+   ],
+   "vu": "2026-12-21",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "sig": "Théâtre de la Cité|43.60400|1.44980"
+  },
+  "t_garonne": {
+   "nom": "Théâtre Garonne",
+   "quartier": "saintcyprien",
+   "point": [
+    43.60267,
+    1.4252
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Théâtre Garonne",
+    43.602843,
+    1.425296,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 21,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre Garonne|43.60267|1.42520"
+  },
+  "t_odyssud": {
+   "nom": "Odyssud, Blagnac",
+   "quartier": "blagnac",
+   "point": [
+    43.63466,
+    1.38641
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Odyssud",
+    43.634638,
+    1.386381,
+    "photon",
+    "Blagnac"
+   ],
+   "ecart_m": 3,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Odyssud, Blagnac|43.63466|1.38641"
+  },
+  "t_nougaro": {
+   "nom": "Salle Nougaro",
+   "quartier": "compans",
+   "point": [
+    43.62122,
+    1.40825
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Salle Nougaro",
+    43.620451,
+    1.408564,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 89,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Salle Nougaro|43.62122|1.40825"
+  },
+  "t_stexupere": {
+   "nom": "Petit théâtre Saint-Exupère, Blagnac",
+   "quartier": "blagnac",
+   "point": [
+    43.63771,
+    1.3972
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Petit Théâtre Saint-Exupère",
+    43.637767,
+    1.395879,
+    "photon",
+    "Blagnac"
+   ],
+   "ecart_m": 106,
+   "score": 0.75,
+   "etat": "ok",
+   "sig": "Petit théâtre Saint-Exupère, Blagnac|43.63771|1.39720"
+  },
+  "t_grandrond": {
+   "nom": "Théâtre du Grand Rond",
+   "quartier": "carmes",
+   "point": [
+    43.59866,
+    1.45397
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Théâtre du Grand Rond",
+    43.598682,
+    1.453777,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 16,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre du Grand Rond|43.59866|1.45397"
+  }
+ }
 }
