@@ -32,9 +32,9 @@ function place(){
  if(document.getElementById('sport'))return document.getElementById('sport');
  if(document.querySelector('section.alg')){ // appli lilloise : même présentation que « Où manger »
   const g=document.createElement('section');g.className='sec w alg';g.id='sport';g.setAttribute('translate','no');
-  g.innerHTML='<h2><button type="button" aria-expanded="false"><span>✦</span> <span id="spH"></span> <small id="spN" style="font-size:.55em;opacity:.7"></small></button></h2><div id="spBody" hidden><p class="lead" id="spI"></p><div id="spB"></div><p class="src" id="spS"></p></div>';
+  g.innerHTML='<h2><button type="button" aria-expanded="false"><span>✦</span> <span id="spH"></span> <small id="spN" style="font-size:.55em;opacity:.7"></small></button></h2><div id="spBody"><p class="lead" id="spI"></p><div id="spB"></div><p class="src" id="spS"></p></div>';
   const ref=document.getElementById('manger')||document.querySelector('footer');ref.parentNode.insertBefore(g,ref);
-  g.querySelector('h2 button').addEventListener('click',e=>{e.stopPropagation();const o=g.querySelector('#spBody').hidden;g.querySelector('#spBody').hidden=!o;e.currentTarget.setAttribute('aria-expanded',String(o))});
+  g.querySelector('h2 button').addEventListener('click',e=>{e.stopPropagation();const o=g.classList.toggle('ouv');e.currentTarget.setAttribute('aria-expanded',String(o))});
   g.addEventListener('click',e=>{const b=e.target.closest('[data-sp]');if(!b)return;e.preventDefault();const v=b.getAttribute('data-sp');if(v==='+'){n+=20}else{cat=v==='-'?'':v;n=20}draw(true)});
   return g}
  const d=document.createElement('details');d.className='sec';d.id='sport';d.setAttribute('translate','no');
