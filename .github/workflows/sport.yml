@@ -5,7 +5,7 @@ on:
     paths: ['tools/sport.py']
   workflow_dispatch:
   schedule:
-    - cron: '37 3 2 * *'
+    - cron: '37 3 * * 1'   # chaque lundi (Martigny : OpenStreetMap parfois indisponible ; les autres zones changent peu)
 permissions: { contents: write }
 concurrency: { group: live-dt, cancel-in-progress: false }
 jobs:
