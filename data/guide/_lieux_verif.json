@@ -818,6 +818,26 @@
    "etat": "ok",
    "raison": "vérifié à la main (21/12/2026) : point juste, OSM trouvait un homonyme",
    "sig": "Parc des expositions de Bordeaux|44.88652|-0.56044"
+  },
+  "b_chartrons_th": {
+   "nom": "Théâtre des Chartrons",
+   "quartier": "chartrons",
+   "point": [
+    44.86315,
+    -0.57299
+   ],
+   "vu": "2026-12-21",
+   "osm": [
+    "Café-théâtre des Chartrons",
+    44.86297,
+    -0.574367,
+    "photon",
+    "Bordeaux"
+   ],
+   "ecart_m": 110,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Théâtre des Chartrons|44.86315|-0.57299"
   }
  },
  "bruxelles": {
