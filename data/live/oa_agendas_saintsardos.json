@@ -56,13 +56,6 @@
 "hits": 2
 },
 {
-"uid": 36972678,
-"title": "LA PRÉFECTURE DE TARN-ET-GARONNE",
-"slug": "ciap",
-"official": false,
-"hits": 2
-},
-{
 "uid": 623897,
 "title": "Concert Montauban",
 "slug": "concert-montauban",
@@ -94,6 +87,13 @@
 "uid": 22379786,
 "title": "Parcours attentionnés caisse MSA Midi-Pyrénées Nord 2025 (Tarn et Garonne)",
 "slug": "parcours-attentionnes-caisse-msa-midi-pyrenees-nord-2025-tarn-et-garonne",
+"official": false,
+"hits": 1
+},
+{
+"uid": 36972678,
+"title": "LA PRÉFECTURE DE TARN-ET-GARONNE",
+"slug": "ciap",
 "official": false,
 "hits": 1
 },
