@@ -3200,8 +3200,8 @@
     3.15715
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (2026-12-21) : 2 rue de Wasquehal, Roubaix (OpenAgenda MEL, point 50.68785, 3.15675, à 50 m)",
    "au_point": "2 Rue de Wasquehal, Roubaix",
    "sig": "Monastère des Clarisses|50.68824|3.15715"
   },
@@ -14493,7 +14493,7 @@
    "etat": "à vérifier",
    "raison": "nom approchant seulement",
    "sig": "La Briqueterie, Schiltigheim|48.61187|7.74408",
-   "note": "21/12/2026 : avenue de la 2e Division blindée, Schiltigheim, sans numéro"
+   "note": "21/12/2026 : avenue de la 2e Division blindée, Schiltigheim, sans numéro ; 21/12 14 h : Songkick place le lieu à 48.60714, 7.74451 (≈ 530 m au sud), OSM à 48.6108, 7.7296 : sources contradictoires, point non modifié"
   },
   "s_brassin": {
    "nom": "Le Brassin, Schiltigheim",
@@ -14658,8 +14658,8 @@
     7.7478
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (2026-12-21) : dans l'enceinte de l'Hôpital civil, 1 place de l'Hôpital (Wikipédia : 48.5763, 7.7464, à 110 m ; jds.fr : tram Porte de l'Hôpital)",
    "au_point": "Strasbourg",
    "sig": "Chapelle protestante de l'Hôpital civil|48.57650|7.74780"
   },
@@ -15060,8 +15060,8 @@
     7.762
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (2026-12-21) : péniche Barco Latino, presqu'île André-Malraux, angle passerelle Giacometti (privateaser.com, abcsalles.com ; point de la presqu'île à 140 m)",
    "au_point": "Place Jeanne Helbling, Strasbourg",
    "sig": "Le Barco|48.57350|7.76200"
   },
