@@ -187,6 +187,37 @@
     "Ville de Bergerac (agenda municipal)",
     "Château de Monbazillac et Maison des vins (animations)"
    ]
+  },
+  {
+   "cle": "cannes",
+   "nom": "CannesInTheAir",
+   "adresse": "https://app.metropoleintheair.com/cannes/ (adresse provisoire, 21/12/2026)",
+   "depot": "Rachid1965/metropoleintheair-app (dossier cannes/)",
+   "donnees": "cannes",
+   "commune": "Cannes",
+   "rayon_km": 17,
+   "sources": [
+    "Office de tourisme de Cannes et Office de Tourisme Le Cannet Côte d'Azur (déjà dans DATAtourisme)",
+    "Palais des Festivals et des Congrès (spectacles grand public ; salons professionnels écartés)",
+    "Musée Bonnard (Le Cannet)",
+    "Théâtre de Grasse et offices de tourisme d'Antibes Juan-les-Pins et de Grasse (déjà dans DATAtourisme)"
+   ]
+  },
+  {
+   "cle": "saintsardos",
+   "nom": "SaintSardosInTheAir",
+   "adresse": "https://app.metropoleintheair.com/saintsardos/ (adresse provisoire, 21/12/2026)",
+   "depot": "Rachid1965/metropoleintheair-app (dossier saintsardos/)",
+   "donnees": "saintsardos",
+   "commune": "Saint-Sardos",
+   "rayon_km": 24,
+   "sources": [
+    "Office de tourisme Grand Sud Tarn-et-Garonne (Montech) et Tarn-et-Garonne Tourisme (déjà dans DATAtourisme)",
+    "Mairie et comité des fêtes de Saint-Sardos (fête du vin, fête des caves, vide-greniers du lac du Boulet)",
+    "Cave des vignerons de Saint-Sardos",
+    "Office de tourisme de Montauban (déjà dans DATAtourisme)",
+    "Attention : homonyme Saint-Sardos (47, Lot-et-Garonne) à écarter"
+   ]
   }
  ]
 }

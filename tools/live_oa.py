@@ -29,6 +29,8 @@ TERMS = {
     'dunkerque': ['Dunkerque', 'Communauté urbaine de Dunkerque', 'Grande-Synthe', 'Gravelines', 'Coudekerque-Branche', 'Malo-les-Bains', 'Bergues', 'Flandre', 'Westhoek', 'Bray-Dunes', 'Côte d\'Opale'],
     'niort': ['Niort', 'Niort Agglo', 'Deux-Sèvres', 'Marais poitevin', 'Coulon', 'Chauray', 'Aiffres', 'Échiré', 'Magné', 'La Crèche', 'Mauzé-sur-le-Mignon', 'Frontenay-Rohan-Rohan'],
     'bergerac': ['Bergerac', 'Agglomération Bergeracoise', 'Bergeracois', 'Dordogne', 'Périgord', 'Monbazillac', 'Lalinde', 'Eymet', 'Issigeac', 'Sainte-Foy-la-Grande', 'Prigonrieux', 'Bastides Dordogne'],
+    'cannes': ['Cannes', 'Le Cannet', 'Mougins', 'Mandelieu', 'Antibes', 'Grasse', 'Vallauris', 'Pays de Lérins', 'Alpes-Maritimes', 'Valbonne', 'Théoule'],
+    'saintsardos': ['Saint-Sardos', 'Lomagne', 'Grand Sud Tarn-et-Garonne', 'Tarn-et-Garonne', 'Montauban', 'Castelsarrasin', 'Verdun-sur-Garonne', 'Grisolles', 'Montech', 'Beaumont-de-Lomagne', 'Grenade'],
     'limoges': ['Limoges', 'Limoges Métropole', 'Haute-Vienne', 'Panazol', 'Isle', 'Couzeix', 'Feytiat', 'Saint-Léonard-de-Noblat', 'Aixe-sur-Vienne', 'Ambazac', 'Limousin'],
     'strasbourg': ['Strasbourg', 'Eurométropole de Strasbourg', 'Bas-Rhin', 'Schiltigheim', 'Illkirch', 'Alsace'],
     'nantes': ['Nantes', 'Nantes Métropole', 'Rezé', 'Saint-Herblain', 'Loire-Atlantique'],
@@ -113,11 +115,15 @@ def agendas(slug, key):
                      r'Solidarit|Fraternit|J[ée]rusalem|D[ée]cider pour|recherche et de l.innovation|Haute-Garonne|Seine-Maritime|Bouches-du-Rh|Rouen|Toulouse|Nantes|Brest|Pouliguen|Balma|Bessenay|Dizier|R[ée]union|Herblain', re.I)
     if slug == 'saintchamond':
         bad = re.compile(bad.pattern.replace('^Saint|^Sainte|', '').replace('|Toulouse', '|Toulouse|Saint-Étienne-du-Rouvray|Loire-Atlantique|Haute-Loire|Loiret|Loir-et-Cher|Pays de la Loire|Indre-et-Loire|Maine-et-Loire|Sa[oô]ne-et-Loire|Centre-Val de Loire'), re.I)
+    if slug == 'saintsardos':  # agendas « Saint-… » du secteur et nord toulousain (Haute-Garonne) gardés ; l'homonyme du Lot-et-Garonne écarté
+        bad = re.compile(bad.pattern.replace('^Saint|^Sainte|', '').replace('Haute-Garonne|', '').replace('|Toulouse', '|Toulouse M[ée]tropole|Lot-et-Garonne|Saint-Sardos \\(47\\)|Prayssas|Confluent'), re.I)
     KEEP = {'montpellier': r'montpell|h[ée]rault|castelnau.le.lez|lattes|p[ée]rols|palavas|mauguio|carnon|grande.motte|juvignac|pic saint.loup|occitanie|\b34\b',
             'cornouaille': r'quimper|audierne|cap.sizun|douarnenez|pont.l.abb|bigouden|concarneau|fouesnant|b[ée]nodet|locronan|penmarc|guilvinec|loctudy|plogoff|pont.croix|plouhinec|cornouaille|finist[eè]re|\b29\b',
             'dunkerque': r'dunkerque|dunkirk|grande.synthe|gravelines|coudekerque|malo.les.bains|rosenda[eë]l|bergues|bray.dunes|zuydcoote|leffrinckoucke|t[ée]teghem|loon.plage|bourbourg|flandre|westhoek|duinkerke',
             'niort': r'niort|deux.s[eè]vres|marais.poitevin|coulon|chauray|aiffres|[ée]chir[ée]|magn[ée]|la.cr[eè]che|mauz[ée]|frontenay|arçais|arcais|\b79\b',
             'bergerac': r'bergerac|monbazillac|lalinde|eymet|issigeac|sainte.foy|prigonrieux|la.force|creysse|mouleydier|sigoul[eè]s|dordogne|p[ée]rigord|\b24\b',
+            'cannes': r'cannes|cannet|mougins|mandelieu|antibes|juan.les.pins|grasse|vallauris|golfe.juan|valbonne|biot|th[ée]oule|p[ée]gomas|mouans|l[ée]rins|\b06\b',
+            'saintsardos': r'saint.sardos|lomagne|tarn.et.garonne|montauban|castelsarrasin|verdun.sur.garonne|grisolles|montech|beaumont.de.lomagne|grenade|fronton|\b82\b',
             'limoges': r'limoges|haute-vienne|panazol|\bisle\b|couzeix|feytiat|noblat|aixe|ambazac|condat|rilhac|palais-sur-vienne|limousin|\b87\b',
             'strasbourg': r'strasbourg|eurom[ée]tropole de strasbourg|bas-rhin|schiltigheim|illkirch|bischheim|lingolsheim|ostwald|hoenheim|\b67\b',
             'nantes': r'nantes|rez[ée]|herblain|loire-atlantique|orvault|vertou|saint-s[ée]bastien|bouguenais|carquefou',
