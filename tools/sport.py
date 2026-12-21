@@ -281,7 +281,7 @@ def construire_osm(cle, c):
         if not g.get('lat'):
             continue
         nom = t['name']
-        if EXCLU.search(nom):
+        if EXCLU.search(nom) or re.search(r'\b(spa|h[oô]tel|hotel|chalet|camping|r[ée]sidence|wellness|appartements?)\b', nom, re.I) or t.get('tourism'):
             continue
         ville = t.get('addr:city', '')
         k = (c['communes'] or {}).get(norm(ville), '')

@@ -53,7 +53,7 @@ function draw(force){
  if(!D)return;const l=L(),x=TX[l],ok=OK();
  const s=l+'|'+(document.getElementById('ou')||{}).value+'|'+(window.itaL&&window.itaL.city)+'|'+cat+'|'+n;if(!force&&s===sig)return;sig=s;
  const el=place(),h=C.home||[D.lieux[0]?.la,D.lieux[0]?.lo];
- const LI=D.lieux.filter(p=>ok(p.k)).map(p=>Object.assign({d:km(h[0],h[1],p.la,p.lo)},p)).sort((a,b)=>a.d-b.d);
+ const LI=D.lieux.filter(p=>!p.k||ok(p.k)).map(p=>Object.assign({d:km(h[0],h[1],p.la,p.lo)},p)).sort((a,b)=>a.d-b.d);
  el.querySelector('#spH').textContent=x.h;el.querySelector('#spN').textContent=LI.length;el.querySelector('#spI').textContent=x.i;el.querySelector('#spS').textContent=/OpenStreetMap/.test(D.source||'')?({fr:'Source : © contributeurs OpenStreetMap (ODbL).',en:'Source: © OpenStreetMap contributors (ODbL).',nl:'Bron: © OpenStreetMap-bijdragers (ODbL).',de:'Quelle: © OpenStreetMap-Mitwirkende (ODbL).',es:'Fuente: © colaboradores de OpenStreetMap (ODbL).'})[l]:x.src;
  const B=el.querySelector('#spB');
  if(!cat){const cnt={};LI.forEach(p=>p.cat.forEach(c=>cnt[c]=(cnt[c]||0)+1));
