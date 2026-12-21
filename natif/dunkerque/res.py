@@ -14,6 +14,15 @@ for d,k in D.items():
     from PIL import ImageDraw; ImageDraw.Draw(m).ellipse((0,0,s-1,s-1),fill=255)
     r=Image.new('RGBA',(s,s),(0,0,0,0)); r.paste(i,(0,0),m); r.save(os.path.join(p,'ic_launcher_round.png'))
     f=round(108*k); mk.resize((f,f),Image.LANCZOS).save(os.path.join(p,'ic_launcher_foreground.png'))
+# petite icône blanche de la barre de notifications (silhouette beffroi + phare)
+px=mk.load();W,H=mk.size;st=Image.new('RGBA',mk.size,(0,0,0,0));sp=st.load()
+for yy in range(H):
+    for xx in range(W):
+        r_,g_,b_,a_=px[xx,yy]
+        if r_>200 and g_>200 and b_>200: sp[xx,yy]=(255,255,255,255)
+bb=st.getbbox();st=st.crop(bb);q=max(st.size);sq=Image.new('RGBA',(q,q),(0,0,0,0));sq.paste(st,((q-st.size[0])//2,(q-st.size[1])//2))
+for d,k in D.items():
+    p=os.path.join(res,'drawable-'+d);os.makedirs(p,exist_ok=True);s=round(24*k);sq.resize((s,s),Image.LANCZOS).save(os.path.join(p,'ic_stat_dk.png'))
 # couleur de fond de l'icône adaptative
 for root,_,files in os.walk(res):
     for n in files:
