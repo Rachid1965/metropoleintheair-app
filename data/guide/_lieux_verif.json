@@ -10988,6 +10988,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Le Zénith, 211 Avenue Jean Jaurès, Paris",
    "sig": "Zénith Paris – La Villette|48.89418|2.39316"
   },
   "p_l_olympia": {
@@ -11020,6 +11021,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Square René Viviani, Paris",
    "sig": "Square René-Viviani (Notre-Dame)|48.85212|2.34754"
   },
   "p_parc_de_la_villette_pl": {
@@ -11093,6 +11095,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Pelouse de Reuilly, Paris",
    "sig": "Cirque Phénix – Pelouse de Reuilly|48.83000|2.40691"
   },
   "p_cirque_d_hiver_bouglio": {
@@ -11325,6 +11328,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "MK2 Bibliothèque, 128-162 Avenue de France, Paris",
    "sig": "mk2 Bibliothèque × Centre Pompidou|48.83245|2.37549"
   },
   "p_theatre_mogador": {
@@ -11457,6 +11461,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Louvre, Place du Musée du Louvre, Paris",
    "sig": "Musées nationaux parisiens (Louvre, Orsay, Orangerie…)|48.86060|2.33760"
   },
   "p_salle_cortot": {
@@ -11589,6 +11594,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Avenue d'Ivry, Paris",
    "sig": "Quartier asiatique (avenue de Choisy / avenue d'Ivry)|48.82464|2.36309"
   },
   "p_musee_du_louvre": {
@@ -11861,6 +11867,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Route de la Pyramide, Paris",
    "sig": "Bois de Vincennes – Plaine de la Belle Étoile|48.82549|2.45623"
   },
   "p_tout_paris": {
@@ -11914,6 +11921,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Route des Tribunes, Paris",
    "sig": "Hippodrome ParisLongchamp|48.86113|2.23002"
   },
   "p_parc_rives_de_seine_ba": {
@@ -12010,6 +12018,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Galeries Lafayette, 40 Boulevard Haussmann, Paris",
    "sig": "Galeries Lafayette Haussmann et Printemps Haussmann|48.87365|2.33213"
   },
   "p_village_de_noel_de_l_h": {
@@ -12082,6 +12091,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Pavillons de Bercy, 53 Avenue des Terroirs de France, Paris",
    "sig": "Pavillons de Bercy – Musée des Arts forains|48.83277|2.38934"
   },
   "p_casino": {
@@ -12195,6 +12205,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "2 Place du Châtelet, Paris",
    "sig": "Théâtre de la Ville – Sarah Bernhardt|48.85735|2.34779"
   },
   "p_opera_comique": {
@@ -12288,6 +12299,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Franprix, Rue Poncelet, Paris",
    "sig": "Pavillon Wagram|48.87900|2.29750"
   },
   "p_nv_t7": {
@@ -12423,6 +12435,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Patinoire Sonja Henie, 222 Quai de Bercy, Paris",
    "sig": "Bateau L'Événement, quai de Bercy|48.83800|2.37800"
   },
   "p_nv_henjo": {
@@ -12435,6 +12448,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Institut du Monde Arabe, Rue des Fossés Saint-Bernard, Paris",
    "sig": "Péniche Henjo, quai de la Tournelle|48.84900|2.35600"
   },
   "p_nv_flow": {
@@ -13337,6 +13351,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "21 Rue Yves Toudic, Paris",
    "sig": "L'Alhambra|48.87067|2.36307"
   },
   "p_ducdeslombards": {
@@ -13429,6 +13444,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Le pain de Tharsan, Place Gambetta, Paris",
    "sig": "La Colline – Théâtre national|48.86450|2.39900"
   },
   "p_athenee": {
@@ -13541,6 +13557,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "2 Rue des Taillandiers, Paris",
    "sig": "Le Badaboum|48.85343|2.37576"
   }
  },
@@ -13695,6 +13712,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Palais Rohan, Cour du Palais Rohan, Strasbourg",
    "sig": "Palais Rohan – Galerie Heitz|48.58100|7.75230"
   },
   "s_oeuvre": {
@@ -13751,6 +13769,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Général Leclerc, Place Broglie, Strasbourg",
    "sig": "Opéra national du Rhin|48.58530|7.75120"
   },
   "s_mamcs": {
@@ -13945,6 +13964,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "SIG Arena, Rue Ariane, Strasbourg",
    "sig": "Rhénus Sport|48.60028|7.76472"
   },
   "s_gruber": {
@@ -13957,6 +13977,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "11 a Rue d'Urmatt, Strasbourg",
    "sig": "Espace Grüber (TNS)|48.57520|7.73250"
   },
   "s_chevalblanc": {
@@ -14010,6 +14031,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "18 Rue de Saverne, Schiltigheim",
    "sig": "Le Brassin, Schiltigheim|48.61190|7.74420"
   },
   "s_espacek": {
@@ -14022,6 +14044,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "10 Rue du Hohwald, Strasbourg",
    "sig": "Espace K|48.57635|7.72949"
   },
   "s_stguillaume": {
@@ -14094,6 +14117,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "LCL, Route de Lyon, Illkirch-Graffenstaden",
    "sig": "L'Illiade, Illkirch-Graffenstaden|48.52691|7.70991"
   },
   "s_munsterhof": {
@@ -14106,6 +14130,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "1 Rue du Tonnelet Rouge, Strasbourg",
    "sig": "Salle du Münsterhof|48.58300|7.75270"
   },
   "s_stpaul": {
@@ -14138,6 +14163,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Strasbourg",
    "sig": "Chapelle protestante de l'Hôpital civil|48.57650|7.74780"
   },
   "s_django": {
@@ -14218,6 +14244,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "6 Rue Traversière, Strasbourg",
    "sig": "TAPS Scala|48.56200|7.76400"
   },
   "s_tjp": {
@@ -14230,6 +14257,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Bains municipaux de Strasbourg, 10 Boulevard de la Victoire, Strasbourg",
    "sig": "TJP, Grande scène|48.58330|7.75970"
   },
   "s_tjp2": {
@@ -14242,6 +14270,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "TJP Centre Dramatique National d'Alsace, Chemin de Halage, Strasbourg",
    "sig": "TJP, Petite scène|48.58030|7.74330"
   },
   "s_polesud": {
@@ -14338,6 +14367,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "140 Route du Polygone, Strasbourg",
    "sig": "La Maison Bleue (salle de concert)|48.56250|7.76250"
   },
   "s_cubenoir": {
@@ -14350,6 +14380,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Clara - Allegro Musique, Rue de la Filature, Strasbourg",
    "sig": "Théâtre du Cube Noir|48.57700|7.70800"
   },
   "s_tapsl": {
@@ -14362,6 +14393,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "10 Rue du Hohwald, Strasbourg",
    "sig": "TAPS Laiterie|48.57635|7.72949"
   },
   "s_bains": {
@@ -14415,6 +14447,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "14b Rue du Gazon, Strasbourg",
    "sig": "Complexe sportif de la Rotonde|48.59050|7.71750"
   },
   "s_ceaac": {
@@ -14427,6 +14460,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "4 Rue Paul Janet, Strasbourg",
    "sig": "CEAAC, centre d'art contemporain|48.58030|7.76000"
   },
   "s_hautepierre": {
@@ -14504,6 +14538,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Place Jeanne Helbling, Strasbourg",
    "sig": "Le Barco|48.57350|7.76200"
   },
   "s_aedaen": {
@@ -14693,6 +14728,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "8 Rue de la Marne, Bischheim",
    "sig": "Place centrale du Marais, Schiltigheim|48.61400|7.75600"
   },
   "s_quaiscene": {
@@ -14766,6 +14802,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "77 Rue du Maréchal Foch, Lingolsheim",
    "sig": "Maison des Arts, Lingolsheim|48.55750|7.68300"
   },
   "s_medlingo": {
@@ -14847,6 +14884,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "2 Rue Mélanie, Strasbourg",
    "sig": "Médiathèque Mélanie de Pourtalès|48.60288|7.78351"
   },
   "s_med_gouges": {
@@ -14963,6 +15001,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Palais Universitaire, Place de l'Université, Strasbourg",
    "sig": "Palais universitaire, salle Pasteur|48.58480|7.76250"
   },
   "s_stimultania": {
@@ -14975,6 +15014,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "8 Boulevard du Président Wilson, Strasbourg",
    "sig": "Stimultania|48.58620|7.73720"
   },
   "s_maisonimage": {
@@ -15027,6 +15067,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Caisse d'Épargne, Rue de la Brigade Alsace-Lorraine, Strasbourg",
    "sig": "Salle de la Bourse|48.57750|7.75350"
   },
   "s_parlement": {
@@ -15079,6 +15120,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "The Dubliners, 7 Rue du Vieux Marché aux Poissons, Strasbourg",
    "sig": "Place de la Grande-Boucherie et rues voisines|48.58003|7.74987"
   },
   "s_tivoli": {
@@ -15447,6 +15489,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Les Quatre Acrobates, Allées Charles de Fitte, Toulouse",
    "sig": "Les Abattoirs, musée – Frac Occitanie|43.60070|1.42950"
   },
   "t_zenith": {
@@ -15643,6 +15686,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Le Bikini, Rue Théodore Monod, Ramonville-Saint-Agne",
    "sig": "Le Bikini (Ramonville-Saint-Agne)|43.54800|1.48568"
   },
   "t_rex": {
@@ -15697,6 +15741,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "15 Rue Bernard de Ventadour, Toulouse",
    "sig": "Le Sing Sing|43.61150|1.39600"
   },
   "t_cabane": {
@@ -15830,6 +15875,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "19 Place Étienne Esquirol, Toulouse",
    "sig": "Palais consulaire|43.60030|1.44520"
   },
   "t_hoteldieu": {
@@ -16186,6 +16232,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Maxipharma, NH Toulouse  Airport Driveway, Blagnac",
    "sig": "Poney Club (aéroport de Toulouse-Blagnac, parking P3)|43.63000|1.37400"
   },
   "t_etoile": {
@@ -16198,6 +16245,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "62 Rue Luchet, Toulouse",
    "sig": "L'Étoile Club|43.63900|1.46900"
   },
   "t_nine": {
@@ -16252,6 +16300,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Allée Suzanne Deilhes-Sorano, Toulouse",
    "sig": "O Club by Charleston|43.62100|1.48000"
   },
   "t_downtown": {
@@ -16348,6 +16397,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Avenue Paul Séjourné, Toulouse",
    "sig": "Frankie la nuit (péniche, canal de Brienne)|43.60680|1.42820"
   },
   "t_manine": {
@@ -16400,6 +16450,7 @@
    "vu": "2026-12-21",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
+   "au_point": "1 Rue Pierre Baudis, Toulouse",
    "sig": "Théâtre de la Cité|43.60400|1.44980"
   },
   "t_garonne": {
