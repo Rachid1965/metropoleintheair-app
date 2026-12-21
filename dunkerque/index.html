@@ -351,6 +351,16 @@ function cpt(l){const s=new Set(),h=new Set();l.forEach(e=>{const k=e.d+'|'+Stri
  const F=n=>n.toLocaleString({fr:'fr-FR',en:'en-GB',nl:'nl-BE',de:'de-DE',es:'es-ES'}[L],{useGrouping:'always'}),c=esc(CFG.commune);
  const t={fr:['rendez-vous dans les 60 prochains jours','dont {n} '+esc(CFG.a)],en:['events in the next 60 days','including {n} in '+c],nl:['activiteiten in de komende 60 dagen','waarvan {n} in '+c],de:['Termine in den nächsten 60 Tagen','davon {n} in '+c],es:['eventos en los próximos 60 días','{n} de ellos en '+c]}[L];
  document.querySelectorAll('.cpt').forEach(x=>{x.innerHTML=s.size?'<b>'+F(s.size)+'</b> '+t[0]+(h.size?'<br><span>'+t[1].replace('{n}',F(h.size))+'</span>':''):''})}
+/* Agenda compact (Christophe, 21/12/2026 : « éviter de faire glisser l'écran ») : les 7 prochains jours en menus déroulants,
+   puis un menu par mois avec « Un jour précis » ; dans un jour chargé (plus de 6 rendez-vous) et dans un mois, les rendez-vous sont rangés par type avec leur nombre. */
+const AGT={fr:['Un jour précis :','Tout le mois'],en:['A specific day:','Whole month'],nl:['Een bepaalde dag:','Hele maand'],de:['Ein bestimmter Tag:','Ganzer Monat'],es:['Un día concreto:','Todo el mes']};
+function AGD(keys,days){window.__AGD=days;if(!document.getElementById('agdCss')){const s=document.createElement('style');s.id='agdCss';s.textContent='.jsel{display:block;margin:6px 0 10px;font-size:14px}.jsel select{font:inherit;font-size:15px;min-height:40px;padding:4px 8px;border-radius:10px;border:1px solid currentColor;max-width:100%;background:#fff;color:#14223b}details.day details.day{margin:6px 0}';document.head.appendChild(s)}
+ const dh=(d,open)=>{const l=days[d];return `<details class="day"${open?' open':''}><summary>${esc(fdate(d,true))}<span class="c">${l.length}</span></summary><div class="in">${l.length>6?byType(l,false):l.map(e=>card(e,EVS.indexOf(e),false)).join('')}</div></details>`};
+ let h=keys.slice(0,7).map((d,j)=>dh(d,j===0)).join('');const byM={};keys.slice(7).forEach(d=>{const m=d.slice(0,7);(byM[m]=byM[m]||[]).push(d)});const t=AGT[L]||AGT.fr;
+ h+=Object.keys(byM).sort().map(m=>{const ds=byM[m],n=ds.reduce((a,d)=>a+days[d].length,0),dt=new Date(m+'-15T12:00:00'),lb=MO[L][dt.getMonth()]+' '+dt.getFullYear();
+  return `<details class="day" data-m="${m}"><summary>📅 ${esc(lb.charAt(0).toUpperCase()+lb.slice(1))}<span class="c">${n}</span></summary><div class="in"><label class="jsel">${t[0]} <select onchange="AGM(this)"><option value="">${t[1]} · ${n}</option>${ds.map(d=>`<option value="${d}">${esc(fdate(d,true))} · ${days[d].length}</option>`).join('')}</select></label><div class="mres">${byType(ds.flatMap(d=>days[d]),true)}</div></div></details>`}).join('');
+ return h}
+function AGM(s){const D=window.__AGD||{},m=s.closest('details').dataset.m,l=Object.keys(D).sort().filter(d=>d.slice(0,7)===m&&(!s.value||d===s.value)).flatMap(d=>D[d]);s.closest('.in').querySelector('.mres').innerHTML=byType(l,!s.value)}
 function render(){
  const to14=addDays(today,14),to60=addDays(today,60),to10=addDays(today,10);
  const up=EVS.filter(e=>active(e,today,to60));
@@ -365,7 +375,7 @@ function render(){
  // Agenda de Dunkerque, jour par jour
  const days={};ann.filter(e=>!(e.end&&e.end>e.d)).forEach(e=>{(days[e.d]=days[e.d]||[]).push(e)});
  const keys=Object.keys(days).sort();
- $('ag').innerHTML=keys.length?keys.map((d,j)=>`<details class="day"${j===0?' open':''}><summary>${esc(fdate(d,true))}<span class="c">${days[d].length}</span></summary><div class="in">${days[d].map(e=>card(e,EVS.indexOf(e),false)).join('')}</div></details>`).join('')
+ $('ag').innerHTML=keys.length?AGD(keys,days)
   :`<div class="empty">${{fr:"Pas encore de rendez-vous annoncé pour les prochaines semaines.",en:"No events announced yet for the coming weeks.",nl:"Nog geen activiteiten aangekondigd voor de komende weken.",de:"Für die kommenden Wochen sind noch keine Termine angekündigt.",es:"Aún no hay eventos anunciados para las próximas semanas."}[L]}</div>`;
  $('agN').textContent=CNT(ann.length,'rdv');
  // Expos
