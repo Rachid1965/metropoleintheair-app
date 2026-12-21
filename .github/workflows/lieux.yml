@@ -1,0 +1,36 @@
+name: Contrôle des lieux (carte)
+# Demande de Christophe (21/12/2026) : un lieu mal placé se corrige dès qu'il est repéré.
+# À chaque changement des données du guide, et chaque nuit : les lieux nouveaux ou modifiés sont cherchés dans OpenStreetMap.
+on:
+  push:
+    branches: [main]
+    paths: ['data/guide/*.json']
+  schedule: [{ cron: '23 2 * * *' }]
+  workflow_dispatch:
+    inputs:
+      corriger: { description: 'Corriger les points sûrs (oui/non)', default: 'oui' }
+      tout: { description: 'Tout revérifier (oui/non)', default: 'non' }
+permissions: { contents: write }
+concurrency: { group: guide-build, cancel-in-progress: false }
+jobs:
+  lieux:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Contrôler
+        run: |
+          ARGS="--max 600"
+          if [ "${{ github.event.inputs.corriger }}" != "non" ]; then ARGS="$ARGS --corriger"; fi
+          if [ "${{ github.event.inputs.tout }}" = "oui" ]; then ARGS="$ARGS --tout"; fi
+          python3 tools/lieux_verif.py $ARGS
+      - name: Assembler et publier
+        run: |
+          git config user.name "MetropoleInTheAir"; git config user.email "contact@metropoleintheair.com"
+          if ! git diff --quiet -- 'data/guide/*.json' ':!data/guide/_lieux_verif.json'; then python3 tools/guide_build.py; fi
+          git add data/guide
+          git diff --cached --quiet && echo "rien à publier" && exit 0
+          git commit -m "Lieux : contrôle de la carte $(date -u +%F' '%H:%M)"
+          git pull --rebase -X theirs -q && git push
