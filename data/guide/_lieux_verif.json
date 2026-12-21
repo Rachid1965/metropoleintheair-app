@@ -12569,8 +12569,8 @@
    ],
    "ecart_m": 20511,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "écart de plus de 3 km",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : adresse connue, OSM trouvait un homonyme ou rien",
    "sig": "Bataclan|48.86302|2.37062"
   },
   "p_trianon": {
@@ -14195,8 +14195,8 @@
     7.7512
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : adresse connue, OSM trouvait un homonyme ou rien",
    "au_point": "Général Leclerc, Place Broglie, Strasbourg",
    "sig": "Opéra national du Rhin|48.58530|7.75120"
   },
@@ -14237,8 +14237,8 @@
    ],
    "ecart_m": 353,
    "score": 0.5,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : adresse connue, OSM trouvait un homonyme ou rien",
    "sig": "La Laiterie|48.57540|7.73640"
   },
   "s_tomi": {
@@ -16185,8 +16185,8 @@
    ],
    "ecart_m": 4091,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : adresse connue, OSM trouvait un homonyme ou rien",
    "sig": "Le Rex|43.61196|1.43835"
   },
   "t_interference": {
@@ -16942,8 +16942,8 @@
     1.4498
    ],
    "vu": "2026-12-21",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (21/12/2026) : adresse connue, OSM trouvait un homonyme ou rien",
    "au_point": "1 Rue Pierre Baudis, Toulouse",
    "sig": "Théâtre de la Cité|43.60400|1.44980"
   },
