@@ -16,6 +16,7 @@ UA = {'User-Agent': 'MetropoleInTheAir-contacts/1.0 (contact@metropoleintheair.c
 VIDES = set('le la les l de du des d et a au aux en the of and club restaurant resto hotel hôtel brasserie bistrot '
             'cafe café bar sa sas sarl chez maison'.split())
 _CACHE = {}
+_HS = 0  # zones de suite sans réponse d'Overpass
 
 
 def n(s):
@@ -55,20 +56,31 @@ def osm(lat, lon, km):
     if cle in _CACHE:
         return _CACHE[cle]
     a = f'(around:{int(km * 1000)},{lat},{lon})'
-    q = (f'[out:json][timeout:180];('
-         f'nwr{a}[name][~"^(phone|contact:phone|contact:mobile|email|contact:email)$"~"."]'
-         f'[~"^(amenity|tourism|leisure|sport|club)$"~"."];);out center tags;')
+    sel = []
+    for k in ('phone', 'contact:phone', 'email', 'contact:email'):
+        for f in ('["amenity"~"^(restaurant|cafe|bar|pub|fast_food|biergarten|ice_cream)$"]',
+                  '["tourism"~"^(hotel|guest_house|hostel|motel|apartment|chalet)$"]',
+                  '["leisure"]', '["sport"]', '["club"="sport"]'):
+            sel.append(f'nwr{a}{f}[name]["{k}"];')
+    q = '[out:json][timeout:120];(' + ''.join(sel) + ');out center tags;'
+    global _HS
+    if _HS >= 2:  # deux zones de suite sans réponse : inutile d'insister pendant ce passage
+        raise RuntimeError('Overpass indisponible (passage suivant)')
     data = None
-    for u in OVERPASS:
+    for essai, u in enumerate((OVERPASS[0], OVERPASS[0], OVERPASS[1], OVERPASS[0])):
         try:
             req = urllib.request.Request(u, data=urllib.parse.urlencode({'data': q}).encode(),
                                          headers=dict(UA, Accept='application/json'))
-            with urllib.request.urlopen(req, timeout=240) as f:
+            with urllib.request.urlopen(req, timeout=150) as f:
                 data = json.load(f)
+            if 'remark' in data and not data.get('elements'):
+                raise RuntimeError(data['remark'][:120])
             break
         except Exception as e:  # noqa: BLE001
+            data = None
             print('overpass', u, e)
-            time.sleep(5)
+            time.sleep(30 * (essai + 1))
+    _HS = _HS + 1 if data is None else 0
     if data is None:
         raise RuntimeError('Overpass indisponible')
     res = []

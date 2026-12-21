@@ -5,12 +5,13 @@ on:
     paths: ['tools/sport.py', 'tools/contacts.py']
   workflow_dispatch:
   schedule:
-    - cron: '37 3 * * 1'   # chaque lundi (Martigny : OpenStreetMap parfois indisponible ; les autres zones changent peu)
+    - cron: '37 3 * * *'   # chaque nuit : OpenStreetMap (Martigny, Londres, Bruxelles, téléphones) est parfois saturé
 permissions: { contents: write }
 concurrency: { group: live-dt, cancel-in-progress: false }
 jobs:
   sport:
     runs-on: ubuntu-latest
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

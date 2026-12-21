@@ -337,6 +337,17 @@ def main():
             d['stats']['telephones'] = enrichir(d['lieux'], la0, lo0, c['rayon'])
         except Exception as e:  # noqa: BLE001
             print('::warning::', cle, 'téléphones non mis à jour :', e)
+        try:  # numéros déjà trouvés lors d'un passage précédent : gardés si OpenStreetMap n'a pas répondu
+            anc = json.load(open(os.path.join(OUT, cle + '.json'), encoding='utf-8'))['lieux']
+            A = {(x['n'], x['la'], x['lo']): x for x in anc}
+            for p in d['lieux']:
+                o = A.get((p['n'], p['la'], p['lo']))
+                if o:
+                    for k in ('tel', 'mail'):
+                        if not p.get(k) and o.get(k):
+                            p[k] = o[k]
+        except (OSError, ValueError, KeyError):
+            pass
         for p in d['lieux']:
             for k in ('tel', 'mail'):
                 if not p.get(k):
