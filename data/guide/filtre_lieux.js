@@ -28,7 +28,7 @@ function redraw(){var e=document.getElementById('eat');if(e){e.innerHTML='';if(t
 function groupes(box){var out=[];[].forEach.call(box.querySelectorAll('h3'),function(h){if(h.closest('.itaz'))return;var g=[h],p=h.parentNode;
   if(p.id==='eat'||(p.parentNode&&p.parentNode.id==='eat'&&p.tagName==='DIV'&&!p.classList.contains('rsem'))){out.push({t:h.textContent.trim(),els:[p.id==='eat'?h:p]});return}
   var s=h.nextElementSibling;while(s&&s.tagName!=='H3'){g.push(s);s=s.nextElementSibling}out.push({t:h.textContent.trim(),els:g})});return out}
-var again=false;function apply(){if(busy)return;busy=true;again=false;try{
+var again=false;function apply(){if(window.itaVAD)return; /* 22/12/2026 : listes et « ÉLARGIR » gérés par adresses.js */if(busy)return;busy=true;again=false;try{
  var z=zone(),key=z?metro()+'|'+z.c+'|'+z.src:'';if(key!==last){last=key;if(window.itaLarge){window.itaLarge=false;if(z&&z.src==='ou'||!z){redraw();again=true}}}
  var t=TX[lg()],wide=!!window.itaLarge;
  ['eat','dodo'].forEach(function(id){var box=document.getElementById(id);if(!box)return;

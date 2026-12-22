@@ -16,6 +16,8 @@ var J=null;
 (function(){var s=document.createElement('script');s.src=B+'data/guide/recherche_tout.js';s.async=true;document.head.appendChild(s)})();
 /* « Où manger » et « Où dormir » suivent la ville cherchée, avec un bouton pour élargir (filtre_lieux.js, 21/12/2026) */
 (function(){var s=document.createElement('script');s.src=B+'data/guide/filtre_lieux.js';s.async=true;document.head.appendChild(s)})();
+/* « Où manger » et « Où dormir » : autour de moi, par quartier, ÉLARGIR (adresses.js, 22/12/2026) */
+(function(){var s=document.createElement('script');s.src=B+'data/guide/adresses.js';s.async=true;document.head.appendChild(s)})();
 /* agenda : un menu déroulant par jour (jours.js, 21/12/2026) */
 (function(){var s=document.createElement('script');s.src=B+'data/guide/jours.js';s.async=true;document.head.appendChild(s)})();
 /* « Autour de moi » : toutes les catégories (autour.js, 22/12/2026) */

@@ -83,7 +83,7 @@ p = rep(p, 'const _ra=renderAll;renderAll=function(){_ra();renderPV()};', "windo
 p = sub(r"const LIVE=\[[^\]]*\]\.concat\(.*?\);try", "const LIVE=['lille'];try", p)
 p = rep(p, "fetch(BASE+'data/live/'+m+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null)", "fetch('/data/live/mel.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{places:{},events:[]}).then(window.itaAJ)")
 p = rep(p, "location.pathname+(m==='lille'?", "location.pathname.replace(/index\\.html$/,'')+(m==='lille'?")
-fin = ''.join(f'<script src="{x}" defer></script>\n' for x in ('recherche_haut.js', '/data/guide/recherche.js', 'recherche_tout.js', '/data/guide/duree.js', '/data/guide/autour.js', '/data/guide/allege.js'))
+fin = ''.join(f'<script src="{x}" defer></script>\n' for x in ('recherche_haut.js', '/data/guide/recherche.js', 'recherche_tout.js', '/data/guide/duree.js', '/data/guide/autour.js', '/data/guide/adresses.js', '/data/guide/allege.js'))
 p = rep(p, '<!--GUIDE:END-->', '<!--GUIDE:END-->\n' + fin)
 # rubrique « Sport et loisirs » (data/sport/sport.js, données data/sport/lille.json)
 p = rep(p, '</body>', '<script>window.ITA_SPORT={key:"lille",home:[50.6369,3.0635],commune:"Lille"}</script><script src="/data/sport/sport.js?v=9" defer></script><script>window.ITA_METRO="lille"</script><script src="/data/guide/contacts.js?v=1" defer></script>\n</body>')
