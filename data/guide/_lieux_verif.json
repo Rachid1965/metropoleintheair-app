@@ -20251,8 +20251,8 @@
    "nom": "Muscoot Farm",
    "quartier": "westchester",
    "point": [
-    41.262,
-    -73.725
+    41.26241,
+    -73.7146
    ],
    "vu": "2026-12-22",
    "osm": [
@@ -20262,11 +20262,10 @@
     "photon",
     "Somers"
    ],
-   "ecart_m": 870,
+   "ecart_m": 0,
    "score": 0.5,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
-   "sig": "Muscoot Farm|41.26200|-73.72500"
+   "etat": "ok",
+   "sig": "Muscoot Farm|41.26241|-73.71460"
   },
   "ny_cranberry": {
    "nom": "Cranberry Lake Preserve",
@@ -20333,8 +20332,8 @@
    "nom": "Hilltop Hanover Farm",
    "quartier": "westchester",
    "point": [
-    41.279,
-    -73.799
+    41.25131,
+    -73.77423
    ],
    "vu": "2026-12-22",
    "osm": [
@@ -20344,11 +20343,10 @@
     "photon",
     "Yorktown"
    ],
-   "ecart_m": 3710,
+   "ecart_m": 0,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
-   "sig": "Hilltop Hanover Farm|41.27900|-73.79900"
+   "etat": "ok",
+   "sig": "Hilltop Hanover Farm|41.25131|-73.77423"
   },
   "ny_capitol": {
    "nom": "The Capitol Theatre",
