@@ -37,7 +37,11 @@ function put(){if(!J)return;var L=lg(),t=TX[L],F=function(n){return n.toLocaleSt
 function css(){var s=document.createElement('style');s.textContent=
  '#mets>span{display:none!important}.cptT{font:15px/1.4 system-ui,-apple-system,sans-serif;color:#f5ecd6;margin:0 0 14px}.cptT b{font:700 30px/1.1 Georgia,serif;color:#e9c46a;margin-right:4px;font-variant-numeric:tabular-nums}.cptT i{font-style:normal;opacity:.8}'+
  '.eg .cptN,.mets .eg span.cptN{display:block;margin-top:6px;font:700 12.5px/1.2 system-ui,-apple-system,sans-serif;color:#e9c46a;opacity:1}'+
- '@media(max-width:700px){header.top .lgsw{float:none;justify-content:flex-end;margin:0 0 8px}.cptT{font-size:clamp(10.5px,3.4vw,14px);white-space:nowrap;margin-bottom:10px}.cptT b{font-size:clamp(18px,5.8vw,26px);margin-right:2px}.eg .cptN,.mets .eg span.cptN{font-size:10.5px}}';document.head.appendChild(s)}
+ '@media(max-width:700px){header.top .lgsw{float:none;justify-content:flex-end;margin:0 0 8px}.cptT{font-size:clamp(10.5px,3.4vw,14px);white-space:nowrap;margin-bottom:10px}.cptT b{font-size:clamp(18px,5.8vw,26px);margin-right:2px}.eg .cptN,.mets .eg span.cptN{font-size:10.5px}}'+
+ /* téléphone (22/12/2026) : textes et boutons plus coupés, marges réduites sur le site, fenêtre de bienvenue affichée seulement après la réponse au bandeau cookies */
+ '@media(max-width:700px){.mita .cptT{white-space:normal!important;text-wrap:balance}html #recherche .qk{display:flex!important;flex-wrap:wrap;justify-content:center}html #recherche .qk button{white-space:nowrap;padding:0 10px!important}html #recherche #fq{box-sizing:border-box;max-width:100%}.sqs-code-container .mita header.top .w{padding-left:12px;padding-right:12px}.sqs-code-container #recherche .sr{padding-left:10px;padding-right:10px}}'+
+ '.mita .ob p,#ob p{color:#f5ecd6}';document.head.appendChild(s);
+ var k=document.createElement('style');k.textContent='@media(max-width:700px){body:has(.gdpr-cookie-banner) #ob{display:none!important}body:has(.gdpr-cookie-banner){overflow:auto!important}}';document.head.appendChild(k)}
 /* les derniers chiffres connus sont gardés sur l'appareil : le compteur s'affiche tout de suite, puis se met à jour */
 function go(){css();try{var c=JSON.parse(localStorage.getItem('ita-cpt')||'null');if(c&&c.total){J=c;put();setTimeout(put,300)}}catch(e){}
  fetch(B+'data/guide/_compteurs.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(j){
