@@ -12832,7 +12832,8 @@
    "score": 0.5,
    "etat": "à vérifier",
    "raison": "plusieurs lieux possibles",
-   "sig": "Manoir de Bagatelle|48.87400|2.24400"
+   "sig": "Manoir de Bagatelle|48.87400|2.24400",
+   "note": "22/12/2026 : la soirée « royale » avec DJ Marco V. de 2025 avait lieu au Manoir des Pavillons des Étangs, 50 route de l'Étoile, 75016 (Shotgun, point 48.87415, 2.25982), pas au château de Bagatelle ; fiche 2026 non trouvée : nom et point à confirmer, non modifiés"
   },
   "p_nv_wagram": {
    "nom": "Pavillon Wagram",
@@ -12851,8 +12852,8 @@
    "nom": "T7",
    "quartier": "rivegauche",
    "point": [
-    48.8325,
-    2.285
+    48.82746,
+    2.29209
    ],
    "vu": "2026-12-22",
    "osm": [
@@ -12864,10 +12865,13 @@
    ],
    "ecart_m": 660,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
-   "sig": "T7|48.83250|2.28500",
-   "note": "22/12/2026 : adresse place des Insurgés-de-Varsovie, 75015 Paris (parisjetaime.com, lue en résumé), sans point GPS ; point non modifié"
+   "etat": "corrigé",
+   "raison": "vérifié à la main (22/12/2026) : T7 (Terminal 7), place des Insurgés-de-Varsovie, 75015 Paris, entrée Porte D (sortiraparis.com ; point de la carte de la fiche Shotgun du T7 Club, proche du point OSM)",
+   "sig": "T7|48.82746|2.29209",
+   "ancien": [
+    48.8325,
+    2.285
+   ]
   },
   "p_nv_chaletlac": {
    "nom": "Chalet du Lac",
@@ -12994,7 +12998,8 @@
    "score": 0.5,
    "etat": "à vérifier",
    "raison": "plusieurs lieux possibles",
-   "sig": "Bateau L'Événement, quai de Bercy|48.83800|2.37800"
+   "sig": "Bateau L'Événement, quai de Bercy|48.83800|2.37800",
+   "note": "22/12/2026 : quai de Bercy, 75012, embarquement au port de Bercy (abcsalles.com), sans numéro ni point GPS ; le point OSM « Bateau phare » est un autre bateau : non modifié"
   },
   "p_nv_henjo": {
    "nom": "Péniche Henjo, quai de la Tournelle",
@@ -13007,7 +13012,8 @@
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Institut du Monde Arabe, Rue des Fossés Saint-Bernard, Paris",
-   "sig": "Péniche Henjo, quai de la Tournelle|48.84900|2.35600"
+   "sig": "Péniche Henjo, quai de la Tournelle|48.84900|2.35600",
+   "note": "22/12/2026 : 2 quai de la Tournelle, 75005, face au 47 (sortiraparis.com), sans point GPS publié ; notre point est environ 200 m au sud, sur la rive : non modifié"
   },
   "p_nv_flow": {
    "nom": "Le Flow",
