@@ -19998,6 +19998,112 @@
    "score": 1.0,
    "etat": "ok",
    "sig": "New Museum|40.72230|-73.99300"
+  },
+  "ny_rose": {
+   "nom": "Jazz at Lincoln Center (Rose Theater, Appel Room)",
+   "quartier": "midtown",
+   "point": [
+    40.7686,
+    -73.9832
+   ],
+   "vu": "2026-12-22",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "H&M, 10 Columbus Circle, New York",
+   "sig": "Jazz at Lincoln Center (Rose Theater, Appel Room)|40.76860|-73.98320"
+  },
+  "ny_harvey": {
+   "nom": "BAM Harvey Theater",
+   "quartier": "bam",
+   "point": [
+    40.6886,
+    -73.9786
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "BAM Harvey Theater",
+    40.688282,
+    -73.979001,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 49,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "BAM Harvey Theater|40.68860|-73.97860"
+  },
+  "ny_fhs": {
+   "nom": "Forest Hills Stadium",
+   "quartier": "flushing",
+   "point": [
+    40.7198,
+    -73.8482
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Forest Hills Stadium",
+    40.719698,
+    -73.850182,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 167,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Forest Hills Stadium|40.71980|-73.84820"
+  },
+  "ny_paramount": {
+   "nom": "Brooklyn Paramount",
+   "quartier": "dumbo",
+   "point": [
+    40.6903,
+    -73.9817
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Brooklyn Paramount",
+    40.690214,
+    -73.98116,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 47,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Brooklyn Paramount|40.69030|-73.98170"
+  },
+  "ny_pier17": {
+   "nom": "The Rooftop at Pier 17",
+   "quartier": "fidi",
+   "point": [
+    40.7058,
+    -74.0017
+   ],
+   "vu": "2026-12-22",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Malibu Farm, 89 FDR Drive, New York",
+   "sig": "The Rooftop at Pier 17|40.70580|-74.00170"
+  },
+  "ny_dtbk": {
+   "nom": "Downtown Brooklyn",
+   "quartier": "dumbo",
+   "point": [
+    40.6922,
+    -73.9857
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Downtown Brooklyn",
+    40.691572,
+    -73.986764,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 114,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Downtown Brooklyn|40.69220|-73.98570"
   }
  }
 }
