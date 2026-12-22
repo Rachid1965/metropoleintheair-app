@@ -344,6 +344,38 @@
       "lat": 50.692593,
       "lon": 3.170813,
       "site": "https://all.accor.com/hotel/7951/index.fr.shtml"
+     },
+     {
+      "n": "Maison Mimerel",
+      "a": "7 rue Mimerel, Roubaix",
+      "d": {
+       "fr": "Chambres et suites dans une demeure historique avec jardin, à quelques minutes à pied de La Piscine.",
+       "en": "Rooms and suites in a historic house with a garden, a few minutes’ walk from La Piscine museum.",
+       "nl": "Kamers en suites in een historisch pand met tuin, op enkele minuten lopen van museum La Piscine.",
+       "de": "Zimmer und Suiten in einem historischen Haus mit Garten, wenige Gehminuten vom Museum La Piscine.",
+       "es": "Habitaciones y suites en una casa histórica con jardín, a pocos minutos a pie del museo La Piscine."
+      },
+      "lat": 50.691053,
+      "lon": 3.166981,
+      "site": "https://colodge.fr/maisons/maison-mimerel/"
+     }
+    ]
+   ],
+   [
+    "Lannoy, près de Hem",
+    [
+     {
+      "n": "Château de Courcelette",
+      "a": "17 rue César-Parent, Lannoy",
+      "d": {
+       "fr": "Quatre chambres d’hôtes dans une demeure de 1700, avec jardin et parking gratuit, entre Hem et Roubaix.",
+       "en": "Four B&B rooms in a house dating from 1700, with a garden and free parking, between Hem and Roubaix.",
+       "nl": "Vier gastenkamers in een huis uit 1700, met tuin en gratis parking, tussen Hem en Roubaix.",
+       "de": "Vier Gästezimmer in einem Haus von 1700, mit Garten und kostenlosem Parkplatz, zwischen Hem und Roubaix.",
+       "es": "Cuatro habitaciones de huéspedes en una casa de 1700, con jardín y aparcamiento gratuito, entre Hem y Roubaix."
+      },
+      "lat": 50.665431,
+      "lon": 3.209337
      }
     ]
    ],

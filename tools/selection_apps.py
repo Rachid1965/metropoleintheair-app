@@ -29,6 +29,11 @@ for cle,c in L.items():
     Q=c['zones']
     if Q=='toutes':Q=[[k,v[0],v[0]] for k,v in lire(D/'guide'/(e+'.json'))['C'].items()]
     j={'source':'guide '+e,'manger':{'du':r['du'],'au':r['au'],'Z':zones(r['C'],Q)},'dormir':{'mois':H[e]['mois'],'Z':zones(H[e]['C'],Q)}}
+    for k,P in c.get('en_plus',{}).items():  # adresses propres à l'appli, en plus de celles du guide
+        for titre,l in P:
+            z=next((z for z in j[k]['Z'] if z[0]==titre),None)
+            if z is None:z=[titre,[]];j[k]['Z'].insert(1,z)
+            z[1].extend(x for x in l if x['n'] not in {y['n'] for y in z[1]})
     assert j['manger']['Z'] or j['dormir']['Z'],cle+' : aucune adresse, fichier conservé'
     (S/(cle+'.json')).write_text(json.dumps(j,ensure_ascii=False,indent=1),'utf-8')
     print(cle,[sum(len(z[1]) for z in j[k]['Z']) for k in('manger','dormir')],r['du'])
