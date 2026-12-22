@@ -70,6 +70,13 @@ var J=null,B=/^app\./.test(location.hostname)?'/':'https://app.metropoleintheair
  var b=document.createElement('button');b.type='button';b.setAttribute('aria-expanded','false');while(h.firstChild)b.appendChild(h.firstChild);h.appendChild(b);
  b.addEventListener('click',function(){var o=x.classList.toggle('ouv');b.setAttribute('aria-expanded',o);
   if(o&&i==='carte'){try{window.dispatchEvent(new Event('resize'));setTimeout(function(){if(typeof renderMap==='function')renderMap()},60)}catch(e){}}})});
+// « Pour vous » : repliable elle aussi, fermée au départ (Christophe, 22/12/2026) ; le guide la redessine à chaque choix, l’état ouvert ou fermé est gardé
+(function(){var x=$('pour-vous');if(!x)return;
+ var y=document.createElement('style');y.textContent='#pour-vous .pv>h2{margin:0!important}#pour-vous .pv>h2 button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:10px;width:100%;min-height:44px;font:inherit;color:inherit}#pour-vous .pv>h2 button:focus-visible{outline:3px solid #e9c46a;outline-offset:2px}#pour-vous .pv>h2 button::after{content:"";flex:none;margin-left:auto;width:9px;height:9px;border:solid currentColor;border-width:0 2.5px 2.5px 0;transform:rotate(45deg);margin-top:-4px}#pour-vous.ouv .pv>h2 button::after{transform:rotate(-135deg);margin-top:5px}#pour-vous .pvn{font:600 14px system-ui,sans-serif;opacity:.8}#pour-vous.ouv .pv>h2{margin-bottom:10px!important}#pour-vous:not(.ouv) .pv>*:not(h2){display:none!important}';document.head.appendChild(y);
+ function put(){var h=x.querySelector('.pv>h2');if(!h||h.querySelector('button'))return;var b=document.createElement('button'),n=x.querySelectorAll('.pv>ul.ideas>li').length;b.type='button';while(h.firstChild)b.appendChild(h.firstChild);
+  if(n){var c=document.createElement('span');c.className='pvn';c.textContent=n;b.appendChild(c)}h.appendChild(b);b.setAttribute('aria-expanded',x.classList.contains('ouv'));
+  b.addEventListener('click',function(){b.setAttribute('aria-expanded',x.classList.toggle('ouv'))})}
+ new MutationObserver(put).observe(x,{childList:true});put()})();
 }
 if(document.readyState!=='loading')go();else document.addEventListener('DOMContentLoaded',go);
 })();
