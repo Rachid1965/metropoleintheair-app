@@ -796,7 +796,7 @@ function merge(m,j){const d=DS[m];if(!d||!j||!Array.isArray(j.events))return 0;
  d.live=j.generated;d.dt=true;return n}
 /* 22/12/2026 : rendez-vous automatiques chargés pour la métropole affichée seulement (puis à chaque changement) */
 const _lvD={};window.__itaLive=m=>{if(!LIVE.includes(m)||_lvD[m]||(DS[m]&&DS[m].lazy))return;_lvD[m]=1;fetch(BASE+'data/live/'+m+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{try{const n=merge(m,j);if(!n)return;delete _LC[m];window.itaLive=(window.itaLive||{});window.itaLive[m]=n;if(metro!==m)return;try{ftd.style.display=''}catch(e){}if(LANG==='fr'){renderAll()}else{const c=city,q=location.search;setMetro(m);if(c&&typeof setCity==='function')setCity(c);try{history.replaceState(null,'',location.pathname+q)}catch(e){}}}catch(e){console.warn('live',e)}}).catch(()=>{})};
-window.__itaLive(metro);
+window.__itaLive(_lzW||metro);
 })();
 /* LIVE:END */
 
