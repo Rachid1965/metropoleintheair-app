@@ -51,7 +51,7 @@ function put(){if(!J)return;var L=lg(),t=TX[L],F=function(n){return n.toLocaleSt
   var d=w.querySelector('.cptT');if(!d){d=document.createElement('div');d.className='cptT';d.setAttribute('translate','no');w.insertBefore(d,w.firstChild)}
    var h='<b>'+F(J.total)+'</b> '+t[0]+' <i>'+t[1].replace('{n}',Object.keys(J.metropoles).length)+'</i>';if(d.innerHTML!==h)d.innerHTML=h;
   g.querySelectorAll('button[data-m],a[href]').forEach(function(x){
-   var m=x.getAttribute('data-m')||((x.getAttribute('href')||'').match(/[?&]m=([a-z]+)/)||[])[1],n=J.metropoles[m];if(!n)return;
+   var m=x.getAttribute('data-m')||((x.getAttribute('href')||'').match(/[?&]m=([a-z]+)/)||[])[1],n=J.metropoles[m]||(J.apercu||{})[m];if(!n)return; /* apercu : édition pas encore ouverte, sa tuile n'existe qu'avec le lien d'aperçu */
    var s=x.querySelector('.cptN');if(!s){s=document.createElement('span');s.className='cptN';x.appendChild(s)}var v=F(n)+' '+t[3];if(s.textContent!==v)s.textContent=v})})}
 function css(){var s=document.createElement('style');s.textContent=
  '#mets>span{display:none!important}.cptT{font:15px/1.4 system-ui,-apple-system,sans-serif;color:#f5ecd6;margin:0 0 14px}.cptT b{font:700 30px/1.1 Georgia,serif;color:#e9c46a;margin-right:4px;font-variant-numeric:tabular-nums}.cptT i{font-style:normal;opacity:.8}'+

@@ -7,11 +7,13 @@ from zoneinfo import ZoneInfo
 R = pathlib.Path(__file__).resolve().parent.parent / 'data'
 NOW = datetime.datetime.now(ZoneInfo('Europe/Paris'))
 EDS = ['paris', 'londres', 'bruxelles', 'lille', 'lyon', 'strasbourg', 'toulouse', 'bordeaux', 'nantes']
+APERCU = []  # éditions pas encore ouvertes : comptées à part, jamais dans le total ni dans le nombre de métropoles
 # éditions décrites par leurs données (« meta », 20/12/2026) : comptées à partir de leur date d'ouverture
 for _f in sorted((R / 'guide').glob('*.json')):
     if _f.stem.startswith('_') or _f.stem in EDS: continue
     try: _m = json.loads(_f.read_text(encoding='utf-8')).get('meta')
     except Exception: _m = None
+    if isinstance(_m, dict) and _m.get('from') and datetime.datetime.fromisoformat(_m['from']) > NOW: APERCU.append(_f.stem)
     if isinstance(_m, dict) and (not _m.get('from') or datetime.datetime.fromisoformat(_m['from']) <= NOW): EDS.append(_f.stem)
 
 def nq(s):
@@ -67,6 +69,7 @@ def main():
     jour = NOW.strftime('%Y-%m-%d')
     n = {m: compter(m, jour) for m in EDS if (R / 'guide' / (m + '.json')).exists()}
     out = {'maj': NOW.strftime('%Y-%m-%d %H:%M'), 'total': sum(n.values()), 'metropoles': n}
+    if APERCU: out['apercu'] = {m: compter(m, jour) for m in APERCU}
     (R / 'guide' / '_compteurs.json').write_text(json.dumps(out, ensure_ascii=False) + '\n', encoding='utf-8')
     print('compteurs :', out)
 if __name__ == '__main__':
