@@ -19033,6 +19033,206 @@
    "score": 1.0,
    "etat": "ok",
    "sig": "Gershwin Theatre|40.76240|-73.98510"
+  },
+  "ny_atrium": {
+   "nom": "David Rubenstein Atrium (Lincoln Center)",
+   "quartier": "uws",
+   "point": [
+    40.7709,
+    -73.9822
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "David Rubenstein Atrium",
+    40.771088,
+    -73.98257,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 38,
+   "score": 0.75,
+   "etat": "ok",
+   "sig": "David Rubenstein Atrium (Lincoln Center)|40.77090|-73.98220"
+  },
+  "ny_trinity": {
+   "nom": "Trinity Church",
+   "quartier": "fidi",
+   "point": [
+    40.7081,
+    -74.0121
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Trinity Church",
+    40.708053,
+    -74.012207,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 10,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Trinity Church|40.70810|-74.01210"
+  },
+  "ny_juilliard": {
+   "nom": "The Juilliard School",
+   "quartier": "uws",
+   "point": [
+    40.7738,
+    -73.9828
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "The Juilliard School",
+    40.773839,
+    -73.983102,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 26,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "The Juilliard School|40.77380|-73.98280"
+  },
+  "ny_gap": {
+   "nom": "Grand Army Plaza (Brooklyn)",
+   "quartier": "bam",
+   "point": [
+    40.674,
+    -73.9701
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Grand Army Plaza",
+    40.673821,
+    -73.970085,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 20,
+   "score": 0.75,
+   "etat": "ok",
+   "sig": "Grand Army Plaza (Brooklyn)|40.67400|-73.97010"
+  },
+  "ny_wsq": {
+   "nom": "Washington Square Park",
+   "quartier": "village",
+   "point": [
+    40.7312,
+    -73.9971
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Washington Square Park",
+    40.730896,
+    -73.9976,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 54,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Washington Square Park|40.73120|-73.99710"
+  },
+  "ny_studiomuseum": {
+   "nom": "The Studio Museum in Harlem",
+   "quartier": "harlem",
+   "point": [
+    40.8084,
+    -73.9477
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "The Studio Museum In Harlem",
+    40.808418,
+    -73.947616,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 7,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "The Studio Museum in Harlem|40.80840|-73.94770"
+  },
+  "ny_jewish": {
+   "nom": "The Jewish Museum",
+   "quartier": "ues",
+   "point": [
+    40.7854,
+    -73.9572
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "The Jewish Museum",
+    40.78541,
+    -73.957183,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 2,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "The Jewish Museum|40.78540|-73.95720"
+  },
+  "ny_morgan": {
+   "nom": "The Morgan Library & Museum",
+   "quartier": "midtown",
+   "point": [
+    40.7492,
+    -73.9814
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "The Morgan Library & Museum",
+    40.749268,
+    -73.981465,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 9,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "The Morgan Library & Museum|40.74920|-73.98140"
+  },
+  "ny_nmai": {
+   "nom": "National Museum of the American Indian",
+   "quartier": "fidi",
+   "point": [
+    40.704,
+    -74.0137
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "National Museum of the American Indian",
+    40.704027,
+    -74.013747,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 5,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "National Museum of the American Indian|40.70400|-74.01370"
+  },
+  "ny_fit": {
+   "nom": "The Museum at FIT",
+   "quartier": "village",
+   "point": [
+    40.747,
+    -73.9942
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "The Museum at FIT",
+    40.746654,
+    -73.994147,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 39,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "The Museum at FIT|40.74700|-73.99420"
   }
  }
 }
