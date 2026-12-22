@@ -29,6 +29,8 @@ var J=null;
 (function(){var s=document.createElement('script');s.src=B+'data/guide/reduit.js'+NT;s.async=true;document.head.appendChild(s)})();
 /* bas du guide : fond bleu nuit et rubriques en cartes (bas.js, 22/12/2026) */
 (function(){var s=document.createElement('script');s.src=B+'data/guide/bas.js'+NT;s.async=true;document.head.appendChild(s)})();
+/* métropoles par ordre alphabétique : guide, accueil du site et de l'appli (tri_metro.js, 22/12/2026) */
+(function(){var s=document.createElement('script');s.src=B+'data/guide/tri_metro.js'+NT;s.async=true;document.head.appendChild(s)})();
 /* « en continu » déjà terminé à la date choisie : retiré de la recherche par jour (fin_en_cours.js, 22/12/2026) */
 (function(){var s=document.createElement('script');s.src=B+'data/guide/fin_en_cours.js'+NT;s.async=true;document.head.appendChild(s)})();
 /* événements de plusieurs jours, affichés chaque jour où ils sont en cours (duree.js) */
