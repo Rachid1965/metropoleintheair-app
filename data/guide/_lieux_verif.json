@@ -13005,15 +13005,18 @@
    "nom": "Péniche Henjo, quai de la Tournelle",
    "quartier": "rivegauche",
    "point": [
-    48.849,
-    2.356
+    48.850746,
+    2.353164
    ],
    "vu": "2026-12-22",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "corrigé",
+   "raison": "vérifié à la main (22/12/2026) : 2 quai de la Tournelle, 75005 Paris, face au 47 (sortiraparis.com ; point de la Base Adresse Nationale par l'outil de géocodage)",
    "au_point": "Institut du Monde Arabe, Rue des Fossés Saint-Bernard, Paris",
-   "sig": "Péniche Henjo, quai de la Tournelle|48.84900|2.35600",
-   "note": "22/12/2026 : 2 quai de la Tournelle, 75005, face au 47 (sortiraparis.com), sans point GPS publié ; notre point est environ 200 m au sud, sur la rive : non modifié"
+   "sig": "Péniche Henjo, quai de la Tournelle|48.85075|2.35316",
+   "ancien": [
+    48.849,
+    2.356
+   ]
   },
   "p_nv_flow": {
    "nom": "Le Flow",
