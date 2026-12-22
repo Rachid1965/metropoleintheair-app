@@ -261,6 +261,30 @@
     "Les Machines de l'île",
     "Le Voyage à Nantes"
    ]
+  },
+  {
+   "cle": "mulhouse",
+   "nom": "MulhouseInTheAir",
+   "adresse": "https://app.metropoleintheair.com/mulhouse/ (provisoire ; prévue : https://mulhouse.metropoleintheair.com)",
+   "depot": "Rachid1965/mulhouse-app (à créer)",
+   "donnees": "mulhouse",
+   "commune": "Mulhouse",
+   "rayon_km": 28,
+   "sources": [
+    "DATAtourisme",
+    "OpenAgenda (Haut-Rhin)",
+    "La Filature, scène nationale",
+    "Théâtre de la Sinne (theatre-sinne.fr)",
+    "Orchestre national de Mulhouse",
+    "Noumatrouff",
+    "Espace Dollfus et Noack (Sausheim)",
+    "Tréteaux de Haute-Alsace",
+    "La Kunsthalle",
+    "Écomusée d'Alsace (Ungersheim)",
+    "Cité du Train et Musée national de l'Automobile",
+    "Parc zoologique et botanique",
+    "JDS (jds.fr) : pour repérer, vérifier chez l'organisateur"
+   ]
   }
  ]
 }
