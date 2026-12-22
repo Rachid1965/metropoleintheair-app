@@ -19689,6 +19689,315 @@
    "score": 1.0,
    "etat": "ok",
    "sig": "The Noguchi Museum|40.76690|-73.93770"
+  },
+  "ny_yankee": {
+   "nom": "Yankee Stadium",
+   "quartier": "bronx",
+   "point": [
+    40.8296,
+    -73.9262
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Yankee Stadium",
+    40.829583,
+    -73.926521,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 27,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Yankee Stadium|40.82960|-73.92620"
+  },
+  "ny_citi": {
+   "nom": "Citi Field",
+   "quartier": "flushing",
+   "point": [
+    40.7571,
+    -73.8458
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Citi Field",
+    40.757031,
+    -73.845763,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 8,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Citi Field|40.75710|-73.84580"
+  },
+  "ny_usta": {
+   "nom": "USTA Billie Jean King National Tennis Center",
+   "quartier": "flushing",
+   "point": [
+    40.7499,
+    -73.847
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "USTA Billie Jean King National Tennis Center",
+    40.749577,
+    -73.846542,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 53,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "USTA Billie Jean King National Tennis Center|40.74990|-73.84700"
+  },
+  "ny_fmcp": {
+   "nom": "Flushing Meadows Corona Park",
+   "quartier": "flushing",
+   "point": [
+    40.7397,
+    -73.8408
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Flushing Meadows-Corona Park",
+    40.740569,
+    -73.84283,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 196,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Flushing Meadows Corona Park|40.73970|-73.84080"
+  },
+  "ny_flush37": {
+   "nom": "Flushing, 37th Avenue",
+   "quartier": "flushing",
+   "point": [
+    40.7613,
+    -73.8306
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "37th Avenue",
+    40.760839,
+    -73.833036,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 211,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Flushing, 37th Avenue|40.76130|-73.83060"
+  },
+  "ny_sdr": {
+   "nom": "Sara D. Roosevelt Park",
+   "quartier": "soho",
+   "point": [
+    40.7181,
+    -73.9937
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Sara D. Roosevelt Park",
+    40.7189,
+    -73.992997,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 107,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Sara D. Roosevelt Park|40.71810|-73.99370"
+  },
+  "ny_mott": {
+   "nom": "Chinatown (Mott Street)",
+   "quartier": "soho",
+   "point": [
+    40.717,
+    -73.9983
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Mott Street Eatery",
+    40.717174,
+    -73.997407,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 78,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Chinatown (Mott Street)|40.71700|-73.99830"
+  },
+  "ny_5av": {
+   "nom": "Fifth Avenue",
+   "quartier": "midtown",
+   "point": [
+    40.7587,
+    -73.9766
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "650 Fifth Avenue",
+    40.759744,
+    -73.97678,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 117,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Fifth Avenue|40.75870|-73.97660"
+  },
+  "ny_cpark": {
+   "nom": "Central Park",
+   "quartier": "uws",
+   "point": [
+    40.7721,
+    -73.9744
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Central Park",
+    40.782773,
+    -73.965363,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 1410,
+   "score": 1.0,
+   "etat": "à vérifier",
+   "raison": "plusieurs lieux possibles",
+   "sig": "Central Park|40.77210|-73.97440"
+  },
+  "ny_javits": {
+   "nom": "Javits Center",
+   "quartier": "midtown",
+   "point": [
+    40.7577,
+    -74.0026
+   ],
+   "vu": "2026-12-22",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Jacob K. Javits Convention Center, 429 11th Avenue, New York",
+   "sig": "Javits Center|40.75770|-74.00260"
+  },
+  "ny_tribeca": {
+   "nom": "Tribeca",
+   "quartier": "fidi",
+   "point": [
+    40.7163,
+    -74.0086
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Tribeca",
+    40.71538,
+    -74.009306,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 118,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Tribeca|40.71630|-74.00860"
+  },
+  "ny_6av": {
+   "nom": "Sixth Avenue (Village)",
+   "quartier": "village",
+   "point": [
+    40.73,
+    -74.0003
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "IND Sixth Avenue Line",
+    40.732857,
+    -73.999939,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 319,
+   "score": 0.5,
+   "etat": "à vérifier",
+   "raison": "plusieurs lieux possibles",
+   "sig": "Sixth Avenue (Village)|40.73000|-74.00030"
+  },
+  "ny_epk": {
+   "nom": "Eastern Parkway",
+   "quartier": "crown",
+   "point": [
+    40.6694,
+    -73.9422
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Eastern Parkway",
+    40.669589,
+    -73.94527,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 260,
+   "score": 1.0,
+   "etat": "à vérifier",
+   "raison": "plusieurs lieux possibles",
+   "sig": "Eastern Parkway|40.66940|-73.94220"
+  },
+  "ny_macys": {
+   "nom": "Macy’s Herald Square",
+   "quartier": "midtown",
+   "point": [
+    40.7508,
+    -73.989
+   ],
+   "vu": "2026-12-22",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Macy's, 151 West 34th Street, New York",
+   "sig": "Macy’s Herald Square|40.75080|-73.98900"
+  },
+  "ny_t_majestic": {
+   "nom": "Majestic Theatre",
+   "quartier": "midtown",
+   "point": [
+    40.7583,
+    -73.9883
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Majestic Theatre",
+    40.758418,
+    -73.988016,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 27,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Majestic Theatre|40.75830|-73.98830"
+  },
+  "ny_newmuseum": {
+   "nom": "New Museum",
+   "quartier": "lower",
+   "point": [
+    40.7223,
+    -73.993
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "New Museum",
+    40.722346,
+    -73.992841,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 14,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "New Museum|40.72230|-73.99300"
   }
  }
 }
