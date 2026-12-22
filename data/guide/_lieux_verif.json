@@ -17930,6 +17930,1058 @@
    "etat": "à vérifier",
    "raison": "plusieurs lieux possibles",
    "sig": "Coney Island Beach (Stillwell Avenue)|40.57270|-73.98150"
+  },
+  "ny_bluenote": {
+   "nom": "Blue Note",
+   "quartier": "village",
+   "point": [
+    40.7309,
+    -74.0007
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Blue Note Jazz Club",
+    40.730832,
+    -74.000725,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 8,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Blue Note|40.73090|-74.00070"
+  },
+  "ny_birdland": {
+   "nom": "Birdland",
+   "quartier": "midtown",
+   "point": [
+    40.759,
+    -73.9899
+   ],
+   "vu": "2026-12-22",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "321 West 44th Street, New York",
+   "sig": "Birdland|40.75900|-73.98990"
+  },
+  "ny_joespub": {
+   "nom": "Joe's Pub",
+   "quartier": "lower",
+   "point": [
+    40.729,
+    -73.9918
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Joe’s Pub",
+    40.729097,
+    -73.991774,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 11,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Joe's Pub|40.72900|-73.99180"
+  },
+  "ny_beacon": {
+   "nom": "Beacon Theatre",
+   "quartier": "uws",
+   "point": [
+    40.7805,
+    -73.9812
+   ],
+   "vu": "2026-12-22",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Beacon Theater, 2124 Broadway, New York",
+   "sig": "Beacon Theatre|40.78050|-73.98120"
+  },
+  "ny_radiocity": {
+   "nom": "Radio City Music Hall",
+   "quartier": "midtown",
+   "point": [
+    40.76,
+    -73.98
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Radio City Music Hall",
+    40.759812,
+    -73.979279,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 64,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Radio City Music Hall|40.76000|-73.98000"
+  },
+  "ny_rock": {
+   "nom": "Rockefeller Center",
+   "quartier": "midtown",
+   "point": [
+    40.7587,
+    -73.9787
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Rockefeller Center",
+    40.758845,
+    -73.978801,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 18,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Rockefeller Center|40.75870|-73.97870"
+  },
+  "ny_bryant": {
+   "nom": "Bryant Park",
+   "quartier": "midtown",
+   "point": [
+    40.7536,
+    -73.9832
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Bryant Park",
+    40.753751,
+    -73.983543,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 33,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Bryant Park|40.75360|-73.98320"
+  },
+  "ny_wollman": {
+   "nom": "Wollman Rink",
+   "quartier": "midtown",
+   "point": [
+    40.7678,
+    -73.9741
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Wollman Rink",
+    40.767716,
+    -73.974467,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 32,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Wollman Rink|40.76780|-73.97410"
+  },
+  "ny_bbg": {
+   "nom": "Brooklyn Botanic Garden",
+   "quartier": "bam",
+   "point": [
+    40.6694,
+    -73.9624
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Brooklyn Botanic Garden Library",
+    40.667576,
+    -73.96204,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 205,
+   "score": 0.75,
+   "etat": "ok",
+   "sig": "Brooklyn Botanic Garden|40.66940|-73.96240"
+  },
+  "ny_amnh": {
+   "nom": "American Museum of Natural History",
+   "quartier": "uws",
+   "point": [
+    40.7813,
+    -73.974
+   ],
+   "vu": "2026-12-22",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Muséum américain d'histoire naturelle, 200 Central Park West, New York",
+   "sig": "American Museum of Natural History|40.78130|-73.97400"
+  },
+  "ny_whitney": {
+   "nom": "Whitney Museum of American Art",
+   "quartier": "village",
+   "point": [
+    40.7396,
+    -74.0089
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Whitney Museum of American Art",
+    40.739645,
+    -74.008921,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 5,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Whitney Museum of American Art|40.73960|-74.00890"
+  },
+  "ny_guggenheim": {
+   "nom": "Solomon R. Guggenheim Museum",
+   "quartier": "ues",
+   "point": [
+    40.783,
+    -73.959
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Guggenheim Museum",
+    40.782993,
+    -73.958925,
+    "nominatim",
+    ""
+   ],
+   "ecart_m": 6,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Solomon R. Guggenheim Museum|40.78300|-73.95900"
+  },
+  "ny_times": {
+   "nom": "Times Square",
+   "quartier": "midtown",
+   "point": [
+    40.758,
+    -73.9855
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Times Square",
+    40.757261,
+    -73.9859,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 89,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Times Square|40.75800|-73.98550"
+  },
+  "ny_unionsq": {
+   "nom": "Union Square Park",
+   "quartier": "village",
+   "point": [
+    40.7359,
+    -73.9906
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Union Square Park",
+    40.736037,
+    -73.990323,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 28,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Union Square Park|40.73590|-73.99060"
+  },
+  "ny_t_imperial": {
+   "nom": "Imperial Theatre",
+   "quartier": "midtown",
+   "point": [
+    40.7591,
+    -73.9871
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Imperial Theatre",
+    40.759123,
+    -73.987122,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 3,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Imperial Theatre|40.75910|-73.98710"
+  },
+  "ny_t_beaumont": {
+   "nom": "Vivian Beaumont Theater",
+   "quartier": "uws",
+   "point": [
+    40.7738,
+    -73.9845
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Vivian Beaumont Theater",
+    40.773677,
+    -73.984802,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 29,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Vivian Beaumont Theater|40.77380|-73.98450"
+  },
+  "ny_t_sondheim": {
+   "nom": "Stephen Sondheim Theatre",
+   "quartier": "midtown",
+   "point": [
+    40.7558,
+    -73.9854
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Stephen Sondheim Theatre",
+    40.755896,
+    -73.984933,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 41,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Stephen Sondheim Theatre|40.75580|-73.98540"
+  },
+  "ny_t_friedman": {
+   "nom": "Samuel J. Friedman Theatre",
+   "quartier": "midtown",
+   "point": [
+    40.7599,
+    -73.9873
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Samuel J. Friedman Theatre",
+    40.760381,
+    -73.986728,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 72,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Samuel J. Friedman Theatre|40.75990|-73.98730"
+  },
+  "ny_t_lunt": {
+   "nom": "Lunt-Fontanne Theatre",
+   "quartier": "midtown",
+   "point": [
+    40.759,
+    -73.9862
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Lunt-Fontanne Theatre",
+    40.759166,
+    -73.985901,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 31,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Lunt-Fontanne Theatre|40.75900|-73.98620"
+  },
+  "ny_t_schoenfeld": {
+   "nom": "Gerald Schoenfeld Theatre",
+   "quartier": "midtown",
+   "point": [
+    40.7583,
+    -73.9876
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Gerald Schoenfeld Theatre",
+    40.758486,
+    -73.987438,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 25,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Gerald Schoenfeld Theatre|40.75830|-73.98760"
+  },
+  "ny_t_booth": {
+   "nom": "Booth Theatre",
+   "quartier": "midtown",
+   "point": [
+    40.7584,
+    -73.9869
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Booth Theatre",
+    40.758373,
+    -73.98709,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 16,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Booth Theatre|40.75840|-73.98690"
+  },
+  "ny_t_hayes": {
+   "nom": "Hayes Theater",
+   "quartier": "midtown",
+   "point": [
+    40.7578,
+    -73.9878
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Helen Hayes Theatre",
+    40.757851,
+    -73.987842,
+    "nominatim",
+    ""
+   ],
+   "ecart_m": 7,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Hayes Theater|40.75780|-73.98780"
+  },
+  "ny_t_shubert": {
+   "nom": "Shubert Theatre",
+   "quartier": "midtown",
+   "point": [
+    40.7582,
+    -73.9875
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Shubert Theatre",
+    40.758145,
+    -73.987256,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 21,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Shubert Theatre|40.75820|-73.98750"
+  },
+  "ny_t_barrymore": {
+   "nom": "Ethel Barrymore Theatre",
+   "quartier": "midtown",
+   "point": [
+    40.7605,
+    -73.9862
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Barrymore Theatre",
+    40.760122,
+    -73.986135,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 42,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Ethel Barrymore Theatre|40.76050|-73.98620"
+  },
+  "ny_t_musicbox": {
+   "nom": "Music Box Theatre",
+   "quartier": "midtown",
+   "point": [
+    40.7588,
+    -73.9873
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Music Box Theatre",
+    40.758872,
+    -73.987151,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 15,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Music Box Theatre|40.75880|-73.98730"
+  },
+  "ny_t_broadhurst": {
+   "nom": "Broadhurst Theatre",
+   "quartier": "midtown",
+   "point": [
+    40.7582,
+    -73.9879
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Broadhurst Theatre",
+    40.758269,
+    -73.987617,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 25,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Broadhurst Theatre|40.75820|-73.98790"
+  },
+  "ny_t_circle": {
+   "nom": "Circle in the Square Theatre",
+   "quartier": "midtown",
+   "point": [
+    40.7621,
+    -73.9847
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Circle in the Square Theatre",
+    40.762248,
+    -73.985355,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 58,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Circle in the Square Theatre|40.76210|-73.98470"
+  },
+  "ny_t_wintergarden": {
+   "nom": "Winter Garden Theatre",
+   "quartier": "midtown",
+   "point": [
+    40.7614,
+    -73.9834
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Winter Garden Theatre",
+    40.761686,
+    -73.983504,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 33,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Winter Garden Theatre|40.76140|-73.98340"
+  },
+  "ny_t_hirschfeld": {
+   "nom": "Al Hirschfeld Theatre",
+   "quartier": "midtown",
+   "point": [
+    40.7591,
+    -73.9892
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Al Hirschfeld Theatre",
+    40.759253,
+    -73.989211,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 17,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Al Hirschfeld Theatre|40.75910|-73.98920"
+  },
+  "ny_t_hudson": {
+   "nom": "Hudson Theatre",
+   "quartier": "midtown",
+   "point": [
+    40.757,
+    -73.9846
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Hudson Theatre",
+    40.757108,
+    -73.984424,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 19,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Hudson Theatre|40.75700|-73.98460"
+  },
+  "ny_t_wilson": {
+   "nom": "August Wilson Theatre",
+   "quartier": "midtown",
+   "point": [
+    40.7633,
+    -73.984
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "August Wilson Theatre",
+    40.763373,
+    -73.984193,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 18,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "August Wilson Theatre|40.76330|-73.98400"
+  },
+  "ny_t_studio54": {
+   "nom": "Studio 54",
+   "quartier": "midtown",
+   "point": [
+    40.7642,
+    -73.9839
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Studio 54",
+    40.764346,
+    -73.983779,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 19,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Studio 54|40.76420|-73.98390"
+  },
+  "ny_t_nederlander": {
+   "nom": "Nederlander Theatre",
+   "quartier": "midtown",
+   "point": [
+    40.7552,
+    -73.9883
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Nederlander Theatre",
+    40.755484,
+    -73.988302,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 32,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Nederlander Theatre|40.75520|-73.98830"
+  },
+  "ny_t_horne": {
+   "nom": "Lena Horne Theatre",
+   "quartier": "midtown",
+   "point": [
+    40.7598,
+    -73.9868
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Lena Horne Theatre",
+    40.759975,
+    -73.986966,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 24,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Lena Horne Theatre|40.75980|-73.98680"
+  },
+  "ny_t_marquis": {
+   "nom": "Marquis Theatre",
+   "quartier": "midtown",
+   "point": [
+    40.7585,
+    -73.9862
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Marquis Theatre",
+    40.758904,
+    -73.986185,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 45,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Marquis Theatre|40.75850|-73.98620"
+  },
+  "ny_t_haimes": {
+   "nom": "Todd Haimes Theatre",
+   "quartier": "midtown",
+   "point": [
+    40.7559,
+    -73.9882
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Todd Haimes Theatre",
+    40.757156,
+    -73.988119,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 140,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Todd Haimes Theatre|40.75590|-73.98820"
+  },
+  "ny_t_longacre": {
+   "nom": "Longacre Theatre",
+   "quartier": "midtown",
+   "point": [
+    40.7602,
+    -73.9864
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Longacre Theatre",
+    40.760318,
+    -73.985969,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 39,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Longacre Theatre|40.76020|-73.98640"
+  },
+  "ny_t_newamsterdam": {
+   "nom": "New Amsterdam Theatre",
+   "quartier": "midtown",
+   "point": [
+    40.7561,
+    -73.988
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "New Amsterdam Theatre",
+    40.756,
+    -73.988063,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 12,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "New Amsterdam Theatre|40.75610|-73.98800"
+  },
+  "ny_t_oneill": {
+   "nom": "Eugene O'Neill Theatre",
+   "quartier": "midtown",
+   "point": [
+    40.7609,
+    -73.986
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Eugene O'Neill Theatre",
+    40.761105,
+    -73.98574,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 32,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Eugene O'Neill Theatre|40.76090|-73.98600"
+  },
+  "ny_t_ambassador": {
+   "nom": "Ambassador Theatre",
+   "quartier": "midtown",
+   "point": [
+    40.7613,
+    -73.9852
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Ambassador Theatre",
+    40.761235,
+    -73.98499,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 19,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Ambassador Theatre|40.76130|-73.98520"
+  },
+  "ny_t_stjames": {
+   "nom": "St. James Theatre",
+   "quartier": "midtown",
+   "point": [
+    40.758,
+    -73.9881
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "St. James Theatre",
+    40.757984,
+    -73.988158,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 5,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "St. James Theatre|40.75800|-73.98810"
+  },
+  "ny_t_broadway": {
+   "nom": "Broadway Theatre",
+   "quartier": "midtown",
+   "point": [
+    40.7633,
+    -73.9829
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Broadway Theatre",
+    40.763398,
+    -73.983355,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 40,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Broadway Theatre|40.76330|-73.98290"
+  },
+  "ny_t_kerr": {
+   "nom": "Walter Kerr Theatre",
+   "quartier": "midtown",
+   "point": [
+    40.7605,
+    -73.9856
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Walter Kerr Theatre",
+    40.760681,
+    -73.985585,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 20,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Walter Kerr Theatre|40.76050|-73.98560"
+  },
+  "ny_t_rodgers": {
+   "nom": "Richard Rodgers Theatre",
+   "quartier": "midtown",
+   "point": [
+    40.759,
+    -73.9869
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Richard Rodgers Theatre",
+    40.759031,
+    -73.986748,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 13,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Richard Rodgers Theatre|40.75900|-73.98690"
+  },
+  "ny_t_lyric": {
+   "nom": "Lyric Theatre",
+   "quartier": "midtown",
+   "point": [
+    40.7564,
+    -73.9879
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Lyric Theatre",
+    40.75682,
+    -73.987484,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 58,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Lyric Theatre|40.75640|-73.98790"
+  },
+  "ny_t_minskoff": {
+   "nom": "Minskoff Theatre",
+   "quartier": "midtown",
+   "point": [
+    40.7579,
+    -73.9859
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Minskoff Theatre",
+    40.758063,
+    -73.986205,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 31,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Minskoff Theatre|40.75790|-73.98590"
+  },
+  "ny_t_palace": {
+   "nom": "Palace Theatre",
+   "quartier": "midtown",
+   "point": [
+    40.7588,
+    -73.9847
+   ],
+   "vu": "2026-12-22",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "McDonald's, Times Square, New York",
+   "sig": "Palace Theatre|40.75880|-73.98470"
+  },
+  "ny_t_belasco": {
+   "nom": "Belasco Theatre",
+   "quartier": "midtown",
+   "point": [
+    40.7566,
+    -73.9838
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Belasco Theatre",
+    40.756644,
+    -73.983801,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 5,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Belasco Theatre|40.75660|-73.98380"
+  },
+  "ny_t_simon": {
+   "nom": "Neil Simon Theatre",
+   "quartier": "midtown",
+   "point": [
+    40.763,
+    -73.9843
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Neil Simon Theater",
+    40.763026,
+    -73.98452,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 19,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Neil Simon Theatre|40.76300|-73.98430"
+  },
+  "ny_t_lyceum": {
+   "nom": "Lyceum Theatre",
+   "quartier": "midtown",
+   "point": [
+    40.7577,
+    -73.9848
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Lyceum Theatre",
+    40.757869,
+    -73.984501,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 31,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Lyceum Theatre|40.75770|-73.98480"
+  },
+  "ny_t_golden": {
+   "nom": "John Golden Theatre",
+   "quartier": "midtown",
+   "point": [
+    40.7586,
+    -73.988
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "John Golden Theatre",
+    40.758705,
+    -73.987985,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 12,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "John Golden Theatre|40.75860|-73.98800"
+  },
+  "ny_t_jacobs": {
+   "nom": "Bernard B. Jacobs Theatre",
+   "quartier": "midtown",
+   "point": [
+    40.7586,
+    -73.9878
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Bernard B. Jacobs Theatre",
+    40.758608,
+    -73.987741,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 5,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Bernard B. Jacobs Theatre|40.75860|-73.98780"
+  },
+  "ny_t_jones": {
+   "nom": "James Earl Jones Theatre",
+   "quartier": "midtown",
+   "point": [
+    40.7588,
+    -73.9839
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "James Earl Jones Theatre",
+    40.759104,
+    -73.98309,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 76,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "James Earl Jones Theatre|40.75880|-73.98390"
+  },
+  "ny_t_gershwin": {
+   "nom": "Gershwin Theatre",
+   "quartier": "midtown",
+   "point": [
+    40.7624,
+    -73.9851
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Gershwin Theatre",
+    40.762362,
+    -73.985204,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 10,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Gershwin Theatre|40.76240|-73.98510"
   }
  }
 }
