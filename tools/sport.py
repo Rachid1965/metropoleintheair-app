@@ -52,7 +52,7 @@ CIBLES = {
     'strasbourg': {'centre': (48.5817, 7.7509), 'rayon': 25, 'communes': None, 'epci': '246700488'},  # place Kléber
     'toulouse': {'centre': (43.6045, 1.4440), 'rayon': 30, 'communes': None, 'epci': '243100518'},  # Capitole
     'bordeaux': {'centre': (44.8412, -0.5800), 'rayon': 30, 'communes': None, 'epci': '243300316'},  # place de la Comédie
-    'nantes': {'centre': (47.2133, -1.5582), 'rayon': 30, 'communes': None, 'epci': '244400404'},  # place Royale
+    'nantes': {'centre': (47.2133, -1.5582), 'rayon': 30, 'communes': METROS['nantesv']['communes'], 'epci': '244400404'},  # communes : filtre « Où ? » de l'appli NantesInTheAir  # place Royale
     # hors de France (OpenStreetMap), golfs seulement (demande de Christophe du 21/12/2026)
     'londres': {'centre': (51.5074, -0.1278), 'rayon': 15, 'communes': None, 'source': 'osm', 'golf_seul': True},  # Trafalgar Square ; Grand Londres
     'bruxelles': {'centre': (50.8467, 4.3525), 'rayon': 18, 'communes': None, 'source': 'osm', 'golf_seul': True},  # Grand-Place ; Région bruxelloise et proche périphérie

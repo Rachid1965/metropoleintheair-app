@@ -35,6 +35,7 @@ TERMS = {
     'limoges': ['Limoges', 'Limoges Métropole', 'Haute-Vienne', 'Panazol', 'Isle', 'Couzeix', 'Feytiat', 'Saint-Léonard-de-Noblat', 'Aixe-sur-Vienne', 'Ambazac', 'Limousin'],
     'strasbourg': ['Strasbourg', 'Eurométropole de Strasbourg', 'Bas-Rhin', 'Schiltigheim', 'Illkirch', 'Alsace'],
     'nantes': ['Nantes', 'Nantes Métropole', 'Rezé', 'Saint-Herblain', 'Loire-Atlantique'],
+    'nantesv': ['Nantes', 'Nantes Métropole', 'Rezé', 'Saint-Herblain', 'Loire-Atlantique', 'Vertou', 'Orvault', 'Couëron', 'Carquefou'],
     'toulouse': ['Toulouse', 'Toulouse Métropole', 'Blagnac', 'Haute-Garonne', 'Colomiers', 'Occitanie'],
     'bordeaux': ['Bordeaux', 'Bordeaux Métropole', 'Mérignac', 'Pessac', 'Gironde', 'Bègles'],
     'lyon': ['Lyon', 'Villeurbanne', 'Vaulx-en-Velin', 'Décines', 'Métropole de Lyon', 'Rhône'],
@@ -129,6 +130,7 @@ def agendas(slug, key):
             'limoges': r'limoges|haute-vienne|panazol|\bisle\b|couzeix|feytiat|noblat|aixe|ambazac|condat|rilhac|palais-sur-vienne|limousin|\b87\b',
             'strasbourg': r'strasbourg|eurom[ée]tropole de strasbourg|bas-rhin|schiltigheim|illkirch|bischheim|lingolsheim|ostwald|hoenheim|\b67\b',
             'nantes': r'nantes|rez[ée]|herblain|loire-atlantique|orvault|vertou|saint-s[ée]bastien|bouguenais|carquefou',
+            'nantesv': r'nantes|rez[ée]|herblain|loire-atlantique|orvault|vertou|saint-s[ée]bastien|bouguenais|carquefou|cou[eë]ron|sautron|chapelle-sur-erdre|goulaine|sorini[eè]res|bouaye|indre|pellerin|thouar[ée]|mauves|sainte-luce|treilli[eè]res|suc[ée]',
             'toulouse': r'toulouse|blagnac|haute-garonne|colomiers|tournefeuille|balma|occitanie|l.union|ramonville',
             'bordeaux': r'bordeaux|m[ée]rignac|pessac|gironde|b[èe]gles|talence|floirac|lormont|cenon|bruges|eysines'}
     if slug in KEEP:  # agendas du secteur seulement (la recherche OpenAgenda est très large)

@@ -216,6 +216,12 @@ METROS = {
     },
     # Cornouaille (Finistère sud) : appli CornouailleInTheAir (20/12/2026) — Quimper et son agglomération, Cap Sizun (Audierne),
     # Douarnenez, Pays bigouden, Bénodet, Fouesnant, La Forêt-Fouesnant, Concarneau
+    # Appli NantesInTheAir (22/12/2026, demande de Christophe) : Nantes Métropole (24 communes) + quelques voisines
+    'nantesv': {
+        'geo': '47.2184,-1.5536,24km',
+        'bbox': '47.05,-1.85,47.40,-1.30',
+        'communes': {"nantes": "nantes", "basse goulaine": "bassegoulaine", "bouaye": "bouaye", "bouguenais": "bouguenais", "brains": "brains", "carquefou": "carquefou", "coueron": "coueron", "indre": "indre", "la chapelle sur erdre": "lachapellesure", "la montagne": "lamontagne", "le pellerin": "lepellerin", "les sorinieres": "lessorinieres", "mauves sur loire": "mauvessurloire", "orvault": "orvault", "reze": "reze", "saint aignan grandlieu": "saintaignangra", "saint herblain": "saintherblain", "saint jean de boiseau": "saintjeandeboi", "saint leger les vignes": "saintlegerlesv", "saint sebastien sur loire": "saintsebastien", "sainte luce sur loire": "saintelucesurl", "sautron": "sautron", "thouare sur loire": "thouaresurloir", "vertou": "vertou", "treillieres": "treillieres", "suce sur erdre": "sucesurerdre", "haute goulaine": "hautegoulaine", "saint julien de concelles": "saintjuliendec", "la haie fouassiere": "lahaiefouassie", "grandchamp des fontaines": "grandchampdesf", "trentemoult": "reze", "chantenay": "nantes", "doulon": "nantes", "ile de nantes": "nantes", "beaujoire": "nantes", "atlantis": "saintherblain"},
+    },
     'cornouaille': {
         'geo': '47.97,-4.25,35km',
         'bbox': '47.76,-4.78,48.20,-3.80',

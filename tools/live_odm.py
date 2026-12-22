@@ -20,6 +20,7 @@ SOURCES = {
     'bordeaux': {'url': 'https://opendata.bordeaux-metropole.fr/api/explore/v2.1/catalog/datasets/met_agenda/exports/json',
                  'label': 'Bordeaux Métropole (agenda open data, Licence Ouverte)'},
 }
+SOURCES['nantesv'] = SOURCES['nantes']  # appli NantesInTheAir (22/12/2026)
 SKIP = re.compile(r'\bmesses?\b|pri[eè]re|\bcours de\b|cours hebdo|permanence|r[ée]union d.information|conseil (municipal|m[ée]tropolitain)|'
                   r'webinaire|recrutement|job dating|formation professionnelle|collecte de sang|don du sang|\bPME\b|\bTPE\b|entrepreneur', re.I)
 KIND = [('expo', r'\bexpo'), ('cine', r'cin[ée]ma|projection|film'), ('sport', r'\bsport|match|course|randonn'),
@@ -102,7 +103,7 @@ def _add(events, places, seen_t, stats, m, zone_of, norm, title, lat, lon, name,
 def rows(slug, m, events, places, seen_t, stats, today, horizon, zone_of, norm, tz):
     src = SOURCES[slug]
     n0 = len(events)
-    if slug == 'nantes':
+    if slug in ('nantes', 'nantesv'):
         q = {'where': 'date >= date\'%s\' AND date <= date\'%s\'' % (today.isoformat(), horizon.isoformat())}
         data = _get(src['url'] + '?' + urllib.parse.urlencode(q))
         stats['odm_fiches'] = len(data)

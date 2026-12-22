@@ -236,6 +236,31 @@
     "Agenda de Martigny Tourisme : NON repris, autorisation demandée (brouillon à info@martigny.com)",
     "Suisse : pas de DATAtourisme ; prix en CHF"
    ]
+  },
+  {
+   "cle": "nantes",
+   "nom": "NantesInTheAir",
+   "adresse": "https://app.metropoleintheair.com/nantes/ (provisoire ; prévue : https://nantes.metropoleintheair.com)",
+   "depot": "Rachid1965/nantes-app (à créer)",
+   "donnees": "nantesv",
+   "commune": "Nantes",
+   "rayon_km": 20,
+   "sources": [
+    "Nantes Métropole (agenda open data, data.nantesmetropole.fr)",
+    "OpenAgenda Nantes Métropole",
+    "DATAtourisme",
+    "Le Lieu Unique",
+    "La Cité des Congrès",
+    "Zénith Nantes Métropole",
+    "Théâtre Graslin (Angers Nantes Opéra)",
+    "Stereolux",
+    "Le Grand T",
+    "TU-Nantes",
+    "Château des ducs de Bretagne",
+    "Musée d'arts de Nantes",
+    "Les Machines de l'île",
+    "Le Voyage à Nantes"
+   ]
   }
  ]
 }
