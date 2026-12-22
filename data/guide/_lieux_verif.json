@@ -11062,8 +11062,8 @@
     -1.62905
    ],
    "vu": "2026-12-22",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (22/12/2026) : 1 place Océane, 44800 Saint-Herblain (acceslibre.beta.gouv.fr, point 47.223961, -1.629054)",
    "au_point": "Onyx, 1 Rue James Cook, Saint-Herblain",
    "sig": "Théâtre ONYX|47.22396|-1.62905"
   }
@@ -17050,7 +17050,7 @@
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Allée Suzanne Deilhes-Sorano, Toulouse",
    "sig": "O Club by Charleston|43.62100|1.48000",
-   "note": "2026-12-22 : seule piste « 101 route d'Agde » (mobypark.com, non officiel) ; point non modifié"
+   "note": "2026-12-22 : seule piste « 101 route d'Agde » (mobypark.com, non officiel) ; point non modifié ; 22/12/2026 : xceed.me et nightflow.com sans adresse (« à proximité immédiate du métro ») ; point non modifié"
   },
   "t_downtown": {
    "nom": "Downtown Factory",
@@ -17572,8 +17572,8 @@
     -73.999
    ],
    "vu": "2026-12-22",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (22/12/2026) : 82 West 3rd Street, New York 10012, entre Sullivan et Thompson (timeout.com)",
    "au_point": "83 West 3rd Street, New York",
    "sig": "Zinc Bar|40.73000|-73.99900"
   },
@@ -17679,8 +17679,8 @@
     -73.9811
    ],
    "vu": "2026-12-22",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (22/12/2026) : 509 Atlantic Avenue, Brooklyn 11217, à l'angle de Third Avenue (roulette.org/directions, environ 160 m)",
    "au_point": "The Biggie Experience, Atlantic Avenue, New York",
    "sig": "Roulette Intermedium|40.68560|-73.98110"
   },
@@ -17901,7 +17901,8 @@
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "144 South 3rd Street, New York",
-   "sig": "Jolene|40.71210|-73.96230"
+   "sig": "Jolene|40.71210|-73.96230",
+   "note": "22/12/2026 : Jolene Sound Room, rez-de-chaussée de l'hôtel Moxy Williamsburg, entrée sur Bedford Avenue (ra.co) ; ni numéro ni point GPS ; point non modifié"
   },
   "ny_erzulie": {
    "nom": "Cafe Erzulie",

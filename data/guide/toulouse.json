@@ -510,7 +510,7 @@
 ["2027-01-30","20:00","Bastien Lucas, Julie Rousseau","t_pave","dès 26,20 €",0,0,"spec",0,"","Bastien Lucas, Julie Rousseau","Bastien Lucas, Julie Rousseau"],
 ["2027-01-31","17:00","Bastien Lucas, Julie Rousseau – Toute une vie sans se voir","t_pave","dès 19 €",0,0,"spec",0,"","Bastien Lucas, Julie Rousseau – Toute une vie sans se voir","Bastien Lucas, Julie Rousseau – Toute une vie sans se voir"],
 ["2027-01-31","20:00","Bastien Lucas, Julie Rousseau – Quelques mots d’amour","t_pave","dès 19 €",0,0,"spec",0,"","Bastien Lucas, Julie Rousseau – Quelques mots d’amour","Bastien Lucas, Julie Rousseau – Quelques mots d’amour"],
-["2027-01-29","20:30","Tangonella, Détours de chant","t_desbals","dès 12 €",0,0,"spec",0,"","Tangonella, Détours de chant festival","Tangonella, festival Détours de chant"],
+["2027-02-05","20:30","Tangonella, Détours de chant","t_desbals","dès 12 €",0,0,"spec",0,"","Tangonella, Détours de chant festival","Tangonella, festival Détours de chant"],
 ["2027-02-06","20:00","Mathieu Boogaerts, Bongeziwe Mabandla, Détours de chant","t_mazades","dès 30,20 €",0,0,"spec",0,"","Mathieu Boogaerts, Bongeziwe Mabandla, Détours de chant festival","Mathieu Boogaerts, Bongeziwe Mabandla, festival Détours de chant"],
 ["2027-02-03","20:30","Abd Al Malik – Gibraltar","t_mazades","15 à 30 €",0,0,"spec",0,"","Abd Al Malik – Gibraltar","Abd Al Malik – Gibraltar"],
 ["2027-03-31","20:00","Thomas Poitevin (humour)","t_mazades","dès 31,20 €",0,0,"spec",0,"","Thomas Poitevin (comedy)","Thomas Poitevin (comedy)"],
@@ -1005,7 +1005,12 @@
 ["2027-04-22","20:00","Métamorphoses (Strauss), Fantaisie pour un gentilhomme (Rodrigo) : Constantin Trinks, Thibaut Garcia, Orchestre national du Capitole","t_halle_grains","de 5 à 68 €",0,0,"spec",0,"","Metamorphosen (Strauss), Fantasía para un gentilhombre (Rodrigo): Constantin Trinks, Thibaut Garcia, Orchestre national du Capitole","Metamorphosen (Strauss), Fantasía para un gentilhombre (Rodrigo): Constantin Trinks, Thibaut Garcia, Orchestre national du Capitole"],
 ["2027-04-29","20:00","Le Pouvoir de la musique : Jean-François Zygel, Kyrian Friedenberg, Orchestre national du Capitole","t_halle_grains","de 5 à 25 €",0,0,"spec",0,"","The Power of Music: Jean-François Zygel, Kyrian Friedenberg, Orchestre national du Capitole","De kracht van muziek: Jean-François Zygel, Kyrian Friedenberg, Orchestre national du Capitole"],
 ["2027-02-03","20:30","Yvan Cujious, Louis Winsberg : Une voix, six cordes, hommage à Nougaro","t_nougaro","23,80 €",0,0,"spec",0,"","Yvan Cujious, Louis Winsberg: One voice, six strings, a tribute to Nougaro","Yvan Cujious, Louis Winsberg: Eén stem, zes snaren, eerbetoon aan Nougaro"],
-["2027-03-18","20:30","David Walters","t_nougaro","dès 17,80 €",0,0,"spec",0,"","David Walters","David Walters"]
+["2027-03-18","20:30","David Walters","t_nougaro","dès 17,80 €",0,0,"spec",0,"","David Walters","David Walters"],
+["2027-01-08","20:00","Here comes the sun, Cie Charlène Convers (danse, festival Spirale)","t_mazades","voir site",0,0,"spec",0,"","Here comes the sun, Cie Charlène Convers (dance, Spirale festival)","Here comes the sun, Cie Charlène Convers (dans, festival Spirale)"],
+["2027-01-16","20:00","Carte blanche à MUSIXPT (festival Spirale)","t_mazades","voir site",0,0,"spec",0,"","Carte blanche to MUSIXPT (Spirale festival)","Carte blanche voor MUSIXPT (festival Spirale)"],
+["2027-01-21","20:30","Le Souper","t_nougaro","20,80 à 23,80 €",0,0,"spec",0,"","Le Souper (play)","Le Souper (toneel)"],
+["2027-01-22","20:30","Le Souper","t_nougaro","20,80 à 23,80 €",0,0,"spec",0,"","Le Souper (play)","Le Souper (toneel)"],
+["2027-02-04","20:30","Haila, la diva de Cuba (festival Cuba Hoy)","t_mazades","voir site",0,0,"spec",0,"","Haila, the diva of Cuba (Cuba Hoy festival)","Haila, de diva van Cuba (festival Cuba Hoy)"]
 ],
 "K":[
 ["Le grand marché de Noël de la place du Capitole, avec la patinoire et le village des créateurs des allées Jean-Jaurès.","t_capitole","jusqu'au 27/12 · 10 h 30 – 21 h, ven. et sam. jusqu'à 22 h","entrée libre",1,1,"fete",0,"2026-12-27"]
