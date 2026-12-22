@@ -20246,6 +20246,169 @@
    "etat": "à vérifier",
    "raison": "plusieurs lieux possibles",
    "sig": "92NY (92nd Street Y)|40.78290|-73.95270"
+  },
+  "ny_muscoot": {
+   "nom": "Muscoot Farm",
+   "quartier": "westchester",
+   "point": [
+    41.262,
+    -73.725
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Alfred B. DelBello Muscoot Farm",
+    41.262411,
+    -73.714604,
+    "photon",
+    "Somers"
+   ],
+   "ecart_m": 870,
+   "score": 0.5,
+   "etat": "à vérifier",
+   "raison": "plusieurs lieux possibles",
+   "sig": "Muscoot Farm|41.26200|-73.72500"
+  },
+  "ny_cranberry": {
+   "nom": "Cranberry Lake Preserve",
+   "quartier": "westchester",
+   "point": [
+    41.075261,
+    -73.755246
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Cranberry Lake Preserve",
+    41.075261,
+    -73.755246,
+    "photon",
+    "North White Plains"
+   ],
+   "ecart_m": 807,
+   "score": 1.0,
+   "etat": "corrigé",
+   "ancien": [
+    41.0825,
+    -73.756
+   ],
+   "sig": "Cranberry Lake Preserve|41.07526|-73.75525"
+  },
+  "ny_lenoir": {
+   "nom": "Lenoir Preserve",
+   "quartier": "westchester",
+   "point": [
+    40.975448,
+    -73.883866
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Lenoir Preserve",
+    40.975448,
+    -73.883866,
+    "photon",
+    "Hastings-on-Hudson"
+   ],
+   "ecart_m": 739,
+   "score": 1.0,
+   "etat": "corrigé",
+   "ancien": [
+    40.969,
+    -73.886
+   ],
+   "sig": "Lenoir Preserve|40.97545|-73.88387"
+  },
+  "ny_miller": {
+   "nom": "The Miller House",
+   "quartier": "westchester",
+   "point": [
+    41.076,
+    -73.774
+   ],
+   "vu": "2026-12-22",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "26 Prospect Avenue, Valhalla",
+   "sig": "The Miller House|41.07600|-73.77400"
+  },
+  "ny_hilltop": {
+   "nom": "Hilltop Hanover Farm",
+   "quartier": "westchester",
+   "point": [
+    41.279,
+    -73.799
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Hilltop Hanover Farm",
+    41.25131,
+    -73.77423,
+    "photon",
+    "Yorktown"
+   ],
+   "ecart_m": 3710,
+   "score": 1.0,
+   "etat": "à vérifier",
+   "raison": "plusieurs lieux possibles",
+   "sig": "Hilltop Hanover Farm|41.27900|-73.79900"
+  },
+  "ny_capitol": {
+   "nom": "The Capitol Theatre",
+   "quartier": "westchester",
+   "point": [
+    41.0019,
+    -73.6652
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "The Capitol Theatre",
+    41.001681,
+    -73.665045,
+    "photon",
+    "Port Chester"
+   ],
+   "ecart_m": 28,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "The Capitol Theatre|41.00190|-73.66520"
+  },
+  "ny_ttmh": {
+   "nom": "Tarrytown Music Hall",
+   "quartier": "westchester",
+   "point": [
+    41.0769,
+    -73.8591
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Tarrytown Music Hall",
+    41.076647,
+    -73.858834,
+    "photon",
+    "Tarrytown"
+   ],
+   "ecart_m": 36,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Tarrytown Music Hall|41.07690|-73.85910"
+  },
+  "ny_stgeorge": {
+   "nom": "St. George Theatre",
+   "quartier": "staten",
+   "point": [
+    40.642,
+    -74.077
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Saint George's Theatre",
+    40.642287,
+    -74.077539,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 56,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "St. George Theatre|40.64200|-74.07700"
   }
  }
 }
