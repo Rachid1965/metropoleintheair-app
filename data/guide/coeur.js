@@ -35,6 +35,8 @@ var J=null;
 (function(){var s=document.createElement('script');s.src=B+'data/guide/duree.js'+NT;s.async=true;document.head.appendChild(s)})();
 /* plan des sorties : noms des quartiers sans chevauchement, carte bien centrée (plan_noms.js, 22/12/2026) */
 (function(){var s=document.createElement('script');s.src=B+'data/guide/plan_noms.js'+NT;s.async=true;document.head.appendChild(s)})();
+/* mention de droits en bas de page (droits.js, 22/12/2026) */
+(function(){var s=document.createElement('script');s.src=B+'data/guide/droits.js'+NT;s.async=true;document.head.appendChild(s)})();
 /* rubrique « Sport et loisirs » du guide (data/sport/sport.js) : pages du guide seulement, métropoles qui ont des données */
 (function(){var G=(/^app\./.test(location.hostname)&&/^\/(index\.html)?$/.test(location.pathname))||/^\/metropoleintheair/.test(location.pathname);if(!G)return;var s=document.createElement('script');s.src='https://app.metropoleintheair.com/data/sport/sport.js?v=9';var t=document.createElement('script');t.src='https://app.metropoleintheair.com/data/guide/contacts.js?v=1';t.async=true;document.head.appendChild(t);s.async=true;document.head.appendChild(s)})();
 /* recherche par mot en haut du guide, à la place du titre (recherche_haut.js) */

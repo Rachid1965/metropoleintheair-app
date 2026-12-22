@@ -85,7 +85,7 @@ p = rep(p, "fetch(BASE+'data/live/'+m+'.json',{cache:'no-cache'}).then(r=>r.ok?r
 p = rep(p, "location.pathname+(m==='lille'?", "location.pathname.replace(/index\\.html$/,'')+(m==='lille'?")
 fin = ''.join(f'<script src="{x}" defer></script>\n' for x in ('recherche_haut.js', '/data/guide/recherche.js', 'recherche_tout.js', '/data/guide/fin_en_cours.js', '/data/guide/duree.js', '/data/guide/autour.js', '/data/guide/adresses.js', '/data/guide/filtre_lieux.js', '/data/guide/allege.js'))
 # 22/12/2026 : listes réduites et bas de page du guide (reduit.js, bas.js) et noms du plan (plan_noms.js), adresse renouvelée toutes les 2 minutes
-fin += "<script>['reduit','bas','plan_noms'].forEach(function(f){var s=document.createElement('script');s.src='/data/guide/'+f+'.js?t='+Math.floor(Date.now()/12e4);s.async=true;document.head.appendChild(s)})</script>\n"
+fin += "<script>['reduit','bas','plan_noms','droits'].forEach(function(f){var s=document.createElement('script');s.src='/data/guide/'+f+'.js?t='+Math.floor(Date.now()/12e4);s.async=true;document.head.appendChild(s)})</script>\n"
 p = rep(p, '<!--GUIDE:END-->', '<!--GUIDE:END-->\n' + fin)
 # rubrique « Sport et loisirs » (data/sport/sport.js, données data/sport/lille.json)
 p = rep(p, '</body>', '<script>window.ITA_SPORT={key:"lille",home:[50.6369,3.0635],commune:"Lille"}</script><script src="/data/sport/sport.js?v=9" defer></script><script>window.ITA_METRO="lille"</script><script src="/data/guide/contacts.js?v=1" defer></script>\n</body>')
