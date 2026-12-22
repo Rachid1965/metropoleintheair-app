@@ -2162,5 +2162,154 @@
     ]
    ]
   }
+ },
+ "newyork": {
+  "mois": "2026-12",
+  "C": {
+   "midtown": [
+    [
+     "The Whitby Hotel",
+     "18 West 56th Street",
+     "Hôtel de charme coloré, avec salon de thé et cinéma privé. Trois Clefs au Guide Michelin.",
+     "Colourful boutique hotel with afternoon tea and a private cinema. Three Keys in the Michelin Guide.",
+     "Kleurrijk boetiekhotel met afternoon tea en privébioscoop. Drie Sleutels in de Michelin Gids.",
+     "Farbenfrohes Boutiquehotel mit Afternoon Tea und Privatkino. Drei Schlüssel im Guide Michelin.",
+     "Hotel boutique colorido, con té de la tarde y cine privado. Tres Llaves en la Guía Michelin.",
+     40.7628,
+     -73.9753,
+     ""
+    ],
+    [
+     "Waldorf Astoria New York",
+     "301 Park Avenue",
+     "Le palace Art déco de Park Avenue. Deux Clefs au Guide Michelin.",
+     "The Art Deco grand hotel on Park Avenue. Two Keys in the Michelin Guide.",
+     "Het art-decopaleis aan Park Avenue. Twee Sleutels in de Michelin Gids.",
+     "Das Art-déco-Grandhotel an der Park Avenue. Zwei Schlüssel im Guide Michelin.",
+     "El gran hotel art déco de Park Avenue. Dos Llaves en la Guía Michelin.",
+     40.7565,
+     -73.9742,
+     ""
+    ],
+    [
+     "1 Hotel Central Park",
+     "1414 Avenue of the Americas",
+     "Hôtel végétal en bois et briques de récupération, près de Central Park. Une Clef au Guide Michelin.",
+     "Plant-filled hotel in reclaimed wood and brick, near Central Park. One Key in the Michelin Guide.",
+     "Groen hotel met hergebruikt hout en baksteen, bij Central Park. Eén Sleutel in de Michelin Gids.",
+     "Begrüntes Hotel aus Altholz und alten Ziegeln, nahe dem Central Park. Ein Schlüssel im Guide Michelin.",
+     "Hotel lleno de plantas, con madera y ladrillo recuperados, junto a Central Park. Una Llave en la Guía Michelin.",
+     40.7647,
+     -73.9765,
+     ""
+    ]
+   ],
+   "ues": [
+    [
+     "The Carlyle",
+     "35 East 76th Street",
+     "L’adresse légendaire de l’Upper East Side, à deux pas des musées. Deux Clefs au Guide Michelin.",
+     "The legendary Upper East Side address, close to the museums. Two Keys in the Michelin Guide.",
+     "Het legendarische adres van de Upper East Side, vlak bij de musea. Twee Sleutels in de Michelin Gids.",
+     "Die legendäre Adresse der Upper East Side, nahe den Museen. Zwei Schlüssel im Guide Michelin.",
+     "La dirección legendaria del Upper East Side, cerca de los museos. Dos Llaves en la Guía Michelin.",
+     40.7744,
+     -73.9633,
+     ""
+    ],
+    [
+     "The Surrey",
+     "20 East 76th Street",
+     "Hôtel élégant et feutré, près de Central Park. Deux Clefs au Guide Michelin.",
+     "Elegant, quiet hotel near Central Park. Two Keys in the Michelin Guide.",
+     "Elegant, rustig hotel bij Central Park. Twee Sleutels in de Michelin Gids.",
+     "Elegantes, ruhiges Hotel nahe dem Central Park. Zwei Schlüssel im Guide Michelin.",
+     "Hotel elegante y tranquilo, cerca de Central Park. Dos Llaves en la Guía Michelin.",
+     40.7743,
+     -73.9639,
+     ""
+    ]
+   ],
+   "village": [
+    [
+     "The Hotel Chelsea",
+     "222 West 23rd Street",
+     "L’hôtel des artistes, rénové sans perdre son âme. Une Clef au Guide Michelin.",
+     "The artists’ hotel, renewed without losing its soul. One Key in the Michelin Guide.",
+     "Het kunstenaarshotel, vernieuwd met behoud van zijn ziel. Eén Sleutel in de Michelin Gids.",
+     "Das Künstlerhotel, erneuert ohne seine Seele zu verlieren. Ein Schlüssel im Guide Michelin.",
+     "El hotel de los artistas, renovado sin perder su alma. Una Llave en la Guía Michelin.",
+     40.7444,
+     -73.9968,
+     ""
+    ],
+    [
+     "Faena New York",
+     "500 West 18th Street",
+     "Hôtel spectaculaire au bord de la High Line. Une Clef au Guide Michelin.",
+     "Theatrical hotel beside the High Line. One Key in the Michelin Guide.",
+     "Spectaculair hotel aan de High Line. Eén Sleutel in de Michelin Gids.",
+     "Spektakuläres Hotel an der High Line. Ein Schlüssel im Guide Michelin.",
+     "Hotel espectacular junto a la High Line. Una Llave en la Guía Michelin.",
+     40.746,
+     -74.0074,
+     ""
+    ]
+   ],
+   "lower": [
+    [
+     "The Bowery Hotel",
+     "335 Bowery",
+     "Boiseries, velours et cheminée, entre NoHo et l’East Village. Une Clef au Guide Michelin.",
+     "Wood panelling, velvet and a fireplace between NoHo and the East Village. One Key in the Michelin Guide.",
+     "Lambrisering, fluweel en open haard, tussen NoHo en de East Village. Eén Sleutel in de Michelin Gids.",
+     "Holz, Samt und Kamin zwischen NoHo und East Village. Ein Schlüssel im Guide Michelin.",
+     "Madera, terciopelo y chimenea, entre NoHo y el East Village. Una Llave en la Guía Michelin.",
+     40.7262,
+     -73.9915,
+     ""
+    ],
+    [
+     "The Ludlow Hotel",
+     "180 Ludlow Street",
+     "Grandes fenêtres et cheminée en pierre, au cœur du Lower East Side. Une Clef au Guide Michelin.",
+     "Big windows and a stone fireplace in the Lower East Side. One Key in the Michelin Guide.",
+     "Grote ramen en een stenen haard in de Lower East Side. Eén Sleutel in de Michelin Gids.",
+     "Große Fenster und Steinkamin in der Lower East Side. Ein Schlüssel im Guide Michelin.",
+     "Grandes ventanas y chimenea de piedra en el Lower East Side. Una Llave en la Guía Michelin.",
+     40.7218,
+     -73.9873,
+     ""
+    ]
+   ],
+   "williamsburg": [
+    [
+     "Wythe Hotel",
+     "80 Wythe Avenue",
+     "Ancienne usine aux briques apparentes et hauts plafonds, face à Manhattan. Une Clef au Guide Michelin.",
+     "Converted factory with exposed brick and high ceilings, facing Manhattan. One Key in the Michelin Guide.",
+     "Voormalige fabriek met zichtbare baksteen en hoge plafonds, tegenover Manhattan. Eén Sleutel in de Michelin Gids.",
+     "Ehemalige Fabrik mit Sichtziegeln und hohen Decken, gegenüber Manhattan. Ein Schlüssel im Guide Michelin.",
+     "Antigua fábrica de ladrillo visto y techos altos, frente a Manhattan. Una Llave en la Guía Michelin.",
+     40.722,
+     -73.958,
+     ""
+    ]
+   ],
+   "dumbo": [
+    [
+     "1 Hotel Brooklyn Bridge",
+     "60 Furman Street",
+     "Au bord de l’East River, avec bar et piscine sur le toit. Une Clef au Guide Michelin.",
+     "On the East River, with a rooftop bar and pool. One Key in the Michelin Guide.",
+     "Aan de East River, met bar en zwembad op het dak. Eén Sleutel in de Michelin Gids.",
+     "Am East River, mit Bar und Pool auf dem Dach. Ein Schlüssel im Guide Michelin.",
+     "A orillas del East River, con bar y piscina en la azotea. Una Llave en la Guía Michelin.",
+     40.7024,
+     -73.9953,
+     ""
+    ]
+   ]
+  }
  }
 }

@@ -2385,5 +2385,203 @@
     ]
    ]
   }
+ },
+ "newyork": {
+  "du": "2026-12-21",
+  "au": "2027-01-03",
+  "C": {
+   "midtown": [
+    [
+     "Danji",
+     "346 West 52nd Street",
+     "Petites assiettes coréennes à partager, à deux pas des théâtres. Bib Gourmand du Guide Michelin.",
+     "Korean small plates to share, close to the theatres. Michelin Guide Bib Gourmand.",
+     "Koreaanse gerechtjes om te delen, vlak bij de theaters. Bib Gourmand in de Michelingids.",
+     "Koreanische Teller zum Teilen, nahe den Theatern. Bib Gourmand im Guide Michelin.",
+     "Platillos coreanos para compartir, cerca de los teatros. Bib Gourmand de la Guía Michelin.",
+     40.7644,
+     -73.9865
+    ],
+    [
+     "Chalong Southern Thai",
+     "749 9th Avenue",
+     "Cuisine du sud de la Thaïlande : currys, riz et fruits de mer, pratique avant un spectacle. Bib Gourmand du Guide Michelin.",
+     "Southern Thai curries, rice dishes and seafood, handy before a show. Michelin Guide Bib Gourmand.",
+     "Zuid-Thaise curry’s, rijst en zeevruchten, handig voor een voorstelling. Bib Gourmand in de Michelingids.",
+     "Südthailändische Currys, Reis und Meeresfrüchte, praktisch vor einer Show. Bib Gourmand im Guide Michelin.",
+     "Currys, arroces y mariscos del sur de Tailandia, ideal antes de un espectáculo. Bib Gourmand de la Guía Michelin.",
+     40.7637,
+     -73.9883
+    ]
+   ],
+   "uws": [
+    [
+     "Covacha",
+     "368 Columbus Avenue",
+     "Table mexicaine chaleureuse et colorée, près du musée d’Histoire naturelle. Bib Gourmand du Guide Michelin.",
+     "Warm, colourful Mexican restaurant near the Natural History Museum. Michelin Guide Bib Gourmand.",
+     "Warm en kleurrijk Mexicaans restaurant bij het natuurhistorisch museum. Bib Gourmand in de Michelingids.",
+     "Herzliches, farbenfrohes mexikanisches Restaurant nahe dem Naturkundemuseum. Bib Gourmand im Guide Michelin.",
+     "Mesa mexicana cálida y colorida, cerca del museo de Historia Natural. Bib Gourmand de la Guía Michelin.",
+     40.7803,
+     -73.9763
+    ],
+    [
+     "Essential by Christophe",
+     "103 West 77th Street",
+     "Cuisine française contemporaine dans une salle élégante. Une étoile au Guide Michelin.",
+     "Contemporary French cooking in an elegant dining room. One star in the Michelin Guide.",
+     "Eigentijdse Franse keuken in een elegante zaal. Eén ster in de Michelingids.",
+     "Zeitgenössische französische Küche in elegantem Rahmen. Ein Stern im Guide Michelin.",
+     "Cocina francesa contemporánea en una sala elegante. Una estrella en la Guía Michelin.",
+     40.7812,
+     -73.9769
+    ]
+   ],
+   "ues": [
+    [
+     "Lungi",
+     "1136 First Avenue",
+     "Cuisine du sud de l’Inde et du Sri Lanka. Bib Gourmand du Guide Michelin.",
+     "South Indian and Sri Lankan cooking. Michelin Guide Bib Gourmand.",
+     "Zuid-Indiase en Sri Lankaanse keuken. Bib Gourmand in de Michelingids.",
+     "Südindische und sri-lankische Küche. Bib Gourmand im Guide Michelin.",
+     "Cocina del sur de la India y de Sri Lanka. Bib Gourmand de la Guía Michelin.",
+     40.7614,
+     -73.9609
+    ],
+    [
+     "Daniel",
+     "60 East 65th Street",
+     "La grande table française de l’Upper East Side. Une étoile au Guide Michelin.",
+     "The Upper East Side’s grand French restaurant. One star in the Michelin Guide.",
+     "Het grote Franse restaurant van de Upper East Side. Eén ster in de Michelingids.",
+     "Das große französische Restaurant der Upper East Side. Ein Stern im Guide Michelin.",
+     "La gran mesa francesa del Upper East Side. Una estrella en la Guía Michelin.",
+     40.7668,
+     -73.9676
+    ]
+   ],
+   "village": [
+    [
+     "Nami Nori",
+     "33 Carmine Street",
+     "Temakis ouverts et créatifs, dans un décor épuré. Bib Gourmand du Guide Michelin.",
+     "Creative open hand rolls in a minimalist setting. Michelin Guide Bib Gourmand.",
+     "Creatieve open handrolls in een strak interieur. Bib Gourmand in de Michelingids.",
+     "Kreative offene Hand Rolls in schlichtem Ambiente. Bib Gourmand im Guide Michelin.",
+     "Temakis abiertos y creativos en un local minimalista. Bib Gourmand de la Guía Michelin.",
+     40.7304,
+     -74.0029
+    ],
+    [
+     "Pranakhon",
+     "88 University Place",
+     "Cuisine de rue de Bangkok, dans une salle animée. Bib Gourmand du Guide Michelin.",
+     "Bangkok street food in a lively room. Michelin Guide Bib Gourmand.",
+     "Streetfood uit Bangkok in een levendige zaak. Bib Gourmand in de Michelingids.",
+     "Streetfood aus Bangkok in lebhaftem Lokal. Bib Gourmand im Guide Michelin.",
+     "Cocina callejera de Bangkok en un local animado. Bib Gourmand de la Guía Michelin.",
+     40.7332,
+     -73.9927
+    ]
+   ],
+   "lower": [
+    [
+     "Superiority Burger",
+     "119 Avenue A",
+     "Diner végétarien devenu une adresse culte de l’East Village. Bib Gourmand du Guide Michelin.",
+     "Vegetarian diner with a cult following in the East Village. Michelin Guide Bib Gourmand.",
+     "Vegetarische diner met cultstatus in de East Village. Bib Gourmand in de Michelingids.",
+     "Vegetarischer Diner mit Kultstatus im East Village. Bib Gourmand im Guide Michelin.",
+     "Diner vegetariano de culto en el East Village. Bib Gourmand de la Guía Michelin.",
+     40.7269,
+     -73.9832
+    ],
+    [
+     "Katz’s Delicatessen",
+     "205 East Houston Street",
+     "Le deli historique du Lower East Side, célèbre pour son pastrami. Bib Gourmand du Guide Michelin.",
+     "The historic Lower East Side deli, famous for its pastrami. Michelin Guide Bib Gourmand.",
+     "De historische deli van de Lower East Side, beroemd om zijn pastrami. Bib Gourmand in de Michelingids.",
+     "Der historische Deli der Lower East Side, berühmt für Pastrami. Bib Gourmand im Guide Michelin.",
+     "El deli histórico del Lower East Side, famoso por su pastrami. Bib Gourmand de la Guía Michelin.",
+     40.7223,
+     -73.9874
+    ]
+   ],
+   "williamsburg": [
+    [
+     "Bonnie’s",
+     "398 Manhattan Avenue",
+     "Cuisine cantonaise à l’américaine, généreuse et ludique. Bib Gourmand du Guide Michelin.",
+     "Generous, playful Cantonese-American cooking. Michelin Guide Bib Gourmand.",
+     "Royale, speelse Kantonees-Amerikaanse keuken. Bib Gourmand in de Michelingids.",
+     "Großzügige, verspielte kantonesisch-amerikanische Küche. Bib Gourmand im Guide Michelin.",
+     "Cocina cantonesa-estadounidense generosa y divertida. Bib Gourmand de la Guía Michelin.",
+     40.7168,
+     -73.9464
+    ],
+    [
+     "Shalom Japan",
+     "301 South 4th Street",
+     "Rencontre inattendue des cuisines juive et japonaise. Bib Gourmand du Guide Michelin.",
+     "An unexpected meeting of Jewish and Japanese cooking. Michelin Guide Bib Gourmand.",
+     "Verrassende mix van Joodse en Japanse keuken. Bib Gourmand in de Michelingids.",
+     "Überraschende Begegnung jüdischer und japanischer Küche. Bib Gourmand im Guide Michelin.",
+     "Encuentro inesperado de las cocinas judía y japonesa. Bib Gourmand de la Guía Michelin.",
+     40.7094,
+     -73.9557
+    ]
+   ],
+   "dumbo": [
+    [
+     "Untable",
+     "529 Henry Street",
+     "Petite salle thaïe de Cobble Hill, connue pour son riz sauté très relevé. Bib Gourmand du Guide Michelin.",
+     "Cosy Thai spot in Cobble Hill, known for its fiery fried rice. Michelin Guide Bib Gourmand.",
+     "Knus Thais adresje in Cobble Hill, bekend om zijn pittige gebakken rijst. Bib Gourmand in de Michelingids.",
+     "Gemütliches Thai-Lokal in Cobble Hill, bekannt für feurigen gebratenen Reis. Bib Gourmand im Guide Michelin.",
+     "Pequeño tailandés de Cobble Hill, conocido por su arroz frito muy picante. Bib Gourmand de la Guía Michelin.",
+     40.6833,
+     -73.9995
+    ],
+    [
+     "Café Mars",
+     "272 3rd Avenue",
+     "Cuisine italienne revisitée avec humour, à Gowanus. Bib Gourmand du Guide Michelin.",
+     "Playful take on Italian cooking in Gowanus. Michelin Guide Bib Gourmand.",
+     "Speelse Italiaanse keuken in Gowanus. Bib Gourmand in de Michelingids.",
+     "Verspielte italienische Küche in Gowanus. Bib Gourmand im Guide Michelin.",
+     "Cocina italiana reinventada con humor, en Gowanus. Bib Gourmand de la Guía Michelin.",
+     40.6779,
+     -73.9862
+    ]
+   ],
+   "bam": [
+    [
+     "Miss Ada",
+     "184 DeKalb Avenue",
+     "Table israélienne avec patio, au cœur de Fort Greene. Bib Gourmand du Guide Michelin.",
+     "Israeli restaurant with a patio in Fort Greene. Michelin Guide Bib Gourmand.",
+     "Israëlisch restaurant met patio in Fort Greene. Bib Gourmand in de Michelingids.",
+     "Israelisches Restaurant mit Patio in Fort Greene. Bib Gourmand im Guide Michelin.",
+     "Restaurante israelí con patio en Fort Greene. Bib Gourmand de la Guía Michelin.",
+     40.6895,
+     -73.9723
+    ],
+    [
+     "Sawa",
+     "75 5th Avenue",
+     "Cuisine du Moyen-Orient à partager, à Park Slope. Bib Gourmand du Guide Michelin.",
+     "Middle Eastern dishes to share in Park Slope. Michelin Guide Bib Gourmand.",
+     "Midden-Oosterse gerechten om te delen in Park Slope. Bib Gourmand in de Michelingids.",
+     "Gerichte aus dem Nahen Osten zum Teilen in Park Slope. Bib Gourmand im Guide Michelin.",
+     "Cocina de Oriente Medio para compartir, en Park Slope. Bib Gourmand de la Guía Michelin.",
+     40.6813,
+     -73.9773
+    ]
+   ]
+  }
  }
 }
