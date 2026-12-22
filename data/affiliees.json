@@ -265,8 +265,8 @@
   {
    "cle": "mulhouse",
    "nom": "MulhouseInTheAir",
-   "adresse": "https://app.metropoleintheair.com/mulhouse/ (provisoire ; prévue : https://mulhouse.metropoleintheair.com)",
-   "depot": "Rachid1965/mulhouse-app (à créer)",
+   "adresse": "https://mulhouse.metropoleintheair.com (en ligne le 22/12/2026 ; ancienne adresse provisoire app.metropoleintheair.com/mulhouse/)",
+   "depot": "Rachid1965/mulhouse-app",
    "donnees": "mulhouse",
    "commune": "Mulhouse",
    "rayon_km": 28,
