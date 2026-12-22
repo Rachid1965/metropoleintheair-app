@@ -22,10 +22,12 @@ function data(m){var G=window.ITA_G||{};return m==='lille'?G:G.DS&&G.DS[m]}
 function dedans(k,c){var t=window.itaTER&&window.itaTER[c];return !c||k===c||!!(t&&t.k.indexOf(k)>=0)}
 /* événements commencés avant « a » et pas encore finis ce jour-là */
 function cours(d,a,c,f){return (d.E||[]).filter(function(e){var p=d.P[e[3]];return e[9]&&ND(e[0])<a&&e[9]>=a&&p&&dedans(p[1],c)&&(!f||f(e))}).sort(function(x,y){return x[9]<y[9]?-1:x[9]>y[9]?1:0})}
+/* adresse pour « Y aller », aussi utilisée par autour.js */
+window.itaVILLE=function(k,m,d){var c=d.C[k],meta=d.meta;return (m==='lille'||meta&&meta.comm)&&c?c[0]+', France':VQ[k]||VI[m]||(meta&&meta.city?meta.city+', '+(meta.country||'France'):'')};
 function li(e,d,m,L){var t=TX[L],D=((window.ITA_G||{}).TRAD||{})[L]||{},TT=function(s){return L!=='fr'&&D[s]||s},p=d.P[e[3]],c=d.C[p[1]],
  ti=L==='en'&&e[10]||L==='nl'&&e[11]||TT(e[2]),h=e[1]?(L==='fr'?e[1].replace(':00',' h').replace(':',' h '):L==='nl'?e[1].replace(':','.')+' u':L==='de'?e[1].replace(':00','').replace(':','.')+' Uhr':e[1]):'',
  au=e[9].split('-'),o={day:'numeric',month:'long'};if(+au[0]!==new Date().getFullYear())o.year='numeric';
- var fin=new Intl.DateTimeFormat(LO[L],o).format(new Date(+au[0],au[1]-1,+au[2])),meta=d.meta,v=(m==='lille'||meta&&meta.comm)&&c?c[0]+', France':VQ[p[1]]||VI[m]||(meta&&meta.city?meta.city+', '+(meta.country||'France'):''),
+ var fin=new Intl.DateTimeFormat(LO[L],o).format(new Date(+au[0],au[1]-1,+au[2])),v=window.itaVILLE(p[1],m,d),
  src=e[8]===2?'OpenAgenda':e[8]===3?{paris:'Que faire à Paris',nantes:'Nantes Métropole',bordeaux:'Bordeaux Métropole'}[m]||'':e[8]?'DATAtourisme':'';
  return '<li data-ty="'+X(e[7])+'"><span class="h">✦</span><span>'+X(ti)+' <span class="c">'+X(c?TT(c[0]):'')+'</span><br><span class="v">'+X(TT(p[0]))+' <a class="go" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&travelmode=transit&destination='+encodeURIComponent(p[0]+(v?', '+v:''))+'">'+t[7]+'</a> · '+X(t[5]+fin)+(h?' · '+X(h):'')+(e[4]?' · '+X(TT(e[4])):'')+(src?' <span class="dts">◆ '+X(src)+'</span>':'')+'</span></span></li>'}
 function bloc(l,d,m,we){var L=lg(),t=TX[L],x=document.createElement('details');x.className='dur';

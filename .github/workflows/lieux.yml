@@ -28,6 +28,9 @@ jobs:
           if [ "${{ github.event.inputs.tout }}" = "oui" ]; then ARGS="$ARGS --tout"; fi
           if [ "${{ github.event.inputs.revoir }}" = "oui" ] || [ "${{ github.event_name }}" = "schedule" ]; then ARGS="$ARGS --revoir"; fi
           python3 tools/lieux_verif.py $ARGS
+      - name: Position des restaurants et des hôtels
+        run: python3 tools/positions.py
+        continue-on-error: true
       - name: Assembler et publier
         run: |
           git config user.name "MetropoleInTheAir"; git config user.email "contact@metropoleintheair.com"

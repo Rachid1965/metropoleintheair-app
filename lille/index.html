@@ -2,6 +2,8 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
+<script>/* 22/12/2026 : lien d'aperçu (?apercu=1) gardé jusqu'à la fermeture de l'onglet, car le guide retire ce paramètre de l'adresse (rechargement, langue) */
+(function(){try{var q=new URLSearchParams(location.search);if(q.get('apercu')==='1')sessionStorage.setItem('ita-apercu','1');else if(sessionStorage.getItem('ita-apercu')==='1'){q.set('apercu','1');history.replaceState(null,'',location.pathname+'?'+q+location.hash)}}catch(e){}})();</script>
 <meta name="robots" content="noindex">
 <script>window.itaCPT=1</script>
 
@@ -347,7 +349,7 @@ addEventListener('appinstalled',function(){try{window.goatcounter.count({path:'i
 <p id="ftnote">Lambersart et Marcq-en-Barœul : peu de rendez-vous confirmés sur la période à ce jour, la sélection s'étoffe chaque jour. <a href="/mentions-legales">Mentions légales</a></p>
 </div></footer>
 
-<script src="guide-data.js?v=7fdfceba"></script>
+<script src="guide-data.js?v=0b34b902"></script>
 <script src="haut.js?v=1b7c94a5"></script>
 <script>if(!window.ITA_G)document.write('<p style="padding:24px;text-align:center;font-family:sans-serif">Le guide se recharge, merci de réessayer dans un instant.</p>')</script>
 <script>if(window.ITA_G){
@@ -803,10 +805,11 @@ window.__itaLive(_lzW||metro);
 </div>
 
 <!--GUIDE:END-->
-<script src="recherche_haut.js?v=2174311e" defer></script>
+<script src="recherche_haut.js?v=4a07b59f" defer></script>
 <script src="/data/guide/recherche.js" defer></script>
 <script src="recherche_tout.js?v=7ff2d721" defer></script>
 <script src="/data/guide/duree.js" defer></script>
+<script src="/data/guide/autour.js" defer></script>
 <script src="/data/guide/allege.js" defer></script>
 
 <script>
