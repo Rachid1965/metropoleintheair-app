@@ -2432,8 +2432,8 @@
      "Chinese keuken, Garment District. Bib Gourmand in de Michelingids.",
      "Chinesische Küche, Garment District. Bib Gourmand im Guide Michelin.",
      "Cocina china, Garment District. Bib Gourmand de la Guía Michelin.",
-     null,
-     null
+     40.752571,
+     -73.985179
     ]
    ],
    "flatiron": [
@@ -2445,8 +2445,8 @@
      "Vegetarische Koreaanse keuken, Koreatown. Bib Gourmand in de Michelingids.",
      "Vegetarische koreanische Küche, Koreatown. Bib Gourmand im Guide Michelin.",
      "Cocina coreana vegetariana, Koreatown. Bib Gourmand de la Guía Michelin.",
-     null,
-     null
+     40.746609,
+     -73.98475
     ],
     [
      "Tonchin",
@@ -2456,8 +2456,8 @@
      "Japanse keuken, Koreatown. Bib Gourmand in de Michelingids.",
      "Japanische Küche, Koreatown. Bib Gourmand im Guide Michelin.",
      "Cocina japonesa, Koreatown. Bib Gourmand de la Guía Michelin.",
-     null,
-     null
+     40.750315,
+     -73.984482
     ],
     [
      "LenLen",
@@ -2467,8 +2467,8 @@
      "Thaise keuken, Flatiron. Bib Gourmand in de Michelingids.",
      "Thailändische Küche, Flatiron. Bib Gourmand im Guide Michelin.",
      "Cocina tailandesa, Flatiron. Bib Gourmand de la Guía Michelin.",
-     null,
-     null
+     40.738467,
+     -73.988598
     ],
     [
      "La Dong",
@@ -2478,8 +2478,8 @@
      "Vietnamese keuken, Union Square. Bib Gourmand in de Michelingids.",
      "Vietnamesische Küche, Union Square. Bib Gourmand im Guide Michelin.",
      "Cocina vietnamita, Union Square. Bib Gourmand de la Guía Michelin.",
-     null,
-     null
+     40.737707,
+     -73.991191
     ]
    ],
    "uws": [
@@ -2513,8 +2513,8 @@
      "Chinese keuken, Manhattan Valley. Selectie van de Michelingids.",
      "Chinesische Küche, Manhattan Valley. Auswahl des Guide Michelin.",
      "Cocina china, Manhattan Valley. Selección de la Guía Michelin.",
-     null,
-     null
+     40.800548,
+     -73.967546
     ]
    ],
    "ues": [
@@ -2548,8 +2548,8 @@
      "Tsjechische keuken, Yorkville. Bib Gourmand in de Michelingids.",
      "Tschechische Küche, Yorkville. Bib Gourmand im Guide Michelin.",
      "Cocina checa, Yorkville. Bib Gourmand de la Guía Michelin.",
-     null,
-     null
+     40.76909,
+     -73.956444
     ]
    ],
    "harlem": [
@@ -2561,8 +2561,8 @@
      "Zuidelijke Amerikaanse keuken, Harlem. Selectie van de Michelingids.",
      "Küche der Südstaaten, Harlem. Auswahl des Guide Michelin.",
      "Cocina del sur de Estados Unidos, Harlem. Selección de la Guía Michelin.",
-     null,
-     null
+     40.803094,
+     -73.95657
     ],
     [
      "Miss Mamie’s Spoonbread Too",
@@ -2572,8 +2572,8 @@
      "Zuidelijke Amerikaanse keuken, Morningside Heights. Selectie van de Michelingids.",
      "Küche der Südstaaten, Morningside Heights. Auswahl des Guide Michelin.",
      "Cocina del sur de Estados Unidos, Morningside Heights. Selección de la Guía Michelin.",
-     null,
-     null
+     40.801454,
+     -73.960905
     ]
    ],
    "village": [
@@ -2607,8 +2607,8 @@
      "Georgische en Centraal-Aziatische keuken, West Village. Bib Gourmand in de Michelingids.",
      "Georgische und zentralasiatische Küche, West Village. Bib Gourmand im Guide Michelin.",
      "Cocina georgiana y de Asia central, West Village. Bib Gourmand de la Guía Michelin.",
-     null,
-     null
+     40.729459,
+     -74.004824
     ]
    ],
    "lower": [
@@ -2642,8 +2642,8 @@
      "Koreaanse keuken, Lower East Side. Bib Gourmand in de Michelingids.",
      "Koreanische Küche, Lower East Side. Bib Gourmand im Guide Michelin.",
      "Cocina coreana, Lower East Side. Bib Gourmand de la Guía Michelin.",
-     null,
-     null
+     40.721651,
+     -73.988822
     ],
     [
      "Una Pizza Napoletana",
@@ -2653,8 +2653,8 @@
      "Napolitaanse pizza, Lower East Side. Bib Gourmand in de Michelingids.",
      "Neapolitanische Pizza, Lower East Side. Bib Gourmand im Guide Michelin.",
      "Pizzas napolitanas, Lower East Side. Bib Gourmand de la Guía Michelin.",
-     null,
-     null
+     40.721758,
+     -73.988636
     ]
    ],
    "soho": [
@@ -2666,8 +2666,8 @@
      "Thaise keuken, Nolita. Bib Gourmand in de Michelingids.",
      "Thailändische Küche, Nolita. Bib Gourmand im Guide Michelin.",
      "Cocina tailandesa, Nolita. Bib Gourmand de la Guía Michelin.",
-     null,
-     null
+     40.720744,
+     -73.995702
     ],
     [
      "Dim Sum Go Go",
@@ -2677,8 +2677,8 @@
      "Dimsum en Chinese keuken, Chinatown. Bib Gourmand in de Michelingids.",
      "Dim Sum und chinesische Küche, Chinatown. Bib Gourmand im Guide Michelin.",
      "Dim sum y cocina china, Chinatown. Bib Gourmand de la Guía Michelin.",
-     null,
-     null
+     40.713242,
+     -73.997728
     ],
     [
      "Pinch Chinese",
@@ -2688,8 +2688,8 @@
      "Chinese keuken, SoHo. Bib Gourmand in de Michelingids.",
      "Chinesische Küche, SoHo. Bib Gourmand im Guide Michelin.",
      "Cocina china, SoHo. Bib Gourmand de la Guía Michelin.",
-     null,
-     null
+     40.726448,
+     -74.001799
     ],
     [
      "Nyonya",
@@ -2699,8 +2699,8 @@
      "Maleisische keuken, Little Italy. Bib Gourmand in de Michelingids.",
      "Malaysische Küche, Little Italy. Bib Gourmand im Guide Michelin.",
      "Cocina malasia, Little Italy. Bib Gourmand de la Guía Michelin.",
-     null,
-     null
+     40.719061,
+     -73.996883
     ]
    ],
    "fidi": [
@@ -2712,8 +2712,8 @@
      "Eigentijdse keuken, Financial District. Eén ster in de Michelingids.",
      "Zeitgenössische Küche, Financial District. Ein Stern im Guide Michelin.",
      "Cocina contemporánea, Financial District. Una estrella en la Guía Michelin.",
-     null,
-     null
+     40.706473,
+     -74.007741
     ],
     [
      "Maison Passerelle",
@@ -2723,8 +2723,8 @@
      "Franse keuken, Financial District. Selectie van de Michelingids.",
      "Französische Küche, Financial District. Auswahl des Guide Michelin.",
      "Cocina francesa, Financial District. Selección de la Guía Michelin.",
-     null,
-     null
+     40.707124,
+     -74.011826
     ],
     [
      "Tamarind",
@@ -2734,8 +2734,8 @@
      "Indiase keuken, Tribeca. Selectie van de Michelingids.",
      "Indische Küche, Tribeca. Auswahl des Guide Michelin.",
      "Cocina india, Tribeca. Selección de la Guía Michelin.",
-     null,
-     null
+     40.719086,
+     -74.008916
     ],
     [
      "Manhatta",
@@ -2745,8 +2745,8 @@
      "Eigentijdse keuken, Financial District. Eén ster in de Michelingids.",
      "Zeitgenössische Küche, Financial District. Ein Stern im Guide Michelin.",
      "Cocina contemporánea, Financial District. Una estrella en la Guía Michelin.",
-     null,
-     null
+     40.70785,
+     -74.008982
     ]
    ],
    "williamsburg": [
@@ -2780,8 +2780,8 @@
      "Italiaanse keuken, Williamsburg. Bib Gourmand in de Michelingids.",
      "Italienische Küche, Williamsburg. Bib Gourmand im Guide Michelin.",
      "Cocina italiana, Williamsburg. Bib Gourmand de la Guía Michelin.",
-     null,
-     null
+     40.718338,
+     -73.944692
     ],
     [
      "Border Town",
@@ -2791,8 +2791,8 @@
      "Mexicaanse keuken, Greenpoint. Bib Gourmand in de Michelingids.",
      "Mexikanische Küche, Greenpoint. Bib Gourmand im Guide Michelin.",
      "Cocina mexicana, Greenpoint. Bib Gourmand de la Guía Michelin.",
-     null,
-     null
+     40.725593,
+     -73.945597
     ]
    ],
    "bushwick": [
@@ -2804,8 +2804,8 @@
      "Pizza, Bushwick. Bib Gourmand in de Michelingids.",
      "Pizza, Bushwick. Bib Gourmand im Guide Michelin.",
      "Pizzas, Bushwick. Bib Gourmand de la Guía Michelin.",
-     null,
-     null
+     40.705006,
+     -73.933589
     ],
     [
      "Rolo’s",
@@ -2826,8 +2826,8 @@
      "Mexicaanse keuken, Bushwick. Bib Gourmand in de Michelingids.",
      "Mexikanische Küche, Bushwick. Bib Gourmand im Guide Michelin.",
      "Cocina mexicana, Bushwick. Bib Gourmand de la Guía Michelin.",
-     null,
-     null
+     40.706278,
+     -73.931351
     ],
     [
      "Gordo’s Cantina",
@@ -2837,8 +2837,8 @@
      "Mexicaanse keuken, Bushwick. Bib Gourmand in de Michelingids.",
      "Mexikanische Küche, Bushwick. Bib Gourmand im Guide Michelin.",
      "Cocina mexicana, Bushwick. Bib Gourmand de la Guía Michelin.",
-     null,
-     null
+     40.704897,
+     -73.917638
     ]
    ],
    "dumbo": [
@@ -2872,8 +2872,8 @@
      "Gerookt vlees en barbecue, Red Hook. Bib Gourmand in de Michelingids.",
      "Geräuchertes Fleisch und Barbecue, Red Hook. Bib Gourmand im Guide Michelin.",
      "Carnes ahumadas y barbacoa, Red Hook. Bib Gourmand de la Guía Michelin.",
-     null,
-     null
+     40.674925,
+     -74.016131
     ]
    ],
    "bam": [
@@ -2907,8 +2907,8 @@
      "Mexicaanse keuken, Park Slope. Bib Gourmand in de Michelingids.",
      "Mexikanische Küche, Park Slope. Bib Gourmand im Guide Michelin.",
      "Cocina mexicana, Park Slope. Bib Gourmand de la Guía Michelin.",
-     null,
-     null
+     40.670276,
+     -73.979052
     ],
     [
      "Haenyeo",
@@ -2931,8 +2931,8 @@
      "Mexicaanse keuken, Crown Heights. Bib Gourmand in de Michelingids.",
      "Mexikanische Küche, Crown Heights. Bib Gourmand im Guide Michelin.",
      "Cocina mexicana, Crown Heights. Bib Gourmand de la Guía Michelin.",
-     null,
-     null
+     40.673432,
+     -73.957133
     ],
     [
      "Bong",
@@ -2942,8 +2942,8 @@
      "Cambodjaanse keuken, Crown Heights. Bib Gourmand in de Michelingids.",
      "Kambodschanische Küche, Crown Heights. Bib Gourmand im Guide Michelin.",
      "Cocina camboyana, Crown Heights. Bib Gourmand de la Guía Michelin.",
-     null,
-     null
+     40.672706,
+     -73.954802
     ],
     [
      "Speedy Romeo",
@@ -2953,8 +2953,8 @@
      "Pizza, Clinton Hill. Bib Gourmand in de Michelingids.",
      "Pizza, Clinton Hill. Bib Gourmand im Guide Michelin.",
      "Pizzas, Clinton Hill. Bib Gourmand de la Guía Michelin.",
-     null,
-     null
+     40.687469,
+     -73.960016
     ],
     [
      "Olmo",
@@ -2964,8 +2964,8 @@
      "Mexicaanse keuken, Bedford-Stuyvesant. Bib Gourmand in de Michelingids.",
      "Mexikanische Küche, Bedford-Stuyvesant. Bib Gourmand im Guide Michelin.",
      "Cocina mexicana, Bedford-Stuyvesant. Bib Gourmand de la Guía Michelin.",
-     null,
-     null
+     40.683157,
+     -73.917077
     ]
    ],
    "bayridge": [
@@ -2988,8 +2988,8 @@
      "Midden-Oosterse keuken, Bay Ridge. Bib Gourmand in de Michelingids.",
      "Nahöstliche Küche, Bay Ridge. Bib Gourmand im Guide Michelin.",
      "Cocina de Oriente Medio, Bay Ridge. Bib Gourmand de la Guía Michelin.",
-     null,
-     null
+     40.627269,
+     -74.023254
     ],
     [
      "Chuan Tian Xia",
@@ -2999,8 +2999,8 @@
      "Chinese keuken, Sunset Park. Bib Gourmand in de Michelingids.",
      "Chinesische Küche, Sunset Park. Bib Gourmand im Guide Michelin.",
      "Cocina china, Sunset Park. Bib Gourmand de la Guía Michelin.",
-     null,
-     null
+     40.639638,
+     -74.009044
     ]
    ],
    "coney": [
@@ -3012,8 +3012,8 @@
      "De historische hotdogs van Coney Island, sinds 1916 op dezelfde hoek.",
      "Die historischen Hotdogs von Coney Island, seit 1916 an derselben Ecke.",
      "Los históricos perritos calientes de Coney Island, en la misma esquina desde 1916.",
-     null,
-     null
+     40.575301,
+     -73.981469
     ],
     [
      "Gargiulo’s",
@@ -3023,8 +3023,8 @@
      "Napolitaanse keuken in een grote zaal, open sinds 1907. Dinsdag gesloten.",
      "Neapolitanische Küche in einem großen Saal, seit 1907 geöffnet. Dienstags geschlossen.",
      "Cocina napolitana en un gran salón abierto desde 1907. Cierra el martes.",
-     null,
-     null
+     40.576406,
+     -73.98238
     ]
    ],
    "lic": [
@@ -3047,8 +3047,8 @@
      "Mexicaanse keuken, Long Island City. Selectie van de Michelingids.",
      "Mexikanische Küche, Long Island City. Auswahl des Guide Michelin.",
      "Cocina mexicana, Long Island City. Selección de la Guía Michelin.",
-     null,
-     null
+     40.743362,
+     -73.954228
     ],
     [
      "Levant",
@@ -3058,8 +3058,8 @@
      "Midden-Oosterse keuken, Astoria. Selectie van de Michelingids.",
      "Nahöstliche Küche, Astoria. Auswahl des Guide Michelin.",
      "Cocina de Oriente Medio, Astoria. Selección de la Guía Michelin.",
-     null,
-     null
+     40.766492,
+     -73.913163
     ],
     [
      "Meju",
@@ -3069,8 +3069,8 @@
      "Koreaanse keuken, Long Island City. Eén ster in de Michelingids.",
      "Koreanische Küche, Long Island City. Ein Stern im Guide Michelin.",
      "Cocina coreana, Long Island City. Una estrella en la Guía Michelin.",
-     null,
-     null
+     40.743577,
+     -73.955214
     ]
    ],
    "jackson": [
@@ -3082,8 +3082,8 @@
      "Tibetaanse keuken, Jackson Heights. Bib Gourmand in de Michelingids.",
      "Tibetische Küche, Jackson Heights. Bib Gourmand im Guide Michelin.",
      "Cocina tibetana, Jackson Heights. Bib Gourmand de la Guía Michelin.",
-     null,
-     null
+     40.747382,
+     -73.891402
     ],
     [
      "Zaab Zaab",
@@ -3093,8 +3093,8 @@
      "Thaise keuken, Elmhurst. Bib Gourmand in de Michelingids.",
      "Thailändische Küche, Elmhurst. Bib Gourmand im Guide Michelin.",
      "Cocina tailandesa, Elmhurst. Bib Gourmand de la Guía Michelin.",
-     null,
-     null
+     40.743261,
+     -73.888639
     ],
     [
      "SaRanRom Thai",
@@ -3104,8 +3104,8 @@
      "Thaise keuken, Elmhurst. Bib Gourmand in de Michelingids.",
      "Thailändische Küche, Elmhurst. Bib Gourmand im Guide Michelin.",
      "Cocina tailandesa, Elmhurst. Bib Gourmand de la Guía Michelin.",
-     null,
-     null
+     40.743164,
+     -73.883681
     ],
     [
      "Cardamom",
@@ -3115,8 +3115,8 @@
      "Indiase keuken, Sunnyside. Bib Gourmand in de Michelingids.",
      "Indische Küche, Sunnyside. Bib Gourmand im Guide Michelin.",
      "Cocina india, Sunnyside. Bib Gourmand de la Guía Michelin.",
-     null,
-     null
+     40.743941,
+     -73.92123
     ]
    ],
    "flushing": [
@@ -3128,8 +3128,8 @@
      "Chinese keuken, Flushing. Bib Gourmand in de Michelingids.",
      "Chinesische Küche, Flushing. Bib Gourmand im Guide Michelin.",
      "Cocina china, Flushing. Bib Gourmand de la Guía Michelin.",
-     null,
-     null
+     40.759134,
+     -73.827987
     ],
     [
      "Jiang Nan",
@@ -3163,8 +3163,8 @@
      "Italiaanse keuken, Arthur Avenue. Selectie van de Michelingids.",
      "Italienische Küche, Arthur Avenue. Auswahl des Guide Michelin.",
      "Cocina italiana, Arthur Avenue. Selección de la Guía Michelin.",
-     null,
-     null
+     40.855029,
+     -73.886806
     ],
     [
      "Çka Ka Qëllu",
@@ -3174,8 +3174,8 @@
      "Keuken van de Balkan, Arthur Avenue. Selectie van de Michelingids.",
      "Küche vom Balkan, Arthur Avenue. Auswahl des Guide Michelin.",
      "Cocina de los Balcanes, Arthur Avenue. Selección de la Guía Michelin.",
-     null,
-     null
+     40.853932,
+     -73.888217
     ],
     [
      "Patricia’s",
@@ -3185,8 +3185,8 @@
      "Italiaans-Amerikaanse keuken, Morris Park. Selectie van de Michelingids.",
      "Italoamerikanische Küche, Morris Park. Auswahl des Guide Michelin.",
      "Cocina italoamericana, Morris Park. Selección de la Guía Michelin.",
-     null,
-     null
+     40.849128,
+     -73.853307
     ],
     [
      "Seis Vecinos",
@@ -3196,8 +3196,8 @@
      "Latijns-Amerikaanse keuken. Selectie van de Michelingids.",
      "Lateinamerikanische Küche. Auswahl des Guide Michelin.",
      "Cocina latinoamericana. Selección de la Guía Michelin.",
-     null,
-     null
+     40.81532,
+     -73.90317
     ]
    ]
   },
@@ -3247,8 +3247,8 @@
       "Chinese keuken, Garment District. Bib Gourmand in de Michelingids.",
       "Chinesische Küche, Garment District. Bib Gourmand im Guide Michelin.",
       "Cocina china, Garment District. Bib Gourmand de la Guía Michelin.",
-      null,
-      null
+      40.752571,
+      -73.985179
      ]
     ],
     "flatiron": [
@@ -3260,8 +3260,8 @@
       "Koreaanse keuken, Flatiron. Bib Gourmand in de Michelingids.",
       "Koreanische Küche, Flatiron. Bib Gourmand im Guide Michelin.",
       "Cocina coreana, Flatiron. Bib Gourmand de la Guía Michelin.",
-      null,
-      null
+      40.740075,
+      -73.988749
      ],
      [
       "HanGawi",
@@ -3271,8 +3271,8 @@
       "Vegetarische Koreaanse keuken, Koreatown. Bib Gourmand in de Michelingids.",
       "Vegetarische koreanische Küche, Koreatown. Bib Gourmand im Guide Michelin.",
       "Cocina coreana vegetariana, Koreatown. Bib Gourmand de la Guía Michelin.",
-      null,
-      null
+      40.746609,
+      -73.98475
      ],
      [
       "Tonchin",
@@ -3282,8 +3282,8 @@
       "Japanse keuken, Koreatown. Bib Gourmand in de Michelingids.",
       "Japanische Küche, Koreatown. Bib Gourmand im Guide Michelin.",
       "Cocina japonesa, Koreatown. Bib Gourmand de la Guía Michelin.",
-      null,
-      null
+      40.750315,
+      -73.984482
      ],
      [
       "LenLen",
@@ -3293,8 +3293,8 @@
       "Thaise keuken, Flatiron. Bib Gourmand in de Michelingids.",
       "Thailändische Küche, Flatiron. Bib Gourmand im Guide Michelin.",
       "Cocina tailandesa, Flatiron. Bib Gourmand de la Guía Michelin.",
-      null,
-      null
+      40.738467,
+      -73.988598
      ]
     ],
     "uws": [
@@ -3328,8 +3328,8 @@
       "Chinese keuken, Manhattan Valley. Selectie van de Michelingids.",
       "Chinesische Küche, Manhattan Valley. Auswahl des Guide Michelin.",
       "Cocina china, Manhattan Valley. Selección de la Guía Michelin.",
-      null,
-      null
+      40.800548,
+      -73.967546
      ]
     ],
     "ues": [
@@ -3363,8 +3363,8 @@
       "Tsjechische keuken, Yorkville. Bib Gourmand in de Michelingids.",
       "Tschechische Küche, Yorkville. Bib Gourmand im Guide Michelin.",
       "Cocina checa, Yorkville. Bib Gourmand de la Guía Michelin.",
-      null,
-      null
+      40.76909,
+      -73.956444
      ]
     ],
     "harlem": [
@@ -3376,8 +3376,8 @@
       "Zuidelijke Amerikaanse keuken, Harlem. Selectie van de Michelingids.",
       "Küche der Südstaaten, Harlem. Auswahl des Guide Michelin.",
       "Cocina del sur de Estados Unidos, Harlem. Selección de la Guía Michelin.",
-      null,
-      null
+      40.803094,
+      -73.95657
      ],
      [
       "Miss Mamie’s Spoonbread Too",
@@ -3387,8 +3387,8 @@
       "Zuidelijke Amerikaanse keuken, Morningside Heights. Selectie van de Michelingids.",
       "Küche der Südstaaten, Morningside Heights. Auswahl des Guide Michelin.",
       "Cocina del sur de Estados Unidos, Morningside Heights. Selección de la Guía Michelin.",
-      null,
-      null
+      40.801454,
+      -73.960905
      ]
     ],
     "village": [
@@ -3422,8 +3422,8 @@
       "Georgische en Centraal-Aziatische keuken, West Village. Bib Gourmand in de Michelingids.",
       "Georgische und zentralasiatische Küche, West Village. Bib Gourmand im Guide Michelin.",
       "Cocina georgiana y de Asia central, West Village. Bib Gourmand de la Guía Michelin.",
-      null,
-      null
+      40.729459,
+      -74.004824
      ]
     ],
     "lower": [
@@ -3435,8 +3435,8 @@
       "Gerookte vis en Joodse specialiteiten, Lower East Side. Bib Gourmand in de Michelingids.",
       "Räucherfisch und jüdische Spezialitäten, Lower East Side. Bib Gourmand im Guide Michelin.",
       "Pescados ahumados y especialidades judías, Lower East Side. Bib Gourmand de la Guía Michelin.",
-      null,
-      null
+      40.719639,
+      -73.989563
      ],
      [
       "Momofuku Noodle Bar",
@@ -3468,8 +3468,8 @@
       "Indiase keuken, Lower East Side. Bib Gourmand in de Michelingids.",
       "Indische Küche, Lower East Side. Bib Gourmand im Guide Michelin.",
       "Cocina india, Lower East Side. Bib Gourmand de la Guía Michelin.",
-      null,
-      null
+      40.718235,
+      -73.988078
      ]
     ],
     "soho": [
@@ -3481,8 +3481,8 @@
       "Chinese keuken, Chinatown. Bib Gourmand in de Michelingids.",
       "Chinesische Küche, Chinatown. Bib Gourmand im Guide Michelin.",
       "Cocina china, Chinatown. Bib Gourmand de la Guía Michelin.",
-      null,
-      null
+      40.714316,
+      -73.990507
      ],
      [
       "Potluck Club",
@@ -3492,8 +3492,8 @@
       "Chinese keuken, Lower East Side. Bib Gourmand in de Michelingids.",
       "Chinesische Küche, Lower East Side. Bib Gourmand im Guide Michelin.",
       "Cocina china, Lower East Side. Bib Gourmand de la Guía Michelin.",
-      null,
-      null
+      40.719577,
+      -73.993524
      ],
      [
       "Cervo’s",
@@ -3503,8 +3503,8 @@
       "Spaanse keuken, Dimes Square. Bib Gourmand in de Michelingids.",
       "Spanische Küche, Dimes Square. Bib Gourmand im Guide Michelin.",
       "Cocina española, Dimes Square. Bib Gourmand de la Guía Michelin.",
-      null,
-      null
+      40.714896,
+      -73.991323
      ],
      [
       "Bridges",
@@ -3514,8 +3514,8 @@
       "Eigentijdse keuken, Chinatown. Eén ster in de Michelingids.",
       "Zeitgenössische Küche, Chinatown. Ein Stern im Guide Michelin.",
       "Cocina contemporánea, Chinatown. Una estrella en la Guía Michelin.",
-      null,
-      null
+      40.714048,
+      -73.998086
      ]
     ],
     "fidi": [
@@ -3527,8 +3527,8 @@
       "Eigentijdse keuken, Financial District. Eén ster in de Michelingids.",
       "Zeitgenössische Küche, Financial District. Ein Stern im Guide Michelin.",
       "Cocina contemporánea, Financial District. Una estrella en la Guía Michelin.",
-      null,
-      null
+      40.706473,
+      -74.007741
      ],
      [
       "Maison Passerelle",
@@ -3538,8 +3538,8 @@
       "Franse keuken, Financial District. Selectie van de Michelingids.",
       "Französische Küche, Financial District. Auswahl des Guide Michelin.",
       "Cocina francesa, Financial District. Selección de la Guía Michelin.",
-      null,
-      null
+      40.707124,
+      -74.011826
      ],
      [
       "Tamarind",
@@ -3549,8 +3549,8 @@
       "Indiase keuken, Tribeca. Selectie van de Michelingids.",
       "Indische Küche, Tribeca. Auswahl des Guide Michelin.",
       "Cocina india, Tribeca. Selección de la Guía Michelin.",
-      null,
-      null
+      40.719086,
+      -74.008916
      ],
      [
       "Manhatta",
@@ -3560,8 +3560,8 @@
       "Eigentijdse keuken, Financial District. Eén ster in de Michelingids.",
       "Zeitgenössische Küche, Financial District. Ein Stern im Guide Michelin.",
       "Cocina contemporánea, Financial District. Una estrella en la Guía Michelin.",
-      null,
-      null
+      40.70785,
+      -74.008982
      ]
     ],
     "williamsburg": [
@@ -3573,8 +3573,8 @@
       "Moderne Taiwanese keuken, East Williamsburg. Bib Gourmand in de Michelingids.",
       "Moderne taiwanische Küche, East Williamsburg. Bib Gourmand im Guide Michelin.",
       "Cocina taiwanesa actual, East Williamsburg. Bib Gourmand de la Guía Michelin.",
-      null,
-      null
+      40.707447,
+      -73.943395
      ],
      [
       "Pierozek",
@@ -3584,8 +3584,8 @@
       "Poolse keuken, Greenpoint. Bib Gourmand in de Michelingids.",
       "Polnische Küche, Greenpoint. Bib Gourmand im Guide Michelin.",
       "Cocina polaca, Greenpoint. Bib Gourmand de la Guía Michelin.",
-      null,
-      null
+      40.723041,
+      -73.950129
      ],
      [
       "Taqueria El Chato",
@@ -3595,8 +3595,8 @@
       "Mexicaanse keuken, Greenpoint. Bib Gourmand in de Michelingids.",
       "Mexikanische Küche, Greenpoint. Bib Gourmand im Guide Michelin.",
       "Cocina mexicana, Greenpoint. Bib Gourmand de la Guía Michelin.",
-      null,
-      null
+      40.72361,
+      -73.950432
      ],
      [
       "Bonnie’s",
@@ -3619,8 +3619,8 @@
       "Pizza, Bushwick. Bib Gourmand in de Michelingids.",
       "Pizza, Bushwick. Bib Gourmand im Guide Michelin.",
       "Pizzas, Bushwick. Bib Gourmand de la Guía Michelin.",
-      null,
-      null
+      40.705006,
+      -73.933589
      ],
      [
       "Rolo’s",
@@ -3641,8 +3641,8 @@
       "Mexicaanse keuken, Bushwick. Bib Gourmand in de Michelingids.",
       "Mexikanische Küche, Bushwick. Bib Gourmand im Guide Michelin.",
       "Cocina mexicana, Bushwick. Bib Gourmand de la Guía Michelin.",
-      null,
-      null
+      40.706278,
+      -73.931351
      ],
      [
       "Gordo’s Cantina",
@@ -3652,8 +3652,8 @@
       "Mexicaanse keuken, Bushwick. Bib Gourmand in de Michelingids.",
       "Mexikanische Küche, Bushwick. Bib Gourmand im Guide Michelin.",
       "Cocina mexicana, Bushwick. Bib Gourmand de la Guía Michelin.",
-      null,
-      null
+      40.704897,
+      -73.917638
      ]
     ],
     "dumbo": [
@@ -3687,8 +3687,8 @@
       "Gerookt vlees en barbecue, Red Hook. Bib Gourmand in de Michelingids.",
       "Geräuchertes Fleisch und Barbecue, Red Hook. Bib Gourmand im Guide Michelin.",
       "Carnes ahumadas y barbacoa, Red Hook. Bib Gourmand de la Guía Michelin.",
-      null,
-      null
+      40.674925,
+      -74.016131
      ]
     ],
     "bam": [
@@ -3700,8 +3700,8 @@
       "Eigentijdse keuken, Park Slope. Bib Gourmand in de Michelingids.",
       "Zeitgenössische Küche, Park Slope. Bib Gourmand im Guide Michelin.",
       "Cocina contemporánea, Park Slope. Bib Gourmand de la Guía Michelin.",
-      null,
-      null
+      40.66313,
+      -73.984519
      ],
      [
       "Runner Up",
@@ -3711,8 +3711,8 @@
       "Amerikaanse keuken, Park Slope. Bib Gourmand in de Michelingids.",
       "Amerikanische Küche, Park Slope. Bib Gourmand im Guide Michelin.",
       "Cocina estadounidense, Park Slope. Bib Gourmand de la Guía Michelin.",
-      null,
-      null
+      40.665656,
+      -73.982265
      ],
      [
       "Alta Calidad",
@@ -3722,8 +3722,8 @@
       "Mexicaanse keuken, Prospect Heights. Bib Gourmand in de Michelingids.",
       "Mexikanische Küche, Prospect Heights. Bib Gourmand im Guide Michelin.",
       "Cocina mexicana, Prospect Heights. Bib Gourmand de la Guía Michelin.",
-      null,
-      null
+      40.680109,
+      -73.968196
      ],
      [
       "Miss Ada",
@@ -3746,8 +3746,8 @@
       "Mexicaanse keuken, Crown Heights. Bib Gourmand in de Michelingids.",
       "Mexikanische Küche, Crown Heights. Bib Gourmand im Guide Michelin.",
       "Cocina mexicana, Crown Heights. Bib Gourmand de la Guía Michelin.",
-      null,
-      null
+      40.673432,
+      -73.957133
      ],
      [
       "Bong",
@@ -3757,8 +3757,8 @@
       "Cambodjaanse keuken, Crown Heights. Bib Gourmand in de Michelingids.",
       "Kambodschanische Küche, Crown Heights. Bib Gourmand im Guide Michelin.",
       "Cocina camboyana, Crown Heights. Bib Gourmand de la Guía Michelin.",
-      null,
-      null
+      40.672706,
+      -73.954802
      ],
      [
       "Speedy Romeo",
@@ -3768,8 +3768,8 @@
       "Pizza, Clinton Hill. Bib Gourmand in de Michelingids.",
       "Pizza, Clinton Hill. Bib Gourmand im Guide Michelin.",
       "Pizzas, Clinton Hill. Bib Gourmand de la Guía Michelin.",
-      null,
-      null
+      40.687469,
+      -73.960016
      ],
      [
       "Olmo",
@@ -3779,8 +3779,8 @@
       "Mexicaanse keuken, Bedford-Stuyvesant. Bib Gourmand in de Michelingids.",
       "Mexikanische Küche, Bedford-Stuyvesant. Bib Gourmand im Guide Michelin.",
       "Cocina mexicana, Bedford-Stuyvesant. Bib Gourmand de la Guía Michelin.",
-      null,
-      null
+      40.683157,
+      -73.917077
      ]
     ],
     "bayridge": [
@@ -3803,8 +3803,8 @@
       "Midden-Oosterse keuken, Bay Ridge. Bib Gourmand in de Michelingids.",
       "Nahöstliche Küche, Bay Ridge. Bib Gourmand im Guide Michelin.",
       "Cocina de Oriente Medio, Bay Ridge. Bib Gourmand de la Guía Michelin.",
-      null,
-      null
+      40.627269,
+      -74.023254
      ],
      [
       "Chuan Tian Xia",
@@ -3814,8 +3814,8 @@
       "Chinese keuken, Sunset Park. Bib Gourmand in de Michelingids.",
       "Chinesische Küche, Sunset Park. Bib Gourmand im Guide Michelin.",
       "Cocina china, Sunset Park. Bib Gourmand de la Guía Michelin.",
-      null,
-      null
+      40.639638,
+      -74.009044
      ]
     ],
     "coney": [
@@ -3827,8 +3827,8 @@
       "De historische hotdogs van Coney Island, sinds 1916 op dezelfde hoek.",
       "Die historischen Hotdogs von Coney Island, seit 1916 an derselben Ecke.",
       "Los históricos perritos calientes de Coney Island, en la misma esquina desde 1916.",
-      null,
-      null
+      40.575301,
+      -73.981469
      ],
      [
       "Gargiulo’s",
@@ -3838,8 +3838,8 @@
       "Napolitaanse keuken in een grote zaal, open sinds 1907. Dinsdag gesloten.",
       "Neapolitanische Küche in einem großen Saal, seit 1907 geöffnet. Dienstags geschlossen.",
       "Cocina napolitana en un gran salón abierto desde 1907. Cierra el martes.",
-      null,
-      null
+      40.576406,
+      -73.98238
      ]
     ],
     "lic": [
@@ -3862,8 +3862,8 @@
       "Mexicaanse keuken, Long Island City. Selectie van de Michelingids.",
       "Mexikanische Küche, Long Island City. Auswahl des Guide Michelin.",
       "Cocina mexicana, Long Island City. Selección de la Guía Michelin.",
-      null,
-      null
+      40.743362,
+      -73.954228
      ],
      [
       "Levant",
@@ -3873,8 +3873,8 @@
       "Midden-Oosterse keuken, Astoria. Selectie van de Michelingids.",
       "Nahöstliche Küche, Astoria. Auswahl des Guide Michelin.",
       "Cocina de Oriente Medio, Astoria. Selección de la Guía Michelin.",
-      null,
-      null
+      40.766492,
+      -73.913163
      ],
      [
       "Meju",
@@ -3884,8 +3884,8 @@
       "Koreaanse keuken, Long Island City. Eén ster in de Michelingids.",
       "Koreanische Küche, Long Island City. Ein Stern im Guide Michelin.",
       "Cocina coreana, Long Island City. Una estrella en la Guía Michelin.",
-      null,
-      null
+      40.743577,
+      -73.955214
      ]
     ],
     "jackson": [
@@ -3897,8 +3897,8 @@
       "Tibetaanse keuken, Jackson Heights. Bib Gourmand in de Michelingids.",
       "Tibetische Küche, Jackson Heights. Bib Gourmand im Guide Michelin.",
       "Cocina tibetana, Jackson Heights. Bib Gourmand de la Guía Michelin.",
-      null,
-      null
+      40.747382,
+      -73.891402
      ],
      [
       "Zaab Zaab",
@@ -3908,8 +3908,8 @@
       "Thaise keuken, Elmhurst. Bib Gourmand in de Michelingids.",
       "Thailändische Küche, Elmhurst. Bib Gourmand im Guide Michelin.",
       "Cocina tailandesa, Elmhurst. Bib Gourmand de la Guía Michelin.",
-      null,
-      null
+      40.743261,
+      -73.888639
      ],
      [
       "SaRanRom Thai",
@@ -3919,8 +3919,8 @@
       "Thaise keuken, Elmhurst. Bib Gourmand in de Michelingids.",
       "Thailändische Küche, Elmhurst. Bib Gourmand im Guide Michelin.",
       "Cocina tailandesa, Elmhurst. Bib Gourmand de la Guía Michelin.",
-      null,
-      null
+      40.743164,
+      -73.883681
      ],
      [
       "Cardamom",
@@ -3930,8 +3930,8 @@
       "Indiase keuken, Sunnyside. Bib Gourmand in de Michelingids.",
       "Indische Küche, Sunnyside. Bib Gourmand im Guide Michelin.",
       "Cocina india, Sunnyside. Bib Gourmand de la Guía Michelin.",
-      null,
-      null
+      40.743941,
+      -73.92123
      ]
     ],
     "flushing": [
@@ -3943,8 +3943,8 @@
       "Chinese keuken, Flushing. Bib Gourmand in de Michelingids.",
       "Chinesische Küche, Flushing. Bib Gourmand im Guide Michelin.",
       "Cocina china, Flushing. Bib Gourmand de la Guía Michelin.",
-      null,
-      null
+      40.759134,
+      -73.827987
      ],
      [
       "Jiang Nan",
@@ -3978,8 +3978,8 @@
       "Italiaanse keuken, Arthur Avenue. Selectie van de Michelingids.",
       "Italienische Küche, Arthur Avenue. Auswahl des Guide Michelin.",
       "Cocina italiana, Arthur Avenue. Selección de la Guía Michelin.",
-      null,
-      null
+      40.855029,
+      -73.886806
      ],
      [
       "Çka Ka Qëllu",
@@ -3989,8 +3989,8 @@
       "Keuken van de Balkan, Arthur Avenue. Selectie van de Michelingids.",
       "Küche vom Balkan, Arthur Avenue. Auswahl des Guide Michelin.",
       "Cocina de los Balcanes, Arthur Avenue. Selección de la Guía Michelin.",
-      null,
-      null
+      40.853932,
+      -73.888217
      ],
      [
       "Patricia’s",
@@ -4000,8 +4000,8 @@
       "Italiaans-Amerikaanse keuken, Morris Park. Selectie van de Michelingids.",
       "Italoamerikanische Küche, Morris Park. Auswahl des Guide Michelin.",
       "Cocina italoamericana, Morris Park. Selección de la Guía Michelin.",
-      null,
-      null
+      40.849128,
+      -73.853307
      ],
      [
       "Seis Vecinos",
@@ -4011,8 +4011,8 @@
       "Latijns-Amerikaanse keuken. Selectie van de Michelingids.",
       "Lateinamerikanische Küche. Auswahl des Guide Michelin.",
       "Cocina latinoamericana. Selección de la Guía Michelin.",
-      null,
-      null
+      40.81532,
+      -73.90317
      ]
     ]
    }

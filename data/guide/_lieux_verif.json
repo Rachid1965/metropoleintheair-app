@@ -19233,6 +19233,179 @@
    "score": 1.0,
    "etat": "ok",
    "sig": "The Museum at FIT|40.74700|-73.99420"
+  },
+  "ny_apollo": {
+   "nom": "The Apollo Stages at the Victoria",
+   "quartier": "harlem",
+   "point": [
+    40.8097,
+    -73.9497
+   ],
+   "vu": "2026-12-22",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "233 West 125th Street, New York",
+   "sig": "The Apollo Stages at the Victoria|40.80970|-73.94970"
+  },
+  "ny_fth": {
+   "nom": "Flushing Town Hall",
+   "quartier": "flushing",
+   "point": [
+    40.7636,
+    -73.8301
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Flushing Town Hall",
+    40.763914,
+    -73.830071,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 35,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Flushing Town Hall|40.76360|-73.83010"
+  },
+  "ny_queensm": {
+   "nom": "Queens Museum",
+   "quartier": "flushing",
+   "point": [
+    40.7458,
+    -73.8467
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Queens Museum",
+    40.745869,
+    -73.846741,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 8,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Queens Museum|40.74580|-73.84670"
+  },
+  "ny_momi": {
+   "nom": "Museum of the Moving Image",
+   "quartier": "lic",
+   "point": [
+    40.7563,
+    -73.9239
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Museum of the Moving Image",
+    40.756298,
+    -73.923916,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 1,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Museum of the Moving Image|40.75630|-73.92390"
+  },
+  "ny_ps1": {
+   "nom": "MoMA PS1",
+   "quartier": "lic",
+   "point": [
+    40.7455,
+    -73.9471
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "MoMA PS1",
+    40.745582,
+    -73.947467,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 32,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "MoMA PS1|40.74550|-73.94710"
+  },
+  "ny_nybg": {
+   "nom": "New York Botanical Garden",
+   "quartier": "bronx",
+   "point": [
+    40.8623,
+    -73.877
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "New York Botanical Garden Gift Shop",
+    40.862617,
+    -73.879792,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 237,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "New York Botanical Garden|40.86230|-73.87700"
+  },
+  "ny_zoo": {
+   "nom": "Bronx Zoo",
+   "quartier": "bronx",
+   "point": [
+    40.8506,
+    -73.877
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Bronx Zoo",
+    40.849305,
+    -73.877138,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 145,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Bronx Zoo|40.85060|-73.87700"
+  },
+  "ny_bcm": {
+   "nom": "Brooklyn Children’s Museum",
+   "quartier": "crown",
+   "point": [
+    40.6745,
+    -73.944
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Brooklyn Children's Museum",
+    40.674397,
+    -73.944046,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 12,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Brooklyn Children’s Museum|40.67450|-73.94400"
+  },
+  "ny_kings": {
+   "nom": "Kings Theatre",
+   "quartier": "crown",
+   "point": [
+    40.646,
+    -73.9577
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Kings Theatre",
+    40.64601,
+    -73.957356,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 29,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Kings Theatre|40.64600|-73.95770"
   }
  }
 }
