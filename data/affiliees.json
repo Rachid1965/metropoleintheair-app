@@ -240,8 +240,8 @@
   {
    "cle": "nantes",
    "nom": "NantesInTheAir",
-   "adresse": "https://app.metropoleintheair.com/nantes/ (provisoire ; prévue : https://nantes.metropoleintheair.com)",
-   "depot": "Rachid1965/nantes-app (à créer)",
+   "adresse": "https://nantes.metropoleintheair.com (en ligne le 22/12/2026 ; ancienne adresse provisoire app.metropoleintheair.com/nantes/)",
+   "depot": "Rachid1965/nantes-app",
    "donnees": "nantesv",
    "commune": "Nantes",
    "rayon_km": 20,
