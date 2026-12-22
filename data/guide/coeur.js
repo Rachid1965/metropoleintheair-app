@@ -37,6 +37,8 @@ var J=null;
 (function(){var s=document.createElement('script');s.src=B+'data/guide/duree.js'+NT;s.async=true;document.head.appendChild(s)})();
 /* plan des sorties : noms des quartiers sans chevauchement, carte bien centrée (plan_noms.js, 22/12/2026) */
 (function(){var s=document.createElement('script');s.src=B+'data/guide/plan_noms.js'+NT;s.async=true;document.head.appendChild(s)})();
+/* « Mentions légales » dans la langue affichée (langue_liens.js, 22/12/2026) */
+(function(){var s=document.createElement('script');s.src=B+'data/guide/langue_liens.js'+NT;s.async=true;document.head.appendChild(s)})();
 /* mention de droits en bas de page (droits.js, 22/12/2026) */
 (function(){var s=document.createElement('script');s.src=B+'data/guide/droits.js'+NT;s.async=true;document.head.appendChild(s)})();
 /* rubrique « Sport et loisirs » du guide (data/sport/sport.js) : pages du guide seulement, métropoles qui ont des données */

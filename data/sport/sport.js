@@ -73,3 +73,5 @@ else{let cur=null,busy=false;
   busy=true;load(m).then(j=>{busy=false;if(!j||cur!==m)return;D=j;C={key:m,home:j.centre};cat='';n=20;const e=place();e.style.display='';draw(true)})};
  setInterval(tick,1000);tick()}
 })();
+/* « Mentions légales » dans la langue affichée, pour toutes les applis qui chargent ce module (22/12/2026) */
+(function(){if(window.itaLL)return;var s=document.createElement('script');s.src='https://app.metropoleintheair.com/data/guide/langue_liens.js?t='+Math.floor(Date.now()/12e4);s.async=true;document.head.appendChild(s)})();
