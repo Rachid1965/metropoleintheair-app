@@ -9,6 +9,7 @@ D = Path(__file__).resolve().parents[1] / 'data' / 'guide'
 VILLE = {'londres': 'London, United Kingdom', 'bruxelles': 'Bruxelles, Belgique', 'newyork': 'New York, NY, USA', 'paris': 'Paris', 'lyon': 'Lyon', 'strasbourg': 'Strasbourg', 'nantes': 'Nantes', 'toulouse': 'Toulouse', 'bordeaux': 'Bordeaux', 'montpellier': 'Montpellier'}
 # New York : le nom de l'arrondissement évite les rues homonymes (Manhattan Avenue existe aussi à Brooklyn)
 ARR = {**dict.fromkeys(('williamsburg', 'bushwick', 'dumbo', 'bam', 'crown', 'bayridge', 'coney'), 'Brooklyn'), **dict.fromkeys(('lic', 'jackson', 'flushing'), 'Queens'), 'bronx': 'Bronx'}
+ORD = {'First': '1st', 'Second': '2nd', 'Third': '3rd', 'Fourth': '4th', 'Fifth': '5th', 'Sixth': '6th', 'Seventh': '7th', 'Eighth': '8th', 'Ninth': '9th'}
 HORS = {'londres', 'bruxelles', 'newyork'}
 UA = {'User-Agent': 'MetropoleInTheAir (contact@metropoleintheair.com)'}
 def get(u):
@@ -22,6 +23,8 @@ def bonne_rue(adr, lu):
     """le nom de la rue demandée doit se retrouver dans le résultat (« rue Durantin, Montmartre » ne doit pas donner la rue Montmartre)"""
     a = mots(adr.split(',')[0]); return not a or len(a & mots(lu)) >= max(1, len(a) - 1)
 def cherche(ed, adr, c, comm, k=''):
+    if ed == 'newyork':  # OpenStreetMap écrit « 8th Avenue »
+        for x, y in ORD.items(): adr = re.sub(r'\b' + x + r' Avenue\b', y + ' Avenue', adr)
     adr = re.sub(r'\s*\(.*\)$', '', adr); num = re.match(r'\s*(\d+)', adr); mx = 12 if comm else 6
     villes = [c[0]] if comm else [ARR.get(k, 'Manhattan') + ', ' + VILLE[ed]] if ed == 'newyork' else [VILLE[ed]] if ed in HORS else [c[0], VILLE.get(ed, '')]
     for v in villes:
