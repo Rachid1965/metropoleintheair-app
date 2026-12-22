@@ -339,10 +339,13 @@ def main():
             print('::warning::', cle, 'téléphones non mis à jour :', e)
         try:  # numéros déjà trouvés lors d'un passage précédent : gardés si OpenStreetMap n'a pas répondu
             anc = json.load(open(os.path.join(OUT, cle + '.json'), encoding='utf-8'))['lieux']
-            A = {(x['n'], x['la'], x['lo']): x for x in anc}
+            A = {}  # même nom à moins de 400 m : les coordonnées Data ES bougent un peu d'un passage à l'autre
+            for x in anc:
+                if x.get('tel') or x.get('mail'):
+                    A.setdefault(x['n'], []).append(x)
             for p in d['lieux']:
-                o = A.get((p['n'], p['la'], p['lo']))
-                if o:
+                o = min(A.get(p['n'], []), key=lambda x: abs(x['la'] - p['la']) + abs(x['lo'] - p['lo']), default=None)
+                if o and abs(o['la'] - p['la']) < 0.004 and abs(o['lo'] - p['lo']) < 0.006:
                     for k in ('tel', 'mail'):
                         if not p.get(k) and o.get(k):
                             p[k] = o[k]
