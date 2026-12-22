@@ -2412,6 +2412,74 @@
      "Currys, arroces y mariscos del sur de Tailandia, ideal antes de un espectáculo. Bib Gourmand de la Guía Michelin.",
      40.7637,
      -73.9883
+    ],
+    [
+     "Kung Fu Little Steamed Buns Ramen",
+     "811 Eighth Avenue",
+     "Nouilles et petits plats asiatiques, Hell’s Kitchen. Bib Gourmand du Guide Michelin.",
+     "Noodles and small Asian dishes, Hell’s Kitchen. Michelin Guide Bib Gourmand.",
+     "Noedels en kleine Aziatische gerechten, Hell’s Kitchen. Bib Gourmand in de Michelingids.",
+     "Nudeln und kleine asiatische Gerichte, Hell’s Kitchen. Bib Gourmand im Guide Michelin.",
+     "Fideos y platillos asiáticos, Hell’s Kitchen. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ],
+    [
+     "Peppercorn Station",
+     "66 West 39th Street",
+     "Cuisine chinoise, Garment District. Bib Gourmand du Guide Michelin.",
+     "Chinese cooking, Garment District. Michelin Guide Bib Gourmand.",
+     "Chinese keuken, Garment District. Bib Gourmand in de Michelingids.",
+     "Chinesische Küche, Garment District. Bib Gourmand im Guide Michelin.",
+     "Cocina china, Garment District. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ]
+   ],
+   "flatiron": [
+    [
+     "HanGawi",
+     "12 East 32nd Street",
+     "Cuisine coréenne végétarienne, Koreatown. Bib Gourmand du Guide Michelin.",
+     "Vegetarian Korean cooking, Koreatown. Michelin Guide Bib Gourmand.",
+     "Vegetarische Koreaanse keuken, Koreatown. Bib Gourmand in de Michelingids.",
+     "Vegetarische koreanische Küche, Koreatown. Bib Gourmand im Guide Michelin.",
+     "Cocina coreana vegetariana, Koreatown. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ],
+    [
+     "Tonchin",
+     "13 West 36th Street",
+     "Cuisine japonaise, Koreatown. Bib Gourmand du Guide Michelin.",
+     "Japanese cooking, Koreatown. Michelin Guide Bib Gourmand.",
+     "Japanse keuken, Koreatown. Bib Gourmand in de Michelingids.",
+     "Japanische Küche, Koreatown. Bib Gourmand im Guide Michelin.",
+     "Cocina japonesa, Koreatown. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ],
+    [
+     "LenLen",
+     "40 East 20th Street",
+     "Cuisine thaïe, Flatiron. Bib Gourmand du Guide Michelin.",
+     "Thai cooking, Flatiron. Michelin Guide Bib Gourmand.",
+     "Thaise keuken, Flatiron. Bib Gourmand in de Michelingids.",
+     "Thailändische Küche, Flatiron. Bib Gourmand im Guide Michelin.",
+     "Cocina tailandesa, Flatiron. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ],
+    [
+     "La Dong",
+     "11 East 17th Street",
+     "Cuisine vietnamienne, Union Square. Bib Gourmand du Guide Michelin.",
+     "Vietnamese cooking, Union Square. Michelin Guide Bib Gourmand.",
+     "Vietnamese keuken, Union Square. Bib Gourmand in de Michelingids.",
+     "Vietnamesische Küche, Union Square. Bib Gourmand im Guide Michelin.",
+     "Cocina vietnamita, Union Square. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
     ]
    ],
    "uws": [
@@ -2436,6 +2504,17 @@
      "Cocina francesa contemporánea en una sala elegante. Una estrella en la Guía Michelin.",
      40.7812,
      -73.9769
+    ],
+    [
+     "Szechuan Gourmet",
+     "239 West 105th Street",
+     "Cuisine chinoise, Manhattan Valley. Sélection du Guide Michelin.",
+     "Chinese cooking, Manhattan Valley. Michelin Guide selection.",
+     "Chinese keuken, Manhattan Valley. Selectie van de Michelingids.",
+     "Chinesische Küche, Manhattan Valley. Auswahl des Guide Michelin.",
+     "Cocina china, Manhattan Valley. Selección de la Guía Michelin.",
+     null,
+     null
     ]
    ],
    "ues": [
@@ -2460,6 +2539,41 @@
      "La gran mesa francesa del Upper East Side. Una estrella en la Guía Michelin.",
      40.7668,
      -73.9676
+    ],
+    [
+     "Bohemian Spirit Restaurant",
+     "321 East 73rd Street",
+     "Cuisine tchèque, Yorkville. Bib Gourmand du Guide Michelin.",
+     "Czech cooking, Yorkville. Michelin Guide Bib Gourmand.",
+     "Tsjechische keuken, Yorkville. Bib Gourmand in de Michelingids.",
+     "Tschechische Küche, Yorkville. Bib Gourmand im Guide Michelin.",
+     "Cocina checa, Yorkville. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ]
+   ],
+   "harlem": [
+    [
+     "Melba’s",
+     "300 West 114th Street",
+     "Cuisine du sud des États-Unis, Harlem. Sélection du Guide Michelin.",
+     "Southern US cooking, Harlem. Michelin Guide selection.",
+     "Zuidelijke Amerikaanse keuken, Harlem. Selectie van de Michelingids.",
+     "Küche der Südstaaten, Harlem. Auswahl des Guide Michelin.",
+     "Cocina del sur de Estados Unidos, Harlem. Selección de la Guía Michelin.",
+     null,
+     null
+    ],
+    [
+     "Miss Mamie’s Spoonbread Too",
+     "366 West 110th Street",
+     "Cuisine du sud des États-Unis, Morningside Heights. Sélection du Guide Michelin.",
+     "Southern US cooking, Morningside Heights. Michelin Guide selection.",
+     "Zuidelijke Amerikaanse keuken, Morningside Heights. Selectie van de Michelingids.",
+     "Küche der Südstaaten, Morningside Heights. Auswahl des Guide Michelin.",
+     "Cocina del sur de Estados Unidos, Morningside Heights. Selección de la Guía Michelin.",
+     null,
+     null
     ]
    ],
    "village": [
@@ -2484,6 +2598,17 @@
      "Cocina callejera de Bangkok en un local animado. Bib Gourmand de la Guía Michelin.",
      40.7332,
      -73.9927
+    ],
+    [
+     "Laliko",
+     "80 Carmine Street",
+     "Cuisine géorgienne et d’Asie centrale, West Village. Bib Gourmand du Guide Michelin.",
+     "Georgian and Central Asian cooking, West Village. Michelin Guide Bib Gourmand.",
+     "Georgische en Centraal-Aziatische keuken, West Village. Bib Gourmand in de Michelingids.",
+     "Georgische und zentralasiatische Küche, West Village. Bib Gourmand im Guide Michelin.",
+     "Cocina georgiana y de Asia central, West Village. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
     ]
    ],
    "lower": [
@@ -2508,6 +2633,120 @@
      "El deli histórico del Lower East Side, famoso por su pastrami. Bib Gourmand de la Guía Michelin.",
      40.7223,
      -73.9874
+    ],
+    [
+     "8282",
+     "84 Stanton Street",
+     "Cuisine coréenne, Lower East Side. Bib Gourmand du Guide Michelin.",
+     "Korean cooking, Lower East Side. Michelin Guide Bib Gourmand.",
+     "Koreaanse keuken, Lower East Side. Bib Gourmand in de Michelingids.",
+     "Koreanische Küche, Lower East Side. Bib Gourmand im Guide Michelin.",
+     "Cocina coreana, Lower East Side. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ],
+    [
+     "Una Pizza Napoletana",
+     "175 Orchard Street",
+     "Pizzas napolitaines, Lower East Side. Bib Gourmand du Guide Michelin.",
+     "Neapolitan pizza, Lower East Side. Michelin Guide Bib Gourmand.",
+     "Napolitaanse pizza, Lower East Side. Bib Gourmand in de Michelingids.",
+     "Neapolitanische Pizza, Lower East Side. Bib Gourmand im Guide Michelin.",
+     "Pizzas napolitanas, Lower East Side. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ]
+   ],
+   "soho": [
+    [
+     "Thai Diner",
+     "186 Mott Street",
+     "Cuisine thaïe, Nolita. Bib Gourmand du Guide Michelin.",
+     "Thai cooking, Nolita. Michelin Guide Bib Gourmand.",
+     "Thaise keuken, Nolita. Bib Gourmand in de Michelingids.",
+     "Thailändische Küche, Nolita. Bib Gourmand im Guide Michelin.",
+     "Cocina tailandesa, Nolita. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ],
+    [
+     "Dim Sum Go Go",
+     "5 East Broadway",
+     "Dim sum et cuisine chinoise, Chinatown. Bib Gourmand du Guide Michelin.",
+     "Dim sum and Chinese cooking, Chinatown. Michelin Guide Bib Gourmand.",
+     "Dimsum en Chinese keuken, Chinatown. Bib Gourmand in de Michelingids.",
+     "Dim Sum und chinesische Küche, Chinatown. Bib Gourmand im Guide Michelin.",
+     "Dim sum y cocina china, Chinatown. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ],
+    [
+     "Pinch Chinese",
+     "177 Prince Street",
+     "Cuisine chinoise, SoHo. Bib Gourmand du Guide Michelin.",
+     "Chinese cooking, SoHo. Michelin Guide Bib Gourmand.",
+     "Chinese keuken, SoHo. Bib Gourmand in de Michelingids.",
+     "Chinesische Küche, SoHo. Bib Gourmand im Guide Michelin.",
+     "Cocina china, SoHo. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ],
+    [
+     "Nyonya",
+     "199 Grand Street",
+     "Cuisine malaisienne, Little Italy. Bib Gourmand du Guide Michelin.",
+     "Malaysian cooking, Little Italy. Michelin Guide Bib Gourmand.",
+     "Maleisische keuken, Little Italy. Bib Gourmand in de Michelingids.",
+     "Malaysische Küche, Little Italy. Bib Gourmand im Guide Michelin.",
+     "Cocina malasia, Little Italy. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ]
+   ],
+   "fidi": [
+    [
+     "Crown Shy",
+     "70 Pine Street",
+     "Cuisine contemporaine, Financial District. Une étoile au Guide Michelin.",
+     "Contemporary cooking, Financial District. One star in the Michelin Guide.",
+     "Eigentijdse keuken, Financial District. Eén ster in de Michelingids.",
+     "Zeitgenössische Küche, Financial District. Ein Stern im Guide Michelin.",
+     "Cocina contemporánea, Financial District. Una estrella en la Guía Michelin.",
+     null,
+     null
+    ],
+    [
+     "Maison Passerelle",
+     "1 Wall Street",
+     "Cuisine française, Financial District. Sélection du Guide Michelin.",
+     "French cooking, Financial District. Michelin Guide selection.",
+     "Franse keuken, Financial District. Selectie van de Michelingids.",
+     "Französische Küche, Financial District. Auswahl des Guide Michelin.",
+     "Cocina francesa, Financial District. Selección de la Guía Michelin.",
+     null,
+     null
+    ],
+    [
+     "Tamarind",
+     "99 Hudson Street",
+     "Cuisine indienne, Tribeca. Sélection du Guide Michelin.",
+     "Indian cooking, Tribeca. Michelin Guide selection.",
+     "Indiase keuken, Tribeca. Selectie van de Michelingids.",
+     "Indische Küche, Tribeca. Auswahl des Guide Michelin.",
+     "Cocina india, Tribeca. Selección de la Guía Michelin.",
+     null,
+     null
+    ],
+    [
+     "Manhatta",
+     "28 Liberty Street",
+     "Cuisine contemporaine, Financial District. Une étoile au Guide Michelin.",
+     "Contemporary cooking, Financial District. One star in the Michelin Guide.",
+     "Eigentijdse keuken, Financial District. Eén ster in de Michelingids.",
+     "Zeitgenössische Küche, Financial District. Ein Stern im Guide Michelin.",
+     "Cocina contemporánea, Financial District. Una estrella en la Guía Michelin.",
+     null,
+     null
     ]
    ],
    "williamsburg": [
@@ -2532,6 +2771,74 @@
      "Encuentro inesperado de las cocinas judía y japonesa. Bib Gourmand de la Guía Michelin.",
      40.7094,
      -73.9557
+    ],
+    [
+     "Balera",
+     "442 Graham Avenue",
+     "Cuisine italienne, Williamsburg. Bib Gourmand du Guide Michelin.",
+     "Italian cooking, Williamsburg. Michelin Guide Bib Gourmand.",
+     "Italiaanse keuken, Williamsburg. Bib Gourmand in de Michelingids.",
+     "Italienische Küche, Williamsburg. Bib Gourmand im Guide Michelin.",
+     "Cocina italiana, Williamsburg. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ],
+    [
+     "Border Town",
+     "189 Nassau Avenue",
+     "Cuisine mexicaine, Greenpoint. Bib Gourmand du Guide Michelin.",
+     "Mexican cooking, Greenpoint. Michelin Guide Bib Gourmand.",
+     "Mexicaanse keuken, Greenpoint. Bib Gourmand in de Michelingids.",
+     "Mexikanische Küche, Greenpoint. Bib Gourmand im Guide Michelin.",
+     "Cocina mexicana, Greenpoint. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ]
+   ],
+   "bushwick": [
+    [
+     "Roberta’s",
+     "261 Moore Street",
+     "Pizzas, Bushwick. Bib Gourmand du Guide Michelin.",
+     "Pizza, Bushwick. Michelin Guide Bib Gourmand.",
+     "Pizza, Bushwick. Bib Gourmand in de Michelingids.",
+     "Pizza, Bushwick. Bib Gourmand im Guide Michelin.",
+     "Pizzas, Bushwick. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ],
+    [
+     "Rolo’s",
+     "853 Onderdonk Avenue",
+     "Cuisine américaine, Ridgewood. Bib Gourmand du Guide Michelin.",
+     "American cooking, Ridgewood. Michelin Guide Bib Gourmand.",
+     "Amerikaanse keuken, Ridgewood. Bib Gourmand in de Michelingids.",
+     "Amerikanische Küche, Ridgewood. Bib Gourmand im Guide Michelin.",
+     "Cocina estadounidense, Ridgewood. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ],
+    [
+     "Sobre Masa",
+     "52 Harrison Place",
+     "Cuisine mexicaine, Bushwick. Bib Gourmand du Guide Michelin.",
+     "Mexican cooking, Bushwick. Michelin Guide Bib Gourmand.",
+     "Mexicaanse keuken, Bushwick. Bib Gourmand in de Michelingids.",
+     "Mexikanische Küche, Bushwick. Bib Gourmand im Guide Michelin.",
+     "Cocina mexicana, Bushwick. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ],
+    [
+     "Gordo’s Cantina",
+     "140 St. Nicholas Avenue",
+     "Cuisine mexicaine, Bushwick. Bib Gourmand du Guide Michelin.",
+     "Mexican cooking, Bushwick. Michelin Guide Bib Gourmand.",
+     "Mexicaanse keuken, Bushwick. Bib Gourmand in de Michelingids.",
+     "Mexikanische Küche, Bushwick. Bib Gourmand im Guide Michelin.",
+     "Cocina mexicana, Bushwick. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
     ]
    ],
    "dumbo": [
@@ -2556,6 +2863,17 @@
      "Cocina italiana reinventada con humor, en Gowanus. Bib Gourmand de la Guía Michelin.",
      40.6779,
      -73.9862
+    ],
+    [
+     "Hometown Bar B Que",
+     "454 Van Brunt Street",
+     "Viandes fumées et barbecue, Red Hook. Bib Gourmand du Guide Michelin.",
+     "Smoked meats and barbecue, Red Hook. Michelin Guide Bib Gourmand.",
+     "Gerookt vlees en barbecue, Red Hook. Bib Gourmand in de Michelingids.",
+     "Geräuchertes Fleisch und Barbecue, Red Hook. Bib Gourmand im Guide Michelin.",
+     "Carnes ahumadas y barbacoa, Red Hook. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
     ]
    ],
    "bam": [
@@ -2580,8 +2898,1124 @@
      "Cocina de Oriente Medio para compartir, en Park Slope. Bib Gourmand de la Guía Michelin.",
      40.6813,
      -73.9773
+    ],
+    [
+     "Vato",
+     "226 7th Avenue",
+     "Cuisine mexicaine, Park Slope. Bib Gourmand du Guide Michelin.",
+     "Mexican cooking, Park Slope. Michelin Guide Bib Gourmand.",
+     "Mexicaanse keuken, Park Slope. Bib Gourmand in de Michelingids.",
+     "Mexikanische Küche, Park Slope. Bib Gourmand im Guide Michelin.",
+     "Cocina mexicana, Park Slope. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ],
+    [
+     "Haenyeo",
+     "239 Fifth Avenue",
+     "Cuisine coréenne, Park Slope. Bib Gourmand du Guide Michelin.",
+     "Korean cooking, Park Slope. Michelin Guide Bib Gourmand.",
+     "Koreaanse keuken, Park Slope. Bib Gourmand in de Michelingids.",
+     "Koreanische Küche, Park Slope. Bib Gourmand im Guide Michelin.",
+     "Cocina coreana, Park Slope. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ]
+   ],
+   "crown": [
+    [
+     "Chavela’s",
+     "736 Franklin Avenue",
+     "Cuisine mexicaine, Crown Heights. Bib Gourmand du Guide Michelin.",
+     "Mexican cooking, Crown Heights. Michelin Guide Bib Gourmand.",
+     "Mexicaanse keuken, Crown Heights. Bib Gourmand in de Michelingids.",
+     "Mexikanische Küche, Crown Heights. Bib Gourmand im Guide Michelin.",
+     "Cocina mexicana, Crown Heights. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ],
+    [
+     "Bong",
+     "724 Sterling Place",
+     "Cuisine cambodgienne, Crown Heights. Bib Gourmand du Guide Michelin.",
+     "Cambodian cooking, Crown Heights. Michelin Guide Bib Gourmand.",
+     "Cambodjaanse keuken, Crown Heights. Bib Gourmand in de Michelingids.",
+     "Kambodschanische Küche, Crown Heights. Bib Gourmand im Guide Michelin.",
+     "Cocina camboyana, Crown Heights. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ],
+    [
+     "Speedy Romeo",
+     "376 Classon Avenue",
+     "Pizzas, Clinton Hill. Bib Gourmand du Guide Michelin.",
+     "Pizza, Clinton Hill. Michelin Guide Bib Gourmand.",
+     "Pizza, Clinton Hill. Bib Gourmand in de Michelingids.",
+     "Pizza, Clinton Hill. Bib Gourmand im Guide Michelin.",
+     "Pizzas, Clinton Hill. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ],
+    [
+     "Olmo",
+     "103 Saratoga Avenue",
+     "Cuisine mexicaine, Bedford-Stuyvesant. Bib Gourmand du Guide Michelin.",
+     "Mexican cooking, Bedford-Stuyvesant. Michelin Guide Bib Gourmand.",
+     "Mexicaanse keuken, Bedford-Stuyvesant. Bib Gourmand in de Michelingids.",
+     "Mexikanische Küche, Bedford-Stuyvesant. Bib Gourmand im Guide Michelin.",
+     "Cocina mexicana, Bedford-Stuyvesant. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ]
+   ],
+   "bayridge": [
+    [
+     "Tanoreen",
+     "7523 Third Avenue",
+     "Cuisine du Moyen-Orient, Bay Ridge. Bib Gourmand du Guide Michelin.",
+     "Middle Eastern cooking, Bay Ridge. Michelin Guide Bib Gourmand.",
+     "Midden-Oosterse keuken, Bay Ridge. Bib Gourmand in de Michelingids.",
+     "Nahöstliche Küche, Bay Ridge. Bib Gourmand im Guide Michelin.",
+     "Cocina de Oriente Medio, Bay Ridge. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ],
+    [
+     "Yemenat",
+     "7721 5th Avenue",
+     "Cuisine du Moyen-Orient, Bay Ridge. Bib Gourmand du Guide Michelin.",
+     "Middle Eastern cooking, Bay Ridge. Michelin Guide Bib Gourmand.",
+     "Midden-Oosterse keuken, Bay Ridge. Bib Gourmand in de Michelingids.",
+     "Nahöstliche Küche, Bay Ridge. Bib Gourmand im Guide Michelin.",
+     "Cocina de Oriente Medio, Bay Ridge. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ],
+    [
+     "Chuan Tian Xia",
+     "5502 7th Avenue",
+     "Cuisine chinoise, Sunset Park. Bib Gourmand du Guide Michelin.",
+     "Chinese cooking, Sunset Park. Michelin Guide Bib Gourmand.",
+     "Chinese keuken, Sunset Park. Bib Gourmand in de Michelingids.",
+     "Chinesische Küche, Sunset Park. Bib Gourmand im Guide Michelin.",
+     "Cocina china, Sunset Park. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ]
+   ],
+   "coney": [
+    [
+     "Nathan’s Famous",
+     "1310 Surf Avenue",
+     "Les hot-dogs historiques de Coney Island, au même coin de rue depuis 1916.",
+     "Coney Island’s historic hot dogs, on the same corner since 1916.",
+     "De historische hotdogs van Coney Island, sinds 1916 op dezelfde hoek.",
+     "Die historischen Hotdogs von Coney Island, seit 1916 an derselben Ecke.",
+     "Los históricos perritos calientes de Coney Island, en la misma esquina desde 1916.",
+     null,
+     null
+    ],
+    [
+     "Gargiulo’s",
+     "2911 West 15th Street",
+     "Cuisine napolitaine dans une grande salle ouverte depuis 1907. Fermé le mardi.",
+     "Neapolitan cooking in a grand dining room open since 1907. Closed Tuesday.",
+     "Napolitaanse keuken in een grote zaal, open sinds 1907. Dinsdag gesloten.",
+     "Neapolitanische Küche in einem großen Saal, seit 1907 geöffnet. Dienstags geschlossen.",
+     "Cocina napolitana en un gran salón abierto desde 1907. Cierra el martes.",
+     null,
+     null
+    ]
+   ],
+   "lic": [
+    [
+     "Hupo",
+     "1007 50th Avenue",
+     "Cuisine chinoise, Long Island City. Bib Gourmand du Guide Michelin.",
+     "Chinese cooking, Long Island City. Michelin Guide Bib Gourmand.",
+     "Chinese keuken, Long Island City. Bib Gourmand in de Michelingids.",
+     "Chinesische Küche, Long Island City. Bib Gourmand im Guide Michelin.",
+     "Cocina china, Long Island City. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ],
+    [
+     "Casa Enrique",
+     "5-48 49th Avenue",
+     "Cuisine mexicaine, Long Island City. Sélection du Guide Michelin.",
+     "Mexican cooking, Long Island City. Michelin Guide selection.",
+     "Mexicaanse keuken, Long Island City. Selectie van de Michelingids.",
+     "Mexikanische Küche, Long Island City. Auswahl des Guide Michelin.",
+     "Cocina mexicana, Long Island City. Selección de la Guía Michelin.",
+     null,
+     null
+    ],
+    [
+     "Levant",
+     "25-64 Steinway Street",
+     "Cuisine du Moyen-Orient, Astoria. Sélection du Guide Michelin.",
+     "Middle Eastern cooking, Astoria. Michelin Guide selection.",
+     "Midden-Oosterse keuken, Astoria. Selectie van de Michelingids.",
+     "Nahöstliche Küche, Astoria. Auswahl des Guide Michelin.",
+     "Cocina de Oriente Medio, Astoria. Selección de la Guía Michelin.",
+     null,
+     null
+    ],
+    [
+     "Meju",
+     "5-28 49th Avenue",
+     "Cuisine coréenne, Long Island City. Une étoile au Guide Michelin.",
+     "Korean cooking, Long Island City. One star in the Michelin Guide.",
+     "Koreaanse keuken, Long Island City. Eén ster in de Michelingids.",
+     "Koreanische Küche, Long Island City. Ein Stern im Guide Michelin.",
+     "Cocina coreana, Long Island City. Una estrella en la Guía Michelin.",
+     null,
+     null
+    ]
+   ],
+   "jackson": [
+    [
+     "Phayul",
+     "37-59 74th Street",
+     "Cuisine tibétaine, Jackson Heights. Bib Gourmand du Guide Michelin.",
+     "Tibetan cooking, Jackson Heights. Michelin Guide Bib Gourmand.",
+     "Tibetaanse keuken, Jackson Heights. Bib Gourmand in de Michelingids.",
+     "Tibetische Küche, Jackson Heights. Bib Gourmand im Guide Michelin.",
+     "Cocina tibetana, Jackson Heights. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ],
+    [
+     "Zaab Zaab",
+     "76-04 Woodside Avenue",
+     "Cuisine thaïe, Elmhurst. Bib Gourmand du Guide Michelin.",
+     "Thai cooking, Elmhurst. Michelin Guide Bib Gourmand.",
+     "Thaise keuken, Elmhurst. Bib Gourmand in de Michelingids.",
+     "Thailändische Küche, Elmhurst. Bib Gourmand im Guide Michelin.",
+     "Cocina tailandesa, Elmhurst. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ],
+    [
+     "SaRanRom Thai",
+     "81-10 Broadway",
+     "Cuisine thaïe, Elmhurst. Bib Gourmand du Guide Michelin.",
+     "Thai cooking, Elmhurst. Michelin Guide Bib Gourmand.",
+     "Thaise keuken, Elmhurst. Bib Gourmand in de Michelingids.",
+     "Thailändische Küche, Elmhurst. Bib Gourmand im Guide Michelin.",
+     "Cocina tailandesa, Elmhurst. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ],
+    [
+     "Cardamom",
+     "43-45 43rd Street",
+     "Cuisine indienne, Sunnyside. Bib Gourmand du Guide Michelin.",
+     "Indian cooking, Sunnyside. Michelin Guide Bib Gourmand.",
+     "Indiase keuken, Sunnyside. Bib Gourmand in de Michelingids.",
+     "Indische Küche, Sunnyside. Bib Gourmand im Guide Michelin.",
+     "Cocina india, Sunnyside. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ]
+   ],
+   "flushing": [
+    [
+     "Alley 41",
+     "136-45 41st Avenue",
+     "Cuisine chinoise, Flushing. Bib Gourmand du Guide Michelin.",
+     "Chinese cooking, Flushing. Michelin Guide Bib Gourmand.",
+     "Chinese keuken, Flushing. Bib Gourmand in de Michelingids.",
+     "Chinesische Küche, Flushing. Bib Gourmand im Guide Michelin.",
+     "Cocina china, Flushing. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ],
+    [
+     "Jiang Nan",
+     "133-42 39th Avenue",
+     "Cuisine chinoise, Flushing. Bib Gourmand du Guide Michelin.",
+     "Chinese cooking, Flushing. Michelin Guide Bib Gourmand.",
+     "Chinese keuken, Flushing. Bib Gourmand in de Michelingids.",
+     "Chinesische Küche, Flushing. Bib Gourmand im Guide Michelin.",
+     "Cocina china, Flushing. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ],
+    [
+     "Legend of Taste",
+     "2002 Utopia Parkway",
+     "Cuisine chinoise, Whitestone. Bib Gourmand du Guide Michelin.",
+     "Chinese cooking, Whitestone. Michelin Guide Bib Gourmand.",
+     "Chinese keuken, Whitestone. Bib Gourmand in de Michelingids.",
+     "Chinesische Küche, Whitestone. Bib Gourmand im Guide Michelin.",
+     "Cocina china, Whitestone. Bib Gourmand de la Guía Michelin.",
+     null,
+     null
+    ]
+   ],
+   "bronx": [
+    [
+     "Tra Di Noi",
+     "622 East 187th Street",
+     "Cuisine italienne, Arthur Avenue. Sélection du Guide Michelin.",
+     "Italian cooking, Arthur Avenue. Michelin Guide selection.",
+     "Italiaanse keuken, Arthur Avenue. Selectie van de Michelingids.",
+     "Italienische Küche, Arthur Avenue. Auswahl des Guide Michelin.",
+     "Cocina italiana, Arthur Avenue. Selección de la Guía Michelin.",
+     null,
+     null
+    ],
+    [
+     "Çka Ka Qëllu",
+     "2321 Hughes Avenue",
+     "Cuisine des Balkans, Arthur Avenue. Sélection du Guide Michelin.",
+     "Balkan cooking, Arthur Avenue. Michelin Guide selection.",
+     "Keuken van de Balkan, Arthur Avenue. Selectie van de Michelingids.",
+     "Küche vom Balkan, Arthur Avenue. Auswahl des Guide Michelin.",
+     "Cocina de los Balcanes, Arthur Avenue. Selección de la Guía Michelin.",
+     null,
+     null
+    ],
+    [
+     "Patricia’s",
+     "1082 Morris Park Avenue",
+     "Cuisine italo-américaine, Morris Park. Sélection du Guide Michelin.",
+     "Italian-American cooking, Morris Park. Michelin Guide selection.",
+     "Italiaans-Amerikaanse keuken, Morris Park. Selectie van de Michelingids.",
+     "Italoamerikanische Küche, Morris Park. Auswahl des Guide Michelin.",
+     "Cocina italoamericana, Morris Park. Selección de la Guía Michelin.",
+     null,
+     null
+    ],
+    [
+     "Seis Vecinos",
+     "640 Prospect Avenue",
+     "Cuisine latino-américaine. Sélection du Guide Michelin.",
+     "Latin American cooking. Michelin Guide selection.",
+     "Latijns-Amerikaanse keuken. Selectie van de Michelingids.",
+     "Lateinamerikanische Küche. Auswahl des Guide Michelin.",
+     "Cocina latinoamericana. Selección de la Guía Michelin.",
+     null,
+     null
     ]
    ]
+  },
+  "suivante": {
+   "du": "2027-01-04",
+   "au": "2027-01-17",
+   "C": {
+    "midtown": [
+     [
+      "Danji",
+      "346 West 52nd Street",
+      "Petites assiettes coréennes à partager, à deux pas des théâtres. Bib Gourmand du Guide Michelin.",
+      "Korean small plates to share, close to the theatres. Michelin Guide Bib Gourmand.",
+      "Koreaanse gerechtjes om te delen, vlak bij de theaters. Bib Gourmand in de Michelingids.",
+      "Koreanische Teller zum Teilen, nahe den Theatern. Bib Gourmand im Guide Michelin.",
+      "Platillos coreanos para compartir, cerca de los teatros. Bib Gourmand de la Guía Michelin.",
+      40.7644,
+      -73.9865
+     ],
+     [
+      "Chalong Southern Thai",
+      "749 9th Avenue",
+      "Cuisine du sud de la Thaïlande : currys, riz et fruits de mer, pratique avant un spectacle. Bib Gourmand du Guide Michelin.",
+      "Southern Thai curries, rice dishes and seafood, handy before a show. Michelin Guide Bib Gourmand.",
+      "Zuid-Thaise curry’s, rijst en zeevruchten, handig voor een voorstelling. Bib Gourmand in de Michelingids.",
+      "Südthailändische Currys, Reis und Meeresfrüchte, praktisch vor einer Show. Bib Gourmand im Guide Michelin.",
+      "Currys, arroces y mariscos del sur de Tailandia, ideal antes de un espectáculo. Bib Gourmand de la Guía Michelin.",
+      40.7637,
+      -73.9883
+     ],
+     [
+      "Kung Fu Little Steamed Buns Ramen",
+      "811 Eighth Avenue",
+      "Nouilles et petits plats asiatiques, Hell’s Kitchen. Bib Gourmand du Guide Michelin.",
+      "Noodles and small Asian dishes, Hell’s Kitchen. Michelin Guide Bib Gourmand.",
+      "Noedels en kleine Aziatische gerechten, Hell’s Kitchen. Bib Gourmand in de Michelingids.",
+      "Nudeln und kleine asiatische Gerichte, Hell’s Kitchen. Bib Gourmand im Guide Michelin.",
+      "Fideos y platillos asiáticos, Hell’s Kitchen. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Peppercorn Station",
+      "66 West 39th Street",
+      "Cuisine chinoise, Garment District. Bib Gourmand du Guide Michelin.",
+      "Chinese cooking, Garment District. Michelin Guide Bib Gourmand.",
+      "Chinese keuken, Garment District. Bib Gourmand in de Michelingids.",
+      "Chinesische Küche, Garment District. Bib Gourmand im Guide Michelin.",
+      "Cocina china, Garment District. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ]
+    ],
+    "flatiron": [
+     [
+      "Coqodaq",
+      "12 East 22nd Street",
+      "Cuisine coréenne, Flatiron. Bib Gourmand du Guide Michelin.",
+      "Korean cooking, Flatiron. Michelin Guide Bib Gourmand.",
+      "Koreaanse keuken, Flatiron. Bib Gourmand in de Michelingids.",
+      "Koreanische Küche, Flatiron. Bib Gourmand im Guide Michelin.",
+      "Cocina coreana, Flatiron. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "HanGawi",
+      "12 East 32nd Street",
+      "Cuisine coréenne végétarienne, Koreatown. Bib Gourmand du Guide Michelin.",
+      "Vegetarian Korean cooking, Koreatown. Michelin Guide Bib Gourmand.",
+      "Vegetarische Koreaanse keuken, Koreatown. Bib Gourmand in de Michelingids.",
+      "Vegetarische koreanische Küche, Koreatown. Bib Gourmand im Guide Michelin.",
+      "Cocina coreana vegetariana, Koreatown. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Tonchin",
+      "13 West 36th Street",
+      "Cuisine japonaise, Koreatown. Bib Gourmand du Guide Michelin.",
+      "Japanese cooking, Koreatown. Michelin Guide Bib Gourmand.",
+      "Japanse keuken, Koreatown. Bib Gourmand in de Michelingids.",
+      "Japanische Küche, Koreatown. Bib Gourmand im Guide Michelin.",
+      "Cocina japonesa, Koreatown. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "LenLen",
+      "40 East 20th Street",
+      "Cuisine thaïe, Flatiron. Bib Gourmand du Guide Michelin.",
+      "Thai cooking, Flatiron. Michelin Guide Bib Gourmand.",
+      "Thaise keuken, Flatiron. Bib Gourmand in de Michelingids.",
+      "Thailändische Küche, Flatiron. Bib Gourmand im Guide Michelin.",
+      "Cocina tailandesa, Flatiron. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ]
+    ],
+    "uws": [
+     [
+      "Covacha",
+      "368 Columbus Avenue",
+      "Table mexicaine chaleureuse et colorée, près du musée d’Histoire naturelle. Bib Gourmand du Guide Michelin.",
+      "Warm, colourful Mexican restaurant near the Natural History Museum. Michelin Guide Bib Gourmand.",
+      "Warm en kleurrijk Mexicaans restaurant bij het natuurhistorisch museum. Bib Gourmand in de Michelingids.",
+      "Herzliches, farbenfrohes mexikanisches Restaurant nahe dem Naturkundemuseum. Bib Gourmand im Guide Michelin.",
+      "Mesa mexicana cálida y colorida, cerca del museo de Historia Natural. Bib Gourmand de la Guía Michelin.",
+      40.7803,
+      -73.9763
+     ],
+     [
+      "Essential by Christophe",
+      "103 West 77th Street",
+      "Cuisine française contemporaine dans une salle élégante. Une étoile au Guide Michelin.",
+      "Contemporary French cooking in an elegant dining room. One star in the Michelin Guide.",
+      "Eigentijdse Franse keuken in een elegante zaal. Eén ster in de Michelingids.",
+      "Zeitgenössische französische Küche in elegantem Rahmen. Ein Stern im Guide Michelin.",
+      "Cocina francesa contemporánea en una sala elegante. Una estrella en la Guía Michelin.",
+      40.7812,
+      -73.9769
+     ],
+     [
+      "Szechuan Gourmet",
+      "239 West 105th Street",
+      "Cuisine chinoise, Manhattan Valley. Sélection du Guide Michelin.",
+      "Chinese cooking, Manhattan Valley. Michelin Guide selection.",
+      "Chinese keuken, Manhattan Valley. Selectie van de Michelingids.",
+      "Chinesische Küche, Manhattan Valley. Auswahl des Guide Michelin.",
+      "Cocina china, Manhattan Valley. Selección de la Guía Michelin.",
+      null,
+      null
+     ]
+    ],
+    "ues": [
+     [
+      "Lungi",
+      "1136 First Avenue",
+      "Cuisine du sud de l’Inde et du Sri Lanka. Bib Gourmand du Guide Michelin.",
+      "South Indian and Sri Lankan cooking. Michelin Guide Bib Gourmand.",
+      "Zuid-Indiase en Sri Lankaanse keuken. Bib Gourmand in de Michelingids.",
+      "Südindische und sri-lankische Küche. Bib Gourmand im Guide Michelin.",
+      "Cocina del sur de la India y de Sri Lanka. Bib Gourmand de la Guía Michelin.",
+      40.7614,
+      -73.9609
+     ],
+     [
+      "Daniel",
+      "60 East 65th Street",
+      "La grande table française de l’Upper East Side. Une étoile au Guide Michelin.",
+      "The Upper East Side’s grand French restaurant. One star in the Michelin Guide.",
+      "Het grote Franse restaurant van de Upper East Side. Eén ster in de Michelingids.",
+      "Das große französische Restaurant der Upper East Side. Ein Stern im Guide Michelin.",
+      "La gran mesa francesa del Upper East Side. Una estrella en la Guía Michelin.",
+      40.7668,
+      -73.9676
+     ],
+     [
+      "Bohemian Spirit Restaurant",
+      "321 East 73rd Street",
+      "Cuisine tchèque, Yorkville. Bib Gourmand du Guide Michelin.",
+      "Czech cooking, Yorkville. Michelin Guide Bib Gourmand.",
+      "Tsjechische keuken, Yorkville. Bib Gourmand in de Michelingids.",
+      "Tschechische Küche, Yorkville. Bib Gourmand im Guide Michelin.",
+      "Cocina checa, Yorkville. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ]
+    ],
+    "harlem": [
+     [
+      "Melba’s",
+      "300 West 114th Street",
+      "Cuisine du sud des États-Unis, Harlem. Sélection du Guide Michelin.",
+      "Southern US cooking, Harlem. Michelin Guide selection.",
+      "Zuidelijke Amerikaanse keuken, Harlem. Selectie van de Michelingids.",
+      "Küche der Südstaaten, Harlem. Auswahl des Guide Michelin.",
+      "Cocina del sur de Estados Unidos, Harlem. Selección de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Miss Mamie’s Spoonbread Too",
+      "366 West 110th Street",
+      "Cuisine du sud des États-Unis, Morningside Heights. Sélection du Guide Michelin.",
+      "Southern US cooking, Morningside Heights. Michelin Guide selection.",
+      "Zuidelijke Amerikaanse keuken, Morningside Heights. Selectie van de Michelingids.",
+      "Küche der Südstaaten, Morningside Heights. Auswahl des Guide Michelin.",
+      "Cocina del sur de Estados Unidos, Morningside Heights. Selección de la Guía Michelin.",
+      null,
+      null
+     ]
+    ],
+    "village": [
+     [
+      "Nami Nori",
+      "33 Carmine Street",
+      "Temakis ouverts et créatifs, dans un décor épuré. Bib Gourmand du Guide Michelin.",
+      "Creative open hand rolls in a minimalist setting. Michelin Guide Bib Gourmand.",
+      "Creatieve open handrolls in een strak interieur. Bib Gourmand in de Michelingids.",
+      "Kreative offene Hand Rolls in schlichtem Ambiente. Bib Gourmand im Guide Michelin.",
+      "Temakis abiertos y creativos en un local minimalista. Bib Gourmand de la Guía Michelin.",
+      40.7304,
+      -74.0029
+     ],
+     [
+      "Pranakhon",
+      "88 University Place",
+      "Cuisine de rue de Bangkok, dans une salle animée. Bib Gourmand du Guide Michelin.",
+      "Bangkok street food in a lively room. Michelin Guide Bib Gourmand.",
+      "Streetfood uit Bangkok in een levendige zaak. Bib Gourmand in de Michelingids.",
+      "Streetfood aus Bangkok in lebhaftem Lokal. Bib Gourmand im Guide Michelin.",
+      "Cocina callejera de Bangkok en un local animado. Bib Gourmand de la Guía Michelin.",
+      40.7332,
+      -73.9927
+     ],
+     [
+      "Laliko",
+      "80 Carmine Street",
+      "Cuisine géorgienne et d’Asie centrale, West Village. Bib Gourmand du Guide Michelin.",
+      "Georgian and Central Asian cooking, West Village. Michelin Guide Bib Gourmand.",
+      "Georgische en Centraal-Aziatische keuken, West Village. Bib Gourmand in de Michelingids.",
+      "Georgische und zentralasiatische Küche, West Village. Bib Gourmand im Guide Michelin.",
+      "Cocina georgiana y de Asia central, West Village. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ]
+    ],
+    "lower": [
+     [
+      "Russ & Daughters Cafe",
+      "127 Orchard Street",
+      "Poissons fumés et spécialités juives, Lower East Side. Bib Gourmand du Guide Michelin.",
+      "Smoked fish and Jewish specialities, Lower East Side. Michelin Guide Bib Gourmand.",
+      "Gerookte vis en Joodse specialiteiten, Lower East Side. Bib Gourmand in de Michelingids.",
+      "Räucherfisch und jüdische Spezialitäten, Lower East Side. Bib Gourmand im Guide Michelin.",
+      "Pescados ahumados y especialidades judías, Lower East Side. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Momofuku Noodle Bar",
+      "171 First Avenue",
+      "Nouilles et petits plats asiatiques, East Village. Bib Gourmand du Guide Michelin.",
+      "Noodles and small Asian dishes, East Village. Michelin Guide Bib Gourmand.",
+      "Noedels en kleine Aziatische gerechten, East Village. Bib Gourmand in de Michelingids.",
+      "Nudeln und kleine asiatische Gerichte, East Village. Bib Gourmand im Guide Michelin.",
+      "Fideos y platillos asiáticos, East Village. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Bánh Anh Em",
+      "99 Third Avenue",
+      "Cuisine vietnamienne, East Village. Bib Gourmand du Guide Michelin.",
+      "Vietnamese cooking, East Village. Michelin Guide Bib Gourmand.",
+      "Vietnamese keuken, East Village. Bib Gourmand in de Michelingids.",
+      "Vietnamesische Küche, East Village. Bib Gourmand im Guide Michelin.",
+      "Cocina vietnamita, East Village. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Dhamaka",
+      "119 Delancey Street",
+      "Cuisine indienne, Lower East Side. Bib Gourmand du Guide Michelin.",
+      "Indian cooking, Lower East Side. Michelin Guide Bib Gourmand.",
+      "Indiase keuken, Lower East Side. Bib Gourmand in de Michelingids.",
+      "Indische Küche, Lower East Side. Bib Gourmand im Guide Michelin.",
+      "Cocina india, Lower East Side. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ]
+    ],
+    "soho": [
+     [
+      "Tolo",
+      "28 Canal Street",
+      "Cuisine chinoise, Chinatown. Bib Gourmand du Guide Michelin.",
+      "Chinese cooking, Chinatown. Michelin Guide Bib Gourmand.",
+      "Chinese keuken, Chinatown. Bib Gourmand in de Michelingids.",
+      "Chinesische Küche, Chinatown. Bib Gourmand im Guide Michelin.",
+      "Cocina china, Chinatown. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Potluck Club",
+      "133 Chrystie Street",
+      "Cuisine chinoise, Lower East Side. Bib Gourmand du Guide Michelin.",
+      "Chinese cooking, Lower East Side. Michelin Guide Bib Gourmand.",
+      "Chinese keuken, Lower East Side. Bib Gourmand in de Michelingids.",
+      "Chinesische Küche, Lower East Side. Bib Gourmand im Guide Michelin.",
+      "Cocina china, Lower East Side. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Cervo’s",
+      "43 Canal Street",
+      "Cuisine espagnole, Dimes Square. Bib Gourmand du Guide Michelin.",
+      "Spanish cooking, Dimes Square. Michelin Guide Bib Gourmand.",
+      "Spaanse keuken, Dimes Square. Bib Gourmand in de Michelingids.",
+      "Spanische Küche, Dimes Square. Bib Gourmand im Guide Michelin.",
+      "Cocina española, Dimes Square. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Bridges",
+      "9 Chatham Square",
+      "Cuisine contemporaine, Chinatown. Une étoile au Guide Michelin.",
+      "Contemporary cooking, Chinatown. One star in the Michelin Guide.",
+      "Eigentijdse keuken, Chinatown. Eén ster in de Michelingids.",
+      "Zeitgenössische Küche, Chinatown. Ein Stern im Guide Michelin.",
+      "Cocina contemporánea, Chinatown. Una estrella en la Guía Michelin.",
+      null,
+      null
+     ]
+    ],
+    "fidi": [
+     [
+      "Crown Shy",
+      "70 Pine Street",
+      "Cuisine contemporaine, Financial District. Une étoile au Guide Michelin.",
+      "Contemporary cooking, Financial District. One star in the Michelin Guide.",
+      "Eigentijdse keuken, Financial District. Eén ster in de Michelingids.",
+      "Zeitgenössische Küche, Financial District. Ein Stern im Guide Michelin.",
+      "Cocina contemporánea, Financial District. Una estrella en la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Maison Passerelle",
+      "1 Wall Street",
+      "Cuisine française, Financial District. Sélection du Guide Michelin.",
+      "French cooking, Financial District. Michelin Guide selection.",
+      "Franse keuken, Financial District. Selectie van de Michelingids.",
+      "Französische Küche, Financial District. Auswahl des Guide Michelin.",
+      "Cocina francesa, Financial District. Selección de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Tamarind",
+      "99 Hudson Street",
+      "Cuisine indienne, Tribeca. Sélection du Guide Michelin.",
+      "Indian cooking, Tribeca. Michelin Guide selection.",
+      "Indiase keuken, Tribeca. Selectie van de Michelingids.",
+      "Indische Küche, Tribeca. Auswahl des Guide Michelin.",
+      "Cocina india, Tribeca. Selección de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Manhatta",
+      "28 Liberty Street",
+      "Cuisine contemporaine, Financial District. Une étoile au Guide Michelin.",
+      "Contemporary cooking, Financial District. One star in the Michelin Guide.",
+      "Eigentijdse keuken, Financial District. Eén ster in de Michelingids.",
+      "Zeitgenössische Küche, Financial District. Ein Stern im Guide Michelin.",
+      "Cocina contemporánea, Financial District. Una estrella en la Guía Michelin.",
+      null,
+      null
+     ]
+    ],
+    "williamsburg": [
+     [
+      "Win Son",
+      "159 Graham Avenue",
+      "Cuisine taïwanaise revisitée, East Williamsburg. Bib Gourmand du Guide Michelin.",
+      "Modern Taiwanese cooking, East Williamsburg. Michelin Guide Bib Gourmand.",
+      "Moderne Taiwanese keuken, East Williamsburg. Bib Gourmand in de Michelingids.",
+      "Moderne taiwanische Küche, East Williamsburg. Bib Gourmand im Guide Michelin.",
+      "Cocina taiwanesa actual, East Williamsburg. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Pierozek",
+      "592 Manhattan Avenue",
+      "Cuisine polonaise, Greenpoint. Bib Gourmand du Guide Michelin.",
+      "Polish cooking, Greenpoint. Michelin Guide Bib Gourmand.",
+      "Poolse keuken, Greenpoint. Bib Gourmand in de Michelingids.",
+      "Polnische Küche, Greenpoint. Bib Gourmand im Guide Michelin.",
+      "Cocina polaca, Greenpoint. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Taqueria El Chato",
+      "620 Manhattan Avenue",
+      "Cuisine mexicaine, Greenpoint. Bib Gourmand du Guide Michelin.",
+      "Mexican cooking, Greenpoint. Michelin Guide Bib Gourmand.",
+      "Mexicaanse keuken, Greenpoint. Bib Gourmand in de Michelingids.",
+      "Mexikanische Küche, Greenpoint. Bib Gourmand im Guide Michelin.",
+      "Cocina mexicana, Greenpoint. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Bonnie’s",
+      "398 Manhattan Avenue",
+      "Cuisine cantonaise à l’américaine, généreuse et ludique. Bib Gourmand du Guide Michelin.",
+      "Generous, playful Cantonese-American cooking. Michelin Guide Bib Gourmand.",
+      "Royale, speelse Kantonees-Amerikaanse keuken. Bib Gourmand in de Michelingids.",
+      "Großzügige, verspielte kantonesisch-amerikanische Küche. Bib Gourmand im Guide Michelin.",
+      "Cocina cantonesa-estadounidense generosa y divertida. Bib Gourmand de la Guía Michelin.",
+      40.7168,
+      -73.9464
+     ]
+    ],
+    "bushwick": [
+     [
+      "Roberta’s",
+      "261 Moore Street",
+      "Pizzas, Bushwick. Bib Gourmand du Guide Michelin.",
+      "Pizza, Bushwick. Michelin Guide Bib Gourmand.",
+      "Pizza, Bushwick. Bib Gourmand in de Michelingids.",
+      "Pizza, Bushwick. Bib Gourmand im Guide Michelin.",
+      "Pizzas, Bushwick. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Rolo’s",
+      "853 Onderdonk Avenue",
+      "Cuisine américaine, Ridgewood. Bib Gourmand du Guide Michelin.",
+      "American cooking, Ridgewood. Michelin Guide Bib Gourmand.",
+      "Amerikaanse keuken, Ridgewood. Bib Gourmand in de Michelingids.",
+      "Amerikanische Küche, Ridgewood. Bib Gourmand im Guide Michelin.",
+      "Cocina estadounidense, Ridgewood. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Sobre Masa",
+      "52 Harrison Place",
+      "Cuisine mexicaine, Bushwick. Bib Gourmand du Guide Michelin.",
+      "Mexican cooking, Bushwick. Michelin Guide Bib Gourmand.",
+      "Mexicaanse keuken, Bushwick. Bib Gourmand in de Michelingids.",
+      "Mexikanische Küche, Bushwick. Bib Gourmand im Guide Michelin.",
+      "Cocina mexicana, Bushwick. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Gordo’s Cantina",
+      "140 St. Nicholas Avenue",
+      "Cuisine mexicaine, Bushwick. Bib Gourmand du Guide Michelin.",
+      "Mexican cooking, Bushwick. Michelin Guide Bib Gourmand.",
+      "Mexicaanse keuken, Bushwick. Bib Gourmand in de Michelingids.",
+      "Mexikanische Küche, Bushwick. Bib Gourmand im Guide Michelin.",
+      "Cocina mexicana, Bushwick. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ]
+    ],
+    "dumbo": [
+     [
+      "Untable",
+      "529 Henry Street",
+      "Petite salle thaïe de Cobble Hill, connue pour son riz sauté très relevé. Bib Gourmand du Guide Michelin.",
+      "Cosy Thai spot in Cobble Hill, known for its fiery fried rice. Michelin Guide Bib Gourmand.",
+      "Knus Thais adresje in Cobble Hill, bekend om zijn pittige gebakken rijst. Bib Gourmand in de Michelingids.",
+      "Gemütliches Thai-Lokal in Cobble Hill, bekannt für feurigen gebratenen Reis. Bib Gourmand im Guide Michelin.",
+      "Pequeño tailandés de Cobble Hill, conocido por su arroz frito muy picante. Bib Gourmand de la Guía Michelin.",
+      40.6833,
+      -73.9995
+     ],
+     [
+      "Café Mars",
+      "272 3rd Avenue",
+      "Cuisine italienne revisitée avec humour, à Gowanus. Bib Gourmand du Guide Michelin.",
+      "Playful take on Italian cooking in Gowanus. Michelin Guide Bib Gourmand.",
+      "Speelse Italiaanse keuken in Gowanus. Bib Gourmand in de Michelingids.",
+      "Verspielte italienische Küche in Gowanus. Bib Gourmand im Guide Michelin.",
+      "Cocina italiana reinventada con humor, en Gowanus. Bib Gourmand de la Guía Michelin.",
+      40.6779,
+      -73.9862
+     ],
+     [
+      "Hometown Bar B Que",
+      "454 Van Brunt Street",
+      "Viandes fumées et barbecue, Red Hook. Bib Gourmand du Guide Michelin.",
+      "Smoked meats and barbecue, Red Hook. Michelin Guide Bib Gourmand.",
+      "Gerookt vlees en barbecue, Red Hook. Bib Gourmand in de Michelingids.",
+      "Geräuchertes Fleisch und Barbecue, Red Hook. Bib Gourmand im Guide Michelin.",
+      "Carnes ahumadas y barbacoa, Red Hook. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ]
+    ],
+    "bam": [
+     [
+      "LORE",
+      "441 7th Avenue",
+      "Cuisine contemporaine, Park Slope. Bib Gourmand du Guide Michelin.",
+      "Contemporary cooking, Park Slope. Michelin Guide Bib Gourmand.",
+      "Eigentijdse keuken, Park Slope. Bib Gourmand in de Michelingids.",
+      "Zeitgenössische Küche, Park Slope. Bib Gourmand im Guide Michelin.",
+      "Cocina contemporánea, Park Slope. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Runner Up",
+      "499 11th Street",
+      "Cuisine américaine, Park Slope. Bib Gourmand du Guide Michelin.",
+      "American cooking, Park Slope. Michelin Guide Bib Gourmand.",
+      "Amerikaanse keuken, Park Slope. Bib Gourmand in de Michelingids.",
+      "Amerikanische Küche, Park Slope. Bib Gourmand im Guide Michelin.",
+      "Cocina estadounidense, Park Slope. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Alta Calidad",
+      "552 Vanderbilt Avenue",
+      "Cuisine mexicaine, Prospect Heights. Bib Gourmand du Guide Michelin.",
+      "Mexican cooking, Prospect Heights. Michelin Guide Bib Gourmand.",
+      "Mexicaanse keuken, Prospect Heights. Bib Gourmand in de Michelingids.",
+      "Mexikanische Küche, Prospect Heights. Bib Gourmand im Guide Michelin.",
+      "Cocina mexicana, Prospect Heights. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Miss Ada",
+      "184 DeKalb Avenue",
+      "Table israélienne avec patio, au cœur de Fort Greene. Bib Gourmand du Guide Michelin.",
+      "Israeli restaurant with a patio in Fort Greene. Michelin Guide Bib Gourmand.",
+      "Israëlisch restaurant met patio in Fort Greene. Bib Gourmand in de Michelingids.",
+      "Israelisches Restaurant mit Patio in Fort Greene. Bib Gourmand im Guide Michelin.",
+      "Restaurante israelí con patio en Fort Greene. Bib Gourmand de la Guía Michelin.",
+      40.6895,
+      -73.9723
+     ]
+    ],
+    "crown": [
+     [
+      "Chavela’s",
+      "736 Franklin Avenue",
+      "Cuisine mexicaine, Crown Heights. Bib Gourmand du Guide Michelin.",
+      "Mexican cooking, Crown Heights. Michelin Guide Bib Gourmand.",
+      "Mexicaanse keuken, Crown Heights. Bib Gourmand in de Michelingids.",
+      "Mexikanische Küche, Crown Heights. Bib Gourmand im Guide Michelin.",
+      "Cocina mexicana, Crown Heights. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Bong",
+      "724 Sterling Place",
+      "Cuisine cambodgienne, Crown Heights. Bib Gourmand du Guide Michelin.",
+      "Cambodian cooking, Crown Heights. Michelin Guide Bib Gourmand.",
+      "Cambodjaanse keuken, Crown Heights. Bib Gourmand in de Michelingids.",
+      "Kambodschanische Küche, Crown Heights. Bib Gourmand im Guide Michelin.",
+      "Cocina camboyana, Crown Heights. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Speedy Romeo",
+      "376 Classon Avenue",
+      "Pizzas, Clinton Hill. Bib Gourmand du Guide Michelin.",
+      "Pizza, Clinton Hill. Michelin Guide Bib Gourmand.",
+      "Pizza, Clinton Hill. Bib Gourmand in de Michelingids.",
+      "Pizza, Clinton Hill. Bib Gourmand im Guide Michelin.",
+      "Pizzas, Clinton Hill. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Olmo",
+      "103 Saratoga Avenue",
+      "Cuisine mexicaine, Bedford-Stuyvesant. Bib Gourmand du Guide Michelin.",
+      "Mexican cooking, Bedford-Stuyvesant. Michelin Guide Bib Gourmand.",
+      "Mexicaanse keuken, Bedford-Stuyvesant. Bib Gourmand in de Michelingids.",
+      "Mexikanische Küche, Bedford-Stuyvesant. Bib Gourmand im Guide Michelin.",
+      "Cocina mexicana, Bedford-Stuyvesant. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ]
+    ],
+    "bayridge": [
+     [
+      "Tanoreen",
+      "7523 Third Avenue",
+      "Cuisine du Moyen-Orient, Bay Ridge. Bib Gourmand du Guide Michelin.",
+      "Middle Eastern cooking, Bay Ridge. Michelin Guide Bib Gourmand.",
+      "Midden-Oosterse keuken, Bay Ridge. Bib Gourmand in de Michelingids.",
+      "Nahöstliche Küche, Bay Ridge. Bib Gourmand im Guide Michelin.",
+      "Cocina de Oriente Medio, Bay Ridge. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Yemenat",
+      "7721 5th Avenue",
+      "Cuisine du Moyen-Orient, Bay Ridge. Bib Gourmand du Guide Michelin.",
+      "Middle Eastern cooking, Bay Ridge. Michelin Guide Bib Gourmand.",
+      "Midden-Oosterse keuken, Bay Ridge. Bib Gourmand in de Michelingids.",
+      "Nahöstliche Küche, Bay Ridge. Bib Gourmand im Guide Michelin.",
+      "Cocina de Oriente Medio, Bay Ridge. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Chuan Tian Xia",
+      "5502 7th Avenue",
+      "Cuisine chinoise, Sunset Park. Bib Gourmand du Guide Michelin.",
+      "Chinese cooking, Sunset Park. Michelin Guide Bib Gourmand.",
+      "Chinese keuken, Sunset Park. Bib Gourmand in de Michelingids.",
+      "Chinesische Küche, Sunset Park. Bib Gourmand im Guide Michelin.",
+      "Cocina china, Sunset Park. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ]
+    ],
+    "coney": [
+     [
+      "Nathan’s Famous",
+      "1310 Surf Avenue",
+      "Les hot-dogs historiques de Coney Island, au même coin de rue depuis 1916.",
+      "Coney Island’s historic hot dogs, on the same corner since 1916.",
+      "De historische hotdogs van Coney Island, sinds 1916 op dezelfde hoek.",
+      "Die historischen Hotdogs von Coney Island, seit 1916 an derselben Ecke.",
+      "Los históricos perritos calientes de Coney Island, en la misma esquina desde 1916.",
+      null,
+      null
+     ],
+     [
+      "Gargiulo’s",
+      "2911 West 15th Street",
+      "Cuisine napolitaine dans une grande salle ouverte depuis 1907. Fermé le mardi.",
+      "Neapolitan cooking in a grand dining room open since 1907. Closed Tuesday.",
+      "Napolitaanse keuken in een grote zaal, open sinds 1907. Dinsdag gesloten.",
+      "Neapolitanische Küche in einem großen Saal, seit 1907 geöffnet. Dienstags geschlossen.",
+      "Cocina napolitana en un gran salón abierto desde 1907. Cierra el martes.",
+      null,
+      null
+     ]
+    ],
+    "lic": [
+     [
+      "Hupo",
+      "1007 50th Avenue",
+      "Cuisine chinoise, Long Island City. Bib Gourmand du Guide Michelin.",
+      "Chinese cooking, Long Island City. Michelin Guide Bib Gourmand.",
+      "Chinese keuken, Long Island City. Bib Gourmand in de Michelingids.",
+      "Chinesische Küche, Long Island City. Bib Gourmand im Guide Michelin.",
+      "Cocina china, Long Island City. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Casa Enrique",
+      "5-48 49th Avenue",
+      "Cuisine mexicaine, Long Island City. Sélection du Guide Michelin.",
+      "Mexican cooking, Long Island City. Michelin Guide selection.",
+      "Mexicaanse keuken, Long Island City. Selectie van de Michelingids.",
+      "Mexikanische Küche, Long Island City. Auswahl des Guide Michelin.",
+      "Cocina mexicana, Long Island City. Selección de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Levant",
+      "25-64 Steinway Street",
+      "Cuisine du Moyen-Orient, Astoria. Sélection du Guide Michelin.",
+      "Middle Eastern cooking, Astoria. Michelin Guide selection.",
+      "Midden-Oosterse keuken, Astoria. Selectie van de Michelingids.",
+      "Nahöstliche Küche, Astoria. Auswahl des Guide Michelin.",
+      "Cocina de Oriente Medio, Astoria. Selección de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Meju",
+      "5-28 49th Avenue",
+      "Cuisine coréenne, Long Island City. Une étoile au Guide Michelin.",
+      "Korean cooking, Long Island City. One star in the Michelin Guide.",
+      "Koreaanse keuken, Long Island City. Eén ster in de Michelingids.",
+      "Koreanische Küche, Long Island City. Ein Stern im Guide Michelin.",
+      "Cocina coreana, Long Island City. Una estrella en la Guía Michelin.",
+      null,
+      null
+     ]
+    ],
+    "jackson": [
+     [
+      "Phayul",
+      "37-59 74th Street",
+      "Cuisine tibétaine, Jackson Heights. Bib Gourmand du Guide Michelin.",
+      "Tibetan cooking, Jackson Heights. Michelin Guide Bib Gourmand.",
+      "Tibetaanse keuken, Jackson Heights. Bib Gourmand in de Michelingids.",
+      "Tibetische Küche, Jackson Heights. Bib Gourmand im Guide Michelin.",
+      "Cocina tibetana, Jackson Heights. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Zaab Zaab",
+      "76-04 Woodside Avenue",
+      "Cuisine thaïe, Elmhurst. Bib Gourmand du Guide Michelin.",
+      "Thai cooking, Elmhurst. Michelin Guide Bib Gourmand.",
+      "Thaise keuken, Elmhurst. Bib Gourmand in de Michelingids.",
+      "Thailändische Küche, Elmhurst. Bib Gourmand im Guide Michelin.",
+      "Cocina tailandesa, Elmhurst. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "SaRanRom Thai",
+      "81-10 Broadway",
+      "Cuisine thaïe, Elmhurst. Bib Gourmand du Guide Michelin.",
+      "Thai cooking, Elmhurst. Michelin Guide Bib Gourmand.",
+      "Thaise keuken, Elmhurst. Bib Gourmand in de Michelingids.",
+      "Thailändische Küche, Elmhurst. Bib Gourmand im Guide Michelin.",
+      "Cocina tailandesa, Elmhurst. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Cardamom",
+      "43-45 43rd Street",
+      "Cuisine indienne, Sunnyside. Bib Gourmand du Guide Michelin.",
+      "Indian cooking, Sunnyside. Michelin Guide Bib Gourmand.",
+      "Indiase keuken, Sunnyside. Bib Gourmand in de Michelingids.",
+      "Indische Küche, Sunnyside. Bib Gourmand im Guide Michelin.",
+      "Cocina india, Sunnyside. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ]
+    ],
+    "flushing": [
+     [
+      "Alley 41",
+      "136-45 41st Avenue",
+      "Cuisine chinoise, Flushing. Bib Gourmand du Guide Michelin.",
+      "Chinese cooking, Flushing. Michelin Guide Bib Gourmand.",
+      "Chinese keuken, Flushing. Bib Gourmand in de Michelingids.",
+      "Chinesische Küche, Flushing. Bib Gourmand im Guide Michelin.",
+      "Cocina china, Flushing. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Jiang Nan",
+      "133-42 39th Avenue",
+      "Cuisine chinoise, Flushing. Bib Gourmand du Guide Michelin.",
+      "Chinese cooking, Flushing. Michelin Guide Bib Gourmand.",
+      "Chinese keuken, Flushing. Bib Gourmand in de Michelingids.",
+      "Chinesische Küche, Flushing. Bib Gourmand im Guide Michelin.",
+      "Cocina china, Flushing. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Legend of Taste",
+      "2002 Utopia Parkway",
+      "Cuisine chinoise, Whitestone. Bib Gourmand du Guide Michelin.",
+      "Chinese cooking, Whitestone. Michelin Guide Bib Gourmand.",
+      "Chinese keuken, Whitestone. Bib Gourmand in de Michelingids.",
+      "Chinesische Küche, Whitestone. Bib Gourmand im Guide Michelin.",
+      "Cocina china, Whitestone. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ]
+    ],
+    "bronx": [
+     [
+      "Tra Di Noi",
+      "622 East 187th Street",
+      "Cuisine italienne, Arthur Avenue. Sélection du Guide Michelin.",
+      "Italian cooking, Arthur Avenue. Michelin Guide selection.",
+      "Italiaanse keuken, Arthur Avenue. Selectie van de Michelingids.",
+      "Italienische Küche, Arthur Avenue. Auswahl des Guide Michelin.",
+      "Cocina italiana, Arthur Avenue. Selección de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Çka Ka Qëllu",
+      "2321 Hughes Avenue",
+      "Cuisine des Balkans, Arthur Avenue. Sélection du Guide Michelin.",
+      "Balkan cooking, Arthur Avenue. Michelin Guide selection.",
+      "Keuken van de Balkan, Arthur Avenue. Selectie van de Michelingids.",
+      "Küche vom Balkan, Arthur Avenue. Auswahl des Guide Michelin.",
+      "Cocina de los Balcanes, Arthur Avenue. Selección de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Patricia’s",
+      "1082 Morris Park Avenue",
+      "Cuisine italo-américaine, Morris Park. Sélection du Guide Michelin.",
+      "Italian-American cooking, Morris Park. Michelin Guide selection.",
+      "Italiaans-Amerikaanse keuken, Morris Park. Selectie van de Michelingids.",
+      "Italoamerikanische Küche, Morris Park. Auswahl des Guide Michelin.",
+      "Cocina italoamericana, Morris Park. Selección de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Seis Vecinos",
+      "640 Prospect Avenue",
+      "Cuisine latino-américaine. Sélection du Guide Michelin.",
+      "Latin American cooking. Michelin Guide selection.",
+      "Latijns-Amerikaanse keuken. Selectie van de Michelingids.",
+      "Lateinamerikanische Küche. Auswahl des Guide Michelin.",
+      "Cocina latinoamericana. Selección de la Guía Michelin.",
+      null,
+      null
+     ]
+    ]
+   }
   }
  }
 }

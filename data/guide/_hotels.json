@@ -2229,6 +2229,20 @@
      ""
     ]
    ],
+   "flatiron": [
+    [
+     "The Fifth Avenue Hotel",
+     "250 Fifth Avenue",
+     "Un hôtel particulier de 1907 prolongé par une tour de verre. Deux Clefs au Guide Michelin.",
+     "A 1907 mansion extended by a glass tower. Two Keys in the Michelin Guide.",
+     "Een herenhuis uit 1907 met een glazen toren. Twee Sleutels in de Michelin Gids.",
+     "Ein Stadtpalais von 1907 mit gläsernem Turm. Zwei Schlüssel im Guide Michelin.",
+     "Una mansión de 1907 prolongada por una torre de cristal. Dos Llaves en la Guía Michelin.",
+     null,
+     null,
+     ""
+    ]
+   ],
    "ues": [
     [
      "The Carlyle",
@@ -2252,6 +2266,18 @@
      "Hotel elegante y tranquilo, cerca de Central Park. Dos Llaves en la Guía Michelin.",
      40.7743,
      -73.9639,
+     ""
+    ],
+    [
+     "The Mark",
+     "25 East 77th Street",
+     "Hôtel élégant à l’angle de Madison Avenue, proche des musées. Deux Clefs au Guide Michelin.",
+     "Elegant hotel on the corner of Madison Avenue, close to the museums. Two Keys in the Michelin Guide.",
+     "Elegant hotel op de hoek van Madison Avenue, vlak bij de musea. Twee Sleutels in de Michelin Gids.",
+     "Elegantes Hotel an der Ecke Madison Avenue, nahe den Museen. Zwei Schlüssel im Guide Michelin.",
+     "Hotel elegante en la esquina con Madison Avenue, cerca de los museos. Dos Llaves en la Guía Michelin.",
+     null,
+     null,
      ""
     ]
    ],
@@ -2304,6 +2330,70 @@
      "Grandes ventanas y chimenea de piedra en el Lower East Side. Una Llave en la Guía Michelin.",
      40.7218,
      -73.9873,
+     ""
+    ]
+   ],
+   "soho": [
+    [
+     "Crosby Street Hotel",
+     "79 Crosby Street",
+     "Grandes fenêtres d’entrepôt et intérieurs anglais colorés, au cœur de SoHo. Trois Clefs au Guide Michelin.",
+     "Warehouse-style windows and colourful English interiors in the heart of SoHo. Three Keys in the Michelin Guide.",
+     "Grote pakhuisramen en kleurrijke Engelse interieurs, hartje SoHo. Drie Sleutels in de Michelin Gids.",
+     "Große Lagerhausfenster und farbenfrohe englische Einrichtung im Herzen von SoHo. Drei Schlüssel im Guide Michelin.",
+     "Grandes ventanales de almacén e interiores ingleses coloridos, en el corazón de SoHo. Tres Llaves en la Guía Michelin.",
+     null,
+     null,
+     ""
+    ],
+    [
+     "The Mercer",
+     "147 Mercer Street",
+     "Hôtel de SoHo à l’angle de Prince Street, proche des galeries et des boutiques. Une Clef au Guide Michelin.",
+     "SoHo hotel on the corner of Prince Street, close to galleries and shops. One Key in the Michelin Guide.",
+     "Hotel in SoHo op de hoek van Prince Street, vlak bij galeries en winkels. Eén Sleutel in de Michelin Gids.",
+     "Hotel in SoHo an der Ecke Prince Street, nahe Galerien und Geschäften. Ein Schlüssel im Guide Michelin.",
+     "Hotel de SoHo en la esquina con Prince Street, cerca de galerías y tiendas. Una Llave en la Guía Michelin.",
+     null,
+     null,
+     ""
+    ]
+   ],
+   "fidi": [
+    [
+     "Casa Cipriani New York",
+     "10 South Street",
+     "Dans l’ancienne gare maritime de Battery, un bâtiment Beaux-Arts de 1906 face au port. Trois Clefs au Guide Michelin.",
+     "In the former Battery ferry terminal, a 1906 Beaux-Arts building facing the harbour. Three Keys in the Michelin Guide.",
+     "In de voormalige veerterminal van Battery, een beaux-artsgebouw uit 1906 aan de haven. Drie Sleutels in de Michelin Gids.",
+     "Im früheren Fährterminal an der Battery, einem Beaux-Arts-Bau von 1906 am Hafen. Drei Schlüssel im Guide Michelin.",
+     "En la antigua terminal de ferris de Battery, un edificio beaux arts de 1906 frente al puerto. Tres Llaves en la Guía Michelin.",
+     null,
+     null,
+     ""
+    ],
+    [
+     "The Beekman",
+     "123 Nassau Street",
+     "Dans un immeuble de 1881, autour d’un grand atrium. Une Clef au Guide Michelin.",
+     "In an 1881 building set around a grand atrium. One Key in the Michelin Guide.",
+     "In een gebouw uit 1881 rond een groot atrium. Eén Sleutel in de Michelin Gids.",
+     "In einem Gebäude von 1881 rund um ein großes Atrium. Ein Schlüssel im Guide Michelin.",
+     "En un edificio de 1881 alrededor de un gran atrio. Una Llave en la Guía Michelin.",
+     null,
+     null,
+     ""
+    ],
+    [
+     "The Greenwich Hotel",
+     "377 Greenwich Street",
+     "Hôtel intime avec cour verdoyante, à Tribeca. Une Clef au Guide Michelin.",
+     "Intimate hotel with a leafy courtyard in Tribeca. One Key in the Michelin Guide.",
+     "Intiem hotel met groene binnenplaats in Tribeca. Eén Sleutel in de Michelin Gids.",
+     "Intimes Hotel mit begrüntem Innenhof in Tribeca. Ein Schlüssel im Guide Michelin.",
+     "Hotel íntimo con patio verde, en Tribeca. Una Llave en la Guía Michelin.",
+     null,
+     null,
      ""
     ]
    ],
