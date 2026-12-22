@@ -1,0 +1,455 @@
+{
+ "source": "guide lille",
+ "manger": {
+  "du": "2026-12-21",
+  "au": "2026-12-27",
+  "Z": [
+   [
+    "Roubaix",
+    [
+     {
+      "n": "Au Café Jean",
+      "a": "230 boulevard Gambetta, Roubaix",
+      "d": {
+       "fr": "Une institution : cuisine maison, carbonade et welsh.",
+       "en": "A local institution: home cooking, carbonade and welsh.",
+       "nl": "Een begrip: huisgemaakte gerechten, stoofvlees en welsh.",
+       "de": "Eine Institution: Hausmannskost, Carbonade und Welsh.",
+       "es": "Toda una institución: cocina casera, carbonade y welsh."
+      },
+      "lat": 50.6927,
+      "lon": 3.18792
+     },
+     {
+      "n": "La Baraka",
+      "a": "20 rue de Sébastopol, Roubaix",
+      "d": {
+       "fr": "Restaurant coopératif : bio, local, végétarien, petits prix.",
+       "en": "Cooperative restaurant: organic, local, vegetarian, low prices.",
+       "nl": "Coöperatief restaurant: bio, lokaal, vegetarisch, kleine prijzen.",
+       "de": "Genossenschaftliches Restaurant: bio, regional, vegetarisch, kleine Preise.",
+       "es": "Restaurante cooperativo: ecológico, local, vegetariano, buenos precios."
+      },
+      "lat": 50.68932,
+      "lon": 3.17071
+     },
+     {
+      "n": "Tocca a té",
+      "a": "135 rue Édouard-Vaillant, Roubaix",
+      "d": {
+       "fr": "Pizzas blanches et rouges, dans un restaurant d’insertion.",
+       "en": "White and red pizzas, in a restaurant that trains people back into work.",
+       "nl": "Witte en rode pizza’s, in een sociaal restaurant.",
+       "de": "Weiße und rote Pizzen in einem sozialen Restaurant.",
+       "es": "Pizzas blancas y rojas, en un restaurante de inserción laboral."
+      },
+      "lat": null,
+      "lon": null
+     },
+     {
+      "n": "La Palmeraie",
+      "a": "29 boulevard du Général-de-Gaulle, Roubaix",
+      "d": {
+       "fr": "Cuisine marocaine : couscous et tajines.",
+       "en": "Moroccan cooking: couscous and tagines.",
+       "nl": "Marokkaanse keuken: couscous en tajines.",
+       "de": "Marokkanische Küche: Couscous und Tajines.",
+       "es": "Cocina marroquí: cuscús y tajines."
+      },
+      "lat": 50.68649,
+      "lon": 3.17411
+     }
+    ]
+   ],
+   [
+    "Croix",
+    [
+     {
+      "n": "Arborescence",
+      "a": "76 rue de la Gare, Croix",
+      "d": {
+       "fr": "Cuisine créative. Une étoile au Guide Michelin. Fermé lundi et mardi.",
+       "en": "Creative cooking. One Michelin star. Closed Monday and Tuesday.",
+       "nl": "Creatieve keuken. Eén Michelinster. Gesloten op maandag en dinsdag.",
+       "de": "Kreative Küche. Ein Michelin-Stern. Montag und Dienstag geschlossen.",
+       "es": "Cocina creativa. Una estrella Michelin. Cerrado lunes y martes."
+      },
+      "lat": 50.67692,
+      "lon": 3.14182
+     },
+     {
+      "n": "Au 52",
+      "a": "4 rue du Professeur-Perrin, Croix",
+      "d": {
+       "fr": "Pizzas au feu de bois, pâtes et burgers. Fermé le dimanche.",
+       "en": "Wood-fired pizzas, pasta and burgers. Closed Sunday.",
+       "nl": "Pizza’s uit de houtoven, pasta en burgers. Gesloten op zondag.",
+       "de": "Holzofenpizza, Pasta und Burger. Sonntag geschlossen.",
+       "es": "Pizzas al horno de leña, pasta y hamburguesas. Cerrado los domingos."
+      },
+      "lat": 50.67388,
+      "lon": 3.14634
+     }
+    ]
+   ],
+   [
+    "Wattrelos",
+    [
+     {
+      "n": "Le Kabylia",
+      "a": "14 rue Henri-Briffaut, Wattrelos",
+      "d": {
+       "fr": "Couscous, tajines et grillades, une institution depuis 1977. Fermé le mardi.",
+       "en": "Couscous, tagines and grills, a local fixture since 1977. Closed Tuesday.",
+       "nl": "Couscous, tajines en grillgerechten, een begrip sinds 1977. Gesloten op dinsdag.",
+       "de": "Couscous, Tajines und Grillgerichte, eine Institution seit 1977. Dienstag geschlossen.",
+       "es": "Cuscús, tajines y parrilla, toda una institución desde 1977. Cerrado los martes."
+      },
+      "lat": 50.70317,
+      "lon": 3.20861
+     },
+     {
+      "n": "Jim Sushi",
+      "a": "45 rue Jean-Jaurès, Wattrelos",
+      "d": {
+       "fr": "Sushis, cuisine japonaise et thaïlandaise.",
+       "en": "Sushi, Japanese and Thai cooking.",
+       "nl": "Sushi, Japanse en Thaise keuken.",
+       "de": "Sushi, japanische und thailändische Küche.",
+       "es": "Sushi, cocina japonesa y tailandesa."
+      },
+      "lat": null,
+      "lon": null
+     }
+    ]
+   ],
+   [
+    "Tourcoing",
+    [
+     {
+      "n": "La Baratte",
+      "a": "395 rue du Clinquet, Tourcoing",
+      "d": {
+       "fr": "Cuisine traditionnelle. Sélection du Guide Michelin. Fermé lundi et mardi.",
+       "en": "Traditional cooking. Michelin Guide selection. Closed Monday and Tuesday.",
+       "nl": "Traditionele keuken. Selectie van de Michelingids. Gesloten op maandag en dinsdag.",
+       "de": "Traditionelle Küche. Auswahl des Guide Michelin. Montag und Dienstag geschlossen.",
+       "es": "Cocina tradicional. Selección de la Guía Michelin. Cerrado lunes y martes."
+      },
+      "lat": 50.7257,
+      "lon": 3.12984
+     },
+     {
+      "n": "Les Oliviers",
+      "a": "189 boulevard Gambetta, Tourcoing",
+      "d": {
+       "fr": "Cuisine du Maghreb, dans une ancienne maison de maître. Fermé le lundi.",
+       "en": "North African cooking in a former town mansion. Closed Monday.",
+       "nl": "Noord-Afrikaanse keuken in een voormalig herenhuis. Gesloten op maandag.",
+       "de": "Nordafrikanische Küche in einem ehemaligen Herrenhaus. Montag geschlossen.",
+       "es": "Cocina magrebí en una antigua casa señorial. Cerrado los lunes."
+      },
+      "lat": 50.71185,
+      "lon": 3.15971
+     },
+     {
+      "n": "Le Studio",
+      "a": "7 rue du Haze, Tourcoing",
+      "d": {
+       "fr": "Cuisine française, carte courte et plats maison.",
+       "en": "French cooking, short menu, home-made dishes.",
+       "nl": "Franse keuken, korte kaart en huisgemaakte gerechten.",
+       "de": "Französische Küche, kleine Karte, hausgemachte Gerichte.",
+       "es": "Cocina francesa, carta corta y platos caseros."
+      },
+      "lat": 50.72356,
+      "lon": 3.15849
+     },
+     {
+      "n": "Au Feu de Cèdres",
+      "a": "17 rue Nationale, Tourcoing",
+      "d": {
+       "fr": "Cuisine libanaise : mezzés et grillades. Fermé le dimanche.",
+       "en": "Lebanese cooking: meze and grills. Closed Sunday.",
+       "nl": "Libanese keuken: mezze en grillgerechten. Gesloten op zondag.",
+       "de": "Libanesische Küche: Mezze und Grillgerichte. Sonntag geschlossen.",
+       "es": "Cocina libanesa: mezze y parrilla. Cerrado los domingos."
+      },
+      "lat": null,
+      "lon": null
+     }
+    ]
+   ],
+   [
+    "Villeneuve-d'Ascq",
+    [
+     {
+      "n": "La Table",
+      "a": "237 boulevard de Tournai, Villeneuve-d'Ascq",
+      "d": {
+       "fr": "Cuisine française, face au stade Pierre-Mauroy.",
+       "en": "French cooking, opposite the Pierre-Mauroy stadium.",
+       "nl": "Franse keuken, tegenover het Pierre-Mauroystadion.",
+       "de": "Französische Küche, gegenüber dem Stadion Pierre-Mauroy.",
+       "es": "Cocina francesa, frente al estadio Pierre-Mauroy."
+      },
+      "lat": 50.61262,
+      "lon": 3.13213
+     },
+     {
+      "n": "L’Instant Présent",
+      "a": "270 rue des Fusillés, Villeneuve-d'Ascq",
+      "d": {
+       "fr": "Bistrot végétarien dans une ferme bio. Fermé le dimanche.",
+       "en": "Vegetarian bistro on an organic farm. Closed Sunday.",
+       "nl": "Vegetarische bistro op een bioboerderij. Gesloten op zondag.",
+       "de": "Vegetarisches Bistro auf einem Biohof. Sonntag geschlossen.",
+       "es": "Bistró vegetariano en una granja ecológica. Cerrado los domingos."
+      },
+      "lat": 50.60965,
+      "lon": 3.16426
+     },
+     {
+      "n": "Estaminet Quanta",
+      "a": "7 chemin du Grand-Marais, Villeneuve-d'Ascq",
+      "d": {
+       "fr": "Estaminet associatif et lieu culturel. Fermé lundi et samedi.",
+       "en": "Community-run estaminet and arts venue. Closed Monday and Saturday.",
+       "nl": "Estaminet van een vereniging en cultuurplek. Gesloten op maandag en zaterdag.",
+       "de": "Vereinsgeführtes Estaminet und Kulturort. Montag und Samstag geschlossen.",
+       "es": "Estaminet asociativo y espacio cultural. Cerrado lunes y sábado."
+      },
+      "lat": 50.6373,
+      "lon": 3.17351
+     },
+     {
+      "n": "L’Avenir",
+      "a": "1 place de la République, Villeneuve-d'Ascq",
+      "d": {
+       "fr": "Brasserie française à petit prix. Fermé le lundi.",
+       "en": "Affordable French brasserie. Closed Monday.",
+       "nl": "Franse brasserie met kleine prijzen. Gesloten op maandag.",
+       "de": "Günstige französische Brasserie. Montag geschlossen.",
+       "es": "Brasserie francesa a buen precio. Cerrado los lunes."
+      },
+      "lat": 50.62639,
+      "lon": 3.15011
+     }
+    ]
+   ],
+   [
+    "Marcq-en-Barœul",
+    [
+     {
+      "n": "Rēpu",
+      "a": "944 avenue de la République, Marcq-en-Barœul",
+      "d": {
+       "fr": "Bib Gourmand du Guide Michelin. Brasserie moderne. Fermé samedi et dimanche.",
+       "en": "Michelin Bib Gourmand. Modern brasserie. Closed Saturday and Sunday.",
+       "nl": "Bib Gourmand van de Michelingids. Moderne brasserie. Gesloten op zaterdag en zondag.",
+       "de": "Bib Gourmand des Guide Michelin. Moderne Brasserie. Samstag und Sonntag geschlossen.",
+       "es": "Bib Gourmand de la Guía Michelin. Brasserie moderna. Cerrado sábado y domingo."
+      },
+      "lat": 50.66236,
+      "lon": 3.09756
+     },
+     {
+      "n": "La Passerelle",
+      "a": "56 rue Raymond-Derain, Marcq-en-Barœul",
+      "d": {
+       "fr": "Bar à vin et bistrot avec terrasse, près de la Marque.",
+       "en": "Wine bar and bistro with a terrace, near the river Marque.",
+       "nl": "Wijnbar en bistro met terras, vlak bij de Marque.",
+       "de": "Weinbar und Bistro mit Terrasse, nahe der Marque.",
+       "es": "Bar de vinos y bistró con terraza, cerca del río Marque."
+      },
+      "lat": null,
+      "lon": null
+     },
+     {
+      "n": "Rozó",
+      "a": "34 rue Raymond-Derain, Marcq-en-Barœul",
+      "d": {
+       "fr": "Cuisine créative, dans une ancienne imprimerie. Deux étoiles au Guide Michelin. Fermé dimanche et lundi.",
+       "en": "Creative cooking in a former printing works. Two Michelin stars. Closed Sunday and Monday.",
+       "nl": "Creatieve keuken in een voormalige drukkerij. Twee Michelinsterren. Gesloten op zondag en maandag.",
+       "de": "Kreative Küche in einer ehemaligen Druckerei. Zwei Michelin-Sterne. Sonntag und Montag geschlossen.",
+       "es": "Cocina creativa en una antigua imprenta. Dos estrellas Michelin. Cerrado domingo y lunes."
+      },
+      "lat": 50.6752,
+      "lon": 3.09095
+     }
+    ]
+   ]
+  ]
+ },
+ "dormir": {
+  "mois": "2026-12",
+  "Z": [
+   [
+    "Roubaix",
+    [
+     {
+      "n": "La Villa Barbieux",
+      "a": "3 rue de Barbieux, Roubaix",
+      "d": {
+       "fr": "Chambres d’hôtes dans une villa, près du parc Barbieux. Parking privé.",
+       "en": "B&B in a villa near Barbieux park. Private parking.",
+       "nl": "B&B in een villa bij het Barbieuxpark. Privéparking.",
+       "de": "Gästezimmer in einer Villa nahe dem Barbieux-Park. Eigener Parkplatz.",
+       "es": "Habitaciones de huéspedes en una villa, cerca del parque Barbieux. Aparcamiento privado."
+      },
+      "lat": 50.68267,
+      "lon": 3.17385,
+      "site": "https://www.lavillabarbieux.com/"
+     },
+     {
+      "n": "La Porte Rouge",
+      "a": "26 rue de la Poste, Roubaix",
+      "d": {
+       "fr": "Chambres d’hôtes et studio à deux pas du centre.",
+       "en": "B&B rooms and a studio a short walk from the centre.",
+       "nl": "B&B-kamers en een studio vlak bij het centrum.",
+       "de": "Gästezimmer und ein Studio, nur wenige Schritte vom Zentrum.",
+       "es": "Habitaciones de huéspedes y un estudio a un paso del centro."
+      },
+      "lat": 50.68951,
+      "lon": 3.17702,
+      "site": "https://www.laporterougerbx.fr/"
+     },
+     {
+      "n": "Abri du Passant",
+      "a": "14 rue Vauban, Roubaix",
+      "d": {
+       "fr": "Cinq chambres d’hôtes, tout près du métro Épeule – Montesquieu.",
+       "en": "Five B&B rooms, close to Épeule – Montesquieu metro station.",
+       "nl": "Vijf gastenkamers, vlak bij metrostation Épeule – Montesquieu.",
+       "de": "Fünf Gästezimmer, ganz nahe der Metrostation Épeule – Montesquieu.",
+       "es": "Cinco habitaciones de huéspedes, muy cerca del metro Épeule – Montesquieu."
+      },
+      "lat": 50.68386,
+      "lon": 3.16513,
+      "site": "https://www.abridupassant.fr/"
+     },
+     {
+      "n": "Mercure Lille Roubaix Grand Hôtel",
+      "a": "22 avenue Jean Lebas, Roubaix",
+      "d": {
+       "fr": "Hôtel 4 étoiles dans un bâtiment Art déco, à 200 m de La Piscine.",
+       "en": "Four-star hotel in an Art Deco building, 200 m from La Piscine museum.",
+       "nl": "Viersterrenhotel in een art-decogebouw, op 200 m van museum La Piscine.",
+       "de": "Vier-Sterne-Hotel in einem Art-déco-Gebäude, 200 m vom Museum La Piscine.",
+       "es": "Hotel de 4 estrellas en un edificio art déco, a 200 m del museo La Piscine."
+      },
+      "lat": 50.692593,
+      "lon": 3.170813,
+      "site": "https://all.accor.com/hotel/7951/index.fr.shtml"
+     }
+    ]
+   ],
+   [
+    "Croix",
+    [
+     {
+      "n": "Le Domaine des Diamants Blancs",
+      "a": "1 rue Mallet Stevens, Croix",
+      "d": {
+       "fr": "Deux hébergements avec piscine intérieure et parking privé.",
+       "en": "Two places to stay, with an indoor pool and private parking.",
+       "nl": "Twee verblijven met binnenzwembad en privéparking.",
+       "de": "Zwei Unterkünfte mit Innenpool und eigenem Parkplatz.",
+       "es": "Dos alojamientos con piscina interior y aparcamiento privado."
+      },
+      "lat": null,
+      "lon": null
+     }
+    ]
+   ],
+   [
+    "Tourcoing",
+    [
+     {
+      "n": "Quai Central",
+      "a": "42 avenue Alfred Lefrançois, Tourcoing",
+      "d": {
+       "fr": "Hôtel 3 étoiles au pied de la gare, avec restaurant et terrasse.",
+       "en": "Three-star hotel beside the station, with a restaurant and terrace.",
+       "nl": "Driesterrenhotel naast het station, met restaurant en terras.",
+       "de": "Drei-Sterne-Hotel direkt am Bahnhof, mit Restaurant und Terrasse.",
+       "es": "Hotel de 3 estrellas junto a la estación, con restaurante y terraza."
+      },
+      "lat": 50.71665,
+      "lon": 3.16688,
+      "site": "https://www.quaicentral.najeti.fr/"
+     }
+    ]
+   ],
+   [
+    "Villeneuve-d'Ascq",
+    [
+     {
+      "n": "Babel Community",
+      "a": "1 rue Papin, Villeneuve-d'Ascq",
+      "d": {
+       "fr": "Chambres avec coin cuisine et salle de sport, à 5 min à pied du métro Les Prés.",
+       "en": "Rooms with a kitchenette and a gym, 5 min on foot from Les Prés metro station.",
+       "nl": "Kamers met kitchenette en een fitnesszaal, op 5 min lopen van metrostation Les Prés.",
+       "de": "Zimmer mit Kochnische und ein Fitnessraum, 5 Min. zu Fuß von der Metrostation Les Prés.",
+       "es": "Habitaciones con cocina americana y gimnasio, a 5 min a pie del metro Les Prés."
+      },
+      "lat": 50.64749,
+      "lon": 3.12756,
+      "site": "https://www.thebabelcommunity.com/"
+     },
+     {
+      "n": "ibis Styles Lille Villeneuve d’Ascq",
+      "a": "35 rue de la Cousinerie, Villeneuve-d'Ascq",
+      "d": {
+       "fr": "Hôtel 3 étoiles, petit-déjeuner compris et parking gratuit.",
+       "en": "Three-star hotel, breakfast included and free parking.",
+       "nl": "Driesterrenhotel, ontbijt inbegrepen en gratis parking.",
+       "de": "Drei-Sterne-Hotel, Frühstück inklusive und kostenloser Parkplatz.",
+       "es": "Hotel de 3 estrellas, desayuno incluido y aparcamiento gratuito."
+      },
+      "lat": 50.642261,
+      "lon": 3.145086,
+      "site": "https://all.accor.com/hotel/C2M8/index.fr.shtml"
+     }
+    ]
+   ],
+   [
+    "Marcq-en-Barœul",
+    [
+     {
+      "n": "Hôtel du Croisé",
+      "a": "191 rue de la Rianderie, Marcq-en-Barœul",
+      "d": {
+       "fr": "Onze chambres de plain-pied avec terrasse sur jardin. Parking gratuit.",
+       "en": "Eleven ground-floor rooms with a terrace on the garden. Free parking.",
+       "nl": "Elf gelijkvloerse kamers met terras aan de tuin. Gratis parking.",
+       "de": "Elf ebenerdige Zimmer mit Terrasse zum Garten. Kostenloser Parkplatz.",
+       "es": "Once habitaciones a pie de calle con terraza al jardín. Aparcamiento gratuito."
+      },
+      "lat": 50.6669619,
+      "lon": 3.100443,
+      "site": "https://www.hotelducroise.com/fr"
+     },
+     {
+      "n": "Mercure Lille Marcq-en-Barœul",
+      "a": "157 avenue de la Marne, Marcq-en-Barœul",
+      "d": {
+       "fr": "Hôtel 4 étoiles rénové, avec restaurant, salle de sport et parking gratuit.",
+       "en": "Renovated four-star hotel with a restaurant, gym and free parking.",
+       "nl": "Gerenoveerd viersterrenhotel met restaurant, fitnesszaal en gratis parking.",
+       "de": "Renoviertes Vier-Sterne-Hotel mit Restaurant, Fitnessraum und kostenlosem Parkplatz.",
+       "es": "Hotel de 4 estrellas renovado, con restaurante, gimnasio y aparcamiento gratuito."
+      },
+      "lat": 50.678404,
+      "lon": 3.110665,
+      "site": "https://all.accor.com/hotel/1099/index.fr.shtml"
+     }
+    ]
+   ]
+  ]
+ }
+}

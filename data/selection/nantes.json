@@ -1,0 +1,529 @@
+{
+ "source": "guide nantes",
+ "manger": {
+  "du": "2026-12-21",
+  "au": "2026-12-27",
+  "Z": [
+   [
+    "Centre – Graslin, Bouffay",
+    [
+     {
+      "n": "OBBO",
+      "a": "10 allée des Tanneurs, Nantes",
+      "d": {
+       "fr": "Cave à manger où un ancien pâtissier cuisine local, avec des desserts soignés. Bib Gourmand du Guide Michelin. Fermé dimanche et lundi. Congés dès le 24 décembre.",
+       "en": "Wine bar and restaurant where a former pastry chef cooks local produce, with carefully made desserts. Michelin Guide Bib Gourmand. Closed Sunday and Monday. On holiday from 24 December.",
+       "nl": "Wijnkelder en restaurant waar een voormalige patissier met lokale producten kookt, met verzorgde desserts. Bib Gourmand in de Michelingids. Gesloten op zondag en maandag. Met vakantie vanaf 24 december.",
+       "de": "Weinkeller mit Küche: Ein früherer Patissier kocht regional und verwöhnt mit feinen Desserts. Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen. Betriebsferien ab 24. Dezember.",
+       "es": "Vinoteca con cocina donde un antiguo pastelero trabaja el producto local, con postres muy cuidados. Bib Gourmand de la Guía Michelin. Cierra domingo y lunes. De vacaciones desde el 24 de diciembre."
+      },
+      "lat": 47.2192044,
+      "lon": -1.5571918
+     },
+     {
+      "n": "Song, Saveurs & Sens",
+      "a": "5 rue Santeuil, Nantes",
+      "d": {
+       "fr": "Cuisine d’Asie du Sud-Est aux accents français, servie seulement le midi. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+       "en": "South-East Asian cooking with a French accent, served at lunchtime only. Michelin Guide selection. Closed Sunday and Monday.",
+       "nl": "Zuidoost-Aziatische keuken met een Franse toets, enkel ’s middags. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+       "de": "Südostasiatische Küche mit französischem Einschlag, nur mittags. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+       "es": "Cocina del sudeste asiático con acento francés, solo al mediodía. Selección de la Guía Michelin. Cierra domingo y lunes."
+      },
+      "lat": 47.2132855,
+      "lon": -1.5603502
+     },
+     {
+      "n": "Le Coin des Crêpes",
+      "a": "2 rue Armand-Brossard, Nantes",
+      "d": {
+       "fr": "Crêperie au décor scandinave : galettes de sarrasin, crêpes maison et cidres. Adresse abordable, fermée le 25 décembre.",
+       "en": "Crêperie with Scandinavian-style décor: buckwheat galettes, homemade crêpes and ciders. Affordable; closed on 25 December.",
+       "nl": "Crêperie met Scandinavisch interieur: boekweitgaletten, huisgemaakte pannenkoeken en ciders. Betaalbaar, gesloten op 25 december.",
+       "de": "Crêperie in skandinavischem Stil: Buchweizengalettes, hausgemachte Crêpes und Cidre. Preiswert, am 25. Dezember geschlossen.",
+       "es": "Crepería de estilo escandinavo: galettes de trigo sarraceno, crepes caseras y sidras. Asequible; cierra el 25 de diciembre."
+      },
+      "lat": 47.216599,
+      "lon": -1.556293
+     }
+    ]
+   ],
+   [
+    "Château – Gare, Jardin des plantes",
+    [
+     {
+      "n": "P’tite Pomme",
+      "a": "18 rue de Mayence, Nantes",
+      "d": {
+       "fr": "Néobistrot près de la Cité des Congrès, cuisine de saison et produits locaux. Bib Gourmand du Guide Michelin. Fermé dimanche et lundi.",
+       "en": "Neo-bistro near the Cité des Congrès, with seasonal cooking and local produce. Michelin Guide Bib Gourmand. Closed Sunday and Monday.",
+       "nl": "Neobistro vlak bij de Cité des Congrès, seizoenskeuken met lokale producten. Bib Gourmand in de Michelingids. Gesloten op zondag en maandag.",
+       "de": "Neo-Bistro nahe der Cité des Congrès, saisonale Küche mit regionalen Produkten. Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen.",
+       "es": "Neobistró cerca de la Cité des Congrès, cocina de temporada y producto local. Bib Gourmand de la Guía Michelin. Cierra domingo y lunes."
+      },
+      "lat": 47.211325,
+      "lon": -1.545328
+     },
+     {
+      "n": "Reminis",
+      "a": "10 rue Crucy, Nantes",
+      "d": {
+       "fr": "Petit bistrot à cuisine ouverte, plats de saison renouvelés toutes les deux semaines. Sélection du Guide Michelin.",
+       "en": "Small open-kitchen bistro with seasonal dishes that change every fortnight. Michelin Guide selection.",
+       "nl": "Kleine bistro met open keuken en seizoensgerechten die om de twee weken wisselen. Selectie van de Michelingids.",
+       "de": "Kleines Bistro mit offener Küche, die saisonalen Gerichte wechseln alle zwei Wochen. Auswahl des Guide Michelin.",
+       "es": "Pequeño bistró de cocina abierta, con platos de temporada que cambian cada dos semanas. Selección de la Guía Michelin."
+      },
+      "lat": 47.214293,
+      "lon": -1.547818
+     },
+     {
+      "n": "Sources",
+      "a": "22 rue de Verdun, Nantes",
+      "d": {
+       "fr": "À deux pas du château, cuisine moderne de saison et menu du midi à prix doux. Service le midi uniquement. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+       "en": "A short walk from the castle, modern seasonal cooking and a gently priced set lunch. Lunch only. Michelin Guide selection. Closed Sunday and Monday.",
+       "nl": "Op een steenworp van het kasteel: moderne seizoenskeuken en een zacht geprijsd lunchmenu. Enkel ’s middags. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+       "de": "Nur wenige Schritte vom Schloss: moderne Saisonküche und günstiges Mittagsmenü. Nur mittags geöffnet. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+       "es": "A dos pasos del castillo, cocina moderna de temporada y menú de mediodía a buen precio. Solo al mediodía. Selección de la Guía Michelin. Cierra domingo y lunes."
+      },
+      "lat": 47.2169062,
+      "lon": -1.5526212
+     }
+    ]
+   ],
+   [
+    "Île de Nantes",
+    [
+     {
+      "n": "Lulu le Bistrot",
+      "a": "6 mail du Front-Populaire, Nantes",
+      "d": {
+       "fr": "Bistrot traditionnel près des Machines de l’île : œuf mayonnaise, steak au poivre, mousse au chocolat. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+       "en": "Traditional bistro near the Machines de l’Île: egg mayonnaise, pepper steak, chocolate mousse. Michelin Guide selection. Closed Sunday and Monday.",
+       "nl": "Traditionele bistro vlak bij de Machines de l’Île: ei met mayonaise, pepersteak, chocolademousse. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+       "de": "Traditionelles Bistro nahe den Machines de l’Île: Eier mit Mayonnaise, Pfeffersteak, Mousse au Chocolat. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+       "es": "Bistró tradicional cerca de las Machines de l’Île: huevo con mayonesa, filete a la pimienta, mousse de chocolate. Selección de la Guía Michelin. Cierra domingo y lunes."
+      },
+      "lat": 47.2064307,
+      "lon": -1.5630505
+     },
+     {
+      "n": "Le Petit Nakama",
+      "a": "2 place François-II, Nantes",
+      "d": {
+       "fr": "Esprit izakaya et vins nature : cuisine franco-asiatique le midi, petits plats japonais à partager le soir.",
+       "en": "Izakaya spirit and natural wines: French-Asian cooking at lunch, Japanese small plates to share in the evening.",
+       "nl": "Izakayasfeer en natuurwijnen: Frans-Aziatisch ’s middags, Japanse gerechtjes om te delen ’s avonds.",
+       "de": "Izakaya-Stimmung und Naturweine: mittags französisch-asiatisch, abends japanische Kleinigkeiten zum Teilen.",
+       "es": "Espíritu izakaya y vinos naturales: cocina franco-asiática al mediodía y platillos japoneses para compartir por la noche."
+      },
+      "lat": 47.2065331,
+      "lon": -1.5563713
+     },
+     {
+      "n": "Bibou",
+      "a": "4 quai Hoche, Nantes",
+      "d": {
+       "fr": "Café-restaurant avec terrasse : ardoise de saison qui change chaque jour, assiettes à partager et vins locaux. Adresse abordable.",
+       "en": "Café-restaurant with a terrace: a seasonal board that changes daily, sharing plates and local wines. Affordable.",
+       "nl": "Café-restaurant met terras: dagelijks wisselende seizoenskaart, gerechtjes om te delen en lokale wijnen. Betaalbaar.",
+       "de": "Café-Restaurant mit Terrasse: täglich wechselnde Saisonkarte, Teller zum Teilen und Weine aus der Region. Preiswert.",
+       "es": "Café-restaurante con terraza: pizarra de temporada que cambia a diario, platos para compartir y vinos locales. Asequible."
+      },
+      "lat": null,
+      "lon": null
+     }
+    ]
+   ],
+   [
+    "Erdre – Saint-Félix",
+    [
+     {
+      "n": "Sauge",
+      "a": "70 rue Desaix, Nantes",
+      "d": {
+       "fr": "Côté Saint-Donatien, cuisine moderne de saison préparée sous vos yeux, menu du midi renouvelé chaque semaine. Sélection du Guide Michelin.",
+       "en": "In the Saint-Donatien area, modern seasonal cooking prepared in front of you, with a weekly set lunch. Michelin Guide selection.",
+       "nl": "In de wijk Saint-Donatien: moderne seizoenskeuken, voor uw ogen bereid, met een wekelijks lunchmenu. Selectie van de Michelingids.",
+       "de": "Im Viertel Saint-Donatien: moderne Saisonküche, vor Ihren Augen zubereitet, mit wöchentlichem Mittagsmenü. Auswahl des Guide Michelin.",
+       "es": "En la zona de Saint-Donatien, cocina moderna de temporada preparada a la vista, con menú de mediodía semanal. Selección de la Guía Michelin."
+      },
+      "lat": 47.2279337,
+      "lon": -1.5486765
+     },
+     {
+      "n": "Les Filles de la Côte",
+      "a": "13 place Victor-Richard, Nantes",
+      "d": {
+       "fr": "Bistrot de quartier avec terrasse : plats frais le midi, tapas le soir. Adresse abordable. Congés dès le 24 décembre.",
+       "en": "Neighbourhood bistro with a terrace: fresh dishes at lunch, tapas in the evening. Affordable. On holiday from 24 December.",
+       "nl": "Buurtbistro met terras: verse gerechten ’s middags, tapas ’s avonds. Betaalbaar. Met vakantie vanaf 24 december.",
+       "de": "Nachbarschaftsbistro mit Terrasse: mittags frische Gerichte, abends Tapas. Preiswert. Betriebsferien ab 24. Dezember.",
+       "es": "Bistró de barrio con terraza: platos frescos al mediodía, tapas por la noche. Asequible. De vacaciones desde el 24 de diciembre."
+      },
+      "lat": 47.2287649,
+      "lon": -1.5333762
+     }
+    ]
+   ],
+   [
+    "Chantenay",
+    [
+     {
+      "n": "Les Lapins de la Butte",
+      "a": "2 rue des Garennes, Nantes",
+      "d": {
+       "fr": "Ancien bar PMU devenu bistrot : pâté en croûte, joue de bœuf, tarte au chocolat. Fermé les 24 et 25 décembre.",
+       "en": "Former betting bar turned bistro: pâté en croûte, beef cheek, chocolate tart. Closed on 24 and 25 December.",
+       "nl": "Vroeger een gokcafé, nu een bistro: paté in korstdeeg, runderwang, chocoladetaart. Gesloten op 24 en 25 december.",
+       "de": "Früher Wettbar, heute Bistro: Pastete im Teigmantel, Rinderbacke, Schokoladentarte. Am 24. und 25. Dezember geschlossen.",
+       "es": "Antiguo bar de apuestas convertido en bistró: paté en costra, carrillera de ternera, tarta de chocolate. Cierra el 24 y 25 de diciembre."
+      },
+      "lat": 47.2021219,
+      "lon": -1.5789115
+     },
+     {
+      "n": "Bistrot de la Comédie",
+      "a": "36 boulevard de Launay, Nantes",
+      "d": {
+       "fr": "Cuisine bistrot à la française, sauces soignées et belle carte des vins, petite terrasse à l’étage.",
+       "en": "French bistro cooking with well-made sauces, a fine wine list and a small first-floor terrace.",
+       "nl": "Franse bistrokeuken met verzorgde sauzen, een mooie wijnkaart en een klein terras op de eerste verdieping.",
+       "de": "Französische Bistroküche mit feinen Saucen, schöner Weinkarte und kleiner Terrasse im ersten Stock.",
+       "es": "Cocina de bistró francesa, salsas cuidadas, buena carta de vinos y pequeña terraza en la primera planta."
+      },
+      "lat": 47.2112665,
+      "lon": -1.5756544
+     },
+     {
+      "n": "Le Bistrot LAB",
+      "a": "1 place Catinat, Nantes",
+      "d": {
+       "fr": "Bistrot de quartier près de la Gare maritime, cuisine française généreuse et grand comptoir. Formule du midi abordable.",
+       "en": "Neighbourhood bistro near the Gare Maritime, with hearty French cooking and a big counter. Affordable set lunch.",
+       "nl": "Buurtbistro vlak bij de Gare Maritime, met gulle Franse keuken en een grote toog. Betaalbare lunchformule.",
+       "de": "Nachbarschaftsbistro nahe der Gare Maritime, herzhafte französische Küche und große Theke. Preiswertes Mittagsmenü.",
+       "es": "Bistró de barrio cerca de la Gare Maritime, cocina francesa generosa y gran barra. Menú de mediodía asequible."
+      },
+      "lat": 47.2121344,
+      "lon": -1.5728534
+     }
+    ]
+   ],
+   [
+    "Beaujoire",
+    [
+     {
+      "n": "Le Manoir de la Régate",
+      "a": "155 route de Gachet, Nantes",
+      "d": {
+       "fr": "Près de l’Erdre, cuisine créative de légumes et de poissons d’eau douce. Une étoile au Guide Michelin. Fermé dimanche et lundi.",
+       "en": "Near the Erdre, creative cooking based on vegetables and freshwater fish. One Michelin star. Closed Sunday and Monday.",
+       "nl": "Vlak bij de Erdre: creatieve keuken met groenten en zoetwatervis. Eén ster in de Michelingids. Gesloten op zondag en maandag.",
+       "de": "Nahe der Erdre: kreative Küche mit Gemüse und Süßwasserfisch. Ein Stern im Guide Michelin. Sonntag und Montag geschlossen.",
+       "es": "Cerca del Erdre, cocina creativa de verduras y pescado de agua dulce. Una estrella en la Guía Michelin. Cierra domingo y lunes."
+      },
+      "lat": 47.293636,
+      "lon": -1.5265172
+     },
+     {
+      "n": "Restaurant BON",
+      "a": "19 avenue du Marché-Commun, Nantes",
+      "d": {
+       "fr": "Cantine bio dans un magasin Biocoop : plat du jour avec viande ou végétarien, galettes. Le midi, du lundi au vendredi, à prix doux.",
+       "en": "Organic canteen inside a Biocoop shop: daily meat or vegetarian dish, plus galettes. Weekday lunches at gentle prices.",
+       "nl": "Biokantine in een Biocoop-winkel: dagschotel met vlees of vegetarisch, en galettes. ’s Middags van maandag tot vrijdag, zacht geprijsd.",
+       "de": "Bio-Kantine in einem Biocoop-Markt: Tagesgericht mit Fleisch oder vegetarisch, dazu Galettes. Montag bis Freitag mittags, günstig.",
+       "es": "Comedor ecológico dentro de una tienda Biocoop: plato del día con carne o vegetariano, y galettes. De lunes a viernes al mediodía, a buen precio."
+      },
+      "lat": 47.258939,
+      "lon": -1.500746
+     }
+    ]
+   ],
+   [
+    "Saint-Herblain – Zénith",
+    [
+     {
+      "n": "Les Caudalies",
+      "a": "229 route de Vannes, Saint-Herblain",
+      "d": {
+       "fr": "Cuisine française raffinée de produits frais, avec plus de trois cents bouteilles en cave.",
+       "en": "Refined French cooking with fresh produce and a cellar of over three hundred bottles.",
+       "nl": "Verfijnde Franse keuken met verse producten en meer dan driehonderd flessen in de kelder.",
+       "de": "Feine französische Küche mit frischen Produkten und über dreihundert Flaschen im Keller.",
+       "es": "Cocina francesa refinada con producto fresco y más de trescientas botellas en bodega."
+      },
+      "lat": null,
+      "lon": null
+     },
+     {
+      "n": "Les Pieds Sous la Table",
+      "a": "12 place de la Révolution-Française, Saint-Herblain",
+      "d": {
+       "fr": "Restaurant de cuisine française, place de la Révolution-Française.",
+       "en": "French cooking, on Place de la Révolution-Française.",
+       "nl": "Restaurant met Franse keuken, aan de Place de la Révolution-Française.",
+       "de": "Restaurant mit französischer Küche an der Place de la Révolution-Française.",
+       "es": "Restaurante de cocina francesa, en la Place de la Révolution-Française."
+      },
+      "lat": null,
+      "lon": null
+     }
+    ]
+   ],
+   [
+    "Rezé",
+    [
+     {
+      "n": "Café du Vélo",
+      "a": "7 place Pierre-Sémard, Rezé",
+      "d": {
+       "fr": "Café-restaurant de cuisine française, avec terrasse.",
+       "en": "Café-restaurant serving French food, with a terrace.",
+       "nl": "Café-restaurant met Franse keuken en terras.",
+       "de": "Café-Restaurant mit französischer Küche und Terrasse.",
+       "es": "Café-restaurante de cocina francesa, con terraza."
+      },
+      "lat": null,
+      "lon": null
+     }
+    ]
+   ]
+  ]
+ },
+ "dormir": {
+  "mois": "2026-12",
+  "Z": [
+   [
+    "Centre – Graslin, Bouffay",
+    [
+     {
+      "n": "Hôtel La Pérouse",
+      "a": "3 allée Duquesne, Nantes",
+      "d": {
+       "fr": "Quatre étoiles, 46 chambres dans un bâtiment du XXe siècle sur le cours des 50 Otages, avec bar. Sélection du Guide Michelin.",
+       "en": "Four-star hotel with 46 rooms in a 20th-century building on Cours des 50 Otages, with a bar. MICHELIN Guide selection.",
+       "nl": "Viersterrenhotel met 46 kamers in een 20e-eeuws gebouw aan de Cours des 50 Otages, met bar. Selectie van de Michelingids.",
+       "de": "Vier-Sterne-Hotel mit 46 Zimmern in einem Gebäude des 20. Jahrhunderts am Cours des 50 Otages, mit Bar. Auswahl des Guide Michelin.",
+       "es": "Hotel de cuatro estrellas con 46 habitaciones en un edificio del siglo XX, en el Cours des 50 Otages, con bar. Selección de la Guía Michelin."
+      },
+      "lat": null,
+      "lon": null,
+      "site": "https://www.hotel-laperouse.fr/fr/"
+     },
+     {
+      "n": "Surprenantes – Jules Verne",
+      "a": "86 quai de la Fosse, Nantes",
+      "d": {
+       "fr": "Neuf chambres sur le quai de la Fosse, certaines inspirées des romans de Jules Verne. Sélection du Guide Michelin.",
+       "en": "Nine rooms on Quai de la Fosse, some inspired by Jules Verne’s novels. MICHELIN Guide selection.",
+       "nl": "Negen kamers aan de Quai de la Fosse, waarvan enkele geïnspireerd op de romans van Jules Verne. Selectie van de Michelingids.",
+       "de": "Neun Zimmer am Quai de la Fosse, einige davon inspiriert von den Romanen Jules Vernes. Auswahl des Guide Michelin.",
+       "es": "Nueve habitaciones en el Quai de la Fosse, algunas inspiradas en las novelas de Julio Verne. Selección de la Guía Michelin."
+      },
+      "lat": 47.208589,
+      "lon": -1.569074,
+      "site": "https://surprenantes.com/"
+     },
+     {
+      "n": "Hôtel Voltaire Opéra",
+      "a": "10 rue Gresset, Nantes",
+      "d": {
+       "fr": "Trois étoiles dans le quartier Graslin, avec ascenseur et garage à vélos. Labels Clef verte et Accueil Vélo.",
+       "en": "Three-star hotel in the Graslin district, with a lift and bicycle parking. Green Key and Accueil Vélo labels.",
+       "nl": "Driesterrenhotel in de wijk Graslin, met lift en fietsenstalling. Labels Green Key en Accueil Vélo.",
+       "de": "Drei-Sterne-Hotel im Viertel Graslin mit Aufzug und Fahrradstellplatz. Labels Green Key und Accueil Vélo.",
+       "es": "Hotel de tres estrellas en el barrio de Graslin, con ascensor y aparcamiento para bicicletas. Sellos Green Key y Accueil Vélo."
+      },
+      "lat": null,
+      "lon": null,
+      "site": "https://www.hotelvoltaireoperanantes.com/"
+     }
+    ]
+   ],
+   [
+    "Château – Gare, Jardin des plantes",
+    [
+     {
+      "n": "Okko Hotels Nantes Château",
+      "a": "15 rue de Strasbourg, Nantes",
+      "d": {
+       "fr": "Quatre étoiles face au château des ducs de Bretagne, avec salle de sport et sauna. Sélection du Guide Michelin.",
+       "en": "Four-star hotel facing the Château des Ducs de Bretagne, with a gym and sauna. MICHELIN Guide selection.",
+       "nl": "Viersterrenhotel tegenover het kasteel van de hertogen van Bretagne, met fitnessruimte en sauna. Selectie van de Michelingids.",
+       "de": "Vier-Sterne-Hotel gegenüber dem Schloss der Herzöge der Bretagne, mit Fitnessraum und Sauna. Auswahl des Guide Michelin.",
+       "es": "Hotel de cuatro estrellas frente al castillo de los duques de Bretaña, con gimnasio y sauna. Selección de la Guía Michelin."
+      },
+      "lat": null,
+      "lon": null,
+      "site": "https://www.okkohotels.com/en"
+     },
+     {
+      "n": "Sōzō Hôtel",
+      "a": "16 rue Frédéric Cailliaud, Nantes",
+      "d": {
+       "fr": "Quatre étoiles dans une ancienne chapelle du XIXe siècle, près du Jardin des plantes, avec spa. Sélection du Guide Michelin.",
+       "en": "Four-star hotel in a former 19th-century chapel near the Jardin des Plantes, with a spa. MICHELIN Guide selection.",
+       "nl": "Viersterrenhotel in een voormalige 19e-eeuwse kapel vlak bij de Jardin des Plantes, met spa. Selectie van de Michelingids.",
+       "de": "Vier-Sterne-Hotel in einer ehemaligen Kapelle aus dem 19. Jahrhundert nahe dem Jardin des Plantes, mit Spa. Auswahl des Guide Michelin.",
+       "es": "Hotel de cuatro estrellas en una antigua capilla del siglo XIX, cerca del Jardin des Plantes, con spa. Selección de la Guía Michelin."
+      },
+      "lat": null,
+      "lon": null,
+      "site": "http://www.sozohotel.fr/en/"
+     },
+     {
+      "n": "Chachacha Hôtel",
+      "a": "9 allée du Commandant Charcot, Nantes",
+      "d": {
+       "fr": "Trois étoiles entièrement rénové en 2025, avec climatisation et salon commun. Sans ascenseur.",
+       "en": "Three-star hotel fully renovated in 2025, with air conditioning and a shared lounge. No lift.",
+       "nl": "Driesterrenhotel, volledig gerenoveerd in 2025, met airconditioning en gemeenschappelijke salon. Geen lift.",
+       "de": "2025 vollständig renoviertes Drei-Sterne-Hotel mit Klimaanlage und Gemeinschaftslounge. Kein Aufzug.",
+       "es": "Hotel de tres estrellas totalmente renovado en 2025, con aire acondicionado y salón común. Sin ascensor."
+      },
+      "lat": null,
+      "lon": null
+     }
+    ]
+   ],
+   [
+    "Île de Nantes",
+    [
+     {
+      "n": "Eklo Hotels Nantes Île de Nantes",
+      "a": "63 bis boulevard de la Prairie au Duc, Nantes",
+      "d": {
+       "fr": "Hôtel et dortoirs, avec restaurant, bar et terrasse. Local à vélos sécurisé à deux minutes.",
+       "en": "Hotel rooms and dormitories, with a restaurant, bar and terrace. Secure bicycle storage two minutes away.",
+       "nl": "Hotelkamers en slaapzalen, met restaurant, bar en terras. Beveiligde fietsenstalling op twee minuten.",
+       "de": "Hotelzimmer und Schlafsäle mit Restaurant, Bar und Terrasse. Gesicherter Fahrradraum zwei Minuten entfernt.",
+       "es": "Habitaciones de hotel y dormitorios compartidos, con restaurante, bar y terraza. Local seguro para bicicletas a dos minutos."
+      },
+      "lat": null,
+      "lon": null,
+      "site": "https://www.eklohotels.com/nantes"
+     },
+     {
+      "n": "Seven Urban Suites Nantes Centre",
+      "a": "10 rue Konrad Adenauer, Nantes",
+      "d": {
+       "fr": "Appart’hôtel quatre étoiles avec kitchenettes, bar et terrasse. Parking couvert payant.",
+       "en": "Four-star aparthotel with kitchenettes, a bar and a terrace. Covered car park at extra charge.",
+       "nl": "Viersterrenaparthotel met kitchenettes, bar en terras. Overdekte parking tegen betaling.",
+       "de": "Vier-Sterne-Aparthotel mit Kitchenettes, Bar und Terrasse. Überdachter Parkplatz gegen Gebühr.",
+       "es": "Apartahotel de cuatro estrellas con cocina pequeña, bar y terraza. Aparcamiento cubierto de pago."
+      },
+      "lat": null,
+      "lon": null
+     }
+    ]
+   ],
+   [
+    "Erdre – Saint-Félix",
+    [
+     {
+      "n": "Best Western Plus Hôtel de la Régate",
+      "a": "155 route de Gachet, Nantes",
+      "d": {
+       "fr": "Au bord de l’Erdre, 42 chambres, jardin et terrasse. Parking privé gratuit.",
+       "en": "On the banks of the Erdre, with 42 rooms, a garden and a terrace. Free private parking.",
+       "nl": "Aan de oever van de Erdre, met 42 kamers, tuin en terras. Gratis privéparking.",
+       "de": "Am Ufer der Erdre, mit 42 Zimmern, Garten und Terrasse. Kostenloser Privatparkplatz.",
+       "es": "A orillas del Erdre, con 42 habitaciones, jardín y terraza. Aparcamiento privado gratuito."
+      },
+      "lat": null,
+      "lon": null,
+      "site": "https://www.bestwestern.com/en_US/book/hotels-in-nantes/best-western-plus-hotel-de-la-regate/propertyCode.93683.html"
+     }
+    ]
+   ],
+   [
+    "Beaujoire",
+    [
+     {
+      "n": "ibis Nantes La Beaujoire Parc Expo",
+      "a": "5 rue du Moulin de la Halvêque, Nantes",
+      "d": {
+       "fr": "Trois étoiles climatisé, avec restaurant et bar. Parking privé fermé.",
+       "en": "Air-conditioned three-star hotel with a restaurant and bar. Enclosed private car park.",
+       "nl": "Driesterrenhotel met airconditioning, restaurant en bar. Afgesloten privéparking.",
+       "de": "Klimatisiertes Drei-Sterne-Hotel mit Restaurant und Bar. Geschlossener Privatparkplatz.",
+       "es": "Hotel de tres estrellas con aire acondicionado, restaurante y bar. Aparcamiento privado cerrado."
+      },
+      "lat": 47.254202,
+      "lon": -1.516808,
+      "site": "https://all.accor.com/hotel/0855/index.fr.shtml"
+     }
+    ]
+   ],
+   [
+    "Saint-Herblain – Zénith",
+    [
+     {
+      "n": "Mercure Zénith Nantes Saint-Herblain",
+      "a": "Esplanade Ella Fitzgerald, Saint-Herblain",
+      "d": {
+       "fr": "Quatre étoiles près du Zénith, avec parking et salle de sport. Sauna et hammam sur réservation, en supplément.",
+       "en": "Four-star hotel near the Zénith, with parking and a gym. Sauna and hammam by reservation, at extra charge.",
+       "nl": "Viersterrenhotel bij de Zénith, met parking en fitnessruimte. Sauna en hamam op reservatie, tegen betaling.",
+       "de": "Vier-Sterne-Hotel nahe dem Zénith mit Parkplatz und Fitnessraum. Sauna und Hamam auf Reservierung, gegen Aufpreis.",
+       "es": "Hotel de cuatro estrellas cerca del Zénith, con aparcamiento y gimnasio. Sauna y hammam con reserva, de pago."
+      },
+      "lat": 47.227961,
+      "lon": -1.624509,
+      "site": "https://all.accor.com/hotel/b262/index.fr.shtml"
+     },
+     {
+      "n": "ibis Styles Nantes Saint-Herblain",
+      "a": "29 bis rue Bobby Sands, Saint-Herblain",
+      "d": {
+       "fr": "Trois étoiles, 54 chambres, avec sauna, hammam et salle de sport. Parking gratuit et petit-déjeuner compris.",
+       "en": "Three-star hotel with 54 rooms, a sauna, hammam and gym. Free parking and breakfast included.",
+       "nl": "Driesterrenhotel met 54 kamers, sauna, hamam en fitnessruimte. Gratis parking en ontbijt inbegrepen.",
+       "de": "Drei-Sterne-Hotel mit 54 Zimmern, Sauna, Hamam und Fitnessraum. Kostenloser Parkplatz und Frühstück inklusive.",
+       "es": "Hotel de tres estrellas con 54 habitaciones, sauna, hammam y gimnasio. Aparcamiento gratuito y desayuno incluido."
+      },
+      "lat": 47.234333,
+      "lon": -1.653651,
+      "site": "https://all.accor.com/hotel/C3U3/index.fr.shtml"
+     }
+    ]
+   ],
+   [
+    "Rezé",
+    [
+     {
+      "n": "Akena Nantes Rezé Aéroport",
+      "a": "Rue des Bruyères, Rezé",
+      "d": {
+       "fr": "Trois étoiles construit en 2021, 79 chambres climatisées, bar et terrasse. Parking gratuit.",
+       "en": "Three-star hotel built in 2021, with 79 air-conditioned rooms, a bar and a terrace. Free parking.",
+       "nl": "Driesterrenhotel uit 2021 met 79 kamers met airconditioning, bar en terras. Gratis parking.",
+       "de": "2021 erbautes Drei-Sterne-Hotel mit 79 klimatisierten Zimmern, Bar und Terrasse. Kostenloser Parkplatz.",
+       "es": "Hotel de tres estrellas construido en 2021, con 79 habitaciones climatizadas, bar y terraza. Aparcamiento gratuito."
+      },
+      "lat": null,
+      "lon": null
+     },
+     {
+      "n": "ibis budget Nantes Rezé Aéroport",
+      "a": "1 rue de l’Île Macé, Rezé",
+      "d": {
+       "fr": "Deux étoiles climatisé, avec restaurant, bar et parking.",
+       "en": "Air-conditioned two-star hotel with a restaurant, bar and car park.",
+       "nl": "Tweesterrenhotel met airconditioning, restaurant, bar en parking.",
+       "de": "Klimatisiertes Zwei-Sterne-Hotel mit Restaurant, Bar und Parkplatz.",
+       "es": "Hotel de dos estrellas con aire acondicionado, restaurante, bar y aparcamiento."
+      },
+      "lat": 47.194076,
+      "lon": -1.555357,
+      "site": "https://all.accor.com/hotel/7070/index.fr.shtml"
+     }
+    ]
+   ]
+  ]
+ }
+}

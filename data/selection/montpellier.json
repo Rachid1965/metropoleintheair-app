@@ -1,0 +1,355 @@
+{
+ "source": "guide montpellier",
+ "manger": {
+  "du": "2026-12-21",
+  "au": "2026-12-27",
+  "Z": [
+   [
+    "Montpellier",
+    [
+     {
+      "n": "L'Artichaut",
+      "a": "15 bis rue Saint-Firmin, Montpellier",
+      "d": {
+       "fr": "Cuisine de saison autour du marché, préparations maison et vins de la région, dans l'Écusson. Bib Gourmand du Guide Michelin. Fermé dimanche et lundi, le soir seulement le mercredi.",
+       "en": "Seasonal market cooking, house-made dishes and regional wines in the old town (Écusson). Michelin Guide Bib Gourmand. Closed Sunday and Monday; dinner only on Wednesday.",
+       "nl": "Seizoenskeuken rond de markt, alles huisgemaakt, met wijnen uit de streek, in de oude stad (Écusson). Bib Gourmand in de Michelin-gids. Gesloten op zondag en maandag; woensdag alleen 's avonds.",
+       "de": "Marktfrische Saisonküche, alles hausgemacht, mit Weinen aus der Region, in der Altstadt (Écusson). Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen, mittwochs nur abends.",
+       "es": "Cocina de temporada de mercado, todo casero y vinos de la región, en el casco antiguo (Écusson). Bib Gourmand de la Guía Michelin. Cierra domingo y lunes; el miércoles solo cena."
+      },
+      "lat": null,
+      "lon": null
+     },
+     {
+      "n": "La Canourgue",
+      "a": "Place de la Canourgue (Hôtel Richer de Belleval), Montpellier",
+      "d": {
+       "fr": "Le bistrot des frères Pourcel, sous la verrière de la cour de l'hôtel Richer de Belleval : plats traditionnels revisités. Sélection du Guide Michelin. Ouvert tous les jours.",
+       "en": "The Pourcel brothers' bistro under the glass roof of the Hôtel Richer de Belleval courtyard: traditional dishes with a creative twist. Michelin Guide selection. Open every day.",
+       "nl": "De bistro van de gebroeders Pourcel, onder het glazen dak van de binnenplaats van het Hôtel Richer de Belleval: traditionele gerechten in een nieuw jasje. Michelin-selectie. Elke dag open.",
+       "de": "Das Bistro der Brüder Pourcel unter dem Glasdach im Innenhof des Hôtel Richer de Belleval: traditionelle Gerichte, neu interpretiert. Auswahl des Guide Michelin. Täglich geöffnet.",
+       "es": "El bistró de los hermanos Pourcel, bajo la cristalera del patio del Hôtel Richer de Belleval: platos tradicionales reinventados. Selección de la Guía Michelin. Abierto todos los días."
+      },
+      "lat": 43.6118097,
+      "lon": 3.8747902
+     },
+     {
+      "n": "Bistro Urbain",
+      "a": "5 rue Alexandre-Cabanel, Montpellier",
+      "d": {
+       "fr": "Grand bistrot lumineux du centre, cuisine moderne qui fait la part belle aux légumes, menu surprise selon les maraîchers. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+       "en": "Large, bright bistro in the centre, modern cooking that puts vegetables first, with a surprise menu based on what the growers bring. Michelin Guide selection. Closed Sunday and Monday.",
+       "nl": "Grote, lichte bistro in het centrum, moderne keuken met de nadruk op groenten en een verrassingsmenu volgens de tuinders. Michelin-selectie. Gesloten op zondag en maandag.",
+       "de": "Großes, helles Bistro im Zentrum, moderne Küche mit viel Gemüse und Überraschungsmenü je nach Angebot der Gemüsebauern. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+       "es": "Bistró amplio y luminoso del centro, cocina moderna centrada en las verduras, con menú sorpresa según los hortelanos. Selección de la Guía Michelin. Cierra domingo y lunes."
+      },
+      "lat": 43.608369,
+      "lon": 3.8733614
+     },
+     {
+      "n": "Umami – La Dame de Séoul",
+      "a": "3 rue de l'Ancien-Courrier, Montpellier",
+      "d": {
+       "fr": "Bistrot franco-coréen de l'Écusson : bibimbap, barbecue coréen et carte souvent renouvelée. Sélection du Guide Michelin. Fermé dimanche et lundi, le soir seulement mardi et mercredi.",
+       "en": "French-Korean bistro in the old town: bibimbap, Korean barbecue and a menu that changes often. Michelin Guide selection. Closed Sunday and Monday; dinner only on Tuesday and Wednesday.",
+       "nl": "Frans-Koreaanse bistro in de oude stad: bibimbap, Koreaanse barbecue en een vaak wisselende kaart. Michelin-selectie. Gesloten op zondag en maandag; dinsdag en woensdag alleen 's avonds.",
+       "de": "Französisch-koreanisches Bistro in der Altstadt: Bibimbap, koreanisches Barbecue und oft wechselnde Karte. Auswahl des Guide Michelin. Sonntag und Montag geschlossen, Di. und Mi. nur abends.",
+       "es": "Bistró franco-coreano en el casco antiguo: bibimbap, barbacoa coreana y carta que cambia a menudo. Selección de la Guía Michelin. Cierra domingo y lunes; martes y miércoles solo cena."
+      },
+      "lat": 43.609508,
+      "lon": 3.875633
+     }
+    ]
+   ],
+   [
+    "Castelnau-le-Lez",
+    [
+     {
+      "n": "Marcelle – Domaine de Verchant",
+      "a": "1 boulevard Philippe-Lamour, Castelnau-le-Lez",
+      "d": {
+       "fr": "À l'entrée du domaine de Verchant, une cuisine méditerranéenne nourrie par le potager du domaine. Sélection du Guide Michelin. Fermé dimanche et lundi, le soir seulement mardi et mercredi.",
+       "en": "At the entrance to the Domaine de Verchant, Mediterranean cooking fed by the estate's kitchen garden. Michelin Guide selection. Closed Sunday and Monday; dinner only on Tuesday and Wednesday.",
+       "nl": "Bij de ingang van het Domaine de Verchant, mediterrane keuken met groenten uit de eigen moestuin. Michelin-selectie. Gesloten op zondag en maandag; dinsdag en woensdag alleen 's avonds.",
+       "de": "Am Eingang der Domaine de Verchant, mediterrane Küche mit Gemüse aus dem eigenen Garten. Auswahl des Guide Michelin. Sonntag und Montag geschlossen, Di. und Mi. nur abends.",
+       "es": "A la entrada del Domaine de Verchant, cocina mediterránea con productos de su propio huerto. Selección de la Guía Michelin. Cierra domingo y lunes; martes y miércoles solo cena."
+      },
+      "lat": 43.6252365,
+      "lon": 3.9215376
+     }
+    ]
+   ],
+   [
+    "Lattes",
+    [
+     {
+      "n": "Le Temps d'Aime",
+      "a": "2 rue des Consuls, Lattes",
+      "d": {
+       "fr": "Adresse familiale, père et fils, au bord de la marina de Port Ariane : ardoise du marché renouvelée chaque semaine. Bib Gourmand du Guide Michelin. Fermé le lundi.",
+       "en": "Family-run (father and son) by the Port Ariane marina, with a market menu that changes every week. Michelin Guide Bib Gourmand. Closed on Monday.",
+       "nl": "Familiezaak van vader en zoon aan de jachthaven Port Ariane, met een marktkaart die elke week wisselt. Bib Gourmand in de Michelin-gids. Gesloten op maandag.",
+       "de": "Familienbetrieb von Vater und Sohn am Yachthafen Port Ariane, Marktkarte jede Woche neu. Bib Gourmand im Guide Michelin. Montags geschlossen.",
+       "es": "Negocio familiar de padre e hijo junto al puerto deportivo de Port Ariane, con carta de mercado que cambia cada semana. Bib Gourmand de la Guía Michelin. Cierra el lunes."
+      },
+      "lat": 43.5727527,
+      "lon": 3.8982964
+     }
+    ]
+   ],
+   [
+    "Lavérune",
+    [
+     {
+      "n": "La Table de Biar",
+      "a": "Chemin du Mas-de-Biar, Lavérune",
+      "d": {
+       "fr": "Dans un ancien chai du domaine de Biar, demeure du XVIIIe siècle : cuisine de saison en menus surprise. Sélection du Guide Michelin. Fermé le lundi.",
+       "en": "In a former wine store on the 18th-century Domaine de Biar: seasonal cooking served as surprise tasting menus. Michelin Guide selection. Closed on Monday.",
+       "nl": "In een voormalige wijnkelder van het 18e-eeuwse Domaine de Biar: seizoenskeuken met verrassingsmenu's. Michelin-selectie. Gesloten op maandag.",
+       "de": "In einem alten Weinkeller der Domaine de Biar aus dem 18. Jahrhundert: Saisonküche als Überraschungsmenü. Auswahl des Guide Michelin. Montags geschlossen.",
+       "es": "En una antigua bodega del Domaine de Biar, del siglo XVIII: cocina de temporada en menús sorpresa. Selección de la Guía Michelin. Cierra el lunes."
+      },
+      "lat": 43.5969241,
+      "lon": 3.8145258
+     }
+    ]
+   ],
+   [
+    "Palavas-les-Flots",
+    [
+     {
+      "n": "Le Saint-Georges",
+      "a": "4 boulevard Maréchal-Foch, Palavas-les-Flots",
+      "d": {
+       "fr": "Près du casino, une cuisine régionale généreuse et lumineuse, accueil chaleureux. Bib Gourmand du Guide Michelin. Fermé lundi et mardi, le midi seulement le dimanche.",
+       "en": "Near the casino, generous and bright regional cooking with a warm welcome. Michelin Guide Bib Gourmand. Closed Monday and Tuesday; lunch only on Sunday.",
+       "nl": "Vlak bij het casino, royale en lichte streekkeuken met een warm onthaal. Bib Gourmand in de Michelin-gids. Gesloten op maandag en dinsdag; zondag alleen 's middags.",
+       "de": "Nahe dem Casino, großzügige, helle Regionalküche und herzlicher Empfang. Bib Gourmand im Guide Michelin. Montag und Dienstag geschlossen, sonntags nur mittags.",
+       "es": "Cerca del casino, cocina regional generosa y luminosa, con una acogida cálida. Bib Gourmand de la Guía Michelin. Cierra lunes y martes; el domingo solo a mediodía."
+      },
+      "lat": 43.5265905,
+      "lon": 3.9312468
+     }
+    ]
+   ],
+   [
+    "Saint-Gély-du-Fesc",
+    [
+     {
+      "n": "Le Clos des Oliviers",
+      "a": "53 rue de l'Aven, Saint-Gély-du-Fesc",
+      "d": {
+       "fr": "Salle rénovée, grande terrasse sous les canisses et vins choisis avec le caviste voisin. Sélection du Guide Michelin. Fermé le lundi, le midi seulement le dimanche.",
+       "en": "Renovated dining room, a large terrace under reed shades and wines chosen with the wine shop next door. Michelin Guide selection. Closed on Monday; lunch only on Sunday.",
+       "nl": "Gerenoveerde zaal, groot terras onder rietmatten en wijnen gekozen met de wijnhandel ernaast. Michelin-selectie. Gesloten op maandag; zondag alleen 's middags.",
+       "de": "Renovierter Speiseraum, große Terrasse unter Schilfmatten, Weine mit dem Weinhändler nebenan ausgewählt. Auswahl des Guide Michelin. Montags geschlossen, sonntags nur mittags.",
+       "es": "Sala renovada, gran terraza bajo cañizos y vinos elegidos con la vinoteca de al lado. Selección de la Guía Michelin. Cierra el lunes; el domingo solo a mediodía."
+      },
+      "lat": 43.6782203,
+      "lon": 3.8154505
+     }
+    ]
+   ]
+  ]
+ },
+ "dormir": {
+  "mois": "2026-12",
+  "Z": [
+   [
+    "Montpellier",
+    [
+     {
+      "n": "Hôtel Richer de Belleval",
+      "a": "Place de la Canourgue, Montpellier",
+      "d": {
+       "fr": "Hôtel particulier au cœur de l'Écusson, avec le restaurant des frères Pourcel et une fondation d'art contemporain. Une Clef Michelin.",
+       "en": "Mansion in the heart of the Écusson, with the Pourcel brothers' restaurant and a contemporary art foundation. One Michelin Key.",
+       "nl": "Herenhuis in het hart van de Écusson, met het restaurant van de gebroeders Pourcel en een stichting voor hedendaagse kunst. Eén Michelin-sleutel.",
+       "de": "Stadtpalais im Herzen des Écusson, mit dem Restaurant der Brüder Pourcel und einer Stiftung für zeitgenössische Kunst. Ein Michelin-Schlüssel.",
+       "es": "Palacete en el corazón del Écusson, con el restaurante de los hermanos Pourcel y una fundación de arte contemporáneo. Una Llave Michelin."
+      },
+      "lat": 43.6117,
+      "lon": 3.8752,
+      "site": "https://www.hotel-richerdebelleval.com/"
+     },
+     {
+      "n": "Baudon de Mauny",
+      "a": "1 rue de la Carbonnerie, Montpellier",
+      "d": {
+       "fr": "Petit hôtel de charme dans un hôtel particulier de 1777, rue piétonne de l'Écusson, près du musée Fabre.",
+       "en": "Small boutique hotel in a 1777 mansion on a pedestrian street of the Écusson, near the Musée Fabre.",
+       "nl": "Klein charmehotel in een herenhuis uit 1777, in een voetgangersstraat van de Écusson, vlak bij het Musée Fabre.",
+       "de": "Kleines Charmehotel in einem Stadtpalais von 1777 in einer Fußgängerstraße des Écusson, nahe dem Musée Fabre.",
+       "es": "Pequeño hotel con encanto en un palacete de 1777, en una calle peatonal del Écusson, cerca del museo Fabre."
+      },
+      "lat": null,
+      "lon": null
+     },
+     {
+      "n": "Mas de Lafeuillade",
+      "a": "281 rue Fra Angelico, Montpellier",
+      "d": {
+       "fr": "Villa familiale à l'italienne devenue maison d'hôtes et bistrot, avec vélos pour rejoindre le centre. Sélection du Guide Michelin.",
+       "en": "Italian-style family villa turned guesthouse and bistro, with bikes to ride into the centre. Michelin Guide selection.",
+       "nl": "Italiaanse familievilla, nu gastenhuis en bistro, met fietsen om naar het centrum te rijden. Selectie van de Michelin Gids.",
+       "de": "Familienvilla im italienischen Stil, heute Gästehaus und Bistro, mit Fahrrädern für den Weg ins Zentrum. Auswahl des Guide Michelin.",
+       "es": "Villa familiar de estilo italiano convertida en casa de huéspedes y bistró, con bicicletas para ir al centro. Selección de la Guía Michelin."
+      },
+      "lat": null,
+      "lon": null
+     },
+     {
+      "n": "Hôtel Oceania Le Métropole",
+      "a": "3 rue du Clos-René, Montpellier",
+      "d": {
+       "fr": "Hôtel 4 étoiles entre la gare Saint-Roch et la place de la Comédie, avec piscine en saison et jardin.",
+       "en": "Four-star hotel between Saint-Roch station and Place de la Comédie, with a seasonal pool and garden.",
+       "nl": "Viersterrenhotel tussen station Saint-Roch en de Place de la Comédie, met zwembad in het seizoen en tuin.",
+       "de": "Vier-Sterne-Hotel zwischen dem Bahnhof Saint-Roch und der Place de la Comédie, mit Saisonpool und Garten.",
+       "es": "Hotel de 4 estrellas entre la estación Saint-Roch y la plaza de la Comédie, con piscina de temporada y jardín."
+      },
+      "lat": null,
+      "lon": null
+     }
+    ]
+   ],
+   [
+    "Castelnau-le-Lez",
+    [
+     {
+      "n": "Domaine de Verchant",
+      "a": "1 boulevard Philippe-Lamour, Castelnau-le-Lez",
+      "d": {
+       "fr": "Domaine viticole de 17 hectares aux portes de Montpellier, chambres-lofts, spa et restaurant. Une Clef Michelin.",
+       "en": "17-hectare wine estate on the edge of Montpellier, loft-style rooms, spa and restaurant. One Michelin Key.",
+       "nl": "Wijndomein van 17 hectare aan de rand van Montpellier, loftkamers, spa en restaurant. Eén Michelin-sleutel.",
+       "de": "17 Hektar großes Weingut vor den Toren Montpelliers, Loftzimmer, Spa und Restaurant. Ein Michelin-Schlüssel.",
+       "es": "Finca vinícola de 17 hectáreas a las puertas de Montpellier, habitaciones tipo loft, spa y restaurante. Una Llave Michelin."
+      },
+      "lat": null,
+      "lon": null
+     }
+    ]
+   ],
+   [
+    "Lavérune",
+    [
+     {
+      "n": "Domaine de Biar",
+      "a": "Chemin du Mas de Biar, Lavérune",
+      "d": {
+       "fr": "Hôtel éco-responsable dans un parc de 50 hectares, table locavore à l'esprit Slow Food. Deux Clefs Michelin.",
+       "en": "Eco-minded hotel in 50 hectares of parkland, locavore Slow Food-style restaurant. Two Michelin Keys.",
+       "nl": "Duurzaam hotel in een park van 50 hectare, lokaal restaurant in Slow Food-stijl. Twee Michelin-sleutels.",
+       "de": "Umweltbewusstes Hotel in einem 50 Hektar großen Park, regionale Küche im Slow-Food-Geist. Zwei Michelin-Schlüssel.",
+       "es": "Hotel ecorresponsable en un parque de 50 hectáreas, cocina local de espíritu Slow Food. Dos Llaves Michelin."
+      },
+      "lat": null,
+      "lon": null,
+      "site": "https://www.domainedebiar.com/"
+     }
+    ]
+   ],
+   [
+    "Baillargues",
+    [
+     {
+      "n": "Horizon Resort Massane",
+      "a": "Domaine de Massane, Baillargues",
+      "d": {
+       "fr": "Hôtel 4 étoiles récent au bord d'un golf 18 trous, avec spa et deux restaurants.",
+       "en": "Recent four-star hotel beside an 18-hole golf course, with a spa and two restaurants.",
+       "nl": "Nieuw viersterrenhotel naast een 18-holes golfbaan, met spa en twee restaurants.",
+       "de": "Neues Vier-Sterne-Hotel an einem 18-Loch-Golfplatz, mit Spa und zwei Restaurants.",
+       "es": "Hotel de 4 estrellas reciente junto a un campo de golf de 18 hoyos, con spa y dos restaurantes."
+      },
+      "lat": 43.6495,
+      "lon": 4.0023
+     }
+    ]
+   ],
+   [
+    "Palavas-les-Flots",
+    [
+     {
+      "n": "Hôtel Plage Palace & Spa",
+      "a": "336 avenue Saint-Maurice, Palavas-les-Flots",
+      "d": {
+       "fr": "Hôtel 5 étoiles les pieds dans le sable, entre Palavas et Carnon, avec piscine de nage et plage privée. Sélection du Guide Michelin. Ouvert jusqu'au 3 janvier.",
+       "en": "Five-star hotel right on the sand between Palavas and Carnon, with a lap pool and private beach. Michelin Guide selection. Open until 3 January.",
+       "nl": "Vijfsterrenhotel direct aan het strand tussen Palavas en Carnon, met baanzwembad en privéstrand. Selectie van de Michelin Gids. Open tot 3 januari.",
+       "de": "Fünf-Sterne-Hotel direkt am Strand zwischen Palavas und Carnon, mit Sportbecken und Privatstrand. Auswahl des Guide Michelin. Geöffnet bis 3. Januar.",
+       "es": "Hotel de 5 estrellas a pie de playa entre Palavas y Carnon, con piscina de nado y playa privada. Selección de la Guía Michelin. Abierto hasta el 3 de enero."
+      },
+      "lat": null,
+      "lon": null,
+      "site": "https://www.plagepalace.com/"
+     }
+    ]
+   ],
+   [
+    "Mauguio-Carnon",
+    [
+     {
+      "n": "Hôtel Neptune",
+      "a": "239 rue de l'Étang-de-l'Or, Carnon, Mauguio-Carnon",
+      "d": {
+       "fr": "Hôtel 3 étoiles rénové en 2024 sur le port de Carnon, à 300 m de la plage, avec piscine.",
+       "en": "Three-star hotel renovated in 2024 on Carnon marina, 300 m from the beach, with a pool.",
+       "nl": "Driesterrenhotel, gerenoveerd in 2024, aan de jachthaven van Carnon, op 300 m van het strand, met zwembad.",
+       "de": "2024 renoviertes Drei-Sterne-Hotel am Hafen von Carnon, 300 m vom Strand, mit Pool.",
+       "es": "Hotel de 3 estrellas renovado en 2024 en el puerto de Carnon, a 300 m de la playa, con piscina."
+      },
+      "lat": null,
+      "lon": null
+     }
+    ]
+   ],
+   [
+    "La Grande-Motte",
+    [
+     {
+      "n": "Hôtel La Plage",
+      "a": "52 allée du Levant, La Grande-Motte",
+      "d": {
+       "fr": "Hôtel 5 étoiles sur la plage, dans l'esprit moderniste de La Grande-Motte, avec club de plage. Sélection du Guide Michelin.",
+       "en": "Five-star beachfront hotel in La Grande-Motte's modernist spirit, with a beach club. Michelin Guide selection.",
+       "nl": "Vijfsterrenhotel aan het strand, in de modernistische stijl van La Grande-Motte, met strandclub. Selectie van de Michelin Gids.",
+       "de": "Fünf-Sterne-Hotel am Strand im modernistischen Geist von La Grande-Motte, mit Beachclub. Auswahl des Guide Michelin.",
+       "es": "Hotel de 5 estrellas en la playa, con el espíritu modernista de La Grande-Motte y club de playa. Selección de la Guía Michelin."
+      },
+      "lat": null,
+      "lon": null
+     },
+     {
+      "n": "Golf Hôtel",
+      "a": "1920 avenue du Golf, La Grande-Motte",
+      "d": {
+       "fr": "Hôtel 4 étoiles dans la pinède, entre le golf et la base nautique du Ponant, avec piscine chauffée.",
+       "en": "Four-star hotel in the pine woods between the golf course and the Ponant sailing base, with a heated pool.",
+       "nl": "Viersterrenhotel in het dennenbos tussen de golfbaan en de watersportbasis van de Ponant, met verwarmd zwembad.",
+       "de": "Vier-Sterne-Hotel im Pinienwald zwischen Golfplatz und Wassersportbasis Ponant, mit beheiztem Pool.",
+       "es": "Hotel de 4 estrellas en el pinar, entre el golf y la base náutica del Ponant, con piscina climatizada."
+      },
+      "lat": null,
+      "lon": null
+     },
+     {
+      "n": "Hôtel Europe",
+      "a": "Allée des Parcs, La Grande-Motte",
+      "d": {
+       "fr": "Hôtel 3 étoiles au centre, à deux pas du palais des congrès et du casino, avec piscine en saison.",
+       "en": "Three-star hotel in the centre, steps from the convention centre and casino, with a seasonal pool.",
+       "nl": "Driesterrenhotel in het centrum, vlak bij het congrescentrum en het casino, met zwembad in het seizoen.",
+       "de": "Drei-Sterne-Hotel im Zentrum, nahe Kongresszentrum und Casino, mit Saisonpool.",
+       "es": "Hotel de 3 estrellas en el centro, a dos pasos del palacio de congresos y del casino, con piscina de temporada."
+      },
+      "lat": null,
+      "lon": null
+     }
+    ]
+   ]
+  ]
+ }
+}

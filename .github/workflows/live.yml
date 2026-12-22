@@ -29,10 +29,12 @@ jobs:
         run: python3 tools/compteurs.py
       - name: Appli d'essai de la métropole lilloise
         run: python3 tools/lille_build.py || echo "::warning::lille/ non refabriqué (structure du guide modifiée)"
+      - name: Où manger et Où dormir des applis de ville (mêmes adresses que le guide)
+        run: python3 tools/selection_apps.py || echo "::warning::data/selection non mis à jour"
       - name: Publication
         run: |
           git config user.name "MetropoleInTheAir"; git config user.email "contact@metropoleintheair.com"
-          git add -A data/live data/guide/_compteurs.json lille
+          git add -A data/live data/guide/_compteurs.json data/selection lille
           git diff --cached --quiet && echo "Rien de nouveau" && exit 0
           git commit -m "Rendez-vous DATAtourisme $(date -u +%F' '%H:%M)"
           git pull --rebase -X theirs -q && git push
