@@ -4,7 +4,7 @@
 (function(){
 if(window.itaTOUT)return;window.itaTOUT=1;
 var B=/^app\./.test(location.hostname)?'/':'https://app.metropoleintheair.com/';
-var HOT=null,RS=null;
+var HOT=null,RS=null,MOT='restaurants restos manger eat eten essen comer restaurantes';
 function J(u,f){fetch(B+u,{cache:'no-cache'}).then(function(r){return r.json()}).then(f).catch(function(){})}
 J('data/guide/_hotels.json',function(j){HOT=j});J('data/guide/_restos_semaine.json',function(j){RS=j});
 var LB={fr:['Temps fort · ','Restaurant · ','Hôtel · ','Lieu · ','rendez-vous à venir','Site'],en:['Highlight · ','Restaurant · ','Hotel · ','Venue · ','upcoming events','Website'],
@@ -25,8 +25,8 @@ function extra(q,v){
  // restaurants : bonnes tables (R) + sélection de la semaine
  var rest=function(c,r,desc){var key=N(r[0]);if(seen['r'+key])return;seen['r'+key]=1;
   out.push('<li class="itx"><b>'+X(t[1])+X(r[0])+'</b><div class="m">'+X(r[1])+', '+X(town(c))+(desc?' · '+X(desc):'')+' <a class="go" target="_blank" rel="noopener" href="'+maps(r[0]+', '+String(r[1]).replace(/\s*\(.*\)$/,'')+', '+town(c))+'">'+X(TT('↗ Y aller'))+'</a></div></li>')};
- Object.keys(d.R||{}).forEach(function(c){if(v&&c!==v)return;(d.R[c]||[]).forEach(function(r){if(ok([r[0],r[1],r[2],TT(r[2]),town(c)].join(' ')))rest(c,r,TT(r[2]))})});
- var s=RS&&RS[m];if(s&&s.C)Object.keys(s.C).forEach(function(c){if(v&&c!==v)return;s.C[c].forEach(function(r){if(ok([r[0],r[1],r[2],r[3],r[4],r[5],r[6],town(c)].join(' ')))rest(c,r,r[2+k]||r[2])})});
+ Object.keys(d.R||{}).forEach(function(c){if(v&&c!==v)return;(d.R[c]||[]).forEach(function(r){if(ok([r[0],r[1],r[2],TT(r[2]),town(c),MOT].join(' ')))rest(c,r,TT(r[2]))})});
+ var s=RS&&RS[m];if(s&&s.C)Object.keys(s.C).forEach(function(c){if(v&&c!==v)return;s.C[c].forEach(function(r){if(ok([r[0],r[1],r[2],r[3],r[4],r[5],r[6],town(c),MOT].join(' ')))rest(c,r,r[2+k]||r[2])})});
  // hôtels
  var h=HOT&&HOT[m];if(h&&h.C)Object.keys(h.C).forEach(function(c){if(v&&c!==v)return;h.C[c].forEach(function(r){if(!ok([r[0],r[1],r[2],r[3],r[4],r[5],r[6],town(c),'hotel hôtel chambre dormir'].join(' ')))return;
   out.push('<li class="itx"><b>'+X(t[2])+X(r[0])+'</b><div class="m">'+X(r[1])+', '+X(town(c))+' · '+X(r[2+k]||r[2])+(r[9]?' <a class="go" target="_blank" rel="noopener" href="'+X(r[9])+'">'+X(t[5])+'</a>':'')+' <a class="go" target="_blank" rel="noopener" href="'+maps(r[0]+', '+r[1]+', '+town(c))+'">'+X(TT('↗ Y aller'))+'</a></div></li>')})});
