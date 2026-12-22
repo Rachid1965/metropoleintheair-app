@@ -23,7 +23,7 @@ var J=null;
 /* « Autour de moi » : toutes les catégories (autour.js, 22/12/2026) */
 (function(){var s=document.createElement('script');s.src=B+'data/guide/autour.js';s.async=true;document.head.appendChild(s)})();
 /* longues listes rangées en cartes déroulantes, par quartier, type ou moment (reduit.js, 22/12/2026) */
-(function(){var s=document.createElement('script');s.src=B+'data/guide/reduit.js?v=1';s.async=true;document.head.appendChild(s)})();
+(function(){var s=document.createElement('script');s.src=B+'data/guide/reduit.js?v=2';s.async=true;document.head.appendChild(s)})();
 /* événements de plusieurs jours, affichés chaque jour où ils sont en cours (duree.js) */
 (function(){var s=document.createElement('script');s.src=B+'data/guide/duree.js';s.async=true;document.head.appendChild(s)})();
 /* rubrique « Sport et loisirs » du guide (data/sport/sport.js) : pages du guide seulement, métropoles qui ont des données */

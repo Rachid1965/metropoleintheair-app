@@ -5,11 +5,11 @@
 (function(){
 if(window.itaRED)return;window.itaRED=1;
 var MAX=12,PAS=24;
-var TX={fr:['Ranger par','Quartier ou ville','Type','Moment','Jour','Voir tout','Voir {n} de plus','Réduire','Toute la ville','Matin','Après-midi','Soir','Toute la journée ou horaire à vérifier','Autres','reste {n}','Sur plusieurs jours'],
+var TX={fr:['Ranger par','Lieu','Type','Moment','Jour','Voir tout','Voir {n} de plus','Réduire','Toute la ville','Matin','Après-midi','Soir','Toute la journée ou horaire à vérifier','Autres','reste {n}','Sur plusieurs jours'],
 en:['Group by','Area','Kind','Time','Day','See all','Show {n} more','Show less','All over the city','Morning','Afternoon','Evening','All day or time to be checked','Other','{n} left','Over several days'],
-nl:['Groeperen op','Wijk of stad','Soort','Moment','Dag','Alles bekijken','Nog {n} tonen','Minder tonen','In de hele stad','Ochtend','Middag','Avond','Hele dag of uur na te kijken','Andere','nog {n}','Over meerdere dagen'],
-de:['Ordnen nach','Viertel oder Stadt','Art','Uhrzeit','Tag','Alle ansehen','{n} weitere anzeigen','Weniger anzeigen','In der ganzen Stadt','Vormittag','Nachmittag','Abend','Ganztägig oder Uhrzeit prüfen','Andere','noch {n}','Über mehrere Tage'],
-es:['Agrupar por','Barrio o ciudad','Tipo','Momento','Día','Ver todo','Ver {n} más','Ver menos','En toda la ciudad','Mañana','Tarde','Noche','Todo el día u horario por comprobar','Otros','quedan {n}','Durante varios días']};
+nl:['Groeperen op','Plaats','Soort','Moment','Dag','Alles bekijken','Nog {n} tonen','Minder tonen','In de hele stad','Ochtend','Middag','Avond','Hele dag of uur na te kijken','Andere','nog {n}','Over meerdere dagen'],
+de:['Ordnen nach','Ort','Art','Uhrzeit','Tag','Alle ansehen','{n} weitere anzeigen','Weniger anzeigen','In der ganzen Stadt','Vormittag','Nachmittag','Abend','Ganztägig oder Uhrzeit prüfen','Andere','noch {n}','Über mehrere Tage'],
+es:['Agrupar por','Lugar','Tipo','Momento','Día','Ver todo','Ver {n} más','Ver menos','En toda la ciudad','Mañana','Tarde','Noche','Todo el día u horario por comprobar','Otros','quedan {n}','Durante varios días']};
 var IC={spec:'🎭',expo:'🖼',atel:'🎨',cine:'🎬',sport:'⚽',fete:'🎉'};
 var $=function(i){return document.getElementById(i)};
 function lg(){var q='';try{q=(typeof LANG!=='undefined'&&LANG)||new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')||document.documentElement.lang||''}catch(e){}q=String(q||'fr').slice(0,2);return TX[q]?q:'fr'}
