@@ -12,8 +12,8 @@
      "Noord-Franse keuken in Vieux-Lille.",
      "Nordfranzösische Küche in Vieux-Lille.",
      "Cocina del norte de Francia, en Vieux-Lille.",
-     null,
-     null
+     50.642166,
+     3.066157
     ],
     [
      "Tumi",
@@ -23,8 +23,8 @@
      "Peruaanse keuken.",
      "Peruanische Küche.",
      "Cocina peruana.",
-     null,
-     null
+     50.630978,
+     3.060308
     ],
     [
      "Pulpe",
@@ -80,8 +80,8 @@
      "Witte en rode pizza’s, in een sociaal restaurant.",
      "Weiße und rote Pizzen in einem sozialen Restaurant.",
      "Pizzas blancas y rojas, en un restaurante de inserción laboral.",
-     null,
-     null
+     50.673971,
+     3.173884
     ],
     [
      "La Palmeraie",
@@ -137,8 +137,8 @@
      "Libanese keuken: mezze en grillgerechten. Gesloten op zondag.",
      "Libanesische Küche: Mezze und Grillgerichte. Sonntag geschlossen.",
      "Cocina libanesa: mezze y parrilla. Cerrado los domingos.",
-     null,
-     null
+     50.723968,
+     3.158817
     ]
    ],
    "vda": [
@@ -231,8 +231,8 @@
      "Wijnbar en bistro met terras, vlak bij de Marque.",
      "Weinbar und Bistro mit Terrasse, nahe der Marque.",
      "Bar de vinos y bistró con terraza, cerca del río Marque.",
-     null,
-     null
+     50.674451,
+     3.091028
     ],
     [
      "Rozó",
@@ -266,8 +266,8 @@
      "Sushi, Japanse en Thaise keuken.",
      "Sushi, japanische und thailändische Küche.",
      "Sushi, cocina japonesa y tailandesa.",
-     null,
-     null
+     50.702604,
+     3.217952
     ]
    ],
    "lambersart": [
@@ -331,8 +331,8 @@
      "Japanse keuken vlak bij het Louvre: sushi, gyoza en tempura. Opgenomen in de Michelingids.",
      "Japanische Küche nahe dem Louvre: Sushi, Gyoza und Tempura. Im Guide Michelin empfohlen.",
      "Cocina japonesa cerca del Louvre: sushi, gyozas y tempura. Seleccionado por la Guía Michelin.",
-     null,
-     null
+     48.864059,
+     2.33459
     ]
    ],
    "marais": [
@@ -344,8 +344,8 @@
      "Frans-Koreaanse keuken in een klein, sober zaaltje. Bib Gourmand in de Michelingids.",
      "Französisch-koreanische Küche in einem kleinen, schlichten Raum. Bib Gourmand im Guide Michelin.",
      "Cocina franco-coreana en una sala pequeña y minimalista. Bib Gourmand de la Guía Michelin.",
-     null,
-     null
+     48.856889,
+     2.378371
     ],
     [
      "Lissit",
@@ -355,8 +355,8 @@
      "Gulle Franse bistro met terrines en pâté en croûte. Bib Gourmand in de Michelingids.",
      "Herzhaftes französisches Bistro mit Terrinen und Pasteten. Bib Gourmand im Guide Michelin.",
      "Bistró francés generoso, con terrinas y pâté en croûte. Bib Gourmand de la Guía Michelin.",
-     null,
-     null
+     48.863838,
+     2.37219
     ]
    ],
    "rivegauche": [
@@ -379,8 +379,8 @@
      "Betaalbare ramen in het decor van een steegje in Tokio. Bib Gourmand in de Michelingids.",
      "Günstige Ramen in der Kulisse einer Tokioter Gasse. Bib Gourmand im Guide Michelin.",
      "Ramen a buen precio en un decorado de callejuela de Tokio. Bib Gourmand de la Guía Michelin.",
-     null,
-     null
+     48.85465,
+     2.338081
     ],
     [
      "Capsule",
@@ -425,8 +425,8 @@
      "Klassieke Franse bistro met enkele inventieve accenten. Bib Gourmand in de Michelingids.",
      "Klassisches französisches Bistro mit einigen kreativen Akzenten. Bib Gourmand im Guide Michelin.",
      "Bistró francés clásico con algunos toques creativos. Bib Gourmand de la Guía Michelin.",
-     null,
-     null
+     48.879534,
+     2.339658
     ]
    ],
    "eiffel": [
@@ -462,8 +462,8 @@
      "Seizoensmenu in meerdere gangen van een chefsduo. Bib Gourmand in de Michelingids.",
      "Saisonales Mehrgangmenü von einem Küchenduo. Bib Gourmand im Guide Michelin.",
      "Menú de temporada en varios platos, obra de dos chefs. Bib Gourmand de la Guía Michelin.",
-     null,
-     null
+     48.891625,
+     2.346073
     ],
     [
      "Ose",
@@ -473,8 +473,8 @@
      "Bistro met open keuken in Abbesses en elke dag een nieuw krijtbord. Bib Gourmand in de Michelingids.",
      "Bistro mit offener Küche in Abbesses und täglich neuer Tafel. Bib Gourmand im Guide Michelin.",
      "Bistró de cocina abierta en Abbesses, con pizarra que cambia a diario. Bib Gourmand de la Guía Michelin.",
-     null,
-     null
+     48.885245,
+     2.337321
     ],
     [
      "a.lea",
@@ -484,8 +484,8 @@
      "Moderne bistro van chef Léa Lestage, ’s avonds verfijnder. Opgenomen in de Michelingids.",
      "Modernes Bistro der Köchin Léa Lestage, abends aufwendiger. Im Guide Michelin empfohlen.",
      "Bistró moderno de la chef Léa Lestage, más elaborado por la noche. Seleccionado por la Guía Michelin.",
-     null,
-     null
+     48.889327,
+     2.341368
     ]
    ],
    "est": [
@@ -591,8 +591,8 @@
      "Marokkaanse keuken: tajines en couscous tussen kleurrijke mozaïeken. Gesloten op maandag.",
      "Marokkanische Küche: Tajines und Couscous zwischen bunten Mosaiken. Montag geschlossen.",
      "Cocina marroquí: tajines y cuscús entre mosaicos de colores. Cierra los lunes.",
-     null,
-     null
+     48.936466,
+     2.358478
     ],
     [
      "Pizzeria Mirabella",
@@ -785,8 +785,8 @@
      "Viswinkel met intieme eetzaal: rauwe, gepekelde of bereide vis, elke dag anders. Selectie van de Michelingids.",
      "Fischgeschäft mit kleinem Gastraum: Fisch roh, gebeizt oder gekocht, täglich wechselnd. Auswahl des Guide Michelin.",
      "Pescadería con comedor íntimo: pescado crudo, curado o cocinado, distinto cada día. Selección de la Guía Michelin.",
-     null,
-     null
+     51.493592,
+     -0.158729
     ],
     [
      "The Chalk Freehouse",
@@ -927,8 +927,8 @@
      "Streetfood uit heel India, in kleine deelgerechten, op een boogscheut van het stadion.",
      "Streetfood aus ganz Indien, als kleine Teller zum Teilen, nur wenige Schritte vom Stadion.",
      "Comida callejera de toda la India, en platillos para compartir, a un paso del estadio.",
-     null,
-     null
+     51.558384,
+     -0.280369
     ],
     [
      "Asher’s Africana",
@@ -1014,8 +1014,8 @@
      "Eenvoudige, betaalbare Libanese keuken tussen Zavel en Marollen: belegde platbroden en hoofdgerechten.",
      "Einfache, günstige libanesische Küche zwischen Sablon und Marollen: gefüllte Fladenbrote und Hauptgerichte.",
      "Cocina libanesa sencilla y asequible, entre el Sablon y las Marolles: panes planos rellenos y platos.",
-     null,
-     null
+     50.841001,
+     4.351286
     ]
    ],
    "kanal": [
@@ -1049,8 +1049,8 @@
      "Café aan het kanaal, overdag open: brunch, kleine hartige gerechten en zoetigheden, met vegetarische opties.",
      "Tagescafé am Kanal: Brunch, kleine herzhafte Gerichte und Süßes, mit vegetarischen Optionen.",
      "Café de día junto al canal: brunch, platos salados ligeros y dulces, con opciones vegetarianas.",
-     null,
-     null
+     50.852884,
+     4.340287
     ]
    ],
    "heysel": [
@@ -1062,8 +1062,8 @@
      "Bistro aan de jachthaven, met vis en zeevruchten. Gesloten op maandag.",
      "Bistro am Jachthafen mit Fisch und Meeresfrüchten. Montag geschlossen.",
      "Bistró del puerto deportivo, con pescados y mariscos. Cierra el lunes.",
-     null,
-     null
+     50.881995,
+     4.374734
     ],
     [
      "Café Palto",
@@ -1073,8 +1073,8 @@
      "Buurtcafé met zachte prijzen: phở, croque-monsieur en aperitiefplanken. Gesloten op maandag en dinsdag.",
      "Günstiges Nachbarschaftscafé: Phở, Croque-Monsieur und Aperitifplatten. Montag und Dienstag geschlossen.",
      "Café de barrio a precios bajos: phở, croque-monsieur y tablas de aperitivo. Cierra lunes y martes.",
-     null,
-     null
+     50.890338,
+     4.34424
     ]
    ],
    "cinquantenaire": [
@@ -1108,8 +1108,8 @@
      "Betaalbare Vietnamese keuken, met onder meer phở. Gesloten op maandag.",
      "Günstige vietnamesische Küche, unter anderem Phở. Montag geschlossen.",
      "Cocina vietnamita asequible, con phở entre otros platos. Cierra el lunes.",
-     null,
-     null
+     50.838776,
+     4.398583
     ]
    ],
    "forest": [
@@ -1143,8 +1143,8 @@
      "Buurtbistro met gerechten om te delen en brunch in het weekend. Gesloten op maandag en dinsdag.",
      "Nachbarschaftsbistro mit Gerichten zum Teilen und Brunch am Wochenende. Montag und Dienstag geschlossen.",
      "Bistró de barrio con platos para compartir y brunch de fin de semana. Cierra lunes y martes.",
-     null,
-     null
+     50.815546,
+     4.339859
     ]
    ]
   }
@@ -1173,8 +1173,8 @@
      "Typische bouchon: kalfskop, quenelles, andouillettes en dagsuggesties op het krijtbord. Selectie van de Michelingids. Gesloten op zaterdag en zondag.",
      "Typischer Bouchon: Kalbskopf, Quenelles, Andouillettes und Tagesgerichte auf der Tafel. Auswahl des Guide Michelin. Samstag und Sonntag geschlossen.",
      "Bouchon típico: cabeza de ternera, quenelles, andouillettes y pizarra del día. Selección de la Guía Michelin. Cierra sábado y domingo.",
-     null,
-     null
+     45.766956,
+     4.836893
     ]
    ],
    "vieux": [
@@ -1197,8 +1197,8 @@
      "Bouchon vlak bij de kathedraal Saint-Jean, bekend om zijn snoekquenelle. Selectie van de Michelingids. Gesloten op zondag en maandag.",
      "Bouchon nahe der Kathedrale Saint-Jean, bekannt für Hechtklößchen. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
      "Bouchon cerca de la catedral de Saint-Jean, conocido por su quenelle de lucio. Selección de la Guía Michelin. Cierra domingo y lunes.",
-     null,
-     null
+     45.760315,
+     4.8255
     ]
    ],
    "partdieu": [
@@ -1221,8 +1221,8 @@
      "Eigentijdse bistro met een inventieve seizoenskeuken. Bib Gourmand in de Michelingids. Gesloten op zaterdag en zondag.",
      "Zeitgenössisches Bistro mit einfallsreicher Saisonküche. Bib Gourmand im Guide Michelin. Samstag und Sonntag geschlossen.",
      "Bistró contemporáneo con cocina de temporada ingeniosa. Bib Gourmand de la Guía Michelin. Cierra sábado y domingo.",
-     null,
-     null
+     45.766446,
+     4.847687
     ]
    ],
    "confluence": [
@@ -1245,8 +1245,8 @@
      "Creatieve keuken met smaken uit India, Azië en Afrika, met klein terras. Bib Gourmand in de Michelingids. Gesloten op zaterdag, zondag en maandag.",
      "Kreative Küche mit Aromen aus Indien, Asien und Afrika, dazu eine kleine Terrasse. Bib Gourmand im Guide Michelin. Samstag bis Montag geschlossen.",
      "Cocina creativa con sabores de la India, Asia y África, y una pequeña terraza. Bib Gourmand de la Guía Michelin. Cierra sábado, domingo y lunes.",
-     null,
-     null
+     45.736022,
+     4.839743
     ]
    ],
    "monplaisir": [
@@ -1258,8 +1258,8 @@
      "Klassieke Franse keuken in een voormalig herenhuis van de familie Lumière.",
      "Klassische französische Küche in einer ehemaligen Villa der Familie Lumière.",
      "Cocina francesa clásica en una antigua mansión de la familia Lumière.",
-     null,
-     null
+     45.745268,
+     4.86594
     ],
     [
      "Monplaisir Côté Cour",
@@ -1269,8 +1269,8 @@
      "Franse keuken aan de hoofdlaan van Monplaisir.",
      "Französische Küche an der Hauptstraße von Monplaisir.",
      "Cocina francesa en la avenida principal de Monplaisir.",
-     null,
-     null
+     45.745325,
+     4.865222
     ]
    ],
    "villeurbanne": [
@@ -1282,8 +1282,8 @@
      "Lyonese bouchon in Villeurbanne, voor lokale klassiekers buiten het centrum.",
      "Lyoner Bouchon in Villeurbanne für lokale Klassiker abseits des Zentrums.",
      "Bouchon lionés en Villeurbanne, para probar los clásicos lejos del centro.",
-     null,
-     null
+     45.763528,
+     4.874195
     ],
     [
      "Bruits de couloir",
@@ -1293,8 +1293,8 @@
      "Crêperie: een eenvoudig adres om Bretons te eten in Villeurbanne.",
      "Crêperie: eine unkomplizierte Adresse für bretonische Küche in Villeurbanne.",
      "Crepería: una opción sencilla para comer al estilo bretón en Villeurbanne.",
-     null,
-     null
+     45.764227,
+     4.871637
     ]
    ]
   }
@@ -1648,8 +1648,8 @@
      "Traditionele bistro met mooie producten en goed gekozen wijnen. Geselecteerd in de Michelin-gids.",
      "Traditionelles Bistro mit guten Produkten und sorgfältig ausgewählten Weinen. Im Guide Michelin empfohlen.",
      "Bistró tradicional centrado en el buen producto, con vinos bien elegidos. Seleccionado por la Guía Michelin.",
-     null,
-     null
+     43.596414,
+     1.432778
     ]
    ],
    "matabiau": [
@@ -1707,8 +1707,8 @@
      "Bistro in Les Minimes met een betaalbare marktkeuken en verse, vaak lokale producten. Gesloten op zaterdag en zondag.",
      "Bistro im Viertel Les Minimes mit preiswerter Marktküche aus frischen, oft regionalen Produkten. Samstag und Sonntag geschlossen.",
      "Bistró de Les Minimes con cocina de mercado a precios razonables y producto fresco, a menudo local. Cierra sábado y domingo.",
-     null,
-     null
+     43.61713,
+     1.436178
     ],
     [
      "Michel Sarran",
@@ -1744,8 +1744,8 @@
      "In het Parc de la Plaine: creatieve seizoenskeuken met infusies en rooktechnieken. Gesloten op zaterdag en zondag.",
      "Im Parc de la Plaine: kreative Saisonküche mit Infusionen und Räucheraromen. Samstag und Sonntag geschlossen.",
      "En el Parc de la Plaine, cocina creativa de temporada con infusiones y ahumados. Cierra sábado y domingo.",
-     null,
-     null
+     43.57736,
+     1.496328
     ],
     [
      "Pizza de l’Ormeau",
@@ -1768,8 +1768,8 @@
      "In het oude Blagnac: traditionele gerechten in een seizoensgebonden versie, met terras. Gesloten op zondag en maandag.",
      "Im alten Blagnac: traditionelle Gerichte, saisonal neu interpretiert, mit Terrasse. Sonntag und Montag geschlossen.",
      "En el casco antiguo de Blagnac, platos tradicionales reinventados según la temporada, con terraza. Cierra domingo y lunes.",
-     null,
-     null
+     43.634499,
+     1.399056
     ],
     [
      "Comme à la Maison",
@@ -1779,8 +1779,8 @@
      "Huisbereide gerechten met verse producten, op een krijtbord dat bij elke maaltijd wisselt. Gesloten op zaterdag en zondag.",
      "Hausgemachtes aus frischen Produkten, auf einer Tafel, die zu jeder Mahlzeit wechselt. Samstag und Sonntag geschlossen.",
      "Cocina casera con producto fresco, en una pizarra que cambia en cada comida. Cierra sábado y domingo.",
-     null,
-     null
+     43.63628,
+     1.3838
     ]
    ]
   }
@@ -1901,8 +1901,8 @@
      "Hedendaagse bistro met Japanse toetsen en vis van de veiling. Selectie van de Michelingids. Gesloten op maandag.",
      "Zeitgenössisches Bistro mit japanischen Akzenten und Fisch von der Auktion. Auswahl des Guide Michelin. Montag geschlossen.",
      "Bistró contemporáneo con toques japoneses y pescado de lonja. Selección de la Guía Michelin. Cerrado los lunes.",
-     null,
-     null
+     44.851931,
+     -0.575121
     ],
     [
      "Cent33",
@@ -2143,8 +2143,8 @@
      "Café-restaurant met terras: dagelijks wisselende seizoenskaart, gerechtjes om te delen en lokale wijnen. Betaalbaar.",
      "Café-Restaurant mit Terrasse: täglich wechselnde Saisonkarte, Teller zum Teilen und Weine aus der Region. Preiswert.",
      "Café-restaurante con terraza: pizarra de temporada que cambia a diario, platos para compartir y vinos locales. Asequible.",
-     null,
-     null
+     47.206792,
+     -1.550381
     ]
    ],
    "erdre": [
@@ -2239,8 +2239,8 @@
      "Verfijnde Franse keuken met verse producten en meer dan driehonderd flessen in de kelder.",
      "Feine französische Küche mit frischen Produkten und über dreihundert Flaschen im Keller.",
      "Cocina francesa refinada con producto fresco y más de trescientas botellas en bodega.",
-     null,
-     null
+     47.242162,
+     -1.595495
     ],
     [
      "Les Pieds Sous la Table",
@@ -2250,8 +2250,8 @@
      "Restaurant met Franse keuken, aan de Place de la Révolution-Française.",
      "Restaurant mit französischer Küche an der Place de la Révolution-Française.",
      "Restaurante de cocina francesa, en la Place de la Révolution-Française.",
-     null,
-     null
+     47.228924,
+     -1.605724
     ]
    ],
    "reze": [
@@ -2263,8 +2263,8 @@
      "Café-restaurant met Franse keuken en terras.",
      "Café-Restaurant mit französischer Küche und Terrasse.",
      "Café-restaurante de cocina francesa, con terraza.",
-     null,
-     null
+     47.189986,
+     -1.547261
     ]
    ]
   }
@@ -2282,8 +2282,8 @@
      "Seizoenskeuken rond de markt, alles huisgemaakt, met wijnen uit de streek, in de oude stad (Écusson). Bib Gourmand in de Michelin-gids. Gesloten op zondag en maandag; woensdag alleen 's avonds.",
      "Marktfrische Saisonküche, alles hausgemacht, mit Weinen aus der Region, in der Altstadt (Écusson). Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen, mittwochs nur abends.",
      "Cocina de temporada de mercado, todo casero y vinos de la región, en el casco antiguo (Écusson). Bib Gourmand de la Guía Michelin. Cierra domingo y lunes; el miércoles solo cena.",
-     null,
-     null
+     43.610371,
+     3.875523
     ],
     [
      "La Canourgue",
