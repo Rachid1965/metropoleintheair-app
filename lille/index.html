@@ -347,7 +347,7 @@ addEventListener('appinstalled',function(){try{window.goatcounter.count({path:'i
 <p id="ftnote">Lambersart et Marcq-en-Barœul : peu de rendez-vous confirmés sur la période à ce jour, la sélection s'étoffe chaque jour. <a href="/mentions-legales">Mentions légales</a></p>
 </div></footer>
 
-<script src="guide-data.js?v=513bd09a"></script>
+<script src="guide-data.js?v=7fdfceba"></script>
 <script src="haut.js?v=1b7c94a5"></script>
 <script>if(!window.ITA_G)document.write('<p style="padding:24px;text-align:center;font-family:sans-serif">Le guide se recharge, merci de réessayer dans un instant.</p>')</script>
 <script>if(window.ITA_G){
@@ -531,6 +531,19 @@ const PGO=k=>{const d=DS[metro];if(!d||!d.P[k])return '';return STP(ST[metro]&&S
 const PGOR=(k,i)=>{const d=DS[metro];const r=d&&d.R[k]&&d.R[k][i];if(!r)return '';return STP(ST[metro]&&ST[metro].r[k+'|'+i])+`<p class="gol"><a href="${gmap(r[0]+', '+r[1].replace(/\s*\(.*\)$/,'')+', '+townOf(k)+', '+CTRY[metro])}" target="_blank" rel="noopener">${T('🚇 Itinéraire en transports en commun')}</a></p>`};
 // ===== Éditions Lyon et Bruxelles (n° 1, relevé du 16/12/2026) =====
 Object.assign(DS,window.ITA_G.DS);
+/* LAZY:START — 22/12/2026 : éditions chargées à la demande (data/guide/ed/<ville>.<langue>.json), pour que le guide reste léger quelle que soit le nombre de villes */
+const _LZB=/^app\./.test(location.hostname)?'':'https://app.metropoleintheair.com/';let _lzW='',_lzC=0;
+const _setMetro0=setMetro;
+function _lzLoad(m){const d=DS[m];if(!d||!d.lazy)return Promise.resolve();if(d._p)return d._p;
+ d._p=fetch(_LZB+'data/guide/ed/'+m+'.'+LANG+'.json'+(d.v?'?v='+d.v:'')).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{d.E=j.E||[];if(j.P)Object.assign(d.P,j.P);if(j.T)for(const l in j.T){if(TRAD[l])Object.assign(TRAD[l],j.T[l])}delete d.lazy;delete _LC[m]}).catch(e=>{d._p=null;console.warn('édition',m,e)});return d._p}
+setMetro=function(m){const d=DS[m];
+ if(d&&d.lazy){_lzW=m;document.documentElement.classList.add('itaLz');mets.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.m===m)));
+  _lzLoad(m).then(()=>{if(_lzW!==m)return;document.documentElement.classList.remove('itaLz');_setMetro0(m);
+   if(!_lzC){_lzC=1;try{const qc=new URLSearchParams(location.search).get('c');if(qc&&C[qc]&&typeof setCity==='function')setCity(qc)}catch(e){}}
+   try{window.__itaLive&&window.__itaLive(m)}catch(e){}});return}
+ _lzW=m;document.documentElement.classList.remove('itaLz');_setMetro0(m);try{window.__itaLive&&window.__itaLive(m)}catch(e){}};
+{const st=document.createElement('style');st.textContent='html.itaLz .mita section.sec,html.itaLz #temps-forts,html.itaLz #pv{opacity:.35;transition:opacity .2s}';document.head.appendChild(st)}
+/* LAZY:END */
 
 
 
@@ -777,7 +790,9 @@ function merge(m,j){const d=DS[m];if(!d||!j||!Array.isArray(j.events))return 0;
   if(r[9]&&longT.some(t=>SIM(t,r[2])))return;
   const px=/^(?:à partir de|dès) ([\d,]+) ?€$/.exec(r[4]||'');if(px&&typeof TRAD==='object'){if(TRAD.en&&!TRAD.en[r[4]])TRAD.en[r[4]]='from €'+px[1].replace(',','.');if(TRAD.nl&&!TRAD.nl[r[4]])TRAD.nl[r[4]]='vanaf '+px[1]+' €';if(TRAD.de&&!TRAD.de[r[4]])TRAD.de[r[4]]='ab '+px[1]+' €';if(TRAD.es&&!TRAD.es[r[4]])TRAD.es[r[4]]='desde '+px[1]+' €'}d.E.push([r[0],r[1],r[2],k,r[4],r[5],r[6],r[7],r[8]===0?0:(r[8]||1),r[9]||'',r[10]||'',r[11]||'']);(byD[r[0]]=byD[r[0]]||[]).push([r[2],k,r[1],r[8]]);n++});
  d.live=j.generated;d.dt=true;return n}
-LIVE.forEach(m=>{fetch('/data/live/mel.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{places:{},events:[]}).then(window.itaAJ).then(j=>{try{const n=merge(m,j);if(!n)return;delete _LC[m];window.itaLive=(window.itaLive||{});window.itaLive[m]=n;if(metro!==m)return;try{ftd.style.display=''}catch(e){}if(LANG==='fr'){renderAll()}else{const c=city,q=location.search;setMetro(m);if(c&&typeof setCity==='function')setCity(c);try{history.replaceState(null,'',location.pathname+q)}catch(e){}}}catch(e){console.warn('live',e)}}).catch(()=>{})});
+/* 22/12/2026 : rendez-vous automatiques chargés pour la métropole affichée seulement (puis à chaque changement) */
+const _lvD={};window.__itaLive=m=>{if(!LIVE.includes(m)||_lvD[m]||(DS[m]&&DS[m].lazy))return;_lvD[m]=1;fetch('/data/live/mel.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{places:{},events:[]}).then(window.itaAJ).then(j=>{try{const n=merge(m,j);if(!n)return;delete _LC[m];window.itaLive=(window.itaLive||{});window.itaLive[m]=n;if(metro!==m||(_lzW&&_lzW!==m))return;try{ftd.style.display=''}catch(e){}if(LANG==='fr'){renderAll()}else{const c=city,q=location.search;setMetro(m);if(c&&typeof setCity==='function')setCity(c);try{history.replaceState(null,'',location.pathname+q)}catch(e){}}}catch(e){console.warn('live',e)}}).catch(()=>{})};
+window.__itaLive(_lzW||metro);
 })();
 /* LIVE:END */
 
