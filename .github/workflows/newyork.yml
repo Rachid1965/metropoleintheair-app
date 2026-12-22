@@ -1,0 +1,12 @@
+name: New York, essai des sources (rien n'est publié)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sources:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/newyork_sources.py
