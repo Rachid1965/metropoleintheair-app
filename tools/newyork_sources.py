@@ -12,7 +12,7 @@ def metro():
     d = json.loads(get('https://data.ny.gov/resource/39hk-dx4f.json?$limit=600'))
     print('METRO', len(d), sorted(d[0]))
     for s in d:
-        if s.get('borough') in ('M', 'Bk'): print('ST|' + '|'.join(str(s.get(k, '')) for k in ('stop_name', 'daytime_routes', 'gtfs_latitude', 'gtfs_longitude', 'borough', 'complex_id')))
+        print('ST|' + '|'.join(str(s.get(k, '')) for k in ('stop_name', 'daytime_routes', 'gtfs_latitude', 'gtfs_longitude', 'borough', 'complex_id')))
 def permis():
     q = urllib.parse.urlencode({'$limit': 50000, '$where': "event_borough in('Manhattan','Brooklyn')"})
     d = json.loads(get('https://data.cityofnewyork.us/resource/tvpp-9vvx.json?' + q))
@@ -32,4 +32,4 @@ def parcs():
     d = json.loads(get(u)); print('PARCS', len(d), sorted(d[0]))
     for x in d:
         if (x.get('parkids') or ' ')[0] in 'MB': print('PK|' + '|'.join(str(x.get(k, '')).replace('\n', ' ')[:160] for k in ('title', 'startdate', 'starttime', 'endtime', 'parknames', 'location', 'coordinates', 'categories', 'link')))
-for n, f in (('metro', metro), ('permis', permis), ('parcs', parcs)): essai(n, f)
+for n, f in (('metro', metro), ('permis', permis)): essai(n, f)

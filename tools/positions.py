@@ -7,6 +7,8 @@ import json, math, re, unicodedata, sys, time, urllib.parse, urllib.request
 from pathlib import Path
 D = Path(__file__).resolve().parents[1] / 'data' / 'guide'
 VILLE = {'londres': 'London, United Kingdom', 'bruxelles': 'Bruxelles, Belgique', 'newyork': 'New York, NY, USA', 'paris': 'Paris', 'lyon': 'Lyon', 'strasbourg': 'Strasbourg', 'nantes': 'Nantes', 'toulouse': 'Toulouse', 'bordeaux': 'Bordeaux', 'montpellier': 'Montpellier'}
+# New York : le nom de l'arrondissement évite les rues homonymes (Manhattan Avenue existe aussi à Brooklyn)
+ARR = {**dict.fromkeys(('williamsburg', 'bushwick', 'dumbo', 'bam', 'crown', 'bayridge', 'coney'), 'Brooklyn'), **dict.fromkeys(('lic', 'jackson', 'flushing'), 'Queens'), 'bronx': 'Bronx'}
 HORS = {'londres', 'bruxelles', 'newyork'}
 UA = {'User-Agent': 'MetropoleInTheAir (contact@metropoleintheair.com)'}
 def get(u):
@@ -19,9 +21,9 @@ def mots(s):
 def bonne_rue(adr, lu):
     """le nom de la rue demandée doit se retrouver dans le résultat (« rue Durantin, Montmartre » ne doit pas donner la rue Montmartre)"""
     a = mots(adr.split(',')[0]); return not a or len(a & mots(lu)) >= max(1, len(a) - 1)
-def cherche(ed, adr, c, comm):
+def cherche(ed, adr, c, comm, k=''):
     adr = re.sub(r'\s*\(.*\)$', '', adr); num = re.match(r'\s*(\d+)', adr); mx = 12 if comm else 6
-    villes = [c[0]] if comm else [VILLE[ed]] if ed in HORS else [c[0], VILLE.get(ed, '')]
+    villes = [c[0]] if comm else [ARR.get(k, 'Manhattan') + ', ' + VILLE[ed]] if ed == 'newyork' else [VILLE[ed]] if ed in HORS else [c[0], VILLE.get(ed, '')]
     for v in villes:
         q = adr if re.search(r'\b\d{5}\b', adr) else adr + ', ' + v
         if ed in HORS:
@@ -41,11 +43,11 @@ def main():
         f = D / (nom + '.json'); brut = f.read_text('utf-8'); j = json.loads(brut); n = 0; non = []
         for ed in j:
             g = json.loads((D / (ed + '.json')).read_text('utf-8')); C = g['C']; comm = ed == 'lille' or bool((g.get('meta') or {}).get('comm'))
-            for k, l in j[ed].get('C', {}).items():
+            for k, l in [z for s in (j[ed], j[ed].get('suivante') or {}) for z in s.get('C', {}).items()]:
                 if k not in C: continue
                 for r in l:
                     if isinstance(r[7], (int, float)) and isinstance(r[8], (int, float)): continue
-                    try: x = cherche(ed, r[1], C[k], comm)
+                    try: x = cherche(ed, r[1], C[k], comm, k)
                     except Exception as e: print('  réseau :', ed, r[0], e); x = None
                     if x: r[7], r[8] = round(x[0], 6), round(x[1], 6); n += 1; print('  placé :', ed, k, '|', r[0], '|', r[1], r[7], r[8])
                     else: non.append(ed + ' ' + r[0] + ' (' + r[1] + ')')
