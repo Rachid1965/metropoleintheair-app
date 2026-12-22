@@ -17276,5 +17276,660 @@
    "etat": "ok",
    "sig": "Théâtre du Grand Rond|43.59866|1.45397"
   }
+ },
+ "newyork": {
+  "ny_msg": {
+   "nom": "Madison Square Garden",
+   "quartier": "midtown",
+   "point": [
+    40.7505,
+    -73.9934
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Madison Square Garden",
+    40.750513,
+    -73.993516,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 10,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Madison Square Garden|40.75050|-73.99340"
+  },
+  "ny_carnegie": {
+   "nom": "Carnegie Hall",
+   "quartier": "midtown",
+   "point": [
+    40.7651,
+    -73.9799
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Carnegie hall",
+    40.765032,
+    -73.979885,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 8,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Carnegie Hall|40.76510|-73.97990"
+  },
+  "ny_dizzys": {
+   "nom": "Dizzy's Club",
+   "quartier": "midtown",
+   "point": [
+    40.7686,
+    -73.9832
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Dizzy’s Club",
+    40.768569,
+    -73.982428,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 65,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Dizzy's Club|40.76860|-73.98320"
+  },
+  "ny_moma": {
+   "nom": "MoMA (Museum of Modern Art)",
+   "quartier": "midtown",
+   "point": [
+    40.7614,
+    -73.9776
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Museum of Modern Art (MoMA) films",
+    40.761634,
+    -73.977814,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 32,
+   "score": 0.8,
+   "etat": "ok",
+   "sig": "MoMA (Museum of Modern Art)|40.76140|-73.97760"
+  },
+  "ny_met_opera": {
+   "nom": "Metropolitan Opera House",
+   "quartier": "uws",
+   "point": [
+    40.7728,
+    -73.9844
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Metropolitan Opera House",
+    40.772871,
+    -73.984792,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 34,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Metropolitan Opera House|40.77280|-73.98440"
+  },
+  "ny_geffen": {
+   "nom": "David Geffen Hall",
+   "quartier": "uws",
+   "point": [
+    40.7729,
+    -73.9831
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "David Geffen Hall",
+    40.772856,
+    -73.982991,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 10,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "David Geffen Hall|40.77290|-73.98310"
+  },
+  "ny_koch": {
+   "nom": "David H. Koch Theater",
+   "quartier": "uws",
+   "point": [
+    40.7719,
+    -73.9835
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "David H. Koch Theater",
+    40.771794,
+    -73.983766,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 25,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "David H. Koch Theater|40.77190|-73.98350"
+  },
+  "ny_merkin": {
+   "nom": "Merkin Hall (Kaufman Music Center)",
+   "quartier": "uws",
+   "point": [
+    40.7753,
+    -73.9832
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Merkin Concert Hall",
+    40.775235,
+    -73.982955,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 22,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Merkin Hall (Kaufman Music Center)|40.77530|-73.98320"
+  },
+  "ny_met": {
+   "nom": "The Metropolitan Museum of Art",
+   "quartier": "ues",
+   "point": [
+    40.7794,
+    -73.9632
+   ],
+   "vu": "2026-12-22",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Musée d'Art métropolitain, 1000 5th Avenue, New York",
+   "sig": "The Metropolitan Museum of Art|40.77940|-73.96320"
+  },
+  "ny_elmuseo": {
+   "nom": "El Museo del Barrio",
+   "quartier": "harlem",
+   "point": [
+    40.7931,
+    -73.9514
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "El Museo Del Barrio",
+    40.793121,
+    -73.951335,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 6,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "El Museo del Barrio|40.79310|-73.95140"
+  },
+  "ny_joyce": {
+   "nom": "The Joyce Theater",
+   "quartier": "village",
+   "point": [
+    40.7428,
+    -74.0007
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "The Joyce Theater",
+    40.742818,
+    -74.000711,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 2,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "The Joyce Theater|40.74280|-74.00070"
+  },
+  "ny_vanguard": {
+   "nom": "Village Vanguard",
+   "quartier": "village",
+   "point": [
+    40.736,
+    -74.0017
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Village Vanguard",
+    40.73602,
+    -74.001639,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 6,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Village Vanguard|40.73600|-74.00170"
+  },
+  "ny_lpr": {
+   "nom": "Le Poisson Rouge",
+   "quartier": "village",
+   "point": [
+    40.7284,
+    -74.0001
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Le Poisson Rouge",
+    40.728425,
+    -73.999882,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 19,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Le Poisson Rouge|40.72840|-74.00010"
+  },
+  "ny_zinc": {
+   "nom": "Zinc Bar",
+   "quartier": "village",
+   "point": [
+    40.73,
+    -73.999
+   ],
+   "vu": "2026-12-22",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "83 West 3rd Street, New York",
+   "sig": "Zinc Bar|40.73000|-73.99900"
+  },
+  "ny_bitter": {
+   "nom": "The Bitter End",
+   "quartier": "village",
+   "point": [
+    40.7284,
+    -73.9992
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "The Bitter End",
+    40.728334,
+    -73.999217,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 8,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "The Bitter End|40.72840|-73.99920"
+  },
+  "ny_citywinery": {
+   "nom": "City Winery",
+   "quartier": "village",
+   "point": [
+    40.743,
+    -74.01
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "City Winery",
+    40.743102,
+    -74.009291,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 61,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "City Winery|40.74300|-74.01000"
+  },
+  "ny_drom": {
+   "nom": "DROM",
+   "quartier": "lower",
+   "point": [
+    40.7252,
+    -73.9844
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Drom",
+    40.725305,
+    -73.984295,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 15,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "DROM|40.72520|-73.98440"
+  },
+  "ny_nublu": {
+   "nom": "Nublu",
+   "quartier": "lower",
+   "point": [
+    40.7256,
+    -73.9778
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Nublu Classic",
+    40.722538,
+    -73.979784,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 379,
+   "score": 0.5,
+   "etat": "à vérifier",
+   "raison": "nom approchant seulement",
+   "sig": "Nublu|40.72560|-73.97780"
+  },
+  "ny_club101": {
+   "nom": "Nightclub 101",
+   "quartier": "lower",
+   "point": [
+    40.7258,
+    -73.9839
+   ],
+   "vu": "2026-12-22",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Baker Falls, 101 Avenue A, New York",
+   "sig": "Nightclub 101|40.72580|-73.98390"
+  },
+  "ny_roulette": {
+   "nom": "Roulette Intermedium",
+   "quartier": "dumbo",
+   "point": [
+    40.6856,
+    -73.9811
+   ],
+   "vu": "2026-12-22",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "The Biggie Experience, Atlantic Avenue, New York",
+   "sig": "Roulette Intermedium|40.68560|-73.98110"
+  },
+  "ny_barclays": {
+   "nom": "Barclays Center",
+   "quartier": "bam",
+   "point": [
+    40.6827,
+    -73.9754
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Barclays Center",
+    40.682511,
+    -73.975252,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 24,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Barclays Center|40.68270|-73.97540"
+  },
+  "ny_bamfisher": {
+   "nom": "BAM Fisher",
+   "quartier": "bam",
+   "point": [
+    40.6868,
+    -73.9784
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "BAM Fischer",
+    40.686024,
+    -73.977804,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 100,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "BAM Fisher|40.68680|-73.97840"
+  },
+  "ny_bamopera": {
+   "nom": "BAM Howard Gilman Opera House",
+   "quartier": "bam",
+   "point": [
+    40.6865,
+    -73.9777
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "BAM Howard Gilman Opera House",
+    40.686647,
+    -73.977951,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 27,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "BAM Howard Gilman Opera House|40.68650|-73.97770"
+  },
+  "ny_brooklynmuseum": {
+   "nom": "Brooklyn Museum",
+   "quartier": "bam",
+   "point": [
+    40.6712,
+    -73.9636
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Brooklyn Museum",
+    40.670955,
+    -73.963295,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 38,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Brooklyn Museum|40.67120|-73.96360"
+  },
+  "ny_publicrecords": {
+   "nom": "Public Records",
+   "quartier": "bam",
+   "point": [
+    40.6821,
+    -73.9864
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Public Records",
+    40.682101,
+    -73.986522,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 10,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Public Records|40.68210|-73.98640"
+  },
+  "ny_arlo": {
+   "nom": "Arlo Williamsburg",
+   "quartier": "williamsburg",
+   "point": [
+    40.7208,
+    -73.9588
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Arlo Williamsburg",
+    40.721621,
+    -73.958831,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 91,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Arlo Williamsburg|40.72080|-73.95880"
+  },
+  "ny_bowl": {
+   "nom": "Brooklyn Bowl",
+   "quartier": "williamsburg",
+   "point": [
+    40.7219,
+    -73.9575
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Brooklyn Bowl",
+    40.721981,
+    -73.957629,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 14,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Brooklyn Bowl|40.72190|-73.95750"
+  },
+  "ny_superior": {
+   "nom": "Superior Ingredients",
+   "quartier": "williamsburg",
+   "point": [
+    40.7217,
+    -73.9581
+   ],
+   "vu": "2026-12-22",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Gabriela, 90 Wythe Avenue, New York",
+   "sig": "Superior Ingredients|40.72170|-73.95810"
+  },
+  "ny_loove": {
+   "nom": "Loove Annex",
+   "quartier": "williamsburg",
+   "point": [
+    40.7175,
+    -73.9515
+   ],
+   "vu": "2026-12-22",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "17 Frost Gallery, 17 Frost Street, New York",
+   "sig": "Loove Annex|40.71750|-73.95150"
+  },
+  "ny_babys": {
+   "nom": "Baby's All Right",
+   "quartier": "williamsburg",
+   "point": [
+    40.7101,
+    -73.9634
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Baby's All Right",
+    40.70996,
+    -73.963423,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 16,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Baby's All Right|40.71010|-73.96340"
+  },
+  "ny_wmc": {
+   "nom": "Williamsburg Music Center",
+   "quartier": "williamsburg",
+   "point": [
+    40.7117,
+    -73.9628
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Williamsburg Music Center",
+    40.711298,
+    -73.963193,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 56,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Williamsburg Music Center|40.71170|-73.96280"
+  },
+  "ny_jolene": {
+   "nom": "Jolene",
+   "quartier": "williamsburg",
+   "point": [
+    40.7121,
+    -73.9623
+   ],
+   "vu": "2026-12-22",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "144 South 3rd Street, New York",
+   "sig": "Jolene|40.71210|-73.96230"
+  },
+  "ny_erzulie": {
+   "nom": "Cafe Erzulie",
+   "quartier": "williamsburg",
+   "point": [
+    40.699,
+    -73.9388
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Café Erzulie",
+    40.69789,
+    -73.937155,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 186,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Cafe Erzulie|40.69900|-73.93880"
+  },
+  "ny_goodroom": {
+   "nom": "Good Room",
+   "quartier": "williamsburg",
+   "point": [
+    40.7268,
+    -73.9527
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Good Room",
+    40.726909,
+    -73.95281,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 15,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Good Room|40.72680|-73.95270"
+  },
+  "ny_coney": {
+   "nom": "Coney Island Beach (Stillwell Avenue)",
+   "quartier": "coney",
+   "point": [
+    40.5727,
+    -73.9815
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Coney Island Beach",
+    40.572842,
+    -73.976089,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 457,
+   "score": 1.0,
+   "etat": "à vérifier",
+   "raison": "plusieurs lieux possibles",
+   "sig": "Coney Island Beach (Stillwell Avenue)|40.57270|-73.98150"
+  }
  }
 }
