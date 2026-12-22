@@ -62,7 +62,7 @@ def osm(lat, lon, km):
                   '["tourism"~"^(hotel|guest_house|hostel|motel|apartment|chalet)$"]',
                   '["leisure"]', '["sport"]', '["club"="sport"]'):
             sel.append(f'nwr{a}{f}[name]["{k}"];')
-    q = '[out:json][timeout:120];(' + ''.join(sel) + ');out center tags;'
+    q = '[out:json][timeout:300];(' + ''.join(sel) + ');out center tags;'
     global _HS
     if _HS >= 2:  # deux zones de suite sans réponse : inutile d'insister pendant ce passage
         raise RuntimeError('Overpass indisponible (passage suivant)')
@@ -71,7 +71,7 @@ def osm(lat, lon, km):
         try:
             req = urllib.request.Request(u, data=urllib.parse.urlencode({'data': q}).encode(),
                                          headers=dict(UA, Accept='application/json'))
-            with urllib.request.urlopen(req, timeout=150) as f:
+            with urllib.request.urlopen(req, timeout=320) as f:
                 data = json.load(f)
             if 'remark' in data and not data.get('elements'):
                 raise RuntimeError(data['remark'][:120])
