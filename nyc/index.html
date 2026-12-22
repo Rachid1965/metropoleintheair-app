@@ -1,0 +1,529 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- © 2026 Christophe Bey – MetropoleInTheAir. Tous droits réservés, sauf données ouvertes et éléments de tiers (voir LICENSE.md). -->
+<meta name="copyright" content="© 2026 Christophe Bey – MetropoleInTheAir">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>NewYorkInTheAir – what’s on in New York and nearby</title>
+<meta name="robots" content="noindex,nofollow"><!-- essai privé : à retirer seulement avec l’accord de Christophe -->
+<meta name="description" content="Broadway, concerts, exhibitions, sports, festivals and family outings in New York and nearby. Five languages, free, no sign-up.">
+<meta name="theme-color" content="#003884">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="NewYorkInTheAir">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script>/* Statistiques : une ligne par appli (nom tiré de l'adresse) et par mode (appli installée ou navigateur) ; installations comptées à part. Bloc identique dans toutes les applis. */
+(function(){var h=location.hostname.split('.')[0],k='newyork',m='navigateur';
+try{if((window.Capacitor&&Capacitor.isNativePlatform&&Capacitor.isNativePlatform())||navigator.standalone===true||['standalone','fullscreen','minimal-ui'].some(function(d){return matchMedia('(display-mode: '+d+')').matches}))m='appli'}catch(e){}
+var e='';if(k==='metropole'){var q=new URLSearchParams(location.search);e='/'+(/accueil/.test(location.pathname)?'accueil':((q.get('m')||(q.has('c')?'lille':'guide')).replace(/[^a-z0-9-]/gi,'').slice(0,30)||'guide'))}
+window.goatcounter={path:function(){return '/'+k+e+'/'+m},title:k+(m==='appli'?' : appli installée':' : navigateur')};
+addEventListener('appinstalled',function(){try{window.goatcounter.count({path:'installation-'+k,title:k+' : installation',event:true})}catch(e){}})})();</script>
+<script data-goatcounter="https://metropoleintheair.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<style>
+:root{--navy:#003884;--navy2:#00275e;--gold:#FF8A3D;--gold2:#b84700;--cream:#f5f7fb;--ink:#0e1b33;--muted:#4f5b75;--card:#fff;--line:#d8e0ee}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--cream);color:var(--ink);min-height:100vh;padding-bottom:env(safe-area-inset-bottom)}
+a{color:inherit}
+header{position:sticky;top:0;z-index:20;background:var(--navy);border-bottom:4px solid transparent;border-image:linear-gradient(90deg,#4c8be0 0% 33%,#ffffff 33% 67%,#FF6600 67% 100%) 1;color:var(--cream);padding:calc(8px + env(safe-area-inset-top)) 16px 8px;display:flex;align-items:center;gap:10px;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+header img{width:34px;height:34px;border-radius:9px}
+header .t{font-family:Gelasio,serif;font-weight:700;font-size:20px;letter-spacing:-.2px}
+header .t b{color:var(--gold);font-weight:700}
+header .s{font-size:11.5px;opacity:.85;margin-top:1px}
+header .lh2{display:flex;align-items:center;gap:6px;width:150px;margin:2px 0 0}header .lh2 i{flex:1;height:1.5px;background:var(--gold)}header .lh2 .bl{width:13px;height:16px}
+header button{margin-left:auto;background:none;border:1px solid rgba(255,255,255,.6);color:var(--gold);border-radius:20px;padding:6px 11px;font:500 12.5px Inter,sans-serif;cursor:pointer}
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--navy),var(--navy2));color:#fff;padding:22px 18px 26px;text-align:center;border-bottom:4px solid var(--gold2)}
+.hero>*{position:relative}
+.hero .hallw{position:absolute;left:0;right:0;bottom:0;height:72%;opacity:.13;pointer-events:none}
+.hero .hallw svg{width:100%;height:100%}
+.hero h1{font-family:Gelasio,serif;font-weight:600;font-size:25px;line-height:1.25}
+.hero h1 em{color:#FFA35F;font-style:italic}
+.cpt{text-align:center;font-size:14px;line-height:1.35;margin:12px 0 4px}.cpt b{font-family:Gelasio,Georgia,serif;font-size:27px;color:var(--gold)}.cpt span{opacity:.85;font-size:13px}.sheet .cpt b{color:var(--gold2)}
+.hero p{font-size:14px;opacity:.85;margin-top:8px}
+.prof{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:12px}
+.prof span{font-size:12px;border:1px solid rgba(255,255,255,.6);border-radius:14px;padding:3px 9px;color:var(--gold)}
+nav.tabs{position:sticky;top:calc(68px + env(safe-area-inset-top));z-index:15;background:var(--cream);display:flex;gap:6px;overflow-x:auto;padding:10px 12px;border-bottom:1px solid var(--line);scrollbar-width:none}
+nav.tabs a{flex:none;text-decoration:none;font-size:13px;font-weight:500;padding:7px 12px;border-radius:18px;background:#fff;border:1px solid var(--line)}
+main{max-width:720px;margin:0 auto;padding:10px 12px 4px}
+details.sec{background:#fff;border-radius:16px;margin:12px 0;border:1px solid var(--line);box-shadow:0 3px 12px rgba(22,65,77,.08);overflow:hidden;scroll-margin-top:90px}
+details.sec>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:15px 16px;font-family:Gelasio,serif;font-size:18.5px;font-weight:600}
+details.sec>summary::-webkit-details-marker{display:none}
+details.sec>summary .ic{font-size:20px}
+details.sec>summary .c{margin-left:auto;font-family:Inter,sans-serif;font-size:12.5px;font-weight:600;background:var(--navy);color:var(--gold);border-radius:12px;padding:3px 10px;white-space:nowrap}
+details.sec>summary::after{content:'▾';color:var(--muted);font-size:16px;transition:transform .2s}
+details.sec[open]>summary::after{transform:rotate(180deg)}
+details.sec>.body{padding:0 12px 10px;background:var(--cream);border-top:1px solid var(--line)}
+details.sec>.body .intro{padding-top:10px}
+details.sec form{padding:0 4px 6px}
+h2{font-family:Gelasio,serif;font-size:21px;font-weight:600;display:flex;align-items:baseline;gap:8px}
+h2 small{font-family:Inter,sans-serif;font-size:12.5px;color:var(--muted);font-weight:400}
+.intro{font-size:13.5px;color:var(--muted);margin:5px 0 10px}
+.card{background:var(--card);border-radius:16px;padding:13px 15px;margin:10px 0;box-shadow:0 3px 12px rgba(22,65,77,.10);border:1px solid #d6e5eb}
+.card .k{font-size:11px;font-weight:600;letter-spacing:1.2px;text-transform:uppercase;color:var(--gold2);display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.card .k .b{background:#eef5ea;color:#3d7a32;border-radius:9px;padding:1px 7px;letter-spacing:.3px;text-transform:none;font-weight:600}
+.card .k .f{background:#fdf0d5;color:#9a6a12}
+.card .n{font-family:Gelasio,serif;font-size:18px;font-weight:600;margin:5px 0 4px;line-height:1.25}
+.card .m{font-size:13px;color:var(--muted);line-height:1.45}
+.card .acts{display:flex;gap:8px;margin-top:9px;flex-wrap:wrap}
+.card .acts a,.card .acts button{font:500 12.5px Inter,sans-serif;text-decoration:none;border:1px solid var(--line);background:var(--cream);border-radius:14px;padding:5px 10px;color:var(--ink);cursor:pointer}
+.ouBox{display:flex;align-items:center;gap:10px;margin:12px 0 4px;background:#fff;border:1px solid #d6e5eb;border-radius:14px;padding:8px 12px}.ouBox label{font:600 14px Inter,sans-serif;color:var(--navy);white-space:nowrap}.ouBox select{flex:1;font:500 15px Inter,sans-serif;border:0;background:transparent;color:var(--navy);padding:4px 0;min-width:0}
+.zn{font:600 12px Inter,sans-serif;letter-spacing:1.2px;text-transform:uppercase;color:var(--navy2);margin:14px 2px 2px}
+.card .src{font-size:11px;color:#7d969e;margin-top:7px}
+details.day{background:#fff;border-radius:14px;margin:8px 0;border:1px solid #d6e5eb;overflow:hidden}
+details.day summary{list-style:none;cursor:pointer;padding:12px 15px;display:flex;align-items:center;gap:10px;font-weight:600;font-size:14.5px}
+details.day summary::-webkit-details-marker{display:none}
+details.day summary .c{margin-left:auto;background:var(--navy);color:var(--gold);border-radius:12px;font-size:12px;padding:2px 9px}
+details.day summary::after{content:'▾';color:var(--muted);transition:transform .2s}
+details.day[open] summary::after{transform:rotate(180deg)}
+details.day .in{padding:0 10px 6px}
+details.day .card{box-shadow:none;background:var(--cream);border-color:var(--line)}
+.empty{background:#fff;border:1px dashed var(--gold2);border-radius:14px;padding:16px;font-size:14px;line-height:1.5;color:var(--ink)}
+.cta{display:block;text-align:center;background:var(--gold);color:var(--navy);text-decoration:none;font-weight:600;border-radius:24px;padding:12px 16px;margin:12px 0;border:none;width:100%;font-size:15px;cursor:pointer;font-family:Inter,sans-serif}
+.cta.alt{background:var(--navy);color:var(--gold)}
+form label{display:block;font-size:13px;font-weight:600;margin:11px 0 4px}
+form input,form textarea,form select{width:100%;font:15px Inter,sans-serif;padding:10px 12px;border:1px solid #bcd4dd;border-radius:10px;background:#fff;color:var(--ink)}
+form textarea{min-height:90px;resize:vertical}
+form .row{display:flex;gap:10px}form .row>div{flex:1}
+form .chk{display:flex;align-items:center;gap:8px;font-weight:500}
+form .chk input{width:auto}
+.note{font-size:12px;color:var(--muted);margin-top:8px;line-height:1.45}
+footer{text-align:center;font-size:12px;color:var(--muted);padding:10px 18px 36px;line-height:1.6}
+footer a{color:var(--ink)}
+.ov{position:fixed;inset:0;background:rgba(6,18,46,.74);z-index:50;display:none;align-items:flex-end;justify-content:center}
+.ov.on{display:flex}
+.sheet{background:var(--cream);width:100%;max-width:560px;border-radius:22px 22px 0 0;padding:22px 18px calc(18px + env(safe-area-inset-bottom));max-height:92vh;overflow:auto}
+.sheet h3{font-family:Gelasio,serif;font-size:22px;font-weight:600;text-align:center}
+.sheet h3 em{color:var(--gold2)}
+.sheet p{text-align:center;font-size:13.5px;color:var(--muted);margin:6px 0 12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.chips button{font:500 14px Inter,sans-serif;border:1.5px solid var(--gold2);background:#fff;color:var(--ink);border-radius:22px;padding:9px 14px;cursor:pointer}
+.chips button.on{background:var(--navy);color:var(--gold);border-color:var(--navy)}
+.sub{font-size:13px;font-weight:600;text-align:center;margin:16px 0 8px;color:var(--ink)}
+.rass{font-size:12px;color:var(--gold);opacity:.95;margin-top:8px;line-height:1.4}
+.langs{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:-6px 0 12px}.langs button{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:14px;padding:3px 10px;font:600 12px Inter,sans-serif;cursor:pointer}.langs button.on{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--navy);color:var(--cream);padding:10px 16px;border-radius:20px;font-size:13.5px;z-index:60;display:none}
+html.installee #instFoot,html.installee #instBox{display:none!important}
+@media (display-mode: standalone){#instFoot,#instBox{display:none!important}}
+.qbox{display:flex;gap:8px;margin-top:12px}.qbox input{flex:1;font:16px Inter,sans-serif;padding:11px 14px;border:1px solid #bcd4dd;border-radius:24px;background:#fff;color:var(--ink);min-width:0}.qbox button{border:none;background:transparent;font-size:18px;color:var(--muted);cursor:pointer;padding:0 6px}#q::-webkit-search-cancel-button{display:none}#qN:empty{display:none}.qhint{font-size:13px;color:var(--muted);margin:8px 4px}
+details.sec.vp{border:2px solid var(--gold)}details.sec.vp>summary{background:linear-gradient(90deg,#fff4cc,#fff)}#fvp{padding:0 4px 6px}
+</style>
+</head>
+<body>
+<header>
+ <img src="icon-192.png" alt="">
+ <div class="brand"><div class="t">NewYork<b>InTheAir</b></div><span class="lh2"><i></i><svg class="bl" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 120"><defs><clipPath id="shny"><path d="M6 6H94V62C94 92 72 108 50 116C28 108 6 92 6 62Z"/></clipPath></defs><g clip-path="url(#shny)"><rect width="100" height="120" fill="#003884"/><g fill="#fff"><path d="M14 80V52H26V80Z" opacity=".8"/><path d="M28 80V38H40V80Z"/><path d="M43 80V34H46V26H48.6V14H51.4V26H54V34H57V80Z"/><path d="M60 80V44H72V80Z" opacity=".9"/><path d="M74 80V56H86V80Z" opacity=".75"/></g><g fill="none" stroke="#FF6600" stroke-width="3.2"><path d="M0 74Q14 88 26 62Q50 94 74 62Q86 88 100 74"/><path d="M0 88H100" stroke-width="5"/></g><g fill="#FF6600"><rect x="23" y="58" width="6" height="40"/><rect x="71" y="58" width="6" height="40"/></g><g fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M14 100Q24 96 34 100T54 100T74 100T90 100"/></g></g><path d="M6 6H94V62C94 92 72 108 50 116C28 108 6 92 6 62Z" fill="none" stroke="#fff" stroke-width="3"/></svg><i></i></span><div class="s">Les sorties de New York et tout autour</div></div>
+ <button id="btnProf" type="button">Mes envies</button>
+</header>
+<div class="hero"><div class="hallw" id="hallw"></div><div class="langs"><button type="button" data-l="en">🇺🇸 EN</button><button type="button" data-l="fr">🇫🇷 FR</button><button type="button" data-l="nl">🇳🇱 NL</button><button type="button" data-l="de">🇩🇪 DE</button><button type="button" data-l="es">🇪🇸 ES</button></div>
+ <h1>Dites-nous ce que vous <em>aimez</em>,<br>on vous dit où, quand et comment y aller.</h1>
+ <p>Spectacles, concerts, expos, fêtes, sorties en famille… à New York et tout autour.</p>
+ <div class="cpt" translate="no"></div>
+ <div class="prof" id="profTags"></div>
+ <div id="instBox" style="display:none"><button class="cta" id="instBtn" type="button" style="max-width:320px;margin:16px auto 0">📲 Installer l'appli sur mon téléphone</button><div class="rass">Gratuit · sans inscription · sans publicité · aucune autorisation demandée · se supprime d'un geste</div></div>
+</div>
+
+<main>
+ <div class="ouBox" translate="no"><label for="ou" id="ouL">📍 Où ?</label><select id="ou"></select></div>
+ <details class="sec" id="chercher" translate="no" open><summary><span class="ic">🔎</span><span class="h" id="qH">Chercher</span><span class="c" id="qN"></span></summary><div class="body"><div class="qbox"><input id="q" type="search" autocomplete="off" enterkeyhint="search"><button type="button" id="qX" aria-label="Effacer">✕</button></div><div class="qhint" id="qHint"></div><div id="qR"></div></div></details>
+
+ <details class="sec" id="pour-vous" open><summary><span class="ic">💛</span><span class="h">Pour vous</span><span class="c" id="pvN"></span></summary><div class="body"><p class="intro">Selon vos envies, à New York d'abord, puis tout autour.</p><div id="pv"></div></div></details>
+ <details class="sec" id="tf"><summary><span class="ic">⭐</span><span class="h">À ne pas manquer</span><span class="c" id="tfN"></span></summary><div class="body"><div id="tfL"></div></div></details>
+ <details class="sec" id="agenda"><summary><span class="ic">📅</span><span class="h">Agenda de New York, jour par jour</span><span class="c" id="agN"></span></summary><div class="body"><div id="ag"></div></div></details>
+ <details class="sec" id="continu"><summary><span class="ic">🎭</span><span class="h">Broadway et rendez-vous sur plusieurs jours</span><span class="c" id="ctN"></span></summary><div class="body"><div id="ct"></div></div></details>
+ <details class="sec" id="expos"><summary><span class="ic">🖼️</span><span class="h">Expositions en cours</span><span class="c" id="exN"></span></summary><div class="body"><div id="ex"></div></div></details>
+ <details class="sec" id="pas-loin"><summary><span class="ic">🚗</span><span class="h">Autour de New York</span><span class="c" id="plN"></span></summary><div class="body"><p class="intro">Les temps forts des 30 prochains jours aux alentours, du plus proche au plus loin.</p><div id="pl"></div></div></details>
+ <details class="sec" id="manger" style="display:none" translate="no"><summary><span class="ic">🍽️</span><span class="h" id="mgH">Où manger</span><span class="c" id="mgN"></span></summary><div class="body"><p class="intro" id="mgI"></p><div id="mg"></div></div></details>
+ <details class="sec" id="dormir" style="display:none" translate="no"><summary><span class="ic">🛏️</span><span class="h" id="drH">Où dormir</span><span class="c" id="drN"></span></summary><div class="body"><p class="intro" id="drI"></p><div id="dr"></div></div></details>
+</main>
+<footer>
+ <div>NewYork<b>InTheAir</b> · une appli de la famille <a href="https://app.metropoleintheair.com/">MetropoleInTheAir</a></div>
+ <div id="prive">Version d'essai privée : merci de ne pas partager ce lien.</div>
+ <div id="maj"></div>
+ <div id="indep">Appli indépendante, non éditée par la Ville de New York. Emblème dessiné pour l'appli.</div>
+ <div>Dates et heures relevées auprès des salles, des musées et des organisateurs ; sorties nature du Westchester : agenda de Westchester County Parks. Heures de New York, prix en dollars, taxes et frais souvent en plus. Vérifiez avant de vous déplacer.</div>
+ <!-- DROITS : mention à garder dans toute copie du modèle -->
+ <div id="droits" style="margin-top:8px"><span translate="no">© 2026 Christophe Bey – MetropoleInTheAir.</span> <span>Reproduction interdite, sauf données ouvertes.</span> <a href="https://www.metropoleintheair.com/mentions-legales" target="_blank" rel="noopener">Mentions légales</a></div>
+ <script>(function(){var T={"fr":["Reproduction interdite, sauf données ouvertes.","Mentions légales"],"en":["Reproduction prohibited, except open data.","Legal notice"],"nl":["Overname verboden, behalve open data.","Juridische informatie"],"de":["Vervielfältigung untersagt, ausgenommen offene Daten.","Rechtliche Hinweise"],"es":["Prohibida la reproducción, salvo los datos abiertos.","Aviso legal"]},d=document.getElementById('droits');function f(){var l=String(document.documentElement.lang||'fr').slice(0,2),t=T[l]||T.fr;d.children[1].textContent=t[0];d.children[2].textContent=t[1];d.children[2].href='https://www.metropoleintheair.com/mentions-legales'+(l==='fr'?'':'?lang='+l)}f();new MutationObserver(f).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})})()</script>
+ <!-- /DROITS -->
+ <div id="instFoot" style="margin-top:8px"><a href="#" id="inst">Installer l'appli sur mon téléphone</a></div><script>/* Appli installée : on masque les invitations à l'installer */try{if((window.Capacitor&&Capacitor.isNativePlatform&&Capacitor.isNativePlatform())||navigator.standalone===true||['standalone','fullscreen','minimal-ui'].some(function(d){return matchMedia('(display-mode: '+d+')').matches})){document.documentElement.classList.add('installee')}}catch(e){}</script>
+</footer>
+<div class="ov" id="ov"><div class="sheet">
+ <h3>Qu'est-ce qui vous fait <em>sortir</em> ?</h3>
+ <p>Choisissez vos envies : votre sélection « Pour vous » s'adapte. Vous pourrez changer à tout moment.</p>
+ <div class="cpt" translate="no"></div>
+ <div class="chips" id="chT"></div>
+ <div class="sub">Avec qui ?</div>
+ <div class="chips" id="chK"></div>
+ <div class="sub">Budget</div>
+ <div class="chips" id="chF"></div>
+ <button class="cta" id="ok" type="button">C'est parti !</button>
+</div></div>
+<div class="ov" id="ovI"><div class="sheet">
+ <h3>Installer <em>NewYorkInTheAir</em></h3>
+ <p style="color:var(--gold2);font-weight:600">Gratuit · sans inscription · sans publicité · aucune autorisation demandée · se supprime d'un geste</p>
+ <p><b>iPhone (Safari)</b> : touchez le bouton Partager, puis « Sur l'écran d'accueil ».</p>
+ <p><b>Android (Chrome)</b> : menu ⋮, puis « Ajouter à l'écran d'accueil », puis choisissez <b>« Installer »</b> (et non « Créer un raccourci »).</p>
+ <button class="cta alt" type="button" onclick="document.getElementById('ovI').classList.remove('on')">Compris</button>
+</div></div>
+<div class="toast" id="toast"></div>
+<script src="config.js"></script>
+<script>
+if(!CFG.de)CFG.de=(/^[AEIOUÉÈYŒaeiouéèœ]/.test(CFG.commune)?"d'":'de ')+CFG.commune;if(!CFG.a)CFG.a='à '+CFG.commune;
+const HOME=CFG.home, NEAR_KM=CFG.near, TYPES={spec:'Spectacle',atel:'Atelier',expo:'Exposition',fete:'Fête',sport:'Sport',cine:'Cinéma'};
+const ENV=[['spec','🎭 Spectacles & concerts'],['expo','🖼️ Expos'],['atel','✂️ Ateliers'],['fete','🎉 Fêtes & marchés'],['cine','🎬 Cinéma'],['sport','🏀 Sport']];
+const WHO=[['fam','👨‍👩‍👧 En famille'],['adu','🧑‍🤝‍🧑 Entre adultes']], BUD=[['all','Tous les prix'],['free','Gratuit seulement']];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const store={get(k,d){try{const v=localStorage.getItem('nyc_'+k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem('nyc_'+k,JSON.stringify(v))}catch(e){}}};
+
+// ---------- Langues FR / EN / NL ----------
+const LANGS=['en','fr','nl','de','es'];
+let L=(()=>{try{const q=new URLSearchParams(location.search).get('lang');if(LANGS.includes(q))return q}catch(e){}
+ const st=store.get('lang',null);if(LANGS.includes(st))return st;const n=(navigator.language||'en').slice(0,2).toLowerCase();return LANGS.includes(n)?n:'en'})();
+function mkDict(){const c=CFG.commune,de=CFG.de,a=CFG.a;const d={
+ "Mes envies":["My interests","Mijn interesses"],
+ ["Les sorties "+de+" et des environs"]:["What's on in "+c+" and nearby","Uitgaan in "+c+" en omgeving"],
+  "Les sorties de New York et tout autour":["What's on in New York and around","Uitgaan in New York en omgeving"],
+ "Dites-nous ce que vous":["Tell us what you","Vertel ons wat u"],"aimez":["love","graag doet"],
+ "on vous dit où, quand et comment y aller.":["we'll tell you where, when and how to get there.","wij zeggen u waar, wanneer en hoe u er komt."],
+ ["Spectacles, expos, ateliers, fêtes, sorties en famille… "+a+" et tout près."]:["Shows, exhibitions, workshops, fairs, family outings… in "+c+" and close by.","Voorstellingen, tentoonstellingen, workshops, feesten, uitjes met het gezin… in "+c+" en vlakbij."],
+ "📲 Installer l'appli sur mon téléphone":["📲 Install the app on my phone","📲 De app op mijn telefoon installeren"],
+ "Installer l'appli sur mon téléphone":["Install the app on my phone","De app op mijn telefoon installeren"],
+ "Gratuit · sans inscription · sans publicité · aucune autorisation demandée · se supprime d'un geste":["Free · no sign-up · no ads · no permissions needed · remove it in one tap","Gratis · zonder registratie · zonder reclame · geen toestemmingen nodig · met één tik verwijderd"],
+ "Pour vous":["For you","Voor u"],
+ ["Selon vos envies, "+a+" d'abord, puis à moins de 20 minutes."]:["Based on your interests: "+c+" first, then less than 20 minutes away.","Volgens uw interesses: eerst "+c+", dan op minder dan 20 minuten."],
+ ["Selon vos envies, "+a+" d'abord, puis à quelques stations de métro."]:["Based on your interests: "+c+" first, then a few metro stops away.","Volgens uw interesses: eerst "+c+", dan een paar metrohaltes verder."],
+ ["Agenda "+de+", jour par jour"]:[c+" events, day by day","Agenda van "+c+", dag per dag"],
+ "Expositions en cours":["Current exhibitions","Lopende tentoonstellingen"],
+ ["Pas loin "+de]:["Near "+c,"Vlak bij "+c],
+  "Autour de New York":["Around New York","Rond New York"],
+  "Selon vos envies, à New York d'abord, puis tout autour.":["Based on your interests: New York first, then all around.","Volgens uw interesses: eerst New York, dan de omgeving."],
+  "Spectacles, concerts, expos, fêtes, sorties en famille… à New York et tout autour.":["Shows, concerts, exhibitions, fairs, family outings… in New York and all around.","Voorstellingen, concerten, tentoonstellingen, feesten, uitjes met het gezin… in New York en omgeving."],
+ "Les temps forts des 30 prochains jours aux alentours, du plus proche au plus loin.":["Highlights of the next 10 days nearby, nearest first.","Hoogtepunten van de komende 10 dagen in de omgeving, de dichtstbijzijnde eerst."],
+ "Proposer un événement":["Suggest an event","Een evenement voorstellen"],"gratuit":["free","gratis"],
+ "Association, commerçant, école, habitant : votre événement a sa place ici. Il est publié gratuitement, après vérification.":["Club, shop, school or resident: your event belongs here. It is published for free, after a check.","Vereniging, winkelier, school of bewoner: uw evenement hoort hier. Het wordt gratis gepubliceerd, na controle."],
+ "Nom de l'événement *":["Event name *","Naam van het evenement *"],"Date *":["Date *","Datum *"],"Heure":["Time","Uur"],
+ "Date de fin (si plusieurs jours)":["End date (if several days)","Einddatum (bij meerdere dagen)"],"Lieu et adresse *":["Venue and address *","Plaats en adres *"],
+ "Type":["Type","Soort"],"Spectacle, concert":["Show, concert","Voorstelling, concert"],"Fête, marché, brocante":["Fair, market, flea market","Feest, markt, rommelmarkt"],
+ "Atelier, conférence":["Workshop, talk","Workshop, lezing"],"Ventes privées":["Private sales","Privéverkopen"],"Exposition":["Exhibition","Tentoonstelling"],"Sport":["Sports","Sport"],"Cinéma":["Movies","Film"],
+ "Prix":["Price","Prijs"],"Adapté aux enfants":["Suitable for children","Geschikt voor kinderen"],"Description":["Description","Beschrijving"],
+ "Organisateur et contact *":["Organiser and contact *","Organisator en contact *"],"Envoyer ma proposition":["Send my suggestion","Mijn voorstel versturen"],
+ "Votre messagerie s'ouvre avec la proposition déjà rédigée : il ne reste qu'à l'envoyer. Nous la publions après vérification, en général sous 48 heures. Vous pouvez aussi écrire directement à":["Your email app opens with the suggestion already written: just send it. We publish it after a check, usually within 48 hours. You can also write directly to","Uw e-mailprogramma opent met het voorstel al ingevuld: u hoeft het alleen te versturen. Wij publiceren het na controle, meestal binnen 48 uur. U kunt ook rechtstreeks schrijven naar"],
+ "Ex. : Loto de l'école, concert de l'harmonie…":["E.g. school bingo, brass band concert…","Bv. schoolbingo, concert van de fanfare…"],
+ ["Ex. : Salle des fêtes, rue …, "+c]:["E.g. community hall, street …, "+c,"Bv. feestzaal, straat …, "+c],["Ex. : salle, rue …, "+c]:["E.g. hall, street …, "+c,"Bv. zaal, straat …, "+c],
+ "Ex. : gratuit, 5 €, 3 € pour les enfants":["E.g. free, €5, €3 for children","Bv. gratis, € 5, € 3 voor kinderen"],
+ "Quelques lignes pour donner envie : programme, réservation, contact…":["A few lines to make people want to come: programme, booking, contact…","Een paar regels om zin te geven: programma, reservering, contact…"],
+ "Nom, e-mail ou téléphone (pour vérifier, non publié)":["Name, email or phone (for checking, not published)","Naam, e-mail of telefoon (ter controle, niet gepubliceerd)"],
+ "· une appli de la famille":["· an app by","· een app van"],
+ "Dates et heures relevées auprès des salles, des musées et des organisateurs ; sorties nature du Westchester : agenda de Westchester County Parks. Heures de New York, prix en dollars, taxes et frais souvent en plus. Vérifiez avant de vous déplacer.":["Data: DATAtourisme (Licence Ouverte Etalab 2.0), OpenAgenda and organisers' programmes. Check opening times before you go.","Gegevens: DATAtourisme (Licence Ouverte Etalab 2.0), OpenAgenda en programma's van organisatoren. Controleer de tijden voor u vertrekt."],
+ "Qu'est-ce qui vous fait":["What makes you","Waarvoor gaat u graag"],"sortir":["go out","uit"],
+ "Choisissez vos envies : votre sélection « Pour vous » s'adapte. Vous pourrez changer à tout moment.":["Pick your interests: your “For you” selection adapts. You can change them at any time.","Kies uw interesses: uw selectie „Voor u” past zich aan. U kunt ze altijd wijzigen."],
+ "Avec qui ?":["Who with?","Met wie?"],"Budget":["Budget","Budget"],"C'est parti !":["Let's go!","Daar gaan we!"],
+ "Installer":["Install","Installeren"],"iPhone (Safari)":["iPhone (Safari)","iPhone (Safari)"],"Android (Chrome)":["Android (Chrome)","Android (Chrome)"],
+ ": touchez le bouton Partager, puis « Sur l'écran d'accueil ».":[": tap the Share button, then “Add to Home Screen”.",": tik op Delen en dan „Zet op beginscherm”."],
+ ": menu ⋮, puis « Ajouter à l'écran d'accueil », puis choisissez":[": menu ⋮, then “Add to Home screen”, then choose",": menu ⋮, dan „Toevoegen aan startscherm”, kies dan"],
+ "« Installer »":["“Install”","„Installeren”"],"(et non « Créer un raccourci »).":["(not “Create shortcut”).","(niet „Snelkoppeling maken”)."],"Compris":["Got it","Begrepen"],
+ "Photo :":["Photo:","Foto:"],"Photo de l'hôtel de ville : Velvet,":["Town hall photo: Velvet,","Foto van het stadhuis: Velvet,"],", licence":[", licence",", licentie"],
+ "(couleurs modifiées). Écusson : dessin d'après les armoiries de la commune.":["(colours modified). Coat of arms: drawing based on the town's heraldry.","(kleuren aangepast). Wapen: tekening naar het wapen van de gemeente."],
+ "Spectacle":["Show","Voorstelling"],"Atelier":["Workshop","Workshop"],"Fête":["Festival","Feest"],"Sortie":["Outing","Uitje"],
+ "🎭 Spectacles & concerts":["🎭 Shows & concerts","🎭 Voorstellingen & concerten"],"🖼️ Expos":["🖼️ Exhibitions","🖼️ Tentoonstellingen"],"✂️ Ateliers":["✂️ Workshops","✂️ Workshops"],
+ "🎉 Fêtes & marchés":["🎉 Festivals & fairs","🎉 Feesten & markten"],"🎬 Cinéma":["🎬 Movies","🎬 Film"],"🏀 Sport":["🏀 Sports","🏀 Sport"],
+ "👨‍👩‍👧 En famille":["👨‍👩‍👧 With family","👨‍👩‍👧 Met het gezin"],"🧑‍🤝‍🧑 Entre adultes":["🧑‍🤝‍🧑 Adults only","🧑‍🤝‍🧑 Met volwassenen"],"Tous les prix":["Any price","Alle prijzen"],"Gratuit seulement":["Free only","Alleen gratis"],
+ "Spectacles & concerts":["Shows & concerts","Voorstellingen & concerten"],"Fêtes & marchés":["Festivals & fairs","Feesten & markten"],"Ateliers":["Workshops","Workshops"],"Expositions":["Exhibitions","Tentoonstellingen"],
+ "Toutes les sorties":["All outings","Alle uitjes"],"En famille":["With family","Met het gezin"],"Gratuit":["Free","Gratis"],"Enfants":["Children","Kinderen"],
+ "🧭 Y aller":["🧭 Get there","🧭 Erheen"],"📅 Ajouter à mon agenda":["📅 Add to my calendar","📅 Aan mijn agenda toevoegen"],"Source : ":["Source: ","Bron: "],
+ "Sur inscription":["Registration required","Inschrijving vereist"],"entrée libre":["free entry","vrije toegang"],"Proposé par un organisateur":["Suggested by an organiser","Voorgesteld door een organisator"],
+ "Votre messagerie s'ouvre : il ne reste qu'à envoyer.":["Your email app opens: just send it.","Uw e-mailprogramma opent: alleen nog versturen."]
+};
+ const X={
+ "Mes envies":["Meine Interessen","Mis intereses"],
+ ["Les sorties "+de+" et des environs"]:["Ausgehen in "+c+" und Umgebung","Planes en "+c+" y alrededores"],
+  "Les sorties de New York et tout autour":["Ausgehen in New York und Umgebung","Planes en Nueva York y alrededores"],
+ "Dites-nous ce que vous":["Sagen Sie uns, was Sie","Díganos qué le"],"aimez":["mögen","gusta"],
+ "on vous dit où, quand et comment y aller.":["wir sagen Ihnen, wo, wann und wie Sie hinkommen.","le decimos dónde, cuándo y cómo llegar."],
+ ["Spectacles, expos, ateliers, fêtes, sorties en famille… "+a+" et tout près."]:["Aufführungen, Ausstellungen, Workshops, Feste, Familienausflüge… in "+c+" und ganz in der Nähe.","Espectáculos, exposiciones, talleres, fiestas, salidas en familia… en "+c+" y muy cerca."],
+ "📲 Installer l'appli sur mon téléphone":["📲 App auf meinem Handy installieren","📲 Instalar la app en mi móvil"],
+ "Installer l'appli sur mon téléphone":["App auf meinem Handy installieren","Instalar la app en mi móvil"],
+ "Gratuit · sans inscription · sans publicité · aucune autorisation demandée · se supprime d'un geste":["Kostenlos · ohne Anmeldung · ohne Werbung · keine Berechtigungen nötig · mit einem Tippen entfernt","Gratis · sin registro · sin publicidad · sin permisos · se elimina con un gesto"],
+ "Pour vous":["Für Sie","Para usted"],
+ ["Selon vos envies, "+a+" d'abord, puis à moins de 20 minutes."]:["Nach Ihren Interessen: zuerst "+c+", dann weniger als 20 Minuten entfernt.","Según sus intereses: primero "+c+", luego a menos de 20 minutos."],
+ ["Selon vos envies, "+a+" d'abord, puis à quelques stations de métro."]:["Nach Ihren Interessen: zuerst "+c+", dann ein paar Metrostationen weiter.","Según sus intereses: primero "+c+", luego a unas pocas paradas de metro."],
+ ["Agenda "+de+", jour par jour"]:["Veranstaltungen in "+c+", Tag für Tag","Agenda de "+c+", día a día"],
+ "Expositions en cours":["Aktuelle Ausstellungen","Exposiciones en curso"],
+ ["Pas loin "+de]:["In der Nähe von "+c,"Cerca de "+c],
+  "Autour de New York":["Rund um New York","Alrededor de Nueva York"],
+  "Selon vos envies, à New York d'abord, puis tout autour.":["Nach Ihren Interessen: zuerst New York, dann die Umgebung.","Según sus intereses: primero Nueva York, luego los alrededores."],
+  "Spectacles, concerts, expos, fêtes, sorties en famille… à New York et tout autour.":["Aufführungen, Konzerte, Ausstellungen, Feste, Familienausflüge… in New York und Umgebung.","Espectáculos, conciertos, exposiciones, fiestas, salidas en familia… en Nueva York y alrededores."],
+ "Les temps forts des 10 prochains jours dans la métropole, du plus proche au plus loin.":["Höhepunkte der nächsten 10 Tage in der Metropole, die nächsten zuerst.","Lo más destacado de los próximos 10 días en la metrópolis, de lo más cercano a lo más lejano."],
+ "Les temps forts des 30 prochains jours aux alentours, du plus proche au plus loin.":["Höhepunkte der nächsten 10 Tage in der Umgebung, die nächsten zuerst.","Lo más destacado de los próximos 10 días en los alrededores, de lo más cercano a lo más lejano."],
+ "Proposer un événement":["Veranstaltung vorschlagen","Proponer un evento"],"gratuit":["kostenlos","gratis"],
+ "Association, commerçant, école, habitant : votre événement a sa place ici. Il est publié gratuitement, après vérification.":["Verein, Geschäft, Schule oder Einwohner: Ihre Veranstaltung gehört hierher. Sie wird nach Prüfung kostenlos veröffentlicht.","Asociación, comercio, escuela o vecino: su evento tiene su sitio aquí. Se publica gratis, tras una comprobación."],
+ "Nom de l'événement *":["Name der Veranstaltung *","Nombre del evento *"],"Date *":["Datum *","Fecha *"],"Heure":["Uhrzeit","Hora"],
+ "Date de fin (si plusieurs jours)":["Enddatum (bei mehreren Tagen)","Fecha de fin (si dura varios días)"],"Lieu et adresse *":["Ort und Adresse *","Lugar y dirección *"],
+ "Type":["Art","Tipo"],"Spectacle, concert":["Aufführung, Konzert","Espectáculo, concierto"],"Fête, marché, brocante":["Fest, Markt, Flohmarkt","Fiesta, mercado, rastro"],
+ "Atelier, conférence":["Workshop, Vortrag","Taller, conferencia"],"Ventes privées":["Private Verkäufe","Ventas privadas"],"Exposition":["Ausstellung","Exposición"],"Sport":["Sport","Deporte"],"Cinéma":["Kino","Cine"],
+ "Prix":["Preis","Precio"],"Adapté aux enfants":["Für Kinder geeignet","Apto para niños"],"Description":["Beschreibung","Descripción"],
+ "Organisateur et contact *":["Veranstalter und Kontakt *","Organizador y contacto *"],"Envoyer ma proposition":["Meinen Vorschlag senden","Enviar mi propuesta"],
+ "Votre messagerie s'ouvre avec la proposition déjà rédigée : il ne reste qu'à l'envoyer. Nous la publions après vérification, en général sous 48 heures. Vous pouvez aussi écrire directement à":["Ihr E-Mail-Programm öffnet sich mit dem fertigen Vorschlag: Sie müssen ihn nur noch senden. Wir veröffentlichen ihn nach Prüfung, meist innerhalb von 48 Stunden. Sie können auch direkt schreiben an","Su correo se abre con la propuesta ya redactada: solo tiene que enviarla. La publicamos tras comprobarla, normalmente en 48 horas. También puede escribir directamente a"],
+ "Ex. : Loto de l'école, concert de l'harmonie…":["Z. B. Schul-Bingo, Konzert des Musikvereins…","P. ej.: bingo escolar, concierto de la banda…"],
+ ["Ex. : Salle des fêtes, rue …, "+c]:["Z. B. Festsaal, Straße …, "+c,"P. ej.: salón de actos, calle …, "+c],["Ex. : salle, rue …, "+c]:["Z. B. Saal, Straße …, "+c,"P. ej.: sala, calle …, "+c],
+ "Ex. : gratuit, 5 €, 3 € pour les enfants":["Z. B. kostenlos, 5 €, 3 € für Kinder","P. ej.: gratis, 5 €, 3 € para niños"],
+ "Quelques lignes pour donner envie : programme, réservation, contact…":["Ein paar Zeilen, die Lust machen: Programm, Reservierung, Kontakt…","Unas líneas para dar ganas: programa, reserva, contacto…"],
+ "Nom, e-mail ou téléphone (pour vérifier, non publié)":["Name, E-Mail oder Telefon (zur Prüfung, nicht veröffentlicht)","Nombre, correo o teléfono (para comprobar, no se publica)"],
+ "· une appli de la famille":["· eine App der Familie","· una app de la familia"],
+ "Dates et heures relevées auprès des salles, des musées et des organisateurs ; sorties nature du Westchester : agenda de Westchester County Parks. Heures de New York, prix en dollars, taxes et frais souvent en plus. Vérifiez avant de vous déplacer.":["Daten: DATAtourisme (Licence Ouverte Etalab 2.0), OpenAgenda und Programme der Veranstalter. Prüfen Sie die Zeiten, bevor Sie losgehen.","Datos: DATAtourisme (Licence Ouverte Etalab 2.0), OpenAgenda y programas de los organizadores. Compruebe los horarios antes de ir."],
+ "Qu'est-ce qui vous fait":["Wofür gehen Sie gern","¿Qué le hace"],"sortir":["aus","salir"],
+ "Choisissez vos envies : votre sélection « Pour vous » s'adapte. Vous pourrez changer à tout moment.":["Wählen Sie Ihre Interessen: Ihre Auswahl „Für Sie“ passt sich an. Sie können sie jederzeit ändern.","Elija sus intereses: su selección «Para usted» se adapta. Puede cambiarlos en cualquier momento."],
+ "Avec qui ?":["Mit wem?","¿Con quién?"],"Budget":["Budget","Presupuesto"],"C'est parti !":["Los geht's!","¡Vamos!"],
+ "Installer":["Installieren","Instalar"],"iPhone (Safari)":["iPhone (Safari)","iPhone (Safari)"],"Android (Chrome)":["Android (Chrome)","Android (Chrome)"],
+ ": touchez le bouton Partager, puis « Sur l'écran d'accueil ».":[": Tippen Sie auf Teilen, dann auf „Zum Home-Bildschirm“.",": toque Compartir y luego «Añadir a pantalla de inicio»."],
+ ": menu ⋮, puis « Ajouter à l'écran d'accueil », puis choisissez":[": Menü ⋮, dann „Zum Startbildschirm hinzufügen“, dann wählen Sie",": menú ⋮, luego «Añadir a pantalla de inicio» y elija"],
+ "« Installer »":["„Installieren“","«Instalar»"],"(et non « Créer un raccourci »).":["(nicht „Verknüpfung erstellen“).","(no «Crear acceso directo»)."],"Compris":["Verstanden","Entendido"],
+ "Photo :":["Foto:","Foto:"],"Photo de l'hôtel de ville : Velvet,":["Foto des Rathauses: Velvet,","Foto del ayuntamiento: Velvet,"],", licence":[", Lizenz",", licencia"],
+ "(couleurs modifiées). Écusson : dessin d'après les armoiries de la commune.":["(Farben geändert). Wappen: Zeichnung nach dem Wappen der Gemeinde.","(colores modificados). Escudo: dibujo basado en las armas del municipio."],
+ "Spectacle":["Aufführung","Espectáculo"],"Atelier":["Workshop","Taller"],"Fête":["Fest","Fiesta"],"Sortie":["Ausflug","Salida"],
+ "🎭 Spectacles & concerts":["🎭 Aufführungen & Konzerte","🎭 Espectáculos y conciertos"],"🖼️ Expos":["🖼️ Ausstellungen","🖼️ Exposiciones"],"✂️ Ateliers":["✂️ Workshops","✂️ Talleres"],
+ "🎉 Fêtes & marchés":["🎉 Feste & Märkte","🎉 Fiestas y mercados"],"🎬 Cinéma":["🎬 Kino","🎬 Cine"],"🏀 Sport":["🏀 Sport","🏀 Deporte"],
+ "👨‍👩‍👧 En famille":["👨‍👩‍👧 Mit der Familie","👨‍👩‍👧 En familia"],"🧑‍🤝‍🧑 Entre adultes":["🧑‍🤝‍🧑 Unter Erwachsenen","🧑‍🤝‍🧑 Entre adultos"],"Tous les prix":["Alle Preise","Todos los precios"],"Gratuit seulement":["Nur kostenlos","Solo gratis"],
+ "Spectacles & concerts":["Aufführungen & Konzerte","Espectáculos y conciertos"],"Fêtes & marchés":["Feste & Märkte","Fiestas y mercados"],"Ateliers":["Workshops","Talleres"],"Expositions":["Ausstellungen","Exposiciones"],
+ "Toutes les sorties":["Alle Ausflüge","Todas las salidas"],"En famille":["Mit der Familie","En familia"],"Gratuit":["Kostenlos","Gratis"],"Enfants":["Kinder","Niños"],
+ "🧭 Y aller":["🧭 Hinkommen","🧭 Cómo llegar"],"📅 Ajouter à mon agenda":["📅 Zu meinem Kalender hinzufügen","📅 Añadir a mi calendario"],"Source : ":["Quelle: ","Fuente: "],
+ "Sur inscription":["Mit Anmeldung","Con inscripción"],"entrée libre":["freier Eintritt","entrada libre"],"Proposé par un organisateur":["Von einem Veranstalter vorgeschlagen","Propuesto por un organizador"],
+ "Votre messagerie s'ouvre : il ne reste qu'à envoyer.":["Ihr E-Mail-Programm öffnet sich: nur noch senden.","Su correo se abre: solo queda enviar."]
+ };for(const k in X)if(d[k]&&d[k].length===2)d[k]=d[k].concat(X[k]);
+return d}
+let DICT=mkDict();Object.assign(DICT,{"Dates et heures relevées auprès des salles, des musées et des organisateurs ; sorties nature du Westchester : agenda de Westchester County Parks. Heures de New York, prix en dollars, taxes et frais souvent en plus. Vérifiez avant de vous déplacer.": ["Dates and times collected from venues, museums and organizers; Westchester nature outings: Westchester County Parks calendar. New York time, prices in US dollars, taxes and fees often extra. Please check before you go.", "Data en uren verzameld bij zalen, musea en organisatoren; natuuruitstappen in Westchester: agenda van Westchester County Parks. Tijden in New York, prijzen in dollar, belastingen en kosten vaak extra. Controleer voor u vertrekt.", "Daten und Zeiten von Veranstaltungsorten, Museen und Organisatoren; Naturausflüge in Westchester: Kalender der Westchester County Parks. New Yorker Zeit, Preise in US-Dollar, Steuern und Gebühren oft zusätzlich. Bitte vorher prüfen.", "Fechas y horas recogidas de salas, museos y organizadores; salidas de naturaleza en Westchester: agenda de Westchester County Parks. Hora de Nueva York, precios en dólares, impuestos y gastos a menudo aparte. Compruébelo antes de ir."], "Appli indépendante, non éditée par la Ville de New York. Emblème dessiné pour l'appli.": ["Independent app, not published by the City of New York. Emblem drawn for the app.", "Onafhankelijke app, niet uitgegeven door de stad New York. Embleem getekend voor de app.", "Unabhängige App, nicht von der Stadt New York herausgegeben. Für die App gezeichnetes Emblem.", "App independiente, no editada por la Ciudad de Nueva York. Emblema dibujado para la app."], "Version d'essai privée : merci de ne pas partager ce lien.": ["Private preview: please don’t share this link.", "Privé-testversie: gelieve deze link niet te delen.", "Private Testversion: Bitte teilen Sie diesen Link nicht.", "Versión de prueba privada: por favor, no comparta este enlace."], "Les temps forts des 30 prochains jours aux alentours, du plus proche au plus loin.": ["Highlights of the next 30 days in New Jersey, Long Island and Westchester.", "Hoogtepunten van de komende 30 dagen in New Jersey, Long Island en Westchester.", "Höhepunkte der nächsten 30 Tage in New Jersey, Long Island und Westchester.", "Lo más destacado de los próximos 30 días en Nueva Jersey, Long Island y Westchester."], "Broadway et rendez-vous sur plusieurs jours": ["Broadway and long-running events", "Broadway en meerdaagse evenementen", "Broadway und mehrtägige Veranstaltungen", "Broadway y eventos de varios días"], "À ne pas manquer": ["Don’t miss", "Niet te missen", "Nicht verpassen", "No se lo pierda"]});
+const T=s=>{if(L==='fr'||s==null)return s;const v=DICT[s]||DICT[String(s).trim()];const o=v&&v[{en:0,nl:1,de:2,es:3}[L]]||s;return L==='es'?String(o).replace(/New York(?!InTheAir)/g,'Nueva York'):o};
+const WD={fr:['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'],en:['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],nl:['zondag','maandag','dinsdag','woensdag','donderdag','vrijdag','zaterdag'],de:['Sonntag','Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag'],es:['domingo','lunes','martes','miércoles','jueves','viernes','sábado']};
+const MO={fr:['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'],en:['January','February','March','April','May','June','July','August','September','October','November','December'],nl:['januari','februari','maart','april','mei','juni','juli','augustus','september','oktober','november','december'],de:['Januar','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember'],es:['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre']};
+function trStatic(){const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:n=>/^(SCRIPT|STYLE)$/.test(n.parentNode.nodeName)?2:1});let n;
+ while(n=w.nextNode()){if(n.__fr===undefined)n.__fr=n.nodeValue;const o=n.__fr,t=o.trim();if(!t)continue;if(t==='?'){n.nodeValue=L==='fr'?' ?':'?';continue}n.nodeValue=o.replace(t,T(t))}
+ document.querySelectorAll('[placeholder]').forEach(e=>{if(e.__frp===undefined)e.__frp=e.getAttribute('placeholder');e.setAttribute('placeholder',T(e.__frp))});
+ document.querySelectorAll('option').forEach(o=>{if(o.__fr===undefined)o.__fr=o.textContent;o.textContent=T(o.__fr)});
+ document.documentElement.lang=L;document.querySelectorAll('.langs button').forEach(b=>b.classList.toggle('on',b.dataset.l===L))}
+function setLang(l){L=l;store.set('lang',l);try{const u=new URL(location.href);u.searchParams.set('lang',l);history.replaceState(null,'',u)}catch(e){}trStatic();render()}
+
+let prof=store.get('prof',null), DATA={ev:[],pl:{},st:{},gen:''};
+const pad=n=>String(n).padStart(2,'0');
+const NYT=(()=>{try{const p={};new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',hourCycle:'h23',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit'}).formatToParts(new Date()).forEach(x=>p[x.type]=x.value);return [p.year+'-'+p.month+'-'+p.day,p.hour+':'+p.minute]}catch(e){const d=new Date();return [d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate()),pad(d.getHours())+':'+pad(d.getMinutes())]}})(),today=NYT[0]; // jour et heure de New York, où que soit le téléphone
+const addDays=(iso,n)=>{const d=new Date(iso+'T12:00:00');d.setDate(d.getDate()+n);return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())};
+const JOURS=['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'],MOIS=['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
+function fdate(iso,long){const d=new Date(iso+'T12:00:00');if(iso===today)return {fr:"Aujourd'hui",en:'Today',nl:'Vandaag',de:'Heute',es:'Hoy'}[L];if(iso===addDays(today,1))return {fr:'Demain',en:'Tomorrow',nl:'Morgen',de:'Morgen',es:'Mañana'}[L];if(L==='en')return (long?WD.en[d.getDay()]+', ':'')+MO.en[d.getMonth()]+' '+d.getDate()+(iso.slice(0,4)!==today.slice(0,4)&&!long?', '+iso.slice(0,4):'');const s=(long?WD[L][d.getDay()]+' ':'')+d.getDate()+(L==='fr'&&d.getDate()===1?'er':'')+(L==='de'?'. ':L==='es'?' de ':' ')+MO[L][d.getMonth()];return s.charAt(0).toUpperCase()+s.slice(1)}
+function ftime(t){if(!t)return'';const [h,m]=t.split(':');const H=parseInt(h,10);if(L==='en'){const hh=H%12||12;return hh+(m&&m!=='00'?':'+m:'')+(H<12?' am':' pm')}if(L==='nl')return H+'.'+(m||'00')+' u';if(L==='de')return H+'.'+(m||'00')+' Uhr';if(L==='es')return H+':'+(m||'00');return H+' h'+(m&&m!=='00'?' '+m:'')}
+function km(a,b){const x=(b[1]-a[1])*Math.cos((a[0]+b[0])*Math.PI/360),y=b[0]-a[0];return Math.hypot(x,y)*111.2}
+const COMM={"midtown": "Midtown, Broadway", "flatiron": "Flatiron, Koreatown", "uws": "Upper West Side", "ues": "Upper East Side", "harlem": "Harlem", "village": "Chelsea, Greenwich Village", "lower": "East Village, Lower East Side", "soho": "SoHo, Chinatown", "fidi": "Lower Manhattan, Tribeca", "williamsburg": "Williamsburg, Greenpoint", "bushwick": "Bushwick, Ridgewood", "dumbo": "Downtown Brooklyn", "bam": "BAM, Prospect Park", "crown": "Crown Heights, Flatbush", "bayridge": "Bay Ridge, Sunset Park", "coney": "Coney Island", "lic": "Long Island City, Astoria", "jackson": "Jackson Heights, Sunnyside", "flushing": "Flushing", "bronx": "The Bronx", "staten": "Staten Island", "newark": "Newark, New Jersey", "rutherford": "MetLife Stadium, New Jersey", "longisland": "Long Island", "westchester": "Westchester", "nyc": "New York"},AUTOUR=["newark", "rutherford", "longisland", "westchester"];
+// ---------- Mise au propre des fiches automatiques : titres en capitales, vrais noms des salles, doublons ----------
+const pick5=a=>a?(a[LI5()]||a[0]):"",LI5=()=>({fr:0,en:1,nl:2,de:3,es:4}[L]);
+const PETITS=/^(de|du|des|d|l|la|le|les|et|à|au|aux|en|sur|sous|dans|par|pour|avec|ou|un|une|vs|x|the|of|and|son|sa|ses|ce|qui|que|qu|n|s|c|j|m|t|y|est|ne|pas|entre|chez)$/,SIGLES=/^(MHSC|MHB|PSG|MMA|DJ|DIY|BD|ITTF|SDM|JAM|USA|LGBT\w*|MTP|[IVX]{2,}|VR|3D|2D|H\d)$/;
+const nrm=x=>String(x||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+function titre(t){t=String(t||'').replace(/\s+/g,' ').replace(/\s+-\s+PAL\w{2,5}S\b.*$/i,'').replace(/\s+\x22$/,'').replace(/’/g,"'").trim();
+ const L2=t.replace(/[^A-Za-zÀ-ÿŒœ]/g,'');const up=L2.replace(/[^A-ZÀ-ÖØ-ÞŒ]/g,'').length;if(!L2||up/L2.length<.6||L2.length<5)return t;
+ let deb=true;return t.replace(/[A-Za-zÀ-ÿŒœ0-9]+|[^A-Za-zÀ-ÿŒœ0-9]+/g,w=>{if(!/[A-Za-zÀ-ÿŒœ0-9]/.test(w)){if(/[:.!?«|–]| - |(^| )"$/.test(w))deb=true;return w}
+  const d=deb;deb=false;if(SIGLES.test(w))return w;const l=w.toLowerCase();if(!d&&PETITS.test(l))return l;return l.charAt(0).toUpperCase()+l.slice(1)})}
+function lieu(a,lat,lng){for(const x of CFG.lieux||[]){if(x[0] instanceof RegExp?x[0].test(a||''):(typeof lat==='number'&&km([lat,lng],x[0])<.06))return x}return null}
+const VIDE=/^(spectacle|humour|concert|concerts|exposition|visite|visites|guidee|commentee|atelier|ateliers|noel|nantes|loire|marche|marches|theatre|vacances|enfants|stage|stages|animation|animations|soiree|festival|centre|hiver|salon|cirque|candlelight|hommage|musee|opera|saison|saint|sainte|orchestre|national|balade|decouverte|famille|creation|nouvel|avec|tournee|dimanches?|samedis?)$/;
+const mots=t=>nrm(t).split(/[^a-z0-9]+/).filter(w=>w.length>4&&!VIDE.test(w));
+function propre(ev){const rg=e=>e.rk||1;ev.sort((a,b)=>rg(b)-rg(a));const par={},out=[];
+ for(const e of ev){const k=e.d+'|'+(e.pk||e.key),l=par[k]||(par[k]=[]),m=mots(e.t),cle=nrm(e.t).replace(/^(l|le|la|les)\b/,'').replace(/[^a-z0-9]/g,'');
+  const x=l.find(o=>o.cle===cle&&(!o.e.h||!e.h||o.e.h===e.h)||(rg(o.e)!==rg(e)&&m.some(w=>o.m.includes(w))));
+  if(x){if(e.price&&(!x.e.price||(!/€|gratuit|libre/i.test(x.e.price)&&/€|gratuit/i.test(e.price)))){x.e.price=e.price;x.e.free=e.free}if(!x.e.h&&e.h)x.e.h=e.h;if(e.kids)x.e.kids=true;continue}
+  l.push({e,m,cle});out.push(e)}return out}
+// event: {d,h,t,place,addr,com,lat,lng,price,free,kids,type,end,src,desc}
+function norm(r,pl){const p=pl[r[3]]||[];const lat=p[2],lng=p[3];const isOa=/^oa_/.test(r[3]);const lx=isOa?null:lieu(p[0],lat,lng);
+ return {en:r[10]||'',nl:r[11]||'',de:r[13]||'',es:r[14]||'',d:r[0],h:r[1],t:r[2],rk:isOa?2:1,place:isOa?p[0]:(lx?lx[1]:''),addr:isOa||nrm(p[0])===nrm(COMM[p[1]])?'':p[0],com:COMM[p[1]]||'',q:p[1]||'',key:AUTOUR.includes(p[1])?p[1]:CFG.key,pk:r[3],qd:r[15]||0,p5:r[16]||0,lat,lng,price:r[4]||'',free:r[5]===1,kids:r[6]===1,type:(lx&&lx[2]&&(r[7]==='fete'||!r[7])&&!/salon|march[ée]|carn[ia]val|r[ée]veillon|new year/i.test(r[2]))?lx[2]:(r[7]||'spec'),end:r[9]||'',src:r[12]||'',dist:(typeof lat==='number')?km(HOME,[lat,lng]):99,st:DATA.st[r[3]]||null}}
+function active(e,from,to){const end=e.end||e.d;return end>=from&&e.d<=to}
+function matches(e){if(!prof)return true;if(prof.t&&prof.t.length&&!prof.t.includes(e.type))return false;if(prof.who==='fam'&&!e.kids&&e.type!=='expo'&&e.type!=='fete')return false;if(prof.bud==='free'&&!e.free&&!/gratuit|libre/i.test(e.price))return false;return true}
+function ics(e){const dt=e.d.replace(/-/g,'');const t=e.h?e.h.replace(':','')+'00':'';const body=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//NewYorkInTheAir//EN','BEGIN:VEVENT','UID:'+dt+'-'+Math.random().toString(36).slice(2)+'@newyorkintheair','DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').slice(0,15)+'Z',t?'DTSTART:'+dt+'T'+t:'DTSTART;VALUE=DATE:'+dt,'SUMMARY:'+e.t.replace(/[,;]/g,' '),'LOCATION:'+[e.place,e.addr,e.com].filter(Boolean).join(' ').replace(/[,;]/g,' '),'END:VEVENT','END:VCALENDAR'].join('\r\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([body],{type:'text/calendar'}));a.download='sortie.ics';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)}
+let EVS=[];
+const LC=x=>L==='en'||L==='de'?x:x.charAt(0).toLowerCase()+x.slice(1);
+function card(e,i,showDate){const UNTIL={fr:"Jusqu'au ",en:'Until ',nl:'Tot ',de:'Bis ',es:'Hasta el '}[L],FROM={fr:'Du ',en:'From ',nl:'Van ',de:'Vom ',es:'Del '}[L],TO={fr:' au ',en:' to ',nl:' tot ',de:' bis ',es:' al '}[L];const when=e.qd?pick5(e.qd):(e.end&&e.end>e.d?(e.d<=today?UNTIL+LC(fdate(e.end)):FROM+LC(fdate(e.d))+TO+LC(fdate(e.end))):(showDate?fdate(e.d,true)+(e.h?' · ':''):'')+ftime(e.h));
+ const where=[e.place||e.addr,e.com&&!(e.place||'').includes(e.com)?e.com:''].filter(Boolean).join(', ');
+ const dist=e.key!==CFG.key&&e.dist<99?' · '+({fr:'à ',en:'',nl:'op ',de:'in ',es:'a '}[L])+(L==='en'?Math.round(e.dist/1.609)+' mi':Math.round(e.dist)+' km'):'';
+ const stn=e.st?(e.st[1]==='t'?' · 🚊 ':' · 🚇 ')+esc(e.st[0])+(e.st[2]?' ('+e.st[2]+' '+({fr:'min à pied',en:'min walk',nl:'min lopen',de:'Min. zu Fuß',es:'min a pie'}[L])+')':''):'';
+ const map=typeof e.lat==='number'?`https://www.google.com/maps/dir/?api=1&destination=${e.lat},${e.lng}`:`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(where||'New York')}`;
+ const ttl=(L==='en'&&e.en)||(L==='nl'&&e.nl)||(L==='de'&&e.de)||(L==='es'&&e.es)||e.t;
+ return `<div class="card"><div class="k">${esc(T(TYPES[e.type]||'Sortie'))}${e.kids?'<span class="b">'+T('Enfants')+'</span>':''}${(e.free||/gratuit/i.test(e.price))?'<span class="b f">'+T('Gratuit')+'</span>':''}</div>
+ <div class="n">${esc(ttl)}</div><div class="m">${esc(when)}${when?'<br>':''}📍 ${esc(where)}${esc(dist)}${stn}${e.price&&!/^gratuit$/i.test(e.price)?'<br>'+(/\$|gratuit|libre|complet|payant/i.test(e.price)?'💵 ':'ℹ️ ')+esc(e.p5?pick5(e.p5):T(e.price)):''}${e.desc?'<br>'+esc(e.desc):''}</div>
+ <div class="acts"><a href="${map}" target="_blank" rel="noopener">${T('🧭 Y aller')}</a>${e.qd?'':`<button type="button" data-ics="${i}">${T('📅 Ajouter à mon agenda')}</button>`}</div>
+ ${e.src?`<div class="src">${T('Source : ')}${esc(T(e.src).replace(/^OpenAgenda – /,'OpenAgenda · '))}</div>`:''}</div>`}
+const TORDER=['spec','fete','atel','expo','cine','sport'],TICON={spec:'🎭',fete:'🎉',atel:'✂️',expo:'🖼️',cine:'🎬',sport:'🏀'},TPL={spec:'Spectacles & concerts',fete:'Fêtes & marchés',atel:'Ateliers',expo:'Expositions',cine:'Cinéma',sport:'Sport'};
+function byType(list,showDate){const g={};list.forEach(e=>{(g[e.type]=g[e.type]||[]).push(e)});const ks=TORDER.filter(k=>g[k]);
+ if(ks.length<2)return list.map(e=>card(e,EVS.indexOf(e),showDate)).join('');
+ return ks.map(k=>`<details class="day"><summary>${TICON[k]} ${T(TPL[k])}<span class="c">${g[k].length}</span></summary><div class="in">${g[k].map(e=>card(e,EVS.indexOf(e),showDate)).join('')}</div></details>`).join('')}
+const CNT=(n,k)=>({idees:{fr:n+' idées',en:n+' ideas',nl:n+' ideeën',de:n+' Ideen',es:n+' ideas'},rdv:{fr:n+' événement'+(n>1?'s':''),en:n+' events',nl:n+' activiteiten',de:n+' Termine',es:n+' eventos'},expo:{fr:n+' expo'+(n>1?'s':''),en:n+' exhibition'+(n>1?'s':''),nl:n+' tentoonstelling'+(n>1?'en':''),de:n+' Ausstellung'+(n>1?'en':''),es:n+' exposici'+(n>1?'ones':'ón')}})[k][L];
+// Compteur de rendez-vous (60 prochains jours), en haut de l'accueil et avant le choix des envies
+function cpt(l){const s=new Set(),h=new Set();l.forEach(e=>{const k=e.d+'|'+String(e.t).toLowerCase().replace(/[^a-z0-9à-ÿ]+/g,' ').trim();s.add(k);if(e.key===CFG.key)h.add(k)});
+ const F=n=>n.toLocaleString({fr:'fr-FR',en:'en-US',nl:'nl-BE',de:'de-DE',es:'es-ES'}[L],{useGrouping:'always'}),c=esc(CFG.commune);
+ const t={fr:['événements annoncés jusqu’à fin 2027','dont {n} '+esc(CFG.a)],en:['events announced through 2027','including {n} in '+c],nl:['aangekondigde activiteiten tot eind 2027','waarvan {n} in '+c],de:['angekündigte Termine bis Ende 2027','davon {n} in '+c],es:['eventos anunciados hasta finales de 2027','{n} de ellos en '+c.replace('New York','Nueva York')]}[L];
+ document.querySelectorAll('.cpt').forEach(x=>{x.innerHTML=s.size?'<b>'+F(s.size)+'</b> '+t[0]+(h.size?'<br><span>'+t[1].replace('{n}',F(h.size))+'</span>':''):''})}
+/* Agenda compact (Christophe, 21/12/2026 : « éviter de faire glisser l'écran ») : les 7 prochains jours en menus déroulants,
+   puis un menu par mois avec « Un jour précis » ; dans un jour chargé (plus de 6 rendez-vous) et dans un mois, les rendez-vous sont rangés par type avec leur nombre. */
+const AGT={fr:['Un jour précis :','Tout le mois'],en:['A specific day:','Whole month'],nl:['Een bepaalde dag:','Hele maand'],de:['Ein bestimmter Tag:','Ganzer Monat'],es:['Un día concreto:','Todo el mes']};
+function AGD(keys,days){window.__AGD=days;if(!document.getElementById('agdCss')){const s=document.createElement('style');s.id='agdCss';s.textContent='.jsel{display:block;margin:6px 0 10px;font-size:14px}.jsel select{font:inherit;font-size:15px;min-height:40px;padding:4px 8px;border-radius:10px;border:1px solid currentColor;max-width:100%;background:#fff;color:#14223b}details.day details.day{margin:6px 0}';document.head.appendChild(s)}
+ const dh=(d,open)=>{const l=days[d];return `<details class="day"${open?' open':''}><summary>${esc(fdate(d,true))}<span class="c">${l.length}</span></summary><div class="in">${l.length>6?byType(l,false):l.map(e=>card(e,EVS.indexOf(e),false)).join('')}</div></details>`};
+ let h=keys.slice(0,7).map((d,j)=>dh(d,j===0)).join('');const byM={};keys.slice(7).forEach(d=>{const m=d.slice(0,7);(byM[m]=byM[m]||[]).push(d)});const t=AGT[L]||AGT.fr;
+ h+=Object.keys(byM).sort().map(m=>{const ds=byM[m],n=ds.reduce((a,d)=>a+days[d].length,0),dt=new Date(m+'-15T12:00:00'),lb=MO[L][dt.getMonth()]+' '+dt.getFullYear();
+  return `<details class="day" data-m="${m}"><summary>📅 ${esc(lb.charAt(0).toUpperCase()+lb.slice(1))}<span class="c">${n}</span></summary><div class="in"><label class="jsel">${t[0]} <select onchange="AGM(this)"><option value="">${t[1]} · ${n}</option>${ds.map(d=>`<option value="${d}">${esc(fdate(d,true))} · ${days[d].length}</option>`).join('')}</select></label><div class="mres">${byType(ds.flatMap(d=>days[d]),true)}</div></div></details>`}).join('');
+ return h}
+function AGM(s){const D=window.__AGD||{},m=s.closest('details').dataset.m,l=Object.keys(D).sort().filter(d=>d.slice(0,7)===m&&(!s.value||d===s.value)).flatMap(d=>D[d]);s.closest('.in').querySelector('.mres').innerHTML=byType(l,!s.value)}
+function tfDraw(){const l=(DATA.tf||[]).filter(x=>!x[5]||x[5]>=today);$('tf').style.display=l.length?'':'none';$('tfN').textContent=l.length;$('tfL').innerHTML=l.map(x=>`<div class="card"><div class="n">${esc(pick5(x[1]))}</div><div class="m">${esc(pick5(x[2]))}<br>🗓 ${esc(pick5(x[3]))}<br>📍 ${esc(COMM[x[0]]||'New York')}</div></div>`).join('')}
+function render(){
+ const to14=addDays(today,14),to60='2027-12-31',to10=addDays(today,30);
+ const up=EVS.filter(e=>active(e,today,to60));
+ cpt(up.filter(e=>e.key===CFG.key||e.dist<=NEAR_KM));
+ const ann=up.filter(e=>e.key===CFG.key).sort((a,b)=>(a.d+a.h).localeCompare(b.d+b.h));
+ const near=up.filter(e=>e.key!==CFG.key&&e.dist<=NEAR_KM);
+ // Pour vous
+ const LONG=e=>!!(e.end&&e.end>e.d),dat=[...ann,...near].filter(e=>!LONG(e)&&active(e,today,to14)&&matches(e)&&!(e.d===today&&e.h&&e.h<NYT[1])).sort((a,b)=>(a.d+(a.h||'99')).localeCompare(b.d+(b.h||'99'))),lng=ann.filter(e=>LONG(e)&&active(e,today,to14)&&matches(e));
+ const parT={};dat.forEach(e=>{(parT[e.type]=parT[e.type]||[]).push(e)});const nT=Object.keys(parT).length,q=Math.max(3,Math.ceil(9/(nT||1)));const pvd=Object.values(parT).flatMap(l=>l.slice(0,q));
+ const pv=[...pvd,...lng.filter(e=>e.type==='expo').slice(0,3),...(pvd.length<4?lng.filter(e=>e.type!=='expo').slice(0,9):[])].slice(0,18);
+ let html=byType(pv,true);
+ if(!pv.length)html=`<div class="empty">${{fr:"Rien qui corresponde exactement à vos envies cette semaine. <a href='#' onclick='openProf();return false'>Élargissez vos envies</a> ou jetez un œil à l'agenda.",en:"Nothing quite matches your interests this week. <a href='#' onclick='openProf();return false'>Widen your interests</a> or have a look at the agenda.",nl:"Deze week past niets precies bij uw interesses. <a href='#' onclick='openProf();return false'>Verruim uw interesses</a> of bekijk de agenda.",de:"Diese Woche passt nichts genau zu Ihren Interessen. <a href='#' onclick='openProf();return false'>Erweitern Sie Ihre Interessen</a> oder schauen Sie in den Kalender.",es:"Esta semana nada encaja del todo con sus intereses. <a href='#' onclick='openProf();return false'>Amplíe sus intereses</a> o eche un vistazo a la agenda."}[L]}</div>`;
+ $('pv').innerHTML=html;$('pvN').textContent=CNT(pv.length,'idees');
+ // Agenda de New York, jour par jour
+ const days={};ann.filter(e=>!(e.end&&e.end>e.d)).forEach(e=>{(days[e.d]=days[e.d]||[]).push(e)});
+ const keys=Object.keys(days).sort();
+ $('ag').innerHTML=keys.length?AGD(keys,days)
+  :`<div class="empty">${{fr:"Pas encore d'événement annoncé pour les prochaines semaines.",en:"No events announced yet for the coming weeks.",nl:"Nog geen activiteiten aangekondigd voor de komende weken.",de:"Für die kommenden Wochen sind noch keine Termine angekündigt.",es:"Aún no hay eventos anunciados para las próximas semanas."}[L]}</div>`;
+ $('agN').textContent=CNT(keys.reduce((a,d)=>a+days[d].length,0),'rdv');
+ const cont=up.filter(e=>LONG(e)&&e.type!=='expo');$('ct').innerHTML=byType(cont,true);$('ctN').textContent=cont.length;$('continu').style.display=cont.length?'':'none';
+ tfDraw();
+ // Expos
+ const ex=up.filter(e=>e.type==='expo'&&(e.key===CFG.key||e.dist<=NEAR_KM)&&active(e,today,to60)).sort((a,b)=>(a.d>today)-(b.d>today)||(a.end||'').localeCompare(b.end||''));
+ const seen=new Set();const ex2=ex.filter(e=>{const k=e.t.toLowerCase();if(seen.has(k))return false;seen.add(k);return true});
+ $('ex').innerHTML=ex2.length?ex2.map(e=>card(e,EVS.indexOf(e),true)).join(''):'<div class="empty">'+({fr:'Aucune exposition repérée en ce moment.',en:'No exhibitions spotted at the moment.',nl:'Momenteel geen tentoonstellingen gevonden.',de:'Derzeit keine Ausstellungen gefunden.',es:'Ninguna exposición localizada por ahora.'}[L])+'</div>';$('exN').textContent=CNT(ex2.length,'expo');
+ // Pas loin
+ const pl=near.filter(e=>active(e,today,to10)&&!(e.end&&e.end>e.d)).sort((a,b)=>a.d.localeCompare(b.d)||a.dist-b.dist);
+ const pl2=[];const seen2=new Set();for(const e of pl){const k=e.t.toLowerCase();if(seen2.has(k))continue;seen2.add(k);pl2.push(e);if(pl2.length>=30)break}
+ $('pl').innerHTML=pl2.length?byType(pl2,true):'<div class="empty">'+({fr:'Rien de repéré pour l\'instant.',en:'Nothing spotted yet.',nl:'Nog niets gevonden.',de:'Noch nichts gefunden.',es:'Nada localizado por ahora.'}[L])+'</div>';$('plN').textContent=CNT(pl2.length,'idees');
+ // profile tags
+ $('profTags').innerHTML=prof?[...(prof.t&&prof.t.length?prof.t.map(t=>(ENV.find(x=>x[0]===t)||['',t])[1]):['Toutes les sorties']),prof.who==='fam'?'En famille':'',prof.bud==='free'?'Gratuit':''].filter(Boolean).map(x=>`<span>${esc(T(x))}</span>`).join(''):'';
+}
+document.addEventListener('click',ev=>{const b=ev.target.closest('[data-ics]');if(b){ics(EVS[+b.dataset.ics])}});
+// questionnaire
+let draft={t:[],who:'fam',bud:'all'};
+function chips(id,list,isOn,on){$(id).innerHTML=list.map(([k,l])=>`<button type="button" data-k="${k}" class="${isOn(k)?'on':''}">${T(l)}</button>`).join('');$(id).onclick=e=>{const b=e.target.closest('button');if(!b)return;on(b.dataset.k);openProf(true)}}
+function openProf(keep){if(!keep)draft=JSON.parse(JSON.stringify(prof||{t:[],who:'fam',bud:'all'}));
+ chips('chT',ENV,k=>draft.t.includes(k),k=>{draft.t=draft.t.includes(k)?draft.t.filter(x=>x!==k):[...draft.t,k]});
+ chips('chK',WHO,k=>draft.who===k,k=>{draft.who=k});chips('chF',BUD,k=>draft.bud===k,k=>{draft.bud=k});$('ov').classList.add('on')}
+$('ok').onclick=()=>{prof=draft;store.set('prof',prof);$('ov').classList.remove('on');render();$('pour-vous').open=true;$('pour-vous').scrollIntoView({behavior:'smooth'})};
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const t=document.getElementById(a.getAttribute('href').slice(1));if(t&&t.tagName==='DETAILS'){e.preventDefault();t.open=true;t.scrollIntoView({behavior:'smooth'})}});
+$('btnProf').onclick=()=>openProf();
+$('inst').onclick=e=>{e.preventDefault();if(window._bip){window._bip.prompt();window._bip=null}else $('ovI').classList.add('on')};
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();window._bip=e;$('instBox').style.display='block'});
+window.addEventListener('appinstalled',()=>{$('instBox').style.display='none';window._bip=null});
+if(!document.documentElement.classList.contains('installee')&&!matchMedia('(display-mode: standalone)').matches&&/iphone|ipad/i.test(navigator.userAgent))$('instBox').style.display='block';
+$('instBtn').onclick=async()=>{if(window._bip){window._bip.prompt();try{await window._bip.userChoice}catch(e){}window._bip=null;$('instBox').style.display='none'}else $('ovI').classList.add('on')};
+// data
+async function load(){
+ let j=null,aj=[];
+ try{j=await fetch(CFG.data,{cache:'no-cache'}).then(r=>r.ok?r.json():null)}catch(e){}
+ try{aj=await fetch('ajouts.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[])}catch(e){}
+ try{const ac=await fetch('https://app.metropoleintheair.com/data/ajouts/'+CFG.key+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]);if(Array.isArray(ac)){aj=(Array.isArray(aj)?aj:[]).concat(ac)}}catch(e){}
+ if(j){DATA={ev:j.events,pl:j.places,st:j.st||{},tf:j.tf||[],gen:j.generated};EVS=j.events.map(r=>norm(r,j.places))}
+ (Array.isArray(aj)?aj:[]).forEach(a=>{if(!a||!a.d||!a.t)return;EVS.push({rk:3,d:a.d,h:a.h||'',t:a.t,en:a.en||'',nl:a.nl||'',de:a.de||'',es:a.es||'',place:a.lieu||'',addr:'',com:a.commune||CFG.commune,key:a.key||CFG.key,lat:a.lat,lng:a.lng,price:a.prix||'',free:/gratuit/i.test(a.prix||''),kids:!!a.enfants,type:a.type||'spec',end:a.fin||'',src:a.source||'Proposé par un organisateur',desc:a.desc||'',dist:typeof a.lat==='number'?km(HOME,[a.lat,a.lng]):0,st:null})});
+ EVS=propre(EVS.filter(e=>!(CFG.exclure&&CFG.exclure.test(e.t))));
+ if(DATA.gen){const g=new Date(DATA.gen);$('maj').textContent=({fr:'Mis à jour le ',en:'Updated ',nl:'Bijgewerkt op ',de:'Aktualisiert am ',es:'Actualizado el '}[L])+g.toLocaleDateString({fr:'fr-FR',en:'en-US',nl:'nl-BE',de:'de-DE',es:'es-ES'}[L])+({fr:' à ',en:' at ',nl:' om ',de:' um ',es:' a las '}[L])+g.toLocaleTimeString({fr:'fr-FR',en:'en-US',nl:'nl-BE',de:'de-DE',es:'es-ES'}[L],{hour:'2-digit',minute:'2-digit'})+'.'}
+ render();
+}
+document.getElementById('hallw').innerHTML=`<svg class="hall" viewBox="0 0 600 220" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g fill="#fff"><path d="M0 206V120H34V206ZM40 206V84H70V206ZM76 206V132H104V206Z" opacity=".7"/><path d="M112 206V66H142V206ZM150 206V104H182V206Z"/><path d="M196 206V72H204V56H210V40H214V10H218V40H222V56H228V72H236V206Z"/><path d="M244 206V112H276V206ZM282 206V88H310V206Z" opacity=".8"/><path d="M318 206V50L344 34V206Z"/><path d="M352 206V124H380V206Z" opacity=".7"/><path d="M430 206V92H450V206ZM550 206V92H570V206Z"/><rect x="380" y="176" width="220" height="7"/><rect y="206" width="600" height="14"/></g><g fill="none" stroke="#fff" stroke-width="4"><path d="M380 170Q412 160 440 94Q500 220 560 94Q580 150 600 160"/></g></svg>`;
+document.querySelectorAll('.langs button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+trStatic();
+load();
+if(!prof)setTimeout(()=>openProf(),400);
+if('serviceWorker' in navigator){/* Mise à jour automatique : vérifie une nouvelle version à chaque retour sur l'appli et recharge la page quand elle est installée (sauf pendant une saisie). */
+ const had=!!navigator.serviceWorker.controller;let rel=false;
+ navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!had||rel)return;const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))return;rel=true;location.reload()});
+ window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js',{scope:'./'}).then(reg=>{const up=()=>{try{reg.update()}catch(e){}};document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')up()});window.addEventListener('pageshow',e=>{if(e.persisted)up()});setInterval(up,30*60*1000)}).catch(e=>console.warn('sw',e)))}
+</script>
+<script>/* Recherche par mot clé : titre (5 langues), lieu, commune, prix, type ; sans accents ni majuscules ; 60 prochains jours, commune et rayon « Pas loin ». Bloc identique dans toutes les applis. */
+(function(){const N=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const TX={fr:['Chercher','Un mot : Broadway, jazz, Knicks, enfants, gratuit, une salle, une commune…','Tapez au moins 2 lettres.','Aucun événement trouvé pour « {q} ».','résultat','résultats','Effacer'],
+en:['Search','Try: Broadway, jazz, Knicks, kids, free, a venue, a neighborhood…','Type at least 2 letters.','No events found for “{q}”.','result','results','Clear'],
+nl:['Zoeken','Een woord: Broadway, jazz, Knicks, kinderen, gratis, een zaal, een gemeente…','Typ minstens 2 letters.','Geen activiteiten gevonden voor “{q}”.','resultaat','resultaten','Wissen'],
+de:['Suchen','Ein Wort: Broadway, Jazz, Knicks, Kinder, gratis, ein Saal, ein Ort…','Mindestens 2 Buchstaben eingeben.','Keine Termine für „{q}“ gefunden.','Ergebnis','Ergebnisse','Löschen'],
+es:['Buscar','Una palabra: Broadway, jazz, Knicks, niños, gratis, una sala, un municipio…','Escriba al menos 2 letras.','Ningún evento encontrado para «{q}».','resultado','resultados','Borrar']};
+const ALIAS={gratuit:'gratuit free gratis kostenlos',enfants:'enfants kids children kinderen kinder ninos famille family'};
+function txt(e){const ty=(typeof TYPES!=='undefined'&&TYPES[e.type])||'';return N([e.t,e.en,e.nl,e.de,e.es,e.place,e.addr,e.com,COMM[e.q],e.qd?e.qd.join(' '):'',e.price,e.desc,ty,T(ty),(e.free||/gratuit/i.test(e.price))?ALIAS.gratuit:'',e.kids?ALIAS.enfants:''].join(' '))}
+function run(){const x=TX[L]||TX.fr,qi=$('q');if(!qi)return;$('qH').textContent=x[0];qi.placeholder=x[1];$('qX').setAttribute('aria-label',x[6]);
+ const q=N(qi.value).trim();$('qX').style.visibility=q?'visible':'hidden';
+ if(q.length<2){$('qR').innerHTML='';$('qHint').textContent=q?x[2]:'';$('qN').textContent='';return}
+ const ws=q.split(/\s+/).filter(Boolean),to='2027-12-31';
+ const seen=new Set(),r=EVS.filter(e=>active(e,today,to)&&(e.key===CFG.key||e.dist<=NEAR_KM)).filter(e=>{const s=txt(e);return ws.every(w=>s.includes(w))})
+  .sort((a,b)=>((a.end&&a.end>a.d&&a.d<today?today:a.d)+(a.h||'')).localeCompare((b.end&&b.end>b.d&&b.d<today?today:b.d)+(b.h||''))||(a.key===CFG.key?0:1)-(b.key===CFG.key?0:1)||a.dist-b.dist)
+  .filter(e=>{const k=e.d+'|'+N(e.t);if(seen.has(k))return false;seen.add(k);return true});
+ const sh=r.slice(0,40);$('qN').textContent=r.length+' '+(r.length>1?x[5]:x[4]);
+ $('qHint').textContent=r.length?'':x[3].replace('{q}',qi.value.trim());
+ $('qR').innerHTML=sh.map(e=>card(e,EVS.indexOf(e),true)).join('')}
+let tm;document.addEventListener('input',ev=>{if(ev.target&&ev.target.id==='q'){clearTimeout(tm);tm=setTimeout(run,150)}});
+document.addEventListener('click',ev=>{if(ev.target&&ev.target.id==='qX'){$('q').value='';run();$('q').focus()}});
+const R=window.render;window.render=function(){R.apply(this,arguments);try{run()}catch(e){console.warn('recherche',e)}};try{run()}catch(e){}})();</script>
+<div class="ov" id="ovA" translate="no"><div class="sheet"><h3 id="anT"></h3><p id="anX" style="text-align:center;margin:12px 0;white-space:pre-line"></p><a class="cta" id="anL" target="_blank" rel="noopener" style="display:none"></a><button class="cta alt" type="button" id="anOk"></button></div></div>
+<script>/* Annonce en pop-up (ventes privées…) : data/annonces/<cle>.json du Hub {id, actif, du, au, titre:{fr,en,nl,de,es}, texte:{…}, lien, lien_texte:{…}}. Affichée une seule fois par appareil et par id, entre du et au. */
+(function(){const OK={fr:"J'ai compris",en:'Got it',nl:'Begrepen',de:'Verstanden',es:'Entendido'};let A=null;
+const pick=o=>o?(o[L]||o.fr||''):'';
+function show(){if(!A)return;if(document.querySelector('.ov.on:not(#ovA)')){setTimeout(show,1500);return}
+ $('anT').textContent=pick(A.titre);$('anX').textContent=pick(A.texte);$('anOk').textContent=OK[L]||OK.fr;
+ const l=$('anL');if(A.lien){l.href=A.lien;l.textContent=pick(A.lien_texte)||'→';l.style.display='block'}else l.style.display='none';
+ $('ovA').classList.add('on')}
+$('anOk').onclick=()=>{$('ovA').classList.remove('on');try{localStorage.setItem('nyc_an_'+A.id,'1')}catch(e){}};
+fetch('https://app.metropoleintheair.com/data/annonces/'+CFG.key+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(a=>{if(!a||!a.actif||!a.id)return;const t=today;if(a.du&&t<a.du)return;if(a.au&&t>a.au)return;try{if(localStorage.getItem('nyc_an_'+a.id))return}catch(e){}A=a;setTimeout(show,1200)}).catch(()=>{})})();</script>
+<script>/* Où manger / Où dormir : data/selection/<cle>.json du Hub (sélection : guides Michelin, Gault&Millau, Le Fooding, ou au moins 4,5/5 ou 9/10 avec 30 avis ; notes jamais affichées) */
+(function(){let S=null;
+const X={fr:{m:'Où manger',d:'Où dormir',mi:'Notre sélection de la semaine du {du} au {au} : surtout des tables du Guide Michelin ; quand une adresse n’est pas cotée, c’est écrit. Pendant les fêtes, appelez avant de vous déplacer.',mi2:'Notre sélection : surtout des tables du Guide Michelin ; quand une adresse n’est pas cotée, c’est écrit.',di:'Notre sélection du mois. Quand un hôtel n’est pas coté, c’est écrit.',go:'🧭 Y aller',site:'🌐 Site'},
+en:{m:'Where to eat',d:'Where to stay',mi:'Our pick for the week of {du} to {au}: mostly Michelin Guide restaurants; when a place is unrated, we say so. Over the holidays, call before you go.',mi2:'Our pick: mostly Michelin Guide restaurants; when a place is unrated, we say so.',di:'Our pick of the month. When a hotel is unrated, we say so.',go:'🧭 Get there',site:'🌐 Website'},
+nl:{m:'Eten',d:'Overnachten',mi:'Onze selectie voor de week van {du} tot {au}: vooral restaurants uit de Michelingids; zonder beoordeling staat het erbij. Bel tijdens de feestdagen even vooraf.',mi2:'Onze selectie: vooral restaurants uit de Michelingids; zonder beoordeling staat het erbij.',di:'Onze selectie van de maand. Zonder beoordeling staat het erbij.',go:'🧭 Erheen',site:'🌐 Website'},
+de:{m:'Essen gehen',d:'Übernachten',mi:'Unsere Auswahl für die Woche vom {du} bis {au}: vor allem Restaurants aus dem Guide Michelin; ohne Bewertung ist es vermerkt. Über die Feiertage bitte vorher anrufen.',mi2:'Unsere Auswahl: vor allem Restaurants aus dem Guide Michelin; ohne Bewertung ist es vermerkt.',di:'Unsere Auswahl des Monats. Ohne Bewertung ist es vermerkt.',go:'🧭 Hinkommen',site:'🌐 Website'},
+es:{m:'Dónde comer',d:'Dónde dormir',mi:'Nuestra selección de la semana del {du} al {au}: sobre todo restaurantes de la Guía Michelin; si una dirección no está clasificada, lo indicamos. En fiestas, llame antes de ir.',mi2:'Nuestra selección: sobre todo restaurantes de la Guía Michelin; si una dirección no está clasificada, lo indicamos.',di:'Nuestra selección del mes. Si un hotel no está clasificado, lo indicamos.',go:'🧭 Cómo llegar',site:'🌐 Web'}};
+const e=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fd=d=>{try{return new Date(d+'T12:00').toLocaleDateString({fr:'fr-FR',en:'en-US',nl:'nl-NL',de:'de-DE',es:'es-ES'}[L]||'fr-FR',{day:'numeric',month:'long'})}catch(x){return d}};
+function cards(Z,id,nid){const x=X[L]||X.fr;const t=new Date().toISOString().slice(0,10);let n=0;
+ const h=Z.map(([zn,a])=>{const v=a.filter(r=>!r.des||r.des<=t);n+=v.length;if(!v.length)return'';return'<div class="zn">'+e(zn)+'</div>'+v.map(r=>{const map=typeof r.lat==='number'?`https://www.google.com/maps/dir/?api=1&destination=${r.lat},${r.lon}`:`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(r.n+', '+r.a)}`;
+  return`<div class="card"><div class="n">${e(r.n)}</div><div class="m">${e(r.d[L]||r.d.fr)}</div><div class="m">📍 ${e(r.a)}</div><div class="acts"><a href="${map}" target="_blank" rel="noopener">${x.go}</a>${r.site?`<a href="${e(r.site)}" target="_blank" rel="noopener">${x.site}</a>`:''}</div></div>`}).join('')}).join('');
+ $(id).innerHTML=h;$(nid).textContent=n||'';return n}
+function draw(){if(!S)return;const x=X[L]||X.fr,t=new Date().toISOString().slice(0,10);
+ if(S.manger){const m=S.manger,n=cards(m.Z,'mg','mgN');$('manger').style.display=n?'':'none';$('mgH').textContent=x.m;$('mgI').textContent=(m.du&&m.au&&t>=m.du&&t<=m.au)?x.mi.replace('{du}',fd(m.du)).replace('{au}',fd(m.au)):x.mi2}
+ if(S.dormir){const n=cards(S.dormir.Z,'dr','drN');$('dormir').style.display=n?'':'none';$('drH').textContent=x.d;$('drI').textContent=x.di}}
+fetch('https://app.metropoleintheair.com/data/selection/'+CFG.key+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{S=j;draw()}).catch(()=>{});
+const R=window.render;window.render=function(){R.apply(this,arguments);try{draw()}catch(x){}};})();</script>
+<script>/* Menu « Où ? » : New York par arrondissement et par quartier. Filtre agenda, Pour vous, expos, recherche et compteur. */
+(function(){const CUD=["midtown", "flatiron", "uws", "ues", "harlem", "village", "lower", "soho", "fidi", "williamsburg", "bushwick", "dumbo", "bam", "crown", "bayridge", "coney", "lic", "jackson", "flushing", "bronx", "staten", "newark", "rutherford", "longisland", "westchester"];
+const G={"manhattan": ["midtown", "flatiron", "uws", "ues", "harlem", "village", "lower", "soho", "fidi"], "brooklyn": ["williamsburg", "bushwick", "dumbo", "bam", "crown", "bayridge", "coney"], "queens": ["lic", "jackson", "flushing"], "bronxsi": ["bronx", "staten"], "autour": ["newark", "rutherford", "longisland", "westchester"]};
+const GK=["manhattan", "brooklyn", "queens", "bronxsi", "autour"];
+const X={"fr": {"l": "📍 Où ?", "a": "New York et alentours", "t": "Toute la zone", "c": "Tous les quartiers et les environs", "s": "Par arrondissement", "v": "Par quartier", "go": "", "ag": "Agenda : ", "manhattan": "Manhattan", "brooklyn": "Brooklyn", "queens": "Queens", "bronxsi": "Bronx et Staten Island", "autour": "Autour : New Jersey, Long Island, Westchester"}, "en": {"l": "📍 Where?", "a": "New York and nearby", "t": "Whole area", "c": "All neighborhoods and nearby", "s": "By borough", "v": "By neighborhood", "go": "", "ag": "What’s on: ", "manhattan": "Manhattan", "brooklyn": "Brooklyn", "queens": "Queens", "bronxsi": "The Bronx and Staten Island", "autour": "Nearby: New Jersey, Long Island, Westchester"}, "nl": {"l": "📍 Waar?", "a": "New York en omgeving", "t": "Het hele gebied", "c": "Alle wijken en de omgeving", "s": "Per stadsdeel", "v": "Per wijk", "go": "", "ag": "Agenda: ", "manhattan": "Manhattan", "brooklyn": "Brooklyn", "queens": "Queens", "bronxsi": "Bronx en Staten Island", "autour": "Omgeving: New Jersey, Long Island, Westchester"}, "de": {"l": "📍 Wo?", "a": "New York und Umgebung", "t": "Gesamtes Gebiet", "c": "Alle Viertel und die Umgebung", "s": "Nach Stadtbezirk", "v": "Nach Viertel", "go": "", "ag": "Kalender: ", "manhattan": "Manhattan", "brooklyn": "Brooklyn", "queens": "Queens", "bronxsi": "Bronx und Staten Island", "autour": "Umgebung: New Jersey, Long Island, Westchester"}, "es": {"l": "📍 ¿Dónde?", "a": "Nueva York y alrededores", "t": "Toda la zona", "c": "Todos los barrios y alrededores", "s": "Por distrito", "v": "Por barrio", "go": "", "ag": "Agenda: ", "manhattan": "Manhattan", "brooklyn": "Brooklyn", "queens": "Queens", "bronxsi": "Bronx y Staten Island", "autour": "Alrededores: Nueva Jersey, Long Island, Westchester"}};
+let W=store.get('ou','');if(W&&W!=='cud'&&!CUD.includes(W)&&!(W.startsWith('g:')&&G[W.slice(2)]))W='';
+const IN=e=>W==='cud'?CUD.includes(e.q):W.startsWith('g:')?G[W.slice(2)].includes(e.q):e.q===W;window.itaOK=k=>!W||IN({q:k});
+const NOM=()=>{const x=X[L]||X.fr;return W==='cud'?x.c:W.startsWith('g:')?x[W.slice(2)].replace(/^[^:]*: /,''):COMM[W]};
+let ALL=null,FILT=null,agH=null;
+function opts(){const x=X[L]||X.fr,sel=$('ou');$('ouL').textContent=x.l;
+ const names=CUD.map(k=>[k,COMM[k]]);
+ sel.innerHTML=`<option value="">${x.a}</option><optgroup label="${x.s}">`+GK.map(g=>`<option value="g:${g}">${x[g]}</option>`).join('')+`</optgroup><optgroup label="${x.v}">`+names.map(([k,n])=>`<option value="${k}">${n.replace(/</g,'')}</option>`).join('')+'</optgroup>';sel.value=W}
+const R=window.render;window.render=function(){
+ if(EVS!==FILT)ALL=EVS;
+ FILT=!W?ALL:ALL.filter(IN).map(e=>e.key===CFG.key?e:Object.assign({},e,{key:CFG.key}));
+ EVS=FILT;const oc=CFG.commune,oa=CFG.a;if(W&&W!=='cud'&&!W.startsWith('g:')){CFG.commune=COMM[W];CFG.a=(/^[AEIOUÉ]/.test(COMM[W])?'à ':'à ')+COMM[W]}
+ try{R.apply(this,arguments)}finally{CFG.commune=oc;CFG.a=oa}
+ try{opts();const pl=$('pas-loin');if(pl)pl.style.display=W?'none':'';
+  if(W)document.querySelectorAll('.cpt span').forEach(x=>x.remove());
+  const h=document.querySelector('#agenda summary .h');if(h)h.textContent=W?(X[L]||X.fr).ag+NOM():T('Agenda de New York, jour par jour')}catch(e){}};
+$('ou').onchange=ev=>{W=ev.target.value;store.set('ou',W);try{window.goatcounter&&window.goatcounter.count({path:'ou-'+CFG.key+'-'+(W||'defaut'),title:'Où ?',event:true})}catch(e){}render();const a=$('agenda');if(W&&a){a.open=true}};
+opts()})();</script>
+<!-- PARTAGE : bouton « Partagez l'appli » sous les langues (20/12/2026, à garder dans toutes les applis) -->
+<style>/* essai privé : bouton de partage masqué ; remettre display:block à l'ouverture */#itaShr{display:none;margin:-4px auto 12px;font:600 13px/1.2 Inter,system-ui,sans-serif;color:var(--ink,#0b1d3a);background:var(--gold,#e9c46a);border:0;border-radius:16px;padding:6px 14px;min-height:32px;cursor:pointer}#itaShr:focus-visible{outline:3px solid #fff;outline-offset:2px}</style>
+<script>(function(){var TX={fr:["📲 Partagez l'appli","✓ Lien copié !","Les sorties près de chez vous, chaque jour"],en:['📲 Share the app','✓ Link copied!','What’s on near you, every day'],nl:['📲 Deel de app','✓ Link gekopieerd!','Wat er te doen is bij u in de buurt, elke dag'],de:['📲 App teilen','✓ Link kopiert!','Was in Ihrer Nähe los ist, jeden Tag'],es:['📲 Comparte la app','✓ ¡Enlace copiado!','Qué hacer cerca de usted, cada día']};
+function lg(){var l='fr';try{l=(typeof L!=='undefined'&&L)||document.documentElement.lang||'fr'}catch(e){}l=String(l).slice(0,2);return TX[l]?l:'fr'}
+function go(){var w=document.querySelector('.langs');if(!w){setTimeout(go,300);return}if(document.getElementById('itaShr'))return;
+ var b=document.createElement('button');b.type='button';b.id='itaShr';b.setAttribute('translate','no');var lab=function(){b.textContent=TX[lg()][0]};lab();
+ w.parentNode.insertBefore(b,w.nextSibling);w.addEventListener('click',function(){setTimeout(lab,50)});
+ b.addEventListener('click',function(){var l=lg(),u=location.origin+location.pathname+(l!=='fr'?'?lang='+l:''),t=(typeof CFG!=='undefined'&&CFG.app)||document.title;
+  if(navigator.share){navigator.share({title:t,text:TX[l][2],url:u}).catch(function(){})}
+  else if(navigator.clipboard){navigator.clipboard.writeText(u).then(function(){b.textContent=TX[l][1];setTimeout(lab,2000)},function(){prompt('',u)})}else prompt('',u)})}
+if(document.readyState!=='loading')go();else document.addEventListener('DOMContentLoaded',go)})();</script>
+<!-- /PARTAGE -->
+</body>
+</html>

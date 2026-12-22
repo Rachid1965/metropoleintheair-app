@@ -1,0 +1,1520 @@
+{
+ "source": "guide newyork",
+ "manger": {
+  "du": "2026-12-21",
+  "au": "2027-01-03",
+  "Z": [
+   [
+    "Midtown, Broadway",
+    [
+     {
+      "n": "Danji",
+      "a": "346 West 52nd Street, New York",
+      "d": {
+       "fr": "Petites assiettes coréennes à partager, à deux pas des théâtres. Bib Gourmand du Guide Michelin.",
+       "en": "Korean small plates to share, close to the theatres. Michelin Guide Bib Gourmand.",
+       "nl": "Koreaanse gerechtjes om te delen, vlak bij de theaters. Bib Gourmand in de Michelingids.",
+       "de": "Koreanische Teller zum Teilen, nahe den Theatern. Bib Gourmand im Guide Michelin.",
+       "es": "Platillos coreanos para compartir, cerca de los teatros. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.7644,
+      "lon": -73.9865
+     },
+     {
+      "n": "Chalong Southern Thai",
+      "a": "749 9th Avenue, New York",
+      "d": {
+       "fr": "Cuisine du sud de la Thaïlande : currys, riz et fruits de mer, pratique avant un spectacle. Bib Gourmand du Guide Michelin.",
+       "en": "Southern Thai curries, rice dishes and seafood, handy before a show. Michelin Guide Bib Gourmand.",
+       "nl": "Zuid-Thaise curry’s, rijst en zeevruchten, handig voor een voorstelling. Bib Gourmand in de Michelingids.",
+       "de": "Südthailändische Currys, Reis und Meeresfrüchte, praktisch vor einer Show. Bib Gourmand im Guide Michelin.",
+       "es": "Currys, arroces y mariscos del sur de Tailandia, ideal antes de un espectáculo. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.7637,
+      "lon": -73.9883
+     },
+     {
+      "n": "Kung Fu Little Steamed Buns Ramen",
+      "a": "811 Eighth Avenue, New York",
+      "d": {
+       "fr": "Nouilles et petits plats asiatiques, Hell’s Kitchen. Bib Gourmand du Guide Michelin.",
+       "en": "Noodles and small Asian dishes, Hell’s Kitchen. Michelin Guide Bib Gourmand.",
+       "nl": "Noedels en kleine Aziatische gerechten, Hell’s Kitchen. Bib Gourmand in de Michelingids.",
+       "de": "Nudeln und kleine asiatische Gerichte, Hell’s Kitchen. Bib Gourmand im Guide Michelin.",
+       "es": "Fideos y platillos asiáticos, Hell’s Kitchen. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.761615,
+      "lon": -73.986844
+     },
+     {
+      "n": "Peppercorn Station",
+      "a": "66 West 39th Street, New York",
+      "d": {
+       "fr": "Cuisine chinoise, Garment District. Bib Gourmand du Guide Michelin.",
+       "en": "Chinese cooking, Garment District. Michelin Guide Bib Gourmand.",
+       "nl": "Chinese keuken, Garment District. Bib Gourmand in de Michelingids.",
+       "de": "Chinesische Küche, Garment District. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina china, Garment District. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.752571,
+      "lon": -73.985179
+     }
+    ]
+   ],
+   [
+    "Flatiron, Koreatown",
+    [
+     {
+      "n": "HanGawi",
+      "a": "12 East 32nd Street, New York",
+      "d": {
+       "fr": "Cuisine coréenne végétarienne, Koreatown. Bib Gourmand du Guide Michelin.",
+       "en": "Vegetarian Korean cooking, Koreatown. Michelin Guide Bib Gourmand.",
+       "nl": "Vegetarische Koreaanse keuken, Koreatown. Bib Gourmand in de Michelingids.",
+       "de": "Vegetarische koreanische Küche, Koreatown. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina coreana vegetariana, Koreatown. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.746609,
+      "lon": -73.98475
+     },
+     {
+      "n": "Tonchin",
+      "a": "13 West 36th Street, New York",
+      "d": {
+       "fr": "Cuisine japonaise, Koreatown. Bib Gourmand du Guide Michelin.",
+       "en": "Japanese cooking, Koreatown. Michelin Guide Bib Gourmand.",
+       "nl": "Japanse keuken, Koreatown. Bib Gourmand in de Michelingids.",
+       "de": "Japanische Küche, Koreatown. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina japonesa, Koreatown. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.750315,
+      "lon": -73.984482
+     },
+     {
+      "n": "LenLen",
+      "a": "40 East 20th Street, New York",
+      "d": {
+       "fr": "Cuisine thaïe, Flatiron. Bib Gourmand du Guide Michelin.",
+       "en": "Thai cooking, Flatiron. Michelin Guide Bib Gourmand.",
+       "nl": "Thaise keuken, Flatiron. Bib Gourmand in de Michelingids.",
+       "de": "Thailändische Küche, Flatiron. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina tailandesa, Flatiron. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.738467,
+      "lon": -73.988598
+     },
+     {
+      "n": "La Dong",
+      "a": "11 East 17th Street, New York",
+      "d": {
+       "fr": "Cuisine vietnamienne, Union Square. Bib Gourmand du Guide Michelin.",
+       "en": "Vietnamese cooking, Union Square. Michelin Guide Bib Gourmand.",
+       "nl": "Vietnamese keuken, Union Square. Bib Gourmand in de Michelingids.",
+       "de": "Vietnamesische Küche, Union Square. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina vietnamita, Union Square. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.737707,
+      "lon": -73.991191
+     }
+    ]
+   ],
+   [
+    "Upper West Side",
+    [
+     {
+      "n": "Covacha",
+      "a": "368 Columbus Avenue, New York",
+      "d": {
+       "fr": "Table mexicaine chaleureuse et colorée, près du musée d’Histoire naturelle. Bib Gourmand du Guide Michelin.",
+       "en": "Warm, colourful Mexican restaurant near the Natural History Museum. Michelin Guide Bib Gourmand.",
+       "nl": "Warm en kleurrijk Mexicaans restaurant bij het natuurhistorisch museum. Bib Gourmand in de Michelingids.",
+       "de": "Herzliches, farbenfrohes mexikanisches Restaurant nahe dem Naturkundemuseum. Bib Gourmand im Guide Michelin.",
+       "es": "Mesa mexicana cálida y colorida, cerca del museo de Historia Natural. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.7803,
+      "lon": -73.9763
+     },
+     {
+      "n": "Essential by Christophe",
+      "a": "103 West 77th Street, New York",
+      "d": {
+       "fr": "Cuisine française contemporaine dans une salle élégante. Une étoile au Guide Michelin.",
+       "en": "Contemporary French cooking in an elegant dining room. One star in the Michelin Guide.",
+       "nl": "Eigentijdse Franse keuken in een elegante zaal. Eén ster in de Michelingids.",
+       "de": "Zeitgenössische französische Küche in elegantem Rahmen. Ein Stern im Guide Michelin.",
+       "es": "Cocina francesa contemporánea en una sala elegante. Una estrella en la Guía Michelin."
+      },
+      "lat": 40.7812,
+      "lon": -73.9769
+     },
+     {
+      "n": "Szechuan Gourmet",
+      "a": "239 West 105th Street, New York",
+      "d": {
+       "fr": "Cuisine chinoise, Manhattan Valley. Sélection du Guide Michelin.",
+       "en": "Chinese cooking, Manhattan Valley. Michelin Guide selection.",
+       "nl": "Chinese keuken, Manhattan Valley. Selectie van de Michelingids.",
+       "de": "Chinesische Küche, Manhattan Valley. Auswahl des Guide Michelin.",
+       "es": "Cocina china, Manhattan Valley. Selección de la Guía Michelin."
+      },
+      "lat": 40.800548,
+      "lon": -73.967546
+     }
+    ]
+   ],
+   [
+    "Upper East Side",
+    [
+     {
+      "n": "Lungi",
+      "a": "1136 First Avenue, New York",
+      "d": {
+       "fr": "Cuisine du sud de l’Inde et du Sri Lanka. Bib Gourmand du Guide Michelin.",
+       "en": "South Indian and Sri Lankan cooking. Michelin Guide Bib Gourmand.",
+       "nl": "Zuid-Indiase en Sri Lankaanse keuken. Bib Gourmand in de Michelingids.",
+       "de": "Südindische und sri-lankische Küche. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina del sur de la India y de Sri Lanka. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.7614,
+      "lon": -73.9609
+     },
+     {
+      "n": "Daniel",
+      "a": "60 East 65th Street, New York",
+      "d": {
+       "fr": "La grande table française de l’Upper East Side. Une étoile au Guide Michelin.",
+       "en": "The Upper East Side’s grand French restaurant. One star in the Michelin Guide.",
+       "nl": "Het grote Franse restaurant van de Upper East Side. Eén ster in de Michelingids.",
+       "de": "Das große französische Restaurant der Upper East Side. Ein Stern im Guide Michelin.",
+       "es": "La gran mesa francesa del Upper East Side. Una estrella en la Guía Michelin."
+      },
+      "lat": 40.7668,
+      "lon": -73.9676
+     },
+     {
+      "n": "Bohemian Spirit Restaurant",
+      "a": "321 East 73rd Street, New York",
+      "d": {
+       "fr": "Cuisine tchèque, Yorkville. Bib Gourmand du Guide Michelin.",
+       "en": "Czech cooking, Yorkville. Michelin Guide Bib Gourmand.",
+       "nl": "Tsjechische keuken, Yorkville. Bib Gourmand in de Michelingids.",
+       "de": "Tschechische Küche, Yorkville. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina checa, Yorkville. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.76909,
+      "lon": -73.956444
+     }
+    ]
+   ],
+   [
+    "Harlem",
+    [
+     {
+      "n": "Melba’s",
+      "a": "300 West 114th Street, New York",
+      "d": {
+       "fr": "Cuisine du sud des États-Unis, Harlem. Sélection du Guide Michelin.",
+       "en": "Southern US cooking, Harlem. Michelin Guide selection.",
+       "nl": "Zuidelijke Amerikaanse keuken, Harlem. Selectie van de Michelingids.",
+       "de": "Küche der Südstaaten, Harlem. Auswahl des Guide Michelin.",
+       "es": "Cocina del sur de Estados Unidos, Harlem. Selección de la Guía Michelin."
+      },
+      "lat": 40.803094,
+      "lon": -73.95657
+     },
+     {
+      "n": "Miss Mamie’s Spoonbread Too",
+      "a": "366 West 110th Street, New York",
+      "d": {
+       "fr": "Cuisine du sud des États-Unis, Morningside Heights. Sélection du Guide Michelin.",
+       "en": "Southern US cooking, Morningside Heights. Michelin Guide selection.",
+       "nl": "Zuidelijke Amerikaanse keuken, Morningside Heights. Selectie van de Michelingids.",
+       "de": "Küche der Südstaaten, Morningside Heights. Auswahl des Guide Michelin.",
+       "es": "Cocina del sur de Estados Unidos, Morningside Heights. Selección de la Guía Michelin."
+      },
+      "lat": 40.801454,
+      "lon": -73.960905
+     }
+    ]
+   ],
+   [
+    "Chelsea, Greenwich Village",
+    [
+     {
+      "n": "Nami Nori",
+      "a": "33 Carmine Street, New York",
+      "d": {
+       "fr": "Temakis ouverts et créatifs, dans un décor épuré. Bib Gourmand du Guide Michelin.",
+       "en": "Creative open hand rolls in a minimalist setting. Michelin Guide Bib Gourmand.",
+       "nl": "Creatieve open handrolls in een strak interieur. Bib Gourmand in de Michelingids.",
+       "de": "Kreative offene Hand Rolls in schlichtem Ambiente. Bib Gourmand im Guide Michelin.",
+       "es": "Temakis abiertos y creativos en un local minimalista. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.7304,
+      "lon": -74.0029
+     },
+     {
+      "n": "Pranakhon",
+      "a": "88 University Place, New York",
+      "d": {
+       "fr": "Cuisine de rue de Bangkok, dans une salle animée. Bib Gourmand du Guide Michelin.",
+       "en": "Bangkok street food in a lively room. Michelin Guide Bib Gourmand.",
+       "nl": "Streetfood uit Bangkok in een levendige zaak. Bib Gourmand in de Michelingids.",
+       "de": "Streetfood aus Bangkok in lebhaftem Lokal. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina callejera de Bangkok en un local animado. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.7332,
+      "lon": -73.9927
+     },
+     {
+      "n": "Laliko",
+      "a": "80 Carmine Street, New York",
+      "d": {
+       "fr": "Cuisine géorgienne et d’Asie centrale, West Village. Bib Gourmand du Guide Michelin.",
+       "en": "Georgian and Central Asian cooking, West Village. Michelin Guide Bib Gourmand.",
+       "nl": "Georgische en Centraal-Aziatische keuken, West Village. Bib Gourmand in de Michelingids.",
+       "de": "Georgische und zentralasiatische Küche, West Village. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina georgiana y de Asia central, West Village. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.729459,
+      "lon": -74.004824
+     }
+    ]
+   ],
+   [
+    "East Village, Lower East Side",
+    [
+     {
+      "n": "Superiority Burger",
+      "a": "119 Avenue A, New York",
+      "d": {
+       "fr": "Diner végétarien devenu une adresse culte de l’East Village. Bib Gourmand du Guide Michelin.",
+       "en": "Vegetarian diner with a cult following in the East Village. Michelin Guide Bib Gourmand.",
+       "nl": "Vegetarische diner met cultstatus in de East Village. Bib Gourmand in de Michelingids.",
+       "de": "Vegetarischer Diner mit Kultstatus im East Village. Bib Gourmand im Guide Michelin.",
+       "es": "Diner vegetariano de culto en el East Village. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.7269,
+      "lon": -73.9832
+     },
+     {
+      "n": "Katz’s Delicatessen",
+      "a": "205 East Houston Street, New York",
+      "d": {
+       "fr": "Le deli historique du Lower East Side, célèbre pour son pastrami. Bib Gourmand du Guide Michelin.",
+       "en": "The historic Lower East Side deli, famous for its pastrami. Michelin Guide Bib Gourmand.",
+       "nl": "De historische deli van de Lower East Side, beroemd om zijn pastrami. Bib Gourmand in de Michelingids.",
+       "de": "Der historische Deli der Lower East Side, berühmt für Pastrami. Bib Gourmand im Guide Michelin.",
+       "es": "El deli histórico del Lower East Side, famoso por su pastrami. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.7223,
+      "lon": -73.9874
+     },
+     {
+      "n": "8282",
+      "a": "84 Stanton Street, New York",
+      "d": {
+       "fr": "Cuisine coréenne, Lower East Side. Bib Gourmand du Guide Michelin.",
+       "en": "Korean cooking, Lower East Side. Michelin Guide Bib Gourmand.",
+       "nl": "Koreaanse keuken, Lower East Side. Bib Gourmand in de Michelingids.",
+       "de": "Koreanische Küche, Lower East Side. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina coreana, Lower East Side. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.721651,
+      "lon": -73.988822
+     },
+     {
+      "n": "Una Pizza Napoletana",
+      "a": "175 Orchard Street, New York",
+      "d": {
+       "fr": "Pizzas napolitaines, Lower East Side. Bib Gourmand du Guide Michelin.",
+       "en": "Neapolitan pizza, Lower East Side. Michelin Guide Bib Gourmand.",
+       "nl": "Napolitaanse pizza, Lower East Side. Bib Gourmand in de Michelingids.",
+       "de": "Neapolitanische Pizza, Lower East Side. Bib Gourmand im Guide Michelin.",
+       "es": "Pizzas napolitanas, Lower East Side. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.721758,
+      "lon": -73.988636
+     }
+    ]
+   ],
+   [
+    "SoHo, Chinatown",
+    [
+     {
+      "n": "Thai Diner",
+      "a": "186 Mott Street, New York",
+      "d": {
+       "fr": "Cuisine thaïe, Nolita. Bib Gourmand du Guide Michelin.",
+       "en": "Thai cooking, Nolita. Michelin Guide Bib Gourmand.",
+       "nl": "Thaise keuken, Nolita. Bib Gourmand in de Michelingids.",
+       "de": "Thailändische Küche, Nolita. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina tailandesa, Nolita. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.720744,
+      "lon": -73.995702
+     },
+     {
+      "n": "Dim Sum Go Go",
+      "a": "5 East Broadway, New York",
+      "d": {
+       "fr": "Dim sum et cuisine chinoise, Chinatown. Bib Gourmand du Guide Michelin.",
+       "en": "Dim sum and Chinese cooking, Chinatown. Michelin Guide Bib Gourmand.",
+       "nl": "Dimsum en Chinese keuken, Chinatown. Bib Gourmand in de Michelingids.",
+       "de": "Dim Sum und chinesische Küche, Chinatown. Bib Gourmand im Guide Michelin.",
+       "es": "Dim sum y cocina china, Chinatown. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.713242,
+      "lon": -73.997728
+     },
+     {
+      "n": "Pinch Chinese",
+      "a": "177 Prince Street, New York",
+      "d": {
+       "fr": "Cuisine chinoise, SoHo. Bib Gourmand du Guide Michelin.",
+       "en": "Chinese cooking, SoHo. Michelin Guide Bib Gourmand.",
+       "nl": "Chinese keuken, SoHo. Bib Gourmand in de Michelingids.",
+       "de": "Chinesische Küche, SoHo. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina china, SoHo. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.726448,
+      "lon": -74.001799
+     },
+     {
+      "n": "Nyonya",
+      "a": "199 Grand Street, New York",
+      "d": {
+       "fr": "Cuisine malaisienne, Little Italy. Bib Gourmand du Guide Michelin.",
+       "en": "Malaysian cooking, Little Italy. Michelin Guide Bib Gourmand.",
+       "nl": "Maleisische keuken, Little Italy. Bib Gourmand in de Michelingids.",
+       "de": "Malaysische Küche, Little Italy. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina malasia, Little Italy. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.719061,
+      "lon": -73.996883
+     }
+    ]
+   ],
+   [
+    "Lower Manhattan, Tribeca",
+    [
+     {
+      "n": "Crown Shy",
+      "a": "70 Pine Street, New York",
+      "d": {
+       "fr": "Cuisine contemporaine, Financial District. Une étoile au Guide Michelin.",
+       "en": "Contemporary cooking, Financial District. One star in the Michelin Guide.",
+       "nl": "Eigentijdse keuken, Financial District. Eén ster in de Michelingids.",
+       "de": "Zeitgenössische Küche, Financial District. Ein Stern im Guide Michelin.",
+       "es": "Cocina contemporánea, Financial District. Una estrella en la Guía Michelin."
+      },
+      "lat": 40.706473,
+      "lon": -74.007741
+     },
+     {
+      "n": "Maison Passerelle",
+      "a": "1 Wall Street, New York",
+      "d": {
+       "fr": "Cuisine française, Financial District. Sélection du Guide Michelin.",
+       "en": "French cooking, Financial District. Michelin Guide selection.",
+       "nl": "Franse keuken, Financial District. Selectie van de Michelingids.",
+       "de": "Französische Küche, Financial District. Auswahl des Guide Michelin.",
+       "es": "Cocina francesa, Financial District. Selección de la Guía Michelin."
+      },
+      "lat": 40.707124,
+      "lon": -74.011826
+     },
+     {
+      "n": "Tamarind",
+      "a": "99 Hudson Street, New York",
+      "d": {
+       "fr": "Cuisine indienne, Tribeca. Sélection du Guide Michelin.",
+       "en": "Indian cooking, Tribeca. Michelin Guide selection.",
+       "nl": "Indiase keuken, Tribeca. Selectie van de Michelingids.",
+       "de": "Indische Küche, Tribeca. Auswahl des Guide Michelin.",
+       "es": "Cocina india, Tribeca. Selección de la Guía Michelin."
+      },
+      "lat": 40.719086,
+      "lon": -74.008916
+     },
+     {
+      "n": "Manhatta",
+      "a": "28 Liberty Street, New York",
+      "d": {
+       "fr": "Cuisine contemporaine, Financial District. Une étoile au Guide Michelin.",
+       "en": "Contemporary cooking, Financial District. One star in the Michelin Guide.",
+       "nl": "Eigentijdse keuken, Financial District. Eén ster in de Michelingids.",
+       "de": "Zeitgenössische Küche, Financial District. Ein Stern im Guide Michelin.",
+       "es": "Cocina contemporánea, Financial District. Una estrella en la Guía Michelin."
+      },
+      "lat": 40.70785,
+      "lon": -74.008982
+     }
+    ]
+   ],
+   [
+    "Williamsburg, Greenpoint",
+    [
+     {
+      "n": "Bonnie’s",
+      "a": "398 Manhattan Avenue, Brooklyn",
+      "d": {
+       "fr": "Cuisine cantonaise à l’américaine, généreuse et ludique. Bib Gourmand du Guide Michelin.",
+       "en": "Generous, playful Cantonese-American cooking. Michelin Guide Bib Gourmand.",
+       "nl": "Royale, speelse Kantonees-Amerikaanse keuken. Bib Gourmand in de Michelingids.",
+       "de": "Großzügige, verspielte kantonesisch-amerikanische Küche. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina cantonesa-estadounidense generosa y divertida. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.7168,
+      "lon": -73.9464
+     },
+     {
+      "n": "Shalom Japan",
+      "a": "301 South 4th Street, Brooklyn",
+      "d": {
+       "fr": "Rencontre inattendue des cuisines juive et japonaise. Bib Gourmand du Guide Michelin.",
+       "en": "An unexpected meeting of Jewish and Japanese cooking. Michelin Guide Bib Gourmand.",
+       "nl": "Verrassende mix van Joodse en Japanse keuken. Bib Gourmand in de Michelingids.",
+       "de": "Überraschende Begegnung jüdischer und japanischer Küche. Bib Gourmand im Guide Michelin.",
+       "es": "Encuentro inesperado de las cocinas judía y japonesa. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.7094,
+      "lon": -73.9557
+     },
+     {
+      "n": "Balera",
+      "a": "442 Graham Avenue, Brooklyn",
+      "d": {
+       "fr": "Cuisine italienne, Williamsburg. Bib Gourmand du Guide Michelin.",
+       "en": "Italian cooking, Williamsburg. Michelin Guide Bib Gourmand.",
+       "nl": "Italiaanse keuken, Williamsburg. Bib Gourmand in de Michelingids.",
+       "de": "Italienische Küche, Williamsburg. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina italiana, Williamsburg. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.718338,
+      "lon": -73.944692
+     },
+     {
+      "n": "Border Town",
+      "a": "189 Nassau Avenue, Brooklyn",
+      "d": {
+       "fr": "Cuisine mexicaine, Greenpoint. Bib Gourmand du Guide Michelin.",
+       "en": "Mexican cooking, Greenpoint. Michelin Guide Bib Gourmand.",
+       "nl": "Mexicaanse keuken, Greenpoint. Bib Gourmand in de Michelingids.",
+       "de": "Mexikanische Küche, Greenpoint. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina mexicana, Greenpoint. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.725593,
+      "lon": -73.945597
+     }
+    ]
+   ],
+   [
+    "Bushwick, Ridgewood",
+    [
+     {
+      "n": "Roberta’s",
+      "a": "261 Moore Street, New York",
+      "d": {
+       "fr": "Pizzas, Bushwick. Bib Gourmand du Guide Michelin.",
+       "en": "Pizza, Bushwick. Michelin Guide Bib Gourmand.",
+       "nl": "Pizza, Bushwick. Bib Gourmand in de Michelingids.",
+       "de": "Pizza, Bushwick. Bib Gourmand im Guide Michelin.",
+       "es": "Pizzas, Bushwick. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.705006,
+      "lon": -73.933589
+     },
+     {
+      "n": "Rolo’s",
+      "a": "853 Onderdonk Avenue, New York",
+      "d": {
+       "fr": "Cuisine américaine, Ridgewood. Bib Gourmand du Guide Michelin.",
+       "en": "American cooking, Ridgewood. Michelin Guide Bib Gourmand.",
+       "nl": "Amerikaanse keuken, Ridgewood. Bib Gourmand in de Michelingids.",
+       "de": "Amerikanische Küche, Ridgewood. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina estadounidense, Ridgewood. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": null,
+      "lon": null
+     },
+     {
+      "n": "Sobre Masa",
+      "a": "52 Harrison Place, New York",
+      "d": {
+       "fr": "Cuisine mexicaine, Bushwick. Bib Gourmand du Guide Michelin.",
+       "en": "Mexican cooking, Bushwick. Michelin Guide Bib Gourmand.",
+       "nl": "Mexicaanse keuken, Bushwick. Bib Gourmand in de Michelingids.",
+       "de": "Mexikanische Küche, Bushwick. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina mexicana, Bushwick. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.706278,
+      "lon": -73.931351
+     },
+     {
+      "n": "Gordo’s Cantina",
+      "a": "140 St. Nicholas Avenue, New York",
+      "d": {
+       "fr": "Cuisine mexicaine, Bushwick. Bib Gourmand du Guide Michelin.",
+       "en": "Mexican cooking, Bushwick. Michelin Guide Bib Gourmand.",
+       "nl": "Mexicaanse keuken, Bushwick. Bib Gourmand in de Michelingids.",
+       "de": "Mexikanische Küche, Bushwick. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina mexicana, Bushwick. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.704897,
+      "lon": -73.917638
+     }
+    ]
+   ],
+   [
+    "Downtown Brooklyn",
+    [
+     {
+      "n": "Untable",
+      "a": "529 Henry Street, Brooklyn",
+      "d": {
+       "fr": "Petite salle thaïe de Cobble Hill, connue pour son riz sauté très relevé. Bib Gourmand du Guide Michelin.",
+       "en": "Cosy Thai spot in Cobble Hill, known for its fiery fried rice. Michelin Guide Bib Gourmand.",
+       "nl": "Knus Thais adresje in Cobble Hill, bekend om zijn pittige gebakken rijst. Bib Gourmand in de Michelingids.",
+       "de": "Gemütliches Thai-Lokal in Cobble Hill, bekannt für feurigen gebratenen Reis. Bib Gourmand im Guide Michelin.",
+       "es": "Pequeño tailandés de Cobble Hill, conocido por su arroz frito muy picante. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.6833,
+      "lon": -73.9995
+     },
+     {
+      "n": "Café Mars",
+      "a": "272 3rd Avenue, Brooklyn",
+      "d": {
+       "fr": "Cuisine italienne revisitée avec humour, à Gowanus. Bib Gourmand du Guide Michelin.",
+       "en": "Playful take on Italian cooking in Gowanus. Michelin Guide Bib Gourmand.",
+       "nl": "Speelse Italiaanse keuken in Gowanus. Bib Gourmand in de Michelingids.",
+       "de": "Verspielte italienische Küche in Gowanus. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina italiana reinventada con humor, en Gowanus. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.6779,
+      "lon": -73.9862
+     },
+     {
+      "n": "Hometown Bar B Que",
+      "a": "454 Van Brunt Street, Brooklyn",
+      "d": {
+       "fr": "Viandes fumées et barbecue, Red Hook. Bib Gourmand du Guide Michelin.",
+       "en": "Smoked meats and barbecue, Red Hook. Michelin Guide Bib Gourmand.",
+       "nl": "Gerookt vlees en barbecue, Red Hook. Bib Gourmand in de Michelingids.",
+       "de": "Geräuchertes Fleisch und Barbecue, Red Hook. Bib Gourmand im Guide Michelin.",
+       "es": "Carnes ahumadas y barbacoa, Red Hook. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.674925,
+      "lon": -74.016131
+     }
+    ]
+   ],
+   [
+    "BAM, Prospect Park",
+    [
+     {
+      "n": "Miss Ada",
+      "a": "184 DeKalb Avenue, Brooklyn",
+      "d": {
+       "fr": "Table israélienne avec patio, au cœur de Fort Greene. Bib Gourmand du Guide Michelin.",
+       "en": "Israeli restaurant with a patio in Fort Greene. Michelin Guide Bib Gourmand.",
+       "nl": "Israëlisch restaurant met patio in Fort Greene. Bib Gourmand in de Michelingids.",
+       "de": "Israelisches Restaurant mit Patio in Fort Greene. Bib Gourmand im Guide Michelin.",
+       "es": "Restaurante israelí con patio en Fort Greene. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.6895,
+      "lon": -73.9723
+     },
+     {
+      "n": "Sawa",
+      "a": "75 5th Avenue, Brooklyn",
+      "d": {
+       "fr": "Cuisine du Moyen-Orient à partager, à Park Slope. Bib Gourmand du Guide Michelin.",
+       "en": "Middle Eastern dishes to share in Park Slope. Michelin Guide Bib Gourmand.",
+       "nl": "Midden-Oosterse gerechten om te delen in Park Slope. Bib Gourmand in de Michelingids.",
+       "de": "Gerichte aus dem Nahen Osten zum Teilen in Park Slope. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina de Oriente Medio para compartir, en Park Slope. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.6813,
+      "lon": -73.9773
+     },
+     {
+      "n": "Vato",
+      "a": "226 7th Avenue, Brooklyn",
+      "d": {
+       "fr": "Cuisine mexicaine, Park Slope. Bib Gourmand du Guide Michelin.",
+       "en": "Mexican cooking, Park Slope. Michelin Guide Bib Gourmand.",
+       "nl": "Mexicaanse keuken, Park Slope. Bib Gourmand in de Michelingids.",
+       "de": "Mexikanische Küche, Park Slope. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina mexicana, Park Slope. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.670276,
+      "lon": -73.979052
+     },
+     {
+      "n": "Haenyeo",
+      "a": "239 Fifth Avenue, Brooklyn",
+      "d": {
+       "fr": "Cuisine coréenne, Park Slope. Bib Gourmand du Guide Michelin.",
+       "en": "Korean cooking, Park Slope. Michelin Guide Bib Gourmand.",
+       "nl": "Koreaanse keuken, Park Slope. Bib Gourmand in de Michelingids.",
+       "de": "Koreanische Küche, Park Slope. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina coreana, Park Slope. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.675177,
+      "lon": -73.981139
+     }
+    ]
+   ],
+   [
+    "Crown Heights, Flatbush",
+    [
+     {
+      "n": "Chavela’s",
+      "a": "736 Franklin Avenue, Brooklyn",
+      "d": {
+       "fr": "Cuisine mexicaine, Crown Heights. Bib Gourmand du Guide Michelin.",
+       "en": "Mexican cooking, Crown Heights. Michelin Guide Bib Gourmand.",
+       "nl": "Mexicaanse keuken, Crown Heights. Bib Gourmand in de Michelingids.",
+       "de": "Mexikanische Küche, Crown Heights. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina mexicana, Crown Heights. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.673432,
+      "lon": -73.957133
+     },
+     {
+      "n": "Bong",
+      "a": "724 Sterling Place, Brooklyn",
+      "d": {
+       "fr": "Cuisine cambodgienne, Crown Heights. Bib Gourmand du Guide Michelin.",
+       "en": "Cambodian cooking, Crown Heights. Michelin Guide Bib Gourmand.",
+       "nl": "Cambodjaanse keuken, Crown Heights. Bib Gourmand in de Michelingids.",
+       "de": "Kambodschanische Küche, Crown Heights. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina camboyana, Crown Heights. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.672706,
+      "lon": -73.954802
+     },
+     {
+      "n": "Speedy Romeo",
+      "a": "376 Classon Avenue, Brooklyn",
+      "d": {
+       "fr": "Pizzas, Clinton Hill. Bib Gourmand du Guide Michelin.",
+       "en": "Pizza, Clinton Hill. Michelin Guide Bib Gourmand.",
+       "nl": "Pizza, Clinton Hill. Bib Gourmand in de Michelingids.",
+       "de": "Pizza, Clinton Hill. Bib Gourmand im Guide Michelin.",
+       "es": "Pizzas, Clinton Hill. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.687469,
+      "lon": -73.960016
+     },
+     {
+      "n": "Olmo",
+      "a": "103 Saratoga Avenue, Brooklyn",
+      "d": {
+       "fr": "Cuisine mexicaine, Bedford-Stuyvesant. Bib Gourmand du Guide Michelin.",
+       "en": "Mexican cooking, Bedford-Stuyvesant. Michelin Guide Bib Gourmand.",
+       "nl": "Mexicaanse keuken, Bedford-Stuyvesant. Bib Gourmand in de Michelingids.",
+       "de": "Mexikanische Küche, Bedford-Stuyvesant. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina mexicana, Bedford-Stuyvesant. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.683157,
+      "lon": -73.917077
+     }
+    ]
+   ],
+   [
+    "Bay Ridge, Sunset Park",
+    [
+     {
+      "n": "Tanoreen",
+      "a": "7523 Third Avenue, Brooklyn",
+      "d": {
+       "fr": "Cuisine du Moyen-Orient, Bay Ridge. Bib Gourmand du Guide Michelin.",
+       "en": "Middle Eastern cooking, Bay Ridge. Michelin Guide Bib Gourmand.",
+       "nl": "Midden-Oosterse keuken, Bay Ridge. Bib Gourmand in de Michelingids.",
+       "de": "Nahöstliche Küche, Bay Ridge. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina de Oriente Medio, Bay Ridge. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.630815,
+      "lon": -74.027888
+     },
+     {
+      "n": "Yemenat",
+      "a": "7721 5th Avenue, Brooklyn",
+      "d": {
+       "fr": "Cuisine du Moyen-Orient, Bay Ridge. Bib Gourmand du Guide Michelin.",
+       "en": "Middle Eastern cooking, Bay Ridge. Michelin Guide Bib Gourmand.",
+       "nl": "Midden-Oosterse keuken, Bay Ridge. Bib Gourmand in de Michelingids.",
+       "de": "Nahöstliche Küche, Bay Ridge. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina de Oriente Medio, Bay Ridge. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.627269,
+      "lon": -74.023254
+     },
+     {
+      "n": "Chuan Tian Xia",
+      "a": "5502 7th Avenue, Brooklyn",
+      "d": {
+       "fr": "Cuisine chinoise, Sunset Park. Bib Gourmand du Guide Michelin.",
+       "en": "Chinese cooking, Sunset Park. Michelin Guide Bib Gourmand.",
+       "nl": "Chinese keuken, Sunset Park. Bib Gourmand in de Michelingids.",
+       "de": "Chinesische Küche, Sunset Park. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina china, Sunset Park. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.639638,
+      "lon": -74.009044
+     }
+    ]
+   ],
+   [
+    "Coney Island",
+    [
+     {
+      "n": "Nathan’s Famous",
+      "a": "1310 Surf Avenue, Brooklyn",
+      "d": {
+       "fr": "Les hot-dogs historiques de Coney Island, au même coin de rue depuis 1916. Sans cotation : absent du Guide Michelin.",
+       "en": "Coney Island’s historic hot dogs, on the same corner since 1916. Not rated: not listed in the Michelin Guide.",
+       "nl": "De historische hotdogs van Coney Island, sinds 1916 op dezelfde hoek. Zonder beoordeling: niet opgenomen in de Michelingids.",
+       "de": "Die historischen Hotdogs von Coney Island, seit 1916 an derselben Ecke. Ohne Bewertung: nicht im Guide Michelin aufgeführt.",
+       "es": "Los históricos perritos calientes de Coney Island, en la misma esquina desde 1916. Sin calificación: no figura en la Guía Michelin."
+      },
+      "lat": 40.575301,
+      "lon": -73.981469
+     },
+     {
+      "n": "Gargiulo’s",
+      "a": "2911 West 15th Street, Brooklyn",
+      "d": {
+       "fr": "Cuisine napolitaine dans une grande salle ouverte depuis 1907. Fermé le mardi. Sans cotation : absent du Guide Michelin.",
+       "en": "Neapolitan cooking in a grand dining room open since 1907. Closed Tuesday. Not rated: not listed in the Michelin Guide.",
+       "nl": "Napolitaanse keuken in een grote zaal, open sinds 1907. Dinsdag gesloten. Zonder beoordeling: niet opgenomen in de Michelingids.",
+       "de": "Neapolitanische Küche in einem großen Saal, seit 1907 geöffnet. Dienstags geschlossen. Ohne Bewertung: nicht im Guide Michelin aufgeführt.",
+       "es": "Cocina napolitana en un gran salón abierto desde 1907. Cierra el martes. Sin calificación: no figura en la Guía Michelin."
+      },
+      "lat": 40.576406,
+      "lon": -73.98238
+     }
+    ]
+   ],
+   [
+    "Long Island City, Astoria",
+    [
+     {
+      "n": "Hupo",
+      "a": "1007 50th Avenue, Queens",
+      "d": {
+       "fr": "Cuisine chinoise, Long Island City. Bib Gourmand du Guide Michelin.",
+       "en": "Chinese cooking, Long Island City. Michelin Guide Bib Gourmand.",
+       "nl": "Chinese keuken, Long Island City. Bib Gourmand in de Michelingids.",
+       "de": "Chinesische Küche, Long Island City. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina china, Long Island City. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": null,
+      "lon": null
+     },
+     {
+      "n": "Casa Enrique",
+      "a": "5-48 49th Avenue, Queens",
+      "d": {
+       "fr": "Cuisine mexicaine, Long Island City. Sélection du Guide Michelin.",
+       "en": "Mexican cooking, Long Island City. Michelin Guide selection.",
+       "nl": "Mexicaanse keuken, Long Island City. Selectie van de Michelingids.",
+       "de": "Mexikanische Küche, Long Island City. Auswahl des Guide Michelin.",
+       "es": "Cocina mexicana, Long Island City. Selección de la Guía Michelin."
+      },
+      "lat": 40.743362,
+      "lon": -73.954228
+     },
+     {
+      "n": "Levant",
+      "a": "25-64 Steinway Street, Queens",
+      "d": {
+       "fr": "Cuisine du Moyen-Orient, Astoria. Sélection du Guide Michelin.",
+       "en": "Middle Eastern cooking, Astoria. Michelin Guide selection.",
+       "nl": "Midden-Oosterse keuken, Astoria. Selectie van de Michelingids.",
+       "de": "Nahöstliche Küche, Astoria. Auswahl des Guide Michelin.",
+       "es": "Cocina de Oriente Medio, Astoria. Selección de la Guía Michelin."
+      },
+      "lat": 40.766492,
+      "lon": -73.913163
+     },
+     {
+      "n": "Meju",
+      "a": "5-28 49th Avenue, Queens",
+      "d": {
+       "fr": "Cuisine coréenne, Long Island City. Une étoile au Guide Michelin.",
+       "en": "Korean cooking, Long Island City. One star in the Michelin Guide.",
+       "nl": "Koreaanse keuken, Long Island City. Eén ster in de Michelingids.",
+       "de": "Koreanische Küche, Long Island City. Ein Stern im Guide Michelin.",
+       "es": "Cocina coreana, Long Island City. Una estrella en la Guía Michelin."
+      },
+      "lat": 40.743577,
+      "lon": -73.955214
+     }
+    ]
+   ],
+   [
+    "Jackson Heights, Sunnyside",
+    [
+     {
+      "n": "Phayul",
+      "a": "37-59 74th Street, Queens",
+      "d": {
+       "fr": "Cuisine tibétaine, Jackson Heights. Bib Gourmand du Guide Michelin.",
+       "en": "Tibetan cooking, Jackson Heights. Michelin Guide Bib Gourmand.",
+       "nl": "Tibetaanse keuken, Jackson Heights. Bib Gourmand in de Michelingids.",
+       "de": "Tibetische Küche, Jackson Heights. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina tibetana, Jackson Heights. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.747382,
+      "lon": -73.891402
+     },
+     {
+      "n": "Zaab Zaab",
+      "a": "76-04 Woodside Avenue, Queens",
+      "d": {
+       "fr": "Cuisine thaïe, Elmhurst. Bib Gourmand du Guide Michelin.",
+       "en": "Thai cooking, Elmhurst. Michelin Guide Bib Gourmand.",
+       "nl": "Thaise keuken, Elmhurst. Bib Gourmand in de Michelingids.",
+       "de": "Thailändische Küche, Elmhurst. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina tailandesa, Elmhurst. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.743261,
+      "lon": -73.888639
+     },
+     {
+      "n": "SaRanRom Thai",
+      "a": "81-10 Broadway, Queens",
+      "d": {
+       "fr": "Cuisine thaïe, Elmhurst. Bib Gourmand du Guide Michelin.",
+       "en": "Thai cooking, Elmhurst. Michelin Guide Bib Gourmand.",
+       "nl": "Thaise keuken, Elmhurst. Bib Gourmand in de Michelingids.",
+       "de": "Thailändische Küche, Elmhurst. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina tailandesa, Elmhurst. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.743164,
+      "lon": -73.883681
+     },
+     {
+      "n": "Cardamom",
+      "a": "43-45 43rd Street, Queens",
+      "d": {
+       "fr": "Cuisine indienne, Sunnyside. Bib Gourmand du Guide Michelin.",
+       "en": "Indian cooking, Sunnyside. Michelin Guide Bib Gourmand.",
+       "nl": "Indiase keuken, Sunnyside. Bib Gourmand in de Michelingids.",
+       "de": "Indische Küche, Sunnyside. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina india, Sunnyside. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.743941,
+      "lon": -73.92123
+     }
+    ]
+   ],
+   [
+    "Flushing",
+    [
+     {
+      "n": "Alley 41",
+      "a": "136-45 41st Avenue, Queens",
+      "d": {
+       "fr": "Cuisine chinoise, Flushing. Bib Gourmand du Guide Michelin.",
+       "en": "Chinese cooking, Flushing. Michelin Guide Bib Gourmand.",
+       "nl": "Chinese keuken, Flushing. Bib Gourmand in de Michelingids.",
+       "de": "Chinesische Küche, Flushing. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina china, Flushing. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 40.759134,
+      "lon": -73.827987
+     },
+     {
+      "n": "Jiang Nan",
+      "a": "133-42 39th Avenue, Queens",
+      "d": {
+       "fr": "Cuisine chinoise, Flushing. Bib Gourmand du Guide Michelin.",
+       "en": "Chinese cooking, Flushing. Michelin Guide Bib Gourmand.",
+       "nl": "Chinese keuken, Flushing. Bib Gourmand in de Michelingids.",
+       "de": "Chinesische Küche, Flushing. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina china, Flushing. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": null,
+      "lon": null
+     },
+     {
+      "n": "Legend of Taste",
+      "a": "2002 Utopia Parkway, Queens",
+      "d": {
+       "fr": "Cuisine chinoise, Whitestone. Bib Gourmand du Guide Michelin.",
+       "en": "Chinese cooking, Whitestone. Michelin Guide Bib Gourmand.",
+       "nl": "Chinese keuken, Whitestone. Bib Gourmand in de Michelingids.",
+       "de": "Chinesische Küche, Whitestone. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina china, Whitestone. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": null,
+      "lon": null
+     }
+    ]
+   ],
+   [
+    "The Bronx",
+    [
+     {
+      "n": "Tra Di Noi",
+      "a": "622 East 187th Street, Bronx",
+      "d": {
+       "fr": "Cuisine italienne, Arthur Avenue. Sélection du Guide Michelin.",
+       "en": "Italian cooking, Arthur Avenue. Michelin Guide selection.",
+       "nl": "Italiaanse keuken, Arthur Avenue. Selectie van de Michelingids.",
+       "de": "Italienische Küche, Arthur Avenue. Auswahl des Guide Michelin.",
+       "es": "Cocina italiana, Arthur Avenue. Selección de la Guía Michelin."
+      },
+      "lat": 40.855029,
+      "lon": -73.886806
+     },
+     {
+      "n": "Çka Ka Qëllu",
+      "a": "2321 Hughes Avenue, Bronx",
+      "d": {
+       "fr": "Cuisine des Balkans, Arthur Avenue. Sélection du Guide Michelin.",
+       "en": "Balkan cooking, Arthur Avenue. Michelin Guide selection.",
+       "nl": "Keuken van de Balkan, Arthur Avenue. Selectie van de Michelingids.",
+       "de": "Küche vom Balkan, Arthur Avenue. Auswahl des Guide Michelin.",
+       "es": "Cocina de los Balcanes, Arthur Avenue. Selección de la Guía Michelin."
+      },
+      "lat": 40.853932,
+      "lon": -73.888217
+     },
+     {
+      "n": "Patricia’s",
+      "a": "1082 Morris Park Avenue, Bronx",
+      "d": {
+       "fr": "Cuisine italo-américaine, Morris Park. Sélection du Guide Michelin.",
+       "en": "Italian-American cooking, Morris Park. Michelin Guide selection.",
+       "nl": "Italiaans-Amerikaanse keuken, Morris Park. Selectie van de Michelingids.",
+       "de": "Italoamerikanische Küche, Morris Park. Auswahl des Guide Michelin.",
+       "es": "Cocina italoamericana, Morris Park. Selección de la Guía Michelin."
+      },
+      "lat": 40.849128,
+      "lon": -73.853307
+     },
+     {
+      "n": "Seis Vecinos",
+      "a": "640 Prospect Avenue, Bronx",
+      "d": {
+       "fr": "Cuisine latino-américaine. Sélection du Guide Michelin.",
+       "en": "Latin American cooking. Michelin Guide selection.",
+       "nl": "Latijns-Amerikaanse keuken. Selectie van de Michelingids.",
+       "de": "Lateinamerikanische Küche. Auswahl des Guide Michelin.",
+       "es": "Cocina latinoamericana. Selección de la Guía Michelin."
+      },
+      "lat": 40.81532,
+      "lon": -73.90317
+     }
+    ]
+   ],
+   [
+    "Staten Island",
+    [
+     {
+      "n": "Enoteca Maria",
+      "a": "27 Hyatt Street, Staten Island",
+      "d": {
+       "fr": "Des grands-mères de plusieurs pays se relaient en cuisine, à deux pas du St. George Theatre. Présent dans le Guide Michelin.",
+       "en": "Grandmothers from several countries take turns in the kitchen, steps from the St. George Theatre. Listed in the Michelin Guide.",
+       "nl": "Grootmoeders uit verschillende landen koken er om de beurt, vlak bij het St. George Theatre. Opgenomen in de Michelingids.",
+       "de": "Großmütter aus mehreren Ländern wechseln sich in der Küche ab, gleich beim St. George Theatre. Im Guide Michelin vertreten.",
+       "es": "Abuelas de varios países se turnan en la cocina, a un paso del St. George Theatre. Presente en la Guía Michelin."
+      },
+      "lat": 40.641997,
+      "lon": -74.077292
+     }
+    ]
+   ],
+   [
+    "Newark, New Jersey",
+    [
+     {
+      "n": "Fornos of Spain",
+      "a": "47 Ferry Street, Newark, NJ",
+      "d": {
+       "fr": "Paella, fruits de mer et grande cave de vins espagnols, dans l’Ironbound. Sans cotation : absent du Guide Michelin.",
+       "en": "Paella, seafood and a large Spanish wine cellar, in the Ironbound. Unrated: not in the Michelin Guide.",
+       "nl": "Paella, zeevruchten en een grote Spaanse wijnkelder, in de Ironbound. Zonder beoordeling: niet in de Michelingids.",
+       "de": "Paella, Meeresfrüchte und ein großer spanischer Weinkeller, im Ironbound. Ohne Bewertung: nicht im Guide Michelin.",
+       "es": "Paella, mariscos y una gran bodega española, en el Ironbound. Sin clasificación: no figura en la Guía Michelin."
+      },
+      "lat": 40.732411,
+      "lon": -74.163309
+     },
+     {
+      "n": "Casa d’Paco",
+      "a": "73 Warwick Street, Newark, NJ",
+      "d": {
+       "fr": "Petite adresse espagnole pour partager tapas et paella, dans l’Ironbound. Sans cotation : absent du Guide Michelin.",
+       "en": "Small Spanish spot for sharing tapas and paella, in the Ironbound. Unrated: not in the Michelin Guide.",
+       "nl": "Klein Spaans adres om tapas en paella te delen, in de Ironbound. Zonder beoordeling: niet in de Michelingids.",
+       "de": "Kleines spanisches Lokal für Tapas und Paella zum Teilen, im Ironbound. Ohne Bewertung: nicht im Guide Michelin.",
+       "es": "Pequeño local español para compartir tapas y paella, en el Ironbound. Sin clasificación: no figura en la Guía Michelin."
+      },
+      "lat": 40.725335,
+      "lon": -74.163136
+     },
+     {
+      "n": "Spanish Tavern",
+      "a": "103 McWhorter Street, Newark, NJ",
+      "d": {
+       "fr": "Cuisine espagnole dans une maison ouverte depuis 1932. Sans cotation : absent du Guide Michelin.",
+       "en": "Spanish cooking in a house open since 1932. Unrated: not in the Michelin Guide.",
+       "nl": "Spaanse keuken in een zaak die sinds 1932 open is. Zonder beoordeling: niet in de Michelingids.",
+       "de": "Spanische Küche in einem seit 1932 geöffneten Haus. Ohne Bewertung: nicht im Guide Michelin.",
+       "es": "Cocina española en una casa abierta desde 1932. Sin clasificación: no figura en la Guía Michelin."
+      },
+      "lat": null,
+      "lon": null
+     }
+    ]
+   ],
+   [
+    "Long Island",
+    [
+     {
+      "n": "Hundredfold",
+      "a": "2601 Hempstead Turnpike, Elmont, New York",
+      "d": {
+       "fr": "Brasserie américaine à Belmont Park Village, près de l’UBS Arena. Fermée lundi et mardi ; ferme tôt le soir. Sans cotation : absent du Guide Michelin.",
+       "en": "American brasserie at Belmont Park Village, near UBS Arena. Closed Monday and Tuesday; closes early in the evening. Unrated: not in the Michelin Guide.",
+       "nl": "Amerikaanse brasserie in Belmont Park Village, bij de UBS Arena. Gesloten op maandag en dinsdag; sluit vroeg op de avond. Zonder beoordeling: niet in de Michelingids.",
+       "de": "Amerikanische Brasserie im Belmont Park Village, nahe der UBS Arena. Montag und Dienstag geschlossen; schließt früh am Abend. Ohne Bewertung: nicht im Guide Michelin.",
+       "es": "Brasserie estadounidense en Belmont Park Village, cerca del UBS Arena. Cierra lunes y martes; cierra pronto por la noche. Sin clasificación: no figura en la Guía Michelin."
+      },
+      "lat": null,
+      "lon": null
+     },
+     {
+      "n": "King Umberto",
+      "a": "1343 Hempstead Turnpike, Elmont, New York",
+      "d": {
+       "fr": "Restaurant italien et pizzeria de famille depuis 1976, près de l’UBS Arena. Sans cotation : absent du Guide Michelin.",
+       "en": "Italian restaurant and family pizzeria since 1976, near UBS Arena. Unrated: not in the Michelin Guide.",
+       "nl": "Italiaans restaurant en familiepizzeria sinds 1976, bij de UBS Arena. Zonder beoordeling: niet in de Michelingids.",
+       "de": "Italienisches Restaurant und Familienpizzeria seit 1976, nahe der UBS Arena. Ohne Bewertung: nicht im Guide Michelin.",
+       "es": "Restaurante italiano y pizzería familiar desde 1976, cerca del UBS Arena. Sin clasificación: no figura en la Guía Michelin."
+      },
+      "lat": 40.707946,
+      "lon": -73.690078
+     }
+    ]
+   ],
+   [
+    "Westchester",
+    [
+     {
+      "n": "Blue Hill at Stone Barns",
+      "a": "630 Bedford Road, Tarrytown, New York",
+      "d": {
+       "fr": "La table du chef Dan Barber, au milieu d’une ferme. Trois étoiles au Guide Michelin.",
+       "en": "Chef Dan Barber’s restaurant, set on a farm. Three stars in the Michelin Guide.",
+       "nl": "Het restaurant van chef Dan Barber, midden op een boerderij. Drie sterren in de Michelingids.",
+       "de": "Das Restaurant von Küchenchef Dan Barber, mitten auf einer Farm. Drei Sterne im Guide Michelin.",
+       "es": "La mesa del chef Dan Barber, en plena granja. Tres estrellas en la Guía Michelin."
+      },
+      "lat": 41.103213,
+      "lon": -73.824463
+     },
+     {
+      "n": "The Cookery",
+      "a": "39 Chestnut Street, Dobbs Ferry, New York",
+      "d": {
+       "fr": "Cuisine italienne généreuse, carte qui change souvent. Fermé lundi et mardi. Présent dans le Guide Michelin.",
+       "en": "Generous Italian cooking with a menu that changes often. Closed Monday and Tuesday. Listed in the Michelin Guide.",
+       "nl": "Gulle Italiaanse keuken met een vaak wisselende kaart. Gesloten op maandag en dinsdag. Opgenomen in de Michelingids.",
+       "de": "Großzügige italienische Küche mit häufig wechselnder Karte. Montag und Dienstag geschlossen. Im Guide Michelin vertreten.",
+       "es": "Cocina italiana generosa, con una carta que cambia a menudo. Cierra lunes y martes. Presente en la Guía Michelin."
+      },
+      "lat": 41.01416,
+      "lon": -73.87659
+     },
+     {
+      "n": "Chutney Masala",
+      "a": "76 Main Street, Irvington, New York",
+      "d": {
+       "fr": "Cuisine indienne à partager, près de l’Hudson. Présent dans le Guide Michelin.",
+       "en": "Indian dishes to share, near the Hudson. Listed in the Michelin Guide.",
+       "nl": "Indiase gerechten om te delen, bij de Hudson. Opgenomen in de Michelingids.",
+       "de": "Indische Gerichte zum Teilen, nahe dem Hudson. Im Guide Michelin vertreten.",
+       "es": "Platos indios para compartir, cerca del Hudson. Presente en la Guía Michelin."
+      },
+      "lat": 41.039114,
+      "lon": -73.868552
+     }
+    ]
+   ]
+  ]
+ },
+ "dormir": {
+  "mois": "2026-12",
+  "Z": [
+   [
+    "Midtown, Broadway",
+    [
+     {
+      "n": "The Whitby Hotel",
+      "a": "18 West 56th Street, New York",
+      "d": {
+       "fr": "Hôtel de charme coloré, avec salon de thé et cinéma privé. Trois Clefs au Guide Michelin.",
+       "en": "Colourful boutique hotel with afternoon tea and a private cinema. Three Keys in the Michelin Guide.",
+       "nl": "Kleurrijk boetiekhotel met afternoon tea en privébioscoop. Drie Sleutels in de Michelin Gids.",
+       "de": "Farbenfrohes Boutiquehotel mit Afternoon Tea und Privatkino. Drei Schlüssel im Guide Michelin.",
+       "es": "Hotel boutique colorido, con té de la tarde y cine privado. Tres Llaves en la Guía Michelin."
+      },
+      "lat": 40.7628,
+      "lon": -73.9753
+     },
+     {
+      "n": "Waldorf Astoria New York",
+      "a": "301 Park Avenue, New York",
+      "d": {
+       "fr": "Le palace Art déco de Park Avenue. Deux Clefs au Guide Michelin.",
+       "en": "The Art Deco grand hotel on Park Avenue. Two Keys in the Michelin Guide.",
+       "nl": "Het art-decopaleis aan Park Avenue. Twee Sleutels in de Michelin Gids.",
+       "de": "Das Art-déco-Grandhotel an der Park Avenue. Zwei Schlüssel im Guide Michelin.",
+       "es": "El gran hotel art déco de Park Avenue. Dos Llaves en la Guía Michelin."
+      },
+      "lat": 40.7565,
+      "lon": -73.9742
+     },
+     {
+      "n": "1 Hotel Central Park",
+      "a": "1414 Avenue of the Americas, New York",
+      "d": {
+       "fr": "Hôtel végétal en bois et briques de récupération, près de Central Park. Une Clef au Guide Michelin.",
+       "en": "Plant-filled hotel in reclaimed wood and brick, near Central Park. One Key in the Michelin Guide.",
+       "nl": "Groen hotel met hergebruikt hout en baksteen, bij Central Park. Eén Sleutel in de Michelin Gids.",
+       "de": "Begrüntes Hotel aus Altholz und alten Ziegeln, nahe dem Central Park. Ein Schlüssel im Guide Michelin.",
+       "es": "Hotel lleno de plantas, con madera y ladrillo recuperados, junto a Central Park. Una Llave en la Guía Michelin."
+      },
+      "lat": 40.7647,
+      "lon": -73.9765
+     }
+    ]
+   ],
+   [
+    "Flatiron, Koreatown",
+    [
+     {
+      "n": "The Fifth Avenue Hotel",
+      "a": "250 Fifth Avenue, New York",
+      "d": {
+       "fr": "Un hôtel particulier de 1907 prolongé par une tour de verre. Deux Clefs au Guide Michelin.",
+       "en": "A 1907 mansion extended by a glass tower. Two Keys in the Michelin Guide.",
+       "nl": "Een herenhuis uit 1907 met een glazen toren. Twee Sleutels in de Michelin Gids.",
+       "de": "Ein Stadtpalais von 1907 mit gläsernem Turm. Zwei Schlüssel im Guide Michelin.",
+       "es": "Una mansión de 1907 prolongada por una torre de cristal. Dos Llaves en la Guía Michelin."
+      },
+      "lat": 40.744845,
+      "lon": -73.9874
+     }
+    ]
+   ],
+   [
+    "Upper East Side",
+    [
+     {
+      "n": "The Carlyle",
+      "a": "35 East 76th Street, New York",
+      "d": {
+       "fr": "L’adresse légendaire de l’Upper East Side, à deux pas des musées. Deux Clefs au Guide Michelin.",
+       "en": "The legendary Upper East Side address, close to the museums. Two Keys in the Michelin Guide.",
+       "nl": "Het legendarische adres van de Upper East Side, vlak bij de musea. Twee Sleutels in de Michelin Gids.",
+       "de": "Die legendäre Adresse der Upper East Side, nahe den Museen. Zwei Schlüssel im Guide Michelin.",
+       "es": "La dirección legendaria del Upper East Side, cerca de los museos. Dos Llaves en la Guía Michelin."
+      },
+      "lat": 40.7744,
+      "lon": -73.9633
+     },
+     {
+      "n": "The Surrey",
+      "a": "20 East 76th Street, New York",
+      "d": {
+       "fr": "Hôtel élégant et feutré, près de Central Park. Deux Clefs au Guide Michelin.",
+       "en": "Elegant, quiet hotel near Central Park. Two Keys in the Michelin Guide.",
+       "nl": "Elegant, rustig hotel bij Central Park. Twee Sleutels in de Michelin Gids.",
+       "de": "Elegantes, ruhiges Hotel nahe dem Central Park. Zwei Schlüssel im Guide Michelin.",
+       "es": "Hotel elegante y tranquilo, cerca de Central Park. Dos Llaves en la Guía Michelin."
+      },
+      "lat": 40.7743,
+      "lon": -73.9639
+     },
+     {
+      "n": "The Mark",
+      "a": "25 East 77th Street, New York",
+      "d": {
+       "fr": "Hôtel élégant à l’angle de Madison Avenue, proche des musées. Deux Clefs au Guide Michelin.",
+       "en": "Elegant hotel on the corner of Madison Avenue, close to the museums. Two Keys in the Michelin Guide.",
+       "nl": "Elegant hotel op de hoek van Madison Avenue, vlak bij de musea. Twee Sleutels in de Michelin Gids.",
+       "de": "Elegantes Hotel an der Ecke Madison Avenue, nahe den Museen. Zwei Schlüssel im Guide Michelin.",
+       "es": "Hotel elegante en la esquina con Madison Avenue, cerca de los museos. Dos Llaves en la Guía Michelin."
+      },
+      "lat": 40.77533,
+      "lon": -73.963259
+     }
+    ]
+   ],
+   [
+    "Chelsea, Greenwich Village",
+    [
+     {
+      "n": "The Hotel Chelsea",
+      "a": "222 West 23rd Street, New York",
+      "d": {
+       "fr": "L’hôtel des artistes, rénové sans perdre son âme. Une Clef au Guide Michelin.",
+       "en": "The artists’ hotel, renewed without losing its soul. One Key in the Michelin Guide.",
+       "nl": "Het kunstenaarshotel, vernieuwd met behoud van zijn ziel. Eén Sleutel in de Michelin Gids.",
+       "de": "Das Künstlerhotel, erneuert ohne seine Seele zu verlieren. Ein Schlüssel im Guide Michelin.",
+       "es": "El hotel de los artistas, renovado sin perder su alma. Una Llave en la Guía Michelin."
+      },
+      "lat": 40.7444,
+      "lon": -73.9968
+     },
+     {
+      "n": "Faena New York",
+      "a": "500A West 18th Street, New York",
+      "d": {
+       "fr": "Hôtel spectaculaire au bord de la High Line. Une Clef au Guide Michelin.",
+       "en": "Theatrical hotel beside the High Line. One Key in the Michelin Guide.",
+       "nl": "Spectaculair hotel aan de High Line. Eén Sleutel in de Michelin Gids.",
+       "de": "Spektakuläres Hotel an der High Line. Ein Schlüssel im Guide Michelin.",
+       "es": "Hotel espectacular junto a la High Line. Una Llave en la Guía Michelin."
+      },
+      "lat": 40.746,
+      "lon": -74.0074
+     }
+    ]
+   ],
+   [
+    "East Village, Lower East Side",
+    [
+     {
+      "n": "The Bowery Hotel",
+      "a": "335 Bowery, New York",
+      "d": {
+       "fr": "Boiseries, velours et cheminée, entre NoHo et l’East Village. Une Clef au Guide Michelin.",
+       "en": "Wood panelling, velvet and a fireplace between NoHo and the East Village. One Key in the Michelin Guide.",
+       "nl": "Lambrisering, fluweel en open haard, tussen NoHo en de East Village. Eén Sleutel in de Michelin Gids.",
+       "de": "Holz, Samt und Kamin zwischen NoHo und East Village. Ein Schlüssel im Guide Michelin.",
+       "es": "Madera, terciopelo y chimenea, entre NoHo y el East Village. Una Llave en la Guía Michelin."
+      },
+      "lat": 40.7262,
+      "lon": -73.9915
+     },
+     {
+      "n": "The Ludlow Hotel",
+      "a": "180 Ludlow Street, New York",
+      "d": {
+       "fr": "Grandes fenêtres et cheminée en pierre, au cœur du Lower East Side. Une Clef au Guide Michelin.",
+       "en": "Big windows and a stone fireplace in the Lower East Side. One Key in the Michelin Guide.",
+       "nl": "Grote ramen en een stenen haard in de Lower East Side. Eén Sleutel in de Michelin Gids.",
+       "de": "Große Fenster und Steinkamin in der Lower East Side. Ein Schlüssel im Guide Michelin.",
+       "es": "Grandes ventanas y chimenea de piedra en el Lower East Side. Una Llave en la Guía Michelin."
+      },
+      "lat": 40.7218,
+      "lon": -73.9873
+     }
+    ]
+   ],
+   [
+    "SoHo, Chinatown",
+    [
+     {
+      "n": "Crosby Street Hotel",
+      "a": "79 Crosby Street, New York",
+      "d": {
+       "fr": "Grandes fenêtres d’entrepôt et intérieurs anglais colorés, au cœur de SoHo. Trois Clefs au Guide Michelin.",
+       "en": "Warehouse-style windows and colourful English interiors in the heart of SoHo. Three Keys in the Michelin Guide.",
+       "nl": "Grote pakhuisramen en kleurrijke Engelse interieurs, hartje SoHo. Drie Sleutels in de Michelin Gids.",
+       "de": "Große Lagerhausfenster und farbenfrohe englische Einrichtung im Herzen von SoHo. Drei Schlüssel im Guide Michelin.",
+       "es": "Grandes ventanales de almacén e interiores ingleses coloridos, en el corazón de SoHo. Tres Llaves en la Guía Michelin."
+      },
+      "lat": 40.723005,
+      "lon": -73.997412
+     },
+     {
+      "n": "The Mercer",
+      "a": "147 Mercer Street, New York",
+      "d": {
+       "fr": "Hôtel de SoHo à l’angle de Prince Street, proche des galeries et des boutiques. Une Clef au Guide Michelin.",
+       "en": "SoHo hotel on the corner of Prince Street, close to galleries and shops. One Key in the Michelin Guide.",
+       "nl": "Hotel in SoHo op de hoek van Prince Street, vlak bij galeries en winkels. Eén Sleutel in de Michelin Gids.",
+       "de": "Hotel in SoHo an der Ecke Prince Street, nahe Galerien und Geschäften. Ein Schlüssel im Guide Michelin.",
+       "es": "Hotel de SoHo en la esquina con Prince Street, cerca de galerías y tiendas. Una Llave en la Guía Michelin."
+      },
+      "lat": 40.724912,
+      "lon": -73.998643
+     }
+    ]
+   ],
+   [
+    "Lower Manhattan, Tribeca",
+    [
+     {
+      "n": "Casa Cipriani New York",
+      "a": "10 South Street, New York",
+      "d": {
+       "fr": "Dans l’ancienne gare maritime de Battery, un bâtiment Beaux-Arts de 1906 face au port. Trois Clefs au Guide Michelin.",
+       "en": "In the former Battery ferry terminal, a 1906 Beaux-Arts building facing the harbour. Three Keys in the Michelin Guide.",
+       "nl": "In de voormalige veerterminal van Battery, een beaux-artsgebouw uit 1906 aan de haven. Drie Sleutels in de Michelin Gids.",
+       "de": "Im früheren Fährterminal an der Battery, einem Beaux-Arts-Bau von 1906 am Hafen. Drei Schlüssel im Guide Michelin.",
+       "es": "En la antigua terminal de ferris de Battery, un edificio beaux arts de 1906 frente al puerto. Tres Llaves en la Guía Michelin."
+      },
+      "lat": 40.700988,
+      "lon": -74.011651
+     },
+     {
+      "n": "The Beekman",
+      "a": "123 Nassau Street, New York",
+      "d": {
+       "fr": "Dans un immeuble de 1881, autour d’un grand atrium. Une Clef au Guide Michelin.",
+       "en": "In an 1881 building set around a grand atrium. One Key in the Michelin Guide.",
+       "nl": "In een gebouw uit 1881 rond een groot atrium. Eén Sleutel in de Michelin Gids.",
+       "de": "In einem Gebäude von 1881 rund um ein großes Atrium. Ein Schlüssel im Guide Michelin.",
+       "es": "En un edificio de 1881 alrededor de un gran atrio. Una Llave en la Guía Michelin."
+      },
+      "lat": 40.711033,
+      "lon": -74.006936
+     },
+     {
+      "n": "The Greenwich Hotel",
+      "a": "377 Greenwich Street, New York",
+      "d": {
+       "fr": "Hôtel intime avec cour verdoyante, à Tribeca. Une Clef au Guide Michelin.",
+       "en": "Intimate hotel with a leafy courtyard in Tribeca. One Key in the Michelin Guide.",
+       "nl": "Intiem hotel met groene binnenplaats in Tribeca. Eén Sleutel in de Michelin Gids.",
+       "de": "Intimes Hotel mit begrüntem Innenhof in Tribeca. Ein Schlüssel im Guide Michelin.",
+       "es": "Hotel íntimo con patio verde, en Tribeca. Una Llave en la Guía Michelin."
+      },
+      "lat": 40.719878,
+      "lon": -74.010019
+     }
+    ]
+   ],
+   [
+    "Williamsburg, Greenpoint",
+    [
+     {
+      "n": "Wythe Hotel",
+      "a": "80 Wythe Avenue, Brooklyn",
+      "d": {
+       "fr": "Ancienne usine aux briques apparentes et hauts plafonds, face à Manhattan. Une Clef au Guide Michelin.",
+       "en": "Converted factory with exposed brick and high ceilings, facing Manhattan. One Key in the Michelin Guide.",
+       "nl": "Voormalige fabriek met zichtbare baksteen en hoge plafonds, tegenover Manhattan. Eén Sleutel in de Michelin Gids.",
+       "de": "Ehemalige Fabrik mit Sichtziegeln und hohen Decken, gegenüber Manhattan. Ein Schlüssel im Guide Michelin.",
+       "es": "Antigua fábrica de ladrillo visto y techos altos, frente a Manhattan. Una Llave en la Guía Michelin."
+      },
+      "lat": 40.722,
+      "lon": -73.958
+     }
+    ]
+   ],
+   [
+    "Downtown Brooklyn",
+    [
+     {
+      "n": "1 Hotel Brooklyn Bridge",
+      "a": "60 Furman Street, Brooklyn",
+      "d": {
+       "fr": "Au bord de l’East River, avec bar et piscine sur le toit. Une Clef au Guide Michelin.",
+       "en": "On the East River, with a rooftop bar and pool. One Key in the Michelin Guide.",
+       "nl": "Aan de East River, met bar en zwembad op het dak. Eén Sleutel in de Michelin Gids.",
+       "de": "Am East River, mit Bar und Pool auf dem Dach. Ein Schlüssel im Guide Michelin.",
+       "es": "A orillas del East River, con bar y piscina en la azotea. Una Llave en la Guía Michelin."
+      },
+      "lat": 40.7024,
+      "lon": -73.9953
+     }
+    ]
+   ],
+   [
+    "Newark, New Jersey",
+    [
+     {
+      "n": "TRYP by Wyndham Newark Downtown",
+      "a": "24 East Park Street, Newark, NJ",
+      "d": {
+       "fr": "Hôtel de 100 chambres au centre de Newark, près du NJPAC.",
+       "en": "100-room hotel in downtown Newark, near NJPAC.",
+       "nl": "Hotel met 100 kamers in het centrum van Newark, bij NJPAC.",
+       "de": "Hotel mit 100 Zimmern im Zentrum von Newark, nahe dem NJPAC.",
+       "es": "Hotel de 100 habitaciones en el centro de Newark, cerca del NJPAC."
+      },
+      "lat": 40.738172,
+      "lon": -74.168039
+     },
+     {
+      "n": "Robert Treat Hotel",
+      "a": "50 Park Place, Newark, NJ",
+      "d": {
+       "fr": "Hôtel historique, juste en face du NJPAC.",
+       "en": "Historic hotel right across from NJPAC.",
+       "nl": "Historisch hotel, recht tegenover NJPAC.",
+       "de": "Historisches Hotel direkt gegenüber dem NJPAC.",
+       "es": "Hotel histórico, justo enfrente del NJPAC."
+      },
+      "lat": 40.73907,
+      "lon": -74.168513
+     }
+    ]
+   ],
+   [
+    "Long Island",
+    [
+     {
+      "n": "The Garden City Hotel",
+      "a": "45 Seventh Street, Garden City, New York",
+      "d": {
+       "fr": "Grand hôtel classique avec piscine et spa, en face de la gare vers Manhattan. Quatre Diamants AAA.",
+       "en": "Classic grand hotel with pool and spa, across from the train to Manhattan. AAA Four Diamond.",
+       "nl": "Klassiek grandhotel met zwembad en spa, tegenover het station richting Manhattan. Vier AAA-diamanten.",
+       "de": "Klassisches Grandhotel mit Pool und Spa, gegenüber dem Bahnhof nach Manhattan. Vier AAA-Diamanten.",
+       "es": "Gran hotel clásico con piscina y spa, frente a la estación hacia Manhattan. Cuatro Diamantes AAA."
+      },
+      "lat": null,
+      "lon": null
+     },
+     {
+      "n": "Allegria Hotel",
+      "a": "80 West Broadway, Long Beach, New York",
+      "d": {
+       "fr": "Hôtel au bord de l’océan, avec piscine sur le toit en saison.",
+       "en": "Oceanfront hotel with a rooftop pool in season.",
+       "nl": "Hotel aan de oceaan, met dakzwembad in het seizoen.",
+       "de": "Hotel direkt am Meer, mit Dachpool in der Saison.",
+       "es": "Hotel frente al océano, con piscina en la azotea en temporada."
+      },
+      "lat": 40.584318,
+      "lon": -73.666414
+     }
+    ]
+   ],
+   [
+    "Westchester",
+    [
+     {
+      "n": "The Opus Westchester",
+      "a": "3 Renaissance Square, White Plains, New York",
+      "d": {
+       "fr": "Hôtel contemporain avec spa et piscine, au centre de White Plains.",
+       "en": "Contemporary hotel with spa and pool, in downtown White Plains.",
+       "nl": "Hedendaags hotel met spa en zwembad, in het centrum van White Plains.",
+       "de": "Modernes Hotel mit Spa und Pool, im Zentrum von White Plains.",
+       "es": "Hotel contemporáneo con spa y piscina, en el centro de White Plains."
+      },
+      "lat": 41.03289,
+      "lon": -73.767306
+     }
+    ]
+   ]
+  ]
+ }
+}

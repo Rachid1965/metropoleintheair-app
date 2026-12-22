@@ -125,5 +125,130 @@
    ]
   ]
  },
- "_en_plus": "« en_plus » : adresses propres à l'appli, demandées par Christophe, ajoutées après celles du guide à chaque mise à jour. Même titre de zone = même groupe."
+ "_en_plus": "« en_plus » : adresses propres à l'appli, demandées par Christophe, ajoutées après celles du guide à chaque mise à jour. Même titre de zone = même groupe.",
+ "nyc": {
+  "edition": "newyork",
+  "zones": [
+   [
+    "midtown",
+    "Midtown, Broadway",
+    "New York"
+   ],
+   [
+    "flatiron",
+    "Flatiron, Koreatown",
+    "New York"
+   ],
+   [
+    "uws",
+    "Upper West Side",
+    "New York"
+   ],
+   [
+    "ues",
+    "Upper East Side",
+    "New York"
+   ],
+   [
+    "harlem",
+    "Harlem",
+    "New York"
+   ],
+   [
+    "village",
+    "Chelsea, Greenwich Village",
+    "New York"
+   ],
+   [
+    "lower",
+    "East Village, Lower East Side",
+    "New York"
+   ],
+   [
+    "soho",
+    "SoHo, Chinatown",
+    "New York"
+   ],
+   [
+    "fidi",
+    "Lower Manhattan, Tribeca",
+    "New York"
+   ],
+   [
+    "williamsburg",
+    "Williamsburg, Greenpoint",
+    "Brooklyn"
+   ],
+   [
+    "bushwick",
+    "Bushwick, Ridgewood",
+    "New York"
+   ],
+   [
+    "dumbo",
+    "Downtown Brooklyn",
+    "Brooklyn"
+   ],
+   [
+    "bam",
+    "BAM, Prospect Park",
+    "Brooklyn"
+   ],
+   [
+    "crown",
+    "Crown Heights, Flatbush",
+    "Brooklyn"
+   ],
+   [
+    "bayridge",
+    "Bay Ridge, Sunset Park",
+    "Brooklyn"
+   ],
+   [
+    "coney",
+    "Coney Island",
+    "Brooklyn"
+   ],
+   [
+    "lic",
+    "Long Island City, Astoria",
+    "Queens"
+   ],
+   [
+    "jackson",
+    "Jackson Heights, Sunnyside",
+    "Queens"
+   ],
+   [
+    "flushing",
+    "Flushing",
+    "Queens"
+   ],
+   [
+    "bronx",
+    "The Bronx",
+    "Bronx"
+   ],
+   [
+    "staten",
+    "Staten Island",
+    "Staten Island"
+   ],
+   [
+    "newark",
+    "Newark, New Jersey",
+    "Newark, NJ"
+   ],
+   [
+    "longisland",
+    "Long Island",
+    "New York"
+   ],
+   [
+    "westchester",
+    "Westchester",
+    "New York"
+   ]
+  ]
+ }
 }

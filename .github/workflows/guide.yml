@@ -2,7 +2,7 @@ name: Assembler le guide (data/guide)
 on:
   push:
     branches: [main]
-    paths: ['data/guide/*.json', 'tools/guide_build.py']
+    paths: ['data/guide/*.json', 'tools/guide_build.py', 'tools/ny_app.py']
   workflow_dispatch: {}
 permissions: { contents: write }
 concurrency: { group: guide-build, cancel-in-progress: false }
@@ -15,10 +15,12 @@ jobs:
         with: { python-version: '3.12' }
       - name: Contrôler et assembler
         run: python3 tools/guide_build.py
+      - name: Agenda de l'appli NewYorkInTheAir
+        run: python3 tools/ny_app.py || echo "::warning::data/live/nyc.json non mis à jour"
       - name: Publier
         run: |
           git config user.name "MetropoleInTheAir"; git config user.email "contact@metropoleintheair.com"
-          git add data/guide/guide-data.js data/guide/guide-data-*.js data/guide/ed data/guide/_dernier_assemblage.txt data/guide/_compteurs.json
+          git add data/guide/guide-data.js data/guide/guide-data-*.js data/guide/ed data/guide/_dernier_assemblage.txt data/guide/_compteurs.json data/live/nyc.json
           git diff --cached --quiet && echo "guide-data.js déjà à jour" && exit 0
           git commit -m "Guide assemblé $(date -u +%F' '%H:%M)"
           git pull --rebase -q && git push
