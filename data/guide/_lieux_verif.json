@@ -8075,8 +8075,8 @@
     -0.13336
    ],
    "vu": "2026-12-22",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (22/12/2026) : 10 Dean Street, Londres W1D 3RW, point 51.515113, -0.133317 (visitlondon.com), à moins de 10 m",
    "au_point": "Lipsync, 18 Dean Street, Londres",
    "sig": "PizzaExpress Live Soho|51.51516|-0.13336"
   }
@@ -17667,8 +17667,8 @@
    ],
    "ecart_m": 379,
    "score": 0.5,
-   "etat": "à vérifier",
-   "raison": "nom approchant seulement",
+   "etat": "ok",
+   "raison": "vérifié à la main (22/12/2026) : Nublu 151, 151 Avenue C entre les 9e et 10e rues (Time Out) ; le « Nublu Classic » d'OSM est l'ancienne salle",
    "sig": "Nublu|40.72560|-73.97780"
   },
   "ny_club101": {
@@ -17679,8 +17679,8 @@
     -73.9839
    ],
    "vu": "2026-12-22",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (22/12/2026) : 101 Avenue A, ancien Pyramid Club (ra.co), même adresse que le point",
    "au_point": "Baker Falls, 101 Avenue A, New York",
    "sig": "Nightclub 101|40.72580|-73.98390"
   },
@@ -17845,8 +17845,8 @@
     -73.9581
    ],
    "vu": "2026-12-22",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (22/12/2026) : 74 Wythe Avenue, Brooklyn, point 40.7223189, -73.9578208 (nyctourism.com), environ 70 m",
    "au_point": "Gabriela, 90 Wythe Avenue, New York",
    "sig": "Superior Ingredients|40.72170|-73.95810"
   },
@@ -17861,7 +17861,8 @@
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "17 Frost Gallery, 17 Frost Street, New York",
-   "sig": "Loove Annex|40.71750|-73.95150"
+   "sig": "Loove Annex|40.71750|-73.95150",
+   "note": "22/12/2026 : adresse de l'Annex = 238 North 12th Street, Brooklyn (theloove.com), environ 400 m du point actuel ; aucun point GPS publié, point non modifié"
   },
   "ny_babys": {
    "nom": "Baby's All Right",
