@@ -10,6 +10,8 @@ concurrency: { group: telephones, cancel-in-progress: false }
 jobs:
   tel:
     runs-on: ubuntu-latest
+    env:
+      DATATOURISME_KEY: ${{ secrets.DATATOURISME_KEY }}
     timeout-minutes: 55
     steps:
       - uses: actions/checkout@v4

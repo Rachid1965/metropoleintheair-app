@@ -15,7 +15,8 @@ from sport import CIBLES  # noqa: E402
 
 R = os.path.join(os.path.dirname(__file__), '..', 'data')
 ETAT = os.path.join(R, 'sport', '_tel_etat.json')
-MAX_ZONES = 6
+TOUT = os.environ.get('TELEPHONES_TOUT') == '1'  # copie locale de la carte : toutes les zones, sans limite
+MAX_ZONES = 99 if TOUT else 6
 contacts.DELAI = 150
 now = dt.datetime.now(dt.timezone.utc)
 etat = json.load(open(ETAT, encoding='utf-8')) if os.path.exists(ETAT) else {}
@@ -23,7 +24,7 @@ etat = json.load(open(ETAT, encoding='utf-8')) if os.path.exists(ETAT) else {}
 
 def a_faire(z):
     t = etat.get(z)
-    return not t or now - dt.datetime.fromisoformat(t) > dt.timedelta(hours=20)
+    return TOUT or not t or now - dt.datetime.fromisoformat(t) > dt.timedelta(hours=20)
 
 
 def nb_tel_sport(cle):
@@ -59,8 +60,9 @@ for genre, z in zones:
         if 'passage suivant' in str(e):
             break
         continue
-    etat[genre + ':' + z] = now.isoformat(timespec='minutes')
     faites += 1
+    if contacts.OSM_OK:  # sans OpenStreetMap (DATAtourisme seul), la zone sera reprise au passage suivant
+        etat[genre + ':' + z] = now.isoformat(timespec='minutes')
 
 with open(ETAT, 'w', encoding='utf-8') as f:
     json.dump(etat, f, ensure_ascii=False, indent=0, sort_keys=True)

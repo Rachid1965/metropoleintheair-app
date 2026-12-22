@@ -1,0 +1,35 @@
+name: Téléphones (copie de la carte + DATAtourisme)
+# Demande de Christophe du 22/12/2026 : priorité aux numéros de téléphone.
+# Copies régionales d'OpenStreetMap (Geofabrik) au lieu des serveurs Overpass saturés, plus DATAtourisme
+# (restaurants, hébergements, sport et loisirs des offices de tourisme). Toutes les zones, chaque semaine.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '13 1 * * 0'
+permissions: { contents: write }
+concurrency: { group: telephones, cancel-in-progress: false }
+jobs:
+  tel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      OSM_LOCAL: ${{ runner.temp }}/osmloc
+      DATATOURISME_KEY: ${{ secrets.DATATOURISME_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Outil osmium
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool
+      - name: Copies régionales de la carte (Geofabrik)
+        run: python3 tools/osm_local.py || echo "::warning::copies de la carte incomplètes"
+      - name: Téléphones de toutes les zones
+        env: { TELEPHONES_TOUT: '1' }
+        run: python3 tools/telephones.py
+      - name: Publication
+        run: |
+          git config user.name "MetropoleInTheAir"; git config user.email "contact@metropoleintheair.com"
+          git add data/sport data/guide/_contacts.json
+          git diff --cached --quiet && echo "Rien de nouveau" && exit 0
+          git commit -m "Téléphones (carte OSM + DATAtourisme) $(date -u +'%F %H:%M')"
+          git pull --rebase -X theirs -q && git push

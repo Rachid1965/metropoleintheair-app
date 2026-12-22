@@ -56,6 +56,10 @@ def osm(lat, lon, km):
     cle = (round(lat, 3), round(lon, 3), km)
     if cle in _CACHE:
         return _CACHE[cle]
+    loc = os.path.join(os.environ.get('OSM_LOCAL', '/tmp/osmloc'), fichier_local(lat, lon, km))
+    if os.path.exists(loc):  # copie régionale de la carte déjà filtrée (tools/osm_local.py) : pas besoin d'Overpass
+        _CACHE[cle] = [tuple(x) for x in json.load(open(loc, encoding='utf-8'))]
+        return _CACHE[cle]
     a = f'(around:{int(km * 1000)},{lat},{lon})'
     sel = []
     for k in ('phone', 'contact:phone', 'email', 'contact:email'):
@@ -99,6 +103,110 @@ def osm(lat, lon, km):
     return res
 
 
+def fichier_local(lat, lon, km):
+    return '%.3f_%.3f_%s.json' % (lat, lon, km)
+
+
+DT_TYPES = ('FoodEstablishment', 'Accommodation', 'SportsAndLeisurePlace')
+_DT = {}
+
+
+def _premier(v):
+    while isinstance(v, list):
+        v = v[0] if v else None
+    if isinstance(v, dict):
+        for k in ('@fr', 'fr', '@value', 'value', '@en'):
+            if k in v:
+                return _premier(v[k])
+        return None
+    return v
+
+
+def _tous(v):
+    if isinstance(v, list):
+        return [y for x in v for y in _tous(x)]
+    if isinstance(v, dict):
+        return [y for x in v.values() for y in _tous(x)]
+    return [str(v)] if v else []
+
+
+def datatourisme(lat, lon, km):
+    """Restaurants, hébergements et lieux de sport ou de loisirs des offices de tourisme (DATAtourisme,
+    Licence Ouverte Etalab 2.0), avec leur téléphone. France seulement ; clé lue dans DATATOURISME_KEY."""
+    key = os.environ.get('DATATOURISME_KEY', '').strip()
+    cle = (round(lat, 3), round(lon, 3), km)
+    if not key:
+        return []
+    if cle in _DT:
+        return _DT[cle]
+    res = []
+    for T in DT_TYPES:
+        for mode in ('type', 'filters'):
+            q = {'geo_distance': '%s,%s,%skm' % (lat, lon, km), 'page_size': 100, 'lang': 'fr',
+                 'fields': 'uuid,label,type,isLocatedAt,hasContact'}
+            if mode == 'type':
+                q['type'] = T
+            else:
+                q['filters'] = 'type[eq]=' + T
+            url, pages, objs, bon = 'https://api.datatourisme.fr/v1/placeOfInterest?' + urllib.parse.urlencode(q), 0, [], True
+            while url and pages < 40:
+                req = urllib.request.Request(url, headers=dict(UA, Accept='application/json', **{'X-API-Key': key}))
+                try:
+                    with urllib.request.urlopen(req, timeout=90) as f:
+                        j = json.load(f)
+                except Exception as e:  # noqa: BLE001
+                    print('datatourisme', T, mode, e)
+                    bon = False
+                    break
+                lot = j.get('objects') or []
+                if pages == 0 and lot and not any(T in (o.get('type') or []) for o in lot):
+                    bon = False  # le filtre n'a pas été appliqué : on essaie l'autre écriture
+                    break
+                objs += lot
+                nxt = (j.get('meta') or {}).get('next')
+                url = nxt if nxt and nxt.startswith('http') else ('https://api.datatourisme.fr' + nxt if nxt else None)
+                pages += 1
+            if bon:
+                break
+        for o in objs:
+            if T not in (o.get('type') or []):
+                continue
+            nom = _premier(o.get('label'))
+            loc = o.get('isLocatedAt') or [{}]
+            loc = loc[0] if isinstance(loc, list) and loc else (loc if isinstance(loc, dict) else {})
+            g = loc.get('geo') or {}
+            try:
+                la, lo = float(g.get('latitude')), float(g.get('longitude'))
+            except (TypeError, ValueError):
+                continue
+            tel, mail = '', ''
+            for c in (o.get('hasContact') or []):
+                tel = tel or tel_propre(next(iter(_tous(c.get('telephone'))), ''))
+                mail = mail or next(iter(_tous(c.get('email'))), '').strip()
+            if nom and (tel or mail):
+                res.append((nom, la, lo, tel, mail))
+        print('datatourisme', T, len(objs), 'fiches')
+    _DT[cle] = res
+    return res
+
+
+OSM_OK = True  # la dernière zone a-t-elle eu ses données OpenStreetMap ?
+
+
+def candidats(lat, lon, km):
+    """OpenStreetMap (copie locale ou Overpass) + DATAtourisme ; une panne d'un côté ne bloque pas l'autre."""
+    global OSM_OK
+    try:
+        o, OSM_OK = osm(lat, lon, km), True
+    except RuntimeError:
+        o, OSM_OK = [], False
+        d = datatourisme(lat, lon, km)
+        if not d:
+            raise
+        return d
+    return o + datatourisme(lat, lon, km)
+
+
 def trouver(nom, la, lo, cands):
     """Meilleur lieu OSM pour ce nom ; sans position, il faut un nom quasi identique et unique dans la zone."""
     best, bs = None, 0
@@ -119,7 +227,7 @@ def trouver(nom, la, lo, cands):
 
 def enrichir(lieux, lat, lon, km):
     """Ajoute 'tel' et 'mail' aux lieux de Sport et loisirs (clés n, la, lo) ; renvoie le nombre de téléphones."""
-    cands = osm(lat, lon, km)
+    cands = candidats(lat, lon, km)
     nb = 0
     for p in lieux:
         if p.get('tel'):
@@ -163,7 +271,7 @@ def guide(seules=None):
         for lst in hot.get(ed, {}).get('C', {}).values():
             lieux += [(r[0], r[7] if len(r) > 7 else None, r[8] if len(r) > 8 else None) for r in lst]
         try:
-            cands = osm(la, lo, km)
+            cands = candidats(la, lo, km)
         except RuntimeError as e:
             if seules:
                 raise
