@@ -1,0 +1,33 @@
+/* Bas du guide (demande de Christophe, 22/12/2026) : plus de bande claire ni de vide avant le pied de page ; fond bleu nuit
+   jusqu'en bas, rubriques (plan, agenda, en cours, sport, manger, dormir) en cartes déroulantes : 3 colonnes sur ordinateur,
+   2 sur tablette, 1 sur téléphone ; une rubrique ouverte prend toute la largeur. Chargé par compteur.js. */
+(function(){
+if(window.itaBAS)return;window.itaBAS=1;
+var IDS=['carte','agenda','expos','sport','manger','dormir'];
+var TX={fr:['Les lieux du mois sur la carte','30 jours, puis mois par mois','Marchés, expositions, animations','Piscines, tennis, escalade, loisirs','Des tables choisies, quartier par quartier','Hôtels et chambres d’hôtes choisis'],
+en:['This month’s venues on the map','30 days, then month by month','Markets, exhibitions, attractions','Pools, tennis, climbing, leisure','Selected restaurants, area by area','Selected hotels and B&Bs'],
+nl:['De locaties van deze maand op de kaart','30 dagen, daarna maand per maand','Markten, tentoonstellingen, animatie','Zwembaden, tennis, klimmen, vrije tijd','Gekozen restaurants, per wijk','Gekozen hotels en B&B’s'],
+de:['Die Orte des Monats auf der Karte','30 Tage, dann Monat für Monat','Märkte, Ausstellungen, Attraktionen','Schwimmbäder, Tennis, Klettern, Freizeit','Ausgewählte Restaurants nach Viertel','Ausgewählte Hotels und Pensionen'],
+es:['Los lugares del mes en el mapa','30 días y luego mes a mes','Mercados, exposiciones, animaciones','Piscinas, tenis, escalada, ocio','Restaurantes elegidos, barrio a barrio','Hoteles y casas de huéspedes elegidos']};
+function lg(){var q='';try{q=(typeof LANG!=='undefined'&&LANG)||new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')||document.documentElement.lang||''}catch(e){}q=String(q||'fr').slice(0,2);return TX[q]?q:'fr'}
+var $=function(i){return document.getElementById(i)};
+function range(m){var g=$('itaBas'),p=$('carte')||$('agenda');if(!g){if(!p||!p.classList.contains('alg'))return;g=document.createElement('div');g.id='itaBas';p.parentNode.insertBefore(g,p)}
+ var t=TX[lg()];IDS.forEach(function(i,k){var s=$(i);if(!s)return;if(s.parentNode!==g){var av=null;for(var j=k+1;j<IDS.length&&!av;j++){var x=$(IDS[j]);if(x&&x.parentNode===g)av=x}g.insertBefore(s,av)}
+  var b=s.querySelector('h2 button');if(b&&b.getAttribute('data-bs')!==t[k])b.setAttribute('data-bs',t[k])})}
+function go(){var m=document.querySelector('.mita');if(!m||!$('agenda'))return false;
+ var s=document.createElement('style');s.id='itaBasS';s.textContent=
+ // vide laissé par Squarespace : le bloc garde la hauteur de l'ancienne page
+ 'body:has(.mita){background:#0b1d3a!important}.page-section:has(.mita){min-height:0!important;background:#0b1d3a}.page-section:has(.mita) .content-wrapper{padding-bottom:0!important;min-height:0!important}.fluid-engine:has(.mita){display:block!important;min-height:0!important}.fe-block:has(.mita),.fe-block:has(.mita) .sqs-block{height:auto!important;min-height:0!important}'+
+ '.mita{background:#16376b!important;color-scheme:dark}.mita>header.top{padding-bottom:14px}'+
+ '#itaBas{background:linear-gradient(180deg,#16376b,#0b1d3a);padding:8px 20px 28px;color:#f5ecd6;display:grid;gap:10px;grid-template-columns:minmax(0,1fr);--bg:#0f2446;--card:#13294f;--ink:#f5ecd6;--mute:#c3c4c8;--line:rgba(233,196,106,.28)}'+
+ '#itaBas>.sec.alg{margin:0!important;max-width:none!important;padding:0 16px!important;border:1px solid rgba(233,196,106,.4);border-radius:14px;background:rgba(245,236,214,.07);color:#f5ecd6}#itaBas>.sec.alg.ouv{grid-column:1/-1;padding-bottom:20px!important;background:#0f2446}'+
+ '#itaBas>.sec.alg>h2{border:0!important;font-size:20px!important;color:#f5ecd6!important}#itaBas>.sec.alg.ouv>h2{font-size:24px!important;border-bottom:1px solid rgba(233,196,106,.28)!important}'+
+ '#itaBas>.sec.alg>h2 button{flex-wrap:wrap;gap:0 8px;min-height:72px;align-content:center;color:inherit!important}#itaBas>.sec.alg:hover:not(.ouv){background:rgba(233,196,106,.13)}'+
+ '#itaBas>.sec.alg>h2 button::before{content:attr(data-bs);order:9;flex:0 0 100%;font:400 13.5px/1.4 Inter,system-ui,sans-serif;color:#c9c8c4;padding-left:28px;margin-top:3px}'+
+ '#itaBas .algx,#itaBas h3,#itaBas .lead{color:#f5ecd6}#itaBas .dur summary{color:#e9c46a}'+
+ '.mita>footer.ft{margin-top:0!important;background:#0b1d3a;border-top:1px solid rgba(233,196,106,.22)}'+
+ '@media(min-width:701px){#itaBas{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(min-width:1000px){#itaBas{grid-template-columns:repeat(3,minmax(0,1fr));padding-left:max(20px,calc((100% - 1200px)/2));padding-right:max(20px,calc((100% - 1200px)/2))}}';
+ document.head.appendChild(s);range();var tm=0;
+ new MutationObserver(function(){clearTimeout(tm);tm=setTimeout(range,60)}).observe(m,{childList:true,subtree:true});return true}
+var n=0;(function essai(){if(!go()&&++n<60)setTimeout(essai,200)})();
+})();
