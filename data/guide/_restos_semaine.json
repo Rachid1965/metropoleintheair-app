@@ -3199,6 +3199,113 @@
      40.81532,
      -73.90317
     ]
+   ],
+   "newark": [
+    [
+     "Fornos of Spain",
+     "47 Ferry Street",
+     "Paella, fruits de mer et grande cave de vins espagnols, dans l’Ironbound. Sans cotation : absent du Guide Michelin.",
+     "Paella, seafood and a large Spanish wine cellar, in the Ironbound. Unrated: not in the Michelin Guide.",
+     "Paella, zeevruchten en een grote Spaanse wijnkelder, in de Ironbound. Zonder beoordeling: niet in de Michelingids.",
+     "Paella, Meeresfrüchte und ein großer spanischer Weinkeller, im Ironbound. Ohne Bewertung: nicht im Guide Michelin.",
+     "Paella, mariscos y una gran bodega española, en el Ironbound. Sin clasificación: no figura en la Guía Michelin.",
+     null,
+     null
+    ],
+    [
+     "Casa d’Paco",
+     "73 Warwick Street",
+     "Petite adresse espagnole pour partager tapas et paella, dans l’Ironbound. Sans cotation : absent du Guide Michelin.",
+     "Small Spanish spot for sharing tapas and paella, in the Ironbound. Unrated: not in the Michelin Guide.",
+     "Klein Spaans adres om tapas en paella te delen, in de Ironbound. Zonder beoordeling: niet in de Michelingids.",
+     "Kleines spanisches Lokal für Tapas und Paella zum Teilen, im Ironbound. Ohne Bewertung: nicht im Guide Michelin.",
+     "Pequeño local español para compartir tapas y paella, en el Ironbound. Sin clasificación: no figura en la Guía Michelin.",
+     null,
+     null
+    ],
+    [
+     "Spanish Tavern",
+     "103 McWhorter Street",
+     "Cuisine espagnole dans une maison ouverte depuis 1932. Sans cotation : absent du Guide Michelin.",
+     "Spanish cooking in a house open since 1932. Unrated: not in the Michelin Guide.",
+     "Spaanse keuken in een zaak die sinds 1932 open is. Zonder beoordeling: niet in de Michelingids.",
+     "Spanische Küche in einem seit 1932 geöffneten Haus. Ohne Bewertung: nicht im Guide Michelin.",
+     "Cocina española en una casa abierta desde 1932. Sin clasificación: no figura en la Guía Michelin.",
+     null,
+     null
+    ]
+   ],
+   "longisland": [
+    [
+     "Hundredfold",
+     "2601 Hempstead Turnpike, Elmont",
+     "Brasserie américaine à Belmont Park Village, près de l’UBS Arena. Fermée lundi et mardi ; ferme tôt le soir. Sans cotation : absent du Guide Michelin.",
+     "American brasserie at Belmont Park Village, near UBS Arena. Closed Monday and Tuesday; closes early in the evening. Unrated: not in the Michelin Guide.",
+     "Amerikaanse brasserie in Belmont Park Village, bij de UBS Arena. Gesloten op maandag en dinsdag; sluit vroeg op de avond. Zonder beoordeling: niet in de Michelingids.",
+     "Amerikanische Brasserie im Belmont Park Village, nahe der UBS Arena. Montag und Dienstag geschlossen; schließt früh am Abend. Ohne Bewertung: nicht im Guide Michelin.",
+     "Brasserie estadounidense en Belmont Park Village, cerca del UBS Arena. Cierra lunes y martes; cierra pronto por la noche. Sin clasificación: no figura en la Guía Michelin.",
+     null,
+     null
+    ],
+    [
+     "King Umberto",
+     "1343 Hempstead Turnpike, Elmont",
+     "Restaurant italien et pizzeria de famille depuis 1976, près de l’UBS Arena. Sans cotation : absent du Guide Michelin.",
+     "Italian restaurant and family pizzeria since 1976, near UBS Arena. Unrated: not in the Michelin Guide.",
+     "Italiaans restaurant en familiepizzeria sinds 1976, bij de UBS Arena. Zonder beoordeling: niet in de Michelingids.",
+     "Italienisches Restaurant und Familienpizzeria seit 1976, nahe der UBS Arena. Ohne Bewertung: nicht im Guide Michelin.",
+     "Restaurante italiano y pizzería familiar desde 1976, cerca del UBS Arena. Sin clasificación: no figura en la Guía Michelin.",
+     null,
+     null
+    ]
+   ],
+   "westchester": [
+    [
+     "Blue Hill at Stone Barns",
+     "630 Bedford Road, Tarrytown",
+     "La table du chef Dan Barber, au milieu d’une ferme. Trois étoiles au Guide Michelin.",
+     "Chef Dan Barber’s restaurant, set on a farm. Three stars in the Michelin Guide.",
+     "Het restaurant van chef Dan Barber, midden op een boerderij. Drie sterren in de Michelingids.",
+     "Das Restaurant von Küchenchef Dan Barber, mitten auf einer Farm. Drei Sterne im Guide Michelin.",
+     "La mesa del chef Dan Barber, en plena granja. Tres estrellas en la Guía Michelin.",
+     null,
+     null
+    ],
+    [
+     "The Cookery",
+     "39 Chestnut Street, Dobbs Ferry",
+     "Cuisine italienne généreuse, carte qui change souvent. Fermé lundi et mardi. Présent dans le Guide Michelin.",
+     "Generous Italian cooking with a menu that changes often. Closed Monday and Tuesday. Listed in the Michelin Guide.",
+     "Gulle Italiaanse keuken met een vaak wisselende kaart. Gesloten op maandag en dinsdag. Opgenomen in de Michelingids.",
+     "Großzügige italienische Küche mit häufig wechselnder Karte. Montag und Dienstag geschlossen. Im Guide Michelin vertreten.",
+     "Cocina italiana generosa, con una carta que cambia a menudo. Cierra lunes y martes. Presente en la Guía Michelin.",
+     null,
+     null
+    ],
+    [
+     "Chutney Masala",
+     "76 Main Street, Irvington",
+     "Cuisine indienne à partager, près de l’Hudson. Présent dans le Guide Michelin.",
+     "Indian dishes to share, near the Hudson. Listed in the Michelin Guide.",
+     "Indiase gerechten om te delen, bij de Hudson. Opgenomen in de Michelingids.",
+     "Indische Gerichte zum Teilen, nahe dem Hudson. Im Guide Michelin vertreten.",
+     "Platos indios para compartir, cerca del Hudson. Presente en la Guía Michelin.",
+     null,
+     null
+    ]
+   ],
+   "staten": [
+    [
+     "Enoteca Maria",
+     "27 Hyatt Street",
+     "Des grands-mères de plusieurs pays se relaient en cuisine, à deux pas du St. George Theatre. Présent dans le Guide Michelin.",
+     "Grandmothers from several countries take turns in the kitchen, steps from the St. George Theatre. Listed in the Michelin Guide.",
+     "Grootmoeders uit verschillende landen koken er om de beurt, vlak bij het St. George Theatre. Opgenomen in de Michelingids.",
+     "Großmütter aus mehreren Ländern wechseln sich in der Küche ab, gleich beim St. George Theatre. Im Guide Michelin vertreten.",
+     "Abuelas de varios países se turnan en la cocina, a un paso del St. George Theatre. Presente en la Guía Michelin.",
+     null,
+     null
+    ]
    ]
   },
   "suivante": {
@@ -4013,6 +4120,113 @@
       "Cocina latinoamericana. Selección de la Guía Michelin.",
       40.81532,
       -73.90317
+     ]
+    ],
+    "newark": [
+     [
+      "Fornos of Spain",
+      "47 Ferry Street",
+      "Paella, fruits de mer et grande cave de vins espagnols, dans l’Ironbound. Sans cotation : absent du Guide Michelin.",
+      "Paella, seafood and a large Spanish wine cellar, in the Ironbound. Unrated: not in the Michelin Guide.",
+      "Paella, zeevruchten en een grote Spaanse wijnkelder, in de Ironbound. Zonder beoordeling: niet in de Michelingids.",
+      "Paella, Meeresfrüchte und ein großer spanischer Weinkeller, im Ironbound. Ohne Bewertung: nicht im Guide Michelin.",
+      "Paella, mariscos y una gran bodega española, en el Ironbound. Sin clasificación: no figura en la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Casa d’Paco",
+      "73 Warwick Street",
+      "Petite adresse espagnole pour partager tapas et paella, dans l’Ironbound. Sans cotation : absent du Guide Michelin.",
+      "Small Spanish spot for sharing tapas and paella, in the Ironbound. Unrated: not in the Michelin Guide.",
+      "Klein Spaans adres om tapas en paella te delen, in de Ironbound. Zonder beoordeling: niet in de Michelingids.",
+      "Kleines spanisches Lokal für Tapas und Paella zum Teilen, im Ironbound. Ohne Bewertung: nicht im Guide Michelin.",
+      "Pequeño local español para compartir tapas y paella, en el Ironbound. Sin clasificación: no figura en la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Spanish Tavern",
+      "103 McWhorter Street",
+      "Cuisine espagnole dans une maison ouverte depuis 1932. Sans cotation : absent du Guide Michelin.",
+      "Spanish cooking in a house open since 1932. Unrated: not in the Michelin Guide.",
+      "Spaanse keuken in een zaak die sinds 1932 open is. Zonder beoordeling: niet in de Michelingids.",
+      "Spanische Küche in einem seit 1932 geöffneten Haus. Ohne Bewertung: nicht im Guide Michelin.",
+      "Cocina española en una casa abierta desde 1932. Sin clasificación: no figura en la Guía Michelin.",
+      null,
+      null
+     ]
+    ],
+    "longisland": [
+     [
+      "Hundredfold",
+      "2601 Hempstead Turnpike, Elmont",
+      "Brasserie américaine à Belmont Park Village, près de l’UBS Arena. Fermée lundi et mardi ; ferme tôt le soir. Sans cotation : absent du Guide Michelin.",
+      "American brasserie at Belmont Park Village, near UBS Arena. Closed Monday and Tuesday; closes early in the evening. Unrated: not in the Michelin Guide.",
+      "Amerikaanse brasserie in Belmont Park Village, bij de UBS Arena. Gesloten op maandag en dinsdag; sluit vroeg op de avond. Zonder beoordeling: niet in de Michelingids.",
+      "Amerikanische Brasserie im Belmont Park Village, nahe der UBS Arena. Montag und Dienstag geschlossen; schließt früh am Abend. Ohne Bewertung: nicht im Guide Michelin.",
+      "Brasserie estadounidense en Belmont Park Village, cerca del UBS Arena. Cierra lunes y martes; cierra pronto por la noche. Sin clasificación: no figura en la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "King Umberto",
+      "1343 Hempstead Turnpike, Elmont",
+      "Restaurant italien et pizzeria de famille depuis 1976, près de l’UBS Arena. Sans cotation : absent du Guide Michelin.",
+      "Italian restaurant and family pizzeria since 1976, near UBS Arena. Unrated: not in the Michelin Guide.",
+      "Italiaans restaurant en familiepizzeria sinds 1976, bij de UBS Arena. Zonder beoordeling: niet in de Michelingids.",
+      "Italienisches Restaurant und Familienpizzeria seit 1976, nahe der UBS Arena. Ohne Bewertung: nicht im Guide Michelin.",
+      "Restaurante italiano y pizzería familiar desde 1976, cerca del UBS Arena. Sin clasificación: no figura en la Guía Michelin.",
+      null,
+      null
+     ]
+    ],
+    "westchester": [
+     [
+      "Blue Hill at Stone Barns",
+      "630 Bedford Road, Tarrytown",
+      "La table du chef Dan Barber, au milieu d’une ferme. Trois étoiles au Guide Michelin.",
+      "Chef Dan Barber’s restaurant, set on a farm. Three stars in the Michelin Guide.",
+      "Het restaurant van chef Dan Barber, midden op een boerderij. Drie sterren in de Michelingids.",
+      "Das Restaurant von Küchenchef Dan Barber, mitten auf einer Farm. Drei Sterne im Guide Michelin.",
+      "La mesa del chef Dan Barber, en plena granja. Tres estrellas en la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "The Cookery",
+      "39 Chestnut Street, Dobbs Ferry",
+      "Cuisine italienne généreuse, carte qui change souvent. Fermé lundi et mardi. Présent dans le Guide Michelin.",
+      "Generous Italian cooking with a menu that changes often. Closed Monday and Tuesday. Listed in the Michelin Guide.",
+      "Gulle Italiaanse keuken met een vaak wisselende kaart. Gesloten op maandag en dinsdag. Opgenomen in de Michelingids.",
+      "Großzügige italienische Küche mit häufig wechselnder Karte. Montag und Dienstag geschlossen. Im Guide Michelin vertreten.",
+      "Cocina italiana generosa, con una carta que cambia a menudo. Cierra lunes y martes. Presente en la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Chutney Masala",
+      "76 Main Street, Irvington",
+      "Cuisine indienne à partager, près de l’Hudson. Présent dans le Guide Michelin.",
+      "Indian dishes to share, near the Hudson. Listed in the Michelin Guide.",
+      "Indiase gerechten om te delen, bij de Hudson. Opgenomen in de Michelingids.",
+      "Indische Gerichte zum Teilen, nahe dem Hudson. Im Guide Michelin vertreten.",
+      "Platos indios para compartir, cerca del Hudson. Presente en la Guía Michelin.",
+      null,
+      null
+     ]
+    ],
+    "staten": [
+     [
+      "Enoteca Maria",
+      "27 Hyatt Street",
+      "Des grands-mères de plusieurs pays se relaient en cuisine, à deux pas du St. George Theatre. Présent dans le Guide Michelin.",
+      "Grandmothers from several countries take turns in the kitchen, steps from the St. George Theatre. Listed in the Michelin Guide.",
+      "Grootmoeders uit verschillende landen koken er om de beurt, vlak bij het St. George Theatre. Opgenomen in de Michelingids.",
+      "Großmütter aus mehreren Ländern wechseln sich in der Küche ab, gleich beim St. George Theatre. Im Guide Michelin vertreten.",
+      "Abuelas de varios países se turnan en la cocina, a un paso del St. George Theatre. Presente en la Guía Michelin.",
+      null,
+      null
      ]
     ]
    }

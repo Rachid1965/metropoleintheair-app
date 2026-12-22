@@ -9,6 +9,8 @@ D = Path(__file__).resolve().parents[1] / 'data' / 'guide'
 VILLE = {'londres': 'London, United Kingdom', 'bruxelles': 'Bruxelles, Belgique', 'newyork': 'New York, NY, USA', 'paris': 'Paris', 'lyon': 'Lyon', 'strasbourg': 'Strasbourg', 'nantes': 'Nantes', 'toulouse': 'Toulouse', 'bordeaux': 'Bordeaux', 'montpellier': 'Montpellier'}
 # New York : le nom de l'arrondissement évite les rues homonymes (Manhattan Avenue existe aussi à Brooklyn)
 ARR = {**dict.fromkeys(('williamsburg', 'bushwick', 'dumbo', 'bam', 'crown', 'bayridge', 'coney'), 'Brooklyn'), **dict.fromkeys(('lic', 'jackson', 'flushing'), 'Queens'), 'bronx': 'Bronx'}
+# environs de New York : ville complète et rayon plus large
+ENV = {'newark': 'Newark, NJ, USA', 'rutherford': 'East Rutherford, NJ, USA', 'longisland': 'NY, USA', 'westchester': 'NY, USA', 'staten': 'Staten Island, NY, USA'}
 ORD = {'First': '1st', 'Second': '2nd', 'Third': '3rd', 'Fourth': '4th', 'Fifth': '5th', 'Sixth': '6th', 'Seventh': '7th', 'Eighth': '8th', 'Ninth': '9th'}
 HORS = {'londres', 'bruxelles', 'newyork'}
 UA = {'User-Agent': 'MetropoleInTheAir (contact@metropoleintheair.com)'}
@@ -25,8 +27,8 @@ def bonne_rue(adr, lu):
 def cherche(ed, adr, c, comm, k=''):
     if ed == 'newyork':  # OpenStreetMap écrit « 8th Avenue »
         for x, y in ORD.items(): adr = re.sub(r'\b' + x + r' Avenue\b', y + ' Avenue', adr)
-    adr = re.sub(r'\s*\(.*\)$', '', adr); num = re.match(r'\s*(\d+)', adr); mx = 12 if comm else 6
-    villes = [c[0]] if comm else [ARR.get(k, 'Manhattan') + ', ' + VILLE[ed]] if ed == 'newyork' else [VILLE[ed]] if ed in HORS else [c[0], VILLE.get(ed, '')]
+    adr = re.sub(r'\s*\(.*\)$', '', adr); num = re.match(r'\s*(\d+)', adr); mx = 12 if comm else 30 if ed == 'newyork' and k in ('longisland', 'westchester') else 6
+    villes = [c[0]] if comm else [ENV.get(k) or ARR.get(k, 'Manhattan') + ', ' + VILLE[ed]] if ed == 'newyork' else [VILLE[ed]] if ed in HORS else [c[0], VILLE.get(ed, '')]
     for v in villes:
         q = adr if re.search(r'\b\d{5}\b', adr) else adr + ', ' + v
         if ed in HORS:

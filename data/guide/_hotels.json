@@ -2424,6 +2424,72 @@
      -73.9953,
      ""
     ]
+   ],
+   "newark": [
+    [
+     "TRYP by Wyndham Newark Downtown",
+     "24 East Park Street",
+     "Hôtel de 100 chambres au centre de Newark, près du NJPAC.",
+     "100-room hotel in downtown Newark, near NJPAC.",
+     "Hotel met 100 kamers in het centrum van Newark, bij NJPAC.",
+     "Hotel mit 100 Zimmern im Zentrum von Newark, nahe dem NJPAC.",
+     "Hotel de 100 habitaciones en el centro de Newark, cerca del NJPAC.",
+     null,
+     null,
+     ""
+    ],
+    [
+     "Robert Treat Hotel",
+     "50 Park Place",
+     "Hôtel historique, juste en face du NJPAC.",
+     "Historic hotel right across from NJPAC.",
+     "Historisch hotel, recht tegenover NJPAC.",
+     "Historisches Hotel direkt gegenüber dem NJPAC.",
+     "Hotel histórico, justo enfrente del NJPAC.",
+     null,
+     null,
+     ""
+    ]
+   ],
+   "longisland": [
+    [
+     "The Garden City Hotel",
+     "45 Seventh Street, Garden City",
+     "Grand hôtel classique avec piscine et spa, en face de la gare vers Manhattan. Quatre Diamants AAA.",
+     "Classic grand hotel with pool and spa, across from the train to Manhattan. AAA Four Diamond.",
+     "Klassiek grandhotel met zwembad en spa, tegenover het station richting Manhattan. Vier AAA-diamanten.",
+     "Klassisches Grandhotel mit Pool und Spa, gegenüber dem Bahnhof nach Manhattan. Vier AAA-Diamanten.",
+     "Gran hotel clásico con piscina y spa, frente a la estación hacia Manhattan. Cuatro Diamantes AAA.",
+     null,
+     null,
+     ""
+    ],
+    [
+     "Allegria Hotel",
+     "80 West Broadway, Long Beach",
+     "Hôtel au bord de l’océan, avec piscine sur le toit en saison.",
+     "Oceanfront hotel with a rooftop pool in season.",
+     "Hotel aan de oceaan, met dakzwembad in het seizoen.",
+     "Hotel direkt am Meer, mit Dachpool in der Saison.",
+     "Hotel frente al océano, con piscina en la azotea en temporada.",
+     null,
+     null,
+     ""
+    ]
+   ],
+   "westchester": [
+    [
+     "The Opus Westchester",
+     "3 Renaissance Square, White Plains",
+     "Hôtel contemporain avec spa et piscine, au centre de White Plains.",
+     "Contemporary hotel with spa and pool, in downtown White Plains.",
+     "Hedendaags hotel met spa en zwembad, in het centrum van White Plains.",
+     "Modernes Hotel mit Spa und Pool, im Zentrum von White Plains.",
+     "Hotel contemporáneo con spa y piscina, en el centro de White Plains.",
+     null,
+     null,
+     ""
+    ]
    ]
   }
  }
