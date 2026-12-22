@@ -17854,15 +17854,18 @@
    "nom": "Loove Annex",
    "quartier": "williamsburg",
    "point": [
-    40.7175,
-    -73.9515
+    40.719543,
+    -73.953209
    ],
    "vu": "2026-12-22",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "corrigé",
+   "raison": "vérifié à la main (22/12/2026) : LOOVE Annex, 238 North 12th Street, Brooklyn NY 11211 (theloove.com) ; point Nominatim par l'outil de géocodage, environ 270 m",
    "au_point": "17 Frost Gallery, 17 Frost Street, New York",
-   "sig": "Loove Annex|40.71750|-73.95150",
-   "note": "22/12/2026 : adresse de l'Annex = 238 North 12th Street, Brooklyn (theloove.com), environ 400 m du point actuel ; aucun point GPS publié, point non modifié"
+   "sig": "Loove Annex|40.71954|-73.95321",
+   "ancien": [
+    40.7175,
+    -73.9515
+   ]
   },
   "ny_babys": {
    "nom": "Baby's All Right",
