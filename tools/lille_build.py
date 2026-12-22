@@ -24,7 +24,8 @@ ter = json.loads((S / 'territoires.json').read_text(encoding='utf-8'))
 for t in ter.values(): t['k'] = [cle[n] for n in t.pop('c').split(', ')]
 tous = [k for t in ter.values() for k in t['k']]
 assert len(tous) == len(set(tous)) == 95 == len(com), 'les 8 territoires doivent couvrir les 95 communes'
-src = lire('data/guide/guide-data.js'); G, _ = json.JSONDecoder().raw_decode(src[src.index('{'):])
+# 22/12/2026 : guide-data.js est allégé (éditions à la demande) ; la version complète sert ici
+src = lire('data/guide/guide-data-complet.js'); G, _ = json.JSONDecoder().raw_decode(src[src.index('{'):])
 for c in com: G['C'].setdefault(c['cle'], [c['nom'], round(c['lat'], 5), round(c['lon'], 5)])
 G['C'] = {k: G['C'][k] for k in tous}
 def textes(x, a):
