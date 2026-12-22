@@ -3097,7 +3097,7 @@
     50.679,
     3.153
    ],
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Allée Henri Léon Lizot, Croix",
@@ -3323,12 +3323,11 @@
     50.66681,
     3.10682
    ],
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "35 Rue de l'Herrengrie, Marcq-en-Barœul",
-   "sig": "Danse Création|50.66681|3.10682",
-   "note": "21/12/2026 : adresse de Danse Création introuvable (guide des pratiques artistiques de Marcq) ; point non modifié"
+   "sig": "Danse Création|50.66681|3.10682"
   },
   "equestre_marcq": {
    "nom": "Centre équestre régional René-Dujardin",
@@ -4229,7 +4228,7 @@
     50.619,
     3.068
    ],
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "38 Rue Fénelon, Lille",
@@ -4299,7 +4298,7 @@
     50.72,
     3.15
    ],
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "1 2 3 soleil, Rue d'Austerlitz, Tourcoing",
@@ -9258,7 +9257,7 @@
     45.737,
     4.815
    ],
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "La Sucrière, Petite Place des Mariniers, Lyon",
@@ -9290,7 +9289,7 @@
     45.7185,
     4.902
    ],
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "osm": [
     "Parilly - Université - Hippodrome",
     45.72208,
@@ -11353,7 +11352,7 @@
     48.85849,
     2.25795
    ],
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Carrefour des Cascades, Paris",
@@ -12791,7 +12790,7 @@
     48.874,
     2.244
    ],
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "osm": [
     "Château de Bagatelle",
     48.871738,
@@ -12812,7 +12811,7 @@
     48.879,
     2.2975
    ],
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Franprix, Rue Poncelet, Paris",
@@ -12825,7 +12824,7 @@
     48.8325,
     2.285
    ],
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "osm": [
     "T7",
     48.827565,
@@ -12871,7 +12870,7 @@
     48.864,
     2.314
    ],
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "osm": [
     "Bridge club Levallois",
     48.895519,
@@ -12952,7 +12951,7 @@
     48.838,
     2.378
    ],
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "osm": [
     "Le Bateau phare",
     48.833386,
@@ -12973,7 +12972,7 @@
     48.849,
     2.356
    ],
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Institut du Monde Arabe, Rue des Fossés Saint-Bernard, Paris",
@@ -12986,7 +12985,7 @@
     48.8635,
     2.311
    ],
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "osm": [
     "Flow Jo",
     48.90089,
@@ -15046,7 +15045,7 @@
     48.5905,
     7.7175
    ],
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "14b Rue du Gazon, Strasbourg",
@@ -15286,7 +15285,7 @@
     48.5935,
     7.703
    ],
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "osm": [
     "Centre Sportif de Hautepierre",
     48.599287,
@@ -15331,7 +15330,7 @@
     48.614,
     7.756
    ],
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "8 Rue de la Marne, Bischheim",
@@ -16965,12 +16964,11 @@
     43.621,
     1.48
    ],
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Allée Suzanne Deilhes-Sorano, Toulouse",
-   "sig": "O Club by Charleston|43.62100|1.48000",
-   "note": "21/12/2026 : adresse officielle introuvable (xceed, nightflow : « à proximité du métro » seulement) ; point non modifié"
+   "sig": "O Club by Charleston|43.62100|1.48000"
   },
   "t_downtown": {
    "nom": "Downtown Factory",
