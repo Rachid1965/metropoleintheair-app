@@ -58,7 +58,7 @@ for name, P, E in [('lille', g['P'], g['E'])] + [(e, g['DS'][e]['P'], g['DS'][e]
             print('ATTENTION %s : lieu inconnu %r (%s)' % (name, r[3], r[2]))
 out = 'window.ITA_G=' + json.dumps(g, ensure_ascii=False, separators=(',', ':')) + ';\n' + fins.FILTRE
 # compteur de rendez-vous au-dessus du choix de la métropole (data/guide/compteur.js)
-out += "(function(){var s=document.createElement('script');s.src='https://app.metropoleintheair.com/data/guide/compteur.js';s.async=true;document.head.appendChild(s)})();\n"
+out += "(function(){var s=document.createElement('script');s.src='https://app.metropoleintheair.com/data/guide/compteur.js?t='+Math.floor(Date.now()/12e4);s.async=true;document.head.appendChild(s)})();\n"
 # guide allégé (adopté par Christophe le 20/12/2026) : style posé tout de suite pour éviter un clignotement, puis data/guide/allege.js
 out += "(function(){var c=document.createElement('style');c.textContent='#q1,#q2,#frl,#temps-forts{display:none!important}';document.head.appendChild(c);var s=document.createElement('script');s.src='https://app.metropoleintheair.com/data/guide/allege.js';s.async=true;document.head.appendChild(s)})();\n"
 # 22/12/2026 (Christophe : « Go » pour alléger le guide) : guide-data.js (site) et guide-data-<langue>.js (appli) ne gardent

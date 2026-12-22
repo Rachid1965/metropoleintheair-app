@@ -4,6 +4,8 @@
 if(window.itaCPT)return;window.itaCPT=1;
 /* masque tout de suite l'ancien haut de page (évite qu'il apparaisse avant la mise en place par recherche_haut.js) */
 (function(){if(document.getElementById('itaEarly'))return;var s=document.createElement('style');s.id='itaEarly';s.textContent='header.top .mk,header.top h1,header.top #sub,header.top #dt,header.top .algs,#temps-forts,#q1,#q2,#frl,#cities{display:none!important}html:not(.ita-ok) #recherche,html:not(.ita-ok) #pour-vous,html:not(.ita-ok) #prefb,html:not(.ita-ok) header.top .geo,html:not(.ita-ok) section.sec,html:not(.ita-ok) footer{display:none!important}html:not(.ita-ok),html:not(.ita-ok) body,html:not(.ita-ok) .mita{background:#0b1d3a!important}html:not(.ita-ok) header.top .w{visibility:hidden}';(document.head||document.documentElement).appendChild(s);var G=(/^app\./.test(location.hostname)&&/^\/(index\.html)?$/.test(location.pathname))||/^\/metropoleintheair/.test(location.pathname);if(!G)document.documentElement.classList.add('ita-ok');setTimeout(function(){document.documentElement.classList.add('ita-ok')},5000)})();
+/* 22/12/2026 : adresse renouvelée toutes les 2 minutes, pour qu'un changement se voie tout de suite malgré le cache de 10 min de GitHub Pages */
+var NT='?t='+Math.floor(Date.now()/12e4);
 var B=/^app\./.test(location.hostname)?'/':'https://app.metropoleintheair.com/';
 function lg(){var q=null;try{q=new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')}catch(e){}
  q=String(q||navigator.language||'fr').slice(0,2);return TX[q]?q:'fr'}
@@ -11,27 +13,27 @@ var TX={fr:['événements à venir','dans nos {n} métropoles','fr-FR','événem
  nl:['komende activiteiten','in onze {n} steden','nl-BE','activiteiten'],de:['kommende Termine','in unseren {n} Metropolen','de-DE','Termine'],es:['próximos eventos','en nuestras {n} metrópolis','es-ES','eventos']};
 var J=null;
 /* recherche sur téléphone : ferme le clavier (recherche.js) */
-(function(){var s=document.createElement('script');s.src=B+'data/guide/recherche.js';s.async=true;document.head.appendChild(s)})();
+(function(){var s=document.createElement('script');s.src=B+'data/guide/recherche.js'+NT;s.async=true;document.head.appendChild(s)})();
 /* recherche dans toute la base : temps forts, restaurants, hôtels, lieux (recherche_tout.js) */
-(function(){var s=document.createElement('script');s.src=B+'data/guide/recherche_tout.js';s.async=true;document.head.appendChild(s)})();
+(function(){var s=document.createElement('script');s.src=B+'data/guide/recherche_tout.js'+NT;s.async=true;document.head.appendChild(s)})();
 /* « Où manger » et « Où dormir » suivent la ville cherchée, avec un bouton pour élargir (filtre_lieux.js, 21/12/2026) */
-(function(){var s=document.createElement('script');s.src=B+'data/guide/filtre_lieux.js';s.async=true;document.head.appendChild(s)})();
+(function(){var s=document.createElement('script');s.src=B+'data/guide/filtre_lieux.js'+NT;s.async=true;document.head.appendChild(s)})();
 /* « Où manger » et « Où dormir » : autour de moi, par quartier, ÉLARGIR (adresses.js, 22/12/2026) */
-(function(){var s=document.createElement('script');s.src=B+'data/guide/adresses.js';s.async=true;document.head.appendChild(s)})();
+(function(){var s=document.createElement('script');s.src=B+'data/guide/adresses.js'+NT;s.async=true;document.head.appendChild(s)})();
 /* agenda : un menu déroulant par jour (jours.js, 21/12/2026) */
-(function(){var s=document.createElement('script');s.src=B+'data/guide/jours.js';s.async=true;document.head.appendChild(s)})();
+(function(){var s=document.createElement('script');s.src=B+'data/guide/jours.js'+NT;s.async=true;document.head.appendChild(s)})();
 /* « Autour de moi » : toutes les catégories (autour.js, 22/12/2026) */
-(function(){var s=document.createElement('script');s.src=B+'data/guide/autour.js';s.async=true;document.head.appendChild(s)})();
+(function(){var s=document.createElement('script');s.src=B+'data/guide/autour.js'+NT;s.async=true;document.head.appendChild(s)})();
 /* longues listes rangées en cartes déroulantes, par quartier, type ou moment (reduit.js, 22/12/2026) */
-(function(){var s=document.createElement('script');s.src=B+'data/guide/reduit.js?v=2';s.async=true;document.head.appendChild(s)})();
+(function(){var s=document.createElement('script');s.src=B+'data/guide/reduit.js'+NT;s.async=true;document.head.appendChild(s)})();
 /* bas du guide : fond bleu nuit et rubriques en cartes (bas.js, 22/12/2026) */
-(function(){var s=document.createElement('script');s.src=B+'data/guide/bas.js?v=1';s.async=true;document.head.appendChild(s)})();
+(function(){var s=document.createElement('script');s.src=B+'data/guide/bas.js'+NT;s.async=true;document.head.appendChild(s)})();
 /* événements de plusieurs jours, affichés chaque jour où ils sont en cours (duree.js) */
-(function(){var s=document.createElement('script');s.src=B+'data/guide/duree.js';s.async=true;document.head.appendChild(s)})();
+(function(){var s=document.createElement('script');s.src=B+'data/guide/duree.js'+NT;s.async=true;document.head.appendChild(s)})();
 /* rubrique « Sport et loisirs » du guide (data/sport/sport.js) : pages du guide seulement, métropoles qui ont des données */
 (function(){var G=(/^app\./.test(location.hostname)&&/^\/(index\.html)?$/.test(location.pathname))||/^\/metropoleintheair/.test(location.pathname);if(!G)return;var s=document.createElement('script');s.src='https://app.metropoleintheair.com/data/sport/sport.js?v=9';var t=document.createElement('script');t.src='https://app.metropoleintheair.com/data/guide/contacts.js?v=1';t.async=true;document.head.appendChild(t);s.async=true;document.head.appendChild(s)})();
 /* recherche par mot en haut du guide, à la place du titre (recherche_haut.js) */
-(function(){var s=document.createElement('script');s.src=B+'data/guide/recherche_haut.js';s.async=true;document.head.appendChild(s)})();
+(function(){var s=document.createElement('script');s.src=B+'data/guide/recherche_haut.js'+NT;s.async=true;document.head.appendChild(s)})();
 function put(){if(!J)return;var L=lg(),t=TX[L],F=function(n){return n.toLocaleString(t[2],{useGrouping:'always'})};
  document.querySelectorAll('#mets .eg,.edx .eg:not(.sx)').forEach(function(g){
   var w=g.parentNode;
