@@ -15,14 +15,16 @@ var $=function(i){return document.getElementById(i)};
 function nb(i){var o;if(i==='carte')return document.querySelectorAll('#carte path.leaflet-interactive[fill="#e9c46a"]').length;
  if(i==='agenda')return document.querySelectorAll('#days li').length;
  if(i==='expos')return document.querySelectorAll('#cont li').length+($('ex')?$('ex').children.length:0);
- if(i==='manger'||i==='dormir'){o=document.querySelector((i==='manger'?'#vad-eat':'#vad-dodo')+' option[value="*"]');o=o&&/\((\d+)\)\s*$/.exec(o.textContent);return o?+o[1]:0}return 0}
-function pastille(b,i){if(i==='sport')return;var n=nb(i),p=b.querySelector('.itaN');if(!n){if(p)p.remove();return}
+ if(i==='manger'||i==='dormir'){o=document.querySelector((i==='manger'?'#vad-eat':'#vad-dodo')+' option[value="*"]');o=o&&/\((\d+)\)\s*$/.exec(o.textContent);return o?+o[1]:-1}return -1}
+function pastille(b,i){if(i==='sport')return;var n=nb(i),p=b.querySelector('.itaN');if(n<0){if(p)p.remove();return}
  var t=n.toLocaleString({fr:'fr-FR',en:'en-GB',nl:'nl-NL',de:'de-DE',es:'es-ES'}[lg()]);
  if(!p){p=document.createElement('small');p.className='spPill itaN';b.insertBefore(p,b.firstElementChild?b.firstElementChild.nextSibling:null)} // jamais en dernier : allege.js réécrit le dernier nœud (le titre)
  if(p.textContent!==t)p.textContent=t}
 function range(m){var g=$('itaBas'),p=$('carte')||$('agenda');if(!g){if(!p||!p.classList.contains('alg'))return;g=document.createElement('div');g.id='itaBas';p.parentNode.insertBefore(g,p)}
  var t=TX[lg()];IDS.forEach(function(i,k){var s=$(i);if(!s)return;if(s.parentNode!==g){var av=null;for(var j=k+1;j<IDS.length&&!av;j++){var x=$(IDS[j]);if(x&&x.parentNode===g)av=x}g.insertBefore(s,av)}
-  var b=s.querySelector('h2 button');if(b&&b.getAttribute('data-bs')!==t[k])b.setAttribute('data-bs',t[k]);if(b)pastille(b,i)})}
+  var b=s.querySelector('h2 button');if(b&&b.getAttribute('data-bs')!==t[k])b.setAttribute('data-bs',t[k]);if(b)pastille(b,i)});
+ // « Pour vous » sans idée du moment : 0, pour que chaque carte ait son nombre
+ var v=document.querySelector('#pour-vous .pv>h2 button');if(v&&!v.querySelector('.pvn')){var z=document.createElement('span');z.className='pvn';z.textContent='0';v.appendChild(z)}}
 function go(){var m=document.querySelector('.mita');if(!m||!$('agenda'))return false;
  var s=document.createElement('style');s.id='itaBasS';s.textContent=
  // vide laissé par Squarespace : le bloc garde la hauteur de l'ancienne page
