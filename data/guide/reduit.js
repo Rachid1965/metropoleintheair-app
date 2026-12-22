@@ -28,7 +28,10 @@ function lire(li,plus,zones,mois){var b=li.querySelector('b'),m=li.querySelector
   else{var x=m.textContent,best='';zones.forEach(function(z){if(z.length>best.length&&x.indexOf(', '+z)>=0)best=z});o.zone=best}}
  return o}
 var dim='',OUV={},cle='';
-function dims(plus){var fv=$('fv'),d=[];if(!fv||!fv.value)d.push('zone');d.push('ty');d.push(plus?'jour':'h');return d}
+/* appli lilloise : cartes par territoire de la MEL, puis par commune quand un territoire est choisi */
+function nomO(o){return o.textContent.replace(/\s*\([\d\s\u00a0\u202f.,]+\)\s*$/,'').trim()}
+function terr(v){var t=window.itaTER&&window.itaTER[v];return t&&t.k.length>1?t:null}
+function dims(plus){var fv=$('fv'),d=[];if(!fv||!fv.value||terr(fv.value))d.push('zone');d.push('ty');d.push(plus?'jour':'h');return d}
 function groupes(l,d,zones){var g={},ord=[],t=TX[lg()];
  var put=function(k,n,o){if(!g[k]){g[k]={k:k,n:n,l:[]};ord.push(k)}g[k].l.push(o)};
  var tn={};[].forEach.call(document.querySelectorAll('#ft option'),function(o){tn[o.value]=o.textContent});
@@ -73,8 +76,8 @@ function rendu(){var res=$('res');if(!res)return;var G=$('resG');
  var ds=dims(plus),d=ds.indexOf(dim)>=0?dim:ds[0];
  var k=[lg(),d,ds.join(),fd,res.dataset.tysel,l.length,large(),l[0].textContent,l[l.length-1].textContent].join('|');
  res.classList.add('rdOff');limite(res,MAX);if(k===cle&&G.firstChild)return;cle=k;
- var zones=[].map.call(document.querySelectorAll('#fv option'),function(o){return o.value?o.textContent.trim():''}).filter(Boolean);
- var it=l.map(function(x){return lire(x,plus,zones,/^M:/.test(fd))}),n=new Date(),auj=fd===n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2);
+ var TE=window.itaTER,vt={},zones=[].map.call(document.querySelectorAll('#fv option'),function(o){if(!o.value||terr(o.value))return '';var n=nomO(o);if(TE)for(var q in TE)if(TE[q].k.indexOf(o.value)>=0)vt[n]=TE[q].n;return n}).filter(Boolean),noms=zones;
+ var it=l.map(function(x){return lire(x,plus,noms,/^M:/.test(fd))});if(TE&&!$('fv').value){it.forEach(function(o){if(vt[o.zone])o.zone=vt[o.zone]});zones=Object.keys(TE).map(function(q){return TE[q].n})}var n=new Date(),auj=fd===n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2);
  var f=document.createDocumentFragment(),h=document.createElement('div');h.className='rdh';h.setAttribute('role','group');h.setAttribute('aria-label',T(0));
  h.innerHTML='<span>'+T(0)+'</span>'+ds.map(function(z){return '<button type="button" data-d="'+z+'" aria-pressed="'+(z===d)+'">'+T({zone:1,ty:2,h:3,jour:4}[z])+'</button>'}).join('');
  f.appendChild(h);var w=document.createElement('div');w.className='rdg';var gs=groupes(it,d,zones);if(gs.length===1)OUV[gs[0].k]=1;
