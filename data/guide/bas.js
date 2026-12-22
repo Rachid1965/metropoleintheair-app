@@ -25,6 +25,7 @@ function go(){var m=document.querySelector('.mita');if(!m||!$('agenda'))return f
  '#itaBas>.sec.alg>h2 button{flex-wrap:wrap;gap:0 8px;min-height:72px;align-content:center;color:inherit!important}#itaBas>.sec.alg:hover:not(.ouv){background:rgba(233,196,106,.13)}'+
  '#itaBas>.sec.alg>h2 button::before{content:attr(data-bs);order:9;flex:0 0 100%;font:400 13.5px/1.4 Inter,system-ui,sans-serif;color:#c9c8c4;padding-left:28px;margin-top:3px}'+
  '#itaBas .algx,#itaBas h3,#itaBas .lead{color:#f5ecd6}#itaBas .dur summary{color:#e9c46a}'+
+ '#itaBas li .h{color:#e9c46a!important}#itaBas .leaflet-bar a,#itaBas .leaflet-bar a span{color:#0b1d3a!important}#itaBas #sport h4{color:#f5ecd6!important}#itaBas #sport .spg button,#itaBas #sport .spc{color:#f5ecd6!important}.sqs-code-container .mita>footer.ft{padding-bottom:58px!important}'+
  '.mita>footer.ft{margin-top:0!important;background:#0b1d3a;border-top:1px solid rgba(233,196,106,.22)}'+
  '@media(min-width:701px){#itaBas{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(min-width:1000px){#itaBas{grid-template-columns:repeat(3,minmax(0,1fr));padding-left:max(20px,calc((100% - 1200px)/2));padding-right:max(20px,calc((100% - 1200px)/2))}}';
  document.head.appendChild(s);range();var tm=0;
