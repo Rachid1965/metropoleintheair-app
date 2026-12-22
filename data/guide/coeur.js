@@ -33,6 +33,8 @@ var J=null;
 (function(){var s=document.createElement('script');s.src=B+'data/guide/fin_en_cours.js'+NT;s.async=true;document.head.appendChild(s)})();
 /* événements de plusieurs jours, affichés chaque jour où ils sont en cours (duree.js) */
 (function(){var s=document.createElement('script');s.src=B+'data/guide/duree.js'+NT;s.async=true;document.head.appendChild(s)})();
+/* essai caché : couleurs de New York, avec le lien d'aperçu seulement (couleurs_ny.js, 22/12/2026) */
+(function(){try{if(sessionStorage.getItem('ita-apercu')!=='1')return}catch(e){return}var s=document.createElement('script');s.src=B+'data/guide/couleurs_ny.js'+NT;s.async=true;document.head.appendChild(s)})();
 /* rubrique « Sport et loisirs » du guide (data/sport/sport.js) : pages du guide seulement, métropoles qui ont des données */
 (function(){var G=(/^app\./.test(location.hostname)&&/^\/(index\.html)?$/.test(location.pathname))||/^\/metropoleintheair/.test(location.pathname);if(!G)return;var s=document.createElement('script');s.src='https://app.metropoleintheair.com/data/sport/sport.js?v=9';var t=document.createElement('script');t.src='https://app.metropoleintheair.com/data/guide/contacts.js?v=1';t.async=true;document.head.appendChild(t);s.async=true;document.head.appendChild(s)})();
 /* recherche par mot en haut du guide, à la place du titre (recherche_haut.js) */
