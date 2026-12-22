@@ -8066,6 +8066,19 @@
    "score": 0.5,
    "etat": "ok",
    "sig": "Camden Art Centre|51.55170|-0.18400"
+  },
+  "p_pizzasoho": {
+   "nom": "PizzaExpress Live Soho",
+   "quartier": "westend",
+   "point": [
+    51.51516,
+    -0.13336
+   ],
+   "vu": "2026-12-22",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Lipsync, 18 Dean Street, Londres",
+   "sig": "PizzaExpress Live Soho|51.51516|-0.13336"
   }
  },
  "lyon": {
