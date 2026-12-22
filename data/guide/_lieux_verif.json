@@ -11363,8 +11363,8 @@
     2.25795
    ],
    "vu": "2026-12-22",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (22/12/2026) : Carrefour des Cascades – Porte de Passy, 75016 Paris (parisjetaime.com) ; point du flux automatique 48.85846, 2.25751, à 30 m",
    "au_point": "Carrefour des Cascades, Paris",
    "sig": "Chapiteau des Folies Gruss|48.85849|2.25795"
   },
@@ -12825,7 +12825,8 @@
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Franprix, Rue Poncelet, Paris",
-   "sig": "Pavillon Wagram|48.87900|2.29750"
+   "sig": "Pavillon Wagram|48.87900|2.29750",
+   "note": "22/12/2026 : adresse 47 avenue de Wagram, 75017 Paris (sortiraparis.com, feverup.com), sans point GPS publié ; point non modifié"
   },
   "p_nv_t7": {
    "nom": "T7",
@@ -12846,7 +12847,8 @@
    "score": 1.0,
    "etat": "à vérifier",
    "raison": "plusieurs lieux possibles",
-   "sig": "T7|48.83250|2.28500"
+   "sig": "T7|48.83250|2.28500",
+   "note": "22/12/2026 : adresse place des Insurgés-de-Varsovie, 75015 Paris (parisjetaime.com, lue en résumé), sans point GPS ; point non modifié"
   },
   "p_nv_chaletlac": {
    "nom": "Chalet du Lac",
@@ -12890,8 +12892,8 @@
    ],
    "ecart_m": 4394,
    "score": 0.67,
-   "etat": "à vérifier",
-   "raison": "écart de plus de 3 km",
+   "etat": "ok",
+   "raison": "vérifié à la main (22/12/2026) : sous le pont Alexandre III, rive droite, 75008 Paris (point de parisbouge.com : 48.8639, 2.31356, à 35 m)",
    "sig": "Bridge Club|48.86400|2.31400"
   },
   "p_nv_yoyo": {
@@ -13005,8 +13007,8 @@
    ],
    "ecart_m": 16868,
    "score": 0.5,
-   "etat": "à vérifier",
-   "raison": "écart de plus de 3 km",
+   "etat": "ok",
+   "raison": "vérifié à la main (22/12/2026) : 4 port des Invalides, 75007 Paris, au pied du pont Alexandre III (sortiraparis.com) ; point à moins de 200 m du pont",
    "sig": "Le Flow|48.86350|2.31100"
   },
   "p_nv_longchamp": {
@@ -15311,7 +15313,8 @@
    "score": 0.5,
    "etat": "à vérifier",
    "raison": "nom approchant seulement",
-   "sig": "Centre socioculturel de Hautepierre|48.59350|7.70300"
+   "sig": "Centre socioculturel de Hautepierre|48.59350|7.70300",
+   "note": "22/12/2026 : adresse 4 avenue Tolstoï, 67200 Strasbourg (makesense.org), sans point GPS ; point non modifié"
   },
   "s_ateliers": {
    "nom": "Les Ateliers Éclairés",
