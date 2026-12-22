@@ -217,6 +217,12 @@ METROS = {
     # Cornouaille (Finistère sud) : appli CornouailleInTheAir (20/12/2026) — Quimper et son agglomération, Cap Sizun (Audierne),
     # Douarnenez, Pays bigouden, Bénodet, Fouesnant, La Forêt-Fouesnant, Concarneau
     # Appli NantesInTheAir (22/12/2026, demande de Christophe) : Nantes Métropole (24 communes) + quelques voisines
+    # Appli MulhouseInTheAir (22/12/2026, demande de Christophe) : Mulhouse Alsace Agglomération (39 communes) + Thann, Cernay, Guebwiller, Soultz, Ensisheim, Altkirch, Masevaux…
+    'mulhouse': {
+        'geo': '47.7467,7.3389,28km',
+        'bbox': '47.55,6.97,47.95,7.60',
+        'communes': {"mulhouse": "mulhouse", "dornach": "mulhouse", "bourtzwiller": "mulhouse", "kingersheim": "kingersheim", "wittenheim": "wittenheim", "illzach": "illzach", "ruelisheim": "ruelisheim", "ensisheim": "ensisheim", "pulversheim": "pulversheim", "ungersheim": "ungersheim", "bollwiller": "bollwiller", "feldkirch": "feldkirch", "staffelfelden": "staffelfelden", "battenheim": "battenheim", "baldersheim": "baldersheim", "berrwiller": "berrwiller", "hartmannswiller": "hartmannswille", "guebwiller": "guebwiller", "soultz haut rhin": "soultzhautrhin", "riedisheim": "riedisheim", "rixheim": "rixheim", "sausheim": "sausheim", "habsheim": "habsheim", "ottmarsheim": "ottmarsheim", "hombourg": "hombourg", "bantzenheim": "bantzenheim", "chalampe": "chalampe", "niffer": "niffer", "petit landau": "petitlandau", "eschentzwiller": "eschentzwiller", "zimmersheim": "zimmersheim", "dietwiller": "dietwiller", "brunstatt didenheim": "brunstattdiden", "zillisheim": "zillisheim", "flaxlanden": "flaxlanden", "bruebach": "bruebach", "steinbrunn le bas": "steinbrunnleba", "landser": "landser", "illfurth": "illfurth", "altkirch": "altkirch", "lutterbach": "lutterbach", "pfastatt": "pfastatt", "morschwiller le bas": "morschwillerle", "reiningue": "reiningue", "richwiller": "richwiller", "wittelsheim": "wittelsheim", "heimsbrunn": "heimsbrunn", "galfingue": "galfingue", "cernay": "cernay", "thann": "thann", "vieux thann": "vieuxthann", "wattwiller": "wattwiller", "masevaux niederbruck": "masevauxnieder", "brunstatt": "brunstattdiden", "didenheim": "brunstattdiden", "soultz": "soultzhautrhin", "soultz 68": "soultzhautrhin", "masevaux": "masevauxnieder"},
+    },
     'nantesv': {
         'geo': '47.2184,-1.5536,24km',
         'bbox': '47.05,-1.85,47.40,-1.30',

@@ -41,6 +41,7 @@ CIBLES = {
     'limoges': _metros('limoges'),
     'quimper': _metros('cornouaille'),  # appli CornouailleInTheAir (CFG.key = quimper)
     'niort': _metros('niort'),
+    'mulhouse': _metros('mulhouse'),  # appli MulhouseInTheAir (22/12/2026)
     'bergerac': _metros('bergerac'),
     'cannes': _metros('cannes'),
     'saintsardos': _metros('saintsardos'),

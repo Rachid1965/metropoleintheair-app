@@ -35,6 +35,7 @@ TERMS = {
     'limoges': ['Limoges', 'Limoges Métropole', 'Haute-Vienne', 'Panazol', 'Isle', 'Couzeix', 'Feytiat', 'Saint-Léonard-de-Noblat', 'Aixe-sur-Vienne', 'Ambazac', 'Limousin'],
     'strasbourg': ['Strasbourg', 'Eurométropole de Strasbourg', 'Bas-Rhin', 'Schiltigheim', 'Illkirch', 'Alsace'],
     'nantes': ['Nantes', 'Nantes Métropole', 'Rezé', 'Saint-Herblain', 'Loire-Atlantique'],
+    'mulhouse': ['Mulhouse', 'Mulhouse Alsace Agglomération', 'm2A', 'Haut-Rhin', 'Kingersheim', 'Wittenheim', 'Illzach', 'Riedisheim', 'Rixheim', 'Thann', 'Cernay', 'Guebwiller', 'Altkirch', 'Sundgau', 'Alsace'],
     'nantesv': ['Nantes', 'Nantes Métropole', 'Rezé', 'Saint-Herblain', 'Loire-Atlantique', 'Vertou', 'Orvault', 'Couëron', 'Carquefou'],
     'toulouse': ['Toulouse', 'Toulouse Métropole', 'Blagnac', 'Haute-Garonne', 'Colomiers', 'Occitanie'],
     'bordeaux': ['Bordeaux', 'Bordeaux Métropole', 'Mérignac', 'Pessac', 'Gironde', 'Bègles'],
@@ -130,6 +131,7 @@ def agendas(slug, key):
             'limoges': r'limoges|haute-vienne|panazol|\bisle\b|couzeix|feytiat|noblat|aixe|ambazac|condat|rilhac|palais-sur-vienne|limousin|\b87\b',
             'strasbourg': r'strasbourg|eurom[ée]tropole de strasbourg|bas-rhin|schiltigheim|illkirch|bischheim|lingolsheim|ostwald|hoenheim|\b67\b',
             'nantes': r'nantes|rez[ée]|herblain|loire-atlantique|orvault|vertou|saint-s[ée]bastien|bouguenais|carquefou',
+            'mulhouse': r'mulhous|\bm2a\b|haut.rhin|kingersheim|wittenheim|illzach|riedisheim|rixheim|sausheim|lutterbach|pfastatt|brunstatt|ensisheim|ungersheim|thann|cernay|guebwiller|altkirch|sundgau|masevaux|alsace|\b68\b',
             'nantesv': r'nantes|rez[ée]|herblain|loire-atlantique|orvault|vertou|saint-s[ée]bastien|bouguenais|carquefou|cou[eë]ron|sautron|chapelle-sur-erdre|goulaine|sorini[eè]res|bouaye|indre|pellerin|thouar[ée]|mauves|sainte-luce|treilli[eè]res|suc[ée]',
             'toulouse': r'toulouse|blagnac|haute-garonne|colomiers|tournefeuille|balma|occitanie|l.union|ramonville',
             'bordeaux': r'bordeaux|m[ée]rignac|pessac|gironde|b[èe]gles|talence|floirac|lormont|cenon|bruges|eysines'}
