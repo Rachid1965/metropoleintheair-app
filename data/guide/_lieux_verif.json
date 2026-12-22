@@ -3094,14 +3094,18 @@
    "nom": "MJC de Croix – salle Cocteau",
    "quartier": "croix",
    "point": [
-    50.679,
-    3.153
+    50.67726,
+    3.1517
    ],
    "vu": "2026-12-22",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "corrigé",
+   "raison": "vérifié à la main (2026-12-22) : 93 rue Jean-Jaurès, Croix (point GPS publié par agenda-des-sorties.com)",
    "au_point": "Allée Henri Léon Lizot, Croix",
-   "sig": "MJC de Croix – salle Cocteau|50.67900|3.15300"
+   "sig": "MJC de Croix – salle Cocteau|50.67726|3.15170",
+   "ancien": [
+    50.679,
+    3.153
+   ]
   },
   "n_kino_cine": {
    "nom": "Kino Ciné",
@@ -4232,7 +4236,8 @@
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "38 Rue Fénelon, Lille",
-   "sig": "L'Impérial|50.61900|3.06800"
+   "sig": "L'Impérial|50.61900|3.06800",
+   "note": "2026-12-22 : adresse non trouvée (pagesjaunes, Hello Lille) ; point non modifié"
   },
   "nulille": {
    "nom": "Nū",
@@ -4302,7 +4307,8 @@
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "1 2 3 soleil, Rue d'Austerlitz, Tourcoing",
-   "sig": "Matériaux Authentiques|50.72000|3.15000"
+   "sig": "Matériaux Authentiques|50.72000|3.15000",
+   "note": "2026-12-22 : adresse contradictoire (13 rue Michel-Raillard selon opalis.eu, 212 rue du Flocon selon mapstr) ; point non modifié"
   },
   "bulle": {
    "nom": "La Bulle Café",
@@ -9258,8 +9264,8 @@
     4.815
    ],
    "vu": "2026-12-22",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (2026-12-22) : 45 quai Rambaud, Lyon (pss-archi.eu, point 45.73820, 4.81470, à moins de 150 m)",
    "au_point": "La Sucrière, Petite Place des Mariniers, Lyon",
    "sig": "Bâtiment des Douanes|45.73700|4.81500"
   },
@@ -9286,8 +9292,8 @@
    "nom": "Hippodrome de Parilly, Bron",
    "quartier": "monplaisir",
    "point": [
-    45.7185,
-    4.902
+    45.722271,
+    4.913249
    ],
    "vu": "2026-12-22",
    "osm": [
@@ -9299,9 +9305,13 @@
    ],
    "ecart_m": 1099,
    "score": 0.67,
-   "etat": "à vérifier",
-   "raison": "nom approchant seulement",
-   "sig": "Hippodrome de Parilly, Bron|45.71850|4.90200"
+   "etat": "corrigé",
+   "raison": "vérifié à la main (2026-12-22) : 4-6 avenue Pierre-Mendès-France, Bron (point de la carte de visiterlyon.com)",
+   "sig": "Hippodrome de Parilly, Bron|45.72227|4.91325",
+   "ancien": [
+    45.7185,
+    4.902
+   ]
   },
   "rockneat": {
    "nom": "Rock n'Eat",
@@ -15042,14 +15052,18 @@
    "nom": "Complexe sportif de la Rotonde",
    "quartier": "petitefrance",
    "point": [
-    48.5905,
-    7.7175
+    48.588734,
+    7.725201
    ],
    "vu": "2026-12-22",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "corrigé",
+   "raison": "vérifié à la main (2026-12-22) : rue Pierre-Nuss, Strasbourg (strasbourg.eu ; point acceslibre.beta.gouv.fr du skatepark de la Rotonde, même complexe)",
    "au_point": "14b Rue du Gazon, Strasbourg",
-   "sig": "Complexe sportif de la Rotonde|48.59050|7.71750"
+   "sig": "Complexe sportif de la Rotonde|48.58873|7.72520",
+   "ancien": [
+    48.5905,
+    7.7175
+   ]
   },
   "s_ceaac": {
    "nom": "CEAAC, centre d'art contemporain",
@@ -16968,7 +16982,8 @@
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Allée Suzanne Deilhes-Sorano, Toulouse",
-   "sig": "O Club by Charleston|43.62100|1.48000"
+   "sig": "O Club by Charleston|43.62100|1.48000",
+   "note": "2026-12-22 : seule piste « 101 route d'Agde » (mobypark.com, non officiel) ; point non modifié"
   },
   "t_downtown": {
    "nom": "Downtown Factory",
