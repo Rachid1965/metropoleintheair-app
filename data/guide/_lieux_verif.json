@@ -11033,6 +11033,39 @@
    "score": 0.5,
    "etat": "ok",
    "sig": "La Barakason (Rezé)|47.18618|-1.55761"
+  },
+  "n_embarcadere": {
+   "nom": "L'Embarcadère",
+   "quartier": "reze",
+   "point": [
+    47.18971,
+    -1.48787
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "L'Embarcadère",
+    47.189793,
+    -1.487895,
+    "photon",
+    "Saint-Sébastien-sur-Loire"
+   ],
+   "ecart_m": 9,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "L'Embarcadère|47.18971|-1.48787"
+  },
+  "n_onyx": {
+   "nom": "Théâtre ONYX",
+   "quartier": "saintherblain",
+   "point": [
+    47.22396,
+    -1.62905
+   ],
+   "vu": "2026-12-22",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Onyx, 1 Rue James Cook, Saint-Herblain",
+   "sig": "Théâtre ONYX|47.22396|-1.62905"
   }
  },
  "paris": {
