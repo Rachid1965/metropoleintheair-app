@@ -32,7 +32,7 @@ function mf(mets){var eg=mets.querySelector('.eg:not(.sx)');if(!eg){if(!mets.ita
   var fl=b.querySelector('.fl'),sb=b.querySelector('.sb'),c=b.querySelector('.cptN'),n=c?c.textContent.replace(/\s*[^\d\s\u00a0\u202f.,].*$/,''):'',w=c&&c.querySelector('.cw')?c.querySelector('.cw').textContent:'';
   var key=[b.dataset.m,b.itaFull,sb&&sb.textContent,n,w].join('|');if(key===last)return;last=key;
   F.innerHTML='<span class="fl">'+(fl?fl.innerHTML:'')+'</span><div class="tx"><div class="nm"></div><div class="sbw"><span></span></div></div>'+(n?'<div class="ct"><b></b></div>':'');
-  F.querySelector('.nm').textContent=b.itaFull||'';F.querySelector('.sbw span').textContent=sb?sb.textContent:'';
+  F.querySelector('.nm').textContent=b.itaFull||(b.querySelector('.nm')||{}).textContent||'';F.querySelector('.sbw span').textContent=sb?sb.textContent:'';
   if(n){F.querySelector('.ct b').textContent=n;F.querySelector('.ct').appendChild(document.createTextNode(w.trim()))}
   var sw=F.querySelector('.sbw'),sp=sw.firstChild;requestAnimationFrame(function(){if(sp.scrollWidth-40>sw.clientWidth){sp.textContent=sp.textContent;var sp2=sp.cloneNode(true);sw.appendChild(sp2);sw.classList.add('mv');sw.style.setProperty('--d',Math.max(8,sp.scrollWidth/30)+'s')}})}
  // éditions à venir (Christophe, 20/12/2026) : Montpellier dès mardi 22/12, puis Marseille, Nice, Gand — un toucher ouvre « Prévenez-moi ».

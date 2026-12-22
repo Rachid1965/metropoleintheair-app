@@ -24,7 +24,7 @@ TOUT = '--tout' in sys.argv
 REVOIR = '--revoir' in sys.argv  # recherche de nouveau les lieux « à vérifier »
 MAX = int(sys.argv[sys.argv.index('--max') + 1]) if '--max' in sys.argv else 400
 VILLE = {'lille': 'France', 'paris': 'Paris', 'londres': 'London', 'bruxelles': 'Bruxelles', 'lyon': 'Lyon', 'strasbourg': 'Strasbourg',
-         'nantes': 'Nantes', 'toulouse': 'Toulouse', 'bordeaux': 'Bordeaux', 'montpellier': 'Montpellier'}
+         'nantes': 'Nantes', 'toulouse': 'Toulouse', 'bordeaux': 'Bordeaux', 'montpellier': 'Montpellier', 'newyork': 'New York'}
 MOTS_VIDES = set('le la les l de du des d et a au aux en the of and salle theatre théâtre espace centre center centre culturel'.split())
 
 
