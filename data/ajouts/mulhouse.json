@@ -40,25 +40,6 @@
   "desc": "Jours et horaires sur ecomusee.alsace"
  },
  {
-  "d": "2026-12-22",
-  "h": "",
-  "t": "Exposition « Kaufmannstraße – Rue des Marchands »",
-  "en": "Exhibition “Kaufmannstraße – Rue des Marchands”",
-  "nl": "Tentoonstelling „Kaufmannstraße – Rue des Marchands”",
-  "de": "Ausstellung „Kaufmannstraße – Rue des Marchands“",
-  "es": "Exposición «Kaufmannstraße – Rue des Marchands»",
-  "lieu": "La Kunsthalle, La Fonderie",
-  "commune": "Mulhouse",
-  "key": "mulhouse",
-  "lat": 47.739155,
-  "lng": 7.331896,
-  "type": "expo",
-  "prix": "",
-  "enfants": false,
-  "source": "jds.fr",
-  "fin": "2027-01-10"
- },
- {
   "d": "2026-12-31",
   "h": "16:00",
   "t": "Accordéon en fête – concert du Nouvel An (Orchestre national de Mulhouse, Théo Ould)",
@@ -111,24 +92,6 @@
   "prix": "dès 28 €",
   "enfants": false,
   "source": "theatre-sinne.fr"
- },
- {
-  "d": "2027-01-09",
-  "h": "19:30",
-  "t": "Candlelight : Disney Journeys – concert à la bougie",
-  "en": "Candlelight : Disney Journeys – candlelit concert",
-  "nl": "Candlelight : Disney Journeys – concert bij kaarslicht",
-  "de": "Candlelight : Disney Journeys – Konzert bei Kerzenschein",
-  "es": "Candlelight : Disney Journeys – concierto a la luz de las velas",
-  "lieu": "Cité du Train, 2 rue Alfred-de-Glehn",
-  "commune": "Mulhouse",
-  "key": "mulhouse",
-  "lat": 47.750003,
-  "lng": 7.293868,
-  "type": "spec",
-  "prix": "dès 26,25 €",
-  "enfants": false,
-  "source": "infoconcert.com"
  },
  {
   "d": "2027-01-09",
