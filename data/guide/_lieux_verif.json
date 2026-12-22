@@ -9520,6 +9520,26 @@
    "score": 1.0,
    "etat": "ok",
    "sig": "Théâtre la Maison de Guignol|45.75850|4.82600"
+  },
+  "toboggan": {
+   "nom": "Le Toboggan",
+   "quartier": "decines",
+   "point": [
+    45.768904,
+    4.955836
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Le Toboggan",
+    45.768822,
+    4.955712,
+    "photon",
+    "Décines-Charpieu"
+   ],
+   "ecart_m": 13,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Le Toboggan|45.76890|4.95584"
   }
  },
  "montpellier": {
