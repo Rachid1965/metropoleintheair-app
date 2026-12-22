@@ -17874,8 +17874,8 @@
    "nom": "Cafe Erzulie",
    "quartier": "williamsburg",
    "point": [
-    40.699,
-    -73.9388
+    40.69789,
+    -73.937155
    ],
    "vu": "2026-12-22",
    "osm": [
@@ -17885,10 +17885,10 @@
     "photon",
     "New York"
    ],
-   "ecart_m": 186,
+   "ecart_m": 0,
    "score": 1.0,
    "etat": "ok",
-   "sig": "Cafe Erzulie|40.69900|-73.93880"
+   "sig": "Cafe Erzulie|40.69789|-73.93716"
   },
   "ny_goodroom": {
    "nom": "Good Room",
