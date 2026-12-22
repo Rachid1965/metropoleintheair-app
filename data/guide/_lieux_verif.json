@@ -19406,6 +19406,196 @@
    "score": 1.0,
    "etat": "ok",
    "sig": "Kings Theatre|40.64600|-73.95770"
+  },
+  "ny_elsewhere": {
+   "nom": "Elsewhere",
+   "quartier": "bushwick",
+   "point": [
+    40.7094,
+    -73.923
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Elsewhere",
+    40.709477,
+    -73.923236,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 22,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Elsewhere|40.70940|-73.92300"
+  },
+  "ny_kupfer": {
+   "nom": "Kupferberg Center for the Arts",
+   "quartier": "flushing",
+   "point": [
+    40.7379,
+    -73.817
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Lincoln Center for the Performing Arts",
+    40.772518,
+    -73.984218,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 14601,
+   "score": 0.5,
+   "etat": "à vérifier",
+   "raison": "plusieurs lieux possibles",
+   "sig": "Kupferberg Center for the Arts|40.73790|-73.81700"
+  },
+  "ny_qbg": {
+   "nom": "Queens Botanical Garden",
+   "quartier": "flushing",
+   "point": [
+    40.749938,
+    -73.830059
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Queens Botanical Garden",
+    40.749938,
+    -73.830059,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 270,
+   "score": 1.0,
+   "etat": "corrigé",
+   "ancien": [
+    40.7514,
+    -73.8275
+   ],
+   "sig": "Queens Botanical Garden|40.74994|-73.83006"
+  },
+  "ny_terraza": {
+   "nom": "Terraza 7",
+   "quartier": "jackson",
+   "point": [
+    40.747494,
+    -73.881973
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Terraza 7",
+    40.747494,
+    -73.881973,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 253,
+   "score": 1.0,
+   "etat": "corrigé",
+   "ancien": [
+    40.7478,
+    -73.879
+   ],
+   "sig": "Terraza 7|40.74749|-73.88197"
+  },
+  "ny_pregones": {
+   "nom": "Pregones Theater",
+   "quartier": "bronx",
+   "point": [
+    40.819,
+    -73.9283
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Pregones Theater",
+    40.819576,
+    -73.928356,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 64,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Pregones Theater|40.81900|-73.92830"
+  },
+  "ny_pac": {
+   "nom": "Perelman Performing Arts Center",
+   "quartier": "fidi",
+   "point": [
+    40.7129,
+    -74.0119
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Perelman Performing Arts Center",
+    40.71267,
+    -74.012276,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 41,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Perelman Performing Arts Center|40.71290|-74.01190"
+  },
+  "ny_sobs": {
+   "nom": "SOB’s",
+   "quartier": "soho",
+   "point": [
+    40.7284,
+    -74.0055
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "SOB's",
+    40.72844,
+    -74.005096,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 34,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "SOB’s|40.72840|-74.00550"
+  },
+  "ny_gotham": {
+   "nom": "Gotham Comedy Club",
+   "quartier": "flatiron",
+   "point": [
+    40.7443,
+    -73.9967
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Broadway Comedy Club",
+    40.764457,
+    -73.985746,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 2424,
+   "score": 0.67,
+   "etat": "à vérifier",
+   "raison": "plusieurs lieux possibles",
+   "sig": "Gotham Comedy Club|40.74430|-73.99670"
+  },
+  "ny_aquarium": {
+   "nom": "New York Aquarium",
+   "quartier": "coney",
+   "point": [
+    40.5743,
+    -73.975
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "New York Aquarium",
+    40.574266,
+    -73.975249,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 21,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "New York Aquarium|40.57430|-73.97500"
   }
  }
 }
