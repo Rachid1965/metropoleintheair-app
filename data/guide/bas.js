@@ -11,9 +11,18 @@ de:['Die Orte des Monats auf der Karte','30 Tage, dann Monat für Monat','Märkt
 es:['Los lugares del mes en el mapa','30 días y luego mes a mes','Mercados, exposiciones, animaciones','Piscinas, tenis, escalada, ocio','Restaurantes elegidos, barrio a barrio','Hoteles y casas de huéspedes elegidos']};
 function lg(){var q='';try{q=(typeof LANG!=='undefined'&&LANG)||new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')||document.documentElement.lang||''}catch(e){}q=String(q||'fr').slice(0,2);return TX[q]?q:'fr'}
 var $=function(i){return document.getElementById(i)};
+// pastille de droite (Christophe, 22/12/2026) : lieux du plan, rendez-vous de l'agenda, événements en cours, adresses des sélections ; « Sport et loisirs » remplit la sienne
+function nb(i){var o;if(i==='carte')return document.querySelectorAll('#carte path.leaflet-interactive[fill="#e9c46a"]').length;
+ if(i==='agenda')return document.querySelectorAll('#days li').length;
+ if(i==='expos')return document.querySelectorAll('#cont li').length+($('ex')?$('ex').children.length:0);
+ if(i==='manger'||i==='dormir'){o=document.querySelector((i==='manger'?'#vad-eat':'#vad-dodo')+' option[value="*"]');o=o&&/\((\d+)\)\s*$/.exec(o.textContent);return o?+o[1]:0}return 0}
+function pastille(b,i){if(i==='sport')return;var n=nb(i),p=b.querySelector('.itaN');if(!n){if(p)p.remove();return}
+ var t=n.toLocaleString({fr:'fr-FR',en:'en-GB',nl:'nl-NL',de:'de-DE',es:'es-ES'}[lg()]);
+ if(!p){p=document.createElement('small');p.className='spPill itaN';b.insertBefore(p,b.firstElementChild?b.firstElementChild.nextSibling:null)} // jamais en dernier : allege.js réécrit le dernier nœud (le titre)
+ if(p.textContent!==t)p.textContent=t}
 function range(m){var g=$('itaBas'),p=$('carte')||$('agenda');if(!g){if(!p||!p.classList.contains('alg'))return;g=document.createElement('div');g.id='itaBas';p.parentNode.insertBefore(g,p)}
  var t=TX[lg()];IDS.forEach(function(i,k){var s=$(i);if(!s)return;if(s.parentNode!==g){var av=null;for(var j=k+1;j<IDS.length&&!av;j++){var x=$(IDS[j]);if(x&&x.parentNode===g)av=x}g.insertBefore(s,av)}
-  var b=s.querySelector('h2 button');if(b&&b.getAttribute('data-bs')!==t[k])b.setAttribute('data-bs',t[k])})}
+  var b=s.querySelector('h2 button');if(b&&b.getAttribute('data-bs')!==t[k])b.setAttribute('data-bs',t[k]);if(b)pastille(b,i)})}
 function go(){var m=document.querySelector('.mita');if(!m||!$('agenda'))return false;
  var s=document.createElement('style');s.id='itaBasS';s.textContent=
  // vide laissé par Squarespace : le bloc garde la hauteur de l'ancienne page
@@ -22,12 +31,13 @@ function go(){var m=document.querySelector('.mita');if(!m||!$('agenda'))return f
  '#itaBas{color-scheme:dark;background:linear-gradient(180deg,#16376b,#0b1d3a);padding:8px 20px 28px;color:#f5ecd6;display:grid;gap:10px;grid-template-columns:minmax(0,1fr);--bg:#0f2446;--card:#13294f;--ink:#f5ecd6;--mute:#c3c4c8;--line:rgba(233,196,106,.28)}'+
  '#itaBas>.sec.alg{margin:0!important;max-width:none!important;padding:0 16px!important;border:1px solid rgba(233,196,106,.4);border-radius:14px;background:rgba(245,236,214,.07);color:#f5ecd6}#itaBas>.sec.alg.ouv{grid-column:1/-1;padding-bottom:20px!important;background:#0f2446}'+
  '#itaBas>.sec.alg>h2{border:0!important;font-size:20px!important;color:#f5ecd6!important}#itaBas>.sec.alg.ouv>h2{font-size:24px!important;border-bottom:1px solid rgba(233,196,106,.28)!important}'+
- '#itaBas>.sec.alg>h2 button{flex-wrap:wrap;gap:0 8px;min-height:72px;align-content:center;color:inherit!important}#itaBas>.sec.alg:hover:not(.ouv){background:rgba(233,196,106,.13)}'+
- '#itaBas>.sec.alg>h2 button::before{content:attr(data-bs);order:9;flex:0 0 100%;font:400 13.5px/1.4 Inter,system-ui,sans-serif;color:#c9c8c4;padding-left:28px;margin-top:3px}'+
+ '#itaBas>.sec.alg>h2 button{display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;align-items:center;gap:0 8px;min-height:72px;align-content:center;color:inherit!important}#itaBas>.sec.alg>h2 button>span:first-child{grid-area:1/1}#itaBas>.sec.alg>h2 button::after{grid-area:1/4;margin:0 6px 0 4px}'+
+ '#itaBas>.sec.alg>h2 button .spPill,#pour-vous .pv>h2 .pvn{grid-area:1/3;margin:0;padding:4px 10px;border-radius:20px;background:#0b1d3a;color:#e9c46a;font:700 13px/1.3 Inter,system-ui,sans-serif;letter-spacing:0;opacity:1;white-space:nowrap}#pour-vous .pv>h2 .pvn{margin-left:auto}#pour-vous .pv>h2 button:has(.pvn)::after{margin-left:2px!important;margin-right:6px}#itaBas>.sec.alg:hover:not(.ouv){background:rgba(233,196,106,.13)}'+
+ '#itaBas>.sec.alg>h2 button::before{content:attr(data-bs);grid-area:2/1/3/-1;font:400 13.5px/1.4 Inter,system-ui,sans-serif;color:#c9c8c4;padding-left:28px;margin-top:3px}'+
  '#itaBas .algx,#itaBas h3,#itaBas .lead{color:#f5ecd6}#itaBas .dur summary{color:#e9c46a}'+
  '#itaBas li .h{color:#e9c46a!important}#itaBas .leaflet-bar a,#itaBas .leaflet-bar a span{color:#0b1d3a!important}#itaBas #sport h4{color:#f5ecd6!important}#itaBas #sport .spg button,#itaBas #sport .spc{color:#f5ecd6!important}.sqs-code-container .mita>footer.ft{padding-bottom:58px!important}'+
  '.mita>footer.ft{margin-top:0!important;background:#0b1d3a;border-top:1px solid rgba(233,196,106,.22)}'+
- '@media(min-width:701px){#itaBas{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(min-width:1000px){#itaBas{grid-template-columns:repeat(3,minmax(0,1fr));padding-left:max(20px,calc((100% - 1200px)/2));padding-right:max(20px,calc((100% - 1200px)/2))}}';
+ '@media(max-width:430px){#itaBas{padding-left:14px;padding-right:14px}#itaBas>.sec.alg{padding:0 12px!important}#itaBas>.sec.alg:not(.ouv)>h2{font-size:18.5px!important}}@media(min-width:701px){#itaBas{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(min-width:1000px){#itaBas{grid-template-columns:repeat(3,minmax(0,1fr));padding-left:max(20px,calc((100% - 1200px)/2));padding-right:max(20px,calc((100% - 1200px)/2))}}';
  document.head.appendChild(s);range();var tm=0;
  new MutationObserver(function(){clearTimeout(tm);tm=setTimeout(range,60)}).observe(m,{childList:true,subtree:true});return true}
 var n=0;(function essai(){if(!go()&&++n<60)setTimeout(essai,200)})();
