@@ -83,7 +83,7 @@ p = rep(p, 'const _ra=renderAll;renderAll=function(){_ra();renderPV()};', "windo
 p = sub(r"const LIVE=\[[^\]]*\]\.concat\(.*?\);try", "const LIVE=['lille'];try", p)
 p = rep(p, "fetch(BASE+'data/live/'+m+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null)", "fetch('/data/live/mel.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{places:{},events:[]}).then(window.itaAJ)")
 p = rep(p, "location.pathname+(m==='lille'?", "location.pathname.replace(/index\\.html$/,'')+(m==='lille'?")
-fin = ''.join(f'<script src="{x}" defer></script>\n' for x in ('recherche_haut.js', '/data/guide/recherche.js', 'recherche_tout.js', '/data/guide/duree.js', '/data/guide/autour.js', '/data/guide/adresses.js', '/data/guide/filtre_lieux.js', '/data/guide/allege.js'))
+fin = ''.join(f'<script src="{x}" defer></script>\n' for x in ('recherche_haut.js', '/data/guide/recherche.js', 'recherche_tout.js', '/data/guide/fin_en_cours.js', '/data/guide/duree.js', '/data/guide/autour.js', '/data/guide/adresses.js', '/data/guide/filtre_lieux.js', '/data/guide/allege.js'))
 # 22/12/2026 : listes réduites et bas de page du guide (reduit.js, bas.js), adresse renouvelée toutes les 2 minutes
 fin += "<script>['reduit','bas'].forEach(function(f){var s=document.createElement('script');s.src='/data/guide/'+f+'.js?t='+Math.floor(Date.now()/12e4);s.async=true;document.head.appendChild(s)})</script>\n"
 p = rep(p, '<!--GUIDE:END-->', '<!--GUIDE:END-->\n' + fin)
