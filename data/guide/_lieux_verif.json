@@ -20104,6 +20104,148 @@
    "score": 1.0,
    "etat": "ok",
    "sig": "Downtown Brooklyn|40.69220|-73.98570"
+  },
+  "ny_pru": {
+   "nom": "Prudential Center",
+   "quartier": "newark",
+   "point": [
+    40.7335,
+    -74.1711
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Prudential Center",
+    40.73343,
+    -74.171148,
+    "photon",
+    "Newark"
+   ],
+   "ecart_m": 9,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Prudential Center|40.73350|-74.17110"
+  },
+  "ny_njpac": {
+   "nom": "New Jersey Performing Arts Center (NJPAC)",
+   "quartier": "newark",
+   "point": [
+    40.7398,
+    -74.1676
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "New Jersey Performing Arts Center",
+    40.740214,
+    -74.167388,
+    "photon",
+    "Newark"
+   ],
+   "ecart_m": 49,
+   "score": 0.8,
+   "etat": "ok",
+   "sig": "New Jersey Performing Arts Center (NJPAC)|40.73980|-74.16760"
+  },
+  "ny_metlife": {
+   "nom": "MetLife Stadium",
+   "quartier": "rutherford",
+   "point": [
+    40.8135,
+    -74.0745
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "MetLife Stadium",
+    40.813507,
+    -74.074344,
+    "photon",
+    "East Rutherford"
+   ],
+   "ecart_m": 13,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "MetLife Stadium|40.81350|-74.07450"
+  },
+  "ny_ubs": {
+   "nom": "UBS Arena",
+   "quartier": "longisland",
+   "point": [
+    40.7118,
+    -73.7259
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "UBS Arena",
+    40.711694,
+    -73.725923,
+    "photon",
+    "Floral Park"
+   ],
+   "ecart_m": 12,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "UBS Arena|40.71180|-73.72590"
+  },
+  "ny_jones": {
+   "nom": "Northwell at Jones Beach Theater",
+   "quartier": "longisland",
+   "point": [
+    40.6012,
+    -73.5063
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Jones Beach Theater",
+    40.60121,
+    -73.502713,
+    "nominatim",
+    ""
+   ],
+   "ecart_m": 303,
+   "score": 0.6,
+   "etat": "à vérifier",
+   "raison": "nom approchant seulement",
+   "sig": "Northwell at Jones Beach Theater|40.60120|-73.50630"
+  },
+  "ny_citycenter": {
+   "nom": "New York City Center",
+   "quartier": "midtown",
+   "point": [
+    40.7638,
+    -73.9794
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "New York City Center",
+    40.763935,
+    -73.97946,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 16,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "New York City Center|40.76380|-73.97940"
+  },
+  "ny_92": {
+   "nom": "92NY (92nd Street Y)",
+   "quartier": "ues",
+   "point": [
+    40.7829,
+    -73.9527
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "92nd Street",
+    40.767941,
+    -73.878146,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 6494,
+   "score": 0.67,
+   "etat": "à vérifier",
+   "raison": "plusieurs lieux possibles",
+   "sig": "92NY (92nd Street Y)|40.78290|-73.95270"
   }
  }
 }
