@@ -19596,6 +19596,99 @@
    "score": 1.0,
    "etat": "ok",
    "sig": "New York Aquarium|40.57430|-73.97500"
+  },
+  "ny_indus": {
+   "nom": "Industry City",
+   "quartier": "bayridge",
+   "point": [
+    40.656,
+    -74.0075
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Industry City",
+    40.656683,
+    -74.007265,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 79,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Industry City|40.65600|-74.00750"
+  },
+  "ny_bxm": {
+   "nom": "The Bronx Museum",
+   "quartier": "bronx",
+   "point": [
+    40.831,
+    -73.9197
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Bronx Museum of the Arts",
+    40.831091,
+    -73.919947,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 23,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "The Bronx Museum|40.83100|-73.91970"
+  },
+  "ny_bdc": {
+   "nom": "Bronx Documentary Center",
+   "quartier": "bronx",
+   "point": [
+    40.8169,
+    -73.918
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "Bronx Documentary Center",
+    40.818032,
+    -73.918658,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 138,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Bronx Documentary Center|40.81690|-73.91800"
+  },
+  "ny_lehman": {
+   "nom": "Lehman College Art Gallery",
+   "quartier": "bronx",
+   "point": [
+    40.8733,
+    -73.8942
+   ],
+   "vu": "2026-12-22",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Music Building, 2921 Paul Avenue, New York",
+   "sig": "Lehman College Art Gallery|40.87330|-73.89420"
+  },
+  "ny_noguchi": {
+   "nom": "The Noguchi Museum",
+   "quartier": "lic",
+   "point": [
+    40.7669,
+    -73.9377
+   ],
+   "vu": "2026-12-22",
+   "osm": [
+    "The Noguchi Museum",
+    40.76699,
+    -73.937607,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 13,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "The Noguchi Museum|40.76690|-73.93770"
   }
  }
 }
