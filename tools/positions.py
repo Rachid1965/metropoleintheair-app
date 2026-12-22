@@ -3,7 +3,7 @@ Complète lat/lon vides dans data/guide/_restos_semaine.json et _hotels.json à 
 France : Géoplateforme (Base Adresse Nationale, numéro exact exigé) ; ailleurs : Nominatim (OpenStreetMap).
 Ne modifie jamais une position existante ; refuse un point à plus de 6 km du quartier (12 km pour les communes) ou incertain.
 Lancé par lieux.yml à chaque changement des données et chaque nuit (le réseau est fermé dans les sessions Claude)."""
-import json, math, re, sys, time, urllib.parse, urllib.request
+import json, math, re, unicodedata, sys, time, urllib.parse, urllib.request
 from pathlib import Path
 D = Path(__file__).resolve().parents[1] / 'data' / 'guide'
 VILLE = {'londres': 'London, United Kingdom', 'bruxelles': 'Bruxelles, Belgique', 'newyork': 'New York, NY, USA', 'paris': 'Paris', 'lyon': 'Lyon', 'strasbourg': 'Strasbourg', 'nantes': 'Nantes', 'toulouse': 'Toulouse', 'bordeaux': 'Bordeaux', 'montpellier': 'Montpellier'}
@@ -13,6 +13,12 @@ def get(u):
     with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=25) as r: return json.load(r)
 def km(a, b, c, d):
     t = math.pi / 180; return math.hypot((d - b) * t * math.cos((a + c) / 2 * t), (c - a) * t) * 6371
+def mots(s):
+    s = ''.join(x for x in unicodedata.normalize('NFD', s.lower().replace('œ', 'oe')) if not unicodedata.combining(x))
+    return {w for w in re.findall(r'[a-z]{3,}', s)} - {'rue', 'avenue', 'boulevard', 'place', 'quai', 'cours', 'allee', 'allees', 'route', 'chemin', 'passage', 'impasse', 'chaussee', 'square', 'street', 'road', 'des', 'les', 'the', 'bis', 'ter', 'saint', 'sainte'}
+def bonne_rue(adr, lu):
+    """le nom de la rue demandée doit se retrouver dans le résultat (« rue Durantin, Montmartre » ne doit pas donner la rue Montmartre)"""
+    a = mots(adr.split(',')[0]); return not a or len(a & mots(lu)) >= max(1, len(a) - 1)
 def cherche(ed, adr, c, comm):
     adr = re.sub(r'\s*\(.*\)$', '', adr); num = re.match(r'\s*(\d+)', adr); mx = 12 if comm else 6
     villes = [c[0]] if comm else [VILLE[ed]] if ed in HORS else [c[0], VILLE.get(ed, '')]
@@ -23,12 +29,12 @@ def cherche(ed, adr, c, comm):
             for r in get('https://nominatim.openstreetmap.org/search?' + urllib.parse.urlencode({'q': q, 'format': 'jsonv2', 'limit': 3, 'addressdetails': 1})):
                 la, lo = float(r['lat']), float(r['lon'])
                 if num and not str(r.get('address', {}).get('house_number', '')).startswith(num[1]): continue
-                if km(la, lo, c[1], c[2]) <= mx: return la, lo
+                if km(la, lo, c[1], c[2]) <= mx and bonne_rue(adr, r.get('display_name', '')): return la, lo
         else:
             for r in get('https://data.geopf.fr/geocodage/search?' + urllib.parse.urlencode({'q': q, 'limit': 3, 'lat': c[1], 'lon': c[2]})).get('features', []):
                 p = r['properties']; lo, la = r['geometry']['coordinates'][:2]
                 if p.get('score', 0) < .55 or (num and p.get('type') != 'housenumber') or p.get('type') == 'municipality': continue
-                if km(la, lo, c[1], c[2]) <= mx: return la, lo
+                if km(la, lo, c[1], c[2]) <= mx and bonne_rue(adr, str(p.get('street') or p.get('name') or '')): return la, lo
     return None
 def main():
     for nom in ('_restos_semaine', '_hotels'):
