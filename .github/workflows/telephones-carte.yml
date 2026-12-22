@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 150
     env:
-      OSM_LOCAL: ${{ runner.temp }}/osmloc
+      OSM_LOCAL: /tmp/osmloc
       DATATOURISME_KEY: ${{ secrets.DATATOURISME_KEY }}
     steps:
       - uses: actions/checkout@v4
