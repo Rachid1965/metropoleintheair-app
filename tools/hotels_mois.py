@@ -40,5 +40,10 @@ for a in avert: print('ATTENTION', a)
 if err: sys.exit('ERREUR, rien écrit :\n' + '\n'.join(err))
 for e, C in N.items():
     H[e] = {'mois': mois, 'C': {q: [[r['nom'], r['adresse'], r['fr'], r['en'], r['nl'], r['de'], r['es'], r.get('lat'), r.get('lon'), r.get('site') or ''] for r in C[q]] for q in Q[e] if C.get(q)}}
+# adresses demandées par Christophe (_hotels_permanents.json) : toujours présentes, après celles du mois
+for e, C in json.loads((D / '_hotels_permanents.json').read_text('utf-8')).items():
+    if e in H:
+        for q, l in C.items():
+            v = H[e]['C'].setdefault(q, []); v.extend(r for r in l if r[0] not in {x[0] for x in v})
 F.write_text(json.dumps(H, ensure_ascii=False, indent=1), 'utf-8')
 print('Enregistré (%s) : %s' % (mois, ', '.join('%s %d' % (e, sum(map(len, H[e]['C'].values()))) for e in N)))

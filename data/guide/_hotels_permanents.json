@@ -1,0 +1,32 @@
+{
+ "_regle": "Adresses demandées par Christophe : gardées à chaque renouvellement du mois, en plus des 4 par quartier (tools/hotels_mois.py). 11e valeur : commune, si elle n'est pas celle du quartier.",
+ "lille": {
+  "roubaix": [
+   [
+    "Maison Mimerel",
+    "7 rue Mimerel",
+    "Chambres et suites dans une demeure historique avec jardin, à quelques minutes à pied de La Piscine.",
+    "Rooms and suites in a historic house with a garden, a few minutes’ walk from La Piscine museum.",
+    "Kamers en suites in een historisch pand met tuin, op enkele minuten lopen van museum La Piscine.",
+    "Zimmer und Suiten in einem historischen Haus mit Garten, wenige Gehminuten vom Museum La Piscine.",
+    "Habitaciones y suites en una casa histórica con jardín, a pocos minutos a pie del museo La Piscine.",
+    50.691053,
+    3.166981,
+    "https://colodge.fr/maisons/maison-mimerel/"
+   ],
+   [
+    "Château de Courcelette",
+    "17 rue César-Parent",
+    "Quatre chambres d’hôtes dans une demeure de 1700, avec jardin et parking gratuit, entre Hem et Roubaix.",
+    "Four B&B rooms in a house dating from 1700, with a garden and free parking, between Hem and Roubaix.",
+    "Vier gastenkamers in een huis uit 1700, met tuin en gratis parking, tussen Hem en Roubaix.",
+    "Vier Gästezimmer in einem Haus von 1700, mit Garten und kostenlosem Parkplatz, zwischen Hem und Roubaix.",
+    "Cuatro habitaciones de huéspedes en una casa de 1700, con jardín y aparcamiento gratuito, entre Hem y Roubaix.",
+    50.665431,
+    3.209337,
+    "",
+    "Lannoy"
+   ]
+  ]
+ }
+}

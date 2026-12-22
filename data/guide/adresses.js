@@ -29,9 +29,9 @@ function nomq(q){var t=window.itaTER&&window.itaTER[q],C=(data(S.m)||{}).C||{};r
 function comm(){var d=data(S.m)||{};return S.m==='lille'||!!(d.meta&&d.meta.comm)}
 /* adresses de la rubrique : {n,a,t,la,lo,ap (position du quartier seulement),q,s} */
 function liste(id){var d=data(S.m),C=d&&d.C||{},k=2+LI.indexOf(L),out=[],src=null;
- function add(q,r,txt,la,lo,site){if(!C[q])return;var ok=typeof la==='number'&&typeof lo==='number';out.push({n:r[0],a:r[1],t:txt,la:ok?la:C[q][1],lo:ok?lo:C[q][2],ap:!ok,q:q,s:site})}
+ function add(q,r,txt,la,lo,site,co){if(!C[q])return;var ok=typeof la==='number'&&typeof lo==='number';out.push({n:r[0],a:r[1],t:txt,la:ok?la:C[q][1],lo:ok?lo:C[q][2],ap:!ok,q:q,s:site,co:co})}
  if(id==='dodo')src=HOT&&HOT[S.m];else{src=RS&&RS[S.m];var i=ISO();if(src&&src.suivante&&i>=src.suivante.du)src=src.suivante;if(src&&(src.au<i||src.apercu))src=null}
- if(src)Object.keys(C).forEach(function(q){(src.C[q]||[]).forEach(function(r){add(q,r,r[k]||r[2],r[7],r[8],r[9])})});
+ if(src)Object.keys(C).forEach(function(q){(src.C[q]||[]).forEach(function(r){add(q,r,r[k]||r[2],r[7],r[8],r[9],r[10])})});
  else if(id==='eat')Object.keys(d&&d.R||{}).forEach(function(q){d.R[q].forEach(function(r){add(q,r,TT(r[2]),r[3],r[4])})});
  return out}
 /* paliers utiles : chacun ajoute au moins une adresse ; le dernier est toute la métropole */
@@ -39,7 +39,7 @@ function paliers(l){var p=[],n=0;if(S.mode==='q'){n=l.filter(function(x){return 
  PAL.forEach(function(r){var c=l.filter(function(x){return x.z||x.d<=r}).length;if(c>n&&c<l.length&&(p.length||c>=3)){p.push({r:r,n:c});n=c}});
  if(S.mode==='q'&&p.length&&p[0].n>6&&p[0].r>0)p.unshift({r:l[3].d+1e-6,n:4});p.push({r:-1,n:l.length});if(p.length>1&&p[p.length-2].n===l.length)p.splice(p.length-2,1);return p}
 function ligne(x,near,seul){var ville=window.itaVILLE?window.itaVILLE(x.q,S.m,data(S.m)):nomq(x.q);
- return '<p><b>'+X(x.n)+'</b> – '+(near?'<span class="vadk">'+(x.ap?'≈ ':'')+fk(x.d)+'</span> · ':'')+X(x.a)+(seul&&x.z?'':', '+X(nomq(x.q)))+'. '+X(x.t)+(x.s?' <a class="go" target="_blank" rel="noopener" href="'+X(x.s)+'">'+TX[L].site+'</a>':'')+' <a class="go" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&travelmode=transit&destination='+encodeURIComponent(x.n+', '+String(x.a).replace(/\s*\(.*\)$/,'')+', '+ville)+'">'+TX[L].go+'</a></p>'}
+ return '<p><b>'+X(x.n)+'</b> – '+(near?'<span class="vadk">'+(x.ap?'≈ ':'')+fk(x.d)+'</span> · ':'')+X(x.a)+(x.co?', '+X(x.co):seul&&x.z?'':', '+X(nomq(x.q)))+'. '+X(x.t)+(x.s?' <a class="go" target="_blank" rel="noopener" href="'+X(x.s)+'">'+TX[L].site+'</a>':'')+' <a class="go" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&travelmode=transit&destination='+encodeURIComponent(x.n+', '+String(x.a).replace(/\s*\(.*\)$/,'')+', '+(x.co?x.co+', France':ville))+'">'+TX[L].go+'</a></p>'}
 function vue(id){var box=$(id);if(!box)return;var v=$('vad-'+id),l=liste(id);
  if(!l.length){if(v)v.remove();box.classList.remove('vadOn');return}
  if(!v){v=document.createElement('div');v.id='vad-'+id;v.className='vad';box.parentNode.insertBefore(v,box.nextSibling);

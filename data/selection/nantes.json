@@ -131,8 +131,8 @@
        "de": "Café-Restaurant mit Terrasse: täglich wechselnde Saisonkarte, Teller zum Teilen und Weine aus der Region. Preiswert.",
        "es": "Café-restaurante con terraza: pizarra de temporada que cambia a diario, platos para compartir y vinos locales. Asequible."
       },
-      "lat": null,
-      "lon": null
+      "lat": 47.206792,
+      "lon": -1.550381
      }
     ]
    ],
@@ -255,8 +255,8 @@
        "de": "Feine französische Küche mit frischen Produkten und über dreihundert Flaschen im Keller.",
        "es": "Cocina francesa refinada con producto fresco y más de trescientas botellas en bodega."
       },
-      "lat": null,
-      "lon": null
+      "lat": 47.242162,
+      "lon": -1.595495
      },
      {
       "n": "Les Pieds Sous la Table",
@@ -268,8 +268,8 @@
        "de": "Restaurant mit französischer Küche an der Place de la Révolution-Française.",
        "es": "Restaurante de cocina francesa, en la Place de la Révolution-Française."
       },
-      "lat": null,
-      "lon": null
+      "lat": 47.228924,
+      "lon": -1.605724
      }
     ]
    ],
@@ -286,8 +286,8 @@
        "de": "Café-Restaurant mit französischer Küche und Terrasse.",
        "es": "Café-restaurante de cocina francesa, con terraza."
       },
-      "lat": null,
-      "lon": null
+      "lat": 47.189986,
+      "lon": -1.547261
      }
     ]
    ]
@@ -309,8 +309,8 @@
        "de": "Vier-Sterne-Hotel mit 46 Zimmern in einem Gebäude des 20. Jahrhunderts am Cours des 50 Otages, mit Bar. Auswahl des Guide Michelin.",
        "es": "Hotel de cuatro estrellas con 46 habitaciones en un edificio del siglo XX, en el Cours des 50 Otages, con bar. Selección de la Guía Michelin."
       },
-      "lat": null,
-      "lon": null,
+      "lat": 47.216899,
+      "lon": -1.556571,
       "site": "https://www.hotel-laperouse.fr/fr/"
      },
      {
@@ -337,8 +337,8 @@
        "de": "Drei-Sterne-Hotel im Viertel Graslin mit Aufzug und Fahrradstellplatz. Labels Green Key und Accueil Vélo.",
        "es": "Hotel de tres estrellas en el barrio de Graslin, con ascensor y aparcamiento para bicicletas. Sellos Green Key y Accueil Vélo."
       },
-      "lat": null,
-      "lon": null,
+      "lat": 47.21196,
+      "lon": -1.564438,
       "site": "https://www.hotelvoltaireoperanantes.com/"
      }
     ]
@@ -356,8 +356,8 @@
        "de": "Vier-Sterne-Hotel gegenüber dem Schloss der Herzöge der Bretagne, mit Fitnessraum und Sauna. Auswahl des Guide Michelin.",
        "es": "Hotel de cuatro estrellas frente al castillo de los duques de Bretaña, con gimnasio y sauna. Selección de la Guía Michelin."
       },
-      "lat": null,
-      "lon": null,
+      "lat": 47.216421,
+      "lon": -1.551713,
       "site": "https://www.okkohotels.com/en"
      },
      {
@@ -370,8 +370,8 @@
        "de": "Vier-Sterne-Hotel in einer ehemaligen Kapelle aus dem 19. Jahrhundert nahe dem Jardin des Plantes, mit Spa. Auswahl des Guide Michelin.",
        "es": "Hotel de cuatro estrellas en una antigua capilla del siglo XIX, cerca del Jardin des Plantes, con spa. Selección de la Guía Michelin."
       },
-      "lat": null,
-      "lon": null,
+      "lat": 47.219878,
+      "lon": -1.541239,
       "site": "http://www.sozohotel.fr/en/"
      },
      {
@@ -384,8 +384,8 @@
        "de": "2025 vollständig renoviertes Drei-Sterne-Hotel mit Klimaanlage und Gemeinschaftslounge. Kein Aufzug.",
        "es": "Hotel de tres estrellas totalmente renovado en 2025, con aire acondicionado y salón común. Sin ascensor."
       },
-      "lat": null,
-      "lon": null
+      "lat": 47.217558,
+      "lon": -1.544565
      }
     ]
    ],
@@ -402,8 +402,8 @@
        "de": "Hotelzimmer und Schlafsäle mit Restaurant, Bar und Terrasse. Gesicherter Fahrradraum zwei Minuten entfernt.",
        "es": "Habitaciones de hotel y dormitorios compartidos, con restaurante, bar y terraza. Local seguro para bicicletas a dos minutos."
       },
-      "lat": null,
-      "lon": null,
+      "lat": 47.204148,
+      "lon": -1.564819,
       "site": "https://www.eklohotels.com/nantes"
      },
      {
@@ -416,8 +416,8 @@
        "de": "Vier-Sterne-Aparthotel mit Kitchenettes, Bar und Terrasse. Überdachter Parkplatz gegen Gebühr.",
        "es": "Apartahotel de cuatro estrellas con cocina pequeña, bar y terraza. Aparcamiento cubierto de pago."
       },
-      "lat": null,
-      "lon": null
+      "lat": 47.207814,
+      "lon": -1.539544
      }
     ]
    ],
@@ -505,8 +505,8 @@
        "de": "2021 erbautes Drei-Sterne-Hotel mit 79 klimatisierten Zimmern, Bar und Terrasse. Kostenloser Parkplatz.",
        "es": "Hotel de tres estrellas construido en 2021, con 79 habitaciones climatizadas, bar y terraza. Aparcamiento gratuito."
       },
-      "lat": null,
-      "lon": null
+      "lat": 47.160135,
+      "lon": -1.540852
      },
      {
       "n": "ibis budget Nantes Rezé Aéroport",

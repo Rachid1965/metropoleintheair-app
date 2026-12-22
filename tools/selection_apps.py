@@ -29,6 +29,9 @@ for cle,c in L.items():
     Q=c['zones']
     if Q=='toutes':Q=[[k,v[0],v[0]] for k,v in lire(D/'guide'/(e+'.json'))['C'].items()]
     j={'source':'guide '+e,'manger':{'du':r['du'],'au':r['au'],'Z':zones(r['C'],Q)},'dormir':{'mois':H[e]['mois'],'Z':zones(H[e]['C'],Q)}}
+    for k,P in c.get('en_plus',{}).items():  # déjà dans le guide : gardées une seule fois, à la place prévue ici
+        noms={x['n'] for _,l in P for x in l}
+        for z in j[k]['Z']:z[1][:]=[x for x in z[1] if x['n'] not in noms]
     for k,P in c.get('en_plus',{}).items():  # adresses propres à l'appli, en plus de celles du guide
         for titre,l in P:
             z=next((z for z in j[k]['Z'] if z[0]==titre),None)

@@ -17,8 +17,8 @@
        "de": "Marktfrische Saisonküche, alles hausgemacht, mit Weinen aus der Region, in der Altstadt (Écusson). Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen, mittwochs nur abends.",
        "es": "Cocina de temporada de mercado, todo casero y vinos de la región, en el casco antiguo (Écusson). Bib Gourmand de la Guía Michelin. Cierra domingo y lunes; el miércoles solo cena."
       },
-      "lat": null,
-      "lon": null
+      "lat": 43.610371,
+      "lon": 3.875523
      },
      {
       "n": "La Canourgue",
@@ -183,8 +183,8 @@
        "de": "Kleines Charmehotel in einem Stadtpalais von 1777 in einer Fußgängerstraße des Écusson, nahe dem Musée Fabre.",
        "es": "Pequeño hotel con encanto en un palacete de 1777, en una calle peatonal del Écusson, cerca del museo Fabre."
       },
-      "lat": null,
-      "lon": null
+      "lat": 43.61174,
+      "lon": 3.878239
      },
      {
       "n": "Mas de Lafeuillade",
@@ -196,8 +196,8 @@
        "de": "Familienvilla im italienischen Stil, heute Gästehaus und Bistro, mit Fahrrädern für den Weg ins Zentrum. Auswahl des Guide Michelin.",
        "es": "Villa familiar de estilo italiano convertida en casa de huéspedes y bistró, con bicicletas para ir al centro. Selección de la Guía Michelin."
       },
-      "lat": null,
-      "lon": null
+      "lat": 43.607673,
+      "lon": 3.903294
      },
      {
       "n": "Hôtel Oceania Le Métropole",
@@ -209,8 +209,8 @@
        "de": "Vier-Sterne-Hotel zwischen dem Bahnhof Saint-Roch und der Place de la Comédie, mit Saisonpool und Garten.",
        "es": "Hotel de 4 estrellas entre la estación Saint-Roch y la plaza de la Comédie, con piscina de temporada y jardín."
       },
-      "lat": null,
-      "lon": null
+      "lat": 43.606637,
+      "lon": 3.88038
      }
     ]
    ],
@@ -227,8 +227,8 @@
        "de": "17 Hektar großes Weingut vor den Toren Montpelliers, Loftzimmer, Spa und Restaurant. Ein Michelin-Schlüssel.",
        "es": "Finca vinícola de 17 hectáreas a las puertas de Montpellier, habitaciones tipo loft, spa y restaurante. Una Llave Michelin."
       },
-      "lat": null,
-      "lon": null
+      "lat": 43.625149,
+      "lon": 3.921618
      }
     ]
    ],
@@ -245,8 +245,8 @@
        "de": "Umweltbewusstes Hotel in einem 50 Hektar großen Park, regionale Küche im Slow-Food-Geist. Zwei Michelin-Schlüssel.",
        "es": "Hotel ecorresponsable en un parque de 50 hectáreas, cocina local de espíritu Slow Food. Dos Llaves Michelin."
       },
-      "lat": null,
-      "lon": null,
+      "lat": 43.596828,
+      "lon": 3.814579,
       "site": "https://www.domainedebiar.com/"
      }
     ]
@@ -282,8 +282,8 @@
        "de": "Fünf-Sterne-Hotel direkt am Strand zwischen Palavas und Carnon, mit Sportbecken und Privatstrand. Auswahl des Guide Michelin. Geöffnet bis 3. Januar.",
        "es": "Hotel de 5 estrellas a pie de playa entre Palavas y Carnon, con piscina de nado y playa privada. Selección de la Guía Michelin. Abierto hasta el 3 de enero."
       },
-      "lat": null,
-      "lon": null,
+      "lat": 43.541341,
+      "lon": 3.968872,
       "site": "https://www.plagepalace.com/"
      }
     ]
@@ -301,8 +301,8 @@
        "de": "2024 renoviertes Drei-Sterne-Hotel am Hafen von Carnon, 300 m vom Strand, mit Pool.",
        "es": "Hotel de 3 estrellas renovado en 2024 en el puerto de Carnon, a 300 m de la playa, con piscina."
       },
-      "lat": null,
-      "lon": null
+      "lat": 43.545745,
+      "lon": 3.973836
      }
     ]
    ],
@@ -319,8 +319,8 @@
        "de": "Fünf-Sterne-Hotel am Strand im modernistischen Geist von La Grande-Motte, mit Beachclub. Auswahl des Guide Michelin.",
        "es": "Hotel de 5 estrellas en la playa, con el espíritu modernista de La Grande-Motte y club de playa. Selección de la Guía Michelin."
       },
-      "lat": null,
-      "lon": null
+      "lat": 43.556694,
+      "lon": 4.098932
      },
      {
       "n": "Golf Hôtel",
@@ -332,8 +332,8 @@
        "de": "Vier-Sterne-Hotel im Pinienwald zwischen Golfplatz und Wassersportbasis Ponant, mit beheiztem Pool.",
        "es": "Hotel de 4 estrellas en el pinar, entre el golf y la base náutica del Ponant, con piscina climatizada."
       },
-      "lat": null,
-      "lon": null
+      "lat": 43.569,
+      "lon": 4.103612
      },
      {
       "n": "Hôtel Europe",
@@ -345,8 +345,8 @@
        "de": "Drei-Sterne-Hotel im Zentrum, nahe Kongresszentrum und Casino, mit Saisonpool.",
        "es": "Hotel de 3 estrellas en el centro, a dos pasos del palacio de congresos y del casino, con piscina de temporada."
       },
-      "lat": null,
-      "lon": null
+      "lat": 43.562836,
+      "lon": 4.081097
      }
     ]
    ]

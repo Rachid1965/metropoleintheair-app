@@ -29,7 +29,7 @@ function extra(q,v){
  var s=RS&&RS[m];if(s&&s.C)Object.keys(s.C).forEach(function(c){if(v&&!IN(c,v))return;s.C[c].forEach(function(r){if(ok([r[0],r[1],r[2],r[3],r[4],r[5],r[6],town(c),MOT].join(' ')))rest(c,r,r[2+k]||r[2])})});
  // hôtels
  var h=HOT&&HOT[m];if(h&&h.C)Object.keys(h.C).forEach(function(c){if(v&&!IN(c,v))return;h.C[c].forEach(function(r){if(!ok([r[0],r[1],r[2],r[3],r[4],r[5],r[6],town(c),'hotel hôtel chambre dormir'].join(' ')))return;
-  out.push('<li class="itx"><b>'+X(t[2])+X(r[0])+'</b><div class="m">'+X(r[1])+', '+X(town(c))+' · '+X(r[2+k]||r[2])+(r[9]?' <a class="go" target="_blank" rel="noopener" href="'+X(r[9])+'">'+X(t[5])+'</a>':'')+' <a class="go" target="_blank" rel="noopener" href="'+maps(r[0]+', '+r[1]+', '+town(c))+'">'+X(TT('↗ Y aller'))+'</a></div></li>')})});
+  out.push('<li class="itx"><b>'+X(t[2])+X(r[0])+'</b><div class="m">'+X(r[1])+', '+X(r[10]||town(c))+' · '+X(r[2+k]||r[2])+(r[9]?' <a class="go" target="_blank" rel="noopener" href="'+X(r[9])+'">'+X(t[5])+'</a>':'')+' <a class="go" target="_blank" rel="noopener" href="'+maps(r[0]+', '+r[1]+', '+(r[10]||town(c)))+'">'+X(TT('↗ Y aller'))+'</a></div></li>')})});
  // lieux (salles, musées…) avec le nombre de rendez-vous à venir
  var P=d.P||{},td=new Date().toISOString().slice(0,10),nb={};(d.E||[]).forEach(function(e){var a=String(e[0]);if((e[9]||a)>=td)nb[e[3]]=(nb[e[3]]||0)+1});
  Object.keys(P).filter(function(p){return (!v||IN(P[p][1],v))&&ok([P[p][0],town(P[p][1])].join(' '))}).slice(0,12).forEach(function(p){
