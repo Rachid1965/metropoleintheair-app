@@ -285,6 +285,19 @@
     "Parc zoologique et botanique",
     "JDS (jds.fr) : pour repérer, vérifier chez l'organisateur"
    ]
+  },
+  {
+   "cle": "london",
+   "nom": "LondonInTheAir",
+   "adresse": "https://rachid1965.github.io/london-app/ (en ligne le 23/12/2026 ; adresse prévue : london.metropoleintheair.com)",
+   "depot": "Rachid1965/london-app",
+   "donnees": "london",
+   "commune": "Londres",
+   "rayon_km": 40,
+   "etat": "agenda fabriqué par tools/ny_app.py à partir de l'édition Londres du guide : ajouter les événements dans data/guide/londres.json, pas dans data/ajouts",
+   "sources": [
+    "édition Londres du guide MetropoleInTheAir (data/guide/londres.json)"
+   ]
   }
  ]
 }

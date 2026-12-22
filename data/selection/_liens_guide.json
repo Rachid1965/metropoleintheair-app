@@ -250,5 +250,60 @@
     "New York"
    ]
   ]
+ },
+ "london": {
+  "edition": "londres",
+  "zones": [
+   [
+    "westend",
+    "West End, Soho, Covent Garden",
+    "London"
+   ],
+   [
+    "westminster",
+    "Westminster, South Bank",
+    "London"
+   ],
+   [
+    "city",
+    "City, Shoreditch",
+    "London"
+   ],
+   [
+    "southwark",
+    "Southwark, Bankside",
+    "London"
+   ],
+   [
+    "kensington",
+    "Kensington, Chelsea, Hyde Park",
+    "London"
+   ],
+   [
+    "camden",
+    "Camden, King’s Cross, Bloomsbury",
+    "London"
+   ],
+   [
+    "east",
+    "Stratford, Hackney",
+    "London"
+   ],
+   [
+    "greenwich",
+    "Greenwich, Docklands",
+    "London"
+   ],
+   [
+    "west",
+    "Notting Hill, Kew, Richmond",
+    "London"
+   ],
+   [
+    "wembley",
+    "Wembley",
+    "London"
+   ]
+  ]
  }
 }

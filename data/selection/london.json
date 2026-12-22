@@ -1,0 +1,734 @@
+{
+ "source": "guide londres",
+ "manger": {
+  "du": "2026-12-21",
+  "au": "2026-12-27",
+  "Z": [
+   [
+    "West End, Soho, Covent Garden",
+    [
+     {
+      "n": "Kiln",
+      "a": "58 Brewer Street, London",
+      "d": {
+       "fr": "Cuisine thaïe au feu de bois, à savourer au comptoir face aux cuisiniers. Sans réservation. Bib Gourmand du Guide Michelin.",
+       "en": "Thai cooking over fire, best enjoyed at the counter facing the chefs. No bookings. Michelin Guide Bib Gourmand.",
+       "nl": "Thais op houtvuur, het leukst aan de toog tegenover de koks. Reserveren kan niet. Bib Gourmand in de Michelingids.",
+       "de": "Thailändische Küche vom Feuer, am schönsten am Tresen vor den Köchen. Keine Reservierung. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina tailandesa al fuego, ideal en la barra frente a los cocineros. Sin reservas. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 51.5113695,
+      "lon": -0.1360059
+     },
+     {
+      "n": "Imad’s Syrian Kitchen",
+      "a": "2.14-2.16 Kingly Court, Carnaby Street, London",
+      "d": {
+       "fr": "Cuisine syrienne généreuse à partager : houmous, falafels et agneau fondant, au dernier étage de Kingly Court. Bib Gourmand du Guide Michelin.",
+       "en": "Generous Syrian sharing food: hummus, falafel and tender lamb, at the top of Kingly Court. Michelin Guide Bib Gourmand.",
+       "nl": "Gulle Syrische deelgerechten: hummus, falafel en mals lamsvlees, boven in Kingly Court. Bib Gourmand in de Michelingids.",
+       "de": "Großzügige syrische Gerichte zum Teilen: Hummus, Falafel und zartes Lamm, ganz oben im Kingly Court. Bib Gourmand im Guide Michelin.",
+       "es": "Generosa cocina siria para compartir: hummus, falafel y cordero tierno, en lo alto de Kingly Court. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 51.5125388,
+      "lon": -0.1387052
+     }
+    ]
+   ],
+   [
+    "Westminster, South Bank",
+    [
+     {
+      "n": "Anchor & Hope",
+      "a": "36 The Cut, London",
+      "d": {
+       "fr": "Pub animé près du théâtre Young Vic, avec une cuisine britannique rustique et copieuse. Sélection du Guide Michelin.",
+       "en": "Lively pub near the Young Vic theatre, serving rustic, hearty British cooking. Michelin Guide selection.",
+       "nl": "Levendige pub vlak bij het Young Vic-theater, met rustieke, stevige Britse keuken. Selectie van de Michelingids.",
+       "de": "Lebhafter Pub beim Young Vic Theatre mit rustikaler, herzhafter britischer Küche. Auswahl des Guide Michelin.",
+       "es": "Pub animado junto al teatro Young Vic, con cocina británica rústica y abundante. Selección de la Guía Michelin."
+      },
+      "lat": 51.5034152,
+      "lon": -0.1066414
+     },
+     {
+      "n": "Lasdun",
+      "a": "National Theatre, Upper Ground, London",
+      "d": {
+       "fr": "Brasserie du National Theatre, dans un décor de béton brut : cuisine britannique de saison et tourtes à partager. Sélection du Guide Michelin. Fermé dimanche.",
+       "en": "The National Theatre’s brasserie, amid raw concrete: seasonal British cooking and pies to share. Michelin Guide selection. Closed Sunday.",
+       "nl": "Brasserie van het National Theatre, tussen ruw beton: Britse seizoenskeuken en pasteien om te delen. Selectie van de Michelingids. Gesloten op zondag.",
+       "de": "Brasserie des National Theatre inmitten von Sichtbeton: saisonale britische Küche und Pies zum Teilen. Auswahl des Guide Michelin. Sonntag geschlossen.",
+       "es": "Brasserie del National Theatre, entre hormigón visto: cocina británica de temporada y pasteles salados para compartir. Selección de la Guía Michelin. Cerrado el domingo."
+      },
+      "lat": 51.50687,
+      "lon": -0.11409
+     },
+     {
+      "n": "The Cinnamon Club",
+      "a": "30-32 Great Smith Street, London",
+      "d": {
+       "fr": "Cuisine indienne contemporaine parmi les livres de l’ancienne bibliothèque de Westminster. Une table chic.",
+       "en": "Contemporary Indian cooking among the books of the old Westminster library. A smart address.",
+       "nl": "Hedendaagse Indiase keuken tussen de boeken van de oude bibliotheek van Westminster. Een chique adres.",
+       "de": "Moderne indische Küche zwischen den Büchern der alten Bibliothek von Westminster. Eine schicke Adresse.",
+       "es": "Cocina india contemporánea entre los libros de la antigua biblioteca de Westminster. Un lugar elegante."
+      },
+      "lat": null,
+      "lon": null
+     }
+    ]
+   ],
+   [
+    "City, Shoreditch",
+    [
+     {
+      "n": "St. JOHN Bread and Wine",
+      "a": "94-96 Commercial Street, London",
+      "d": {
+       "fr": "Cuisine britannique de saison à partager, abats compris, et madeleines cuites à la commande. Bib Gourmand du Guide Michelin.",
+       "en": "Seasonal British sharing plates, nose-to-tail cuts included, and madeleines baked to order. Michelin Guide Bib Gourmand.",
+       "nl": "Britse seizoensgerechten om te delen, ook met orgaanvlees, en versgebakken madeleines. Bib Gourmand in de Michelingids.",
+       "de": "Saisonale britische Teller zum Teilen, auch mit Innereien, dazu frisch gebackene Madeleines. Bib Gourmand im Guide Michelin.",
+       "es": "Platos británicos de temporada para compartir, casquería incluida, y magdalenas francesas recién horneadas. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 51.5196914,
+      "lon": -0.0743226
+     },
+     {
+      "n": "Smokestak",
+      "a": "35 Sclater Street, London",
+      "d": {
+       "fr": "Barbecue décontracté près de Brick Lane, connu pour sa poitrine de bœuf fumée toute la nuit. Bib Gourmand du Guide Michelin.",
+       "en": "Laid-back barbecue near Brick Lane, known for beef brisket smoked overnight. Michelin Guide Bib Gourmand.",
+       "nl": "Ongedwongen barbecue vlak bij Brick Lane, bekend om zijn runderborst die een nacht lang wordt gerookt. Bib Gourmand in de Michelingids.",
+       "de": "Lockeres Barbecue nahe der Brick Lane, bekannt für über Nacht geräucherte Rinderbrust. Bib Gourmand im Guide Michelin.",
+       "es": "Barbacoa informal cerca de Brick Lane, conocida por su pecho de ternera ahumado toda la noche. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 51.5236675,
+      "lon": -0.072901
+     },
+     {
+      "n": "Gunpowder Spitalfields",
+      "a": "11 White’s Row, London",
+      "d": {
+       "fr": "Petite salle indienne pleine de vie : assiettes à partager inspirées de recettes familiales, à prix doux. Bib Gourmand du Guide Michelin. Fermé dimanche.",
+       "en": "Small, buzzing Indian dining room: sharing plates inspired by family recipes, at gentle prices. Michelin Guide Bib Gourmand. Closed Sunday.",
+       "nl": "Klein, bruisend Indiaas restaurant: deelgerechten naar familierecepten, zacht geprijsd. Bib Gourmand in de Michelingids. Gesloten op zondag.",
+       "de": "Kleines, lebhaftes indisches Lokal: Teller zum Teilen nach Familienrezepten, zu günstigen Preisen. Bib Gourmand im Guide Michelin. Sonntag geschlossen.",
+       "es": "Pequeño y animado comedor indio: platos para compartir inspirados en recetas familiares, a buen precio. Bib Gourmand de la Guía Michelin. Cerrado el domingo."
+      },
+      "lat": 51.5182811,
+      "lon": -0.0747543
+     }
+    ]
+   ],
+   [
+    "Southwark, Bankside",
+    [
+     {
+      "n": "Padella",
+      "a": "6 Southwark Street, London",
+      "d": {
+       "fr": "Pâtes fraîches faites chaque matin, à petit prix, au bord de Borough Market. Venez tôt : la file est virtuelle. Bib Gourmand du Guide Michelin.",
+       "en": "Fresh pasta made every morning, at low prices, beside Borough Market. Come early to join the virtual queue. Michelin Guide Bib Gourmand.",
+       "nl": "Verse pasta, elke ochtend gemaakt en goedkoop, naast Borough Market. Kom vroeg voor de virtuele wachtrij. Bib Gourmand in de Michelingids.",
+       "de": "Jeden Morgen frisch gemachte Pasta zu kleinen Preisen, direkt am Borough Market. Früh kommen: Die Warteschlange ist virtuell. Bib Gourmand im Guide Michelin.",
+       "es": "Pasta fresca hecha cada mañana, a buen precio, junto a Borough Market. Ven pronto: la cola es virtual. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 51.505121,
+      "lon": -0.0898596
+     },
+     {
+      "n": "Kolae",
+      "a": "6 Park Street, London",
+      "d": {
+       "fr": "Cuisine du sud de la Thaïlande près de Borough Market : currys et petits plats à partager, menu végane possible. Bib Gourmand du Guide Michelin.",
+       "en": "Southern Thai cooking near Borough Market: curries and small plates to share, with a vegan set menu. Michelin Guide Bib Gourmand.",
+       "nl": "Zuid-Thaise keuken vlak bij Borough Market: curry’s en kleine deelgerechten, ook een veganistisch menu. Bib Gourmand in de Michelingids.",
+       "de": "Südthailändische Küche nahe Borough Market: Currys und kleine Teller zum Teilen, auch als veganes Menü. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina del sur de Tailandia cerca de Borough Market: currys y platillos para compartir, con menú vegano. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 51.5054308,
+      "lon": -0.091596
+     },
+     {
+      "n": "Akara",
+      "a": "Arch 208, 18 Stoney Street, London",
+      "d": {
+       "fr": "Saveurs d’Afrique de l’Ouest et du Brésil sous les arches : goûtez l’akara, beignet de haricots garni. Bib Gourmand du Guide Michelin.",
+       "en": "West African and Brazilian flavours under the arches: try the akara, a filled black-eyed pea fritter. Michelin Guide Bib Gourmand.",
+       "nl": "West-Afrikaanse en Braziliaanse smaken onder de spoorbogen: proef de akara, een gevulde bonenbeignet. Bib Gourmand in de Michelingids.",
+       "de": "Westafrikanische und brasilianische Aromen unter den Bahnbögen: Probieren Sie Akara, gefüllte Bohnenkrapfen. Bib Gourmand im Guide Michelin.",
+       "es": "Sabores de África Occidental y Brasil bajo los arcos: prueba el akara, un buñuelo de alubias relleno. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 51.5067203,
+      "lon": -0.0915221
+     }
+    ]
+   ],
+   [
+    "Kensington, Chelsea, Hyde Park",
+    [
+     {
+      "n": "Josephine Bouchon",
+      "a": "315 Fulham Road, London",
+      "d": {
+       "fr": "Bouchon lyonnais animé à Chelsea : vol-au-vent, grenouilles et plat du jour à prix raisonnable. Bib Gourmand du Guide Michelin.",
+       "en": "Lively Lyon-style bistro in Chelsea: vol-au-vent, frogs’ legs and a good-value dish of the day. Michelin Guide Bib Gourmand.",
+       "nl": "Levendige bouchon uit Lyon in Chelsea: vol-au-vent, kikkerbilletjes en een betaalbare dagschotel. Bib Gourmand in de Michelingids.",
+       "de": "Lebhaftes Lyoner Bistro in Chelsea: Vol-au-vent, Froschschenkel und ein preiswertes Tagesgericht. Bib Gourmand im Guide Michelin.",
+       "es": "Animado bistró lionés en Chelsea: vol-au-vent, ancas de rana y plato del día a buen precio. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 51.4866083,
+      "lon": -0.1795928
+     },
+     {
+      "n": "The Sea, The Sea",
+      "a": "243 Pavilion Road, London",
+      "d": {
+       "fr": "Poissonnerie et petite salle intime : poissons crus, marinés ou cuisinés, selon l’arrivage du jour. Sélection du Guide Michelin.",
+       "en": "Fishmonger and intimate dining room: raw, cured or cooked fish, changing daily. Michelin Guide selection.",
+       "nl": "Viswinkel met intieme eetzaal: rauwe, gepekelde of bereide vis, elke dag anders. Selectie van de Michelingids.",
+       "de": "Fischgeschäft mit kleinem Gastraum: Fisch roh, gebeizt oder gekocht, täglich wechselnd. Auswahl des Guide Michelin.",
+       "es": "Pescadería con comedor íntimo: pescado crudo, curado o cocinado, distinto cada día. Selección de la Guía Michelin."
+      },
+      "lat": 51.493592,
+      "lon": -0.158729
+     },
+     {
+      "n": "The Chalk Freehouse",
+      "a": "27 Tryon Street, London",
+      "d": {
+       "fr": "Pub gourmand moderne aux accents britanniques ; gardez une place pour le dessert inspiré du Chelsea bun. Sélection du Guide Michelin.",
+       "en": "Modern dining pub with a British accent; save room for the dessert based on a Chelsea bun. Michelin Guide selection.",
+       "nl": "Moderne eetpub met Britse inslag; hou plaats voor het dessert geïnspireerd op de Chelsea bun. Selectie van de Michelingids.",
+       "de": "Moderner Gastropub mit britischer Note; lassen Sie Platz für das Dessert nach Art des Chelsea Bun. Auswahl des Guide Michelin.",
+       "es": "Pub gastronómico moderno de acento británico; deja sitio para el postre inspirado en el Chelsea bun. Selección de la Guía Michelin."
+      },
+      "lat": null,
+      "lon": null
+     }
+    ]
+   ],
+   [
+    "Camden, King’s Cross, Bloomsbury",
+    [
+     {
+      "n": "Honey & Co",
+      "a": "54 Lamb’s Conduit Street, London",
+      "d": {
+       "fr": "Cuisine du Moyen-Orient à Bloomsbury, dans des salles claires : houmous, tajines et assiettes à partager. Sélection du Guide Michelin. Fermé dimanche.",
+       "en": "Middle Eastern cooking in bright Bloomsbury rooms: hummus, tagines and sharing plates. Michelin Guide selection. Closed Sunday.",
+       "nl": "Keuken uit het Midden-Oosten in lichte zalen in Bloomsbury: hummus, tajines en deelgerechten. Selectie van de Michelingids. Gesloten op zondag.",
+       "de": "Nahöstliche Küche in hellen Räumen in Bloomsbury: Hummus, Tajines und Teller zum Teilen. Auswahl des Guide Michelin. Sonntag geschlossen.",
+       "es": "Cocina de Oriente Medio en luminosas salas de Bloomsbury: hummus, tajines y platos para compartir. Selección de la Guía Michelin. Cerrado el domingo."
+      },
+      "lat": 51.5219433,
+      "lon": -0.1184051
+     },
+     {
+      "n": "Tamila King’s Cross",
+      "a": "8 Caledonian Road, London",
+      "d": {
+       "fr": "Adresse indienne décontractée près de la gare : dosas, currys et rotis, avec un bon choix végétarien.",
+       "en": "Relaxed Indian spot near the station: dosas, curries and rotis, with plenty for vegetarians.",
+       "nl": "Ongedwongen Indiaas adres vlak bij het station: dosa’s, curry’s en roti’s, met veel vegetarische keuze.",
+       "de": "Entspanntes indisches Lokal nahe dem Bahnhof: Dosas, Currys und Rotis, mit viel Auswahl für Vegetarier.",
+       "es": "Local indio informal junto a la estación: dosas, currys y rotis, con buena oferta vegetariana."
+      },
+      "lat": null,
+      "lon": null
+     }
+    ]
+   ],
+   [
+    "Stratford, Hackney",
+    [
+     {
+      "n": "Miga",
+      "a": "1 Mare Street, London",
+      "d": {
+       "fr": "Restaurant coréen familial : le père en cuisine ouverte, les enfants en salle, et des plats modernes à partager. Bib Gourmand du Guide Michelin. Fermé lundi.",
+       "en": "Family-run Korean: father in the open kitchen, the younger generation out front, and modern dishes to share. Michelin Guide Bib Gourmand. Closed Monday.",
+       "nl": "Koreaans familierestaurant: vader in de open keuken, de kinderen in de zaal, en moderne deelgerechten. Bib Gourmand in de Michelingids. Gesloten op maandag.",
+       "de": "Koreanischer Familienbetrieb: der Vater in der offenen Küche, die Kinder im Service, moderne Gerichte zum Teilen. Bib Gourmand im Guide Michelin. Montag geschlossen.",
+       "es": "Restaurante coreano familiar: el padre en la cocina abierta, los hijos en la sala y platos modernos para compartir. Bib Gourmand de la Guía Michelin. Cerrado el lunes."
+      },
+      "lat": 51.5345354,
+      "lon": -0.0576208
+     },
+     {
+      "n": "Mambow",
+      "a": "78 Lower Clapton Road, London",
+      "d": {
+       "fr": "Recettes malaisiennes de famille et vins nature à Clapton, sur une carte qui change souvent. Bib Gourmand du Guide Michelin. Fermé dimanche, lundi et mardi.",
+       "en": "Malaysian family recipes and natural wines in Clapton, on a menu that changes often. Michelin Guide Bib Gourmand. Closed Sunday to Tuesday.",
+       "nl": "Maleisische familierecepten en natuurwijnen in Clapton, met een kaart die vaak wisselt. Bib Gourmand in de Michelingids. Gesloten van zondag tot dinsdag.",
+       "de": "Malaysische Familienrezepte und Naturweine in Clapton, auf einer oft wechselnden Karte. Bib Gourmand im Guide Michelin. Sonntag bis Dienstag geschlossen.",
+       "es": "Recetas familiares malasias y vinos naturales en Clapton, con una carta que cambia a menudo. Bib Gourmand de la Guía Michelin. Cerrado de domingo a martes."
+      },
+      "lat": 51.5528237,
+      "lon": -0.0527759
+     },
+     {
+      "n": "Cafe Cecilia",
+      "a": "Canal Place, 32 Andrews Road, London",
+      "d": {
+       "fr": "Salle lumineuse et cuisine de saison sans chichis ; le pain à la Guinness est la signature. Sélection du Guide Michelin. Fermé lundi et mardi.",
+       "en": "Bright dining room and unfussy seasonal cooking; Guinness bread is the signature. Michelin Guide selection. Closed Monday and Tuesday.",
+       "nl": "Lichte zaal en seizoenskeuken zonder poespas; het Guinnessbrood is de specialiteit. Selectie van de Michelingids. Gesloten op maandag en dinsdag.",
+       "de": "Heller Gastraum und schnörkellose Saisonküche; das Guinness-Brot ist das Markenzeichen. Auswahl des Guide Michelin. Montag und Dienstag geschlossen.",
+       "es": "Sala luminosa y cocina de temporada sin florituras; el pan de Guinness es la especialidad. Selección de la Guía Michelin. Cerrado lunes y martes."
+      },
+      "lat": 51.5343681,
+      "lon": -0.0597475
+     }
+    ]
+   ],
+   [
+    "Greenwich, Docklands",
+    [
+     {
+      "n": "Kinkao",
+      "a": "8-42 St Davids Square, Westferry Road, London",
+      "d": {
+       "fr": "Table thaïe au bord de la Tamise, sur l’Isle of Dogs : ambiance détendue et prix doux.",
+       "en": "Riverside Thai on the Isle of Dogs, with a relaxed mood and gentle prices.",
+       "nl": "Thais restaurant aan de Theems op het Isle of Dogs, met een ontspannen sfeer en zachte prijzen.",
+       "de": "Thai-Restaurant an der Themse auf der Isle of Dogs, entspannt und preiswert.",
+       "es": "Tailandés a orillas del Támesis, en la Isle of Dogs, con ambiente relajado y buenos precios."
+      },
+      "lat": null,
+      "lon": null
+     },
+     {
+      "n": "Amerigo Vespucci",
+      "a": "25 Cabot Square, Mackenzie Walk, London",
+      "d": {
+       "fr": "Italien indépendant de longue date à Canary Wharf : pâtes, viandes et poissons face aux docks.",
+       "en": "Long-standing independent Italian in Canary Wharf: pasta, meat and fish overlooking the docks.",
+       "nl": "Onafhankelijke Italiaan met jarenlange traditie in Canary Wharf: pasta, vlees en vis met zicht op de dokken.",
+       "de": "Alteingesessener, unabhängiger Italiener in Canary Wharf: Pasta, Fleisch und Fisch mit Blick auf die Docks.",
+       "es": "Italiano independiente con larga historia en Canary Wharf: pasta, carne y pescado frente a los muelles."
+      },
+      "lat": null,
+      "lon": null
+     }
+    ]
+   ],
+   [
+    "Notting Hill, Kew, Richmond",
+    [
+     {
+      "n": "Canteen",
+      "a": "310 Portobello Road, London",
+      "d": {
+       "fr": "Italien simple et savoureux sur Portobello Road, réputé pour ses pâtes maison. Sans réservation. Bib Gourmand du Guide Michelin.",
+       "en": "Simple, flavourful Italian on Portobello Road, known for its homemade pasta. No bookings. Michelin Guide Bib Gourmand.",
+       "nl": "Eenvoudige, smaakvolle Italiaan in Portobello Road, bekend om zijn huisgemaakte pasta. Reserveren kan niet. Bib Gourmand in de Michelingids.",
+       "de": "Schlichter, aromatischer Italiener an der Portobello Road, bekannt für hausgemachte Pasta. Keine Reservierung. Bib Gourmand im Guide Michelin.",
+       "es": "Italiano sencillo y sabroso en Portobello Road, conocido por su pasta casera. Sin reservas. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 51.5210841,
+      "lon": -0.2095293
+     },
+     {
+      "n": "The Pelican",
+      "a": "45 All Saints Road, London",
+      "d": {
+       "fr": "Pub victorien rénové à Notting Hill : cuisine britannique franche, tourtes et viandes. Mieux vaut réserver. Bib Gourmand du Guide Michelin.",
+       "en": "Revamped Victorian pub in Notting Hill: honest British cooking, pies and meats. Best to book. Michelin Guide Bib Gourmand.",
+       "nl": "Gerenoveerde victoriaanse pub in Notting Hill: eerlijke Britse keuken, pasteien en vlees. Reserveren aangeraden. Bib Gourmand in de Michelingids.",
+       "de": "Renovierter viktorianischer Pub in Notting Hill: ehrliche britische Küche, Pies und Fleisch. Reservierung empfohlen. Bib Gourmand im Guide Michelin.",
+       "es": "Pub victoriano renovado en Notting Hill: cocina británica sincera, pasteles salados y carnes. Mejor reservar. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 51.5188298,
+      "lon": -0.2046482
+     },
+     {
+      "n": "Mignonette",
+      "a": "109 Kew Road, London",
+      "d": {
+       "fr": "Bistrot français de quartier à Richmond, avec pain maison et menu du midi avantageux. Bib Gourmand du Guide Michelin. Fermé lundi.",
+       "en": "Neighbourhood French bistro in Richmond, with homemade bread and a good-value lunch menu. Michelin Guide Bib Gourmand. Closed Monday.",
+       "nl": "Franse buurtbistro in Richmond, met huisgebakken brood en een voordelig lunchmenu. Bib Gourmand in de Michelingids. Gesloten op maandag.",
+       "de": "Französisches Nachbarschaftsbistro in Richmond mit hausgemachtem Brot und günstigem Mittagsmenü. Bib Gourmand im Guide Michelin. Montag geschlossen.",
+       "es": "Bistró francés de barrio en Richmond, con pan casero y menú de mediodía a buen precio. Bib Gourmand de la Guía Michelin. Cerrado el lunes."
+      },
+      "lat": 51.4653019,
+      "lon": -0.2994571
+     }
+    ]
+   ],
+   [
+    "Wembley",
+    [
+     {
+      "n": "Masalchi by Atul Kochhar",
+      "a": "2 Wembley Park Boulevard, London",
+      "d": {
+       "fr": "Street food de toute l’Inde, en petites assiettes à partager, à deux pas du stade.",
+       "en": "Street food from across India, in small plates to share, a short walk from the stadium.",
+       "nl": "Streetfood uit heel India, in kleine deelgerechten, op een boogscheut van het stadion.",
+       "de": "Streetfood aus ganz Indien, als kleine Teller zum Teilen, nur wenige Schritte vom Stadion.",
+       "es": "Comida callejera de toda la India, en platillos para compartir, a un paso del estadio."
+      },
+      "lat": 51.558384,
+      "lon": -0.280369
+     },
+     {
+      "n": "Asher’s Africana",
+      "a": "224 Ealing Road, London",
+      "d": {
+       "fr": "Cantine gujaratie sans façon : thalis, currys réconfortants et rotis. Prévoyez des espèces.",
+       "en": "No-frills Gujarati canteen: thalis, comforting curries and rotis. Bring cash.",
+       "nl": "Eenvoudige Gujarati-kantine: thali’s, hartverwarmende curry’s en roti’s. Neem cash mee.",
+       "de": "Schlichte Gujarati-Kantine: Thalis, wohltuende Currys und Rotis. Bargeld mitbringen.",
+       "es": "Sencilla cantina guyaratí: thalis, currys reconfortantes y rotis. Lleva efectivo."
+      },
+      "lat": 51.543979,
+      "lon": -0.297179
+     }
+    ]
+   ]
+  ]
+ },
+ "dormir": {
+  "mois": "2026-12",
+  "Z": [
+   [
+    "West End, Soho, Covent Garden",
+    [
+     {
+      "n": "Covent Garden Hotel",
+      "a": "10 Monmouth Street, London",
+      "d": {
+       "fr": "Petit hôtel de charme avec bibliothèque, cheminées et cinéma privé. Une Clef au Guide Michelin.",
+       "en": "Intimate boutique hotel with a library, fireplaces and a private cinema. One Key in the Michelin Guide.",
+       "nl": "Klein, sfeervol hotel met bibliotheek, open haarden en een privébioscoop. Eén Sleutel in de Michelin Gids.",
+       "de": "Kleines, stilvolles Hotel mit Bibliothek, Kaminen und Privatkino. Ein Schlüssel im Guide Michelin.",
+       "es": "Pequeño hotel con encanto, con biblioteca, chimeneas y cine privado. Una Llave en la Guía Michelin."
+      },
+      "lat": 51.51442,
+      "lon": -0.12698,
+      "site": "https://www.firmdalehotels.com/hotels/covent-garden-hotel"
+     },
+     {
+      "n": "Page8, Page Hotels",
+      "a": "8 St Martin’s Place, London",
+      "d": {
+       "fr": "Hôtel contemporain à côté de Trafalgar Square, avec café au rez-de-chaussée.",
+       "en": "Contemporary hotel beside Trafalgar Square, with its own coffee shop.",
+       "nl": "Hedendaags hotel naast Trafalgar Square, met een eigen koffiebar.",
+       "de": "Modernes Hotel direct am Trafalgar Square, mit eigenem Café.",
+       "es": "Hotel contemporáneo junto a Trafalgar Square, con cafetería propia."
+      },
+      "lat": 51.50941,
+      "lon": -0.12628
+     },
+     {
+      "n": "AMANO Covent Garden",
+      "a": "34-43 Russell Street, London",
+      "d": {
+       "fr": "Hôtel design près des théâtres, avec bar sur le toit. Sélection du Guide Michelin.",
+       "en": "Design hotel near the theatres, with a rooftop bar. Michelin Guide selection.",
+       "nl": "Designhotel vlak bij de theaters, met een rooftopbar. Selectie van de Michelin Gids.",
+       "de": "Designhotel nahe den Theatern, mit Rooftop-Bar. Auswahl des Guide Michelin.",
+       "es": "Hotel de diseño cerca de los teatros, con bar en la azotea. Selección de la Guía Michelin."
+      },
+      "lat": 51.51369,
+      "lon": -0.12038
+     }
+    ]
+   ],
+   [
+    "Westminster, South Bank",
+    [
+     {
+      "n": "The Guardsman",
+      "a": "1 Vandon Street, London",
+      "d": {
+       "fr": "Hôtel intime façon club privé, près de Buckingham Palace ; restaurant réservé aux résidents. Sélection du Guide Michelin.",
+       "en": "Intimate, club-style hotel near Buckingham Palace, with a residents-only restaurant. Michelin Guide selection.",
+       "nl": "Intiem hotel in clubstijl bij Buckingham Palace, met een restaurant voor hotelgasten. Selectie van de Michelin Gids.",
+       "de": "Kleines Hotel im Clubstil nahe dem Buckingham-Palast, Restaurant nur für Hotelgäste. Auswahl des Guide Michelin.",
+       "es": "Hotel íntimo con aire de club privado, cerca del palacio de Buckingham; restaurante solo para huéspedes. Selección de la Guía Michelin."
+      },
+      "lat": 51.49875,
+      "lon": -0.13695
+     },
+     {
+      "n": "The July – London Victoria",
+      "a": "282 Vauxhall Bridge Road, London",
+      "d": {
+       "fr": "Appart-hôtel près de Victoria : logements avec cuisine ou kitchenette, sauna et salle de sport.",
+       "en": "Aparthotel near Victoria: rooms with a kitchen or kitchenette, plus a sauna and gym.",
+       "nl": "Aparthotel bij Victoria: kamers met keuken of kitchenette, sauna en fitnessruimte.",
+       "de": "Aparthotel nahe Victoria: Zimmer mit Küche oder Kochnische, dazu Sauna und Fitnessraum.",
+       "es": "Apartahotel cerca de Victoria: alojamientos con cocina o cocina americana, sauna y gimnasio."
+      },
+      "lat": 51.49506,
+      "lon": -0.14134,
+      "site": "https://www.thejuly.com/properties/london-victoria"
+     }
+    ]
+   ],
+   [
+    "City, Shoreditch",
+    [
+     {
+      "n": "Vintry & Mercer",
+      "a": "19-20 Garlick Hill, London",
+      "d": {
+       "fr": "Hôtel de charme de la City, avec restaurant sur le toit et bar en sous-sol. Sélection du Guide Michelin.",
+       "en": "Boutique hotel in the City, with a rooftop restaurant and a basement bar. Michelin Guide selection.",
+       "nl": "Boetiekhotel in de City, met restaurant op het dak en bar in de kelder. Selectie van de Michelin Gids.",
+       "de": "Boutiquehotel in der City, mit Dachrestaurant und Kellerbar. Auswahl des Guide Michelin.",
+       "es": "Hotel boutique en la City, con restaurante en la azotea y bar en el sótano. Selección de la Guía Michelin."
+      },
+      "lat": 51.511412,
+      "lon": -0.093854
+     },
+     {
+      "n": "art’otel London Hoxton",
+      "a": "1-3 Rivington Street, London",
+      "d": {
+       "fr": "Hôtel tourné vers l’art à Shoreditch, avec piscine intérieure, sauna et salle de sport.",
+       "en": "Art-led hotel in Shoreditch, with an indoor pool, sauna and gym.",
+       "nl": "Kunsthotel in Shoreditch, met binnenzwembad, sauna en fitnessruimte.",
+       "de": "Kunsthotel in Shoreditch, mit Hallenbad, Sauna und Fitnessraum.",
+       "es": "Hotel dedicado al arte en Shoreditch, con piscina cubierta, sauna y gimnasio."
+      },
+      "lat": 51.526286,
+      "lon": -0.083369
+     }
+    ]
+   ],
+   [
+    "Southwark, Bankside",
+    [
+     {
+      "n": "The Hoxton, Southwark",
+      "a": "40 Blackfriars Road, London",
+      "d": {
+       "fr": "Hôtel au style industriel près de la Tate Modern, avec restaurant sur le toit. Sélection du Guide Michelin.",
+       "en": "Industrial-style hotel near Tate Modern, with a rooftop restaurant. Michelin Guide selection.",
+       "nl": "Hotel in industriële stijl bij Tate Modern, met restaurant op het dak. Selectie van de Michelin Gids.",
+       "de": "Hotel im Industriestil nahe der Tate Modern, mit Dachrestaurant. Auswahl des Guide Michelin.",
+       "es": "Hotel de estilo industrial cerca de la Tate Modern, con restaurante en la azotea. Selección de la Guía Michelin."
+      },
+      "lat": 51.506246,
+      "lon": -0.105235,
+      "site": "https://thehoxton.com/london/southwark/"
+     },
+     {
+      "n": "citizenM London Bankside",
+      "a": "20 Lavington Street, London",
+      "d": {
+       "fr": "Hôtel moderne à petit budget, à quelques pas de la Tate Modern ; grands lits et café ouvert jour et nuit. Sélection du Guide Michelin.",
+       "en": "Modern, budget-minded hotel a short walk from Tate Modern, with king-size beds and a 24-hour café. Michelin Guide selection.",
+       "nl": "Modern en budgetvriendelijk hotel op wandelafstand van Tate Modern, met kingsize bedden en een café dat dag en nacht open is. Selectie van de Michelin Gids.",
+       "de": "Modernes, preisbewusstes Hotel unweit der Tate Modern, mit Kingsize-Betten und rund um die Uhr geöffnetem Café. Auswahl des Guide Michelin.",
+       "es": "Hotel moderno y económico a pocos pasos de la Tate Modern, con camas king size y cafetería abierta las 24 horas. Selección de la Guía Michelin."
+      },
+      "lat": 51.504981,
+      "lon": -0.09826
+     }
+    ]
+   ],
+   [
+    "Kensington, Chelsea, Hyde Park",
+    [
+     {
+      "n": "The Milestone Hotel",
+      "a": "1-2 Kensington Court, London",
+      "d": {
+       "fr": "Bâtiment victorien classé à Kensington, à distance de marche du Royal Albert Hall.",
+       "en": "Listed Victorian building in Kensington, within walking distance of the Royal Albert Hall.",
+       "nl": "Beschermd victoriaans gebouw in Kensington, op wandelafstand van de Royal Albert Hall.",
+       "de": "Denkmalgeschütztes viktorianisches Haus in Kensington, die Royal Albert Hall ist zu Fuß erreichbar.",
+       "es": "Edificio victoriano protegido en Kensington, a un paseo del Royal Albert Hall."
+      },
+      "lat": 51.501581,
+      "lon": -0.18672,
+      "site": "https://milestonehotel.com/"
+     },
+     {
+      "n": "The Pilgrm",
+      "a": "25 London Street",
+      "d": {
+       "fr": "Petites chambres soignées près de la gare de Paddington et de Hyde Park, avec café et bar. Sélection du Guide Michelin.",
+       "en": "Small, well-designed rooms near Paddington station and Hyde Park, with a café and bar. Michelin Guide selection.",
+       "nl": "Kleine, verzorgde kamers bij het station Paddington en Hyde Park, met café en bar. Selectie van de Michelin Gids.",
+       "de": "Kleine, stilvolle Zimmer nahe dem Bahnhof Paddington und dem Hyde Park, mit Café und Bar. Auswahl des Guide Michelin.",
+       "es": "Habitaciones pequeñas y cuidadas cerca de la estación de Paddington y Hyde Park, con cafetería y bar. Selección de la Guía Michelin."
+      },
+      "lat": 51.515718,
+      "lon": -0.174322,
+      "site": "https://thepilgrm.com"
+     }
+    ]
+   ],
+   [
+    "Camden, King’s Cross, Bloomsbury",
+    [
+     {
+      "n": "The Standard, London",
+      "a": "10 Argyle Street, London",
+      "d": {
+       "fr": "Immeuble brutaliste des années 1970 face à la gare de St Pancras, avec bar sur le toit. Sélection du Guide Michelin.",
+       "en": "1970s Brutalist building opposite St Pancras station, with a rooftop bar. Michelin Guide selection.",
+       "nl": "Brutalistisch gebouw uit de jaren 70 tegenover het station St Pancras, met rooftopbar. Selectie van de Michelin Gids.",
+       "de": "Brutalistischer Bau aus den 1970ern gegenüber dem Bahnhof St Pancras, mit Rooftop-Bar. Auswahl des Guide Michelin.",
+       "es": "Edificio brutalista de los años setenta frente a la estación de St Pancras, con bar en la azotea. Selección de la Guía Michelin."
+      },
+      "lat": 51.529424,
+      "lon": -0.124182,
+      "site": "https://www.standardhotels.com/en-GB/london/properties/london"
+     },
+     {
+      "n": "Kimpton Fitzroy London",
+      "a": "1-8 Russell Square, London",
+      "d": {
+       "fr": "Grand hôtel de 1900 à Bloomsbury, avec colonnes et sol en mosaïque d’origine. Sélection du Guide Michelin.",
+       "en": "Grand Bloomsbury hotel from 1900, with its original columns and mosaic floor. Michelin Guide selection.",
+       "nl": "Statig hotel uit 1900 in Bloomsbury, met originele zuilen en mozaïekvloer. Selectie van de Michelin Gids.",
+       "de": "Grandhotel von 1900 in Bloomsbury, mit originalen Säulen und Mosaikboden. Auswahl des Guide Michelin.",
+       "es": "Gran hotel de 1900 en Bloomsbury, con columnas y suelo de mosaico originales. Selección de la Guía Michelin."
+      },
+      "lat": 51.522634,
+      "lon": -0.125024,
+      "site": "https://www.kimptonfitzroylondon.com/"
+     }
+    ]
+   ],
+   [
+    "Stratford, Hackney",
+    [
+     {
+      "n": "Town Hall Hotel",
+      "a": "8 Patriot Square, London",
+      "d": {
+       "fr": "Ancien hôtel de ville de Bethnal Green, avec piscine intérieure et salle de sport. Sélection du Guide Michelin.",
+       "en": "Bethnal Green’s former town hall, with an indoor pool and gym. Michelin Guide selection.",
+       "nl": "Voormalig stadhuis van Bethnal Green, met binnenzwembad en fitnessruimte. Selectie van de Michelin Gids.",
+       "de": "Ehemaliges Rathaus von Bethnal Green, mit Hallenbad und Fitnessraum. Auswahl des Guide Michelin.",
+       "es": "Antiguo ayuntamiento de Bethnal Green, con piscina cubierta y gimnasio. Selección de la Guía Michelin."
+      },
+      "lat": 51.53048,
+      "lon": -0.055728
+     },
+     {
+      "n": "The Stratford, Autograph Collection",
+      "a": "20 International Way, London",
+      "d": {
+       "fr": "Tour moderne près du parc olympique, chambres d’esprit loft avec vue sur la ville. Sélection du Guide Michelin.",
+       "en": "Modern tower by the Olympic Park, with loft-style rooms and skyline views. Michelin Guide selection.",
+       "nl": "Moderne toren bij het Olympisch Park, met kamers in loftstijl en uitzicht op de skyline. Selectie van de Michelin Gids.",
+       "de": "Moderner Turm am Olympiapark, Zimmer im Loftstil mit Blick auf die Skyline. Auswahl des Guide Michelin.",
+       "es": "Torre moderna junto al Parque Olímpico, con habitaciones tipo loft y vistas a la ciudad. Selección de la Guía Michelin."
+      },
+      "lat": 51.54533,
+      "lon": -0.00768
+     }
+    ]
+   ],
+   [
+    "Greenwich, Docklands",
+    [
+     {
+      "n": "InterContinental London – The O2",
+      "a": "1 Waterview Drive, London",
+      "d": {
+       "fr": "Grand hôtel au bord de la Tamise, près de la salle The O2, avec spa et piscine intérieure.",
+       "en": "Large Thames-side hotel near The O2 arena, with a spa and indoor pool.",
+       "nl": "Groot hotel aan de Theems, vlak bij The O2, met spa en binnenzwembad.",
+       "de": "Großes Hotel an der Themse nahe der O2-Arena, mit Spa und Hallenbad.",
+       "es": "Gran hotel a orillas del Támesis, cerca del O2, con spa y piscina cubierta."
+      },
+      "lat": 51.503295,
+      "lon": -5.8e-05
+     },
+     {
+      "n": "Good Hotel London",
+      "a": "Western Gateway, Royal Victoria Dock, London",
+      "d": {
+       "fr": "Hôtel flottant des Docklands à vocation sociale, avec terrasse sur le toit. Sélection du Guide Michelin.",
+       "en": "Floating Docklands hotel with a social mission and a rooftop terrace. Michelin Guide selection.",
+       "nl": "Drijvend hotel in de Docklands met een sociale missie en een dakterras. Selectie van de Michelin Gids.",
+       "de": "Schwimmendes Hotel in den Docklands mit sozialem Auftrag und Dachterrasse. Auswahl des Guide Michelin.",
+       "es": "Hotel flotante en los Docklands con vocación social y terraza en la azotea. Selección de la Guía Michelin."
+      },
+      "lat": 51.50755,
+      "lon": 0.019549
+     }
+    ]
+   ],
+   [
+    "Notting Hill, Kew, Richmond",
+    [
+     {
+      "n": "The Portobello Hotel",
+      "a": "22 Stanley Gardens, London",
+      "d": {
+       "fr": "Petit hôtel bohème de Notting Hill, à deux pas du marché de Portobello Road. Sélection du Guide Michelin.",
+       "en": "Small, bohemian Notting Hill hotel, steps from Portobello Road Market. Michelin Guide selection.",
+       "nl": "Klein bohemien hotel in Notting Hill, vlak bij de markt van Portobello Road. Selectie van de Michelin Gids.",
+       "de": "Kleines Hotel mit Boheme-Flair in Notting Hill, nur wenige Schritte vom Portobello Road Market. Auswahl des Guide Michelin.",
+       "es": "Pequeño hotel bohemio en Notting Hill, a un paso del mercado de Portobello Road. Selección de la Guía Michelin."
+      },
+      "lat": 51.512295,
+      "lon": -0.203465
+     },
+     {
+      "n": "Bingham Riverhouse",
+      "a": "61-63 Petersham Road, London",
+      "d": {
+       "fr": "Hôtel de charme élégant à Richmond, avec jardin, restaurant, sauna et cours de yoga.",
+       "en": "Elegant boutique hotel in Richmond, with a garden, restaurant, sauna and yoga classes.",
+       "nl": "Elegant boetiekhotel in Richmond, met tuin, restaurant, sauna en yogalessen.",
+       "de": "Elegantes Boutiquehotel in Richmond, mit Garten, Restaurant, Sauna und Yogakursen.",
+       "es": "Elegante hotel boutique en Richmond, con jardín, restaurante, sauna y clases de yoga."
+      },
+      "lat": null,
+      "lon": null
+     }
+    ]
+   ],
+   [
+    "Wembley",
+    [
+     {
+      "n": "Novotel London Wembley",
+      "a": "5 Olympic Way, London",
+      "d": {
+       "fr": "Hôtel 4 étoiles sur l’allée menant au stade, avec restaurant, salle de sport et parking.",
+       "en": "Four-star hotel on the approach to the stadium, with a restaurant, gym and car park.",
+       "nl": "Viersterrenhotel aan de laan naar het stadion, met restaurant, fitnessruimte en parking.",
+       "de": "Vier-Sterne-Hotel an der Allee zum Stadion, mit Restaurant, Fitnessraum und Parkplatz.",
+       "es": "Hotel de cuatro estrellas en la avenida que lleva al estadio, con restaurante, gimnasio y aparcamiento."
+      },
+      "lat": 51.56129,
+      "lon": -0.279293,
+      "site": "https://all.accor.com/hotel/9389/index.en.shtml"
+     },
+     {
+      "n": "Hilton London Wembley",
+      "a": "Lakeside Way, London",
+      "d": {
+       "fr": "Hôtel avec piscine intérieure, sauna, bar sur le toit et parking.",
+       "en": "Hotel with an indoor pool, sauna, rooftop bar and parking.",
+       "nl": "Hotel met binnenzwembad, sauna, rooftopbar en parking.",
+       "de": "Hotel mit Hallenbad, Sauna, Rooftop-Bar und Parkplätzen.",
+       "es": "Hotel con piscina cubierta, sauna, bar en la azotea y aparcamiento."
+      },
+      "lat": 51.557704,
+      "lon": -0.285314,
+      "site": "https://www.hilton.com/en/hotels/lonlwhi-hilton-london-wembley/"
+     }
+    ]
+   ]
+  ]
+ }
+}
