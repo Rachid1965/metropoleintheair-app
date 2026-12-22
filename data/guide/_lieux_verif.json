@@ -12842,11 +12842,10 @@
     2.2975
    ],
    "vu": "2026-12-22",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (22/12/2026) : 47 avenue de Wagram, 75017 Paris (sortiraparis.com, feverup.com) ; Base Adresse Nationale 48.877511, 2.297463, à 165 m",
    "au_point": "Franprix, Rue Poncelet, Paris",
-   "sig": "Pavillon Wagram|48.87900|2.29750",
-   "note": "22/12/2026 : adresse 47 avenue de Wagram, 75017 Paris (sortiraparis.com, feverup.com), sans point GPS publié ; point non modifié"
+   "sig": "Pavillon Wagram|48.87900|2.29750"
   },
   "p_nv_t7": {
    "nom": "T7",
@@ -15318,8 +15317,8 @@
    "nom": "Centre socioculturel de Hautepierre",
    "quartier": "petitefrance",
    "point": [
-    48.5935,
-    7.703
+    48.596322,
+    7.700128
    ],
    "vu": "2026-12-22",
    "osm": [
@@ -15331,10 +15330,13 @@
    ],
    "ecart_m": 909,
    "score": 0.5,
-   "etat": "à vérifier",
-   "raison": "nom approchant seulement",
-   "sig": "Centre socioculturel de Hautepierre|48.59350|7.70300",
-   "note": "22/12/2026 : adresse 4 avenue Tolstoï, 67200 Strasbourg (makesense.org), sans point GPS ; point non modifié"
+   "etat": "corrigé",
+   "raison": "vérifié à la main (22/12/2026) : 4 avenue Tolstoï, 67200 Strasbourg (makesense.org) ; point de la Base Adresse Nationale (outil de géocodage)",
+   "sig": "Centre socioculturel de Hautepierre|48.59632|7.70013",
+   "ancien": [
+    48.5935,
+    7.703
+   ]
   },
   "s_ateliers": {
    "nom": "Les Ateliers Éclairés",
