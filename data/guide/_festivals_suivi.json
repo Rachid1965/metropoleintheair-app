@@ -22,5 +22,11 @@
 "limoges|Danse Émoi":{"vu":"2026-12-21","etat":"pas_de_dates","note":"biennale ; dernière édition repérée 2025 (festivalenfrance.com), rien d'annoncé pour 2027"},
 "cornouaille|Circonova":{"vu":"2026-12-21","etat":"pas_de_dates","note":"dates 2027 non trouvées (festivalenfrance.com : 2026 seulement) ; theatre-cornouaille.fr illisible aux passages précédents"},
 "nantes|Atlantide, Les Mots du Monde à Nantes":{"vu":"2026-12-21","etat":"pas_de_dates","note":"aucune date 2027 trouvée"},
-"nantes|Festival Fumetti":{"vu":"2026-12-21","etat":"pas_de_dates","note":"maisonfumetti.fr : documents 2026 seulement (fin mai) ; rien pour 2027"}
+"nantes|Festival Fumetti":{"vu":"2026-12-21","etat":"pas_de_dates","note":"maisonfumetti.fr : documents 2026 seulement (fin mai) ; rien pour 2027"},
+"strasbourg|Arsmondo":{"vu":"2026-12-22","etat":"pas_de_dates","note":"Festival Arsmondo « Still I Rise » 10 – 25/03/2027 sur operanationaldurhin.eu, mais lieux, séances et prix annoncés en février 2027 : à reprendre"},
+"lille|Féries Mania":{"vu":"2026-12-22","etat":"deja_present","note":"Séries Mania 19 – 26/03/2027 déjà dans E (lille.json)"},
+"montpellier|I love Techno":{"vu":"2026-12-22","etat":"pas_de_dates","note":"jds.fr : « mars 2027 », dates à confirmer ; site officiel non lisible"},
+"montpellier|Montpellier Danse":{"vu":"2026-12-22","etat":"pas_de_dates","note":"aucune date 2027 trouvée (fiches de l'office de tourisme sans contenu)"},
+"lyon|Assises Internationales du roman":{"vu":"2026-12-22","etat":"pas_de_dates","note":"devenues « Littérature Live » (Villa Gillet) ; pas de dates 2027 trouvées"},
+"toulouse|Extrême Cinéma":{"vu":"2026-12-22","etat":"pas_de_dates","note":"aucune date 2027 trouvée ; site de la Cinémathèque non lisible"}
 }
