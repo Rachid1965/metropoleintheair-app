@@ -1,19 +1,23 @@
-/* Plan des sorties de New York (22/12/2026) : 20 quartiers très proches, leurs noms se chevauchaient.
-   Noms courts, écartés les uns des autres et reliés à leur place par un trait ; refait à chaque zoom.
-   Un nom qui n'a pas de place est masqué et revient en zoomant. Les autres villes ne sont pas touchées. */
+/* Plan des sorties (22/12/2026) : noms des quartiers sans chevauchement, et carte bien centrée à l'ouverture.
+   New York d'abord, puis toutes les métropoles (accord de Christophe, 22/12/2026).
+   Noms écartés les uns des autres et reliés à leur place par un trait ; refait à chaque zoom.
+   Un nom qui n'a pas de place est masqué et revient en zoomant. */
 (function(){
 if(window.itaPN)return;window.itaPN=1;
-var t=0,ob=null,el=null,VU=['newyork'];
+var t=0,ob=null,el=null;
 function css(){if(document.getElementById('itaPNc'))return;var s=document.createElement('style');s.id='itaPNc';
  s.textContent='#lmap .pn .lmc{font-size:12px;padding:0 7px;line-height:18px;border-width:1px}#lmap .pn .pnl{position:absolute;left:0;top:0;height:0;border-top:1.5px solid #0b1d3a;transform-origin:0 0;pointer-events:none;opacity:.75}#lmap .pn .pnd{position:absolute;left:-3px;top:-3px;width:6px;height:6px;border-radius:50%;background:#0b1d3a;pointer-events:none}@media(max-width:700px){#lmap .pn .lmc{font-size:11px;padding:0 5px;line-height:16px}}';
  document.head.appendChild(s)}
 function go(){t=0;
- var b=document.querySelector('#mets [data-m][aria-pressed=true]');if(!el||!b||VU.indexOf(b.dataset.m)<0)return;css();
+ var b=document.querySelector('#mets [data-m][aria-pressed=true]');if(!el||!b)return;css();
  var R=el.getBoundingClientRect();if(!R.width)return;
- var A=[].map.call(el.querySelectorAll('.lmc'),function(c){
+ var LC=el.querySelectorAll('.lmc'),LG=R.width>=600&&LC.length<=12;
+ var A=[].map.call(LC,function(c){
   var m=c.parentNode;m.classList.add('pn');
+  /* le blason (svg) reste en place : seul le texte change */
+  var x=c.lastChild;if(!x||x.nodeType!==3)x=c.appendChild(document.createTextNode(''));
   if(!c.pnT){c.pnT=c.textContent;c.title=c.pnT}
-  var n=c.classList.contains('on')?c.pnT:c.pnT.split(',')[0];if(c.textContent!==n)c.textContent=n;
+  var n=c.classList.contains('on')||LG?c.pnT:c.pnT.split(/, | – /)[0];if(x.data!==n)x.data=n;
   c.style.display='';var p=m.getBoundingClientRect();
   return {c:c,m:m,x:p.left-R.left,y:p.top-R.top,w:c.offsetWidth+4,h:c.offsetHeight+3,on:c.classList.contains('on')}});
  /* plusieurs ordres de placement sont essayés ; on garde le plus lisible (noms proches, traits qui ne se croisent pas) */
@@ -52,15 +56,18 @@ function go(){t=0;
   a.c.style.left=q[1]+'px';a.c.style.top=q[2]+'px';
   L.style.display=D.style.display=far?'':'none';L.style.width=Math.hypot(q[1],q[2])+'px';L.style.transform='rotate('+Math.atan2(q[2],q[1])+'rad)'})}
 /* carte préparée pendant que la rubrique était encore cachée : elle s'ouvrait à côté de la ville. On la recadre une fois, à l'ouverture. */
-var carte=null,fait=0;
+var carte=null,fait='';
 function capte(){var M=window.L&&window.L.Map&&window.L.Map.prototype;if(!M||M.itaPN)return;M.itaPN=1;var f=M.invalidateSize;
  M.invalidateSize=function(){if(this.getContainer().id==='lmap')carte=this;return f.apply(this,arguments)};
  window.dispatchEvent(new Event('resize'))}
-function recadre(){if(fait||!carte)return;var b=document.querySelector('#mets [data-m][aria-pressed=true]'),v=document.querySelector('#cities button[aria-pressed=true]');
- if(!b||VU.indexOf(b.dataset.m)<0||v&&v.dataset.c||!el||el.offsetWidth<50||!el.offsetParent)return;
- var R=el.getBoundingClientRect(),n=0,m=el.querySelectorAll('.lmc');if(!m.length)return;
- [].forEach.call(m,function(c){var p=c.parentNode.getBoundingClientRect();if(p.left>R.left&&p.left<R.right&&p.top>R.top&&p.top<R.bottom)n++});
- fait=1;if(n>=m.length*.6)return;
+function recadre(){var b=document.querySelector('#mets [data-m][aria-pressed=true]');
+ if(!carte||!b||fait===b.dataset.m||!el||el.offsetWidth<50||!el.offsetParent)return;
+ var R=el.getBoundingClientRect(),n=0,m=el.querySelectorAll('.lmc'),on=null;if(!m.length)return;
+ function vu(c){var p=c.parentNode.getBoundingClientRect();return p.left>R.left&&p.left<R.right&&p.top>R.top&&p.top<R.bottom}
+ [].forEach.call(m,function(c){if(vu(c))n++;if(c.classList.contains('on'))on=c});
+ fait=b.dataset.m;
+ if(on){if(!vu(on))carte.eachLayer(function(l){if(l._icon===on.parentNode)carte.setView(l.getLatLng(),13,{animate:false})});return}
+ if(n>=m.length*.5)return;
  var A=[];carte.eachLayer(function(l){if(l.getLatLng&&l.options.radius)A.push(l.getLatLng())});
  function q(k,p){var z=A.map(function(x){return x[k]}).sort(function(x,y){return x-y});return z[Math.floor(p*(z.length-1))]}
  if(A.length>1)carte.fitBounds([[q('lat',.02),q('lng',.02)],[q('lat',.98),q('lng',.98)]],{padding:[28,28],maxZoom:15,animate:false})}
