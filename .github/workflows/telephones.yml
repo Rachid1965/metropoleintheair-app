@@ -1,0 +1,26 @@
+name: Téléphones (rattrapage horaire)
+# Demande de Christophe du 22/12/2026 : réessayer toutes les heures quand OpenStreetMap (Overpass) est saturé.
+# Ne reprend que les zones pas réussies depuis 20 h (tools/telephones.py) ; sinon s'arrête aussitôt.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'
+permissions: { contents: write }
+concurrency: { group: telephones, cancel-in-progress: false }
+jobs:
+  tel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Téléphones manquants (OpenStreetMap)
+        run: python3 tools/telephones.py
+      - name: Publication
+        run: |
+          git config user.name "MetropoleInTheAir"; git config user.email "contact@metropoleintheair.com"
+          git add data/sport data/guide/_contacts.json
+          git diff --cached --quiet && echo "Rien de nouveau" && exit 0
+          git commit -m "Téléphones (OpenStreetMap) $(date -u +'%F %H:%M')"
+          git pull --rebase -X theirs -q && git push

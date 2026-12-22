@@ -16,6 +16,7 @@ UA = {'User-Agent': 'MetropoleInTheAir-contacts/1.0 (contact@metropoleintheair.c
 VIDES = set('le la les l de du des d et a au aux en the of and club restaurant resto hotel hôtel brasserie bistrot '
             'cafe café bar sa sas sarl chez maison'.split())
 _CACHE = {}
+DELAI = 320  # secondes par essai (le rattrapage horaire en met moins)
 _HS = 0  # zones de suite sans réponse d'Overpass
 
 
@@ -71,7 +72,7 @@ def osm(lat, lon, km):
         try:
             req = urllib.request.Request(u, data=urllib.parse.urlencode({'data': q}).encode(),
                                          headers=dict(UA, Accept='application/json'))
-            with urllib.request.urlopen(req, timeout=320) as f:
+            with urllib.request.urlopen(req, timeout=DELAI) as f:
                 data = json.load(f)
             if 'remark' in data and not data.get('elements'):
                 raise RuntimeError(data['remark'][:120])
@@ -143,13 +144,16 @@ EDITIONS = {  # centre, rayon (km)
 }
 
 
-def guide():
+def guide(seules=None):
+    """seules : liste d'éditions (rattrapage horaire, tools/telephones.py) ; alors une panne d'Overpass est signalée."""
     R = os.path.join(os.path.dirname(__file__), '..', 'data', 'guide')
     load = lambda f: json.load(open(os.path.join(R, f), encoding='utf-8'))  # noqa: E731
     hot, sem = load('_hotels.json'), load('_restos_semaine.json')
     out_p = os.path.join(R, '_contacts.json')
     out = json.load(open(out_p, encoding='utf-8')) if os.path.exists(out_p) else {}
     for ed, (la, lo, km) in EDITIONS.items():
+        if seules and ed not in seules:
+            continue
         lieux = []  # (nom, lat, lon)
         if os.path.exists(os.path.join(R, ed + '.json')):
             for lst in load(ed + '.json').get('R', {}).values():
@@ -161,6 +165,8 @@ def guide():
         try:
             cands = osm(la, lo, km)
         except RuntimeError as e:
+            if seules:
+                raise
             print('::warning::', ed, e)
             continue
         d = out.setdefault(ed, {})
