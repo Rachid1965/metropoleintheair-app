@@ -315,7 +315,7 @@
   {
    "cle": "lyon",
    "nom": "LyonInTheAir",
-   "adresse": "https://lyon.metropoleintheair.com (en ligne le 23/12/2026 ; ancienne adresse provisoire app.metropoleintheair.com/lyon/)",
+   "adresse": "https://lyon.metropoleintheair.com (en ligne le 23/12/2026, https forcé le 23/12/2026 ; l’ancienne adresse provisoire app.metropoleintheair.com/lyon/ renvoie ici)",
    "depot": "Rachid1965/lyon-app",
    "donnees": "lyonv",
    "commune": "Lyon",
