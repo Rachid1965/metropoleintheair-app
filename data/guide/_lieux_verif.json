@@ -3331,7 +3331,8 @@
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "35 Rue de l'Herrengrie, Marcq-en-Barœul",
-   "sig": "Danse Création|50.66681|3.10682"
+   "sig": "Danse Création|50.66681|3.10682",
+   "note": "23/12/2026 : adresse toujours introuvable (absente du guide des pratiques artistiques de Marcq) ; point non modifié"
   },
   "equestre_marcq": {
    "nom": "Centre équestre régional René-Dujardin",
@@ -4236,7 +4237,8 @@
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "38 Rue Fénelon, Lille",
-   "sig": "L'Impérial|50.61900|3.06800"
+   "sig": "L'Impérial|50.61900|3.06800",
+   "note": "23/12/2026 : aucune adresse officielle trouvée pour L'Impérial, rue Fénelon ; point non modifié"
   },
   "nulille": {
    "nom": "Nū",
@@ -4306,7 +4308,8 @@
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "1 2 3 soleil, Rue d'Austerlitz, Tourcoing",
-   "sig": "Matériaux Authentiques|50.72000|3.15000"
+   "sig": "Matériaux Authentiques|50.72000|3.15000",
+   "note": "23/12/2026 : adresse officielle 13 rue Michel-Raillard, Tourcoing (opalis.eu) ; point actuel arrondi (50.72, 3.15), rue d'Austerlitz : à corriger dès qu'un point GPS sourcé sera trouvé"
   },
   "bulle": {
    "nom": "La Bulle Café",
