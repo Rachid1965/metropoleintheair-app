@@ -71,6 +71,7 @@ h2 small{font-family:Inter,sans-serif;font-size:12.5px;color:var(--muted);font-w
 .card .acts a,.card .acts button{font:500 12.5px Inter,sans-serif;text-decoration:none;border:1px solid var(--line);background:var(--cream);border-radius:14px;padding:5px 10px;color:var(--ink);cursor:pointer}
 .ouBox{display:flex;align-items:center;gap:10px;margin:12px 0 4px;background:#fff;border:1px solid #d6e5eb;border-radius:14px;padding:8px 12px}.ouBox label{font:600 14px Inter,sans-serif;color:var(--navy);white-space:nowrap}.ouBox select{flex:1;font:500 15px Inter,sans-serif;border:0;background:transparent;color:var(--navy);padding:4px 0;min-width:0}
 .zn{font:600 12px Inter,sans-serif;letter-spacing:1.2px;text-transform:uppercase;color:var(--navy2);margin:14px 2px 2px}
+.card .mg{font-size:12.5px;margin-top:8px;padding-top:7px;border-top:1px dashed var(--line);color:var(--ink)}.card .mg a{color:inherit}
 .card .src{font-size:11px;color:#7d969e;margin-top:7px}
 details.day{background:#fff;border-radius:14px;margin:8px 0;border:1px solid #d6e5eb;overflow:hidden}
 details.day summary{list-style:none;cursor:pointer;padding:12px 15px;display:flex;align-items:center;gap:10px;font-weight:600;font-size:14.5px}
@@ -158,6 +159,8 @@ details.sec.vp{border:2px solid var(--gold)}details.sec.vp>summary{background:li
  <div class="chips" id="chK"></div>
  <div class="sub">Budget</div>
  <div class="chips" id="chF"></div>
+ <div class="sub">Et pour manger ?</div>
+ <div class="chips" id="chM"></div>
  <button class="cta" id="ok" type="button">C'est parti !</button>
 </div></div>
 <div class="ov" id="ovI"><div class="sheet">
@@ -173,7 +176,7 @@ details.sec.vp{border:2px solid var(--gold)}details.sec.vp>summary{background:li
 if(!CFG.de)CFG.de=(/^[AEIOUÉÈYŒaeiouéèœ]/.test(CFG.commune)?"d'":'de ')+CFG.commune;if(!CFG.a)CFG.a='à '+CFG.commune;
 const HOME=CFG.home, NEAR_KM=CFG.near, TYPES={spec:'Spectacle',atel:'Atelier',expo:'Exposition',fete:'Fête',sport:'Sport',cine:'Cinéma'};
 const ENV=[['spec','🎭 Spectacles & concerts'],['expo','🖼️ Expos'],['atel','✂️ Ateliers'],['fete','🎉 Fêtes & marchés'],['cine','🎬 Cinéma'],['sport','⚽ Sport']];
-const WHO=[['fam','👨‍👩‍👧 En famille'],['adu','🧑‍🤝‍🧑 Entre adultes']], BUD=[['all','Tous les prix'],['free','Gratuit seulement']];
+const WHO=[['fam','👨‍👩‍👧 En famille'],['adu','🧑‍🤝‍🧑 Entre adultes']], BUD=[['all','Tous les prix'],['free','Gratuit seulement']], EAT=[['eat','🍽️ Je veux aussi manger dehors']];
 const $=id=>document.getElementById(id);
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const store={get(k,d){try{const v=localStorage.getItem('cor_'+k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem('cor_'+k,JSON.stringify(v))}catch(e){}}};
@@ -232,6 +235,7 @@ function mkDict(){const c=CFG.commune,de=CFG.de,a=CFG.a;const d={
  "🎉 Fêtes & marchés":["🎉 Fairs & markets","🎉 Feesten & markten"],"🎬 Cinéma":["🎬 Cinema","🎬 Film"],"⚽ Sport":["⚽ Sport","⚽ Sport"],
  "👨‍👩‍👧 En famille":["👨‍👩‍👧 With family","👨‍👩‍👧 Met het gezin"],"🧑‍🤝‍🧑 Entre adultes":["🧑‍🤝‍🧑 Adults only","🧑‍🤝‍🧑 Met volwassenen"],"Tous les prix":["Any price","Alle prijzen"],"Gratuit seulement":["Free only","Alleen gratis"],
  "Spectacles & concerts":["Shows & concerts","Voorstellingen & concerten"],"Fêtes & marchés":["Fairs & markets","Feesten & markten"],"Ateliers":["Workshops","Workshops"],"Expositions":["Exhibitions","Tentoonstellingen"],
+ "Et pour manger ?":["And to eat?","En om te eten?"],"🍽️ Je veux aussi manger dehors":["🍽️ I also want to eat out","🍽️ Ik wil ook uit eten"],"Manger dehors":["Eating out","Uit eten"],"🍽️ À côté : ":["🍽️ Nearby: ","🍽️ In de buurt: "],
  "Toutes les sorties":["All outings","Alle uitjes"],"En famille":["With family","Met het gezin"],"Gratuit":["Free","Gratis"],"Enfants":["Children","Kinderen"],
  "🧭 Y aller":["🧭 Get there","🧭 Erheen"],"📅 Ajouter à mon agenda":["📅 Add to my calendar","📅 Aan mijn agenda toevoegen"],"Source : ":["Source: ","Bron: "],
  "Sur inscription":["Registration required","Inschrijving vereist"],"entrée libre":["free entry","vrije toegang"],"Proposé par un organisateur":["Suggested by an organiser","Voorgesteld door een organisator"],
@@ -288,6 +292,7 @@ function mkDict(){const c=CFG.commune,de=CFG.de,a=CFG.a;const d={
  "🎉 Fêtes & marchés":["🎉 Feste & Märkte","🎉 Fiestas y mercados"],"🎬 Cinéma":["🎬 Kino","🎬 Cine"],"⚽ Sport":["⚽ Sport","⚽ Deporte"],
  "👨‍👩‍👧 En famille":["👨‍👩‍👧 Mit der Familie","👨‍👩‍👧 En familia"],"🧑‍🤝‍🧑 Entre adultes":["🧑‍🤝‍🧑 Unter Erwachsenen","🧑‍🤝‍🧑 Entre adultos"],"Tous les prix":["Alle Preise","Todos los precios"],"Gratuit seulement":["Nur kostenlos","Solo gratis"],
  "Spectacles & concerts":["Aufführungen & Konzerte","Espectáculos y conciertos"],"Fêtes & marchés":["Feste & Märkte","Fiestas y mercados"],"Ateliers":["Workshops","Talleres"],"Expositions":["Ausstellungen","Exposiciones"],
+ "Et pour manger ?":["Und zum Essen?","¿Y para comer?"],"🍽️ Je veux aussi manger dehors":["🍽️ Ich möchte auch essen gehen","🍽️ También quiero comer fuera"],"Manger dehors":["Essen gehen","Comer fuera"],"🍽️ À côté : ":["🍽️ In der Nähe: ","🍽️ Cerca: "],
  "Toutes les sorties":["Alle Ausflüge","Todas las salidas"],"En famille":["Mit der Familie","En familia"],"Gratuit":["Kostenlos","Gratis"],"Enfants":["Kinder","Niños"],
  "🧭 Y aller":["🧭 Hinkommen","🧭 Cómo llegar"],"📅 Ajouter à mon agenda":["📅 Zu meinem Kalender hinzufügen","📅 Añadir a mi calendario"],"Source : ":["Quelle: ","Fuente: "],
  "Sur inscription":["Mit Anmeldung","Con inscripción"],"entrée libre":["freier Eintritt","entrada libre"],"Proposé par un organisateur":["Von einem Veranstalter vorgeschlagen","Propuesto por un organizador"],
@@ -337,6 +342,11 @@ function matches(e){if(!prof)return true;if(prof.t&&prof.t.length&&!prof.t.inclu
 function ics(e){const dt=e.d.replace(/-/g,'');const t=e.h?e.h.replace(':','')+'00':'';const body=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//DunkerqueInTheAir//FR','BEGIN:VEVENT','UID:'+dt+'-'+Math.random().toString(36).slice(2)+'@dunkerqueintheair','DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').slice(0,15)+'Z',t?'DTSTART:'+dt+'T'+t:'DTSTART;VALUE=DATE:'+dt,'SUMMARY:'+e.t.replace(/[,;]/g,' '),'LOCATION:'+[e.place,e.addr,e.com].filter(Boolean).join(' ').replace(/[,;]/g,' '),'END:VEVENT','END:VCALENDAR'].join('\r\n');
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([body],{type:'text/calendar'}));a.download='sortie.ics';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)}
 let EVS=[];
+/* Où manger à côté : 2 adresses de notre sélection les plus proches du lieu (moins de 3 km), sans note ni prix */
+function MG(e){const R=window.RESTOS||[];if(typeof e.lat!=='number'||!R.length)return'';
+ const l=R.map(r=>[km([e.lat,e.lng],[r.lat,r.lon]),r]).filter(x=>x[0]<=3).sort((a,b)=>a[0]-b[0]).slice(0,2);if(!l.length)return'';
+ const f=d=>d<1?Math.max(100,Math.round(d*10)*100)+' m':(Math.round(d*10)/10).toString().replace('.',L==='en'?'.':',')+' km';
+ return '<div class="mg">'+T('🍽️ À côté : ')+l.map(([d,r])=>`<a href="https://www.google.com/maps/dir/?api=1&destination=${r.lat},${r.lon}" target="_blank" rel="noopener">${esc(r.n)}</a> (${f(d)})`).join(' · ')+'</div>'}
 function card(e,i,showDate){const UNTIL={fr:"Jusqu'au ",en:'Until ',nl:'Tot ',de:'Bis ',es:'Hasta el '}[L],FROM={fr:'Du ',en:'From ',nl:'Van ',de:'Vom ',es:'Del '}[L],TO={fr:' au ',en:' to ',nl:' tot ',de:' bis ',es:' al '}[L];const when=(e.end&&e.end>e.d?(e.d<=today?UNTIL+fdate(e.end).toLowerCase():FROM+fdate(e.d).toLowerCase()+TO+fdate(e.end).toLowerCase()):(showDate?fdate(e.d,true)+(e.h?' · ':''):'')+ftime(e.h));
  const where=[e.place||e.addr,e.com&&!(e.place||'').includes(e.com)?e.com:''].filter(Boolean).join(', ');
  const dist=e.key!==CFG.key&&e.dist<99?' · '+({fr:'à ',en:'',nl:'op ',de:'in ',es:'a '}[L])+Math.round(e.dist)+' km':'';
@@ -346,6 +356,7 @@ function card(e,i,showDate){const UNTIL={fr:"Jusqu'au ",en:'Until ',nl:'Tot ',de
  return `<div class="card"><div class="k">${esc(T(TYPES[e.type]||'Sortie'))}${e.kids?'<span class="b">'+T('Enfants')+'</span>':''}${(e.free||/gratuit/i.test(e.price))?'<span class="b f">'+T('Gratuit')+'</span>':''}</div>
  <div class="n">${esc(ttl)}</div><div class="m">${esc(when)}${when?'<br>':''}📍 ${esc(where)}${esc(dist)}${stn}${e.price&&!/^gratuit$/i.test(e.price)?'<br>💶 '+esc(T(e.price)):''}${e.desc?'<br>'+esc(e.desc):''}</div>
  <div class="acts"><a href="${map}" target="_blank" rel="noopener">${T('🧭 Y aller')}</a><button type="button" data-ics="${i}">${T('📅 Ajouter à mon agenda')}</button></div>
+ ${window.__PV&&prof&&prof.eat?MG(e):''}
  ${e.src?`<div class="src">${T('Source : ')}${esc(T(e.src).replace(/^OpenAgenda – /,'OpenAgenda · '))}</div>`:''}</div>`}
 const TORDER=['spec','fete','atel','expo','cine','sport'],TICON={spec:'🎭',fete:'🎉',atel:'✂️',expo:'🖼️',cine:'🎬',sport:'⚽'},TPL={spec:'Spectacles & concerts',fete:'Fêtes & marchés',atel:'Ateliers',expo:'Expositions',cine:'Cinéma',sport:'Sport'};
 function byType(list,showDate){const g={};list.forEach(e=>{(g[e.type]=g[e.type]||[]).push(e)});const ks=TORDER.filter(k=>g[k]);
@@ -375,7 +386,7 @@ function render(){
  const near=up.filter(e=>e.key!==CFG.key&&e.dist<=NEAR_KM);
  // Pour vous
  const pv=[...ann.filter(e=>active(e,today,to14)&&matches(e)),...near.filter(e=>active(e,today,addDays(today,7))&&matches(e)&&!(e.end&&e.end>e.d)).sort((a,b)=>a.d.localeCompare(b.d)||a.dist-b.dist)].slice(0,12);
- let html=byType(pv,true);
+ window.__PV=1;let html;try{html=byType(pv,true)}finally{window.__PV=0}
  if(!pv.length)html=`<div class="empty">${{fr:"Rien qui corresponde exactement à vos envies cette semaine. <a href='#' onclick='openProf();return false'>Élargissez vos envies</a> ou jetez un œil à l'agenda.",en:"Nothing quite matches your interests this week. <a href='#' onclick='openProf();return false'>Widen your interests</a> or have a look at the agenda.",nl:"Deze week past niets precies bij uw interesses. <a href='#' onclick='openProf();return false'>Verruim uw interesses</a> of bekijk de agenda.",de:"Diese Woche passt nichts genau zu Ihren Interessen. <a href='#' onclick='openProf();return false'>Erweitern Sie Ihre Interessen</a> oder schauen Sie in den Kalender.",es:"Esta semana nada encaja del todo con sus intereses. <a href='#' onclick='openProf();return false'>Amplíe sus intereses</a> o eche un vistazo a la agenda."}[L]}</div>`;
  $('pv').innerHTML=html;$('pvN').textContent=CNT(pv.length,'idees');
  // Agenda de Dunkerque, jour par jour
@@ -393,7 +404,7 @@ function render(){
  const pl2=[];const seen2=new Set();for(const e of pl){const k=e.t.toLowerCase();if(seen2.has(k))continue;seen2.add(k);pl2.push(e);if(pl2.length>=15)break}
  $('pl').innerHTML=pl2.length?byType(pl2,true):'<div class="empty">'+({fr:'Rien de repéré pour l\'instant.',en:'Nothing spotted yet.',nl:'Nog niets gevonden.',de:'Noch nichts gefunden.',es:'Nada localizado por ahora.'}[L])+'</div>';$('plN').textContent=CNT(pl2.length,'idees');
  // profile tags
- $('profTags').innerHTML=prof?[...(prof.t&&prof.t.length?prof.t.map(t=>(ENV.find(x=>x[0]===t)||['',t])[1]):['Toutes les sorties']),prof.who==='fam'?'En famille':'',prof.bud==='free'?'Gratuit':''].filter(Boolean).map(x=>`<span>${esc(T(x))}</span>`).join(''):'';
+ $('profTags').innerHTML=prof?[...(prof.t&&prof.t.length?prof.t.map(t=>(ENV.find(x=>x[0]===t)||['',t])[1]):['Toutes les sorties']),prof.who==='fam'?'En famille':'',prof.bud==='free'?'Gratuit':'',prof.eat?'Manger dehors':''].filter(Boolean).map(x=>`<span>${esc(T(x))}</span>`).join(''):'';
 }
 document.addEventListener('click',ev=>{const b=ev.target.closest('[data-ics]');if(b){ics(EVS[+b.dataset.ics])}});
 // questionnaire
@@ -401,8 +412,8 @@ let draft={t:[],who:'fam',bud:'all'};
 function chips(id,list,isOn,on){$(id).innerHTML=list.map(([k,l])=>`<button type="button" data-k="${k}" class="${isOn(k)?'on':''}">${T(l)}</button>`).join('');$(id).onclick=e=>{const b=e.target.closest('button');if(!b)return;on(b.dataset.k);openProf(true)}}
 function openProf(keep){if(!keep)draft=JSON.parse(JSON.stringify(prof||{t:[],who:'fam',bud:'all'}));
  chips('chT',ENV,k=>draft.t.includes(k),k=>{draft.t=draft.t.includes(k)?draft.t.filter(x=>x!==k):[...draft.t,k]});
- chips('chK',WHO,k=>draft.who===k,k=>{draft.who=k});chips('chF',BUD,k=>draft.bud===k,k=>{draft.bud=k});$('ov').classList.add('on')}
-$('ok').onclick=()=>{prof=draft;store.set('prof',prof);$('ov').classList.remove('on');render();$('pour-vous').open=true;$('pour-vous').scrollIntoView({behavior:'smooth'})};
+ chips('chK',WHO,k=>draft.who===k,k=>{draft.who=k});chips('chF',BUD,k=>draft.bud===k,k=>{draft.bud=k});chips('chM',EAT,k=>!!draft.eat,k=>{draft.eat=!draft.eat});$('ov').classList.add('on')}
+$('ok').onclick=()=>{prof=draft;store.set('prof',prof);$('ov').classList.remove('on');render();if(prof.eat)$('manger').open=true;$('pour-vous').open=true;$('pour-vous').scrollIntoView({behavior:'smooth'})};
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const t=document.getElementById(a.getAttribute('href').slice(1));if(t&&t.tagName==='DETAILS'){e.preventDefault();t.open=true;t.scrollIntoView({behavior:'smooth'})}});
 $('btnProf').onclick=()=>openProf();
 $('inst').onclick=e=>{e.preventDefault();if(window._bip){window._bip.prompt();window._bip=null}else $('ovI').classList.add('on')};
@@ -484,10 +495,10 @@ function cards(Z,id,nid){const x=X[L]||X.fr;const t=new Date().toISOString().sli
  const h=Z.map(([zn,a])=>{const v=a.filter(r=>!r.des||r.des<=t);n+=v.length;if(!v.length)return'';return'<div class="zn">'+e(zn)+'</div>'+v.map(r=>{const map=typeof r.lat==='number'?`https://www.google.com/maps/dir/?api=1&destination=${r.lat},${r.lon}`:`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(r.n+', '+r.a)}`;
   return`<div class="card"><div class="n">${e(r.n)}</div><div class="m">${e(r.d[L]||r.d.fr)}</div><div class="m">📍 ${e(r.a)}</div><div class="acts"><a href="${map}" target="_blank" rel="noopener">${x.go}</a>${r.site?`<a href="${e(r.site)}" target="_blank" rel="noopener">${x.site}</a>`:''}</div></div>`}).join('')}).join('');
  $(id).innerHTML=h;$(nid).textContent=n||'';return n}
-function draw(){if(!S)return;const x=X[L]||X.fr,t=new Date().toISOString().slice(0,10);
+function draw(){if(!S)return;try{const pv=$('pour-vous'),mg=$('manger');if(prof&&prof.eat){if(pv.nextElementSibling!==mg)pv.after(mg)}else if(mg.previousElementSibling===pv)$('dormir').before(mg)}catch(x){}const x=X[L]||X.fr,t=new Date().toISOString().slice(0,10);
  if(S.manger){const m=S.manger,n=cards(m.Z,'mg','mgN');$('manger').style.display=n?'':'none';$('mgH').textContent=x.m;$('mgI').textContent=(m.du&&m.au&&t>=m.du&&t<=m.au)?x.mi.replace('{du}',fd(m.du)).replace('{au}',fd(m.au)):x.mi2}
  if(S.dormir){const n=cards(S.dormir.Z,'dr','drN');$('dormir').style.display=n?'':'none';$('drH').textContent=x.d;$('drI').textContent=x.di}}
-fetch('https://app.metropoleintheair.com/data/selection/'+CFG.key+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{S=j;draw()}).catch(()=>{});
+fetch('https://app.metropoleintheair.com/data/selection/'+CFG.key+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{S=j;const t=new Date().toISOString().slice(0,10);window.RESTOS=j&&j.manger?j.manger.Z.flatMap(z=>z[1]).filter(r=>typeof r.lat==='number'&&(!r.des||r.des<=t)):[];window.render()}).catch(()=>{});
 const R=window.render;window.render=function(){R.apply(this,arguments);try{draw()}catch(x){}};})();</script>
 <script>/* Menu « Où ? » : les 17 communes officielles de la Communauté urbaine de Dunkerque (Banatic). Filtre agenda, Pour vous, expos, recherche et compteur. */
 (function(){const CUD=['dunkerque','armbouts','bourbourg','braydunes','cappelle','coudekerque','craywick','ghyvelde','grandfort','grandesynthe','gravelines','leffrinckoucke','loonplage','stgeorgesaa','spycker','teteghem','zuydcoote'];
