@@ -328,7 +328,7 @@
   {
    "cle": "paris",
    "nom": "ParisInTheAir",
-   "adresse": "https://paris.metropoleintheair.com (en ligne le 23/12/2026 ; ancienne adresse provisoire app.metropoleintheair.com/paris/)",
+   "adresse": "https://paris.metropoleintheair.com (https forcé le 23/12/2026 ; app.metropoleintheair.com/paris/ renvoie vers la nouvelle adresse)",
    "depot": "Rachid1965/paris-app",
    "donnees": "parisv",
    "commune": "Paris",
