@@ -232,5 +232,41 @@
   "prix": "10 €",
   "enfants": false,
   "source": "montauban-tourisme.com"
+ },
+ {
+  "d": "2027-02-27",
+  "h": "20:30",
+  "t": "Camille Chamoux, « Ça va, ça va » (humour)",
+  "en": "Camille Chamoux, “Ça va, ça va” (comedy)",
+  "nl": "Camille Chamoux, “Ça va, ça va” (humor)",
+  "de": "Camille Chamoux, „Ça va, ça va“ (Comedy)",
+  "es": "Camille Chamoux, «Ça va, ça va» (humor)",
+  "lieu": "Salle Eurythmie, rue du Président Salvador Allende",
+  "commune": "Montauban",
+  "key": "montauban",
+  "lat": 44.024178,
+  "lng": 1.359578,
+  "type": "spec",
+  "prix": "",
+  "enfants": false,
+  "source": "montauban-tourisme.com"
+ },
+ {
+  "d": "2027-05-21",
+  "h": "20:30",
+  "t": "Haroun, « Bonjour quand même » (humour)",
+  "en": "Haroun, “Bonjour quand même” (comedy)",
+  "nl": "Haroun, “Bonjour quand même” (humor)",
+  "de": "Haroun, „Bonjour quand même“ (Comedy)",
+  "es": "Haroun, «Bonjour quand même» (humor)",
+  "lieu": "Salle Eurythmie, rue du Président Salvador Allende",
+  "commune": "Montauban",
+  "key": "montauban",
+  "lat": 44.024178,
+  "lng": 1.359578,
+  "type": "spec",
+  "prix": "",
+  "enfants": false,
+  "source": "montauban-tourisme.com"
  }
 ]

@@ -1,5 +1,6 @@
 {"C":{"centre":["Centre",50.848,4.351],"montdesarts":["Mont des Arts – Sablon",50.8435,4.3585],"kanal":["Canal – Molenbeek",50.859,4.344],"heysel":["Heysel – Laeken",50.896,4.34],"cinquantenaire":["Cinquantenaire",50.84,4.393],"forest":["Forest",50.8105,4.326]},
-"P":{"planetarium":["Planétarium de Bruxelles","heysel",50.893336,4.3373],
+"P":{"novum":["Novum – Théâtre Saint-Michel", "cinquantenaire", 50.833889, 4.407222],
+"planetarium":["Planétarium de Bruxelles","heysel",50.893336,4.3373],
 "vaudeville":["Théâtre du Vaudeville","centre",50.847175,4.354643],
 "bellone":["La Bellone","centre",50.851353,4.346389],
 "concertnoble":["Concert Noble","cinquantenaire",50.842321,4.373514],
@@ -1757,7 +1758,11 @@
 ["2027-04-14","20:00","Ashe","n_la_madeleine","",0,0,"spec",0,"","Ashe","Ashe"],
 ["2027-05-17","19:00","Mon Rovîa","n_la_madeleine","",0,0,"spec",0,"","Mon Rovîa","Mon Rovîa"],
 ["2027-10-02","19:00","Siegfried & Joy (humour)","n_la_madeleine","",0,0,"spec",0,"","Siegfried & Joy (comedy)","Siegfried & Joy (comedy)"],
-["2027-11-09","20:00","Paul Smith, Happy (humour)","n_la_madeleine","",0,0,"spec",0,"","Paul Smith, Happy (comedy)","Paul Smith, Happy (comedy)"]
+["2027-11-09","20:00","Paul Smith, Happy (humour)","n_la_madeleine","",0,0,"spec",0,"","Paul Smith, Happy (comedy)","Paul Smith, Happy (comedy)"],
+["2027-01-16", "17:00", "Ballet of Lights : « La Belle au bois dormant » en costumes lumineux", "novum", "dès 26 €", 0, 1, "spec", 0, "", "Ballet of Lights: “Sleeping Beauty” in light-up costumes", "Ballet of Lights: “Doornroosje” in lichtgevende kostuums"],
+["2027-02-13", "17:00", "Ballet of Lights : « Cendrillon » en costumes lumineux", "novum", "dès 27 €", 0, 1, "spec", 0, "", "Ballet of Lights: “Cinderella” in light-up costumes", "Ballet of Lights: “Assepoester” in lichtgevende kostuums"],
+["2027-02-20", "17:00", "Ballet of Lights : « La Belle au bois dormant » en costumes lumineux", "novum", "dès 26 €", 0, 1, "spec", 0, "", "Ballet of Lights: “Sleeping Beauty” in light-up costumes", "Ballet of Lights: “Doornroosje” in lichtgevende kostuums"],
+["2027-03-28", "17:00", "Ballet of Lights : « La Belle au bois dormant » en costumes lumineux", "novum", "dès 26 €", 0, 1, "spec", 0, "", "Ballet of Lights: “Sleeping Beauty” in light-up costumes", "Ballet of Lights: “Doornroosje” in lichtgevende kostuums"]
 ],
 "K":[
 ["Plaisirs d'Hiver (25ᵉ édition) : plus de 200 chalets, de la Grand-Place à De Brouckère","gp","jusqu'au 3/01 · tous les jours 12 h – 22 h, les 24 et 31/12 jusqu'à 18 h","entrée libre",1,1,"fete",0,"2027-01-03"],
