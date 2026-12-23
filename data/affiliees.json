@@ -315,8 +315,8 @@
   {
    "cle": "lyon",
    "nom": "LyonInTheAir",
-   "adresse": "https://app.metropoleintheair.com/lyon/ (provisoire ; prévue : https://lyon.metropoleintheair.com)",
-   "depot": "Hub Rachid1965/metropoleintheair-app, dossier lyon/ (dépôt propre à créer : Rachid1965/lyon-app)",
+   "adresse": "https://lyon.metropoleintheair.com (en ligne le 23/12/2026 ; ancienne adresse provisoire app.metropoleintheair.com/lyon/)",
+   "depot": "Rachid1965/lyon-app",
    "donnees": "lyonv",
    "commune": "Lyon",
    "rayon_km": 22,
@@ -328,8 +328,8 @@
   {
    "cle": "paris",
    "nom": "ParisInTheAir",
-   "adresse": "https://app.metropoleintheair.com/paris/ (provisoire ; prévue : https://paris.metropoleintheair.com)",
-   "depot": "Hub Rachid1965/metropoleintheair-app, dossier paris/ (dépôt propre à créer : Rachid1965/paris-app)",
+   "adresse": "https://paris.metropoleintheair.com (en ligne le 23/12/2026 ; ancienne adresse provisoire app.metropoleintheair.com/paris/)",
+   "depot": "Rachid1965/paris-app",
    "donnees": "parisv",
    "commune": "Paris",
    "rayon_km": 20,
@@ -342,8 +342,8 @@
   {
    "cle": "bordeaux",
    "nom": "BordeauxInTheAir",
-   "adresse": "https://app.metropoleintheair.com/bordeaux/ (provisoire ; prévue : https://bordeaux.metropoleintheair.com)",
-   "depot": "Hub Rachid1965/metropoleintheair-app, dossier bordeaux/ (dépôt propre à créer : Rachid1965/bordeaux-app)",
+   "adresse": "https://bordeaux.metropoleintheair.com (en ligne le 23/12/2026 ; ancienne adresse provisoire app.metropoleintheair.com/bordeaux/)",
+   "depot": "Rachid1965/bordeaux-app",
    "donnees": "bordeauxv",
    "commune": "Bordeaux",
    "rayon_km": 20,
@@ -356,8 +356,8 @@
   {
    "cle": "toulouse",
    "nom": "ToulouseInTheAir",
-   "adresse": "https://app.metropoleintheair.com/toulouse/ (provisoire ; prévue : https://toulouse.metropoleintheair.com)",
-   "depot": "Hub Rachid1965/metropoleintheair-app, dossier toulouse/ (dépôt propre à créer : Rachid1965/toulouse-app)",
+   "adresse": "https://toulouse.metropoleintheair.com (en ligne le 23/12/2026 ; ancienne adresse provisoire app.metropoleintheair.com/toulouse/)",
+   "depot": "Rachid1965/toulouse-app",
    "donnees": "toulousev",
    "commune": "Toulouse",
    "rayon_km": 20,
