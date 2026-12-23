@@ -311,6 +311,19 @@
    "sources": [
     "édition New York du guide (data/guide/newyork.json) ; sources : claude/new-york-etude-sources.md"
    ]
+  },
+  {
+   "cle": "lyon",
+   "nom": "LyonInTheAir",
+   "adresse": "https://app.metropoleintheair.com/lyon/ (provisoire ; prévue : https://lyon.metropoleintheair.com)",
+   "depot": "Hub Rachid1965/metropoleintheair-app, dossier lyon/ (dépôt propre à créer : Rachid1965/lyon-app)",
+   "donnees": "lyonv",
+   "commune": "Lyon",
+   "rayon_km": 22,
+   "sources": [
+    "DATAtourisme (Licence Ouverte Etalab 2.0)",
+    "OpenAgenda (agendas de la Métropole de Lyon et des communes)"
+   ]
   }
  ]
 }

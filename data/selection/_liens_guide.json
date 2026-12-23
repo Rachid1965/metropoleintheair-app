@@ -305,5 +305,50 @@
     "London"
    ]
   ]
+ },
+ "lyon": {
+  "edition": "lyon",
+  "zones": [
+   [
+    "presquile",
+    "Presqu'île",
+    "Lyon"
+   ],
+   [
+    "vieux",
+    "Vieux-Lyon",
+    "Lyon"
+   ],
+   [
+    "partdieu",
+    "Part-Dieu",
+    "Lyon"
+   ],
+   [
+    "confluence",
+    "Confluence – Gerland",
+    "Lyon"
+   ],
+   [
+    "monplaisir",
+    "Monplaisir",
+    "Lyon"
+   ],
+   [
+    "villeurbanne",
+    "Villeurbanne",
+    "Villeurbanne"
+   ],
+   [
+    "vaulx",
+    "Vaulx-en-Velin",
+    "Vaulx-en-Velin"
+   ],
+   [
+    "decines",
+    "Décines",
+    "Décines-Charpieu"
+   ]
+  ]
  }
 }

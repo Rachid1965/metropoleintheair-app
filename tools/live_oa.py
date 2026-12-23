@@ -37,6 +37,7 @@ TERMS = {
     'nantes': ['Nantes', 'Nantes Métropole', 'Rezé', 'Saint-Herblain', 'Loire-Atlantique'],
     'mulhouse': ['Mulhouse', 'Mulhouse Alsace Agglomération', 'm2A', 'Haut-Rhin', 'Kingersheim', 'Wittenheim', 'Illzach', 'Riedisheim', 'Rixheim', 'Thann', 'Cernay', 'Guebwiller', 'Altkirch', 'Sundgau', 'Saint-Louis Agglomération', 'Huningue', 'Alsace'],
     'nantesv': ['Nantes', 'Nantes Métropole', 'Rezé', 'Saint-Herblain', 'Loire-Atlantique', 'Vertou', 'Orvault', 'Couëron', 'Carquefou'],
+    'lyonv': ['Lyon', 'Métropole de Lyon', 'Grand Lyon', 'Villeurbanne', 'Vénissieux', 'Vaulx-en-Velin', 'Caluire-et-Cuire', 'Bron', 'Saint-Priest', 'Rhône', 'Oullins'],
     'toulouse': ['Toulouse', 'Toulouse Métropole', 'Blagnac', 'Haute-Garonne', 'Colomiers', 'Occitanie'],
     'bordeaux': ['Bordeaux', 'Bordeaux Métropole', 'Mérignac', 'Pessac', 'Gironde', 'Bègles'],
     'lyon': ['Lyon', 'Villeurbanne', 'Vaulx-en-Velin', 'Décines', 'Métropole de Lyon', 'Rhône'],
@@ -133,6 +134,7 @@ def agendas(slug, key):
             'nantes': r'nantes|rez[ée]|herblain|loire-atlantique|orvault|vertou|saint-s[ée]bastien|bouguenais|carquefou',
             'mulhouse': r'mulhous|\bm2a\b|haut.rhin|kingersheim|wittenheim|illzach|riedisheim|rixheim|sausheim|lutterbach|pfastatt|brunstatt|ensisheim|ungersheim|thann|cernay|guebwiller|altkirch|sundgau|masevaux|saint.louis.agglo|huningue|village.neuf|blotzheim|alsace|\b68\b',
             'nantesv': r'nantes|rez[ée]|herblain|loire-atlantique|orvault|vertou|saint-s[ée]bastien|bouguenais|carquefou|cou[eë]ron|sautron|chapelle-sur-erdre|goulaine|sorini[eè]res|bouaye|indre|pellerin|thouar[ée]|mauves|sainte-luce|treilli[eè]res|suc[ée]',
+            'lyonv': r'lyon|villeurbanne|v[ée]nissieux|vaulx|caluire|\bbron\b|saint.priest|d[ée]cines|meyzieu|rillieux|oullins|sainte.foy|tassin|[ée]cully|givors|saint.genis|saint.fons|monts?.d.or|rh[oô]ne|\b69\b',
             'toulouse': r'toulouse|blagnac|haute-garonne|colomiers|tournefeuille|balma|occitanie|l.union|ramonville',
             'bordeaux': r'bordeaux|m[ée]rignac|pessac|gironde|b[èe]gles|talence|floirac|lormont|cenon|bruges|eysines'}
     if slug in KEEP:  # agendas du secteur seulement (la recherche OpenAgenda est très large)

@@ -1,0 +1,30 @@
+{
+ "name": "LyonInTheAir",
+ "short_name": "LyonInTheAir",
+ "description": "Les sorties de Lyon et de la métropole, en 5 langues",
+ "lang": "fr",
+ "start_url": "./?source=app",
+ "scope": "./",
+ "id": "./",
+ "display": "standalone",
+ "background_color": "#b5121b",
+ "theme_color": "#b5121b",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

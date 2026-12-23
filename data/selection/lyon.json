@@ -1,0 +1,460 @@
+{
+ "source": "guide lyon",
+ "manger": {
+  "du": "2026-12-21",
+  "au": "2026-12-27",
+  "Z": [
+   [
+    "Presqu'île",
+    [
+     {
+      "n": "La Meunière",
+      "a": "11 rue Neuve, Lyon",
+      "d": {
+       "fr": "Bouchon de 1921 au décor rétro : tablier de sapeur, quenelle aux escargots. Bib Gourmand du Guide Michelin. Fermé dimanche et lundi.",
+       "en": "Retro bouchon dating from 1921, serving breaded tripe and quenelles with snails. Michelin Guide Bib Gourmand. Closed Sunday and Monday.",
+       "nl": "Bouchon uit 1921 met retrodecor: gepaneerde pens en quenelle met slakken. Bib Gourmand in de Michelingids. Gesloten op zondag en maandag.",
+       "de": "Bouchon von 1921 im Retro-Stil: panierte Kutteln und Quenelle mit Schnecken. Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen.",
+       "es": "Bouchon de 1921 con decoración retro: callos empanados y quenelle con caracoles. Bib Gourmand de la Guía Michelin. Cierra domingo y lunes."
+      },
+      "lat": 45.7652884,
+      "lon": 4.8352244
+     },
+     {
+      "n": "Le Garet",
+      "a": "7 rue du Garet, Lyon",
+      "d": {
+       "fr": "Bouchon typique : tête de veau, quenelles, andouillettes et ardoise du jour. Sélection du Guide Michelin. Fermé samedi et dimanche.",
+       "en": "Classic bouchon with calf’s head, quenelles, andouillette sausages and a daily blackboard. Michelin Guide selection. Closed Saturday and Sunday.",
+       "nl": "Typische bouchon: kalfskop, quenelles, andouillettes en dagsuggesties op het krijtbord. Selectie van de Michelingids. Gesloten op zaterdag en zondag.",
+       "de": "Typischer Bouchon: Kalbskopf, Quenelles, Andouillettes und Tagesgerichte auf der Tafel. Auswahl des Guide Michelin. Samstag und Sonntag geschlossen.",
+       "es": "Bouchon típico: cabeza de ternera, quenelles, andouillettes y pizarra del día. Selección de la Guía Michelin. Cierra sábado y domingo."
+      },
+      "lat": 45.766956,
+      "lon": 4.836893
+     }
+    ]
+   ],
+   [
+    "Vieux-Lyon",
+    [
+     {
+      "n": "Cinq Mains",
+      "a": "12 rue Monseigneur-Lavarenne, Lyon",
+      "d": {
+       "fr": "Petit bistrot moderne sur deux niveaux : cuisine de saison et vins nature. Bib Gourmand du Guide Michelin. Fermé dimanche et lundi.",
+       "en": "Small modern bistro on two floors, with seasonal cooking and natural wines. Michelin Guide Bib Gourmand. Closed Sunday and Monday.",
+       "nl": "Kleine moderne bistro op twee verdiepingen: seizoenskeuken en natuurwijnen. Bib Gourmand in de Michelingids. Gesloten op zondag en maandag.",
+       "de": "Kleines modernes Bistro auf zwei Etagen: saisonale Küche und Naturweine. Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen.",
+       "es": "Pequeño bistró moderno en dos plantas: cocina de temporada y vinos naturales. Bib Gourmand de la Guía Michelin. Cierra domingo y lunes."
+      },
+      "lat": 45.7589251,
+      "lon": 4.8266981
+     },
+     {
+      "n": "Daniel et Denise Saint-Jean",
+      "a": "36 rue Tramassac, Lyon",
+      "d": {
+       "fr": "Bouchon près de la cathédrale Saint-Jean, connu pour sa quenelle de brochet. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+       "en": "Bouchon near Saint-Jean Cathedral, known for its pike quenelle. Michelin Guide selection. Closed Sunday and Monday.",
+       "nl": "Bouchon vlak bij de kathedraal Saint-Jean, bekend om zijn snoekquenelle. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+       "de": "Bouchon nahe der Kathedrale Saint-Jean, bekannt für Hechtklößchen. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+       "es": "Bouchon cerca de la catedral de Saint-Jean, conocido por su quenelle de lucio. Selección de la Guía Michelin. Cierra domingo y lunes."
+      },
+      "lat": 45.760315,
+      "lon": 4.8255
+     }
+    ]
+   ],
+   [
+    "Part-Dieu",
+    [
+     {
+      "n": "Danton",
+      "a": "8 rue Danton, Lyon",
+      "d": {
+       "fr": "Néobistrot convivial à carte courte, aux desserts soignés. Bib Gourmand du Guide Michelin. Fermé samedi et dimanche.",
+       "en": "Friendly neo-bistro with a short menu and carefully made desserts. Michelin Guide Bib Gourmand. Closed Saturday and Sunday.",
+       "nl": "Gezellige neobistro met een korte kaart en verzorgde desserts. Bib Gourmand in de Michelingids. Gesloten op zaterdag en zondag.",
+       "de": "Geselliges Neobistro mit kurzer Karte und sorgfältigen Desserts. Bib Gourmand im Guide Michelin. Samstag und Sonntag geschlossen.",
+       "es": "Neobistró acogedor de carta corta y postres cuidados. Bib Gourmand de la Guía Michelin. Cierra sábado y domingo."
+      },
+      "lat": 45.7560642,
+      "lon": 4.8573024
+     },
+     {
+      "n": "Agastache",
+      "a": "134 rue Duguesclin, Lyon",
+      "d": {
+       "fr": "Bistrot contemporain à la cuisine de saison inventive. Bib Gourmand du Guide Michelin. Fermé samedi et dimanche.",
+       "en": "Contemporary bistro with inventive seasonal cooking. Michelin Guide Bib Gourmand. Closed Saturday and Sunday.",
+       "nl": "Eigentijdse bistro met een inventieve seizoenskeuken. Bib Gourmand in de Michelingids. Gesloten op zaterdag en zondag.",
+       "de": "Zeitgenössisches Bistro mit einfallsreicher Saisonküche. Bib Gourmand im Guide Michelin. Samstag und Sonntag geschlossen.",
+       "es": "Bistró contemporáneo con cocina de temporada ingeniosa. Bib Gourmand de la Guía Michelin. Cierra sábado y domingo."
+      },
+      "lat": 45.766446,
+      "lon": 4.847687
+     }
+    ]
+   ],
+   [
+    "Confluence – Gerland",
+    [
+     {
+      "n": "Bergamote",
+      "a": "123 rue de Gerland, Lyon",
+      "d": {
+       "fr": "Bistronomie de saison à Gerland, dans un cadre cosy ; menus surprise le soir. Bib Gourmand du Guide Michelin. Fermé samedi et dimanche.",
+       "en": "Seasonal bistro cooking in a cosy Gerland setting, with surprise menus in the evening. Michelin Guide Bib Gourmand. Closed Saturday and Sunday.",
+       "nl": "Bistronomie met seizoensproducten in een gezellig kader in Gerland; ’s avonds verrassingsmenu’s. Bib Gourmand in de Michelingids. Gesloten op zaterdag en zondag.",
+       "de": "Saisonale Bistroküche in gemütlichem Rahmen in Gerland, abends Überraschungsmenüs. Bib Gourmand im Guide Michelin. Samstag und Sonntag geschlossen.",
+       "es": "Bistronomía de temporada en un local acogedor de Gerland; menús sorpresa por la noche. Bib Gourmand de la Guía Michelin. Cierra sábado y domingo."
+      },
+      "lat": 45.7341669,
+      "lon": 4.839592
+     },
+     {
+      "n": "Accentué",
+      "a": "97 rue de Gerland, Lyon",
+      "d": {
+       "fr": "Cuisine créative aux saveurs d’Inde, d’Asie et d’Afrique, avec petite terrasse. Bib Gourmand du Guide Michelin. Fermé samedi, dimanche et lundi.",
+       "en": "Creative cooking with Indian, Asian and African flavours, plus a small terrace. Michelin Guide Bib Gourmand. Closed Saturday, Sunday and Monday.",
+       "nl": "Creatieve keuken met smaken uit India, Azië en Afrika, met klein terras. Bib Gourmand in de Michelingids. Gesloten op zaterdag, zondag en maandag.",
+       "de": "Kreative Küche mit Aromen aus Indien, Asien und Afrika, dazu eine kleine Terrasse. Bib Gourmand im Guide Michelin. Samstag bis Montag geschlossen.",
+       "es": "Cocina creativa con sabores de la India, Asia y África, y una pequeña terraza. Bib Gourmand de la Guía Michelin. Cierra sábado, domingo y lunes."
+      },
+      "lat": 45.736022,
+      "lon": 4.839743
+     }
+    ]
+   ],
+   [
+    "Monplaisir",
+    [
+     {
+      "n": "Marguerite",
+      "a": "57 avenue des Frères-Lumière, Lyon",
+      "d": {
+       "fr": "Cuisine française classique dans une ancienne demeure de la famille Lumière.",
+       "en": "Classic French cooking in a former Lumière family mansion.",
+       "nl": "Klassieke Franse keuken in een voormalig herenhuis van de familie Lumière.",
+       "de": "Klassische französische Küche in einer ehemaligen Villa der Familie Lumière.",
+       "es": "Cocina francesa clásica en una antigua mansión de la familia Lumière."
+      },
+      "lat": 45.745268,
+      "lon": 4.86594
+     },
+     {
+      "n": "Monplaisir Côté Cour",
+      "a": "64 avenue des Frères-Lumière, Lyon",
+      "d": {
+       "fr": "Cuisine française, sur l’avenue principale de Monplaisir.",
+       "en": "French cooking on Monplaisir’s main avenue.",
+       "nl": "Franse keuken aan de hoofdlaan van Monplaisir.",
+       "de": "Französische Küche an der Hauptstraße von Monplaisir.",
+       "es": "Cocina francesa en la avenida principal de Monplaisir."
+      },
+      "lat": 45.745325,
+      "lon": 4.865222
+     }
+    ]
+   ],
+   [
+    "Villeurbanne",
+    [
+     {
+      "n": "Café Lobut",
+      "a": "50 cours Tolstoï, Villeurbanne",
+      "d": {
+       "fr": "Bouchon lyonnais à Villeurbanne, pour goûter les classiques hors du centre.",
+       "en": "Lyonnais bouchon in Villeurbanne, for local classics away from the centre.",
+       "nl": "Lyonese bouchon in Villeurbanne, voor lokale klassiekers buiten het centrum.",
+       "de": "Lyoner Bouchon in Villeurbanne für lokale Klassiker abseits des Zentrums.",
+       "es": "Bouchon lionés en Villeurbanne, para probar los clásicos lejos del centro."
+      },
+      "lat": 45.763528,
+      "lon": 4.874195
+     },
+     {
+      "n": "Bruits de couloir",
+      "a": "88 rue Magenta, Villeurbanne",
+      "d": {
+       "fr": "Crêperie, une option simple pour manger breton à Villeurbanne.",
+       "en": "Crêperie: a simple option for Breton-style food in Villeurbanne.",
+       "nl": "Crêperie: een eenvoudig adres om Bretons te eten in Villeurbanne.",
+       "de": "Crêperie: eine unkomplizierte Adresse für bretonische Küche in Villeurbanne.",
+       "es": "Crepería: una opción sencilla para comer al estilo bretón en Villeurbanne."
+      },
+      "lat": 45.764227,
+      "lon": 4.871637
+     }
+    ]
+   ]
+  ]
+ },
+ "dormir": {
+  "mois": "2026-12",
+  "Z": [
+   [
+    "Presqu'île",
+    [
+     {
+      "n": "InterContinental Lyon – Hotel Dieu",
+      "a": "20 quai Jules Courmont, Lyon",
+      "d": {
+       "fr": "Grand hôtel installé dans l’ancien Hôtel-Dieu, au bord du Rhône, avec spa. Une Clef au Guide Michelin.",
+       "en": "Grand hotel in the former Hôtel-Dieu hospital beside the Rhône, with a spa. One Michelin Key.",
+       "nl": "Groot hotel in het vroegere ziekenhuis Hôtel-Dieu aan de Rhône, met spa. Eén Michelinsleutel.",
+       "de": "Grandhotel im ehemaligen Krankenhaus Hôtel-Dieu an der Rhône, mit Spa. Ein Michelin Key.",
+       "es": "Gran hotel en el antiguo hospital Hôtel-Dieu, junto al Ródano, con spa. Una Llave Michelin."
+      },
+      "lat": 45.75865,
+      "lon": 4.83692,
+      "site": "https://lyon.intercontinental.com/bienvenue/"
+     },
+     {
+      "n": "Hôtel de l’Abbaye",
+      "a": "20 rue de l’Abbaye d’Ainay, Lyon",
+      "d": {
+       "fr": "Petit hôtel 4 étoiles de 21 chambres, à côté de la basilique d’Ainay. Sélection du Guide Michelin.",
+       "en": "Small 4-star hotel with 21 rooms, next to the Ainay basilica. Michelin Guide selection.",
+       "nl": "Klein viersterrenhotel met 21 kamers, naast de basiliek van Ainay. Selectie van de Michelingids.",
+       "de": "Kleines 4-Sterne-Hotel mit 21 Zimmern neben der Basilika von Ainay. Auswahl des Guide Michelin.",
+       "es": "Pequeño hotel de 4 estrellas con 21 habitaciones, junto a la basílica de Ainay. Selección de la Guía Michelin."
+      },
+      "lat": 45.75368,
+      "lon": 4.82678,
+      "site": "https://hotelabbayelyon.com/"
+     },
+     {
+      "n": "Loge de l’Opéra",
+      "a": "20 rue Joseph Serlin, Lyon",
+      "d": {
+       "fr": "Chambres d’hôtes avec cuisine équipée et salle de bains privée, dans le quartier de l’Opéra.",
+       "en": "Guest rooms with a fitted kitchen and private bathroom, in the Opera district.",
+       "nl": "Gastenkamers met ingerichte keuken en eigen badkamer, in de operawijk.",
+       "de": "Gästezimmer mit ausgestatteter Küche und eigenem Bad im Opernviertel.",
+       "es": "Habitaciones de huéspedes con cocina equipada y baño privado, en el barrio de la Ópera."
+      },
+      "lat": 45.767532,
+      "lon": 4.83713
+     }
+    ]
+   ],
+   [
+    "Vieux-Lyon",
+    [
+     {
+      "n": "Villa Florentine",
+      "a": "25 montée Saint-Barthélémy, Lyon",
+      "d": {
+       "fr": "Ancien couvent avec terrasses sur la ville, piscines et spa, métro Vieux-Lyon. Une Clef au Guide Michelin.",
+       "en": "Former convent with terraces over the city, pools and a spa, near Vieux-Lyon metro. One Michelin Key.",
+       "nl": "Voormalig klooster met terrassen boven de stad, zwembaden en spa, metro Vieux-Lyon. Eén Michelinsleutel.",
+       "de": "Ehemaliges Kloster mit Terrassen über der Stadt, Pools und Spa, Metro Vieux-Lyon. Ein Michelin Key.",
+       "es": "Antiguo convento con terrazas sobre la ciudad, piscinas y spa, metro Vieux-Lyon. Una Llave Michelin."
+      },
+      "lat": 45.76314,
+      "lon": 4.82581,
+      "site": "https://www.villaflorentine.com/fr/"
+     },
+     {
+      "n": "Académie Hôtel",
+      "a": "6 rue Lainerie, Lyon",
+      "d": {
+       "fr": "Douze chambres et suites dans un bâtiment du XVe siècle à cour classée, avec bar à cocktails. Sélection du Guide Michelin.",
+       "en": "Twelve rooms and suites in a 15th-century building with a listed courtyard and a cocktail bar. Michelin Guide selection.",
+       "nl": "Twaalf kamers en suites in een 15e-eeuws gebouw met beschermde binnenplaats en cocktailbar. Selectie van de Michelingids.",
+       "de": "Zwölf Zimmer und Suiten in einem Gebäude aus dem 15. Jahrhundert mit denkmalgeschütztem Hof und Cocktailbar. Auswahl des Guide Michelin.",
+       "es": "Doce habitaciones y suites en un edificio del siglo XV con patio protegido y coctelería. Selección de la Guía Michelin."
+      },
+      "lat": 45.765265,
+      "lon": 4.827853,
+      "site": "https://www.academie-hotel.com/fr/"
+     },
+     {
+      "n": "Loge du Vieux Lyon",
+      "a": "8 rue Saint-Georges, Lyon",
+      "d": {
+       "fr": "Petite maison d’hôtes dans la rue Saint-Georges, avec petit-déjeuner continental.",
+       "en": "Small guest house on Rue Saint-Georges, with continental breakfast.",
+       "nl": "Klein gastenverblijf in de Rue Saint-Georges, met continentaal ontbijt.",
+       "de": "Kleine Pension in der Rue Saint-Georges, mit kontinentalem Frühstück.",
+       "es": "Pequeña casa de huéspedes en la Rue Saint-Georges, con desayuno continental."
+      },
+      "lat": 45.758949,
+      "lon": 4.82546
+     }
+    ]
+   ],
+   [
+    "Part-Dieu",
+    [
+     {
+      "n": "Pullman Lyon",
+      "a": "14 place Charles Béraudier, Lyon",
+      "d": {
+       "fr": "Hôtel 4 étoiles près de la gare de la Part-Dieu, avec restaurant, patio et grande salle de sport.",
+       "en": "4-star hotel near Part-Dieu station, with a restaurant, patio and large gym.",
+       "nl": "Viersterrenhotel bij het station Part-Dieu, met restaurant, patio en grote fitnessruimte.",
+       "de": "4-Sterne-Hotel nahe dem Bahnhof Part-Dieu, mit Restaurant, Patio und großem Fitnessraum.",
+       "es": "Hotel de 4 estrellas cerca de la estación de Part-Dieu, con restaurante, patio y amplio gimnasio."
+      },
+      "lat": 45.760826,
+      "lon": 4.858232,
+      "site": "https://all.accor.com/hotel/C177/index.fr.shtml"
+     },
+     {
+      "n": "Mercure Lyon Centre – Gare Part Dieu",
+      "a": "50 rue de la Villette, Lyon",
+      "d": {
+       "fr": "Hôtel 4 étoiles près de la gare de la Part-Dieu, avec restaurant et bar.",
+       "en": "4-star hotel near Part-Dieu station, with a restaurant and bar.",
+       "nl": "Viersterrenhotel bij het station Part-Dieu, met restaurant en bar.",
+       "de": "4-Sterne-Hotel nahe dem Bahnhof Part-Dieu, mit Restaurant und Bar.",
+       "es": "Hotel de 4 estrellas cerca de la estación de Part-Dieu, con restaurante y bar."
+      },
+      "lat": 45.759757,
+      "lon": 4.861475,
+      "site": "https://all.accor.com/hotel/7360/index.fr.shtml"
+     },
+     {
+      "n": "Campanile Prime Lyon Centre – Gare Part-Dieu",
+      "a": "31 rue Maurice Flandin, Lyon",
+      "d": {
+       "fr": "Hôtel 3 étoiles avec terrasse, jardin, restaurant et parking couvert.",
+       "en": "3-star hotel with a terrace, garden, restaurant and covered car park.",
+       "nl": "Driesterrenhotel met terras, tuin, restaurant en overdekte parking.",
+       "de": "3-Sterne-Hotel mit Terrasse, Garten, Restaurant und überdachtem Parkplatz.",
+       "es": "Hotel de 3 estrellas con terraza, jardín, restaurante y aparcamiento cubierto."
+      },
+      "lat": 45.760323,
+      "lon": 4.863851,
+      "site": "https://lyon-centre-gare-part-dieu.campanile.com/en-us"
+     }
+    ]
+   ],
+   [
+    "Confluence – Gerland",
+    [
+     {
+      "n": "MOB Hotel Lyon Confluence",
+      "a": "55 quai Rambaud, Lyon",
+      "d": {
+       "fr": "Hôtel 3 étoiles de 99 chambres sur les quais de la Confluence, avec terrasse et parking. Sélection du Guide Michelin.",
+       "en": "3-star hotel with 99 rooms on the Confluence quays, with a terrace and parking. Michelin Guide selection.",
+       "nl": "Driesterrenhotel met 99 kamers aan de kaaien van Confluence, met terras en parking. Selectie van de Michelingids.",
+       "de": "3-Sterne-Hotel mit 99 Zimmern an den Kais von Confluence, mit Terrasse und Parkplatz. Auswahl des Guide Michelin.",
+       "es": "Hotel de 3 estrellas con 99 habitaciones en los muelles de Confluence, con terraza y aparcamiento. Selección de la Guía Michelin."
+      },
+      "lat": 45.734443,
+      "lon": 4.816076
+     },
+     {
+      "n": "ibis Styles Lyon Gerland",
+      "a": "68 avenue Leclerc, Lyon",
+      "d": {
+       "fr": "Hôtel 3 étoiles près des berges du Rhône, avec piscine, restaurant et parking fermé.",
+       "en": "3-star hotel near the banks of the Rhône, with a pool, restaurant and enclosed car park.",
+       "nl": "Driesterrenhotel bij de oevers van de Rhône, met zwembad, restaurant en afgesloten parking.",
+       "de": "3-Sterne-Hotel nahe dem Rhôneufer, mit Pool, Restaurant und geschlossenem Parkplatz.",
+       "es": "Hotel de 3 estrellas cerca de las orillas del Ródano, con piscina, restaurante y aparcamiento cerrado."
+      },
+      "lat": 45.733239,
+      "lon": 4.822805,
+      "site": "https://all.accor.com/hotel/0778/index.fr.shtml"
+     }
+    ]
+   ],
+   [
+    "Monplaisir",
+    [
+     {
+      "n": "Hôtel Maison Lacassagne",
+      "a": "245 avenue Lacassagne, Lyon",
+      "d": {
+       "fr": "Hôtel 4 étoiles climatisé avec parking, à deux minutes du tram T6.",
+       "en": "Air-conditioned 4-star hotel with parking, two minutes from the T6 tram.",
+       "nl": "Viersterrenhotel met airco en parking, op twee minuten van tram T6.",
+       "de": "Klimatisiertes 4-Sterne-Hotel mit Parkplatz, zwei Minuten von der Tram T6.",
+       "es": "Hotel de 4 estrellas con aire acondicionado y aparcamiento, a dos minutos del tranvía T6."
+      },
+      "lat": 45.744381,
+      "lon": 4.892517,
+      "site": "https://hotel-maisonlacassagne.fr"
+     },
+     {
+      "n": "Lagrange Apart’hotel Lyon Lumière",
+      "a": "81-85 cours Albert Thomas, Lyon",
+      "d": {
+       "fr": "Appart’hôtel 4 étoiles avec kitchenettes et jardin, à trois minutes du métro Monplaisir-Lumière.",
+       "en": "4-star aparthotel with kitchenettes and a garden, three minutes from Monplaisir-Lumière metro.",
+       "nl": "Viersterrenaparthotel met kitchenettes en tuin, op drie minuten van metro Monplaisir-Lumière.",
+       "de": "4-Sterne-Aparthotel mit Kitchenettes und Garten, drei Minuten von der Metro Monplaisir-Lumière.",
+       "es": "Apartahotel de 4 estrellas con cocina americana y jardín, a tres minutos del metro Monplaisir-Lumière."
+      },
+      "lat": 45.74649,
+      "lon": 4.86886
+     }
+    ]
+   ],
+   [
+    "Villeurbanne",
+    [
+     {
+      "n": "ibis Styles Lyon Villeurbanne Parc de la Tête d’Or",
+      "a": "130 boulevard du 11 Novembre 1918, Villeurbanne",
+      "d": {
+       "fr": "Hôtel 3 étoiles rénové en 2025, avec bar à jeux de société et parking souterrain.",
+       "en": "3-star hotel refurbished in 2025, with a board-game bar and underground car park.",
+       "nl": "Driesterrenhotel, gerenoveerd in 2025, met bordspellenbar en ondergrondse parking.",
+       "de": "2025 renoviertes 3-Sterne-Hotel mit Brettspielbar und Tiefgarage.",
+       "es": "Hotel de 3 estrellas renovado en 2025, con bar de juegos de mesa y aparcamiento subterráneo."
+      },
+      "lat": 45.779291,
+      "lon": 4.874588,
+      "site": "https://all.accor.com/hotel/9012/index.fr.shtml"
+     }
+    ]
+   ],
+   [
+    "Vaulx-en-Velin",
+    [
+     {
+      "n": "ibis Lyon Carré de Soie",
+      "a": "20 avenue des Canuts, Vaulx-en-Velin",
+      "d": {
+       "fr": "Hôtel 3 étoiles au Carré de Soie, avec terrasse, bar et parking couvert.",
+       "en": "3-star hotel at Carré de Soie, with a terrace, bar and covered car park.",
+       "nl": "Driesterrenhotel in Carré de Soie, met terras, bar en overdekte parking.",
+       "de": "3-Sterne-Hotel im Viertel Carré de Soie, mit Terrasse, Bar und überdachtem Parkplatz.",
+       "es": "Hotel de 3 estrellas en Carré de Soie, con terraza, bar y aparcamiento cubierto."
+      },
+      "lat": 45.761031,
+      "lon": 4.922847,
+      "site": "https://all.accor.com/hotel/A0D8/index.fr.shtml"
+     }
+    ]
+   ],
+   [
+    "Décines",
+    [
+     {
+      "n": "Kopster Hotel Lyon Groupama Stadium",
+      "a": "12 avenue Simone Veil, Décines-Charpieu",
+      "d": {
+       "fr": "Hôtel 4 étoiles près du Groupama Stadium, avec restaurant, salle de sport et tram T7.",
+       "en": "4-star hotel near Groupama Stadium, with a restaurant, gym and the T7 tram.",
+       "nl": "Viersterrenhotel bij het Groupama Stadium, met restaurant, fitnessruimte en tram T7.",
+       "de": "4-Sterne-Hotel nahe dem Groupama Stadium, mit Restaurant, Fitnessraum und Tram T7.",
+       "es": "Hotel de 4 estrellas cerca del Groupama Stadium, con restaurante, gimnasio y tranvía T7."
+      },
+      "lat": 45.767762,
+      "lon": 4.982897,
+      "site": "https://www.kopsterhotels.com/lyon/"
+     }
+    ]
+   ]
+  ]
+ }
+}
