@@ -24,11 +24,11 @@
       "n": "La Baraka",
       "a": "20 rue de Sébastopol, Roubaix",
       "d": {
-       "fr": "Restaurant coopératif : bio, local, végétarien, petits prix.",
-       "en": "Cooperative restaurant: organic, local, vegetarian, low prices.",
-       "nl": "Coöperatief restaurant: bio, lokaal, vegetarisch, kleine prijzen.",
-       "de": "Genossenschaftliches Restaurant: bio, regional, vegetarisch, kleine Preise.",
-       "es": "Restaurante cooperativo: ecológico, local, vegetariano, buenos precios."
+       "fr": "Restaurant coopératif : bio, local, plats végétariens, petits prix.",
+       "en": "Cooperative restaurant: organic, local, vegetarian dishes, low prices.",
+       "nl": "Coöperatief restaurant: bio, lokaal, vegetarische gerechten, kleine prijzen.",
+       "de": "Genossenschaftliches Restaurant: bio, regional, vegetarische Gerichte, kleine Preise.",
+       "es": "Restaurante cooperativo: ecológico, local, platos vegetarianos, buenos precios."
       },
       "lat": 50.68932,
       "lon": 3.17071
@@ -200,11 +200,11 @@
       "n": "L’Instant Présent",
       "a": "270 rue des Fusillés, Villeneuve-d'Ascq",
       "d": {
-       "fr": "Bistrot végétarien dans une ferme bio. Fermé le dimanche.",
-       "en": "Vegetarian bistro on an organic farm. Closed Sunday.",
-       "nl": "Vegetarische bistro op een bioboerderij. Gesloten op zondag.",
-       "de": "Vegetarisches Bistro auf einem Biohof. Sonntag geschlossen.",
-       "es": "Bistró vegetariano en una granja ecológica. Cerrado los domingos."
+       "fr": "Bistrot presque tout végétarien, dans une ferme bio. Fermé le dimanche.",
+       "en": "Almost entirely vegetarian bistro on an organic farm. Closed Sunday.",
+       "nl": "Bijna volledig vegetarische bistro op een bioboerderij. Gesloten op zondag.",
+       "de": "Fast rein vegetarisches Bistro auf einem Biohof. Sonntag geschlossen.",
+       "es": "Bistró casi totalmente vegetariano en una granja ecológica. Cerrado los domingos."
       },
       "lat": 50.60965,
       "lon": 3.16426
