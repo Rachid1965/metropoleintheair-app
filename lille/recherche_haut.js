@@ -78,6 +78,14 @@ function geo(eg){if(!/^app\./.test(location.hostname)||!navigator.geolocation)re
  try{if(navigator.permissions&&navigator.permissions.query){window.itaGeoW=1;setTimeout(function(){if(window.itaGeoW===1)window.itaGeoW=0},1500);
   navigator.permissions.query({name:'geolocation'}).then(function(r){if(r.state==='granted')ask();else{window.itaGeoW=0;if(r.state==='prompt')setTimeout(ask,600)}}).catch(function(){window.itaGeoW=0;setTimeout(ask,600)});return}}catch(e){}
  setTimeout(ask,600)}
+function env(){var w=document.querySelector('header.top .lgsw'),pb=document.getElementById('prefb');if(!w||!pb){setTimeout(env,300);return}if(document.getElementById('itaEnv'))return;
+ var TX={fr:['✦ Mes envies','✦ Envies'],en:['✦ My interests','✦ Interests'],nl:['✦ Mijn interesses','✦ Interesses'],de:['✦ Meine Interessen','✦ Interessen'],es:['✦ Mis intereses','✦ Intereses']};
+ var b=document.createElement('button');b.type='button';b.id='itaEnv';b.setAttribute('translate','no');
+ var lab=function(){var t=TX[lgx()]||TX.fr;b.innerHTML='<span class="lg">'+t[0]+'</span><span class="sh">'+t[1]+'</span>'};lab();
+ new MutationObserver(lab).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+ var st=document.createElement('style');st.textContent='#itaEnv{font:600 13px/1.2 system-ui,-apple-system,sans-serif;color:#e9c46a;background:rgba(233,196,106,.12);border:1px solid rgba(233,196,106,.85);border-radius:16px;padding:4px 12px;min-height:32px;cursor:pointer;white-space:nowrap}#itaEnv:focus-visible{outline:3px solid #fff;outline-offset:2px}#itaEnv .sh{display:none}@media(max-width:700px){#itaEnv{font-size:12.5px;padding:4px 10px}}@media(max-width:520px){#itaEnv .lg{display:none}#itaEnv .sh{display:inline}}';document.head.appendChild(st);
+ var sh=document.getElementById('itaShr');if(sh&&sh.parentNode===w)w.insertBefore(b,sh.nextSibling);else w.insertBefore(b,w.firstChild);
+ b.addEventListener('click',function(){pb.click()})}
 function shr(){var w=document.querySelector('header.top .lgsw');if(!w){setTimeout(shr,300);return}if(document.getElementById('itaShr'))return;
  var l=lgx(),TX={fr:["Partagez l'application","Lien copié !","L'agenda des sorties de votre métropole, chaque jour","Partagez l'appli"],en:['Share the app','Link copied!','What\u2019s on in your city, every day'],
   nl:['Deel de app','Link gekopieerd!','Wat er te doen is in uw stad, elke dag'],de:['App teilen','Link kopiert!','Was in Ihrer Stadt los ist, jeden Tag'],es:['Comparte la app','¡Enlace copiado!','La agenda de su ciudad, cada día']},t=TX[l]||TX.fr;
@@ -113,6 +121,8 @@ function go(){var h=document.querySelector('header.top h1'),mets=document.getEle
  var cn=document.getElementById('cnt');if(cn&&!cn.itaEv){cn.itaEv=1;var ev=function(){if(lgx()!=='fr')return;var t=cn.textContent,u=t.replace(/(^|\D)1 rendez-vous/g,'$11 événement').replace(/rendez-vous/g,'événements');if(u!==t)cn.textContent=u};ev();new MutationObserver(ev).observe(cn,{childList:true,characterData:true,subtree:true})}
  // bouton « Partagez l'application » en face des drapeaux (Christophe, 20/12/2026)
  shr();
+ // bouton « Mes envies » en haut à droite, comme dans les applis ville (Christophe, 23/12/2026) ; le grand bouton reste à sa place
+ env();
  // tout s'affiche d'un coup quand le compteur du haut est en place (sinon il fait remonter/descendre la recherche), au plus tard après 1,5 s
  var t0=Date.now(),rd=function(){if((document.querySelector('.cptT')&&!window.itaGeoW)||Date.now()-t0>1500)document.documentElement.classList.add('ita-ok');else setTimeout(rd,80)};rd();
  return true}
