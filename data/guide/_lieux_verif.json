@@ -19689,7 +19689,8 @@
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Music Building, 2921 Paul Avenue, New York",
-   "sig": "Lehman College Art Gallery|40.87330|-73.89420"
+   "sig": "Lehman College Art Gallery|40.87330|-73.89420",
+   "note": "23/12/2026 : adresse officielle 250 Bedford Park Blvd West, Fine Arts Building, Bronx (lehmangallery.org/visit) ; aucun point GPS sourcé, point non modifié"
   },
   "ny_noguchi": {
    "nom": "The Noguchi Museum",
@@ -20210,8 +20211,8 @@
    "nom": "Northwell at Jones Beach Theater",
    "quartier": "longisland",
    "point": [
-    40.6012,
-    -73.5063
+    40.60121,
+    -73.502713
    ],
    "vu": "2026-12-23",
    "osm": [
@@ -20223,9 +20224,13 @@
    ],
    "ecart_m": 303,
    "score": 0.6,
-   "etat": "à vérifier",
-   "raison": "nom approchant seulement",
-   "sig": "Northwell at Jones Beach Theater|40.60120|-73.50630"
+   "etat": "corrigé",
+   "raison": "vérifié à la main (2026-12-23) : 1000 Ocean Parkway, Wantagh (Wikipedia : 40.60101, -73.50232 ; point OSM du rapport retenu, à environ 40 m)",
+   "sig": "Northwell at Jones Beach Theater|40.60121|-73.50271",
+   "ancien": [
+    40.6012,
+    -73.5063
+   ]
   },
   "ny_citycenter": {
    "nom": "New York City Center",
