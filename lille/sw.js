@@ -1,5 +1,5 @@
 // MetropoleInTheAir-Lille (essai) : réseau d'abord pour la page, cache en secours ; données depuis le cache, mises à jour en arrière-plan
-const V='lil-6f67fd09';const CORE=['./','./manifest.json','./icon-192.png','./apple-touch-icon.png'];
+const V='lil-cbc2c9e8';const CORE=['./','./manifest.json','./icon-192.png','./apple-touch-icon.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('lil-')&&k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET')return;const u=new URL(r.url);
