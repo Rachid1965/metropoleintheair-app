@@ -340,7 +340,7 @@
     [
      {
       "n": "O’Grand Breton",
-      "a": "18 rue de la Légion-d’Honneur, Paris",
+      "a": "18 rue de la Légion-d’Honneur, Saint-Denis",
       "d": {
        "fr": "Brasserie du centre-ville : cuisine française de saison, faite maison. Fermé le dimanche.",
        "en": "Town-centre brasserie serving home-made seasonal French food. Closed on Sunday.",
@@ -353,7 +353,7 @@
      },
      {
       "n": "Majâz",
-      "a": "2 passage de l’Aqueduc, Paris",
+      "a": "2 passage de l’Aqueduc, Saint-Denis",
       "d": {
        "fr": "Cuisine marocaine : tajines et couscous, dans un décor de mosaïques. Fermé le lundi.",
        "en": "Moroccan cooking: tagines and couscous amid colourful mosaics. Closed on Monday.",
@@ -366,7 +366,7 @@
      },
      {
       "n": "Pizzeria Mirabella",
-      "a": "9 boulevard Marcel-Sembat, Paris",
+      "a": "9 boulevard Marcel-Sembat, Saint-Denis",
       "d": {
        "fr": "Pizzas au feu de bois et pâtes fraîches, à un quart d’heure à pied du Stade de France. Fermé le lundi.",
        "en": "Wood-fired pizzas and fresh pasta, 15 minutes’ walk from the Stade de France. Closed on Monday.",
@@ -384,7 +384,7 @@
     [
      {
       "n": "Cabane",
-      "a": "8 rue du Docteur-Foucault, Paris",
+      "a": "8 rue du Docteur-Foucault, Puteaux",
       "d": {
        "fr": "Bistronomie généreuse à Nanterre, par un ancien du George V. Bib Gourmand du Guide Michelin, fermé du dimanche au mardi.",
        "en": "Generous bistro cooking in Nanterre by a former George V chef. Bib Gourmand in the Michelin Guide, closed Sunday to Tuesday.",
@@ -397,7 +397,7 @@
      },
      {
       "n": "Saperlipopette",
-      "a": "9 place du Théâtre, Paris",
+      "a": "9 place du Théâtre, Puteaux",
       "d": {
        "fr": "Bistrot contemporain à Puteaux, connu pour sa côte de bœuf. Table retenue par Gault&Millau.",
        "en": "Contemporary bistro in Puteaux, known for its rib of beef. Listed by Gault&Millau.",
@@ -694,7 +694,7 @@
     [
      {
       "n": "Novotel Paris Stade Basilique",
-      "a": "1 place de la Porte de Paris",
+      "a": "1 place de la Porte de Paris, Saint-Denis",
       "d": {
        "fr": "Quatre étoiles à quelques minutes à pied de la basilique, avec bar sur le toit et parking. Métro ligne 13.",
        "en": "Four-star hotel a few minutes’ walk from the basilica, with a rooftop bar and parking. Metro line 13.",
@@ -708,7 +708,7 @@
      },
      {
       "n": "Novotel Suites Paris Stade de France",
-      "a": "31 avenue Jules Rimet, Paris",
+      "a": "31 avenue Jules Rimet, Saint-Denis",
       "d": {
        "fr": "Quatre étoiles près du Stade de France : suites avec micro-ondes et réfrigérateur, parking.",
        "en": "Four-star hotel near the Stade de France: suites with microwave and fridge, plus parking.",
@@ -727,7 +727,7 @@
     [
      {
       "n": "ibis Styles Puteaux Paris La Défense",
-      "a": "97 avenue du Général de Gaulle, Paris",
+      "a": "97 avenue du Général de Gaulle, Puteaux",
       "d": {
        "fr": "Trois étoiles à moins de dix minutes à pied du parvis de La Défense, avec bar et parking payant.",
        "en": "Three-star hotel under ten minutes’ walk from the La Défense esplanade, with a bar and paid parking.",
@@ -741,7 +741,7 @@
      },
      {
       "n": "ibis Styles Paris La Défense Courbevoie",
-      "a": "99 rue du Capitaine Guynemer, Paris",
+      "a": "99 rue du Capitaine Guynemer, Puteaux",
       "d": {
        "fr": "Trois étoiles climatisé côté Courbevoie, pratique en famille. Train et tramway T2 à proximité.",
        "en": "Air-conditioned three-star hotel on the Courbevoie side, handy for families. Train and T2 tram nearby.",
