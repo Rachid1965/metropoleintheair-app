@@ -8100,6 +8100,26 @@
    "raison": "vérifié à la main (22/12/2026) : 10 Dean Street, Londres W1D 3RW, point 51.515113, -0.133317 (visitlondon.com), à moins de 10 m",
    "au_point": "Lipsync, 18 Dean Street, Londres",
    "sig": "PizzaExpress Live Soho|51.51516|-0.13336"
+  },
+  "p_spelephant": {
+   "nom": "Southwark Playhouse Elephant",
+   "quartier": "southwark",
+   "point": [
+    51.49233,
+    -0.10255
+   ],
+   "vu": "2026-12-23",
+   "osm": [
+    "Southwark Playhouse Elephant",
+    51.492423,
+    -0.102785,
+    "photon",
+    "Londres"
+   ],
+   "ecart_m": 19,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Southwark Playhouse Elephant|51.49233|-0.10255"
   }
  },
  "lyon": {
@@ -17342,6 +17362,26 @@
    "score": 1.0,
    "etat": "ok",
    "sig": "Théâtre du Grand Rond|43.59866|1.45397"
+  },
+  "t_julesjulien": {
+   "nom": "Théâtre Jules Julien",
+   "quartier": "ramier",
+   "point": [
+    43.57412,
+    1.45331
+   ],
+   "vu": "2026-12-23",
+   "osm": [
+    "Théâtre Jules-Julien",
+    43.574125,
+    1.453311,
+    "photon",
+    "Toulouse"
+   ],
+   "ecart_m": 1,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre Jules Julien|43.57412|1.45331"
   }
  },
  "newyork": {
