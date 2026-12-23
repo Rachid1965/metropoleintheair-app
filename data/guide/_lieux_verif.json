@@ -2576,6 +2576,26 @@
    "score": 1.0,
    "etat": "ok",
    "sig": "Jardin Hospice|50.85480|4.34800"
+  },
+  "novum": {
+   "nom": "Novum – Théâtre Saint-Michel",
+   "quartier": "cinquantenaire",
+   "point": [
+    50.833889,
+    4.407222
+   ],
+   "vu": "2026-12-23",
+   "osm": [
+    "Novum",
+    50.833839,
+    4.407454,
+    "photon",
+    "Etterbeek"
+   ],
+   "ecart_m": 17,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Novum – Théâtre Saint-Michel|50.83389|4.40722"
   }
  },
  "lille": {
