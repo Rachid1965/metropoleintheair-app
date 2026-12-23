@@ -282,8 +282,9 @@ def guide(seules=None):
         for nom, a, b in lieux:
             c = trouver(nom, a, b, cands)
             if c and (c[3] or c[4]):
-                d[n(nom)] = [c[3], c[4]]
-                nt += bool(c[3])
+                avant = d.get(n(nom)) or ['', '']  # ne jamais effacer un numéro déjà relevé (ex. relevés à la main)
+                d[n(nom)] = [c[3] or avant[0], c[4] or avant[1]]
+                nt += bool(d[n(nom)][0])
         print(ed, len(lieux), 'lieux,', nt, 'téléphones')
     with open(out_p, 'w', encoding='utf-8') as f:
         json.dump(out, f, ensure_ascii=False, separators=(',', ':'))
