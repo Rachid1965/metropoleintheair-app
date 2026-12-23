@@ -3327,7 +3327,7 @@
     50.66681,
     3.10682
    ],
-   "vu": "2026-12-22",
+   "vu": "2026-12-23",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "35 Rue de l'Herrengrie, Marcq-en-Barœul",
@@ -4232,12 +4232,11 @@
     50.619,
     3.068
    ],
-   "vu": "2026-12-22",
+   "vu": "2026-12-23",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "38 Rue Fénelon, Lille",
-   "sig": "L'Impérial|50.61900|3.06800",
-   "note": "2026-12-22 : adresse non trouvée (pagesjaunes, Hello Lille) ; point non modifié"
+   "sig": "L'Impérial|50.61900|3.06800"
   },
   "nulille": {
    "nom": "Nū",
@@ -4303,12 +4302,11 @@
     50.72,
     3.15
    ],
-   "vu": "2026-12-22",
+   "vu": "2026-12-23",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "1 2 3 soleil, Rue d'Austerlitz, Tourcoing",
-   "sig": "Matériaux Authentiques|50.72000|3.15000",
-   "note": "2026-12-22 : adresse contradictoire (13 rue Michel-Raillard selon opalis.eu, 212 rue du Flocon selon mapstr) ; point non modifié"
+   "sig": "Matériaux Authentiques|50.72000|3.15000"
   },
   "bulle": {
    "nom": "La Bulle Café",
@@ -12866,7 +12864,7 @@
     48.874,
     2.244
    ],
-   "vu": "2026-12-22",
+   "vu": "2026-12-23",
    "osm": [
     "Château de Bagatelle",
     48.871738,
@@ -12878,8 +12876,7 @@
    "score": 0.5,
    "etat": "à vérifier",
    "raison": "plusieurs lieux possibles",
-   "sig": "Manoir de Bagatelle|48.87400|2.24400",
-   "note": "22/12/2026 : la soirée « royale » avec DJ Marco V. de 2025 avait lieu au Manoir des Pavillons des Étangs, 50 route de l'Étoile, 75016 (Shotgun, point 48.87415, 2.25982), pas au château de Bagatelle ; fiche 2026 non trouvée : nom et point à confirmer, non modifiés"
+   "sig": "Manoir de Bagatelle|48.87400|2.24400"
   },
   "p_nv_wagram": {
    "nom": "Pavillon Wagram",
@@ -13032,7 +13029,7 @@
     48.838,
     2.378
    ],
-   "vu": "2026-12-22",
+   "vu": "2026-12-23",
    "osm": [
     "Le Bateau phare",
     48.833386,
@@ -13044,8 +13041,7 @@
    "score": 0.5,
    "etat": "à vérifier",
    "raison": "plusieurs lieux possibles",
-   "sig": "Bateau L'Événement, quai de Bercy|48.83800|2.37800",
-   "note": "22/12/2026 : quai de Bercy, 75012, embarquement au port de Bercy (abcsalles.com), sans numéro ni point GPS ; le point OSM « Bateau phare » est un autre bateau : non modifié"
+   "sig": "Bateau L'Événement, quai de Bercy|48.83800|2.37800"
   },
   "p_nv_henjo": {
    "nom": "Péniche Henjo, quai de la Tournelle",
@@ -15424,7 +15420,7 @@
     48.614,
     7.756
    ],
-   "vu": "2026-12-22",
+   "vu": "2026-12-23",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "8 Rue de la Marne, Bischheim",
@@ -17058,12 +17054,11 @@
     43.621,
     1.48
    ],
-   "vu": "2026-12-22",
+   "vu": "2026-12-23",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Allée Suzanne Deilhes-Sorano, Toulouse",
-   "sig": "O Club by Charleston|43.62100|1.48000",
-   "note": "2026-12-22 : seule piste « 101 route d'Agde » (mobypark.com, non officiel) ; point non modifié ; 22/12/2026 : xceed.me et nightflow.com sans adresse (« à proximité immédiate du métro ») ; point non modifié"
+   "sig": "O Club by Charleston|43.62100|1.48000"
   },
   "t_downtown": {
    "nom": "Downtown Factory",
@@ -17914,12 +17909,11 @@
     40.7121,
     -73.9623
    ],
-   "vu": "2026-12-22",
+   "vu": "2026-12-23",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "144 South 3rd Street, New York",
-   "sig": "Jolene|40.71210|-73.96230",
-   "note": "22/12/2026 : Jolene Sound Room, rez-de-chaussée de l'hôtel Moxy Williamsburg, entrée sur Bedford Avenue (ra.co) ; ni numéro ni point GPS ; point non modifié"
+   "sig": "Jolene|40.71210|-73.96230"
   },
   "ny_erzulie": {
    "nom": "Cafe Erzulie",
@@ -17968,7 +17962,7 @@
     40.5727,
     -73.9815
    ],
-   "vu": "2026-12-22",
+   "vu": "2026-12-23",
    "osm": [
     "Coney Island Beach",
     40.572842,
@@ -19241,7 +19235,7 @@
     40.8097,
     -73.9497
    ],
-   "vu": "2026-12-22",
+   "vu": "2026-12-23",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "233 West 125th Street, New York",
@@ -19434,7 +19428,7 @@
     40.7379,
     -73.817
    ],
-   "vu": "2026-12-22",
+   "vu": "2026-12-23",
    "osm": [
     "Lincoln Center for the Performing Arts",
     40.772518,
@@ -19563,7 +19557,7 @@
     40.7443,
     -73.9967
    ],
-   "vu": "2026-12-22",
+   "vu": "2026-12-23",
    "osm": [
     "Broadway Comedy Club",
     40.764457,
@@ -19664,7 +19658,7 @@
     40.8733,
     -73.8942
    ],
-   "vu": "2026-12-22",
+   "vu": "2026-12-23",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Music Building, 2921 Paul Avenue, New York",
@@ -19857,7 +19851,7 @@
     40.7721,
     -73.9744
    ],
-   "vu": "2026-12-22",
+   "vu": "2026-12-23",
    "osm": [
     "Central Park",
     40.782773,
@@ -19878,7 +19872,7 @@
     40.7577,
     -74.0026
    ],
-   "vu": "2026-12-22",
+   "vu": "2026-12-23",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Jacob K. Javits Convention Center, 429 11th Avenue, New York",
@@ -19911,7 +19905,7 @@
     40.73,
     -74.0003
    ],
-   "vu": "2026-12-22",
+   "vu": "2026-12-23",
    "osm": [
     "IND Sixth Avenue Line",
     40.732857,
@@ -19932,7 +19926,7 @@
     40.6694,
     -73.9422
    ],
-   "vu": "2026-12-22",
+   "vu": "2026-12-23",
    "osm": [
     "Eastern Parkway",
     40.669589,
@@ -19953,7 +19947,7 @@
     40.7508,
     -73.989
    ],
-   "vu": "2026-12-22",
+   "vu": "2026-12-23",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Macy's, 151 West 34th Street, New York",
@@ -20006,7 +20000,7 @@
     40.7686,
     -73.9832
    ],
-   "vu": "2026-12-22",
+   "vu": "2026-12-23",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "H&M, 10 Columbus Circle, New York",
@@ -20079,7 +20073,7 @@
     40.7058,
     -74.0017
    ],
-   "vu": "2026-12-22",
+   "vu": "2026-12-23",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Malibu Farm, 89 FDR Drive, New York",
@@ -20192,7 +20186,7 @@
     40.6012,
     -73.5063
    ],
-   "vu": "2026-12-22",
+   "vu": "2026-12-23",
    "osm": [
     "Jones Beach Theater",
     40.60121,
@@ -20233,7 +20227,7 @@
     40.7829,
     -73.9527
    ],
-   "vu": "2026-12-22",
+   "vu": "2026-12-23",
    "osm": [
     "92nd Street",
     40.767941,
@@ -20322,7 +20316,7 @@
     41.076,
     -73.774
    ],
-   "vu": "2026-12-22",
+   "vu": "2026-12-23",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "26 Prospect Avenue, Valhalla",
