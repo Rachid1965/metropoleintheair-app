@@ -8,4 +8,4 @@ Données : flux automatique `data/live/toulousev.json` et ajouts `data/ajouts/to
 
 ## Droits
 
-© 2026 Christophe Bey – MetropoleInTheAir. Tous droits réservés, sauf données ouvertes et éléments de tiers : voir [LICENSE.md](LICENSE.md).
+© 2026 MetropoleInTheAir. Tous droits réservés, sauf données ouvertes et éléments de tiers : voir [LICENSE.md](LICENSE.md).

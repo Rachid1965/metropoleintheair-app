@@ -1,4 +1,4 @@
-/* © 2026 Christophe Bey – MetropoleInTheAir. Tous droits réservés, sauf données ouvertes et éléments de tiers (voir LICENSE.md). */
+/* © 2026 MetropoleInTheAir. Tous droits réservés, sauf données ouvertes et éléments de tiers (voir LICENSE.md). */
 /* Mention de droits en bas du guide, de l'accueil de l'appli, de l'appli lilloise et des pages du site (22/12/2026, accord de Christophe). 5 langues. */
 (function(){
 if(window.itaDR)return;window.itaDR=1;
@@ -11,7 +11,7 @@ function go(n){
  var l=lg(),t=T[l],g=document.querySelector('.ita-foot .w')||document.querySelector('footer.ft .w'),p=document.createElement(g?'p':'div');
  p.id='droits';
  var a=document.createElement('span'),b=document.createElement('span'),c=document.createElement('a');
- a.setAttribute('translate','no');a.className='notranslate';a.textContent='© 2026 Christophe Bey – MetropoleInTheAir.';b.textContent=t[0];c.textContent=t[1];c.href=U+(l==='fr'?'':'?lang='+l);
+ a.setAttribute('translate','no');a.className='notranslate';a.textContent='© 2026 MetropoleInTheAir.';b.textContent=t[0];c.textContent=t[1];c.href=U+(l==='fr'?'':'?lang='+l);
  p.append(a,' ',b);
  if(g){g.appendChild(p);return} /* le guide et le bandeau du site (.ita-foot) ont déjà leur lien « Mentions légales » */
  p.append(' ',c);

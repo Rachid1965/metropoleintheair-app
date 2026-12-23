@@ -1,6 +1,6 @@
 # Droits d'auteur
 
-© 2026 Christophe Bey – MetropoleInTheAir. Tous droits réservés.
+© 2026 MetropoleInTheAir. Tous droits réservés.
 
 Ce dépôt est public pour des raisons techniques (hébergement par GitHub Pages). **Ce n'est pas un logiciel libre** : aucune licence d'utilisation n'est accordée.
 
@@ -24,4 +24,4 @@ Mentions légales : https://www.metropoleintheair.com/mentions-legales
 
 ---
 
-© 2026 Christophe Bey – MetropoleInTheAir. All rights reserved. This repository is public for hosting reasons only and is not open source. No licence is granted; reuse requires written permission, except for third-party open data and components, which keep their own licences.
+© 2026 MetropoleInTheAir. All rights reserved. This repository is public for hosting reasons only and is not open source. No licence is granted; reuse requires written permission, except for third-party open data and components, which keep their own licences.
