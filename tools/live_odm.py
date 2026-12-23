@@ -20,7 +20,8 @@ SOURCES = {
     'bordeaux': {'url': 'https://opendata.bordeaux-metropole.fr/api/explore/v2.1/catalog/datasets/met_agenda/exports/json',
                  'label': 'Bordeaux Métropole (agenda open data, Licence Ouverte)'},
 }
-SOURCES['nantesv'] = SOURCES['nantes']  # appli NantesInTheAir (22/12/2026)
+SOURCES['nantesv'] = SOURCES['nantes']
+SOURCES['bordeauxv'] = SOURCES['bordeaux']  # appli BordeauxInTheAir (23/12/2026)  # appli NantesInTheAir (22/12/2026)
 SKIP = re.compile(r'\bmesses?\b|pri[eè]re|\bcours de\b|cours hebdo|permanence|r[ée]union d.information|conseil (municipal|m[ée]tropolitain)|'
                   r'webinaire|recrutement|job dating|formation professionnelle|collecte de sang|don du sang|\bPME\b|\bTPE\b|entrepreneur', re.I)
 KIND = [('expo', r'\bexpo'), ('cine', r'cin[ée]ma|projection|film'), ('sport', r'\bsport|match|course|randonn'),
@@ -134,7 +135,7 @@ def rows(slug, m, events, places, seen_t, stats, today, horizon, zone_of, norm, 
             _add(events, places, seen_t, stats, m, zone_of, norm, title, float(r['latitude']), float(r['longitude']),
                  _s(r.get('lieu')), _s(r.get('ville')) or 'Nantes', out, price, fr, fam, _kind(tags, title),
                  'Nantes Métropole' + (' – ' + _s(r['organisateurs']) if r.get('organisateurs') else ''))
-    elif slug == 'bordeaux':
+    elif slug in ('bordeaux', 'bordeauxv'):
         q = {'where': 'lastdate_end >= date\'%s\' AND firstdate_begin <= date\'%s\'' % (today.isoformat(), horizon.isoformat())}
         data = _get(src['url'] + '?' + urllib.parse.urlencode(q))
         stats['odm_fiches'] = len(data)

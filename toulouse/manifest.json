@@ -1,0 +1,30 @@
+{
+ "name": "ToulouseInTheAir",
+ "short_name": "ToulouseInTheAir",
+ "description": "Les sorties de Toulouse et de la métropole, en 5 langues",
+ "lang": "fr",
+ "start_url": "./?source=app",
+ "scope": "./",
+ "id": "./",
+ "display": "standalone",
+ "background_color": "#a8201a",
+ "theme_color": "#a8201a",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

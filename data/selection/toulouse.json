@@ -1,0 +1,557 @@
+{
+ "source": "guide toulouse",
+ "manger": {
+  "du": "2026-12-21",
+  "au": "2026-12-27",
+  "Z": [
+   [
+    "Capitole",
+    [
+     {
+      "n": "L’Air de Famille",
+      "a": "6 rue Jules-Chalande, Toulouse",
+      "d": {
+       "fr": "Cuisine traditionnelle de saison à l’ardoise, dans un décor rétro. Bib Gourmand du Guide Michelin. Fermé dimanche et lundi.",
+       "en": "Traditional seasonal cooking chalked up daily, in a vintage setting. Michelin Guide Bib Gourmand. Closed Sunday and Monday.",
+       "nl": "Traditionele seizoenskeuken op het krijtbord, in een retro-interieur. Bib Gourmand in de Michelin-gids. Gesloten op zondag en maandag.",
+       "de": "Traditionelle Saisonküche von der Schiefertafel, in Retro-Ambiente. Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen.",
+       "es": "Cocina tradicional de temporada en pizarra, con decoración retro. Bib Gourmand de la Guía Michelin. Cierra domingo y lunes."
+      },
+      "lat": 43.6022865,
+      "lon": 1.4441196
+     },
+     {
+      "n": "L’Alouette",
+      "a": "24 place Victor-Hugo, Toulouse",
+      "d": {
+       "fr": "Bistrot face au marché Victor-Hugo, avec viandes à partager et légumes de saison. Sélection du Guide Michelin. Fermé lundi et mardi.",
+       "en": "Bistro facing the Victor-Hugo market, with meats to share and seasonal vegetables. Listed in the Michelin Guide. Closed Monday and Tuesday.",
+       "nl": "Bistro tegenover de Victor-Hugomarkt, met vlees om te delen en seizoensgroenten. Geselecteerd in de Michelin-gids. Gesloten op maandag en dinsdag.",
+       "de": "Bistro gegenüber der Markthalle Victor-Hugo, mit Fleisch zum Teilen und Saisongemüse. Im Guide Michelin empfohlen. Montag und Dienstag geschlossen.",
+       "es": "Bistró frente al mercado Victor-Hugo, con carnes para compartir y verduras de temporada. Seleccionado por la Guía Michelin. Cierra lunes y martes."
+      },
+      "lat": 43.6068118,
+      "lon": 1.4469779
+     },
+     {
+      "n": "Le Parisien",
+      "a": "29 bis boulevard de Strasbourg, Toulouse",
+      "d": {
+       "fr": "Bistrot à comptoir et banquettes, cuisine traditionnelle et régionale à prix doux. Sélection du Guide Michelin. Ouvert tous les jours.",
+       "en": "Bistro with a counter and banquettes, serving affordable traditional and regional food. Listed in the Michelin Guide. Open daily.",
+       "nl": "Bistro met toog en zitbanken, met betaalbare traditionele en regionale gerechten. Geselecteerd in de Michelin-gids. Elke dag open.",
+       "de": "Bistro mit Tresen und Sitzbänken, preiswerte traditionelle und regionale Küche. Im Guide Michelin empfohlen. Täglich geöffnet.",
+       "es": "Bistró con barra y banquetas, cocina tradicional y regional a buen precio. Seleccionado por la Guía Michelin. Abre todos los días."
+      },
+      "lat": 43.6078179,
+      "lon": 1.4461199
+     }
+    ]
+   ],
+   [
+    "Carmes – Saint-Étienne",
+    [
+     {
+      "n": "Une Table à Deux",
+      "a": "10 rue de la Pleau, Toulouse",
+      "d": {
+       "fr": "Cuisine moderne et joueuse, entre Méditerranée et saveurs tropicales. Bib Gourmand du Guide Michelin. Fermé samedi et dimanche.",
+       "en": "Playful modern cooking, between the Mediterranean and the tropics. Michelin Guide Bib Gourmand. Closed Saturday and Sunday.",
+       "nl": "Speelse moderne keuken, tussen mediterrane en tropische smaken. Bib Gourmand in de Michelin-gids. Gesloten op zaterdag en zondag.",
+       "de": "Verspielte moderne Küche zwischen Mittelmeer und Tropen. Bib Gourmand im Guide Michelin. Samstag und Sonntag geschlossen.",
+       "es": "Cocina moderna y desenfadada, entre el Mediterráneo y los sabores tropicales. Bib Gourmand de la Guía Michelin. Cierra sábado y domingo."
+      },
+      "lat": 43.5968455,
+      "lon": 1.4469377
+     },
+     {
+      "n": "Les Volets Rouges",
+      "a": "1 rue Vélane, Toulouse",
+      "d": {
+       "fr": "Bistrot aux accents basques tenu par deux frères, carte très changeante. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+       "en": "Basque-accented bistro run by two brothers, with an ever-changing menu. Listed in the Michelin Guide. Closed Sunday and Monday.",
+       "nl": "Bistro met Baskische toets van twee broers, met een vaak wisselende kaart. Geselecteerd in de Michelin-gids. Gesloten op zondag en maandag.",
+       "de": "Baskisch angehauchtes Bistro zweier Brüder mit ständig wechselnder Karte. Im Guide Michelin empfohlen. Sonntag und Montag geschlossen.",
+       "es": "Bistró de acento vasco llevado por dos hermanos, con una carta muy cambiante. Seleccionado por la Guía Michelin. Cierra domingo y lunes."
+      },
+      "lat": 43.5971461,
+      "lon": 1.448019
+     },
+     {
+      "n": "Hito",
+      "a": "26 rue de la Fonderie, Toulouse",
+      "d": {
+       "fr": "Cuisine française créative aux touches japonaises, signée par un chef seul aux fourneaux. Sélection du Guide Michelin. Fermé samedi et dimanche.",
+       "en": "Creative French cooking with Japanese touches, from a chef working solo. Listed in the Michelin Guide. Closed Saturday and Sunday.",
+       "nl": "Creatieve Franse keuken met Japanse toetsen, van een chef die alleen kookt. Geselecteerd in de Michelin-gids. Gesloten op zaterdag en zondag.",
+       "de": "Kreative französische Küche mit japanischen Akzenten, von einem allein kochenden Chef. Im Guide Michelin empfohlen. Samstag und Sonntag geschlossen.",
+       "es": "Cocina francesa creativa con toques japoneses, obra de un chef que trabaja solo. Seleccionado por la Guía Michelin. Cierra sábado y domingo."
+      },
+      "lat": 43.5952419,
+      "lon": 1.4432416
+     },
+     {
+      "n": "Les Têtes d’Ail",
+      "a": "6 rue de la Fonderie, Toulouse",
+      "d": {
+       "fr": "Bistrot moderne aux accents du Sud-Ouest, produits locaux. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+       "en": "Modern bistro with south-western flavours and local produce. Michelin Guide selection. Closed Sunday and Monday.",
+       "nl": "Moderne bistro met smaken uit het zuidwesten en lokale producten. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+       "de": "Modernes Bistro mit südwestfranzösischen Akzenten und regionalen Produkten. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+       "es": "Bistró moderno con acentos del suroeste y productos locales. Selección de la Guía Michelin. Cerrado domingo y lunes."
+      },
+      "lat": 43.5946982,
+      "lon": 1.4435657
+     }
+    ]
+   ],
+   [
+    "Saint-Cyprien – rive gauche",
+    [
+     {
+      "n": "Chez Loustic",
+      "a": "19 rue Réclusane, Toulouse",
+      "d": {
+       "fr": "Bistrot moderne au décor industriel, cuisine du marché et petite terrasse. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+       "en": "Modern bistro with an industrial look, market cooking and a small terrace. Listed in the Michelin Guide. Closed Sunday and Monday.",
+       "nl": "Moderne bistro in industriële stijl, met marktkeuken en een klein terras. Geselecteerd in de Michelin-gids. Gesloten op zondag en maandag.",
+       "de": "Modernes Bistro im Industriestil mit Marktküche und kleiner Terrasse. Im Guide Michelin empfohlen. Sonntag und Montag geschlossen.",
+       "es": "Bistró moderno de aire industrial, cocina de mercado y pequeña terraza. Seleccionado por la Guía Michelin. Cierra domingo y lunes."
+      },
+      "lat": 43.598755,
+      "lon": 1.43292
+     },
+     {
+      "n": "Le Servant",
+      "a": "34 rue des Teinturiers, Toulouse",
+      "d": {
+       "fr": "Bistrot traditionnel attaché aux beaux produits, avec des vins bien choisis. Sélection du Guide Michelin.",
+       "en": "Traditional bistro built around fine ingredients, with well-chosen wines. Listed in the Michelin Guide.",
+       "nl": "Traditionele bistro met mooie producten en goed gekozen wijnen. Geselecteerd in de Michelin-gids.",
+       "de": "Traditionelles Bistro mit guten Produkten und sorgfältig ausgewählten Weinen. Im Guide Michelin empfohlen.",
+       "es": "Bistró tradicional centrado en el buen producto, con vinos bien elegidos. Seleccionado por la Guía Michelin."
+      },
+      "lat": 43.596414,
+      "lon": 1.432778
+     }
+    ]
+   ],
+   [
+    "Jean-Jaurès – Matabiau",
+    [
+     {
+      "n": "Cartouches",
+      "a": "38 rue Pierre-Paul-Riquet, Toulouse",
+      "d": {
+       "fr": "Bistrot de poche à Saint-Aubin : carte renouvelée chaque semaine, viandes à partager et vins nature. Bib Gourmand du Guide Michelin. Fermé samedi et dimanche.",
+       "en": "Tiny Saint-Aubin bistro with a weekly menu, meats to share and natural wines. Michelin Guide Bib Gourmand. Closed Saturday and Sunday.",
+       "nl": "Piepkleine bistro in Saint-Aubin met een wekelijks wisselende kaart, vlees om te delen en natuurwijnen. Bib Gourmand in de Michelin-gids. Gesloten op zaterdag en zondag.",
+       "de": "Winziges Bistro in Saint-Aubin mit wöchentlich neuer Karte, Fleisch zum Teilen und Naturweinen. Bib Gourmand im Guide Michelin. Samstag und Sonntag geschlossen.",
+       "es": "Bistró diminuto en Saint-Aubin, con carta semanal, carnes para compartir y vinos naturales. Bib Gourmand de la Guía Michelin. Cierra sábado y domingo."
+      },
+      "lat": 43.60474,
+      "lon": 1.4542
+     },
+     {
+      "n": "Mantesino",
+      "a": "8 rue Maury, Toulouse",
+      "d": {
+       "fr": "Petit bistrot italien à prix doux, inspiré de la Campanie et des Pouilles. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+       "en": "Small, affordable Italian bistro inspired by Campania and Puglia. Listed in the Michelin Guide. Closed Sunday and Monday.",
+       "nl": "Kleine, betaalbare Italiaanse bistro, geïnspireerd door Campanië en Apulië. Geselecteerd in de Michelin-gids. Gesloten op zondag en maandag.",
+       "de": "Kleines, preiswertes italienisches Bistro, inspiriert von Kampanien und Apulien. Im Guide Michelin empfohlen. Sonntag und Montag geschlossen.",
+       "es": "Pequeño bistró italiano a buen precio, inspirado en Campania y Apulia. Seleccionado por la Guía Michelin. Cierra domingo y lunes."
+      },
+      "lat": 43.6050452,
+      "lon": 1.4535606
+     },
+     {
+      "n": "Bistrot August",
+      "a": "62 rue Pierre-Paul-Riquet, Toulouse",
+      "d": {
+       "fr": "Cuisine traditionnelle de saison dans une ancienne cave à vin, avec un menu du midi abordable. Sélection du Guide Michelin. Fermé lundi et mardi.",
+       "en": "Traditional seasonal cooking in a former wine cellar, with an affordable set lunch. Listed in the Michelin Guide. Closed Monday and Tuesday.",
+       "nl": "Traditionele seizoenskeuken in een voormalige wijnkelder, met een betaalbaar lunchmenu. Geselecteerd in de Michelin-gids. Gesloten op maandag en dinsdag.",
+       "de": "Traditionelle Saisonküche in einem früheren Weinkeller, mit günstigem Mittagsmenü. Im Guide Michelin empfohlen. Montag und Dienstag geschlossen.",
+       "es": "Cocina tradicional de temporada en una antigua bodega, con menú de mediodía asequible. Seleccionado por la Guía Michelin. Cierra lunes y martes."
+      },
+      "lat": 43.6060011,
+      "lon": 1.4541422
+     }
+    ]
+   ],
+   [
+    "Compans – Minimes",
+    [
+     {
+      "n": "Les Planeurs",
+      "a": "56 boulevard des Minimes, Toulouse",
+      "d": {
+       "fr": "Cuisine franco-japonaise à l’ardoise, dans un décor bohème au bord du canal. Sélection du Guide Michelin. Ouvert le soir, fermé dimanche.",
+       "en": "Franco-Japanese cooking in a bohemian canalside setting. Listed in the Michelin Guide. Evenings only, closed Sunday.",
+       "nl": "Frans-Japanse keuken in een bohemien decor aan het kanaal. Geselecteerd in de Michelin-gids. Alleen ’s avonds open, gesloten op zondag.",
+       "de": "Französisch-japanische Küche in unkonventionellem Ambiente am Kanal. Im Guide Michelin empfohlen. Nur abends geöffnet, Sonntag geschlossen.",
+       "es": "Cocina francojaponesa en un local bohemio junto al canal. Seleccionado por la Guía Michelin. Solo cenas, cierra domingo."
+      },
+      "lat": 43.6163202,
+      "lon": 1.4395142
+     },
+     {
+      "n": "Tête en l’Air",
+      "a": "19 avenue Emmanuel-Maignan, Toulouse",
+      "d": {
+       "fr": "Bistrot des Minimes : cuisine du marché à prix raisonnables, produits frais et souvent locaux. Fermé samedi et dimanche.",
+       "en": "Minimes bistro serving reasonably priced market cooking with fresh, often local produce. Closed Saturday and Sunday.",
+       "nl": "Bistro in Les Minimes met een betaalbare marktkeuken en verse, vaak lokale producten. Gesloten op zaterdag en zondag.",
+       "de": "Bistro im Viertel Les Minimes mit preiswerter Marktküche aus frischen, oft regionalen Produkten. Samstag und Sonntag geschlossen.",
+       "es": "Bistró de Les Minimes con cocina de mercado a precios razonables y producto fresco, a menudo local. Cierra sábado y domingo."
+      },
+      "lat": 43.61713,
+      "lon": 1.436178
+     },
+     {
+      "n": "Michel Sarran",
+      "a": "21 boulevard Armand-Duportal, Toulouse",
+      "d": {
+       "fr": "Cuisine moderne aux accents du Sud, parfois teintée d’Asie ou du Maghreb. Une étoile au Guide Michelin. Fermé samedi et dimanche.",
+       "en": "Modern southern French cooking, sometimes with Asian or North African notes. One Michelin star. Closed Saturday and Sunday.",
+       "nl": "Moderne zuiderse keuken, soms met Aziatische of Noord-Afrikaanse toetsen. Eén ster in de Michelin-gids. Gesloten op zaterdag en zondag.",
+       "de": "Moderne südfranzösische Küche, mitunter mit asiatischen oder nordafrikanischen Noten. Ein Stern im Guide Michelin. Samstag und Sonntag geschlossen.",
+       "es": "Cocina moderna del sur de Francia, a veces con notas asiáticas o magrebíes. Una estrella en la Guía Michelin. Cierra sábado y domingo."
+      },
+      "lat": 43.6072744,
+      "lon": 1.4345204
+     }
+    ]
+   ],
+   [
+    "Île du Ramier",
+    [
+     {
+      "n": "Llum",
+      "a": "7 rue Saint-Léon, Toulouse",
+      "d": {
+       "fr": "À Saint-Michel, près de l’île : cuisine du marché et de saison, grande carte des vins et terrasse à l’arrière. Sélection du Guide Michelin.",
+       "en": "In Saint-Michel, near the island: seasonal market cooking, a long wine list and a rear terrace. Listed in the Michelin Guide.",
+       "nl": "In Saint-Michel, vlak bij het eiland: marktkeuken met seizoensproducten, een ruime wijnkaart en een terras achteraan. Geselecteerd in de Michelin-gids.",
+       "de": "In Saint-Michel, nahe der Insel: saisonale Marktküche, große Weinkarte und Terrasse hinter dem Haus. Im Guide Michelin empfohlen.",
+       "es": "En Saint-Michel, cerca de la isla: cocina de mercado y de temporada, amplia carta de vinos y terraza trasera. Seleccionado por la Guía Michelin."
+      },
+      "lat": 43.5852673,
+      "lon": 1.4448914
+     }
+    ]
+   ],
+   [
+    "Montaudran – Cité de l'espace",
+    [
+     {
+      "n": "L’Instant T",
+      "a": "19 avenue Marcel-Dassault, Toulouse",
+      "d": {
+       "fr": "Au parc de la Plaine, cuisine créative de saison, entre infusions et fumaisons. Fermé samedi et dimanche.",
+       "en": "In the Parc de la Plaine, creative seasonal cooking that plays with infusions and smoking. Closed Saturday and Sunday.",
+       "nl": "In het Parc de la Plaine: creatieve seizoenskeuken met infusies en rooktechnieken. Gesloten op zaterdag en zondag.",
+       "de": "Im Parc de la Plaine: kreative Saisonküche mit Infusionen und Räucheraromen. Samstag und Sonntag geschlossen.",
+       "es": "En el Parc de la Plaine, cocina creativa de temporada con infusiones y ahumados. Cierra sábado y domingo."
+      },
+      "lat": 43.57736,
+      "lon": 1.496328
+     },
+     {
+      "n": "Pizza de l’Ormeau",
+      "a": "345 avenue Jean-Rieux, Toulouse",
+      "d": {
+       "fr": "Pizzeria de quartier à prix doux, avec un grand choix de pizzas. Vente à emporter uniquement.",
+       "en": "Affordable neighbourhood pizzeria with a wide choice of pizzas. Takeaway only.",
+       "nl": "Betaalbare buurtpizzeria met een ruime keuze aan pizza’s. Alleen afhalen.",
+       "de": "Preiswerte Pizzeria im Viertel mit großer Pizza-Auswahl. Nur zum Mitnehmen.",
+       "es": "Pizzería de barrio a buen precio, con gran variedad de pizzas. Solo para llevar."
+      },
+      "lat": 43.5791567,
+      "lon": 1.4840783
+     }
+    ]
+   ],
+   [
+    "Blagnac",
+    [
+     {
+      "n": "Les Temps Modernes",
+      "a": "5 boulevard Firmin-Pons, Toulouse",
+      "d": {
+       "fr": "Dans le vieux Blagnac, plats traditionnels revisités au fil des saisons, avec terrasse. Fermé dimanche et lundi.",
+       "en": "In old Blagnac, traditional dishes reworked with the seasons, plus a terrace. Closed Sunday and Monday.",
+       "nl": "In het oude Blagnac: traditionele gerechten in een seizoensgebonden versie, met terras. Gesloten op zondag en maandag.",
+       "de": "Im alten Blagnac: traditionelle Gerichte, saisonal neu interpretiert, mit Terrasse. Sonntag und Montag geschlossen.",
+       "es": "En el casco antiguo de Blagnac, platos tradicionales reinventados según la temporada, con terraza. Cierra domingo y lunes."
+      },
+      "lat": 43.634499,
+      "lon": 1.399056
+     },
+     {
+      "n": "Comme à la Maison",
+      "a": "2 cheminement des Sophoras, Toulouse",
+      "d": {
+       "fr": "Cuisine maison de produits frais, sur une ardoise qui change à chaque repas. Fermé samedi et dimanche.",
+       "en": "Home cooking with fresh produce, on a slate menu that changes at every meal. Closed Saturday and Sunday.",
+       "nl": "Huisbereide gerechten met verse producten, op een krijtbord dat bij elke maaltijd wisselt. Gesloten op zaterdag en zondag.",
+       "de": "Hausgemachtes aus frischen Produkten, auf einer Tafel, die zu jeder Mahlzeit wechselt. Samstag und Sonntag geschlossen.",
+       "es": "Cocina casera con producto fresco, en una pizarra que cambia en cada comida. Cierra sábado y domingo."
+      },
+      "lat": 43.63628,
+      "lon": 1.3838
+     }
+    ]
+   ]
+  ]
+ },
+ "dormir": {
+  "mois": "2026-12",
+  "Z": [
+   [
+    "Capitole",
+    [
+     {
+      "n": "Le Grand Balcon",
+      "a": "8-10 rue Romiguières, Toulouse",
+      "d": {
+       "fr": "Hôtel design 5 étoiles tout près de la place du Capitole, ancienne pension des pilotes de l’Aéropostale. Sélection du Guide Michelin.",
+       "en": "Five-star design hotel just off Place du Capitole, once home to the Aéropostale pilots. Michelin Guide selection.",
+       "nl": "Designhotel met vijf sterren vlak bij de Place du Capitole, ooit het logement van de Aéropostale-piloten. Selectie van de Michelin Gids.",
+       "de": "Fünf-Sterne-Designhotel nahe der Place du Capitole, einst Unterkunft der Aéropostale-Piloten. Auswahl des Guide Michelin.",
+       "es": "Hotel de diseño de cinco estrellas junto a la Place du Capitole, antigua residencia de los pilotos de la Aéropostale. Selección de la Guía Michelin."
+      },
+      "lat": 43.604842,
+      "lon": 1.442372,
+      "site": "https://grandbalconhotel.com/en/"
+     },
+     {
+      "n": "Maison Soclo",
+      "a": "34 bis rue Valade, Toulouse",
+      "d": {
+       "fr": "Hôtel-boutique 5 étoiles de 16 chambres dans une demeure du XVIIIe siècle, avec jardin et piscine en saison. Une Clef au Guide Michelin.",
+       "en": "Five-star boutique hotel with 16 rooms in an 18th-century house, with a garden and seasonal pool. One Michelin Key.",
+       "nl": "Boetiekhotel met vijf sterren en 16 kamers in een 18e-eeuws pand, met tuin en zwembad in het seizoen. Eén Michelin-sleutel.",
+       "de": "Fünf-Sterne-Boutiquehotel mit 16 Zimmern in einem Haus aus dem 18. Jahrhundert, mit Garten und saisonalem Pool. Ein Michelin Key.",
+       "es": "Hotel boutique de cinco estrellas con 16 habitaciones en una casa del siglo XVIII, con jardín y piscina de temporada. Una Llave Michelin."
+      },
+      "lat": 43.60536,
+      "lon": 1.43826,
+      "site": "https://www.soclo.fr/en/"
+     },
+     {
+      "n": "Hôtel Albert 1er",
+      "a": "8 rue Rivals, Toulouse",
+      "d": {
+       "fr": "Hôtel 3 étoiles à taille humaine, près du métro Capitole. Location de vélos et parking à vélos.",
+       "en": "Modest-sized three-star hotel near Capitole metro station. Bike hire and bike parking.",
+       "nl": "Kleinschalig driesterrenhotel bij metrostation Capitole. Fietsverhuur en fietsenstalling.",
+       "de": "Überschaubares Drei-Sterne-Hotel nahe der Metrostation Capitole. Fahrradverleih und Fahrradstellplätze.",
+       "es": "Hotel de tres estrellas de tamaño humano, cerca del metro Capitole. Alquiler y aparcamiento de bicicletas."
+      },
+      "lat": 43.606032,
+      "lon": 1.44499,
+      "site": "https://hotel-albert1.com/en/"
+     }
+    ]
+   ],
+   [
+    "Carmes – Saint-Étienne",
+    [
+     {
+      "n": "La Cour des Consuls Hotel & Spa",
+      "a": "46 rue des Couteliers, Toulouse",
+      "d": {
+       "fr": "Hôtel 5 étoiles MGallery dans deux anciens hôtels particuliers des Carmes. Spa, bar et voiturier.",
+       "en": "Five-star MGallery hotel in two historic townhouses in the Carmes district. Spa, bar and valet parking.",
+       "nl": "Vijfsterrenhotel van MGallery in twee historische herenhuizen in de wijk Carmes. Spa, bar en valetparking.",
+       "de": "Fünf-Sterne-Hotel von MGallery in zwei historischen Stadtpalais im Viertel Carmes. Spa, Bar und Parkservice.",
+       "es": "Hotel MGallery de cinco estrellas en dos antiguas casas señoriales del barrio de Carmes. Spa, bar y aparcacoches."
+      },
+      "lat": 43.599411,
+      "lon": 1.441731,
+      "site": "https://all.accor.com/hotel/A086/index.fr.shtml"
+     },
+     {
+      "n": "OVYO Hôtel",
+      "a": "22 descente de la Halle aux Poissons, Toulouse",
+      "d": {
+       "fr": "Hôtel 4 étoiles dans une ruelle du vieux Toulouse, près de la Garonne. Salle de sport et parking privé.",
+       "en": "Four-star hotel on a lane in old Toulouse, close to the Garonne. Gym and private parking.",
+       "nl": "Viersterrenhotel in een straatje van het oude Toulouse, vlak bij de Garonne. Fitnessruimte en privéparking.",
+       "de": "Vier-Sterne-Hotel in einer Gasse der Altstadt, nahe der Garonne. Fitnessraum und eigener Parkplatz.",
+       "es": "Hotel de cuatro estrellas en una callejuela del casco antiguo, cerca del Garona. Gimnasio y aparcamiento privado."
+      },
+      "lat": 43.599388,
+      "lon": 1.44109,
+      "site": "https://ovyo-hotel.com/"
+     }
+    ]
+   ],
+   [
+    "Saint-Cyprien – rive gauche",
+    [
+     {
+      "n": "Aparthotel Adagio Toulouse Centre La Grave",
+      "a": "24 rue du Pont Saint-Pierre, Toulouse",
+      "d": {
+       "fr": "Appart’hôtel 4 étoiles à deux pas du métro Saint-Cyprien – République. Salle de sport et parking.",
+       "en": "Four-star aparthotel a short walk from Saint-Cyprien – République metro station. Gym and parking.",
+       "nl": "Aparthotel met vier sterren op wandelafstand van metrostation Saint-Cyprien – République. Fitnessruimte en parking.",
+       "de": "Vier-Sterne-Aparthotel, wenige Schritte von der Metrostation Saint-Cyprien – République. Fitnessraum und Parkplatz.",
+       "es": "Apartahotel de cuatro estrellas a pocos pasos del metro Saint-Cyprien – République. Gimnasio y aparcamiento."
+      },
+      "lat": 43.599738,
+      "lon": 1.432924,
+      "site": "https://all.accor.com/hotel/B6Z1/index.fr.shtml"
+     },
+     {
+      "n": "Aparthotel Adagio Access Toulouse Saint-Cyprien",
+      "a": "37 ter avenue Étienne-Billières, Toulouse",
+      "d": {
+       "fr": "Appart’hôtel 3 étoiles avec bus et métro au pied de l’immeuble. Parking intérieur sur réservation.",
+       "en": "Three-star aparthotel with buses and the metro on the doorstep. Indoor parking can be booked.",
+       "nl": "Aparthotel met drie sterren, met bus en metro voor de deur. Overdekte parking op reservatie.",
+       "de": "Drei-Sterne-Aparthotel mit Bus und Metro direkt vor der Tür. Parkplätze im Haus auf Reservierung.",
+       "es": "Apartahotel de tres estrellas con autobús y metro en la puerta. Aparcamiento interior con reserva previa."
+      },
+      "lat": 43.597122,
+      "lon": 1.426929,
+      "site": "https://all.accor.com/hotel/8399/index.fr.shtml"
+     }
+    ]
+   ],
+   [
+    "Jean-Jaurès – Matabiau",
+    [
+     {
+      "n": "Mama Shelter Toulouse",
+      "a": "54-56 boulevard Lazare-Carnot, Toulouse",
+      "d": {
+       "fr": "Hôtel 4 étoiles festif dans un ancien cinéma, avec restaurant, petite salle de projection et toit-terrasse. Sélection du Guide Michelin.",
+       "en": "Lively four-star hotel in a former cinema, with a restaurant, small screening room and rooftop terrace. Michelin Guide selection.",
+       "nl": "Levendig viersterrenhotel in een oude bioscoop, met restaurant, filmzaaltje en dakterras. Selectie van de Michelin Gids.",
+       "de": "Lebhaftes Vier-Sterne-Hotel in einem ehemaligen Kino, mit Restaurant, kleinem Kinosaal und Dachterrasse. Auswahl des Guide Michelin.",
+       "es": "Animado hotel de cuatro estrellas en un antiguo cine, con restaurante, pequeña sala de proyección y azotea. Selección de la Guía Michelin."
+      },
+      "lat": 43.605414,
+      "lon": 1.449934,
+      "site": "https://fr.mamashelter.com/toulouse/"
+     },
+     {
+      "n": "Hôtel Les Capitouls Toulouse Centre",
+      "a": "29 allées Jean-Jaurès, Toulouse",
+      "d": {
+       "fr": "Hôtel-boutique 4 étoiles au décor inspiré du Manchester musical des années 1980, à deux minutes du métro Jean-Jaurès. Sélection du Guide Michelin.",
+       "en": "Four-star boutique hotel inspired by Manchester’s 1980s music scene, two minutes from Jean-Jaurès metro station. Michelin Guide selection.",
+       "nl": "Boetiekhotel met vier sterren, geïnspireerd op de muziekscene van Manchester in de jaren 80, op twee minuten van metrostation Jean-Jaurès. Selectie van de Michelin Gids.",
+       "de": "Vier-Sterne-Boutiquehotel im Geist der Musikszene Manchesters der 1980er, zwei Minuten von der Metrostation Jean-Jaurès. Auswahl des Guide Michelin.",
+       "es": "Hotel boutique de cuatro estrellas inspirado en la escena musical de Mánchester de los años 80, a dos minutos del metro Jean-Jaurès. Selección de la Guía Michelin."
+      },
+      "lat": 43.606923,
+      "lon": 1.449926
+     },
+     {
+      "n": "Alfred Hotels Toulouse Centre Wilson",
+      "a": "17 rue Castellane, Toulouse",
+      "d": {
+       "fr": "Hôtel 3 étoiles rénové, près du métro Jean-Jaurès, au croisement des lignes A et B.",
+       "en": "Refurbished three-star hotel near Jean-Jaurès metro station, where lines A and B meet.",
+       "nl": "Gerenoveerd driesterrenhotel bij metrostation Jean-Jaurès, waar lijnen A en B samenkomen.",
+       "de": "Renoviertes Drei-Sterne-Hotel nahe der Metrostation Jean-Jaurès, wo sich die Linien A und B kreuzen.",
+       "es": "Hotel de tres estrellas renovado, cerca del metro Jean-Jaurès, donde se cruzan las líneas A y B."
+      },
+      "lat": 43.605752,
+      "lon": 1.450384,
+      "site": "https://alfredhotels.com/fr/hotel/toulouse/toulouse-centre-wilson"
+     }
+    ]
+   ],
+   [
+    "Compans – Minimes",
+    [
+     {
+      "n": "Mercure Toulouse Centre Compans",
+      "a": "8 esplanade Compans-Caffarelli, Toulouse",
+      "d": {
+       "fr": "Hôtel 4 étoiles avec le métro au pied de l’immeuble. Salle de sport, bar et parking privé.",
+       "en": "Four-star hotel with the metro on the doorstep. Gym, bar and private parking.",
+       "nl": "Viersterrenhotel met de metro voor de deur. Fitnessruimte, bar en privéparking.",
+       "de": "Vier-Sterne-Hotel mit der Metro direkt vor der Tür. Fitnessraum, Bar und eigener Parkplatz.",
+       "es": "Hotel de cuatro estrellas con el metro en la puerta. Gimnasio, bar y aparcamiento privado."
+      },
+      "lat": 43.610705,
+      "lon": 1.434822,
+      "site": "https://all.accor.com/hotel/1585/index.fr.shtml"
+     },
+     {
+      "n": "Appart’hôtel Odalys City Compans Caffarelli",
+      "a": "39 rue du Béarnais, Toulouse",
+      "d": {
+       "fr": "Appart’hôtel 3 étoiles avec kitchenettes, terrasse et laverie. Réception ouverte jour et nuit.",
+       "en": "Three-star aparthotel with kitchenettes, a terrace and a laundry room. Reception open day and night.",
+       "nl": "Aparthotel met drie sterren, met kitchenettes, terras en wasruimte. Receptie dag en nacht open.",
+       "de": "Drei-Sterne-Aparthotel mit Kochnischen, Terrasse und Waschküche. Rezeption rund um die Uhr besetzt.",
+       "es": "Apartahotel de tres estrellas con cocina básica, terraza y lavandería. Recepción abierta día y noche."
+      },
+      "lat": 43.609034,
+      "lon": 1.427522
+     }
+    ]
+   ],
+   [
+    "Montaudran – Cité de l'espace",
+    [
+     {
+      "n": "ibis Styles Toulouse Cité de l’Espace",
+      "a": "19 avenue Marcel-Dassault, Toulouse",
+      "d": {
+       "fr": "Hôtel 3 étoiles du parc d’activités de la Plaine, côté Cité de l’espace. Piscine extérieure et parking gratuit.",
+       "en": "Three-star hotel in the La Plaine business park, on the Cité de l’espace side of town. Outdoor pool and free parking.",
+       "nl": "Driesterrenhotel in het bedrijvenpark La Plaine, aan de kant van de Cité de l’espace. Buitenzwembad en gratis parking.",
+       "de": "Drei-Sterne-Hotel im Gewerbepark La Plaine, auf der Seite der Cité de l’espace. Außenpool und kostenloser Parkplatz.",
+       "es": "Hotel de tres estrellas en el parque empresarial La Plaine, por la zona de la Cité de l’espace. Piscina exterior y aparcamiento gratuito."
+      },
+      "lat": 43.577906,
+      "lon": 1.496384,
+      "site": "https://all.accor.com/hotel/7476/index.fr.shtml"
+     }
+    ]
+   ],
+   [
+    "Blagnac",
+    [
+     {
+      "n": "Mercure Toulouse Aéroport Blagnac",
+      "a": "4 rue Dieudonné-Costes, Toulouse",
+      "d": {
+       "fr": "Hôtel 4 étoiles à quelques minutes à pied de l’aéroport. Restaurant, salle de sport et parking.",
+       "en": "Four-star hotel a few minutes’ walk from the airport. Restaurant, gym and parking.",
+       "nl": "Viersterrenhotel op enkele minuten wandelen van de luchthaven. Restaurant, fitnessruimte en parking.",
+       "de": "Vier-Sterne-Hotel, wenige Gehminuten vom Flughafen. Restaurant, Fitnessraum und Parkplatz.",
+       "es": "Hotel de cuatro estrellas a pocos minutos a pie del aeropuerto. Restaurante, gimnasio y aparcamiento."
+      },
+      "lat": 43.631424,
+      "lon": 1.379918,
+      "site": "https://all.accor.com/hotel/B9J4/index.fr.shtml"
+     },
+     {
+      "n": "ibis Styles Toulouse-Blagnac Aéroport",
+      "a": "45 rue de Bordebasse, Toulouse",
+      "d": {
+       "fr": "Hôtel 3 étoiles à dix minutes à pied du tramway. Bar, parking et bornes de recharge électrique.",
+       "en": "Three-star hotel ten minutes’ walk from the tram. Bar, parking and electric charging points.",
+       "nl": "Driesterrenhotel op tien minuten wandelen van de tram. Bar, parking en laadpalen.",
+       "de": "Drei-Sterne-Hotel, zehn Gehminuten von der Tram. Bar, Parkplatz und Ladestationen.",
+       "es": "Hotel de tres estrellas a diez minutos a pie del tranvía. Bar, aparcamiento y puntos de recarga eléctrica."
+      },
+      "lat": 43.637997,
+      "lon": 1.375188,
+      "site": "https://all.accor.com/hotel/A5I1/index.fr.shtml"
+     }
+    ]
+   ]
+  ]
+ }
+}

@@ -1,0 +1,633 @@
+{
+ "source": "guide bordeaux",
+ "manger": {
+  "du": "2026-12-21",
+  "au": "2026-12-27",
+  "Z": [
+   [
+    "Centre – Grand-Théâtre, Quinconces",
+    [
+     {
+      "n": "Mets Mots",
+      "a": "98 rue Fondaudège, Bordeaux",
+      "d": {
+       "fr": "Cuisine du marché dans une ancienne imprimerie, petits plats et vins le soir. Bib Gourmand du Guide Michelin. Fermé mercredi et dimanche.",
+       "en": "Market cooking in a former printworks, with small plates and wine in the evening. Michelin Guide Bib Gourmand. Closed Wednesday and Sunday.",
+       "nl": "Marktkeuken in een oude drukkerij, ’s avonds kleine gerechten en wijn. Bib Gourmand in de Michelingids. Gesloten op woensdag en zondag.",
+       "de": "Marktküche in einer ehemaligen Druckerei, abends kleine Gerichte und Wein. Bib Gourmand im Guide Michelin. Mittwoch und Sonntag geschlossen.",
+       "es": "Cocina de mercado en una antigua imprenta, con platillos y vinos por la noche. Bib Gourmand de la Guía Michelin. Cerrado miércoles y domingo."
+      },
+      "lat": 44.8484093,
+      "lon": -0.5826356
+     },
+     {
+      "n": "Racines by Daniel Gallacher",
+      "a": "59 rue Georges-Bonnac, Bordeaux",
+      "d": {
+       "fr": "Cuisine créative d’un chef écossais, menu renouvelé chaque mois. Bib Gourmand du Guide Michelin. Fermé dimanche et lundi.",
+       "en": "Creative cooking from a Scottish chef, with a menu that changes monthly. Michelin Guide Bib Gourmand. Closed Sunday and Monday.",
+       "nl": "Creatieve keuken van een Schotse chef, met elke maand een nieuw menu. Bib Gourmand in de Michelingids. Gesloten op zondag en maandag.",
+       "de": "Kreative Küche eines schottischen Kochs, das Menü wechselt monatlich. Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen.",
+       "es": "Cocina creativa de un chef escocés, con un menú que cambia cada mes. Bib Gourmand de la Guía Michelin. Cerrado domingo y lunes."
+      },
+      "lat": 44.8402677,
+      "lon": -0.584089
+     },
+     {
+      "n": "Le Quatrième Mur",
+      "a": "2 place de la Comédie, Bordeaux",
+      "d": {
+       "fr": "Brasserie moderne dans le Grand-Théâtre, menu changé chaque semaine. Réservation indispensable. Sélection du Guide Michelin.",
+       "en": "Modern brasserie inside the Grand-Théâtre, with a weekly changing menu. Booking essential. Michelin Guide selection.",
+       "nl": "Moderne brasserie in het Grand-Théâtre, met een wekelijks wisselend menu. Reserveren is noodzakelijk. Selectie van de Michelingids.",
+       "de": "Moderne Brasserie im Grand-Théâtre mit wöchentlich wechselndem Menü. Reservierung erforderlich. Auswahl des Guide Michelin.",
+       "es": "Brasserie moderna en el Grand-Théâtre, con un menú que cambia cada semana. Reserva imprescindible. Selección de la Guía Michelin."
+      },
+      "lat": 44.8426779,
+      "lon": -0.5741434
+     },
+     {
+      "n": "Il Vicolo Rosso",
+      "a": "6 rue Saint-Sernin, Bordeaux",
+      "d": {
+       "fr": "Petite cantine italienne et cave à vins à prix doux, ouverte en journée. Sélection du Guide Michelin. Fermé samedi et dimanche.",
+       "en": "Small, affordable Italian canteen and wine shop, open during the day. Michelin Guide selection. Closed Saturday and Sunday.",
+       "nl": "Kleine, betaalbare Italiaanse eetzaak met wijnwinkel, overdag open. Selectie van de Michelingids. Gesloten op zaterdag en zondag.",
+       "de": "Kleine, günstige italienische Kantine mit Weinhandlung, tagsüber geöffnet. Auswahl des Guide Michelin. Samstag und Sonntag geschlossen.",
+       "es": "Pequeña cantina italiana con bodega, asequible y abierta durante el día. Selección de la Guía Michelin. Cerrado sábado y domingo."
+      },
+      "lat": 44.8393576,
+      "lon": -0.5818819
+     }
+    ]
+   ],
+   [
+    "Saint-Pierre – Bourse",
+    [
+     {
+      "n": "Arcada",
+      "a": "13 rue de la Rousselle, Bordeaux",
+      "d": {
+       "fr": "Bistronomie de producteurs dans une salle voûtée, formule de midi plus abordable. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+       "en": "Producer-led bistro cooking in a vaulted room, with a more affordable lunch menu. Michelin Guide selection. Closed Sunday and Monday.",
+       "nl": "Bistronomie met producten van kleine telers in een gewelfde zaal, ’s middags voordeliger. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+       "de": "Bistronomie mit Produkten kleiner Erzeuger im Gewölbesaal, mittags günstiger. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+       "es": "Bistronomía de pequeños productores en una sala abovedada, más asequible al mediodía. Selección de la Guía Michelin. Cerrado domingo y lunes."
+      },
+      "lat": 44.83762,
+      "lon": -0.56906
+     },
+     {
+      "n": "C’Yusha",
+      "a": "12 rue Ausone, Bordeaux",
+      "d": {
+       "fr": "Petite table intime, cuisine moderne aux épices et aux herbes du jardin du chef. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+       "en": "Small, intimate spot for modern cooking with spices and herbs from the chef’s garden. Michelin Guide selection. Closed Sunday and Monday.",
+       "nl": "Klein, intiem restaurant met moderne gerechten, specerijen en kruiden uit de tuin van de chef. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+       "de": "Kleines, intimes Lokal mit moderner Küche, Gewürzen und Kräutern aus dem Garten des Kochs. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+       "es": "Mesa pequeña e íntima de cocina moderna, con especias y hierbas del huerto del chef. Selección de la Guía Michelin. Cerrado domingo y lunes."
+      },
+      "lat": 44.838173,
+      "lon": -0.5683508
+     },
+     {
+      "n": "Bo-tannique",
+      "a": "2 rue Tustal, Bordeaux",
+      "d": {
+       "fr": "Cuisine moderne aux accents voyageurs et vins surtout bio ou nature, le midi. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+       "en": "Modern, travel-inspired lunches with mostly organic or natural wines. Michelin Guide selection. Closed Sunday and Monday.",
+       "nl": "Moderne lunchkeuken met wereldse invloeden en vooral bio- of natuurwijnen. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+       "de": "Moderne, von Reisen inspirierte Mittagsküche mit überwiegend Bio- und Naturweinen. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+       "es": "Cocina moderna de inspiración viajera y vinos sobre todo ecológicos o naturales, al mediodía. Selección de la Guía Michelin. Cerrado domingo y lunes."
+      },
+      "lat": 44.8384731,
+      "lon": -0.5743791
+     }
+    ]
+   ],
+   [
+    "Chartrons",
+    [
+     {
+      "n": "Symbiose",
+      "a": "4 quai des Chartrons, Bordeaux",
+      "d": {
+       "fr": "Assiettes modernes à partager et bar à cocktails caché, le soir. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+       "en": "Modern sharing plates and a hidden cocktail bar, evenings only. Michelin Guide selection. Closed Sunday and Monday.",
+       "nl": "Moderne gerechten om te delen en een verborgen cocktailbar, alleen ’s avonds. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+       "de": "Moderne Gerichte zum Teilen und versteckte Cocktailbar, nur abends. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+       "es": "Platos modernos para compartir y un bar de cócteles oculto, solo por la noche. Selección de la Guía Michelin. Cerrado domingo y lunes."
+      },
+      "lat": 44.8491003,
+      "lon": -0.5706489
+     },
+     {
+      "n": "Gabarre",
+      "a": "12 rue Sicard, Bordeaux",
+      "d": {
+       "fr": "Bistrot à vins sur la place du marché des Chartrons, assiettes à partager et formules abordables. Fermé dimanche.",
+       "en": "Wine bistro on the Chartrons market square, with sharing plates and affordable set menus. Closed Sunday.",
+       "nl": "Wijnbistro op het marktplein van Chartrons, met deelgerechten en betaalbare menu’s. Gesloten op zondag.",
+       "de": "Weinbistro am Marktplatz von Chartrons mit Tellern zum Teilen und günstigen Menüs. Sonntag geschlossen.",
+       "es": "Bistró de vinos en la plaza del mercado de Chartrons, con platos para compartir y menús asequibles. Cerrado los domingos."
+      },
+      "lat": 44.85211,
+      "lon": -0.5731
+     },
+     {
+      "n": "Luna",
+      "a": "15 rue Albert-Pitres, Bordeaux",
+      "d": {
+       "fr": "Bistrot contemporain aux touches japonaises, poissons de la criée. Sélection du Guide Michelin. Fermé lundi.",
+       "en": "Contemporary bistro with Japanese touches and fish from the local auction. Michelin Guide selection. Closed Monday.",
+       "nl": "Hedendaagse bistro met Japanse toetsen en vis van de veiling. Selectie van de Michelingids. Gesloten op maandag.",
+       "de": "Zeitgenössisches Bistro mit japanischen Akzenten und Fisch von der Auktion. Auswahl des Guide Michelin. Montag geschlossen.",
+       "es": "Bistró contemporáneo con toques japoneses y pescado de lonja. Selección de la Guía Michelin. Cerrado los lunes."
+      },
+      "lat": 44.851931,
+      "lon": -0.575121
+     },
+     {
+      "n": "Cent33",
+      "a": "133 rue du Jardin-Public, Bordeaux",
+      "d": {
+       "fr": "Cuisine créative et voyageuse, grillades au charbon à la japonaise. Une étoile au Guide Michelin. Fermé dimanche et lundi.",
+       "en": "Creative, well-travelled cooking with Japanese-style charcoal grilling. One star in the Michelin Guide. Closed Sunday and Monday.",
+       "nl": "Creatieve wereldkeuken met gerechten van de Japanse houtskoolgrill. Eén ster in de Michelingids. Gesloten op zondag en maandag.",
+       "de": "Kreative, weltoffene Küche mit Gerichten vom japanischen Holzkohlegrill. Ein Stern im Guide Michelin. Sonntag und Montag geschlossen.",
+       "es": "Cocina creativa y viajera, con parrilla de carbón al estilo japonés. Una estrella en la Guía Michelin. Cerrado domingo y lunes."
+      },
+      "lat": 44.8550026,
+      "lon": -0.573945
+     }
+    ]
+   ],
+   [
+    "Bassins à flot – Cité du Vin",
+    [
+     {
+      "n": "Le 7 Restaurant Panoramique",
+      "a": "Esplanade de Pontac, Bordeaux",
+      "d": {
+       "fr": "Produits du Sud-Ouest et large choix de vins, avec vue sur la Garonne depuis la Cité du Vin. Sélection du Guide Michelin.",
+       "en": "South-west produce and a wide choice of wines, with Garonne views from the Cité du Vin. Michelin Guide selection.",
+       "nl": "Producten uit het zuidwesten en veel wijnen, met zicht op de Garonne vanuit de Cité du Vin. Selectie van de Michelingids.",
+       "de": "Produkte aus dem Südwesten und große Weinauswahl, mit Garonne-Blick aus der Cité du Vin. Auswahl des Guide Michelin.",
+       "es": "Productos del suroeste y amplia carta de vinos, con vistas al Garona desde la Cité du Vin. Selección de la Guía Michelin."
+      },
+      "lat": 44.8624169,
+      "lon": -0.5500702
+     },
+     {
+      "n": "Café Maritime",
+      "a": "1 quai Armand-Lalande, Bordeaux",
+      "d": {
+       "fr": "Grande brasserie au bord des Bassins à flot, cuisine française de saison. Fermé dimanche.",
+       "en": "Large brasserie beside the Bassins à flot, serving seasonal French food. Closed Sunday.",
+       "nl": "Grote brasserie aan de Bassins à flot, met Franse seizoenskeuken. Gesloten op zondag.",
+       "de": "Große Brasserie an den Bassins à flot mit französischer Saisonküche. Sonntag geschlossen.",
+       "es": "Gran brasserie junto a los Bassins à flot, con cocina francesa de temporada. Cerrado los domingos."
+      },
+      "lat": 44.86174,
+      "lon": -0.553865
+     }
+    ]
+   ],
+   [
+    "La Bastide – rive droite",
+    [
+     {
+      "n": "L’Oiseau Bleu",
+      "a": "127 avenue Thiers, Bordeaux",
+      "d": {
+       "fr": "Cuisine précise et belles sauces dans une maison en pierre avec jardin. Une étoile au Guide Michelin. Fermé dimanche et lundi.",
+       "en": "Precise cooking and fine sauces in a stone house with a garden. One star in the Michelin Guide. Closed Sunday and Monday.",
+       "nl": "Verfijnde keuken en mooie sauzen in een stenen huis met tuin. Eén ster in de Michelingids. Gesloten op zondag en maandag.",
+       "de": "Präzise Küche und feine Saucen in einem Steinhaus mit Garten. Ein Stern im Guide Michelin. Sonntag und Montag geschlossen.",
+       "es": "Cocina precisa y buenas salsas en una casa de piedra con jardín. Una estrella en la Guía Michelin. Cerrado domingo y lunes."
+      },
+      "lat": 44.8442594,
+      "lon": -0.552961
+     },
+     {
+      "n": "La Belle Saison",
+      "a": "75 quai des Queyries, Bordeaux",
+      "d": {
+       "fr": "Cuisine française simple, huîtres et poissons, face à la Garonne dans le parc aux Angéliques.",
+       "en": "Simple French cooking, oysters and fish, by the Garonne in the Parc aux Angéliques.",
+       "nl": "Eenvoudige Franse keuken, oesters en vis, aan de Garonne in het Parc aux Angéliques.",
+       "de": "Einfache französische Küche, Austern und Fisch, an der Garonne im Parc aux Angéliques.",
+       "es": "Cocina francesa sencilla, ostras y pescado, junto al Garona en el Parc aux Angéliques."
+      },
+      "lat": 44.848602,
+      "lon": -0.563175
+     }
+    ]
+   ],
+   [
+    "Victoire – Capucins",
+    [
+     {
+      "n": "Kedem",
+      "a": "16 rue Jean-Burguet, Bordeaux",
+      "d": {
+       "fr": "Bistrot du Levant avec comptoir, pains maison et produits de saison. Bib Gourmand du Guide Michelin. Fermé samedi et dimanche.",
+       "en": "Levantine bistro with a counter, homemade breads and seasonal produce. Michelin Guide Bib Gourmand. Closed Saturday and Sunday.",
+       "nl": "Levantijnse bistro met toog, huisgemaakt brood en seizoensproducten. Bib Gourmand in de Michelingids. Gesloten op zaterdag en zondag.",
+       "de": "Levantinisches Bistro mit Theke, hausgemachtem Brot und saisonalen Produkten. Bib Gourmand im Guide Michelin. Samstag und Sonntag geschlossen.",
+       "es": "Bistró levantino con barra, panes caseros y productos de temporada. Bib Gourmand de la Guía Michelin. Cerrado sábado y domingo."
+      },
+      "lat": 44.8340709,
+      "lon": -0.5781446
+     },
+     {
+      "n": "Au Bistrot",
+      "a": "61 place des Capucins, Bordeaux",
+      "d": {
+       "fr": "Cuisine traditionnelle généreuse face au marché : garbure, charcuteries, plats mijotés. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+       "en": "Hearty traditional food facing the market: garbure soup, charcuterie and slow-cooked dishes. Michelin Guide selection. Closed Sunday and Monday.",
+       "nl": "Stevige traditionele keuken tegenover de markt: garbure, charcuterie en stoofgerechten. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+       "de": "Herzhafte traditionelle Küche gegenüber dem Markt: Garbure, Wurstwaren und Schmorgerichte. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+       "es": "Cocina tradicional generosa frente al mercado: garbure, embutidos y guisos. Selección de la Guía Michelin. Cerrado domingo y lunes."
+      },
+      "lat": 44.8314006,
+      "lon": -0.5672805
+     },
+     {
+      "n": "La Tupina",
+      "a": "6 rue Porte-de-la-Monnaie, Bordeaux",
+      "d": {
+       "fr": "Auberge du Sud-Ouest, viandes rôties à la cheminée et frites à la graisse de canard. Sélection du Guide Michelin.",
+       "en": "South-west inn with fire-roasted meats and chips cooked in duck fat. Michelin Guide selection.",
+       "nl": "Herberg uit het zuidwesten met vlees van het haardvuur en frieten in eendenvet. Selectie van de Michelingids.",
+       "de": "Südwestfranzösisches Gasthaus mit Fleisch vom Kaminfeuer und Pommes in Entenfett. Auswahl des Guide Michelin.",
+       "es": "Posada del suroeste con carnes asadas en la chimenea y patatas fritas en grasa de pato. Selección de la Guía Michelin."
+      },
+      "lat": 44.8329101,
+      "lon": -0.5620775
+     }
+    ]
+   ],
+   [
+    "Saint-Jean – Belcier",
+    [
+     {
+      "n": "Point Rouge",
+      "a": "1 quai de Paludate, Bordeaux",
+      "d": {
+       "fr": "Cuisine moderne, longue carte des vins et cocktails dans le château Descas, le soir. Sélection du Guide Michelin. Fermé dimanche.",
+       "en": "Modern cooking, a long wine list and cocktails in Château Descas, evenings only. Michelin Guide selection. Closed Sunday.",
+       "nl": "Moderne keuken, uitgebreide wijnkaart en cocktails in Château Descas, alleen ’s avonds. Selectie van de Michelingids. Gesloten op zondag.",
+       "de": "Moderne Küche, lange Weinkarte und Cocktails im Château Descas, nur abends. Auswahl des Guide Michelin. Sonntag geschlossen.",
+       "es": "Cocina moderna, extensa carta de vinos y cócteles en el Château Descas, solo por la noche. Selección de la Guía Michelin. Cerrado los domingos."
+      },
+      "lat": 44.83098,
+      "lon": -0.55831
+     },
+     {
+      "n": "La Zoologie",
+      "a": "151 cours de la Marne, Bordeaux",
+      "d": {
+       "fr": "Bistrot de marché et cocktails dans l’ancien institut de zoologie, près de la gare.",
+       "en": "Market bistro and cocktails in the former zoology institute, near the station.",
+       "nl": "Marktbistro en cocktails in het voormalige instituut voor zoölogie, dicht bij het station.",
+       "de": "Marktbistro und Cocktails im ehemaligen Zoologie-Institut, in Bahnhofsnähe.",
+       "es": "Bistró de mercado y cócteles en el antiguo instituto de zoología, cerca de la estación."
+      },
+      "lat": 44.828522,
+      "lon": -0.562828
+     }
+    ]
+   ],
+   [
+    "Mérignac",
+    [
+     {
+      "n": "La Tête de Mûle",
+      "a": "6 place Jean-Jaurès, Bordeaux",
+      "d": {
+       "fr": "Bistronomie française et tapas à partager.",
+       "en": "French bistro cooking and tapas to share.",
+       "nl": "Franse bistrokeuken en tapas om te delen.",
+       "de": "Französische Bistroküche und Tapas zum Teilen.",
+       "es": "Cocina francesa de bistró y tapas para compartir."
+      },
+      "lat": 44.8518452,
+      "lon": -0.6446616
+     }
+    ]
+   ]
+  ]
+ },
+ "dormir": {
+  "mois": "2026-12",
+  "Z": [
+   [
+    "Centre – Grand-Théâtre, Quinconces",
+    [
+     {
+      "n": "InterContinental Bordeaux – Le Grand Hôtel",
+      "a": "2-5 place de la Comédie, Bordeaux",
+      "d": {
+       "fr": "Hôtel historique face au Grand-Théâtre, avec spa Guerlain et bar sur le toit en été. Sélection du Guide Michelin.",
+       "en": "Historic hotel facing the Grand Théâtre, with a Guerlain spa and a summer rooftop bar. In the Michelin Guide selection.",
+       "nl": "Historisch hotel tegenover het Grand Théâtre, met Guerlain-spa en in de zomer een dakbar. In de selectie van de Michelingids.",
+       "de": "Historisches Hotel gegenüber dem Grand Théâtre, mit Guerlain-Spa und Dachbar im Sommer. In der Auswahl des Guide Michelin.",
+       "es": "Hotel histórico frente al Grand Théâtre, con spa Guerlain y bar en la azotea en verano. En la selección de la Guía Michelin."
+      },
+      "lat": 44.84241,
+      "lon": -0.57492
+     },
+     {
+      "n": "Villas Foch",
+      "a": "25 cours du Maréchal Foch, Bordeaux",
+      "d": {
+       "fr": "Petit hôtel 5 étoiles dans un immeuble du XIXe siècle, avec piscine intérieure chauffée et sauna. Sélection du Guide Michelin.",
+       "en": "Small five-star hotel in a 19th-century building, with a heated indoor pool and sauna. In the Michelin Guide selection.",
+       "nl": "Klein vijfsterrenhotel in een 19e-eeuws pand, met verwarmd binnenzwembad en sauna. In de selectie van de Michelingids.",
+       "de": "Kleines Fünf-Sterne-Hotel in einem Gebäude aus dem 19. Jahrhundert, mit beheiztem Innenpool und Sauna. In der Auswahl des Guide Michelin.",
+       "es": "Pequeño hotel de cinco estrellas en un edificio del siglo XIX, con piscina interior climatizada y sauna. En la selección de la Guía Michelin."
+      },
+      "lat": 44.84727,
+      "lon": -0.57543,
+      "site": "https://www.villasfoch.fr"
+     },
+     {
+      "n": "Hôtel Majestic",
+      "a": "2 rue de Condé, Bordeaux",
+      "d": {
+       "fr": "Hôtel 4 étoiles de 45 chambres et suites, près du Grand-Théâtre. Labellisé Clef Verte.",
+       "en": "Four-star hotel with 45 rooms and suites near the Grand Théâtre. Green Key certified.",
+       "nl": "Viersterrenhotel met 45 kamers en suites vlak bij het Grand Théâtre. Green Key-label.",
+       "de": "Vier-Sterne-Hotel mit 45 Zimmern und Suiten nahe dem Grand Théâtre. Mit Green-Key-Siegel.",
+       "es": "Hotel de cuatro estrellas con 45 habitaciones y suites, cerca del Grand Théâtre. Certificado Green Key."
+      },
+      "lat": 44.843407,
+      "lon": -0.57316,
+      "site": "http://www.hotel-majestic.com"
+     }
+    ]
+   ],
+   [
+    "Saint-Pierre – Bourse",
+    [
+     {
+      "n": "Quality Hotel Bordeaux Centre",
+      "a": "27 rue du Parlement Sainte-Catherine, Bordeaux",
+      "d": {
+       "fr": "Hôtel 3 étoiles de 86 chambres avec ascenseur, au cœur du vieux Bordeaux. Parking public à proximité.",
+       "en": "Three-star hotel with 86 rooms and a lift, in the heart of old Bordeaux. Public car park nearby.",
+       "nl": "Driesterrenhotel met 86 kamers en lift, in het hart van het oude Bordeaux. Openbare parking in de buurt.",
+       "de": "Drei-Sterne-Hotel mit 86 Zimmern und Aufzug, mitten in der Altstadt. Öffentliches Parkhaus in der Nähe.",
+       "es": "Hotel de tres estrellas con 86 habitaciones y ascensor, en pleno casco antiguo. Aparcamiento público cercano."
+      },
+      "lat": 44.840534,
+      "lon": -0.574127,
+      "site": "https://www.choicehotels.com/fr-us/france/bordeaux/quality-inn-hotels/fr160"
+     }
+    ]
+   ],
+   [
+    "Chartrons",
+    [
+     {
+      "n": "Mondrian Bordeaux Les Carmes",
+      "a": "81 cours du Médoc, Bordeaux",
+      "d": {
+       "fr": "Hôtel 5 étoiles dans une ancienne maison de vin, décoré par Philippe Starck, avec spa et piscine. Sélection du Guide Michelin.",
+       "en": "Five-star hotel in a former wine merchant’s house, designed by Philippe Starck, with a spa and pool. In the Michelin Guide selection.",
+       "nl": "Vijfsterrenhotel in een voormalig wijnhuis, ingericht door Philippe Starck, met spa en zwembad. In de selectie van de Michelingids.",
+       "de": "Fünf-Sterne-Hotel in einem ehemaligen Weinhandelshaus, gestaltet von Philippe Starck, mit Spa und Pool. In der Auswahl des Guide Michelin.",
+       "es": "Hotel de cinco estrellas en una antigua casa de vinos, diseñado por Philippe Starck, con spa y piscina. En la selección de la Guía Michelin."
+      },
+      "lat": 44.859884,
+      "lon": -0.56835,
+      "site": "https://book.ennismore.com/hotels/mondrian/bordeaux"
+     },
+     {
+      "n": "Hôtel Indigo Bordeaux Centre Chartrons",
+      "a": "18 parvis des Chartrons, Bordeaux",
+      "d": {
+       "fr": "Hôtel de 100 chambres à deux pas de la Garonne, avec restaurant de la mer sur le toit et parking. Sélection du Guide Michelin.",
+       "en": "100-room hotel a short walk from the Garonne, with a rooftop seafood restaurant and parking. In the Michelin Guide selection.",
+       "nl": "Hotel met 100 kamers vlak bij de Garonne, met visrestaurant op het dak en parking. In de selectie van de Michelingids.",
+       "de": "Hotel mit 100 Zimmern unweit der Garonne, mit Fischrestaurant auf dem Dach und Parkplatz. In der Auswahl des Guide Michelin.",
+       "es": "Hotel de 100 habitaciones a un paso del Garona, con restaurante marinero en la azotea y aparcamiento. En la selección de la Guía Michelin."
+      },
+      "lat": 44.8499643,
+      "lon": -0.5708221
+     },
+     {
+      "n": "L’Esprit des Chartrons",
+      "a": "17 bis rue Borie, Bordeaux",
+      "d": {
+       "fr": "Maison d’hôtes de 3 chambres, à quelques minutes à pied du tram Chartrons. Parking sur place en supplément.",
+       "en": "Three-room B&B a few minutes’ walk from the Chartrons tram stop. On-site parking at extra cost.",
+       "nl": "B&B met 3 kamers, op enkele minuten wandelen van tramhalte Chartrons. Parking ter plaatse tegen betaling.",
+       "de": "Pension mit 3 Zimmern, wenige Gehminuten von der Tramhaltestelle Chartrons. Parkplatz am Haus gegen Aufpreis.",
+       "es": "Casa de huéspedes con 3 habitaciones, a pocos minutos a pie del tranvía Chartrons. Aparcamiento propio de pago."
+      },
+      "lat": null,
+      "lon": null
+     }
+    ]
+   ],
+   [
+    "Bassins à flot – Cité du Vin",
+    [
+     {
+      "n": "Renaissance Bordeaux",
+      "a": "16 rue de Gironde, Bordeaux",
+      "d": {
+       "fr": "Hôtel 4 étoiles ouvert en 2021 dans le quartier des Bassins à flot, avec piscine et salle de fitness.",
+       "en": "Four-star hotel opened in 2021 in the Bassins à Flot district, with a pool and gym.",
+       "nl": "Viersterrenhotel uit 2021 in de wijk Bassins à Flot, met zwembad en fitnessruimte.",
+       "de": "Vier-Sterne-Hotel von 2021 im Viertel Bassins à Flot, mit Pool und Fitnessraum.",
+       "es": "Hotel de cuatro estrellas abierto en 2021 en el barrio de Bassins à Flot, con piscina y gimnasio."
+      },
+      "lat": 44.864384,
+      "lon": -0.551174,
+      "site": "https://www.marriott.com/fr/hotels/bodbr-renaissance-bordeaux-hotel/overview/"
+     }
+    ]
+   ],
+   [
+    "La Bastide – rive droite",
+    [
+     {
+      "n": "Le Clos des Queyries",
+      "a": "38 rue André Degain, Bordeaux",
+      "d": {
+       "fr": "Maison d’hôtes de 5 chambres dans une demeure du XVIIIe siècle, au milieu d’un parc arboré. Parking payant.",
+       "en": "Five-room B&B in an 18th-century house set in wooded grounds. Paid parking.",
+       "nl": "B&B met 5 kamers in een 18e-eeuws landhuis, in een park met bomen. Betalende parking.",
+       "de": "Pension mit 5 Zimmern in einem Anwesen aus dem 18. Jahrhundert, umgeben von einem baumbestandenen Park. Parkplatz gegen Gebühr.",
+       "es": "Casa de huéspedes con 5 habitaciones en una casona del siglo XVIII, en un parque arbolado. Aparcamiento de pago."
+      },
+      "lat": 44.853453,
+      "lon": -0.541319
+     },
+     {
+      "n": "ibis Bordeaux Centre Bastide",
+      "a": "16 allée Serr, Bordeaux",
+      "d": {
+       "fr": "Hôtel 3 étoiles rive droite, à quelques minutes à pied des trams A et E. Parking couvert payant.",
+       "en": "Three-star hotel on the right bank, a few minutes’ walk from tram lines A and E. Paid covered parking.",
+       "nl": "Driesterrenhotel op de rechteroever, op enkele minuten wandelen van tram A en E. Overdekte betaalparking.",
+       "de": "Drei-Sterne-Hotel am rechten Ufer, wenige Gehminuten von den Tramlinien A und E. Überdachter Parkplatz gegen Gebühr.",
+       "es": "Hotel de tres estrellas en la orilla derecha, a pocos minutos a pie de los tranvías A y E. Aparcamiento cubierto de pago."
+      },
+      "lat": 44.843083,
+      "lon": -0.559133,
+      "site": "https://all.accor.com/hotel/6177/index.fr.shtml"
+     }
+    ]
+   ],
+   [
+    "Victoire – Capucins",
+    [
+     {
+      "n": "La Zoologie",
+      "a": "151 cours de la Marne, Bordeaux",
+      "d": {
+       "fr": "Hôtel 4 étoiles dans l’ancien institut de zoologie, avec spa, restaurant et terrasse sur le toit en été. Sélection du Guide Michelin.",
+       "en": "Four-star hotel in the former zoology institute, with a spa, restaurant and summer roof terrace. In the Michelin Guide selection.",
+       "nl": "Viersterrenhotel in het vroegere instituut voor zoölogie, met spa, restaurant en in de zomer een dakterras. In de selectie van de Michelingids.",
+       "de": "Vier-Sterne-Hotel im ehemaligen Zoologischen Institut, mit Spa, Restaurant und Dachterrasse im Sommer. In der Auswahl des Guide Michelin.",
+       "es": "Hotel de cuatro estrellas en el antiguo instituto de zoología, con spa, restaurante y terraza en la azotea en verano. En la selección de la Guía Michelin."
+      },
+      "lat": 44.828522,
+      "lon": -0.562828,
+      "site": "https://www.hotelzoologie.com/fr/"
+     },
+     {
+      "n": "Hôtel Life Bordeaux Gare",
+      "a": "34 rue de Tauzia, Bordeaux",
+      "d": {
+       "fr": "Hôtel 2 étoiles entre les Capucins et la gare Saint-Jean. Parking couvert payant, sur réservation.",
+       "en": "Two-star hotel between Les Capucins and Saint-Jean station. Paid covered parking, to be booked ahead.",
+       "nl": "Tweesterrenhotel tussen Les Capucins en het station Saint-Jean. Overdekte betaalparking, te reserveren.",
+       "de": "Zwei-Sterne-Hotel zwischen Les Capucins und dem Bahnhof Saint-Jean. Überdachter Parkplatz gegen Gebühr, mit Reservierung.",
+       "es": "Hotel de dos estrellas entre Les Capucins y la estación Saint-Jean. Aparcamiento cubierto de pago, con reserva."
+      },
+      "lat": 44.829398,
+      "lon": -0.558866
+     }
+    ]
+   ],
+   [
+    "Saint-Jean – Belcier",
+    [
+     {
+      "n": "Hôtel 56",
+      "a": "56 quai de Paludate, Bordeaux",
+      "d": {
+       "fr": "Hôtel de 89 chambres sur les quais, avec œuvres d’Hervé Di Rosa et terrasse panoramique au 6e étage. Sélection du Guide Michelin.",
+       "en": "89-room hotel on the riverfront, with art by Hervé Di Rosa and a sixth-floor terrace with views. In the Michelin Guide selection.",
+       "nl": "Hotel met 89 kamers aan de kade, met werk van Hervé Di Rosa en een panoramaterras op de zesde verdieping. In de selectie van de Michelingids.",
+       "de": "Hotel mit 89 Zimmern am Flussufer, mit Werken von Hervé Di Rosa und Aussichtsterrasse im sechsten Stock. In der Auswahl des Guide Michelin.",
+       "es": "Hotel de 89 habitaciones junto al río, con obras de Hervé Di Rosa y terraza panorámica en la sexta planta. En la selección de la Guía Michelin."
+      },
+      "lat": 44.827773,
+      "lon": -0.552404,
+      "site": "https://all.accor.com/hotel/C6L0/index.fr.shtml"
+     },
+     {
+      "n": "Mercure Bordeaux Centre Gare Atlantic",
+      "a": "69 rue Eugène Le Roy, Bordeaux",
+      "d": {
+       "fr": "Hôtel 4 étoiles près de la gare Saint-Jean, à une minute à pied du tram. Parking public payant dans la rue.",
+       "en": "Four-star hotel near Saint-Jean station, a minute’s walk from the tram. Paid public car park on the same street.",
+       "nl": "Viersterrenhotel bij het station Saint-Jean, op een minuut wandelen van de tram. Openbare betaalparking in de straat.",
+       "de": "Vier-Sterne-Hotel nahe dem Bahnhof Saint-Jean, eine Gehminute von der Tram. Öffentliches Parkhaus in der Straße, gebührenpflichtig.",
+       "es": "Hotel de cuatro estrellas cerca de la estación Saint-Jean, a un minuto a pie del tranvía. Aparcamiento público de pago en la calle."
+      },
+      "lat": 44.825893,
+      "lon": -0.557473,
+      "site": "https://all.accor.com/hotel/B3F7/index.fr.shtml"
+     },
+     {
+      "n": "ibis Styles Bordeaux Centre Gare",
+      "a": "6-8 rue Charles Domercq, Bordeaux",
+      "d": {
+       "fr": "Hôtel 3 étoiles à 100 mètres de la gare Saint-Jean et du tram. Parking souterrain payant, sur réservation.",
+       "en": "Three-star hotel 100 metres from Saint-Jean station and the tram. Paid underground parking, to be booked ahead.",
+       "nl": "Driesterrenhotel op 100 meter van het station Saint-Jean en de tram. Ondergrondse betaalparking, te reserveren.",
+       "de": "Drei-Sterne-Hotel, 100 Meter vom Bahnhof Saint-Jean und der Tram entfernt. Tiefgarage gegen Gebühr, mit Reservierung.",
+       "es": "Hotel de tres estrellas a 100 metros de la estación Saint-Jean y del tranvía. Aparcamiento subterráneo de pago, con reserva."
+      },
+      "lat": 44.828773,
+      "lon": -0.55553,
+      "site": "https://all.accor.com/hotel/C1R6/index.fr.shtml"
+     }
+    ]
+   ],
+   [
+    "Bordeaux-Lac",
+    [
+     {
+      "n": "Pullman Bordeaux Lac",
+      "a": "avenue Jean-Gabriel Domergue, Bordeaux",
+      "d": {
+       "fr": "Hôtel 4 étoiles près du lac, avec restaurant et salle de fitness. Tram C vers le centre, face à l’hôtel.",
+       "en": "Four-star hotel near the lake, with a restaurant and gym. Tram C to the centre stops opposite.",
+       "nl": "Viersterrenhotel bij het meer, met restaurant en fitnessruimte. Tram C naar het centrum stopt tegenover het hotel.",
+       "de": "Vier-Sterne-Hotel nahe dem See, mit Restaurant und Fitnessraum. Tram C ins Zentrum hält gegenüber.",
+       "es": "Hotel de cuatro estrellas cerca del lago, con restaurante y gimnasio. El tranvía C al centro para enfrente."
+      },
+      "lat": 44.889686,
+      "lon": -0.566151,
+      "site": "https://all.accor.com/hotel/0669/index.fr.shtml"
+     },
+     {
+      "n": "Novotel Bordeaux Lac",
+      "a": "avenue Jean-Gabriel Domergue, Bordeaux",
+      "d": {
+       "fr": "Hôtel 4 étoiles avec parking, près du lac. Arrêt de tram devant l’hôtel, direct pour le centre.",
+       "en": "Four-star hotel with parking, near the lake. Tram stop outside, direct to the centre.",
+       "nl": "Viersterrenhotel met parking, bij het meer. Tramhalte voor de deur, rechtstreeks naar het centrum.",
+       "de": "Vier-Sterne-Hotel mit Parkplatz, nahe dem See. Tramhaltestelle vor der Tür, direkt ins Zentrum.",
+       "es": "Hotel de cuatro estrellas con aparcamiento, cerca del lago. Parada de tranvía en la puerta, directo al centro."
+      },
+      "lat": 44.890755,
+      "lon": -0.565941,
+      "site": "https://all.accor.com/hotel/0403/index.fr.shtml"
+     }
+    ]
+   ],
+   [
+    "Mérignac",
+    [
+     {
+      "n": "greet Hôtel Bordeaux Aéroport",
+      "a": "99 avenue John Fitzgerald Kennedy, Bordeaux",
+      "d": {
+       "fr": "Hôtel 2 étoiles dans le secteur de l’aéroport, avec parking sécurisé gratuit.",
+       "en": "Two-star hotel in the airport area, with free secure parking.",
+       "nl": "Tweesterrenhotel in de buurt van de luchthaven, met gratis beveiligde parking.",
+       "de": "Zwei-Sterne-Hotel im Flughafengebiet, mit kostenlosem gesichertem Parkplatz.",
+       "es": "Hotel de dos estrellas en la zona del aeropuerto, con aparcamiento vigilado gratuito."
+      },
+      "lat": 44.835321,
+      "lon": -0.690203,
+      "site": "https://all.accor.com/hotel/B7B1/index.fr.shtml"
+     },
+     {
+      "n": "Mercure Bordeaux Aéroport",
+      "a": "1 avenue Charles Lindbergh, Bordeaux",
+      "d": {
+       "fr": "Hôtel 4 étoiles avec parking privé et navette gratuite pour l’aéroport. Tram F à 100 mètres.",
+       "en": "Four-star hotel with private parking and a free airport shuttle. Tram F is 100 metres away.",
+       "nl": "Viersterrenhotel met privéparking en gratis pendelbus naar de luchthaven. Tram F op 100 meter.",
+       "de": "Vier-Sterne-Hotel mit eigenem Parkplatz und kostenlosem Flughafenshuttle. Tram F in 100 Metern Entfernung.",
+       "es": "Hotel de cuatro estrellas con aparcamiento privado y traslado gratuito al aeropuerto. Tranvía F a 100 metros."
+      },
+      "lat": 44.835513,
+      "lon": -0.691978,
+      "site": "https://all.accor.com/hotel/1508/index.fr.shtml"
+     }
+    ]
+   ]
+  ]
+ }
+}

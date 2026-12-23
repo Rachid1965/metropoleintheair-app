@@ -48,6 +48,9 @@ TERMS = {
 MAX_AGENDAS = 60
 # Métropole Européenne de Lille entière : mêmes mots que « lille » + le nom de chacune des 95 communes
 _MEL = [c['nom'] for c in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'communes_mel.json'), encoding='utf-8'))]
+TERMS['parisv'] = TERMS['paris']  # applis de métropole (23/12/2026) : mêmes recherches que les éditions du guide
+TERMS['bordeauxv'] = TERMS['bordeaux']
+TERMS['toulousev'] = TERMS['toulouse']
 TERMS['mel'] = TERMS['lille'] + [n for n in _MEL if n not in TERMS['lille']] + ['Weppes', 'Val de Deûle et Lys', 'Mélantois', 'Pévèle', 'Ferrain']
 MAX_MEL = 170
 
@@ -136,7 +139,9 @@ def agendas(slug, key):
             'mulhouse': r'mulhous|\bm2a\b|haut.rhin|kingersheim|wittenheim|illzach|riedisheim|rixheim|sausheim|lutterbach|pfastatt|brunstatt|ensisheim|ungersheim|thann|cernay|guebwiller|altkirch|sundgau|masevaux|saint.louis.agglo|huningue|village.neuf|blotzheim|alsace|\b68\b',
             'nantesv': r'nantes|rez[ée]|herblain|loire-atlantique|orvault|vertou|saint-s[ée]bastien|bouguenais|carquefou|cou[eë]ron|sautron|chapelle-sur-erdre|goulaine|sorini[eè]res|bouaye|indre|pellerin|thouar[ée]|mauves|sainte-luce|treilli[eè]res|suc[ée]',
             'toulouse': r'toulouse|blagnac|haute-garonne|colomiers|tournefeuille|balma|occitanie|l.union|ramonville',
-            'bordeaux': r'bordeaux|m[ée]rignac|pessac|gironde|b[èe]gles|talence|floirac|lormont|cenon|bruges|eysines'}
+            'bordeaux': r'bordeaux|m[ée]rignac|pessac|gironde|b[èe]gles|talence|floirac|lormont|cenon|bruges|eysines',
+            'toulousev': r'toulouse|blagnac|haute-garonne|colomiers|tournefeuille|balma|occitanie|l.union|ramonville|cugnaux|castanet|lab[eè]ge|saint.orens|aucamville|pibrac',
+            'bordeauxv': r'bordeaux|m[ée]rignac|pessac|gironde|b[èe]gles|talence|floirac|lormont|cenon|bruges|eysines|gradignan|villenave|bouscat|blanquefort|saint.m[ée]dard|haillan|bassens|ambar[eè]s'}
     if slug in KEEP:  # agendas du secteur seulement (la recherche OpenAgenda est très large)
         bad = re.compile(r'[ée]conomie|entrepreneur|\bCCI\b|French Tech|Formations?\b|paroisse|dioc[eè]se|Solidarit|recherche et de l.innovation|Healthcare|Digital', re.I)
         kp = re.compile(KEEP[slug], re.I)

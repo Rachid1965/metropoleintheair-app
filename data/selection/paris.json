@@ -1,0 +1,760 @@
+{
+ "source": "guide paris",
+ "manger": {
+  "du": "2026-12-21",
+  "au": "2026-12-27",
+  "Z": [
+   [
+    "Centre – Louvre, Châtelet",
+    [
+     {
+      "n": "Mắm From Hanoï",
+      "a": "39 rue de Cléry, Paris",
+      "d": {
+       "fr": "Petite table vietnamienne du Nord : nems et phở. Bib Gourmand du Guide Michelin, fermé le dimanche.",
+       "en": "Small northern Vietnamese spot for nem rolls and phở. Bib Gourmand in the Michelin Guide, closed on Sunday.",
+       "nl": "Kleine Noord-Vietnamese zaak met nems en phở. Bib Gourmand in de Michelingids, gesloten op zondag.",
+       "de": "Kleines nordvietnamesisches Lokal mit Nem und Phở. Bib Gourmand im Guide Michelin, Sonntag geschlossen.",
+       "es": "Pequeño vietnamita del norte: nem y phở. Bib Gourmand de la Guía Michelin, cierra los domingos."
+      },
+      "lat": 48.868479,
+      "lon": 2.3480425
+     },
+     {
+      "n": "Zen",
+      "a": "8 rue de l’Échelle, Paris",
+      "d": {
+       "fr": "Cuisine japonaise près du Louvre : sushis, gyozas et tempuras. Sélection du Guide Michelin.",
+       "en": "Japanese cooking near the Louvre: sushi, gyoza and tempura. Listed in the Michelin Guide.",
+       "nl": "Japanse keuken vlak bij het Louvre: sushi, gyoza en tempura. Opgenomen in de Michelingids.",
+       "de": "Japanische Küche nahe dem Louvre: Sushi, Gyoza und Tempura. Im Guide Michelin empfohlen.",
+       "es": "Cocina japonesa cerca del Louvre: sushi, gyozas y tempura. Seleccionado por la Guía Michelin."
+      },
+      "lat": 48.864059,
+      "lon": 2.33459
+     }
+    ]
+   ],
+   [
+    "Marais – Bastille",
+    [
+     {
+      "n": "Jip",
+      "a": "112 rue de la Roquette, Paris",
+      "d": {
+       "fr": "Cuisine franco-coréenne dans une petite salle épurée. Bib Gourmand du Guide Michelin.",
+       "en": "Franco-Korean cooking in a small, minimalist room. Bib Gourmand in the Michelin Guide.",
+       "nl": "Frans-Koreaanse keuken in een klein, sober zaaltje. Bib Gourmand in de Michelingids.",
+       "de": "Französisch-koreanische Küche in einem kleinen, schlichten Raum. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina franco-coreana en una sala pequeña y minimalista. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 48.856889,
+      "lon": 2.378371
+     },
+     {
+      "n": "Lissit",
+      "a": "48 rue de la Folie-Méricourt, Paris",
+      "d": {
+       "fr": "Bistrot français généreux, porté sur les terrines et pâtés en croûte. Bib Gourmand du Guide Michelin.",
+       "en": "Hearty French bistro, big on terrines and pâté en croûte. Bib Gourmand in the Michelin Guide.",
+       "nl": "Gulle Franse bistro met terrines en pâté en croûte. Bib Gourmand in de Michelingids.",
+       "de": "Herzhaftes französisches Bistro mit Terrinen und Pasteten. Bib Gourmand im Guide Michelin.",
+       "es": "Bistró francés generoso, con terrinas y pâté en croûte. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 48.863838,
+      "lon": 2.37219
+     }
+    ]
+   ],
+   [
+    "Rive gauche – Saint-Germain, Montparnasse",
+    [
+     {
+      "n": "La Table de Mee",
+      "a": "6 rue des Ciseaux, Paris",
+      "d": {
+       "fr": "Cuisine coréenne à Saint-Germain : poulet frit, ssams et plancha au comptoir. Bib Gourmand du Guide Michelin, fermé dimanche et lundi.",
+       "en": "Korean cooking in Saint-Germain: fried chicken, ssam and a counter by the plancha. Bib Gourmand in the Michelin Guide, closed Sunday and Monday.",
+       "nl": "Koreaanse keuken in Saint-Germain: gefrituurde kip, ssam en een toog aan de bakplaat. Bib Gourmand in de Michelingids, gesloten op zondag en maandag.",
+       "de": "Koreanische Küche in Saint-Germain: frittiertes Hähnchen, Ssam und Plätze am Tresen. Bib Gourmand im Guide Michelin, Sonntag und Montag geschlossen.",
+       "es": "Cocina coreana en Saint-Germain: pollo frito, ssam y barra frente a la plancha. Bib Gourmand de la Guía Michelin, cierra domingo y lunes."
+      },
+      "lat": 48.8530426,
+      "lon": 2.3340394
+     },
+     {
+      "n": "Kodawari Ramen – Yokochō",
+      "a": "29 rue Mazarine, Paris",
+      "d": {
+       "fr": "Bols de ramen dans un décor de ruelle tokyoïte, à petit prix. Bib Gourmand du Guide Michelin.",
+       "en": "Affordable bowls of ramen in a Tokyo back-street setting. Bib Gourmand in the Michelin Guide.",
+       "nl": "Betaalbare ramen in het decor van een steegje in Tokio. Bib Gourmand in de Michelingids.",
+       "de": "Günstige Ramen in der Kulisse einer Tokioter Gasse. Bib Gourmand im Guide Michelin.",
+       "es": "Ramen a buen precio en un decorado de callejuela de Tokio. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 48.85465,
+      "lon": 2.338081
+     },
+     {
+      "n": "Capsule",
+      "a": "2 rue Cassini, Paris",
+      "d": {
+       "fr": "Bistrot rétro vers Montparnasse : cuisine familiale et île flottante au caramel. Bib Gourmand du Guide Michelin.",
+       "en": "Retro bistro near Montparnasse: home-style cooking and caramel floating island. Bib Gourmand in the Michelin Guide.",
+       "nl": "Retrobistro bij Montparnasse: huiselijke keuken en île flottante met karamel. Bib Gourmand in de Michelingids.",
+       "de": "Retro-Bistro nahe Montparnasse: Hausmannskost und Île flottante mit Karamell. Bib Gourmand im Guide Michelin.",
+       "es": "Bistró retro cerca de Montparnasse: cocina casera e isla flotante con caramelo. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 48.8367478,
+      "lon": 2.3382366
+     }
+    ]
+   ],
+   [
+    "Opéra – Champs-Élysées",
+    [
+     {
+      "n": "Mandoobar",
+      "a": "7 rue d’Édimbourg, Paris",
+      "d": {
+       "fr": "Petit comptoir coréen dédié aux raviolis mandu et aux tartares. Bib Gourmand du Guide Michelin, fermé dimanche et lundi.",
+       "en": "Small Korean counter devoted to mandu dumplings and tartares. Bib Gourmand in the Michelin Guide, closed Sunday and Monday.",
+       "nl": "Kleine Koreaanse toog met mandu-dumplings en tartaar. Bib Gourmand in de Michelingids, gesloten op zondag en maandag.",
+       "de": "Kleiner koreanischer Tresen für Mandu-Teigtaschen und Tatar. Bib Gourmand im Guide Michelin, Sonntag und Montag geschlossen.",
+       "es": "Pequeña barra coreana dedicada a los mandu y los tartares. Bib Gourmand de la Guía Michelin, cierra domingo y lunes."
+      },
+      "lat": 48.87939,
+      "lon": 2.3211699
+     },
+     {
+      "n": "Aux 2 K",
+      "a": "5 rue Louise-Émilie-de-la-Tour-d’Auvergne, Paris",
+      "d": {
+       "fr": "Cuisine moderne à quatre mains : une cheffe au salé, une autre au sucré. Bib Gourmand du Guide Michelin, fermé le lundi.",
+       "en": "Modern cooking by two women chefs, one savoury, one sweet. Bib Gourmand in the Michelin Guide, closed on Monday.",
+       "nl": "Moderne keuken van twee vrouwelijke chefs: de ene hartig, de andere zoet. Bib Gourmand in de Michelingids, gesloten op maandag.",
+       "de": "Moderne Küche von zwei Köchinnen: eine herzhaft, eine süß. Bib Gourmand im Guide Michelin, Montag geschlossen.",
+       "es": "Cocina moderna de dos chefs: una en lo salado, otra en lo dulce. Bib Gourmand de la Guía Michelin, cierra los lunes."
+      },
+      "lat": 48.8788232,
+      "lon": 2.3449245
+     },
+     {
+      "n": "Le Savarin",
+      "a": "4 rue de Navarin, Paris",
+      "d": {
+       "fr": "Bistrot français classique, avec quelques touches inventives. Bib Gourmand du Guide Michelin.",
+       "en": "Classic French bistro with a few inventive touches. Bib Gourmand in the Michelin Guide.",
+       "nl": "Klassieke Franse bistro met enkele inventieve accenten. Bib Gourmand in de Michelingids.",
+       "de": "Klassisches französisches Bistro mit einigen kreativen Akzenten. Bib Gourmand im Guide Michelin.",
+       "es": "Bistró francés clásico con algunos toques creativos. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 48.879534,
+      "lon": 2.339658
+     }
+    ]
+   ],
+   [
+    "Tour Eiffel – Trocadéro",
+    [
+     {
+      "n": "20 Eiffel",
+      "a": "20 rue de Monttessuy, Paris",
+      "d": {
+       "fr": "Cuisine traditionnelle à deux pas de la tour, soufflé compris. Bib Gourmand du Guide Michelin, fermé dimanche et lundi.",
+       "en": "Traditional French cooking a short walk from the tower, soufflé included. Bib Gourmand in the Michelin Guide, closed Sunday and Monday.",
+       "nl": "Traditionele Franse keuken vlak bij de toren, soufflé inbegrepen. Bib Gourmand in de Michelingids, gesloten op zondag en maandag.",
+       "de": "Traditionelle französische Küche nahe dem Turm, Soufflé inklusive. Bib Gourmand im Guide Michelin, Sonntag und Montag geschlossen.",
+       "es": "Cocina tradicional a un paso de la torre, con suflé incluido. Bib Gourmand de la Guía Michelin, cierra domingo y lunes."
+      },
+      "lat": 48.8594686,
+      "lon": 2.2985472
+     },
+     {
+      "n": "Le CasseNoix",
+      "a": "56 rue de la Fédération, Paris",
+      "d": {
+       "fr": "Plats traditionnels copieux dans un décor rétro peuplé de casse-noix. Bib Gourmand du Guide Michelin, fermé samedi et dimanche.",
+       "en": "Hearty traditional dishes amid vintage decor and nutcrackers. Bib Gourmand in the Michelin Guide, closed Saturday and Sunday.",
+       "nl": "Stevige traditionele gerechten in een retrodecor vol notenkrakers. Bib Gourmand in de Michelingids, gesloten op zaterdag en zondag.",
+       "de": "Deftige traditionelle Gerichte in Retro-Ambiente mit Nussknackern. Bib Gourmand im Guide Michelin, Samstag und Sonntag geschlossen.",
+       "es": "Platos tradicionales abundantes entre decoración retro y cascanueces. Bib Gourmand de la Guía Michelin, cierra sábado y domingo."
+      },
+      "lat": 48.8534357,
+      "lon": 2.2952113
+     }
+    ]
+   ],
+   [
+    "Montmartre",
+    [
+     {
+      "n": "Fana",
+      "a": "14 rue Ferdinand-Flocon, Paris",
+      "d": {
+       "fr": "Menu de saison en plusieurs plats, cuisiné par un duo de chefs. Bib Gourmand du Guide Michelin.",
+       "en": "Seasonal multi-course menu cooked by a pair of chefs. Bib Gourmand in the Michelin Guide.",
+       "nl": "Seizoensmenu in meerdere gangen van een chefsduo. Bib Gourmand in de Michelingids.",
+       "de": "Saisonales Mehrgangmenü von einem Küchenduo. Bib Gourmand im Guide Michelin.",
+       "es": "Menú de temporada en varios platos, obra de dos chefs. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 48.891625,
+      "lon": 2.346073
+     },
+     {
+      "n": "Ose",
+      "a": "3 rue Durantin, Paris",
+      "d": {
+       "fr": "Bistrot à cuisine ouverte aux Abbesses, ardoise renouvelée chaque jour. Bib Gourmand du Guide Michelin.",
+       "en": "Open-kitchen bistro in Abbesses with a daily changing blackboard. Bib Gourmand in the Michelin Guide.",
+       "nl": "Bistro met open keuken in Abbesses en elke dag een nieuw krijtbord. Bib Gourmand in de Michelingids.",
+       "de": "Bistro mit offener Küche in Abbesses und täglich neuer Tafel. Bib Gourmand im Guide Michelin.",
+       "es": "Bistró de cocina abierta en Abbesses, con pizarra que cambia a diario. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 48.885245,
+      "lon": 2.337321
+     },
+     {
+      "n": "a.lea",
+      "a": "39 rue Lamarck, Paris",
+      "d": {
+       "fr": "Bistrot moderne de la cheffe Léa Lestage, plus élaboré le soir. Sélection du Guide Michelin.",
+       "en": "Modern bistro by chef Léa Lestage, more elaborate in the evening. Listed in the Michelin Guide.",
+       "nl": "Moderne bistro van chef Léa Lestage, ’s avonds verfijnder. Opgenomen in de Michelingids.",
+       "de": "Modernes Bistro der Köchin Léa Lestage, abends aufwendiger. Im Guide Michelin empfohlen.",
+       "es": "Bistró moderno de la chef Léa Lestage, más elaborado por la noche. Seleccionado por la Guía Michelin."
+      },
+      "lat": 48.889327,
+      "lon": 2.341368
+     }
+    ]
+   ],
+   [
+    "Est – Villette, Belleville",
+    [
+     {
+      "n": "Lao Siam",
+      "a": "49 rue de Belleville, Paris",
+      "d": {
+       "fr": "Cuisine thaïe et laotienne, en famille depuis 1985. Bib Gourmand du Guide Michelin.",
+       "en": "Thai and Lao cooking, family-run since 1985. Bib Gourmand in the Michelin Guide.",
+       "nl": "Thaise en Laotiaanse keuken, een familiezaak sinds 1985. Bib Gourmand in de Michelingids.",
+       "de": "Thailändische und laotische Küche, seit 1985 in Familienhand. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina tailandesa y laosiana, negocio familiar desde 1985. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 48.8730687,
+      "lon": 2.3807795
+     },
+     {
+      "n": "Double Dragon",
+      "a": "52 rue Saint-Maur, Paris",
+      "d": {
+       "fr": "Petites assiettes asiatiques relevées, signées par deux sœurs. Bib Gourmand du Guide Michelin, fermé le dimanche.",
+       "en": "Punchy Asian small plates by two sisters. Bib Gourmand in the Michelin Guide, closed on Sunday.",
+       "nl": "Pittige Aziatische gerechtjes van twee zussen. Bib Gourmand in de Michelingids, gesloten op zondag.",
+       "de": "Würzige asiatische kleine Teller von zwei Schwestern. Bib Gourmand im Guide Michelin, Sonntag geschlossen.",
+       "es": "Platillos asiáticos con carácter, de dos hermanas. Bib Gourmand de la Guía Michelin, cierra los domingos."
+      },
+      "lat": 48.8626799,
+      "lon": 2.3797202
+     },
+     {
+      "n": "Brigade du Tigre",
+      "a": "38 rue du Faubourg-Poissonnière, Paris",
+      "d": {
+       "fr": "Bistrot en duplex et petites assiettes d’inspiration asiatique. Bib Gourmand du Guide Michelin.",
+       "en": "Two-level bistro serving Asian-inspired small plates. Bib Gourmand in the Michelin Guide.",
+       "nl": "Bistro op twee niveaus met Aziatisch geïnspireerde gerechtjes. Bib Gourmand in de Michelingids.",
+       "de": "Bistro auf zwei Ebenen mit asiatisch inspirierten kleinen Tellern. Bib Gourmand im Guide Michelin.",
+       "es": "Bistró de dos plantas con platillos de inspiración asiática. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 48.8734847,
+      "lon": 2.3479937
+     }
+    ]
+   ],
+   [
+    "Bercy – Paris Rive gauche",
+    [
+     {
+      "n": "Impérial Choisy",
+      "a": "32 avenue de Choisy, Paris",
+      "d": {
+       "fr": "Table cantonaise animée du quartier chinois : canard laqué et porc croustillant, sans réservation. Bib Gourmand du Guide Michelin.",
+       "en": "Lively Cantonese place in Chinatown: roast duck and crispy pork, no bookings. Bib Gourmand in the Michelin Guide.",
+       "nl": "Levendige Kantonese zaak in Chinatown: gelakte eend en krokant varkensvlees, zonder reservatie. Bib Gourmand in de Michelingids.",
+       "de": "Lebhaftes kantonesisches Lokal in Chinatown: Ente und knuspriges Schwein, ohne Reservierung. Bib Gourmand im Guide Michelin.",
+       "es": "Animado cantonés del barrio chino: pato laqueado y cerdo crujiente, sin reserva. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 48.8220951,
+      "lon": 2.3631496
+     },
+     {
+      "n": "Jouvence",
+      "a": "172 bis rue du Faubourg-Saint-Antoine, Paris",
+      "d": {
+       "fr": "Cuisine moderne et généreuse dans une ancienne pharmacie 1900. Bib Gourmand du Guide Michelin, fermé dimanche et lundi.",
+       "en": "Generous modern cooking in a former 1900s pharmacy. Bib Gourmand in the Michelin Guide, closed Sunday and Monday.",
+       "nl": "Gulle moderne keuken in een voormalige apotheek uit 1900. Bib Gourmand in de Michelingids, gesloten op zondag en maandag.",
+       "de": "Großzügige moderne Küche in einer ehemaligen Apotheke um 1900. Bib Gourmand im Guide Michelin, Sonntag und Montag geschlossen.",
+       "es": "Cocina moderna y generosa en una antigua farmacia de 1900. Bib Gourmand de la Guía Michelin, cierra domingo y lunes."
+      },
+      "lat": 48.8502663,
+      "lon": 2.3822709
+     }
+    ]
+   ],
+   [
+    "Ouest – Bois de Boulogne",
+    [
+     {
+      "n": "Baca’v – Boulogne",
+      "a": "33 avenue du Général-Leclerc, Paris",
+      "d": {
+       "fr": "Bistrot moderne à Boulogne-Billancourt : classiques généreux, accent limousin. Bib Gourmand du Guide Michelin, fermé le dimanche soir.",
+       "en": "Modern bistro in Boulogne-Billancourt: generous classics with a Limousin accent. Bib Gourmand in the Michelin Guide, closed Sunday evening.",
+       "nl": "Moderne bistro in Boulogne-Billancourt: gulle klassiekers met een toets uit de Limousin. Bib Gourmand in de Michelingids, gesloten op zondagavond.",
+       "de": "Modernes Bistro in Boulogne-Billancourt: üppige Klassiker mit Limousin-Akzent. Bib Gourmand im Guide Michelin, Sonntagabend geschlossen.",
+       "es": "Bistró moderno en Boulogne-Billancourt: clásicos generosos con acento lemosín. Bib Gourmand de la Guía Michelin, cierra el domingo por la noche."
+      },
+      "lat": 48.83182,
+      "lon": 2.2383199
+     },
+     {
+      "n": "Osmossi – Maison Mavrommatis",
+      "a": "70 avenue Paul-Doumer, Paris",
+      "d": {
+       "fr": "Mezzés, poulpe et moussaka à l’étage d’une épicerie grecque, au déjeuner. Sélection du Guide Michelin, fermé dimanche et lundi.",
+       "en": "Meze, octopus and moussaka above a Greek deli, at lunchtime. Listed in the Michelin Guide, closed Sunday and Monday.",
+       "nl": "Mezze, octopus en moussaka boven een Griekse traiteur, ’s middags. Opgenomen in de Michelingids, gesloten op zondag en maandag.",
+       "de": "Meze, Oktopus und Moussaka über einem griechischen Feinkostladen, mittags. Im Guide Michelin empfohlen, Sonntag und Montag geschlossen.",
+       "es": "Mezes, pulpo y musaca sobre una tienda griega, a mediodía. Seleccionado por la Guía Michelin, cierra domingo y lunes."
+      },
+      "lat": 48.8598676,
+      "lon": 2.2790358
+     }
+    ]
+   ],
+   [
+    "Saint-Denis – Stade de France",
+    [
+     {
+      "n": "O’Grand Breton",
+      "a": "18 rue de la Légion-d’Honneur, Paris",
+      "d": {
+       "fr": "Brasserie du centre-ville : cuisine française de saison, faite maison. Fermé le dimanche.",
+       "en": "Town-centre brasserie serving home-made seasonal French food. Closed on Sunday.",
+       "nl": "Brasserie in het centrum met huisgemaakte Franse seizoenskeuken. Gesloten op zondag.",
+       "de": "Brasserie im Zentrum mit hausgemachter französischer Saisonküche. Sonntag geschlossen.",
+       "es": "Brasserie céntrica de cocina francesa casera y de temporada. Cierra los domingos."
+      },
+      "lat": 48.933925,
+      "lon": 2.357802
+     },
+     {
+      "n": "Majâz",
+      "a": "2 passage de l’Aqueduc, Paris",
+      "d": {
+       "fr": "Cuisine marocaine : tajines et couscous, dans un décor de mosaïques. Fermé le lundi.",
+       "en": "Moroccan cooking: tagines and couscous amid colourful mosaics. Closed on Monday.",
+       "nl": "Marokkaanse keuken: tajines en couscous tussen kleurrijke mozaïeken. Gesloten op maandag.",
+       "de": "Marokkanische Küche: Tajines und Couscous zwischen bunten Mosaiken. Montag geschlossen.",
+       "es": "Cocina marroquí: tajines y cuscús entre mosaicos de colores. Cierra los lunes."
+      },
+      "lat": 48.936466,
+      "lon": 2.358478
+     },
+     {
+      "n": "Pizzeria Mirabella",
+      "a": "9 boulevard Marcel-Sembat, Paris",
+      "d": {
+       "fr": "Pizzas au feu de bois et pâtes fraîches, à un quart d’heure à pied du Stade de France. Fermé le lundi.",
+       "en": "Wood-fired pizzas and fresh pasta, 15 minutes’ walk from the Stade de France. Closed on Monday.",
+       "nl": "Pizza uit de houtoven en verse pasta, op een kwartier stappen van het Stade de France. Gesloten op maandag.",
+       "de": "Holzofenpizza und frische Pasta, 15 Gehminuten vom Stade de France. Montag geschlossen.",
+       "es": "Pizzas al horno de leña y pasta fresca, a 15 minutos a pie del Stade de France. Cierra los lunes."
+      },
+      "lat": 48.93081,
+      "lon": 2.354307
+     }
+    ]
+   ],
+   [
+    "La Défense",
+    [
+     {
+      "n": "Cabane",
+      "a": "8 rue du Docteur-Foucault, Paris",
+      "d": {
+       "fr": "Bistronomie généreuse à Nanterre, par un ancien du George V. Bib Gourmand du Guide Michelin, fermé du dimanche au mardi.",
+       "en": "Generous bistro cooking in Nanterre by a former George V chef. Bib Gourmand in the Michelin Guide, closed Sunday to Tuesday.",
+       "nl": "Gulle bistrokeuken in Nanterre van een oud-chef van de George V. Bib Gourmand in de Michelingids, gesloten van zondag tot en met dinsdag.",
+       "de": "Großzügige Bistroküche in Nanterre von einem früheren George-V-Koch. Bib Gourmand im Guide Michelin, Sonntag bis Dienstag geschlossen.",
+       "es": "Bistronomía generosa en Nanterre, de un antiguo chef del George V. Bib Gourmand de la Guía Michelin, cierra de domingo a martes."
+      },
+      "lat": 48.8918373,
+      "lon": 2.1947908
+     },
+     {
+      "n": "Saperlipopette",
+      "a": "9 place du Théâtre, Paris",
+      "d": {
+       "fr": "Bistrot contemporain à Puteaux, connu pour sa côte de bœuf. Table retenue par Gault&Millau.",
+       "en": "Contemporary bistro in Puteaux, known for its rib of beef. Listed by Gault&Millau.",
+       "nl": "Eigentijdse bistro in Puteaux, bekend om zijn côte à l’os. Opgenomen in Gault&Millau.",
+       "de": "Modernes Bistro in Puteaux, bekannt für sein Rinderkotelett. Im Gault&Millau gelistet.",
+       "es": "Bistró contemporáneo en Puteaux, conocido por su chuletón. Recomendado por Gault&Millau."
+      },
+      "lat": 48.880367,
+      "lon": 2.239347
+     }
+    ]
+   ]
+  ]
+ },
+ "dormir": {
+  "mois": "2026-12",
+  "Z": [
+   [
+    "Centre – Louvre, Châtelet",
+    [
+     {
+      "n": "Hôtel Thérèse",
+      "a": "5-7 rue Thérèse, Paris",
+      "d": {
+       "fr": "Petit hôtel calme de 40 chambres, entre le Louvre, le Palais-Royal et l’Opéra. Sélection du Guide Michelin.",
+       "en": "A quiet little 40-room hotel between the Louvre, the Palais-Royal and the Opéra. In the MICHELIN Guide selection.",
+       "nl": "Klein, rustig hotel met 40 kamers tussen het Louvre, het Palais-Royal en de Opéra. Selectie van de Michelingids.",
+       "de": "Kleines, ruhiges Hotel mit 40 Zimmern zwischen Louvre, Palais-Royal und Oper. Auswahl des Guide Michelin.",
+       "es": "Pequeño hotel tranquilo de 40 habitaciones, entre el Louvre, el Palais-Royal y la Ópera. Selección de la Guía Michelin."
+      },
+      "lat": 48.865886,
+      "lon": 2.335957,
+      "site": "https://en.hoteltherese.com/"
+     },
+     {
+      "n": "Grands Boulevards Experimental",
+      "a": "17 boulevard Poissonnière, Paris",
+      "d": {
+       "fr": "Hôtel particulier caché au bout d’un passage, avec restaurant sur cour et bar en terrasse. Une Clef au Guide Michelin.",
+       "en": "A townhouse hidden down a passageway, with a courtyard restaurant and a terrace bar. One MICHELIN Key.",
+       "nl": "Verborgen herenhuis achter een doorgang, met restaurant aan de binnenplaats en een terrasbar. Eén Michelinsleutel.",
+       "de": "Verstecktes Stadtpalais hinter einer Passage, mit Restaurant am Innenhof und Terrassenbar. Ein Michelin-Schlüssel.",
+       "es": "Palacete escondido al fondo de un pasaje, con restaurante en el patio y bar con terraza. Una Llave Michelin."
+      },
+      "lat": 48.870835,
+      "lon": 2.344857
+     }
+    ]
+   ],
+   [
+    "Marais – Bastille",
+    [
+     {
+      "n": "Hôtel du Petit Moulin",
+      "a": "29-31 rue de Poitou, Paris",
+      "d": {
+       "fr": "Quatre étoiles de 17 chambres dans une ancienne boulangerie du XVIIe siècle, décoré par Christian Lacroix. Sélection du Guide Michelin.",
+       "en": "Four-star hotel with 17 rooms in a 17th-century former bakery, designed by Christian Lacroix. In the MICHELIN Guide selection.",
+       "nl": "Viersterrenhotel met 17 kamers in een 17e-eeuwse voormalige bakkerij, ingericht door Christian Lacroix. Selectie van de Michelingids.",
+       "de": "Vier-Sterne-Hotel mit 17 Zimmern in einer ehemaligen Bäckerei aus dem 17. Jahrhundert, gestaltet von Christian Lacroix. Auswahl des Guide Michelin.",
+       "es": "Cuatro estrellas con 17 habitaciones en una antigua panadería del siglo XVII, decorado por Christian Lacroix. Selección de la Guía Michelin."
+      },
+      "lat": 48.861603,
+      "lon": 2.362042,
+      "site": "https://en.hotelpetitmoulinparis.com/"
+     },
+     {
+      "n": "Oh la la! Hotel – Paris Bastille",
+      "a": "6 rue de la Roquette, Paris",
+      "d": {
+       "fr": "Adresse bohème de 16 chambres compactes, entrée par un bar à cocktails ; pas d’ascenseur. Sélection du Guide Michelin.",
+       "en": "A bohemian spot with 16 compact rooms, entered through a cocktail bar; no lift. In the MICHELIN Guide selection.",
+       "nl": "Bohemien adres met 16 compacte kamers, te bereiken via een cocktailbar; geen lift. Selectie van de Michelingids.",
+       "de": "Unkonventionelles Haus mit 16 kompakten Zimmern, Zugang durch eine Cocktailbar; kein Aufzug. Auswahl des Guide Michelin.",
+       "es": "Dirección bohemia con 16 habitaciones compactas y entrada por una coctelería; sin ascensor. Selección de la Guía Michelin."
+      },
+      "lat": 48.85343,
+      "lon": 2.37056
+     }
+    ]
+   ],
+   [
+    "Rive gauche – Saint-Germain, Montparnasse",
+    [
+     {
+      "n": "Villa-des-Prés",
+      "a": "29 rue de Buci, Paris",
+      "d": {
+       "fr": "Immeuble Art nouveau de 1911, 34 chambres, piscine intérieure et sauna. Une Clef au Guide Michelin.",
+       "en": "A 1911 Art Nouveau building with 34 rooms, an indoor pool and a sauna. One MICHELIN Key.",
+       "nl": "Art-nouveaugebouw uit 1911 met 34 kamers, binnenzwembad en sauna. Eén Michelinsleutel.",
+       "de": "Jugendstilhaus von 1911 mit 34 Zimmern, Innenpool und Sauna. Ein Michelin-Schlüssel.",
+       "es": "Edificio modernista de 1911 con 34 habitaciones, piscina interior y sauna. Una Llave Michelin."
+      },
+      "lat": 48.853485,
+      "lon": 2.336409
+     },
+     {
+      "n": "Hôtel Cabane",
+      "a": "76 rue Raymond Losserand, Paris",
+      "d": {
+       "fr": "Quarante-deux chambres près de Montparnasse, autour d’un jardin avec une cabane en bois. Sélection du Guide Michelin.",
+       "en": "Forty-two rooms near Montparnasse, around a garden with a wooden cabin. In the MICHELIN Guide selection.",
+       "nl": "Tweeënveertig kamers vlak bij Montparnasse, rond een tuin met een houten huisje. Selectie van de Michelingids.",
+       "de": "42 Zimmer nahe Montparnasse, rund um einen Garten mit Holzhäuschen. Auswahl des Guide Michelin.",
+       "es": "Cuarenta y dos habitaciones cerca de Montparnasse, en torno a un jardín con una cabaña de madera. Selección de la Guía Michelin."
+      },
+      "lat": 48.83375,
+      "lon": 2.3177
+     }
+    ]
+   ],
+   [
+    "Opéra – Champs-Élysées",
+    [
+     {
+      "n": "Château des Fleurs",
+      "a": "19 rue Vernet, Paris",
+      "d": {
+       "fr": "Demeure Belle Époque de 37 chambres près de l’Arc de Triomphe, avec spa et sauna. Une Clef au Guide Michelin.",
+       "en": "A Belle Époque mansion with 37 rooms near the Arc de Triomphe, with a spa and sauna. One MICHELIN Key.",
+       "nl": "Belle-époquepand met 37 kamers vlak bij de Arc de Triomphe, met spa en sauna. Eén Michelinsleutel.",
+       "de": "Belle-Époque-Haus mit 37 Zimmern nahe dem Arc de Triomphe, mit Spa und Sauna. Ein Michelin-Schlüssel.",
+       "es": "Mansión de la Belle Époque con 37 habitaciones cerca del Arco de Triunfo, con spa y sauna. Una Llave Michelin."
+      },
+      "lat": 48.87179,
+      "lon": 2.29846
+     },
+     {
+      "n": "Hôtel Adèle & Jules",
+      "a": "2 et 4 bis cité Rougemont, Paris",
+      "d": {
+       "fr": "Soixante chambres aux tons doux dans une cité des Grands Boulevards, avec salle de sport. Sélection du Guide Michelin.",
+       "en": "Sixty rooms in soft tones, tucked away just off the Grands Boulevards, with a gym. In the MICHELIN Guide selection.",
+       "nl": "Zestig kamers in zachte tinten in een zijstraatje van de Grands Boulevards, met fitnessruimte. Selectie van de Michelingids.",
+       "de": "60 Zimmer in sanften Tönen in einer Seitengasse der Grands Boulevards, mit Fitnessraum. Auswahl des Guide Michelin.",
+       "es": "Sesenta habitaciones de tonos suaves en un callejón de los Grandes Bulevares, con gimnasio. Selección de la Guía Michelin."
+      },
+      "lat": 48.872186,
+      "lon": 2.34516
+     }
+    ]
+   ],
+   [
+    "Tour Eiffel – Trocadéro",
+    [
+     {
+      "n": "Relais 12bis",
+      "a": "12 bis rue Desaix, Paris",
+      "d": {
+       "fr": "Chambres d’hôtes à quelques minutes à pied de la tour Eiffel, petit-déjeuner compris. Métro Dupleix.",
+       "en": "A bed and breakfast a few minutes’ walk from the Eiffel Tower, breakfast included. Dupleix metro.",
+       "nl": "B&B op enkele minuten wandelen van de Eiffeltoren, ontbijt inbegrepen. Metro Dupleix.",
+       "de": "Bed & Breakfast wenige Gehminuten vom Eiffelturm, Frühstück inklusive. Metro Dupleix.",
+       "es": "Bed and breakfast a pocos minutos a pie de la Torre Eiffel, con desayuno incluido. Metro Dupleix."
+      },
+      "lat": 48.85384,
+      "lon": 2.29421
+     },
+     {
+      "n": "Le Cinq Codet",
+      "a": "5 rue Louis Codet, Paris",
+      "d": {
+       "fr": "Immeuble des années 1930 près des Invalides et du Champ-de-Mars, avec spa et restaurant. Sélection du Guide Michelin.",
+       "en": "A 1930s building near Les Invalides and the Champ de Mars, with a spa and restaurant. In the MICHELIN Guide selection.",
+       "nl": "Gebouw uit de jaren 30 nabij Les Invalides en het Champ de Mars, met spa en restaurant. Selectie van de Michelingids.",
+       "de": "Gebäude aus den 1930er-Jahren nahe Invalidendom und Marsfeld, mit Spa und Restaurant. Auswahl des Guide Michelin.",
+       "es": "Edificio de los años treinta cerca de los Inválidos y del Campo de Marte, con spa y restaurante. Selección de la Guía Michelin."
+      },
+      "lat": 48.854805,
+      "lon": 2.308495
+     }
+    ]
+   ],
+   [
+    "Montmartre",
+    [
+     {
+      "n": "Monsieur Aristide",
+      "a": "3 rue Aristide Bruant, Paris",
+      "d": {
+       "fr": "Vingt-cinq chambres chinées dans un immeuble du XIXe siècle, avec jardin intérieur, bistrot et bar. Sélection du Guide Michelin.",
+       "en": "Twenty-five rooms with flea-market finds in a 19th-century building, with an inner garden, bistro and bar. In the MICHELIN Guide selection.",
+       "nl": "Vijfentwintig kamers met brocante in een 19e-eeuws pand, met binnentuin, bistro en bar. Selectie van de Michelingids.",
+       "de": "25 Zimmer mit Flohmarktfunden in einem Haus aus dem 19. Jahrhundert, mit Innengarten, Bistro und Bar. Auswahl des Guide Michelin.",
+       "es": "Veinticinco habitaciones con piezas de rastro en un edificio del siglo XIX, con jardín interior, bistró y bar. Selección de la Guía Michelin."
+      },
+      "lat": 48.88554,
+      "lon": 2.335538,
+      "site": "https://monsieuraristide.com/"
+     },
+     {
+      "n": "Elysée Montmartre Hotel",
+      "a": "74-78 boulevard Marguerite de Rochechouart, Paris",
+      "d": {
+       "fr": "Seize chambres spacieuses et claires entre les salles de l’Élysée Montmartre et du Trianon. Sélection du Guide Michelin.",
+       "en": "Sixteen bright, spacious rooms between the Élysée Montmartre and Trianon music venues. In the MICHELIN Guide selection.",
+       "nl": "Zestien lichte, ruime kamers tussen de concertzalen Élysée Montmartre en Le Trianon. Selectie van de Michelingids.",
+       "de": "16 helle, geräumige Zimmer zwischen den Konzertsälen Élysée Montmartre und Trianon. Auswahl des Guide Michelin.",
+       "es": "Dieciséis habitaciones amplias y luminosas entre las salas Élysée Montmartre y Trianon. Selección de la Guía Michelin."
+      },
+      "lat": 48.883053,
+      "lon": 2.343583
+     }
+    ]
+   ],
+   [
+    "Est – Villette, Belleville",
+    [
+     {
+      "n": "Mama Shelter Paris East",
+      "a": "109 rue de Bagnolet, Paris",
+      "d": {
+       "fr": "Ancien garage réinventé par Philippe Starck près du Père-Lachaise, avec restaurant et bar. Sélection du Guide Michelin.",
+       "en": "A former car park reimagined by Philippe Starck near Père-Lachaise, with a restaurant and bar. In the MICHELIN Guide selection.",
+       "nl": "Voormalige parkeergarage, heruitgevonden door Philippe Starck, vlak bij Père-Lachaise, met restaurant en bar. Selectie van de Michelingids.",
+       "de": "Ehemaliges Parkhaus nahe Père-Lachaise, neu gestaltet von Philippe Starck, mit Restaurant und Bar. Auswahl des Guide Michelin.",
+       "es": "Antiguo aparcamiento reinventado por Philippe Starck cerca del Père-Lachaise, con restaurante y bar. Selección de la Guía Michelin."
+      },
+      "lat": 48.85968,
+      "lon": 2.402922,
+      "site": "https://mamashelter.com/paris-east/"
+     }
+    ]
+   ],
+   [
+    "Bercy – Paris Rive gauche",
+    [
+     {
+      "n": "Pullman Paris Centre – Bercy",
+      "a": "1 rue de Libourne, Paris",
+      "d": {
+       "fr": "Quatre étoiles à Bercy, avec piscine, spa et restaurant. Métro ligne 14.",
+       "en": "Four-star hotel in Bercy with a pool, spa and restaurant. Metro line 14.",
+       "nl": "Viersterrenhotel in Bercy met zwembad, spa en restaurant. Metrolijn 14.",
+       "de": "Vier-Sterne-Hotel in Bercy mit Pool, Spa und Restaurant. Metrolinie 14.",
+       "es": "Cuatro estrellas en Bercy, con piscina, spa y restaurante. Metro línea 14."
+      },
+      "lat": 48.831522,
+      "lon": 2.387074,
+      "site": "https://all.accor.com/hotel/2192/index.fr.shtml"
+     },
+     {
+      "n": "C.O.Q Hotel Paris",
+      "a": "15 rue Édouard Manet, Paris",
+      "d": {
+       "fr": "Quatre étoiles de 50 chambres près de la place d’Italie, petit-déjeuner côté jardin d’hiver. Sélection du Guide Michelin.",
+       "en": "Four-star hotel with 50 rooms near Place d’Italie; breakfast by the winter garden. In the MICHELIN Guide selection.",
+       "nl": "Viersterrenhotel met 50 kamers bij de Place d’Italie; ontbijt aan de wintertuin. Selectie van de Michelingids.",
+       "de": "Vier-Sterne-Hotel mit 50 Zimmern nahe der Place d’Italie; Frühstück am Wintergarten. Auswahl des Guide Michelin.",
+       "es": "Cuatro estrellas con 50 habitaciones cerca de la Place d’Italie; desayuno junto al jardín de invierno. Selección de la Guía Michelin."
+      },
+      "lat": 48.832875,
+      "lon": 2.357254,
+      "site": "https://www.coqhotelparis.com/en/"
+     }
+    ]
+   ],
+   [
+    "Ouest – Bois de Boulogne",
+    [
+     {
+      "n": "Molitor Paris – MGallery",
+      "a": "16 avenue de la Porte Molitor, Paris",
+      "d": {
+       "fr": "Cinq étoiles dans l’ancienne piscine Art déco, avec deux bassins chauffés et un spa. Sélection du Guide Michelin.",
+       "en": "Five-star hotel in the former Art Deco swimming baths, with two heated pools and a spa. In the MICHELIN Guide selection.",
+       "nl": "Vijfsterrenhotel in het voormalige art-decozwembad, met twee verwarmde baden en een spa. Selectie van de Michelingids.",
+       "de": "Fünf-Sterne-Hotel im früheren Art-déco-Schwimmbad, mit zwei beheizten Becken und Spa. Auswahl des Guide Michelin.",
+       "es": "Cinco estrellas en la antigua piscina art déco, con dos piscinas climatizadas y spa. Selección de la Guía Michelin."
+      },
+      "lat": 48.844653,
+      "lon": 2.252219,
+      "site": "https://all.accor.com/hotel/7326/index.fr.shtml"
+     },
+     {
+      "n": "ibis Styles Paris 16 Boulogne",
+      "a": "19 avenue Ferdinand Buisson, Paris",
+      "d": {
+       "fr": "Trois étoiles climatisé avec bar, à la porte de Saint-Cloud. Métro ligne 9.",
+       "en": "Air-conditioned three-star hotel with a bar at Porte de Saint-Cloud. Metro line 9.",
+       "nl": "Driesterrenhotel met airco en bar aan de Porte de Saint-Cloud. Metrolijn 9.",
+       "de": "Klimatisiertes Drei-Sterne-Hotel mit Bar an der Porte de Saint-Cloud. Metrolinie 9.",
+       "es": "Tres estrellas con aire acondicionado y bar, en la Porte de Saint-Cloud. Metro línea 9."
+      },
+      "lat": 48.836473,
+      "lon": 2.253632,
+      "site": "https://all.accor.com/hotel/B045/index.fr.shtml"
+     }
+    ]
+   ],
+   [
+    "Saint-Denis – Stade de France",
+    [
+     {
+      "n": "Novotel Paris Stade Basilique",
+      "a": "1 place de la Porte de Paris",
+      "d": {
+       "fr": "Quatre étoiles à quelques minutes à pied de la basilique, avec bar sur le toit et parking. Métro ligne 13.",
+       "en": "Four-star hotel a few minutes’ walk from the basilica, with a rooftop bar and parking. Metro line 13.",
+       "nl": "Viersterrenhotel op enkele minuten wandelen van de basiliek, met rooftopbar en parking. Metrolijn 13.",
+       "de": "Vier-Sterne-Hotel wenige Gehminuten von der Basilika, mit Rooftop-Bar und Parkplatz. Metrolinie 13.",
+       "es": "Cuatro estrellas a pocos minutos a pie de la basílica, con bar en la azotea y aparcamiento. Metro línea 13."
+      },
+      "lat": 48.930016,
+      "lon": 2.357085,
+      "site": "https://all.accor.com/hotel/9720/index.fr.shtml"
+     },
+     {
+      "n": "Novotel Suites Paris Stade de France",
+      "a": "31 avenue Jules Rimet, Paris",
+      "d": {
+       "fr": "Quatre étoiles près du Stade de France : suites avec micro-ondes et réfrigérateur, parking.",
+       "en": "Four-star hotel near the Stade de France: suites with microwave and fridge, plus parking.",
+       "nl": "Viersterrenhotel bij het Stade de France: suites met microgolfoven en koelkast, parking.",
+       "de": "Vier-Sterne-Hotel nahe dem Stade de France: Suiten mit Mikrowelle und Kühlschrank, Parkplatz.",
+       "es": "Cuatro estrellas cerca del Stade de France: suites con microondas y nevera, aparcamiento."
+      },
+      "lat": 48.923618,
+      "lon": 2.362594,
+      "site": "https://all.accor.com/hotel/3325/index.fr.shtml"
+     }
+    ]
+   ],
+   [
+    "La Défense",
+    [
+     {
+      "n": "ibis Styles Puteaux Paris La Défense",
+      "a": "97 avenue du Général de Gaulle, Paris",
+      "d": {
+       "fr": "Trois étoiles à moins de dix minutes à pied du parvis de La Défense, avec bar et parking payant.",
+       "en": "Three-star hotel under ten minutes’ walk from the La Défense esplanade, with a bar and paid parking.",
+       "nl": "Driesterrenhotel op minder dan tien minuten wandelen van het plein van La Défense, met bar en betalende parking.",
+       "de": "Drei-Sterne-Hotel, keine zehn Gehminuten vom Vorplatz von La Défense, mit Bar und kostenpflichtigem Parkplatz.",
+       "es": "Tres estrellas a menos de diez minutos a pie de la explanada de La Défense, con bar y aparcamiento de pago."
+      },
+      "lat": 48.885817,
+      "lon": 2.229804,
+      "site": "https://all.accor.com/hotel/A9I7/index.fr.shtml"
+     },
+     {
+      "n": "ibis Styles Paris La Défense Courbevoie",
+      "a": "99 rue du Capitaine Guynemer, Paris",
+      "d": {
+       "fr": "Trois étoiles climatisé côté Courbevoie, pratique en famille. Train et tramway T2 à proximité.",
+       "en": "Air-conditioned three-star hotel on the Courbevoie side, handy for families. Train and T2 tram nearby.",
+       "nl": "Driesterrenhotel met airco aan de kant van Courbevoie, handig voor gezinnen. Trein en tram T2 in de buurt.",
+       "de": "Klimatisiertes Drei-Sterne-Hotel auf der Seite von Courbevoie, praktisch für Familien. Bahn und Tram T2 in der Nähe.",
+       "es": "Tres estrellas con aire acondicionado en el lado de Courbevoie, práctico para familias. Tren y tranvía T2 cerca."
+      },
+      "lat": 48.8974,
+      "lon": 2.2471,
+      "site": "https://all.accor.com/hotel/9293/index.fr.shtml"
+     }
+    ]
+   ]
+  ]
+ }
+}

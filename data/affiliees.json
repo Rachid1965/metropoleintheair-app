@@ -324,6 +324,47 @@
     "DATAtourisme (Licence Ouverte Etalab 2.0)",
     "OpenAgenda (agendas de la Métropole de Lyon et des communes)"
    ]
+  },
+  {
+   "cle": "paris",
+   "nom": "ParisInTheAir",
+   "adresse": "https://app.metropoleintheair.com/paris/ (provisoire ; prévue : https://paris.metropoleintheair.com)",
+   "depot": "Hub Rachid1965/metropoleintheair-app, dossier paris/ (dépôt propre à créer : Rachid1965/paris-app)",
+   "donnees": "parisv",
+   "commune": "Paris",
+   "rayon_km": 20,
+   "sources": [
+    "DATAtourisme (Licence Ouverte Etalab 2.0)",
+    "OpenAgenda (mêmes agendas que l'édition du guide)",
+    "Que faire à Paris ? – Ville de Paris (ODbL)"
+   ]
+  },
+  {
+   "cle": "bordeaux",
+   "nom": "BordeauxInTheAir",
+   "adresse": "https://app.metropoleintheair.com/bordeaux/ (provisoire ; prévue : https://bordeaux.metropoleintheair.com)",
+   "depot": "Hub Rachid1965/metropoleintheair-app, dossier bordeaux/ (dépôt propre à créer : Rachid1965/bordeaux-app)",
+   "donnees": "bordeauxv",
+   "commune": "Bordeaux",
+   "rayon_km": 20,
+   "sources": [
+    "DATAtourisme (Licence Ouverte Etalab 2.0)",
+    "OpenAgenda (mêmes agendas que l'édition du guide)",
+    "Bordeaux Métropole (agenda open data)"
+   ]
+  },
+  {
+   "cle": "toulouse",
+   "nom": "ToulouseInTheAir",
+   "adresse": "https://app.metropoleintheair.com/toulouse/ (provisoire ; prévue : https://toulouse.metropoleintheair.com)",
+   "depot": "Hub Rachid1965/metropoleintheair-app, dossier toulouse/ (dépôt propre à créer : Rachid1965/toulouse-app)",
+   "donnees": "toulousev",
+   "commune": "Toulouse",
+   "rayon_km": 20,
+   "sources": [
+    "DATAtourisme (Licence Ouverte Etalab 2.0)",
+    "OpenAgenda (mêmes agendas que l'édition du guide)"
+   ]
   }
  ]
 }

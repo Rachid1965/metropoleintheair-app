@@ -350,5 +350,160 @@
     "Décines-Charpieu"
    ]
   ]
+ },
+ "paris": {
+  "edition": "paris",
+  "zones": [
+   [
+    "centre",
+    "Centre – Louvre, Châtelet",
+    "Paris"
+   ],
+   [
+    "marais",
+    "Marais – Bastille",
+    "Paris"
+   ],
+   [
+    "rivegauche",
+    "Rive gauche – Saint-Germain, Montparnasse",
+    "Paris"
+   ],
+   [
+    "opera",
+    "Opéra – Champs-Élysées",
+    "Paris"
+   ],
+   [
+    "eiffel",
+    "Tour Eiffel – Trocadéro",
+    "Paris"
+   ],
+   [
+    "montmartre",
+    "Montmartre",
+    "Paris"
+   ],
+   [
+    "est",
+    "Est – Villette, Belleville",
+    "Paris"
+   ],
+   [
+    "bercy",
+    "Bercy – Paris Rive gauche",
+    "Paris"
+   ],
+   [
+    "ouest",
+    "Ouest – Bois de Boulogne",
+    "Paris"
+   ],
+   [
+    "saintdenis",
+    "Saint-Denis – Stade de France",
+    "Paris"
+   ],
+   [
+    "defense",
+    "La Défense",
+    "Paris"
+   ]
+  ]
+ },
+ "bordeaux": {
+  "edition": "bordeaux",
+  "zones": [
+   [
+    "centre",
+    "Centre – Grand-Théâtre, Quinconces",
+    "Bordeaux"
+   ],
+   [
+    "saintpierre",
+    "Saint-Pierre – Bourse",
+    "Bordeaux"
+   ],
+   [
+    "chartrons",
+    "Chartrons",
+    "Bordeaux"
+   ],
+   [
+    "bassins",
+    "Bassins à flot – Cité du Vin",
+    "Bordeaux"
+   ],
+   [
+    "bastide",
+    "La Bastide – rive droite",
+    "Bordeaux"
+   ],
+   [
+    "victoire",
+    "Victoire – Capucins",
+    "Bordeaux"
+   ],
+   [
+    "saintjean",
+    "Saint-Jean – Belcier",
+    "Bordeaux"
+   ],
+   [
+    "lac",
+    "Bordeaux-Lac",
+    "Bordeaux"
+   ],
+   [
+    "merignac",
+    "Mérignac",
+    "Bordeaux"
+   ]
+  ]
+ },
+ "toulouse": {
+  "edition": "toulouse",
+  "zones": [
+   [
+    "capitole",
+    "Capitole",
+    "Toulouse"
+   ],
+   [
+    "carmes",
+    "Carmes – Saint-Étienne",
+    "Toulouse"
+   ],
+   [
+    "saintcyprien",
+    "Saint-Cyprien – rive gauche",
+    "Toulouse"
+   ],
+   [
+    "matabiau",
+    "Jean-Jaurès – Matabiau",
+    "Toulouse"
+   ],
+   [
+    "compans",
+    "Compans – Minimes",
+    "Toulouse"
+   ],
+   [
+    "ramier",
+    "Île du Ramier",
+    "Toulouse"
+   ],
+   [
+    "montaudran",
+    "Montaudran – Cité de l'espace",
+    "Toulouse"
+   ],
+   [
+    "blagnac",
+    "Blagnac",
+    "Toulouse"
+   ]
+  ]
  }
 }
