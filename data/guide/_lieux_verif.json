@@ -12899,7 +12899,8 @@
    "score": 0.5,
    "etat": "à vérifier",
    "raison": "plusieurs lieux possibles",
-   "sig": "Manoir de Bagatelle|48.87400|2.24400"
+   "sig": "Manoir de Bagatelle|48.87400|2.24400",
+   "note": "23/12/2026 : lieu de la soirée non identifié avec certitude (« Manoir de Bagatelle » ; le Château de Bagatelle est route de Sèvres à Neuilly, Bois de Boulogne, parisjetaime.com) ; point non modifié"
   },
   "p_nv_wagram": {
    "nom": "Pavillon Wagram",
@@ -13064,7 +13065,8 @@
    "score": 0.5,
    "etat": "à vérifier",
    "raison": "plusieurs lieux possibles",
-   "sig": "Bateau L'Événement, quai de Bercy|48.83800|2.37800"
+   "sig": "Bateau L'Événement, quai de Bercy|48.83800|2.37800",
+   "note": "23/12/2026 : bateau à quai mobile (quai de Bercy selon abcsalles.com, quai Saint-Bernard selon privateaser.com) ; point non modifié"
   },
   "p_nv_henjo": {
    "nom": "Péniche Henjo, quai de la Tournelle",
@@ -19461,8 +19463,8 @@
    ],
    "ecart_m": 14601,
    "score": 0.5,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (23/12/2026) : 65-30 Kissena Boulevard, Flushing (kupferbergcenter.org) ; point à environ 100 m de Colden Auditorium (40.737854, -73.815746, Wikipédia)",
    "sig": "Kupferberg Center for the Arts|40.73790|-73.81700"
   },
   "ny_qbg": {
@@ -19592,7 +19594,8 @@
    "score": 0.67,
    "etat": "à vérifier",
    "raison": "plusieurs lieux possibles",
-   "sig": "Gotham Comedy Club|40.74430|-73.99670"
+   "sig": "Gotham Comedy Club|40.74430|-73.99670",
+   "note": "23/12/2026 : adresse officielle 208 West 23rd Street, entre 7e et 8e avenues (gothamcomedyclub.com) ; aucun point GPS sourcé trouvé, point non modifié"
   },
   "ny_aquarium": {
    "nom": "New York Aquarium",
