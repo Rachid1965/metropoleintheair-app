@@ -1,0 +1,429 @@
+[
+{
+"uid": 2757138,
+"title": "MetropoleInTheAir – Proposez votre événement",
+"slug": "metropoleintheair-evenements",
+"official": false,
+"hits": 99
+},
+{
+"uid": 86184123,
+"title": "Université Paris-Saclay",
+"slug": "universite-paris-saclay",
+"official": true,
+"hits": 7
+},
+{
+"uid": 2850053,
+"title": "Expositions European Cultural Centre Paris",
+"slug": "expositions-european-cultural-centre-paris",
+"official": true,
+"hits": 6
+},
+{
+"uid": 8697104,
+"title": "Atelier de Paris / CDCN",
+"slug": "atelier-de-paris-cdcn",
+"official": true,
+"hits": 6
+},
+{
+"uid": 20272888,
+"title": "JASS CLUB PARIS",
+"slug": "jassclub-paris",
+"official": true,
+"hits": 6
+},
+{
+"uid": 37836092,
+"title": "L'agenda littéraire de la Librairie de Paris, Place de Clichy",
+"slug": "lagenda-litteraire-de-la-librairie-de-paris-place-de-clichy",
+"official": true,
+"hits": 6
+},
+{
+"uid": 61665301,
+"title": "FICEP - Forum des Instituts Culturels Étrangers à Paris",
+"slug": "ficepparis",
+"official": true,
+"hits": 6
+},
+{
+"uid": 88032307,
+"title": "Faculté de Médecine Paris-Saclay",
+"slug": "faculte-de-medecine-paris-saclay",
+"official": true,
+"hits": 6
+},
+{
+"uid": 76783418,
+"title": "Notre-Dame de Paris",
+"slug": "notre-dame-de-paris",
+"official": true,
+"hits": 4
+},
+{
+"uid": 78993009,
+"title": "Paris&Co",
+"slug": "parisandco",
+"official": true,
+"hits": 4
+},
+{
+"uid": 95630492,
+"title": "CAUE de Paris",
+"slug": "caue75",
+"official": true,
+"hits": 4
+},
+{
+"uid": 12003263,
+"title": "Musée Saint-Raymond",
+"slug": "musee-saint-raymond",
+"official": true,
+"hits": 3
+},
+{
+"uid": 52278336,
+"title": "Théâtre de la Ville - Paris",
+"slug": "theatre-de-la-ville-paris",
+"official": true,
+"hits": 3
+},
+{
+"uid": 915955,
+"title": "Destination Hauts-de-Seine",
+"slug": "departement-des-hauts-de-seine",
+"official": true,
+"hits": 2
+},
+{
+"uid": 2321441,
+"title": "Festival de Saint-Denis 2026",
+"slug": "festival-de-saint-denis-2026",
+"official": true,
+"hits": 2
+},
+{
+"uid": 2773364,
+"title": "COLLOQUIUM PARIS SA",
+"slug": "colloquium-paris-sa",
+"official": true,
+"hits": 2
+},
+{
+"uid": 3541840,
+"title": "Maison de l'Europe de Paris - Europe Direct Paris",
+"slug": "europe-direct-paris",
+"official": true,
+"hits": 2
+},
+{
+"uid": 6899331,
+"title": "Centre tchèque de Paris",
+"slug": "centre-tcheque-de-paris",
+"official": true,
+"hits": 2
+},
+{
+"uid": 11341470,
+"title": "Notre-Dame de la Gare",
+"slug": "notre-dame-de-la-gare",
+"official": true,
+"hits": 2
+},
+{
+"uid": 15835535,
+"title": "PEC - Paris",
+"slug": "pec-paris",
+"official": true,
+"hits": 2
+},
+{
+"uid": 21229693,
+"title": "Notre-Dame du Rosaire",
+"slug": "notre-dame-du-rosaire",
+"official": true,
+"hits": 2
+},
+{
+"uid": 27349263,
+"title": "Fresques en Hauts-de-France",
+"slug": "fresques-hauts-de-france",
+"official": true,
+"hits": 2
+},
+{
+"uid": 30694842,
+"title": "Musée bibliothèque Pierre André Benoit",
+"slug": "musee-bibliotheque-pierre-andre-benoit",
+"official": true,
+"hits": 2
+},
+{
+"uid": 36002164,
+"title": "L'Avant Seine",
+"slug": "avant-seine",
+"official": true,
+"hits": 2
+},
+{
+"uid": 36691733,
+"title": "Opéra national de Paris",
+"slug": "opera-national-de-paris",
+"official": true,
+"hits": 2
+},
+{
+"uid": 43408330,
+"title": "Notre-Dame du Travail",
+"slug": "notre-dame-du-travail",
+"official": true,
+"hits": 2
+},
+{
+"uid": 46386855,
+"title": "Citoyen en seine",
+"slug": "citoyen-en-seine",
+"official": true,
+"hits": 2
+},
+{
+"uid": 52103768,
+"title": "Polytech Paris-Saclay",
+"slug": "pops",
+"official": true,
+"hits": 2
+},
+{
+"uid": 53522292,
+"title": "Smart Food Paris",
+"slug": "smart-food-paris",
+"official": true,
+"hits": 2
+},
+{
+"uid": 54046098,
+"title": "MAAD 93",
+"slug": "maad93",
+"official": true,
+"hits": 2
+},
+{
+"uid": 54300269,
+"title": "Agenda Bibliothèque Denis-Diderot",
+"slug": "agenda-bibliotheque-denis-diderot-a-bondy",
+"official": true,
+"hits": 2
+},
+{
+"uid": 60537271,
+"title": "Centre culturel canadien",
+"slug": "centre-culturel-canadien",
+"official": true,
+"hits": 2
+},
+{
+"uid": 60662226,
+"title": "Saison Culturelle Val d'Yerres Val de Seine",
+"slug": "saison-culturelle-val-dyerres-val-de-seine",
+"official": true,
+"hits": 2
+},
+{
+"uid": 68317746,
+"title": "Berville-sur-Seine",
+"slug": "berville-sur-seine",
+"official": true,
+"hits": 2
+},
+{
+"uid": 71891353,
+"title": "TECH CARE PARIS",
+"slug": "tech-care-paris",
+"official": true,
+"hits": 2
+},
+{
+"uid": 74459679,
+"title": "Yville-sur-Seine",
+"slug": "yville-sur-seine",
+"official": true,
+"hits": 2
+},
+{
+"uid": 78820418,
+"title": "Malakoff - Saint-Donatien",
+"slug": "malakoff-saint-donatien",
+"official": true,
+"hits": 2
+},
+{
+"uid": 93320691,
+"title": "Notre-Dame de Lourdes",
+"slug": "notre-dame-de-lourdes",
+"official": true,
+"hits": 2
+},
+{
+"uid": 94761778,
+"title": "Divers Culture",
+"slug": "toulouse-divers-culture",
+"official": true,
+"hits": 2
+},
+{
+"uid": 96240415,
+"title": "Jeunes à Paris",
+"slug": "jeunes-a-paris",
+"official": true,
+"hits": 2
+},
+{
+"uid": 173444,
+"title": "Bibliothèque de Frelinghien",
+"slug": "bibliotheque-de-frelinghien",
+"official": true,
+"hits": 1
+},
+{
+"uid": 214147,
+"title": "Mairie de Wattignies",
+"slug": "mairie-de-wattignies",
+"official": true,
+"hits": 1
+},
+{
+"uid": 873223,
+"title": "Mairé",
+"slug": "maire",
+"official": true,
+"hits": 1
+},
+{
+"uid": 1007085,
+"title": "Ville de Sèvres",
+"slug": "sevres",
+"official": true,
+"hits": 1
+},
+{
+"uid": 1276382,
+"title": "Ville de Draguignan",
+"slug": "ville-de-draguignan",
+"official": true,
+"hits": 1
+},
+{
+"uid": 1388317,
+"title": "Journées nationales de l’architecture 2026 : Île-de-France",
+"slug": "jnarchi-2026-ile-de-france",
+"official": true,
+"hits": 1
+},
+{
+"uid": 1537494,
+"title": "MAIRIE D'AMILLY(45200)",
+"slug": "mairie-damilly45200",
+"official": true,
+"hits": 1
+},
+{
+"uid": 1577990,
+"title": "Service commun d'étude des langues vivantes appliquées - Université de Rennes",
+"slug": "service-commun-detude-des-langues-vivantes-appliquees-universite-de-rennes",
+"official": true,
+"hits": 1
+},
+{
+"uid": 2694353,
+"title": "Culture & Patrimoine Eyguières",
+"slug": "culture-and-patrimoine-eyguieres",
+"official": true,
+"hits": 1
+},
+{
+"uid": 2707619,
+"title": "Paris14 Territoire de Cinéma",
+"slug": "paris14-territoire-de-cinema",
+"official": true,
+"hits": 1
+},
+{
+"uid": 2749382,
+"title": "AFC France",
+"slug": "afc-france",
+"official": true,
+"hits": 1
+},
+{
+"uid": 3075070,
+"title": "Mairie de Lévignac",
+"slug": "mairie-de-levignac",
+"official": true,
+"hits": 1
+},
+{
+"uid": 3129858,
+"title": "Aikido Seiden",
+"slug": "aikiseiden",
+"official": true,
+"hits": 1
+},
+{
+"uid": 5071496,
+"title": "Mairie d'Erquinghem-Lys",
+"slug": "erquinghem-lys",
+"official": true,
+"hits": 1
+},
+{
+"uid": 6003796,
+"title": "Journées européennes du patrimoine 2026 - Hauts-de-France",
+"slug": "jep-2026-hauts-de-france",
+"official": true,
+"hits": 1
+},
+{
+"uid": 6008621,
+"title": "Culture Nevers",
+"slug": "culture-nevers",
+"official": true,
+"hits": 1
+},
+{
+"uid": 6063335,
+"title": "Agenda Bibliothèque André-Malraux  aux Lilas",
+"slug": "agenda-bibliotheque-andre-malraux-aux-lilas",
+"official": true,
+"hits": 1
+},
+{
+"uid": 7191614,
+"title": "Été culturel 2025 : Île-de-France",
+"slug": "eteculturel-2025-ile-de-france",
+"official": true,
+"hits": 1
+},
+{
+"uid": 7266826,
+"title": "Bibliothèque de Loos",
+"slug": "bibliotheque-de-loos",
+"official": true,
+"hits": 1
+},
+{
+"uid": 7358916,
+"title": "Journées européennes du patrimoine 2026 - Île-de-France",
+"slug": "jep-2026-ile-de-france",
+"official": true,
+"hits": 1
+},
+{
+"uid": 7888303,
+"title": "Vivre le patrimoine culturel immatériel : Île-de-France",
+"slug": "pci-ile-de-france",
+"official": true,
+"hits": 1
+}
+]
