@@ -342,7 +342,7 @@
   {
    "cle": "bordeaux",
    "nom": "BordeauxInTheAir",
-   "adresse": "https://bordeaux.metropoleintheair.com (en ligne le 23/12/2026 ; ancienne adresse provisoire app.metropoleintheair.com/bordeaux/)",
+   "adresse": "https://bordeaux.metropoleintheair.com (https forcé le 23/12/2026 ; app.metropoleintheair.com/bordeaux/ renvoie vers la nouvelle adresse)",
    "depot": "Rachid1965/bordeaux-app",
    "donnees": "bordeauxv",
    "commune": "Bordeaux",
@@ -356,7 +356,7 @@
   {
    "cle": "toulouse",
    "nom": "ToulouseInTheAir",
-   "adresse": "https://toulouse.metropoleintheair.com (en ligne le 23/12/2026 ; ancienne adresse provisoire app.metropoleintheair.com/toulouse/)",
+   "adresse": "https://toulouse.metropoleintheair.com (https forcé le 23/12/2026 ; app.metropoleintheair.com/toulouse/ renvoie vers la nouvelle adresse)",
    "depot": "Rachid1965/toulouse-app",
    "donnees": "toulousev",
    "commune": "Toulouse",
