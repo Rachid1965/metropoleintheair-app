@@ -77,6 +77,7 @@ PICK = {
              'les-invites', 'fete-du-livre-jeunesse-de-villeurbanne', 'vivez-ete', 'shotgun', 'jep-2026-auvergne-rhone-alpes',
              'jnarchi-2026-auvergne-rhone-alpes', 'festival-les-guitares', 'festival-des-tetes-de-bois', 'leo-lagrange-villeurbanne'],
 }
+PICK['lyonv'] = PICK['lyon']  # appli LyonInTheAir : mêmes agendas choisis que l'édition Lyon du guide
 OWN = 'metropoleintheair-evenements'
 
 
