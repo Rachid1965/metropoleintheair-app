@@ -1,0 +1,4 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Envoi vidéo</title></head><body>Envoi…<script>
+(async()=>{try{const f=new URLSearchParams(location.search).get('f')||'';if(!/^[a-z_]+\.mp4$/.test(f))throw new Error('fichier');const b=await (await fetch(f,{cache:'no-store'})).arrayBuffer();
+if(window.opener){window.opener.postMessage({mitaVid:b,nom:f},'*');document.body.textContent='ENVOYE '+b.byteLength;setTimeout(()=>window.close(),2500);}else document.body.textContent='PAS D OPENER';}catch(e){document.body.textContent='ERR '+e.message}})();
+</script></body></html>
