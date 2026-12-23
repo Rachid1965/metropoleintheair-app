@@ -17083,7 +17083,8 @@
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Allée Suzanne Deilhes-Sorano, Toulouse",
-   "sig": "O Club by Charleston|43.62100|1.48000"
+   "sig": "O Club by Charleston|43.62100|1.48000",
+   "note": "23/12/2026 : aucune adresse publiée trouvée (xceed.me, nightflow.com : « près du métro » seulement) ; point non modifié"
   },
   "t_downtown": {
    "nom": "Downtown Factory",
@@ -20263,8 +20264,8 @@
    ],
    "ecart_m": 6494,
    "score": 0.67,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (2026-12-23) : 1395 Lexington Avenue, New York (92ny.org, point d'itinéraire 40.78295, -73.95281)",
    "sig": "92NY (92nd Street Y)|40.78290|-73.95270"
   },
   "ny_muscoot": {
