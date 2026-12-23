@@ -18038,8 +18038,8 @@
    ],
    "ecart_m": 457,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (23/12/2026) : plage de Coney Island au bout de Stillwell Avenue, à quelques pas de la station Coney Island–Stillwell Av (MTA)",
    "sig": "Coney Island Beach (Stillwell Avenue)|40.57270|-73.98150"
   },
   "ny_bluenote": {
@@ -20385,14 +20385,18 @@
    "nom": "The Miller House",
    "quartier": "westchester",
    "point": [
-    41.076,
-    -73.774
+    41.05917,
+    -73.77083
    ],
    "vu": "2026-12-23",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "corrigé",
+   "raison": "vérifié à la main (23/12/2026) : Elijah Miller House, Virginia Road, North White Plains (point GPS publié par Wikipédia, NRHP) ; l'ancien point était à Valhalla, à environ 1,9 km",
    "au_point": "26 Prospect Avenue, Valhalla",
-   "sig": "The Miller House|41.07600|-73.77400"
+   "sig": "The Miller House|41.05917|-73.77083",
+   "ancien": [
+    41.076,
+    -73.774
+   ]
   },
   "ny_hilltop": {
    "nom": "Hilltop Hanover Farm",
