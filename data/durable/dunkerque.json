@@ -1,0 +1,207 @@
+{
+ "cle": "dunkerque",
+ "insee": "59183",
+ "dep": "59",
+ "services": "dunkerque",
+ "centre": [
+  51.0343,
+  2.3768
+ ],
+ "nb_decheteries": 3,
+ "velos": false,
+ "lieux_exclus": "Recyclagepark|Pr[ée]-collecte|Teris",
+ "maj": "2026-12-25",
+ "dechets": [
+  [
+   "🗓️",
+   {
+    "fr": "Mes infos déchets : prochaines collectes à mon adresse (CUD)",
+    "en": "My waste info: next collections at my address (CUD)",
+    "nl": "Mijn afvalinfo: volgende ophalingen op mijn adres (CUD)",
+    "de": "Meine Abfallinfos: nächste Abholungen an meiner Adresse (CUD)",
+    "es": "Mis residuos: próximas recogidas en mi dirección (CUD)"
+   },
+   "https://mesinfosdechets.cud.fr/"
+  ],
+  [
+   "🛋️",
+   {
+    "fr": "Encombrants à domicile, gros cartons, taille de haies : demander en ligne (CUD)",
+    "en": "Bulky waste, large boxes, hedge trimmings: request online (CUD)",
+    "nl": "Grofvuil, grote dozen, haagsnoeisel: online aanvragen (CUD)",
+    "de": "Sperrmüll, große Kartons, Heckenschnitt: online anfragen (CUD)",
+    "es": "Voluminosos, cajas grandes, poda de setos: solicitar en línea (CUD)"
+   },
+   "https://demarches.cud.fr/catalogue/dechets/accueil"
+  ],
+  [
+   "🔎",
+   {
+    "fr": "Bien trier ses déchets : sacs jaune, bleu et vert",
+    "en": "Sorting waste properly: yellow, blue and green bags",
+    "nl": "Afval goed sorteren: gele, blauwe en groene zakken",
+    "de": "Richtig trennen: gelbe, blaue und grüne Säcke",
+    "es": "Separar bien: bolsas amarilla, azul y verde"
+   },
+   "https://www.communaute-urbaine-dunkerque.fr/bien-trier-ses-dechets"
+  ],
+  [
+   "🪱",
+   {
+    "fr": "Demander un composteur et se former au compostage (CUD)",
+    "en": "Request a composter and learn composting (CUD)",
+    "nl": "Compostbak aanvragen en leren composteren (CUD)",
+    "de": "Komposter beantragen und Kompostieren lernen (CUD)",
+    "es": "Pedir un compostador y aprender a compostar (CUD)"
+   },
+   "https://www.communaute-urbaine-dunkerque.fr/eviter-de-jeter-et-reduire-les-dechets"
+  ],
+  [
+   "🔧",
+   {
+    "fr": "Repair Cafés : 9 lieux pour réparer au lieu de jeter (Éco-Gagnant)",
+    "en": "Repair Cafés: 9 places to repair instead of throwing away (Éco-Gagnant)",
+    "nl": "Repair Cafés: 9 plekken om te repareren (Éco-Gagnant)",
+    "de": "Repair Cafés: 9 Orte zum Reparieren (Éco-Gagnant)",
+    "es": "Repair Cafés: 9 lugares para reparar (Éco-Gagnant)"
+   },
+   "https://www.communaute-urbaine-dunkerque.fr/le-programme-eco-gagnant"
+  ],
+  [
+   "❓",
+   {
+    "fr": "Que faire de cet objet ou de ce déchet ? (ADEME)",
+    "en": "What to do with this item or waste? (ADEME)",
+    "nl": "Wat doe ik met dit voorwerp of afval? (ADEME)",
+    "de": "Wohin mit diesem Gegenstand oder Abfall? (ADEME)",
+    "es": "¿Qué hacer con este objeto o residuo? (ADEME)"
+   },
+   "https://quefairedemesdechets.ademe.fr/"
+  ],
+  [
+   "📞",
+   {
+    "fr": "Déchets CUD : 03 28 26 26 36 (nouveau numéro)",
+    "en": "CUD waste line: 03 28 26 26 36 (new number)",
+    "nl": "Afvaldienst CUD: 03 28 26 26 36 (nieuw nummer)",
+    "de": "Abfall-Hotline CUD: 03 28 26 26 36 (neue Nummer)",
+    "es": "Residuos CUD: 03 28 26 26 36 (nuevo número)"
+   },
+   "tel:0328262636"
+  ]
+ ],
+ "mobilite": [
+  [
+   "🚌",
+   {
+    "fr": "DK'BUS : le bus est gratuit pour tous",
+    "en": "DK’BUS: buses are free for everyone",
+    "nl": "DK’BUS: de bus is gratis voor iedereen",
+    "de": "DK’BUS: der Bus ist für alle kostenlos",
+    "es": "DK’BUS: el autobús es gratuito para todos"
+   },
+   "https://www.dkbus.com/"
+  ],
+  [
+   "🚲",
+   {
+    "fr": "Aide à l'achat d'un vélo : démarche en ligne (CUD)",
+    "en": "Bike purchase grant: apply online (CUD)",
+    "nl": "Premie voor de aankoop van een fiets: online aanvragen (CUD)",
+    "de": "Zuschuss zum Fahrradkauf: online beantragen (CUD)",
+    "es": "Ayuda para comprar una bici: trámite en línea (CUD)"
+   },
+   "https://demarches.cud.fr/catalogue/transports/accueil"
+  ],
+  [
+   "🚆",
+   {
+    "fr": "TER Hauts-de-France",
+    "en": "TER Hauts-de-France regional trains",
+    "nl": "TER Hauts-de-France (regionale treinen)",
+    "de": "TER Hauts-de-France (Regionalzüge)",
+    "es": "TER Hauts-de-France (trenes regionales)"
+   },
+   "https://www.ter.sncf.com/hauts-de-france"
+  ],
+  [
+   "🗺️",
+   {
+    "fr": "Itinéraires à vélo (Geovelo)",
+    "en": "Cycling routes (Geovelo)",
+    "nl": "Fietsroutes (Geovelo)",
+    "de": "Radrouten (Geovelo)",
+    "es": "Rutas en bici (Geovelo)"
+   },
+   "https://geovelo.app/fr/route/"
+  ]
+ ],
+ "energie": [
+  [
+   "💶",
+   {
+    "fr": "Éco-Gagnant : le programme de la CUD pour consommer mieux et faire des économies",
+    "en": "Éco-Gagnant: the CUD scheme to consume better and save money",
+    "nl": "Éco-Gagnant: het CUD-programma om beter te verbruiken en te besparen",
+    "de": "Éco-Gagnant: das CUD-Programm für besseren Verbrauch und Einsparungen",
+    "es": "Éco-Gagnant: el programa de la CUD para consumir mejor y ahorrar"
+   },
+   "https://www.communaute-urbaine-dunkerque.fr/le-programme-eco-gagnant"
+  ],
+  [
+   "🏠",
+   {
+    "fr": "Rénover son logement : habitat et logement (CUD)",
+    "en": "Renovating your home: housing (CUD)",
+    "nl": "Uw woning renoveren: wonen (CUD)",
+    "de": "Wohnung sanieren: Wohnen (CUD)",
+    "es": "Renovar la vivienda: vivienda (CUD)"
+   },
+   "https://www.communaute-urbaine-dunkerque.fr/habitat-et-logement"
+  ],
+  [
+   "☀️",
+   {
+    "fr": "Panneaux solaires : faire évaluer son devis",
+    "en": "Solar panels: get your quote checked",
+    "nl": "Zonnepanelen: uw offerte laten beoordelen",
+    "de": "Solarmodule: Angebot prüfen lassen",
+    "es": "Paneles solares: evaluar el presupuesto"
+   },
+   "https://evaluer-mon-devis.photovoltaique.info/"
+  ],
+  [
+   "💧",
+   {
+    "fr": "Récup'eau : aide pour un récupérateur d'eau de pluie (CUD)",
+    "en": "Récup'eau: grant for a rainwater butt (CUD)",
+    "nl": "Récup'eau: premie voor een regenton (CUD)",
+    "de": "Récup'eau: Zuschuss für eine Regentonne (CUD)",
+    "es": "Récup'eau: ayuda para un depósito de agua de lluvia (CUD)"
+   },
+   "https://demarches.cud.fr/catalogue/eau/recup_eau"
+  ],
+  [
+   "🚰",
+   {
+    "fr": "Remplir sa gourde gratuitement en ville",
+    "en": "Refill your water bottle for free in town",
+    "nl": "Gratis uw drinkfles vullen in de stad",
+    "de": "Trinkflasche in der Stadt kostenlos auffüllen",
+    "es": "Rellenar la botella gratis en la ciudad"
+   },
+   "https://www.leaududunkerquois.fr/mon-eau/je-remplis-ma-gourde/"
+  ],
+  [
+   "🏛️",
+   {
+    "fr": "France Rénov' : conseils gratuits pour rénover",
+    "en": "France Rénov': free renovation advice",
+    "nl": "France Rénov': gratis renovatieadvies",
+    "de": "France Rénov': kostenlose Sanierungsberatung",
+    "es": "France Rénov': asesoría gratuita para renovar"
+   },
+   "https://france-renov.gouv.fr/"
+  ]
+ ]
+}

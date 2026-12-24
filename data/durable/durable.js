@@ -33,6 +33,7 @@ var T={
  natv:['Rien de prévu pour le moment dans les 60 prochains jours.','Nothing planned in the next 60 days for now.','Voorlopig niets gepland in de komende 60 dagen.','Derzeit nichts in den nächsten 60 Tagen geplant.','Nada previsto por ahora en los próximos 60 días.'],
  natn:["Repérés dans l'agenda de l'appli (Repair Café, nettoyage, jardin, balades nature, vélo…).",'Picked from the app’s calendar (Repair Café, clean-ups, gardening, nature walks, cycling…).','Uit de agenda van de app (Repair Café, opruimacties, tuinieren, natuurwandelingen, fietsen…).','Aus dem Kalender der App (Repair Café, Aufräumaktionen, Garten, Naturspaziergänge, Rad…).','Tomados de la agenda de la app (Repair Café, limpiezas, jardín, paseos por la naturaleza, bici…).'],
  mob:['🚲 Se déplacer autrement','🚲 Getting around differently','🚲 Anders reizen','🚲 Anders unterwegs','🚲 Moverse de otra forma'],
+ velo:['Vélos en libre-service les plus proches','Nearest bike-share stations','Dichtstbijzijnde deelfietsen','Nächste Leihrad-Stationen','Bicis compartidas más cercanas'],
  bor:['Bornes de recharge les plus proches','Nearest EV charging points','Dichtstbijzijnde laadpalen','Nächste Ladesäulen','Puntos de recarga más cercanos'],
  nrj:['🏠 Énergie et logement','🏠 Energy and housing','🏠 Energie en wonen','🏠 Energie und Wohnen','🏠 Energía y vivienda'],
  go:['🧭 Y aller','🧭 Directions','🧭 Route','🧭 Route','🧭 Cómo llegar'],
@@ -92,12 +93,12 @@ function oh(h){var i=ix(),D={Mo:['lun','Mon','ma','Mo','lun'],Tu:['mar','Tue','d
 function dist(a,b,c,d){var dx=(d-b)*111320*Math.cos(a*Math.PI/180),dy=(c-a)*110540;return Math.sqrt(dx*dx+dy*dy)}
 function fd(m){return m<1000?Math.round(m/10)*10+' m':(m/1000).toFixed(1).replace('.',',')+' km'}
 function proches(cat,n){if(!SRV||!SRV.length)return [];var o=(R&&R.centre)||(typeof CFG!=='undefined'&&CFG.home)||[0,0];
- return SRV.filter(function(x){return x[0]===cat&&!/itin[ée]rante|mobile/i.test(x[1]||'')}).map(function(x){return {x:x,d:dist(o[0],o[1],x[2],x[3])}}).sort(function(a,b){return a.d-b.d}).slice(0,n)}
+ var EX=R&&R.lieux_exclus?new RegExp(R.lieux_exclus,'i'):null;var vu={};return SRV.filter(function(x){var k=x[0]+(x[2]||0).toFixed(3)+(x[3]||0).toFixed(3);if(vu[k])return false;vu[k]=1;return x[0]===cat&&x[1]&&!/itin[ée]rante|mobile/i.test(x[1])&&!(EX&&EX.test(x[1]))}).map(function(x){return {x:x,d:dist(o[0],o[1],x[2],x[3])}}).sort(function(a,b){return a.d-b.d}).slice(0,n)}
 function lieux(cat,n,titre){var l=proches(cat,n);if(!l.length)return '';
  return '<div style="margin-top:8px"><b style="font-size:13.5px">'+t(titre)+'</b>'+l.map(function(e){var x=e.x;
   return '<div class="dv">'+esc(x[1]||'')+' <small style="display:inline">· '+fd(e.d)+(x[11]?' · '+esc(x[11]):'')+'</small>'+(x[6]?'<small>🕒 '+esc(oh(x[6]))+'</small>':'')+(x[4]?'<small>'+esc(x[4])+'</small>':'')+
    '<a href="https://www.google.com/maps/dir/?api=1&destination='+x[2]+','+x[3]+'" target="_blank" rel="noopener">'+t('go')+'</a>'+(x[7]?'<a href="tel:'+esc(String(x[7]).replace(/[^+\d]/g,''))+'">'+t('call')+'</a>':'')+'</div>'}).join('')+'</div>'}
-var KW=/repair|r[ée]par|recycl|z[ée]ro ?d[ée]chet|compost|jardin|potager|nature|environnement|biodiversit|clean ?up|ramassage|nettoyage|troc|seconde main|ressourcerie|recyclerie|v[ée]lo|cycl|balade|randonn|abeille|oiseau|arbre|plantation|climat|[ée]colog|fresque|durable|gratiferia|for[êe]t|marais|dune|plage propre|anti-?gaspi/i;
+var KW=/repair|\br[ée]par|recycl|z[ée]ro ?d[ée]chet|compost|jardin|potager|\bnature\b(?! morte)|environnement|biodiversit|clean ?up|ramassage|nettoyage|\btroc\b|seconde main|ressourcerie|recyclerie|\bv[ée]lo|cyclo|balade|randonn|abeille|oiseau|\barbres?\b|plantation|climat|[ée]colog|fresque du climat|d[ée]veloppement durable|gratiferia|\bfor[êe]ts?\b|anti-?gaspi|gaspillage/i;
 function evs(){var E=[];try{E=typeof EVS!=='undefined'?EVS:[]}catch(e){}
  var a=iso(new Date()),z=iso(new Date(Date.now()+60*864e5)),nk=(typeof NEAR_KM!=='undefined'?NEAR_KM:20);
  return E.filter(function(e){var end=e.end||e.d;if(end<a||e.d>z)return false;if(!(e.key===K||(typeof CFG!=='undefined'&&e.key===CFG.key)||e.dist<=nk))return false;
@@ -117,7 +118,7 @@ function draw(){var d=place();
  document.getElementById('duB').innerHTML=airHtml()+
   '<div class="du"><h4>'+t('dech')+'</h4>'+liens(R.dechets)+lieux('decheterie',R.nb_decheteries||2,'dtt')+'</div>'+
   natHtml()+
-  '<div class="du"><h4>'+t('mob')+'</h4>'+liens(R.mobilite)+lieux('recharge',3,'bor')+'</div>'+
+  '<div class="du"><h4>'+t('mob')+'</h4>'+liens(R.mobilite)+(R.velos?lieux('velo',3,'velo'):'')+lieux('recharge',3,'bor')+'</div>'+
   '<div class="du"><h4>'+t('nrj')+'</h4>'+liens(R.energie)+'</div>'+
   '<div class="n">'+t('osm')+'</div>'}
 /* ---------- démarrage ---------- */
