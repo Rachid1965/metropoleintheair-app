@@ -14240,6 +14240,46 @@
    "raison": "vérifié à la main (21/12/2026) : 2 bis rue des Taillandiers",
    "au_point": "2 Rue des Taillandiers, Paris",
    "sig": "Le Badaboum|48.85343|2.37576"
+  },
+  "p_bouffes": {
+   "nom": "Théâtre des Bouffes du Nord",
+   "quartier": "montmartre",
+   "point": [
+    48.884,
+    2.3588
+   ],
+   "vu": "2026-12-24",
+   "osm": [
+    "Théâtre des Bouffes du Nord",
+    48.883995,
+    2.358858,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 4,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre des Bouffes du Nord|48.88400|2.35880"
+  },
+  "p_tdv_abbesses": {
+   "nom": "Théâtre de la Ville – Abbesses",
+   "quartier": "montmartre",
+   "point": [
+    48.88482,
+    2.33739
+   ],
+   "vu": "2026-12-24",
+   "osm": [
+    "La Villa des Abbesses",
+    48.885582,
+    2.335275,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 176,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Théâtre de la Ville – Abbesses|48.88482|2.33739"
   }
  },
  "strasbourg": {
