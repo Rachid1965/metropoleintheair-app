@@ -1,4 +1,4 @@
-importScripts('https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js');
+try{importScripts('https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js')}catch(e){}
 // DunkerqueInTheAir + Ma ville (démo) – service worker : réseau d'abord (mises à jour), cache en secours (hors ligne)
 const V='dkp-v6';const CORE=['./','./index.html','./config.js','./manifest.json','./icon-192.png','./icon-512.png','./apple-touch-icon.png','./favicon-32.png','./ajouts.json','./natif.js','./maville.js'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
