@@ -35,6 +35,11 @@ var D={
  demo:['Démo : le signalement arrive chez InTheAir. En service, il irait directement au service de la CUD.','Demo: the report goes to InTheAir. In service, it would go straight to the CUD department.','Demo: de melding gaat naar InTheAir. In gebruik gaat ze rechtstreeks naar de dienst van de CUD.','Demo: Die Meldung geht an InTheAir. Im Betrieb ginge sie direkt an die zuständige Stelle der CUD.','Demo: el aviso llega a InTheAir. En servicio, iría directamente al servicio de la CUD.'],
  manque:['Choisissez un thème et décrivez le problème.','Choose a topic and describe the problem.','Kies een onderwerp en beschrijf het probleem.','Wählen Sie ein Thema und beschreiben Sie das Problem.','Elija un tema y describa el problema.'],
  rgpd:['Vos informations servent seulement à traiter ce signalement.','Your information is only used to handle this report.','Uw gegevens dienen alleen om deze melding te behandelen.','Ihre Angaben dienen nur der Bearbeitung dieser Meldung.','Sus datos solo sirven para tratar este aviso.'],
+ son:['Sondage','Poll','Peiling','Umfrage','Encuesta'],
+ nosond:['Pas de sondage en cours.','No poll at the moment.','Momenteel geen peiling.','Zurzeit keine Umfrage.','No hay encuestas en curso.'],
+ avote:['Merci, votre réponse est prise en compte.','Thank you, your answer has been recorded.','Bedankt, uw antwoord is geregistreerd.','Danke, Ihre Antwort wurde gespeichert.','Gracias, su respuesta ha sido registrada.'],
+ votes:['réponses','answers','antwoorden','Antworten','respuestas'],
+ sondn:['Une réponse par téléphone. Anonyme.','One answer per phone. Anonymous.','Eén antwoord per telefoon. Anoniem.','Eine Antwort pro Telefon. Anonym.','Una respuesta por teléfono. Anónima.'],
  noact:['Pas d\'actualité pour le moment.','No news at the moment.','Momenteel geen nieuws.','Zurzeit keine Neuigkeiten.','Sin noticias por ahora.'],
  srv:['Services utiles','Useful places','Nuttige adressen','Nützliche Orte','Lugares útiles'],
  tous:['Tout','All','Alles','Alle','Todo'],
@@ -84,8 +89,8 @@ if(FORM==='ville'){var hs=document.createElement('style');hs.textContent='.hero 
 var ANNS=null,STOPS=null,ROUTES=null,RTD=null,cur='',curStop=null;
 function draw(){
  var i=ix();
- var vis=MODE==='visiteur',ask=!MODE&&FORM!=='ville',TL=vis?[['bus','🚌'],['srv','📍'],['app','📲']]:[['bus','🚌'],['srv','📍'],['sig','🛠️'],['act','📰'],['dem','📋'],['app','📲']];
- if(vis&&['sig','act','dem'].indexOf(cur)>=0)cur='';
+ var vis=MODE==='visiteur',ask=!MODE&&FORM!=='ville',TL=vis?[['bus','🚌'],['srv','📍'],['app','📲']]:[['bus','🚌'],['srv','📍'],['sig','🛠️'],['act','📰'],['son','🗳️'],['dem','📋'],['app','📲']];
+ if(vis&&['sig','act','son','dem'].indexOf(cur)>=0)cur='';
  sec.innerHTML='<summary><span class="ic">'+(vis?'🧭':'🏛️')+'</span><span class="h">'+t(vis?'pratique':'titre')+'</span><span class="c"></span></summary><div class="body">'+
  (ask?'<div class="mvQ"><b>'+t('qui')+'</b><div><button type="button" class="mvB" data-m="habitant">'+t('hab')+'</button><button type="button" class="mvB l" data-m="visiteur">'+t('vis')+'</button></div></div>':'')+
  '<p class="intro">'+t(FORM==='ville'?'intro3':vis?'intro2':'intro')+(FORM!=='ville'&&MODE?' <a href="#" class="mvChg">'+(vis?t('hab'):t('vis'))+'</a>':'')+'</p><div class="mvT">'+
@@ -94,16 +99,17 @@ function draw(){
  '<div class="mvP" id="mvP_srv"><h4>📍 '+t('srv')+'</h4><div id="mvSc" class="mvC"></div><button type="button" class="mvB l" id="mvSg">'+t('autour')+'</button><div id="mvMap" style="height:260px;border-radius:12px;margin:6px 0;display:none"></div><div id="mvSv"></div><div class="n">'+t('osm')+'</div></div>'+
  '<div class="mvP" id="mvP_sig"><h4>🛠️ '+t('sig')+'</h4><label>'+t('theme')+'<select id="mvTh"><option value=""></option>'+THEMES.map(function(x,k){return '<option value="'+k+'">'+x[0]+' '+esc(x[1+i])+'</option>'}).join('')+'</select></label><label>'+t('desc')+'<textarea id="mvDs"></textarea></label><button type="button" class="mvB l" id="mvPos">'+t('pos')+'</button><label class="mvB l" style="position:relative;overflow:hidden">'+t('photo')+'<input type="file" accept="image/*" capture="environment" id="mvFi" style="position:absolute;opacity:0;inset:0"></label><div id="mvPo" class="n"></div><div id="mvPh"></div><input type="email" id="mvEm" placeholder="'+esc(t('mail'))+'"><div class="n">'+t('rgpd')+'</div><button type="button" class="mvB" id="mvGo">'+t('env')+'</button><a class="mvB l" href="https://signalements.cud.fr/" target="_blank" rel="noopener">'+t('cud')+'</a><div id="mvRes"></div><div class="n">'+t('demo')+'</div></div>'+
  '<div class="mvP" id="mvP_act"><h4>📰 '+t('act')+'</h4><div id="mvAct"></div></div>'+
+ '<div class="mvP" id="mvP_son"><h4>🗳️ '+t('son')+'</h4><div id="mvSon"></div><div class="n">'+t('sondn')+'</div></div>'+
  '<div class="mvP mvL" id="mvP_dem"><h4>📋 '+t('dem')+'</h4>'+DEM.map(function(x){return '<a href="'+x[2]+'" target="_blank" rel="noopener"><span>'+x[0]+'</span>'+esc(x[1])+'</a>'}).join('')+'</div>'+
  '<div class="mvP mvL" id="mvP_app"><h4>📲 '+t('app')+'</h4>'+APPS.map(function(x){return '<a href="'+x[2]+'" target="_blank" rel="noopener"><span>'+x[0]+'</span>'+esc(x[1])+'</a>'}).join('')+'</div></div>';
  sec.querySelectorAll('.mvQ button').forEach(function(b){b.onclick=function(){setMode(b.dataset.m)}});var cg=sec.querySelector('.mvChg');if(cg)cg.onclick=function(e){e.preventDefault();setMode(MODE==='visiteur'?'habitant':'visiteur')};
- sec.querySelectorAll('.mvT button').forEach(function(b){b.onclick=function(){cur=cur===b.dataset.p?'':b.dataset.p;show();if(cur==='bus')loadStops();if(cur==='act')drawAct();if(cur==='srv')loadSrv()}});
- show();bindBus();bindSig();if(cur==='srv')loadSrv();if(cur==='act')drawAct();if(curStop)openStop(curStop);
+ sec.querySelectorAll('.mvT button').forEach(function(b){b.onclick=function(){cur=cur===b.dataset.p?'':b.dataset.p;show();if(cur==='bus')loadStops();if(cur==='act')drawAct();if(cur==='son')drawSon();if(cur==='srv')loadSrv()}});
+ show();bindBus();bindSig();if(cur==='srv')loadSrv();if(cur==='act')drawAct();if(cur==='son')drawSon();if(curStop)openStop(curStop);
 }
 function show(){sec.querySelectorAll('.mvT button').forEach(function(b){b.classList.toggle('on',b.dataset.p===cur)});sec.querySelectorAll('.mvP').forEach(function(p){p.classList.toggle('on',p.id==='mvP_'+cur)})}
 /* ---------- alertes et actualités ---------- */
 function loadAnn(){function fic(){return fetch(ANN).then(function(r){return r.ok?r.json():{}}).catch(function(){return {}})}
- (GAS?fetch(GAS+'?t='+Date.now()).then(function(r){return r.json()}).then(function(j){if(!j||(!j.alertes&&!j.actus))throw 0;return j}).catch(fic):fic()).then(function(j){ANNS=j||{};drawAl();if(cur==='act')drawAct()})}
+ (GAS?fetch(GAS+'?t='+Date.now()).then(function(r){return r.json()}).then(function(j){if(!j||(!j.alertes&&!j.actus))throw 0;return j}).catch(fic):fic()).then(function(j){ANNS=j||{};drawAl();if(cur==='act')drawAct();if(cur==='son')drawSon()})}
 function tr(o){if(!o)return '';if(typeof o==='string')return o;return o[lg()]||o.fr||''}
 function drawAl(){var d0=new Date(),now=new Date(d0.getTime()-d0.getTimezoneOffset()*60000).toISOString().slice(0,16),l=(ANNS&&ANNS.alertes||[]).filter(function(a){return a.actif!==false&&(!a.du||a.du<=now)&&(!a.au||a.au>=now)});
  var a=l[0];if(!a){al.style.display='none';return}
@@ -112,6 +118,14 @@ function drawAl(){var d0=new Date(),now=new Date(d0.getTime()-d0.getTimezoneOffs
  al.querySelector('button').onclick=function(){al.style.display='none';try{sessionStorage.setItem('mvAl_'+a.id,1)}catch(e){}}}
 function drawAct(){var b=document.getElementById('mvAct');if(!b)return;var l=(ANNS&&ANNS.actus)||[];
  b.innerHTML=l.length?l.map(function(a){return '<div class="mvA"><small>'+esc(new Date(a.date+'T12:00').toLocaleDateString(lg(),{day:'numeric',month:'long'}))+'</small><b>'+esc(tr(a.titre))+'</b><p>'+esc(tr(a.texte))+'</p>'+(a.lien?'<a href="'+esc(a.lien)+'" target="_blank" rel="noopener">↗ '+esc(a.source||'')+'</a>':'')+'</div>'}).join(''):'<p class="n">'+t('noact')+'</p>'}
+function drawSon(){var b=document.getElementById('mvSon');if(!b)return;var l=(ANNS&&ANNS.sondages)||[];
+ if(!l.length){b.innerHTML='<p class="n">'+t('nosond')+'</p>';return}
+ b.innerHTML=l.map(function(q){var v=null;try{v=localStorage.getItem('mv_vote_'+q.id)}catch(e){}var tot=q.res.reduce(function(a,x){return a+x},0);
+  return '<div class="mvA" data-q="'+esc(q.id)+'"><b>'+esc(tr(q.question))+'</b>'+(v===null?q.choix.map(function(c,k){return '<button type="button" class="mvB l mvVo" data-k="'+k+'" style="display:block;width:100%;text-align:left;margin:6px 0">'+esc(tr(c))+'</button>'}).join(''):
+  q.choix.map(function(c,k){var pc=tot?Math.round(100*q.res[k]/tot):0;return '<div style="margin:6px 0"><div style="display:flex;justify-content:space-between;font-size:14px"><span>'+(String(k)===v?'✔ ':'')+esc(tr(c))+'</span><b>'+pc+' %</b></div><div style="background:var(--line);border-radius:6px;height:8px"><div style="background:var(--navy);width:'+pc+'%;height:8px;border-radius:6px"></div></div></div>'}).join('')+'<small>'+tot+' '+t('votes')+'</small>')+'</div>'}).join('');
+ b.querySelectorAll('.mvVo').forEach(function(x){x.onclick=function(){var box=x.closest('[data-q]'),id=box.dataset.q,k=+x.dataset.k;box.querySelectorAll('.mvVo').forEach(function(y){y.disabled=true});
+  fetch(GAS,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({type:'vote',id:id,choix:k,langue:lg()})}).then(function(r){return r.json()}).then(function(j){if(!j||!j.success)throw 0;try{localStorage.setItem('mv_vote_'+id,String(k))}catch(e){}
+   ANNS.sondages.forEach(function(q){if(q.id===id)q.res=j.res});drawSon();try{window.goatcounter&&goatcounter.count({path:'sondage-dunkerque-plus',event:true})}catch(e){}}).catch(function(){box.querySelectorAll('.mvVo').forEach(function(y){y.disabled=false})})}})}
 /* ---------- bus ---------- */
 function loadStops(cb){if(STOPS){cb&&cb();return}Promise.all([fetch(TR+'/stops.json').then(function(r){return r.json()}),fetch(TR+'/routes.json').then(function(r){return r.json()})]).then(function(a){
  var g={};a[0].forEach(function(s){var k=s[1];(g[k]=g[k]||{n:k,ids:[],lat:s[2],lon:s[3],l:{}});g[k].ids.push(s[0]);s[4].forEach(function(r){g[k].l[r]=1})});STOPS=Object.keys(g).map(function(k){return g[k]});ROUTES=a[1];cb&&cb()}).catch(function(){})}
