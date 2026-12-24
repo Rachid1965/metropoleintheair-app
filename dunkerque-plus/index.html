@@ -539,7 +539,8 @@ function go(){var w=document.querySelector('.langs');if(!w){setTimeout(go,300);r
 if(document.readyState!=='loading')go();else document.addEventListener('DOMContentLoaded',go)})();</script>
 <!-- /PARTAGE -->
 <script src="natif.js" defer></script><script src="https://app.metropoleintheair.com/data/sport/sport.js" defer></script>
-<script src="maville.js?v=6" defer></script>
-<script src="notif.js?v=4" defer></script>
+<script>(function(){var f="complete";try{var q=new URLSearchParams(location.search).get("formule");if(q==="ville"||q==="complete"){sessionStorage.setItem("mv_formule",q)}f=sessionStorage.getItem("mv_formule")||f}catch(e){}window.MV_FORMULE=f})()</script>
+<script src="maville.js?v=7" defer></script>
+<script src="notif.js?v=5" defer></script>
 </body>
 </html>

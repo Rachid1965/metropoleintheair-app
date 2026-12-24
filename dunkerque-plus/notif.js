@@ -18,8 +18,8 @@ function btn(){var sec=document.getElementById('maville');if(!sec)return;var bod
    if(!('Notification' in window)||!('serviceWorker' in navigator)){msg(TX.ko[i()]);return}
    if(Notification.permission==='denied'){msg(TX.no[i()]);return}
    if(!ready){msg('…');var n=0;while(!ready&&n++<40)await new Promise(function(r){setTimeout(r,250)});if(!ready){msg(TX.ko[i()]+(window.__osErr?' ('+window.__osErr+')':''));return}}
-   try{if(on()){await OS.User.PushSubscription.optOut()}else{await OS.Notifications.requestPermission();await OS.User.PushSubscription.optIn();try{OS.User.addTag('langue',L())}catch(e){}}}catch(e){msg(String(e&&e.message||e))}
+   try{if(on()){await OS.User.PushSubscription.optOut()}else{await OS.Notifications.requestPermission();await OS.User.PushSubscription.optIn();try{OS.User.addTag('langue',L());OS.User.addTag('profil',window.MV_MODE||'inconnu')}catch(e){}}}catch(e){msg(String(e&&e.message||e))}
    if(Notification.permission==='denied')msg(TX.no[i()]);else msg('');btn()}}
  b.textContent=on()?TX.ok[i()]:TX.on[i()];b.classList.toggle('l',on())}
-setInterval(btn,1500);new MutationObserver(btn).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+setInterval(btn,1500);document.addEventListener('mvmode',function(e){try{if(OS&&OS.User.PushSubscription.optedIn)OS.User.addTag('profil',e.detail)}catch(x){}});new MutationObserver(btn).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 })();
