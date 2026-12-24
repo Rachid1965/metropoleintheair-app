@@ -1,0 +1,23 @@
+name: Horaires DK'BUS (démo Dunkerque)
+on:
+  schedule:
+    - cron: '23 2 * * *'
+  workflow_dispatch:
+  push:
+    paths: ['tools/transport_dk.py', '.github/workflows/transport-dk.yml']
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: python3 tools/transport_dk.py
+      - run: |
+          git config user.name "InTheAir bot"; git config user.email "bot@metropoleintheair.com"
+          git add -A data/transport/dunkerque
+          git diff --cached --quiet || git commit -m "Horaires DK'BUS du jour"
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
