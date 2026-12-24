@@ -6,7 +6,7 @@ for f in os.listdir(S):
     if f.endswith(('.png', '.svg', '.js', '.json')) and f != 'sw.js': shutil.copy(f'{S}/{f}', D)
 def R(s, a, b, n=1):
     assert s.count(a) >= n, a[:90]; return s.replace(a, b)
-VJ, VS = 8, 'v8'
+VJ, VS = 9, 'v9'
 # --- page
 h = open(S + '/index.html').read()
 h = R(h, '<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="robots" content="noindex,nofollow">')
@@ -15,7 +15,7 @@ assert "k='annoeullin-plus'" in h
 h = R(h, '</body>', f'''<script>(function(){{var f="complete";try{{var q=new URLSearchParams(location.search).get("formule");if(q==="ville"||q==="complete"){{sessionStorage.setItem("mva_formule",q)}}f=sessionStorage.getItem("mva_formule")||f}}catch(e){{}}window.MV_FORMULE=f}})()</script>
 <script src="maville.js?v={VJ}" defer></script>
 </body>''')
-h = R(h, '<script src="maville.js?v=', '<script src="notif.js?v=1" defer></script>\n<script src="maville.js?v=')
+h = R(h, '<script src="maville.js?v=', '<script src="notif.js?v=2" defer></script>\n<script src="maville.js?v=')
 # le service worker est enregistré par OneSignal (même fichier sw.js, avec ses paramètres) : l'appli ne l'enregistre pas elle-même
 h = R(h, "navigator.serviceWorker.register('sw.js',{scope:'./'}).then(reg=>", "navigator.serviceWorker.getRegistration('./').then(r=>r||Promise.reject('pas encore de service worker')).then(reg=>")
 open(D + '/index.html', 'w').write(h)
