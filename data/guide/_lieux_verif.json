@@ -3347,12 +3347,11 @@
     50.66681,
     3.10682
    ],
-   "vu": "2026-12-23",
+   "vu": "2026-12-24",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "35 Rue de l'Herrengrie, Marcq-en-Barœul",
-   "sig": "Danse Création|50.66681|3.10682",
-   "note": "23/12/2026 : adresse toujours introuvable (absente du guide des pratiques artistiques de Marcq) ; point non modifié"
+   "sig": "Danse Création|50.66681|3.10682"
   },
   "equestre_marcq": {
    "nom": "Centre équestre régional René-Dujardin",
@@ -4253,12 +4252,11 @@
     50.619,
     3.068
    ],
-   "vu": "2026-12-23",
+   "vu": "2026-12-24",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "38 Rue Fénelon, Lille",
-   "sig": "L'Impérial|50.61900|3.06800",
-   "note": "23/12/2026 : aucune adresse officielle trouvée pour L'Impérial, rue Fénelon ; point non modifié"
+   "sig": "L'Impérial|50.61900|3.06800"
   },
   "nulille": {
    "nom": "Nū",
@@ -4324,12 +4322,11 @@
     50.72,
     3.15
    ],
-   "vu": "2026-12-23",
+   "vu": "2026-12-24",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "1 2 3 soleil, Rue d'Austerlitz, Tourcoing",
-   "sig": "Matériaux Authentiques|50.72000|3.15000",
-   "note": "23/12/2026 : adresse officielle 13 rue Michel-Raillard, Tourcoing (opalis.eu) ; point actuel arrondi (50.72, 3.15), rue d'Austerlitz : à corriger dès qu'un point GPS sourcé sera trouvé"
+   "sig": "Matériaux Authentiques|50.72000|3.15000"
   },
   "bulle": {
    "nom": "La Bulle Café",
@@ -12907,7 +12904,7 @@
     48.874,
     2.244
    ],
-   "vu": "2026-12-23",
+   "vu": "2026-12-24",
    "osm": [
     "Château de Bagatelle",
     48.871738,
@@ -12919,8 +12916,7 @@
    "score": 0.5,
    "etat": "à vérifier",
    "raison": "plusieurs lieux possibles",
-   "sig": "Manoir de Bagatelle|48.87400|2.24400",
-   "note": "23/12/2026 : lieu de la soirée non identifié avec certitude (« Manoir de Bagatelle » ; le Château de Bagatelle est route de Sèvres à Neuilly, Bois de Boulogne, parisjetaime.com) ; point non modifié"
+   "sig": "Manoir de Bagatelle|48.87400|2.24400"
   },
   "p_nv_wagram": {
    "nom": "Pavillon Wagram",
@@ -13073,7 +13069,7 @@
     48.838,
     2.378
    ],
-   "vu": "2026-12-23",
+   "vu": "2026-12-24",
    "osm": [
     "Le Bateau phare",
     48.833386,
@@ -13085,8 +13081,7 @@
    "score": 0.5,
    "etat": "à vérifier",
    "raison": "plusieurs lieux possibles",
-   "sig": "Bateau L'Événement, quai de Bercy|48.83800|2.37800",
-   "note": "23/12/2026 : bateau à quai mobile (quai de Bercy selon abcsalles.com, quai Saint-Bernard selon privateaser.com) ; point non modifié"
+   "sig": "Bateau L'Événement, quai de Bercy|48.83800|2.37800"
   },
   "p_nv_henjo": {
    "nom": "Péniche Henjo, quai de la Tournelle",
@@ -15465,7 +15460,7 @@
     48.614,
     7.756
    ],
-   "vu": "2026-12-23",
+   "vu": "2026-12-24",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "8 Rue de la Marne, Bischheim",
@@ -17099,12 +17094,11 @@
     43.621,
     1.48
    ],
-   "vu": "2026-12-23",
+   "vu": "2026-12-24",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Allée Suzanne Deilhes-Sorano, Toulouse",
-   "sig": "O Club by Charleston|43.62100|1.48000",
-   "note": "23/12/2026 : aucune adresse publiée trouvée (xceed.me, nightflow.com : « près du métro » seulement) ; point non modifié"
+   "sig": "O Club by Charleston|43.62100|1.48000"
   },
   "t_downtown": {
    "nom": "Downtown Factory",
@@ -17975,7 +17969,7 @@
     40.7121,
     -73.9623
    ],
-   "vu": "2026-12-23",
+   "vu": "2026-12-24",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "144 South 3rd Street, New York",
@@ -19623,7 +19617,7 @@
     40.7443,
     -73.9967
    ],
-   "vu": "2026-12-23",
+   "vu": "2026-12-24",
    "osm": [
     "Broadway Comedy Club",
     40.764457,
@@ -19635,8 +19629,7 @@
    "score": 0.67,
    "etat": "à vérifier",
    "raison": "plusieurs lieux possibles",
-   "sig": "Gotham Comedy Club|40.74430|-73.99670",
-   "note": "23/12/2026 : adresse officielle 208 West 23rd Street, entre 7e et 8e avenues (gothamcomedyclub.com) ; aucun point GPS sourcé trouvé, point non modifié"
+   "sig": "Gotham Comedy Club|40.74430|-73.99670"
   },
   "ny_aquarium": {
    "nom": "New York Aquarium",
@@ -19725,12 +19718,11 @@
     40.8733,
     -73.8942
    ],
-   "vu": "2026-12-23",
+   "vu": "2026-12-24",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Music Building, 2921 Paul Avenue, New York",
-   "sig": "Lehman College Art Gallery|40.87330|-73.89420",
-   "note": "23/12/2026 : adresse officielle 250 Bedford Park Blvd West, Fine Arts Building, Bronx (lehmangallery.org/visit) ; aucun point GPS sourcé, point non modifié"
+   "sig": "Lehman College Art Gallery|40.87330|-73.89420"
   },
   "ny_noguchi": {
    "nom": "The Noguchi Museum",
@@ -19919,7 +19911,7 @@
     40.7721,
     -73.9744
    ],
-   "vu": "2026-12-23",
+   "vu": "2026-12-24",
    "osm": [
     "Central Park",
     40.782773,
@@ -19973,7 +19965,7 @@
     40.73,
     -74.0003
    ],
-   "vu": "2026-12-23",
+   "vu": "2026-12-24",
    "osm": [
     "IND Sixth Avenue Line",
     40.732857,
@@ -19994,7 +19986,7 @@
     40.6694,
     -73.9422
    ],
-   "vu": "2026-12-23",
+   "vu": "2026-12-24",
    "osm": [
     "Eastern Parkway",
     40.669589,
