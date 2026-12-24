@@ -6,7 +6,7 @@ for f in os.listdir(S):
     if f.endswith(('.png', '.svg', '.js', '.json')) and f != 'sw.js': shutil.copy(f'{S}/{f}', D)
 def R(s, a, b, n=1):
     assert s.count(a) >= n, a[:90]; return s.replace(a, b)
-VJ, VS = 5, 'v5'
+VJ, VS = 6, 'v6'
 # --- page
 h = open(S + '/index.html').read()
 h = R(h, '<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="robots" content="noindex,nofollow">')
@@ -15,9 +15,17 @@ assert "k='annoeullin-plus'" in h
 h = R(h, '</body>', f'''<script>(function(){{var f="complete";try{{var q=new URLSearchParams(location.search).get("formule");if(q==="ville"||q==="complete"){{sessionStorage.setItem("mva_formule",q)}}f=sessionStorage.getItem("mva_formule")||f}}catch(e){{}}window.MV_FORMULE=f}})()</script>
 <script src="maville.js?v={VJ}" defer></script>
 </body>''')
+h = R(h, '<script src="maville.js?v=', '<script src="notif.js?v=1" defer></script>\n<script src="maville.js?v=')
+# le service worker est enregistré par OneSignal (même fichier sw.js, avec ses paramètres) : l'appli ne l'enregistre pas elle-même
+h = R(h, "navigator.serviceWorker.register('sw.js',{scope:'./'}).then(reg=>", "navigator.serviceWorker.getRegistration('./').then(r=>r||Promise.reject('pas encore de service worker')).then(reg=>")
 open(D + '/index.html', 'w').write(h)
-s = open(S + '/sw.js').read()
-s = re.sub(r"const V='aac-v\d+'.*", f"const V='aap-{VS}';const CORE=['./','./index.html','./config.js','./manifest.json','./icon-192.png','./icon-512.png','./apple-touch-icon.png','./favicon-32.png','./beffroi.svg','./ajouts.json','./maville.js'];", s, count=1).replace("'aac-'", "'aap-'").replace('live|ajouts|annonces|selection', 'live|ajouts|annonces|selection|transport|services')
+# --- notifications : appli OneSignal propre à Annœullin
+o = open('dunkerque-plus/notif.js').read()
+o = R(o, '31508742-3c0b-44d1-b0d6-670c772b4aa6', 'f5a141d4-6afa-46b7-a5ba-00f412d9aa22').replace('dunkerque-plus', 'annoeullin-plus').replace('Dunkerque', 'Annœullin')
+assert 'unkerque' not in o
+open(D + '/notif.js', 'w').write(o)
+s = "try{importScripts('https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js')}catch(e){}\n" + open(S + '/sw.js').read()
+s = re.sub(r"const V='aac-v\d+'.*", f"const V='aap-{VS}';const CORE=['./','./index.html','./config.js','./manifest.json','./icon-192.png','./icon-512.png','./apple-touch-icon.png','./favicon-32.png','./beffroi.svg','./ajouts.json','./maville.js','./notif.js'];", s, count=1).replace("'aac-'", "'aap-'").replace('live|ajouts|annonces|selection', 'live|ajouts|annonces|selection|transport|services')
 assert "startsWith('aap-')" in s and s.count('const CORE') == 1
 open(D + '/sw.js', 'w').write(s)
 m = json.load(open(S + '/manifest.json')); m['name'] = 'AnnoeullinInTheAir – Ma ville (démo)'

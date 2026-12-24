@@ -453,7 +453,7 @@ if(!prof)setTimeout(()=>openProf(),400);
 if('serviceWorker' in navigator){/* Mise à jour automatique : vérifie une nouvelle version à chaque retour sur l'appli et recharge la page quand elle est installée (sauf pendant une saisie). */
  const had=!!navigator.serviceWorker.controller;let rel=false;
  navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!had||rel)return;const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))return;rel=true;location.reload()});
- window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js',{scope:'./'}).then(reg=>{const up=()=>{try{reg.update()}catch(e){}};document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')up()});window.addEventListener('pageshow',e=>{if(e.persisted)up()});setInterval(up,30*60*1000)}).catch(e=>console.warn('sw',e)))}
+ window.addEventListener('load',()=>navigator.serviceWorker.getRegistration('./').then(r=>r||Promise.reject('pas encore de service worker')).then(reg=>{const up=()=>{try{reg.update()}catch(e){}};document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')up()});window.addEventListener('pageshow',e=>{if(e.persisted)up()});setInterval(up,30*60*1000)}).catch(e=>console.warn('sw',e)))}
 </script>
 <script>/* Recherche par mot clé : titre (5 langues), lieu, commune, prix, type ; sans accents ni majuscules ; 60 prochains jours, commune et rayon « Pas loin ». Bloc identique dans toutes les applis. */
 (function(){const N=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
@@ -541,6 +541,7 @@ if(document.readyState!=='loading')go();else document.addEventListener('DOMConte
 <!-- /PARTAGE -->
 <script src="https://app.metropoleintheair.com/data/sport/sport.js" defer></script>
 <script>(function(){var f="complete";try{var q=new URLSearchParams(location.search).get("formule");if(q==="ville"||q==="complete"){sessionStorage.setItem("mva_formule",q)}f=sessionStorage.getItem("mva_formule")||f}catch(e){}window.MV_FORMULE=f})()</script>
-<script src="maville.js?v=5" defer></script>
+<script src="notif.js?v=1" defer></script>
+<script src="maville.js?v=6" defer></script>
 </body>
 </html>
