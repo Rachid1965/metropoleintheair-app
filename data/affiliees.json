@@ -378,6 +378,25 @@
    "sources": [
     "édition Bruxelles du guide MetropoleInTheAir (data/guide/bruxelles.json)"
    ]
+  },
+  {
+   "cle": "biarritz",
+   "nom": "BiarritzInTheAir",
+   "adresse": "https://app.metropoleintheair.com/biarritz/ (provisoire, 24/12/2026 ; prévue : https://biarritz.metropoleintheair.com)",
+   "depot": "Rachid1965/metropoleintheair-app, dossier biarritz/ (provisoire)",
+   "donnees": "biarritz",
+   "commune": "Biarritz",
+   "rayon_km": 26,
+   "sources": [
+    "DATAtourisme",
+    "OpenAgenda (Pays basque)",
+    "Gare du Midi, Atabal, Théâtre du Casino municipal (Biarritz)",
+    "Salle Lauga, Théâtre Michel-Portal, La Luna Negra (Bayonne)",
+    "Théâtre Quintaou, Écuries de Baroja (Anglet)",
+    "Scène nationale du Sud-Aquitain",
+    "Malandain Ballet Biarritz",
+    "guide-du-paysbasque.com, tourisme64.com, jds.fr : pour repérer, vérifier chez l'organisateur"
+   ]
   }
  ]
 }

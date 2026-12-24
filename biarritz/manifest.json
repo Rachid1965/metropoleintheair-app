@@ -1,0 +1,30 @@
+{
+ "name": "BiarritzInTheAir",
+ "short_name": "BiarritzInTheAir",
+ "description": "Les sorties de Biarritz et de la côte basque, en 5 langues",
+ "lang": "fr",
+ "start_url": "./?source=app",
+ "scope": "./",
+ "id": "./",
+ "display": "standalone",
+ "background_color": "#0b4f93",
+ "theme_color": "#0b4f93",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
