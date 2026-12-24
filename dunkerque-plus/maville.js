@@ -105,7 +105,7 @@ function show(){sec.querySelectorAll('.mvT button').forEach(function(b){b.classL
 function loadAnn(){function fic(){return fetch(ANN).then(function(r){return r.ok?r.json():{}}).catch(function(){return {}})}
  (GAS?fetch(GAS+'?t='+Date.now()).then(function(r){return r.json()}).then(function(j){if(!j||(!j.alertes&&!j.actus))throw 0;return j}).catch(fic):fic()).then(function(j){ANNS=j||{};drawAl();if(cur==='act')drawAct()})}
 function tr(o){if(!o)return '';if(typeof o==='string')return o;return o[lg()]||o.fr||''}
-function drawAl(){var now=new Date().toISOString().slice(0,16),l=(ANNS&&ANNS.alertes||[]).filter(function(a){return a.actif!==false&&(!a.du||a.du<=now)&&(!a.au||a.au>=now)});
+function drawAl(){var d0=new Date(),now=new Date(d0.getTime()-d0.getTimezoneOffset()*60000).toISOString().slice(0,16),l=(ANNS&&ANNS.alertes||[]).filter(function(a){return a.actif!==false&&(!a.du||a.du<=now)&&(!a.au||a.au>=now)});
  var a=l[0];if(!a){al.style.display='none';return}
  try{if(sessionStorage.getItem('mvAl_'+a.id))return}catch(e){}
  al.className=a.niveau==='orange'?'o':a.niveau==='jaune'?'j':'';al.innerHTML='<b>'+esc(tr(a.titre))+'</b>'+esc(tr(a.texte))+(a.lien?' <a href="'+esc(a.lien)+'" target="_blank" rel="noopener" style="color:inherit;font-weight:700">↗</a>':'')+'<button type="button" aria-label="'+t('fermer')+'">✕</button>';al.style.display='block';
