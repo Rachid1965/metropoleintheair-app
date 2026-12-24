@@ -1,0 +1,13 @@
+{
+ "_info": "Démo « Ma ville » de Dunkerque : bandeau d'alerte et actualités saisis à la main. En service, ils seraient fournis par la Ville / la CUD.",
+ "alertes": [
+  {"id": "demo-1", "actif": true, "niveau": "orange", "du": "2026-12-24T00:00", "au": "2027-01-31T23:59",
+   "titre": {"fr": "Exemple d'alerte (démo)", "en": "Sample alert (demo)", "nl": "Voorbeeld van een waarschuwing (demo)", "de": "Beispiel einer Warnung (Demo)", "es": "Ejemplo de alerta (demo)"},
+   "texte": {"fr": "Ici, la mairie affiche une alerte : travaux, route fermée, tempête, coupure d'eau… Visible par tous, en 5 langues.", "en": "Here the town hall shows an alert: roadworks, closed road, storm, water cut… Seen by everyone, in 5 languages.", "nl": "Hier toont het stadhuis een waarschuwing: werken, afgesloten weg, storm, wateronderbreking… Voor iedereen zichtbaar, in 5 talen.", "de": "Hier zeigt das Rathaus eine Warnung an: Bauarbeiten, Straßensperrung, Sturm, Wasserausfall… Für alle sichtbar, in 5 Sprachen.", "es": "Aquí el ayuntamiento muestra una alerta: obras, calle cortada, tormenta, corte de agua… Visible para todos, en 5 idiomas."}}
+ ],
+ "actus": [
+  {"date": "2026-12-24", "source": "démo",
+   "titre": {"fr": "Exemple d'actualité (démo)", "en": "Sample news item (demo)", "nl": "Voorbeeld van een nieuwsbericht (demo)", "de": "Beispielmeldung (Demo)", "es": "Ejemplo de noticia (demo)"},
+   "texte": {"fr": "En service, les actualités de la Ville et de la CUD s'affichent ici automatiquement, à partir d'un flux fourni par la collectivité.", "en": "In service, news from the City and the CUD appears here automatically, from a feed provided by the local authority.", "nl": "In gebruik verschijnt het nieuws van de stad en de CUD hier automatisch, via een feed van de overheid.", "de": "Im Betrieb erscheinen hier automatisch die Neuigkeiten der Stadt und der CUD, über einen Feed der Verwaltung.", "es": "En servicio, las noticias de la ciudad y de la CUD aparecen aquí automáticamente, a partir de un flujo facilitado por la administración."}}
+ ]
+}
