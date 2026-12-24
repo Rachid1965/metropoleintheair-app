@@ -2,6 +2,7 @@
 (function(){
 'use strict';
 var HUB='https://app.metropoleintheair.com',TR=HUB+'/data/transport/dunkerque',RT='https://gtfs.bus-tracker.fr/gtfs-rt/dunkerque/',ANN=HUB+'/data/annonces/dunkerque-plus.json?t='+Date.now();
+var GAS='https://script.google.com/macros/s/AKfycbyGNOEDKj1JVKk47_Gn5YK5wxc9kTmdZgY9qIVQZR6jlzIgsBS8Kd5t_J0hm1i0akcX/exec';/* web app Google Apps Script : annonces de la mairie + signalements avec photo */
 var W3K='09d4d30a-9031-46b8-bd32-2218b05c0e62';
 function lg(){return String(document.documentElement.lang||'fr').slice(0,2)}
 var D={
@@ -101,7 +102,8 @@ function draw(){
 }
 function show(){sec.querySelectorAll('.mvT button').forEach(function(b){b.classList.toggle('on',b.dataset.p===cur)});sec.querySelectorAll('.mvP').forEach(function(p){p.classList.toggle('on',p.id==='mvP_'+cur)})}
 /* ---------- alertes et actualités ---------- */
-function loadAnn(){fetch(ANN).then(function(r){return r.ok?r.json():{}}).then(function(j){ANNS=j||{};drawAl();if(cur==='act')drawAct()}).catch(function(){ANNS={}})}
+function loadAnn(){function fic(){return fetch(ANN).then(function(r){return r.ok?r.json():{}}).catch(function(){return {}})}
+ (GAS?fetch(GAS+'?t='+Date.now()).then(function(r){return r.json()}).then(function(j){if(!j||(!j.alertes&&!j.actus))throw 0;return j}).catch(fic):fic()).then(function(j){ANNS=j||{};drawAl();if(cur==='act')drawAct()})}
 function tr(o){if(!o)return '';if(typeof o==='string')return o;return o[lg()]||o.fr||''}
 function drawAl(){var now=new Date().toISOString().slice(0,16),l=(ANNS&&ANNS.alertes||[]).filter(function(a){return a.actif!==false&&(!a.du||a.du<=now)&&(!a.au||a.au>=now)});
  var a=l[0];if(!a){al.style.display='none';return}
@@ -176,8 +178,10 @@ function bindSig(){var b=document.getElementById('mvPos');if(!b)return;
  document.getElementById('mvGo').onclick=function(){var th=document.getElementById('mvTh').value,ds=document.getElementById('mvDs').value.trim(),res=document.getElementById('mvRes');
   if(th===''||ds.length<3){res.innerHTML='<div class="mvKo">'+t('manque')+'</div>';return}
   var T=THEMES[+th],btn=this;btn.disabled=true;
-  var body={access_key:W3K,subject:'[Démo Dunkerque] Signalement : '+T[1],from_name:'DunkerqueInTheAir (démo Ma ville)',Theme:T[1],Description:ds,Position:POS?POS[0]+', '+POS[1]+' (± '+POS[2]+' m) https://www.openstreetmap.org/?mlat='+POS[0]+'&mlon='+POS[1]+'#map=18/'+POS[0]+'/'+POS[1]:'non indiquée',Photo:PHOTO?'jointe dans l\'appli (non transmise dans la démo)':'aucune',Email:document.getElementById('mvEm').value||'non indiqué',Langue:lg()};
-  fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(body)}).then(function(r){return r.json()}).then(function(j){btn.disabled=false;if(j&&j.success){res.innerHTML='<div class="mvOk">'+t('merci')+'</div>';document.getElementById('mvDs').value='';POS=null;PHOTO=null;document.getElementById('mvPo').innerHTML='';document.getElementById('mvPh').innerHTML='';try{window.goatcounter&&goatcounter.count({path:'signalement-dunkerque-plus',event:true})}catch(e){}}else res.innerHTML='<div class="mvKo">Erreur – <a href="https://signalements.cud.fr/" target="_blank" rel="noopener">signalements.cud.fr</a></div>'}).catch(function(){btn.disabled=false;res.innerHTML='<div class="mvKo">Erreur réseau – <a href="https://signalements.cud.fr/" target="_blank" rel="noopener">signalements.cud.fr</a></div>'})}}
+  var body={access_key:W3K,subject:'[Démo Dunkerque] Signalement : '+T[1],from_name:'DunkerqueInTheAir (démo Ma ville)',Theme:T[1],Description:ds,Position:POS?POS[0]+', '+POS[1]+' (± '+POS[2]+' m) https://www.openstreetmap.org/?mlat='+POS[0]+'&mlon='+POS[1]+'#map=18/'+POS[0]+'/'+POS[1]:'non indiquée',Photo:PHOTO?'jointe dans l\'appli (envoi de secours sans photo)':'aucune',Email:document.getElementById('mvEm').value||'non indiqué',Langue:lg()};
+  var envoi=function(){return fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(body)}).then(function(r){return r.json()})};
+  var g=GAS?fetch(GAS,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({theme:T[1],description:ds,lat:POS?POS[0]:'',lon:POS?POS[1]:'',acc:POS?POS[2]:'',photo:PHOTO||'',email:document.getElementById('mvEm').value||'',langue:lg()})}).then(function(r){return r.json()}).then(function(j){if(!j||!j.success)throw 0;return j}).catch(envoi):envoi();
+  g.then(function(j){btn.disabled=false;if(j&&j.success){res.innerHTML='<div class="mvOk">'+t('merci')+'</div>';document.getElementById('mvDs').value='';POS=null;PHOTO=null;document.getElementById('mvPo').innerHTML='';document.getElementById('mvPh').innerHTML='';try{window.goatcounter&&goatcounter.count({path:'signalement-dunkerque-plus',event:true})}catch(e){}}else res.innerHTML='<div class="mvKo">Erreur – <a href="https://signalements.cud.fr/" target="_blank" rel="noopener">signalements.cud.fr</a></div>'}).catch(function(){btn.disabled=false;res.innerHTML='<div class="mvKo">Erreur réseau – <a href="https://signalements.cud.fr/" target="_blank" rel="noopener">signalements.cud.fr</a></div>'})}}
 if(!MODE&&FORM!=='ville'&&lg()!=='fr'){MODE='visiteur';try{localStorage.setItem('mv_mode','visiteur')}catch(e){}window.MV_MODE=MODE}
 place();draw();loadAnn();
 function sous(){if(FORM!=='ville')return;var w=document.createTreeWalker(document.querySelector('header'),NodeFilter.SHOW_TEXT),n;while(n=w.nextNode()){if(/sorties|outings|uitjes|Ausflüge|salidas|what|Dunkirk|Dünkirchen|Duinkerke/i.test(n.nodeValue)&&n.parentElement.tagName!=='B'&&n.nodeValue.length>15){n.nodeValue=t('sous');break}}}sous();new MutationObserver(function(){setTimeout(sous,30)}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
