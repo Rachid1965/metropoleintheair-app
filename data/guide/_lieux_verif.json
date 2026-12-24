@@ -20489,6 +20489,26 @@
    "score": 0.5,
    "etat": "ok",
    "sig": "St. George Theatre|40.64200|-74.07700"
+  },
+  "ny_coneyusa": {
+   "nom": "Coney Island USA",
+   "quartier": "coney",
+   "point": [
+    40.5753,
+    -73.9797
+   ],
+   "vu": "2026-12-24",
+   "osm": [
+    "Coney Island Cyclone",
+    40.574568,
+    -73.977703,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 187,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Coney Island USA|40.57530|-73.97970"
   }
  }
 }
