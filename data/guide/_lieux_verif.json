@@ -17990,8 +17990,8 @@
     -73.9623
    ],
    "vu": "2026-12-24",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (2026-12-24) : 353 Bedford Avenue, Brooklyn (hôtel Moxy Williamsburg, entrée sur Bedford Avenue ; tagvenue.com, ra.co) ; le point est au 144 South 3rd Street, même pâté de maisons",
    "au_point": "144 South 3rd Street, New York",
    "sig": "Jolene|40.71210|-73.96230"
   },
@@ -19649,7 +19649,8 @@
    "score": 0.67,
    "etat": "à vérifier",
    "raison": "plusieurs lieux possibles",
-   "sig": "Gotham Comedy Club|40.74430|-73.99670"
+   "sig": "Gotham Comedy Club|40.74430|-73.99670",
+   "note": "24/12 : adresse officielle 208 West 23rd Street, entre 7e et 8e avenues (gothamcomedyclub.com/about) ; point actuel sur ce tronçon de rue, mais aucun point GPS sourcé"
   },
   "ny_aquarium": {
    "nom": "New York Aquarium",

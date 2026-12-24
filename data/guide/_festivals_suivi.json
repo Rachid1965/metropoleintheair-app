@@ -34,5 +34,11 @@
 "toulouse|Cinéminots":{"vu":"2026-12-23","etat":"pas_de_dates","note":"seule l'édition 2026 (22 – 26/04, Studio 7 d'Auzielle et ABC) est publiée"},
 "bordeaux|Chahuts":{"vu":"2026-12-23","etat":"pas_de_dates","note":"pas de dates 2027 trouvées (pages d'éditions passées seulement)"},
 "limoges|Festival Coquelicontes":{"vu":"2026-12-23","etat":"pas_de_dates","note":"pas de dates 2027 trouvées (programmes d'éditions passées)"},
-"lille|Blues en mars":{"vu":"2026-12-23","etat":"pas_de_dates","note":"pas de dates 2027 trouvées (édition 2026 seulement)"}
+"lille|Blues en mars":{"vu":"2026-12-23","etat":"pas_de_dates","note":"pas de dates 2027 trouvées (édition 2026 seulement)"},
+"paris|Art Paris Art Fair":{"vu":"2026-12-24","etat":"ajoute","note":"1 – 4/04/2027, Grand Palais (artparis.fr) ; prix non publiés"},
+"toulouse|Le Printemps du rire":{"vu":"2026-12-24","etat":"ajoute","note":"5/03 – 3/04/2027, divers lieux (toulouse-tourisme.com) ; ligne unique au Capitole, prix selon spectacle"},
+"paris|Faits d'hiver":{"vu":"2026-12-24","etat":"deja_present","note":"janvier – février 2027, déjà dans le flux automatique (Que faire à Paris)"},
+"lyon|Quais du polar":{"vu":"2026-12-24","etat":"deja_present","note":"2 – 4/04/2027, déjà dans le guide et le flux"},
+"montpellier|Le Printemps des comédiens":{"vu":"2026-12-24","etat":"deja_present","note":"dès le 28/05/2027, déjà dans le guide (Domaine d'O)"},
+"bordeaux|Les Fous Rires de Bordeaux":{"vu":"2026-12-24","etat":"deja_present","note":"mars 2027, déjà dans le guide (soirées des 17 – 19/03…)"}
 }
