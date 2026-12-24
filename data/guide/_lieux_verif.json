@@ -19921,8 +19921,8 @@
    ],
    "ecart_m": 1410,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (2026-12-24) : point dans Central Park, au niveau de The Mall / Bethesda Terrace (72e rue) ; l'écart avec OSM vient du centre du parc",
    "sig": "Central Park|40.77210|-73.97440"
   },
   "ny_javits": {
@@ -19975,8 +19975,8 @@
    ],
    "ecart_m": 319,
    "score": 0.5,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (2026-12-24) : point sur Sixth Avenue à hauteur de West 8th Street (Greenwich Village), parcours de la Village Halloween Parade",
    "sig": "Sixth Avenue (Village)|40.73000|-74.00030"
   },
   "ny_epk": {
@@ -19996,8 +19996,8 @@
    ],
    "ecart_m": 260,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (2026-12-24) : point sur Eastern Parkway près de Kingston Avenue (Crown Heights), parcours de la West Indian Day Parade",
    "sig": "Eastern Parkway|40.66940|-73.94220"
   },
   "ny_macys": {
