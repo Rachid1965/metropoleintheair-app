@@ -6,7 +6,7 @@ for f in os.listdir(S):
     if f.endswith(('.png', '.svg', '.js', '.json')) and f != 'sw.js': shutil.copy(f'{S}/{f}', D)
 def R(s, a, b, n=1):
     assert s.count(a) >= n, a[:90]; return s.replace(a, b)
-VJ, VS = 3, 'v3'
+VJ, VS = 4, 'v4'
 # --- page
 h = open(S + '/index.html').read()
 h = R(h, '<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="robots" content="noindex,nofollow">')
@@ -33,7 +33,7 @@ def D5(k, l):  # remplace une ligne de textes en 5 langues
     global v
     v, n = re.subn(r"(?m)^ " + k + r":\[.*\],?$", lambda _: ' ' + k + ':' + json.dumps(l, ensure_ascii=False) + ',', v); assert n == 1, k
 D5('gratuit', ['Arrêts ilévia à Annœullin et autour : Don, Sainghin, Bauvin, Provin, Seclin…', 'ilévia stops in Annœullin and nearby: Don, Sainghin, Bauvin, Provin, Seclin…', 'ilévia-haltes in Annœullin en omgeving: Don, Sainghin, Bauvin, Provin, Seclin…', 'ilévia-Haltestellen in Annœullin und Umgebung: Don, Sainghin, Bauvin, Provin, Seclin…', 'Paradas ilévia en Annœullin y alrededores: Don, Sainghin, Bauvin, Provin, Seclin…'])
-D5('cherche', ["Nom de l'arrêt (ex. : Mairie, Gare de Don…)", 'Stop name (e.g. Mairie, Gare de Don…)', 'Naam van de halte (bv. Mairie, Gare de Don…)', 'Haltestelle (z. B. Mairie, Gare de Don…)', 'Nombre de la parada (p. ej. Mairie, Gare de Don…)'])
+D5('cherche', ["Nom de l'arrêt (ex. : Annœullin, Gare…)", 'Stop name (e.g. Annœullin, Gare…)', 'Naam van de halte (bv. Annœullin, Gare…)', 'Haltestelle (z. B. Annœullin, Gare…)', 'Nombre de la parada (p. ej. Annœullin, Gare…)'])
 D5('src', ['Horaires et temps réel : ilévia – Métropole européenne de Lille (données ouvertes).', 'Timetables and live data: ilévia – Lille European Metropolis (open data).', 'Dienstregeling en live: ilévia – Métropole européenne de Lille (open data).', 'Fahrpläne und Echtzeit: ilévia – Métropole européenne de Lille (offene Daten).', 'Horarios y tiempo real: ilévia – Métropole européenne de Lille (datos abiertos).'])
 D5('cud', ['Ou directement sur le site de la mairie ↗', 'Or directly on the town hall website ↗', 'Of rechtstreeks op de site van het gemeentehuis ↗', 'Oder direkt auf der Website des Rathauses ↗', 'O directamente en la web del ayuntamiento ↗'])
 D5('demo', ['Démo : le signalement arrive chez InTheAir, sans la photo. En service, il irait directement à la mairie.', 'Demo: the report goes to InTheAir, without the photo. In service, it would go straight to the town hall.', 'Demo: de melding gaat naar InTheAir, zonder de foto. In gebruik gaat ze rechtstreeks naar het gemeentehuis.', 'Demo: Die Meldung geht an InTheAir, ohne das Foto. Im Betrieb ginge sie direkt ans Rathaus.', 'Demo: el aviso llega a InTheAir, sin la foto. En servicio, iría directamente al ayuntamiento.'])
@@ -58,6 +58,7 @@ HO = ['Lundi à jeudi : 8 h 30 – 12 h et 13 h 30 – 17 h. Vendredi : 13 h 30 
 v = R(v, " '<div class=\"mvP mvL\" id=\"mvP_app\">", " '<div class=\"mvP mvL\" id=\"mvP_mai\"><h4>🏛️ '+t('mai')+'</h4><div class=\"n\">🕒 '+esc(" + J(HO) + "[i])+'</div>'+MAI.map(function(x){return '<a href=\"tel:'+x[3].replace(/\\s/g,'')+'\"><span>'+x[0]+'</span><span style=\"font-size:14.5px\">'+esc(x[1])+(x[2]?'<br><small style=\"color:var(--muted)\">'+esc(x[2])+'</small>':'')+'</span><b style=\"margin-left:auto;white-space:nowrap\">'+x[3]+'</b></a>'}).join('')+'</div>'+\n '<div class=\"mvP mvL\" id=\"mvP_app\">")
 v = R(v, '.mvL a:after{content:"↗"', '#maville>summary .c:empty{display:none}#maville>summary:after{margin-left:auto}#mvP_mai a:after{content:"📞"!important;margin-left:6px!important}.mvL a:after{content:"↗"')
 v = R(v, "['sig','act','son','dem'].indexOf(cur)", "['sig','act','son','dem','mai'].indexOf(cur)")
+v = R(v, "function norm(s){return String(s).normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase()}", "function norm(s){return String(s).normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/œ/g,'oe')}")
 reste = [v[max(0, x.start()-40):x.end()+40] for x in re.finditer(r"[Dd]unkerque(?!-plus/maville)|DK'?BUS|\bCUD\b|Malo", v)]
 print('restes :', reste)
 open(D + '/maville.js', 'w').write(v)

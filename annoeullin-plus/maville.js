@@ -14,7 +14,7 @@ var D={
  dem:['Démarches','Online services','Online diensten','Online-Dienste','Trámites'],
  app:['Autres applis','Other apps','Andere apps','Andere Apps','Otras apps'],
  gratuit:["Arrêts ilévia à Annœullin et autour : Don, Sainghin, Bauvin, Provin, Seclin…", "ilévia stops in Annœullin and nearby: Don, Sainghin, Bauvin, Provin, Seclin…", "ilévia-haltes in Annœullin en omgeving: Don, Sainghin, Bauvin, Provin, Seclin…", "ilévia-Haltestellen in Annœullin und Umgebung: Don, Sainghin, Bauvin, Provin, Seclin…", "Paradas ilévia en Annœullin y alrededores: Don, Sainghin, Bauvin, Provin, Seclin…"],
- cherche:["Nom de l'arrêt (ex. : Mairie, Gare de Don…)", "Stop name (e.g. Mairie, Gare de Don…)", "Naam van de halte (bv. Mairie, Gare de Don…)", "Haltestelle (z. B. Mairie, Gare de Don…)", "Nombre de la parada (p. ej. Mairie, Gare de Don…)"],
+ cherche:["Nom de l'arrêt (ex. : Annœullin, Gare…)", "Stop name (e.g. Annœullin, Gare…)", "Naam van de halte (bv. Annœullin, Gare…)", "Haltestelle (z. B. Annœullin, Gare…)", "Nombre de la parada (p. ej. Annœullin, Gare…)"],
  autour:['📍 Arrêts autour de moi','📍 Stops near me','📍 Haltes in de buurt','📍 Haltestellen in meiner Nähe','📍 Paradas cerca de mí'],
  prochains:['Prochains passages','Next departures','Volgende vertrekken','Nächste Abfahrten','Próximas salidas'],
  direct:['en direct','live','live','live','en directo'],
@@ -136,7 +136,7 @@ function loadStops(cb){if(STOPS){cb&&cb();return}Promise.all([fetch(TR+'/stops.j
 function badge(r){var x=ROUTES[r]||[r,'#1f4fa8','#fff'];return '<span class="ln" style="background:'+x[1]+';color:'+x[2]+'">'+esc(x[0])+'</span>'}
 function listStops(l){var d=document.getElementById('mvSl');d.innerHTML=l.slice(0,8).map(function(s,k){return '<div class="mvS" data-k="'+STOPS.indexOf(s)+'"><b>'+esc(nom(s.n))+'</b>'+(s.dist!=null?' <small style="display:inline">· '+(s.dist<1000?Math.round(s.dist/10)*10+' m':(s.dist/1000).toFixed(1)+' km')+'</small>':'')+'<small>'+Object.keys(s.l).sort(function(a,b){return (ROUTES[a]||[a])[0].localeCompare((ROUTES[b]||[b])[0],'fr',{numeric:true})}).map(badge).join('')+'</small></div>'}).join('');
  d.querySelectorAll('.mvS').forEach(function(e){e.onclick=function(){openStop(STOPS[+e.dataset.k])}})}
-function norm(s){return String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function norm(s){return String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/œ/g,'oe')}
 function bindBus(){var q=document.getElementById('mvQ');if(!q)return;q.oninput=function(){var v=norm(q.value.trim());if(v.length<2){document.getElementById('mvSl').innerHTML='';return}loadStops(function(){listStops(STOPS.filter(function(s){return norm(s.n).indexOf(v)>=0}).map(function(s){s.dist=null;return s}))})};
  document.getElementById('mvGeo').onclick=function(){navigator.geolocation&&navigator.geolocation.getCurrentPosition(function(p){loadStops(function(){var la=p.coords.latitude,lo=p.coords.longitude;STOPS.forEach(function(s){var dx=(s.lon-lo)*111320*Math.cos(la*Math.PI/180),dy=(s.lat-la)*110540;s.dist=Math.sqrt(dx*dx+dy*dy)});listStops(STOPS.slice().sort(function(a,b){return a.dist-b.dist}))})},function(){},{enableHighAccuracy:true,timeout:10000})}}
 /* GTFS-RT : petit lecteur protobuf (trip_id -> retard/heure par arrêt) */

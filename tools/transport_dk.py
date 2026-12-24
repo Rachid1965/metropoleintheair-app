@@ -64,7 +64,7 @@ if CADRE:  # commune ajoutée au nom de l'arrêt (plusieurs « Mairie » dans le
     for sid, s in stops.items():
         x, y = float(s['stop_lon']), float(s['stop_lat'])
         n = next((n for n, R in COM if any(dans(x, y, r) for r in R)), '')
-        if n and n.lower() not in s['stop_name'].lower(): NOMS[sid] = s['stop_name'] + ' (' + n + ')'
+        if n and n.lower().replace('œ', 'oe') not in s['stop_name'].lower().replace('œ', 'oe'): NOMS[sid] = s['stop_name'] + ' (' + n + ')'
 L = []
 for sid, s in stops.items():
     if CADRE and not lignes[sid]: continue
