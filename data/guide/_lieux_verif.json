@@ -9591,6 +9591,26 @@
    "score": 1.0,
    "etat": "ok",
    "sig": "Le Toboggan|45.76890|4.95584"
+  },
+  "ouest_decines": {
+   "nom": "Théâtre à l'Ouest",
+   "quartier": "decines",
+   "point": [
+    45.76826,
+    4.9798
+   ],
+   "vu": "2026-12-24",
+   "osm": [
+    "Théatre à l'Ouest",
+    45.766919,
+    4.980444,
+    "photon",
+    "Décines-Charpieu"
+   ],
+   "ecart_m": 157,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre à l'Ouest|45.76826|4.97980"
   }
  },
  "montpellier": {
