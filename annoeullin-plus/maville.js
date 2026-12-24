@@ -2,7 +2,7 @@
 (function(){
 'use strict';
 var HUB='https://app.metropoleintheair.com',TR=HUB+'/data/transport/annoeullin',RT='https://proxy.transport.data.gouv.fr/resource/ilevia-lille-gtfs-rt',ANN=HUB+'/data/annonces/annoeullin-plus.json?t='+Date.now();
-var GAS='';/* tableau Google de la mairie d'Annœullin : à créer (ne jamais pointer vers celui de Dunkerque) */
+var GAS='https://script.google.com/macros/s/AKfycbyl0OyBj4_U3AbMJtK2hViBZWT2fhtJJaZS9l0LQv3qZV657fevkI1XLsVDm6p9gkRf/exec';/* tableau Google d'Annœullin (ne jamais pointer vers celui de Dunkerque) */
 var W3K='09d4d30a-9031-46b8-bd32-2218b05c0e62';
 function lg(){return String(document.documentElement.lang||'fr').slice(0,2)}
 var D={
@@ -32,7 +32,7 @@ var D={
  env:['Envoyer le signalement','Send the report','Melding versturen','Meldung senden','Enviar'],
  cud:["Ou directement sur le site de la mairie ↗", "Or directly on the town hall website ↗", "Of rechtstreeks op de site van het gemeentehuis ↗", "Oder direkt auf der Website des Rathauses ↗", "O directamente en la web del ayuntamiento ↗"],
  merci:['Merci ! Votre signalement est bien envoyé.','Thank you! Your report has been sent.','Bedankt! Uw melding is verstuurd.','Danke! Ihre Meldung wurde gesendet.','¡Gracias! Su señalamiento ha sido enviado.'],
- demo:["Démo : le signalement arrive chez InTheAir, sans la photo. En service, il irait directement à la mairie.", "Demo: the report goes to InTheAir, without the photo. In service, it would go straight to the town hall.", "Demo: de melding gaat naar InTheAir, zonder de foto. In gebruik gaat ze rechtstreeks naar het gemeentehuis.", "Demo: Die Meldung geht an InTheAir, ohne das Foto. Im Betrieb ginge sie direkt ans Rathaus.", "Demo: el aviso llega a InTheAir, sin la foto. En servicio, iría directamente al ayuntamiento."],
+ demo:["Démo : le signalement arrive chez InTheAir. En service, il irait directement à la mairie.", "Demo: the report goes to InTheAir. In service, it would go straight to the town hall.", "Demo: de melding gaat naar InTheAir. In gebruik gaat ze rechtstreeks naar het gemeentehuis.", "Demo: Die Meldung geht an InTheAir. Im Betrieb ginge sie direkt ans Rathaus.", "Demo: el aviso llega a InTheAir. En servicio, iría directamente al ayuntamiento."],
  manque:['Choisissez un thème et décrivez le problème.','Choose a topic and describe the problem.','Kies een onderwerp en beschrijf het probleem.','Wählen Sie ein Thema und beschreiben Sie das Problem.','Elija un tema y describa el problema.'],
  rgpd:['Vos informations servent seulement à traiter ce signalement.','Your information is only used to handle this report.','Uw gegevens dienen alleen om deze melding te behandelen.','Ihre Angaben dienen nur der Bearbeitung dieser Meldung.','Sus datos solo sirven para tratar este aviso.'],
  son:['Sondage','Poll','Peiling','Umfrage','Encuesta'],

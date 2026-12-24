@@ -6,7 +6,7 @@ for f in os.listdir(S):
     if f.endswith(('.png', '.svg', '.js', '.json')) and f != 'sw.js': shutil.copy(f'{S}/{f}', D)
 def R(s, a, b, n=1):
     assert s.count(a) >= n, a[:90]; return s.replace(a, b)
-VJ, VS = 4, 'v4'
+VJ, VS = 5, 'v5'
 # --- page
 h = open(S + '/index.html').read()
 h = R(h, '<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="robots" content="noindex,nofollow">')
@@ -27,7 +27,7 @@ v = open('dunkerque-plus/maville.js').read()
 v = R(v, 'démo InTheAir pour Dunkerque', 'démo InTheAir pour Annœullin (fabriqué par tools/annoeullin_plus.py à partir de dunkerque-plus/maville.js)')
 v = R(v, "/data/transport/dunkerque'", "/data/transport/annoeullin'").replace("RT='https://gtfs.bus-tracker.fr/gtfs-rt/dunkerque/'", "RT='https://proxy.transport.data.gouv.fr/resource/ilevia-lille-gtfs-rt'")
 v = R(v, 'data/annonces/dunkerque-plus.json', 'data/annonces/annoeullin-plus.json')
-v = re.sub(r"var GAS='[^']*';/\*.*?\*/", "var GAS='';/* tableau Google de la mairie d'Annœullin : à créer (ne jamais pointer vers celui de Dunkerque) */", v)
+v = re.sub(r"var GAS='[^']*';/\*.*?\*/", "var GAS='https://script.google.com/macros/s/AKfycbyl0OyBj4_U3AbMJtK2hViBZWT2fhtJJaZS9l0LQv3qZV657fevkI1XLsVDm6p9gkRf/exec';/* tableau Google d'Annœullin (ne jamais pointer vers celui de Dunkerque) */", v)
 v = R(v, '/data/services/dunkerque.json', '/data/services/annoeullin.json').replace('[51.0343,2.3768]', '[50.5313,2.9340]').replace("'mv_mode'", "'mva_mode'").replace("'mv_vote_'", "'mva_vote_'").replace('dunkerque-plus', 'annoeullin-plus').replace('#eaf5f8', '#fdf6e6').replace('#eef4f6', '#f6efe6')
 def D5(k, l):  # remplace une ligne de textes en 5 langues
     global v
@@ -36,7 +36,7 @@ D5('gratuit', ['Arrêts ilévia à Annœullin et autour : Don, Sainghin, Bauvin,
 D5('cherche', ["Nom de l'arrêt (ex. : Annœullin, Gare…)", 'Stop name (e.g. Annœullin, Gare…)', 'Naam van de halte (bv. Annœullin, Gare…)', 'Haltestelle (z. B. Annœullin, Gare…)', 'Nombre de la parada (p. ej. Annœullin, Gare…)'])
 D5('src', ['Horaires et temps réel : ilévia – Métropole européenne de Lille (données ouvertes).', 'Timetables and live data: ilévia – Lille European Metropolis (open data).', 'Dienstregeling en live: ilévia – Métropole européenne de Lille (open data).', 'Fahrpläne und Echtzeit: ilévia – Métropole européenne de Lille (offene Daten).', 'Horarios y tiempo real: ilévia – Métropole européenne de Lille (datos abiertos).'])
 D5('cud', ['Ou directement sur le site de la mairie ↗', 'Or directly on the town hall website ↗', 'Of rechtstreeks op de site van het gemeentehuis ↗', 'Oder direkt auf der Website des Rathauses ↗', 'O directamente en la web del ayuntamiento ↗'])
-D5('demo', ['Démo : le signalement arrive chez InTheAir, sans la photo. En service, il irait directement à la mairie.', 'Demo: the report goes to InTheAir, without the photo. In service, it would go straight to the town hall.', 'Demo: de melding gaat naar InTheAir, zonder de foto. In gebruik gaat ze rechtstreeks naar het gemeentehuis.', 'Demo: Die Meldung geht an InTheAir, ohne das Foto. Im Betrieb ginge sie direkt ans Rathaus.', 'Demo: el aviso llega a InTheAir, sin la foto. En servicio, iría directamente al ayuntamiento.'])
+D5('demo', ['Démo : le signalement arrive chez InTheAir. En service, il irait directement à la mairie.', 'Demo: the report goes to InTheAir. In service, it would go straight to the town hall.', 'Demo: de melding gaat naar InTheAir. In gebruik gaat ze rechtstreeks naar het gemeentehuis.', 'Demo: Die Meldung geht an InTheAir. Im Betrieb ginge sie direkt ans Rathaus.', 'Demo: el aviso llega a InTheAir. En servicio, iría directamente al ayuntamiento.'])
 v = R(v, " fermer:['Fermer'", " mai:['La mairie','Town hall','Gemeentehuis','Rathaus','El ayuntamiento'],\n fermer:['Fermer'")
 SIG = 'https://demarchesenligne.annoeullin.fr/nous-signaler-un-probleme-0'
 v = v.replace('https://signalements.cud.fr/', SIG).replace('>signalements.cud.fr<', '>site de la mairie<').replace('[Démo Dunkerque]', '[Démo Annœullin]').replace('DunkerqueInTheAir (démo Ma ville)', 'AnnoeullinInTheAir (démo Ma ville)')
