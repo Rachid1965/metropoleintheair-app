@@ -86,7 +86,7 @@ var MODE=FORM==='ville'?'habitant':getMode();
 function setMode(m){MODE=m;try{localStorage.setItem('mv_mode',m)}catch(e){}window.MV_MODE=m;try{document.dispatchEvent(new CustomEvent('mvmode',{detail:m}))}catch(e){};place();draw();try{window.goatcounter&&goatcounter.count({path:'profil-'+m+'-dunkerque-plus',event:true})}catch(e){}}
 window.MV_MODE=MODE;
 function place(){var vis=MODE==='visiteur',a=document.getElementById(vis?'pour-vous':'chercher');if(!a)return;if(vis)a.insertAdjacentElement('afterend',sec);else a.parentNode.insertBefore(sec,a)}
-if(FORM==='ville'){var hs=document.createElement('style');hs.textContent='.hero h1,.hero p,#profTags,#btnProf,#ov,main>details.sec:not(#maville),#sport,.ouw{display:none!important}.hero{padding-bottom:12px}';document.head.appendChild(hs);try{document.querySelectorAll('main>details.sec').forEach(function(d){if(d.id!=='maville')d.style.display='none'})}catch(e){}}
+if(FORM==='ville'){var hs=document.createElement('style');hs.textContent='.hero h1,.hero p,#profTags,#btnProf,#ov,main>details.sec:not(#maville):not(#durable),#sport,.ouw{display:none!important}.hero{padding-bottom:12px}';document.head.appendChild(hs);try{document.querySelectorAll('main>details.sec').forEach(function(d){if(d.id!=='maville'&&d.id!=='durable')d.style.display='none'})}catch(e){}}
 var ANNS=null,STOPS=null,ROUTES=null,RTD=null,cur='',curStop=null;
 function draw(){
  var i=ix();

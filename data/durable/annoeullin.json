@@ -1,0 +1,168 @@
+{
+ "cle": "annoeullin",
+ "insee": "59011",
+ "dep": "59",
+ "services": "annoeullin",
+ "centre": [
+  50.5293,
+  2.9327
+ ],
+ "nb_decheteries": 2,
+ "maj": "2026-12-25",
+ "dechets": [
+  [
+   "🗓️",
+   {
+    "fr": "Jours de collecte à mon adresse (MEL)",
+    "en": "Collection days at my address (MEL)",
+    "nl": "Ophaaldagen op mijn adres (MEL)",
+    "de": "Abholtage an meiner Adresse (MEL)",
+    "es": "Días de recogida en mi dirección (MEL)"
+   },
+   "https://www.lillemetropole.fr/ramassage-jours-heures-bacs-poubelles",
+   {
+    "fr": "Et les points d'apport volontaire les plus proches",
+    "en": "And the nearest drop-off points",
+    "nl": "En de dichtstbijzijnde inzamelpunten",
+    "de": "Und die nächsten Sammelstellen",
+    "es": "Y los puntos de depósito más cercanos"
+   }
+  ],
+  [
+   "🛋️",
+   {
+    "fr": "Encombrants : prendre rendez-vous (MEL)",
+    "en": "Bulky waste: book a pick-up (MEL)",
+    "nl": "Grofvuil: afspraak maken (MEL)",
+    "de": "Sperrmüll: Termin buchen (MEL)",
+    "es": "Voluminosos: pedir cita (MEL)"
+   },
+   "https://form.publidata.io/7Rwwcp0Okx"
+  ],
+  [
+   "🔎",
+   {
+    "fr": "Trier mes déchets : quelle poubelle ?",
+    "en": "Sorting my waste: which bin?",
+    "nl": "Afval sorteren: welke bak?",
+    "de": "Müll trennen: welche Tonne?",
+    "es": "Separar mis residuos: ¿qué contenedor?"
+   },
+   "https://www.lillemetropole.fr/trier-mes-dechets"
+  ],
+  [
+   "🪱",
+   {
+    "fr": "Composteur individuel de la MEL (18 €) ou composteur partagé",
+    "en": "MEL home composter (€18) or shared composter",
+    "nl": "Compostbak van de MEL (18 €) of gedeelde compostbak",
+    "de": "Komposter der MEL (18 €) oder Gemeinschaftskomposter",
+    "es": "Compostador de la MEL (18 €) o compostador compartido"
+   },
+   "https://www.lillemetropole.fr/composter-et-reduire-ses-biodechets"
+  ],
+  [
+   "🔧",
+   {
+    "fr": "Faire réparer plutôt que jeter : réparateurs près de chez moi (ADEME)",
+    "en": "Repair instead of throwing away: repairers near me (ADEME)",
+    "nl": "Repareren in plaats van weggooien: reparateurs in de buurt (ADEME)",
+    "de": "Reparieren statt wegwerfen: Reparaturbetriebe in der Nähe (ADEME)",
+    "es": "Reparar en vez de tirar: reparadores cerca (ADEME)"
+   },
+   "https://longuevieauxobjets.ademe.fr/"
+  ],
+  [
+   "❓",
+   {
+    "fr": "Que faire de cet objet ou de ce déchet ? (ADEME)",
+    "en": "What to do with this item or waste? (ADEME)",
+    "nl": "Wat doe ik met dit voorwerp of afval? (ADEME)",
+    "de": "Wohin mit diesem Gegenstand oder Abfall? (ADEME)",
+    "es": "¿Qué hacer con este objeto o residuo? (ADEME)"
+   },
+   "https://quefairedemesdechets.ademe.fr/"
+  ],
+  [
+   "📞",
+   {
+    "fr": "Déchets MEL : 0 800 711 771 (appel gratuit)",
+    "en": "MEL waste line: 0 800 711 771 (free call)",
+    "nl": "Afvaldienst MEL: 0 800 711 771 (gratis)",
+    "de": "Abfall-Hotline MEL: 0 800 711 771 (kostenlos)",
+    "es": "Residuos MEL: 0 800 711 771 (llamada gratuita)"
+   },
+   "tel:0800711771"
+  ],
+  [
+   "🗑️",
+   {
+    "fr": "Déchetteries de la métropole : horaires et accès",
+    "en": "Metropolitan recycling centres: hours and access",
+    "nl": "Recyclageparken van de metropool: openingsuren",
+    "de": "Wertstoffhöfe der Metropole: Öffnungszeiten",
+    "es": "Puntos limpios de la metrópoli: horarios y acceso"
+   },
+   "https://www.lillemetropole.fr/votre-quotidien/vivre-la-mel/gestion-des-dechets/les-decheteries"
+  ]
+ ],
+ "mobilite": [
+  [
+   "🚌",
+   {
+    "fr": "Bus ilévia : itinéraires et horaires",
+    "en": "ilévia buses: routes and timetables",
+    "nl": "ilévia-bussen: routes en dienstregeling",
+    "de": "ilévia-Busse: Verbindungen und Fahrpläne",
+    "es": "Autobuses ilévia: itinerarios y horarios"
+   },
+   "https://www.ilevia.fr/"
+  ],
+  [
+   "🚆",
+   {
+    "fr": "TER Hauts-de-France",
+    "en": "TER Hauts-de-France regional trains",
+    "nl": "TER Hauts-de-France (regionale treinen)",
+    "de": "TER Hauts-de-France (Regionalzüge)",
+    "es": "TER Hauts-de-France (trenes regionales)"
+   },
+   "https://www.ter.sncf.com/hauts-de-france"
+  ],
+  [
+   "🚲",
+   {
+    "fr": "Itinéraires à vélo (Geovelo)",
+    "en": "Cycling routes (Geovelo)",
+    "nl": "Fietsroutes (Geovelo)",
+    "de": "Radrouten (Geovelo)",
+    "es": "Rutas en bici (Geovelo)"
+   },
+   "https://geovelo.app/fr/route/"
+  ]
+ ],
+ "energie": [
+  [
+   "🏠",
+   {
+    "fr": "France Rénov' : conseils gratuits et aides pour rénover son logement",
+    "en": "France Rénov': free advice and grants to renovate your home",
+    "nl": "France Rénov': gratis advies en premies voor renovatie",
+    "de": "France Rénov': kostenlose Beratung und Förderungen für die Sanierung",
+    "es": "France Rénov': asesoría gratuita y ayudas para renovar la vivienda"
+   },
+   "https://france-renov.gouv.fr/"
+  ],
+  [
+   "💡",
+   {
+    "fr": "Écogestes au quotidien (ADEME)",
+    "en": "Everyday green tips (ADEME)",
+    "nl": "Dagelijkse ecotips (ADEME)",
+    "de": "Alltägliche Umwelttipps (ADEME)",
+    "es": "Gestos ecológicos diarios (ADEME)"
+   },
+   "https://agirpourlatransition.ademe.fr/particuliers/"
+  ]
+ ]
+}
