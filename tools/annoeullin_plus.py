@@ -6,7 +6,7 @@ for f in os.listdir(S):
     if f.endswith(('.png', '.svg', '.js', '.json')) and f != 'sw.js': shutil.copy(f'{S}/{f}', D)
 def R(s, a, b, n=1):
     assert s.count(a) >= n, a[:90]; return s.replace(a, b)
-VJ, VS = 10, 'v10'
+VJ, VS = 11, 'v11'
 # --- page
 h = open(S + '/index.html').read()
 h = R(h, '<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="robots" content="noindex,nofollow">')
@@ -23,6 +23,10 @@ h = R(h, """src="https://upload.wikimedia.org/wikipedia/commons/b/b7/Blason_Anno
 h, _n = re.subn(r'<div>Blason : Manassas,.*?</a>\. Beffroi : dessin original MetropoleInTheAir\.</div>', '<div>Beffroi : dessin original MetropoleInTheAir.</div>', h); assert _n == 1
 h = R(h, '"Blason : Manassas,":["Coat of arms', '"Beffroi : dessin original MetropoleInTheAir.":["Belfry: original drawing by MetropoleInTheAir.","Belfort: eigen tekening van MetropoleInTheAir."],"Blason : Manassas,":["Coat of arms')
 h = R(h, '"Blason : Manassas,":["Wappen', '"Beffroi : dessin original MetropoleInTheAir.":["Belfried: eigene Zeichnung von MetropoleInTheAir.","Torre: dibujo original de MetropoleInTheAir."],"Blason : Manassas,":["Wappen')
+# démo « Ma ville » : pas de « Ventes privées » (rubrique, type d'événement, pop-up d'annonce) ; l'appli publique les garde
+h = R(h, '<details class="sec vp" id="ventes"', '<style>#ventes{display:none!important}</style>\n <details class="sec vp" id="ventes"')
+h = R(h, '<option value="vp">Ventes privées</option>', '')
+h = R(h, "if(!a||!a.actif||!a.id)return;", "if(!a||!a.actif||!a.id||/^vp/.test(a.id))return;")
 open(D + '/index.html', 'w').write(h)
 # --- notifications : appli OneSignal propre à Annœullin
 o = open('dunkerque-plus/notif.js').read()
