@@ -20,6 +20,7 @@ var D={
  theo:['horaire prévu','scheduled','gepland','geplant','horario previsto'],
  dans:['dans','in','over','in','en'],
  aucun:['Aucun passage prévu.','No departure scheduled.','Geen vertrek gepland.','Keine Abfahrt geplant.','Ninguna salida prevista.'],
+ mnt:['maintenant','now','nu','jetzt','ahora'],
  demain:['demain','tomorrow','morgen','morgen','mañana'],
  src:["Horaires : DK'BUS – CUD (ODbL) ; temps réel : Bus Tracker.","Timetables: DK'BUS – CUD (ODbL); live data: Bus Tracker.","Dienstregeling: DK'BUS – CUD (ODbL); live: Bus Tracker.","Fahrpläne: DK'BUS – CUD (ODbL); Echtzeit: Bus Tracker.","Horarios: DK'BUS – CUD (ODbL); tiempo real: Bus Tracker."],
  theme:['Thème','Topic','Onderwerp','Thema','Tema'],
@@ -135,7 +136,7 @@ function openStop(s){curStop=s;var box=document.getElementById('mvDep');if(!box)
   box.innerHTML='<h4 style="margin:12px 0 4px">'+esc(nom(s.n))+' · '+t('prochains')+'</h4>'+(L.length?L.map(function(x){var o=rtFor(x.trip,x.seq,x.sid),m=x.m,live=false;
    if(o&&o.time){var dt=new Date(o.time*1000),tt=new Date(dt.toLocaleString('en-US',{timeZone:'Europe/Paris'}));m=Math.round((tt-mid)/6e4);live=true}else if(o&&o.delay!=null){m=x.m+Math.round(o.delay/60);live=true}
    var w=m-nm,hh=Math.floor((m%1440)/60),mm=Math.round(m%60);
-   return '<div class="mvD">'+badge(x.r)+'<div class="d">'+esc(nom(String(x.dir||'').replace(new RegExp('^'+((ROUTES[x.r]||[''])[0]).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'\\s+'),'')))+'</div><div class="h">'+(w<=60&&!x.tom?(w<=0?'↓':t('dans')+' '+w+' min'):String(hh).padStart(2,'0')+':'+String(mm).padStart(2,'0'))+'<small class="'+(live?'rt':'')+'">'+(live?t('direct'):(x.tom?t('demain'):t('theo')))+'</small></div></div>'}).join(''):'<p class="n">'+t('aucun')+'</p>');
+   return '<div class="mvD">'+badge(x.r)+'<div class="d">'+esc(nom(String(x.dir||'').replace(new RegExp('^'+((ROUTES[x.r]||[''])[0]).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'\\s+'),'')))+'</div><div class="h">'+(w<=60&&!x.tom?(w<=0?t('mnt'):t('dans')+' '+w+' min'):String(hh).padStart(2,'0')+':'+String(mm).padStart(2,'0'))+'<small class="'+(live?'rt':'')+'">'+(live?t('direct'):(x.tom?t('demain'):t('theo')))+'</small></div></div>'}).join(''):'<p class="n">'+t('aucun')+'</p>');
  });
  clearTimeout(stopTimer);stopTimer=setTimeout(function(){if(cur==='bus'&&curStop===s)openStop(s)},30000)}
 
