@@ -9,7 +9,20 @@ def get(p, **q):
     try: return json.load(urllib.request.urlopen(r, timeout=60))
     except urllib.error.HTTPError as e: print('GoatCounter', e.code, p, e.read()[:400].decode('utf-8','replace')); raise
 end = datetime.date.today() + datetime.timedelta(1); start = end - datetime.timedelta(31)
-h = get('/stats/hits', start=start.isoformat(), end=end.isoformat(), filter='dunkerque-plus', daily='true', limit=50)
+ids = []; after = 0
+while True:
+    pg = get('/paths', limit=200, after=after)
+    for x in pg.get('paths', []):
+        if 'dunkerque-plus' in (x.get('path') or ''): ids.append(x['id'])
+    if not pg.get('more') or not pg.get('paths'): break
+    after = pg['paths'][-1]['id']
+print(len(ids), 'chemins dunkerque-plus')
+h = {'hits': []}
+for i in range(0, len(ids), 50):
+    q = [('start', start.isoformat()), ('end', end.isoformat()), ('daily', 'true'), ('limit', '100')] + [('include_paths', str(x)) for x in ids[i:i+50]]
+    r = urllib.request.Request(API + '/stats/hits?' + urllib.parse.urlencode(q), headers={'Authorization': 'Bearer ' + tok, 'Content-Type': 'application/json'})
+    try: h['hits'] += json.load(urllib.request.urlopen(r, timeout=60)).get('hits', [])
+    except urllib.error.HTTPError as e: print('GoatCounter', e.code, e.read()[:400].decode('utf-8','replace')); raise
 jours = {}; parts = {}; sig = 0
 for p in h.get('hits', []):
     path = p.get('path', '')
