@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <script>/* Statistiques : une ligne par appli (nom tiré de l'adresse) et par mode (appli installée ou navigateur) ; installations comptées à part. Bloc identique dans toutes les applis. */
-(function(){var h=location.hostname.split('.')[0],k=(h==='app'||h==='dunkerque')?'dunkerque':h,m='navigateur';
+(function(){var h=location.hostname.split('.')[0],k='dunkerque-plus',m='navigateur';
 try{if((window.Capacitor&&Capacitor.isNativePlatform&&Capacitor.isNativePlatform())||navigator.standalone===true||['standalone','fullscreen','minimal-ui'].some(function(d){return matchMedia('(display-mode: '+d+')').matches}))m='appli'}catch(e){}
 var e='';if(k==='metropole'){var q=new URLSearchParams(location.search);e='/'+(/accueil/.test(location.pathname)?'accueil':((q.get('m')||(q.has('c')?'lille':'guide')).replace(/[^a-z0-9-]/gi,'').slice(0,30)||'guide'))}
 window.goatcounter={path:function(){return '/'+k+e+'/'+m},title:k+(m==='appli'?' : appli installée':' : navigateur')};

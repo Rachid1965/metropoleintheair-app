@@ -1,0 +1,21 @@
+name: Statistiques démo Dunkerque (mairie)
+on:
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/stats_dkp.py
+        env:
+          GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
+      - run: |
+          git config user.name "InTheAir bot"; git config user.email "bot@metropoleintheair.com"
+          git add -A data/stats || true
+          git diff --cached --quiet || git commit -m "Statistiques démo Dunkerque"
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done

@@ -1,0 +1,18 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Tableau de bord – DunkerqueInTheAir (démo)</title>
+<style>body{font-family:Inter,system-ui,sans-serif;margin:0;background:#f2f8fa;color:#0e2a32}header{background:#16414d;color:#fff;padding:16px 18px}header b{color:#ffda6f}main{max-width:820px;margin:0 auto;padding:14px}
+.k{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}.k div{background:#fff;border:1px solid #d6e5eb;border-radius:14px;padding:14px}.k b{display:block;font-size:30px;color:#16414d}.k small{color:#4d6a73}
+.c{background:#fff;border:1px solid #d6e5eb;border-radius:14px;padding:14px;margin-top:12px}.bars{display:flex;align-items:flex-end;gap:3px;height:160px;border-bottom:1px solid #d6e5eb}.bars i{flex:1;background:#2c7e9a;border-radius:3px 3px 0 0;min-height:1px;position:relative}.bars i:hover:after{content:attr(data-t);position:absolute;bottom:100%;left:50%;transform:translateX(-50%);background:#0e2a32;color:#fff;font:12px Inter;padding:3px 6px;border-radius:6px;white-space:nowrap;font-style:normal}
+.n{font-size:13px;color:#4d6a73}</style></head><body>
+<header><div style="font:700 20px Lora,serif">Dunkerque<b>InTheAir</b> – tableau de bord de la mairie</div><div class="n" style="color:#cfe3ea">Démo : chiffres de fréquentation de l'appli, sans donnée personnelle (GoatCounter, sans cookie).</div></header>
+<main><div class="k" id="k"></div><div class="c"><b>Visites par jour (30 derniers jours)</b><div class="bars" id="b"></div><div class="n" id="p"></div></div>
+<p class="n" id="m"></p></main>
+<script>
+fetch('https://app.metropoleintheair.com/data/stats/dunkerque-plus.json?t='+Date.now()).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){
+ var d=j.jours||{},ks=Object.keys(d),tot=ks.reduce(function(a,k){return a+d[k]},0),mx=Math.max.apply(null,ks.map(function(k){return d[k]}).concat([1])),app=0,nav=0;
+ Object.keys(j.par_type||{}).forEach(function(p){if(/appli/.test(p))app+=j.par_type[p];else nav+=j.par_type[p]});
+ document.getElementById('k').innerHTML='<div><b>'+tot+'</b><small>visites sur 30 jours</small></div><div><b>'+(ks.length?d[ks[ks.length-1]]:0)+'</b><small>visites hier/aujourd\'hui</small></div><div><b>'+app+'</b><small>depuis l\'appli installée</small></div><div><b>'+(j.signalements||0)+'</b><small>signalements envoyés</small></div>';
+ document.getElementById('b').innerHTML=ks.map(function(k){return '<i style="height:'+(100*d[k]/mx)+'%" data-t="'+k.slice(8,10)+'/'+k.slice(5,7)+' : '+d[k]+'"></i>'}).join('');
+ document.getElementById('p').textContent='Du '+j.du+' au '+j.au+'.';document.getElementById('m').textContent='Mis à jour le '+j.maj.replace('T',' à ').replace('Z',' UTC')+'. Source : GoatCounter.';
+}).catch(function(){document.getElementById('k').innerHTML='<div><b>—</b><small>Les statistiques s\'afficheront après le premier relevé automatique.</small></div>'});
+</script></body></html>
