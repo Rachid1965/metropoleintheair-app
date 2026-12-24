@@ -16,8 +16,9 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
       - run: python3 tools/transport_dk.py
+      - run: python3 tools/transport_dk.py annoeullin || echo "::warning::Annœullin non mis à jour"
       - run: |
           git config user.name "InTheAir bot"; git config user.email "bot@metropoleintheair.com"
-          git add -A data/transport/dunkerque
+          git add -A data/transport
           git diff --cached --quiet || git commit -m "Horaires DK'BUS du jour"
           for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
