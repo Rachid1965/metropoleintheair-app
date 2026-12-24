@@ -32,5 +32,5 @@ for p in h.get('hits', []):
         jours[s['day']] = jours.get(s['day'], 0) + s.get('daily', 0)
 os.makedirs('data/stats', exist_ok=True)
 json.dump({'maj': datetime.datetime.utcnow().isoformat(timespec='minutes') + 'Z', 'du': start.isoformat(), 'au': (end - datetime.timedelta(1)).isoformat(),
-           'jours': dict(sorted(jours.items())), 'par_type': parts, 'signalements': sig}, open('data/stats/dunkerque-plus.json', 'w'), ensure_ascii=False, indent=1)
+           'jours': dict(sorted((k, v) for k, v in jours.items() if k <= (end - datetime.timedelta(1)).isoformat())), 'par_type': parts, 'signalements': sig}, open('data/stats/dunkerque-plus.json', 'w'), ensure_ascii=False, indent=1)
 print(sum(jours.values()), 'visites ;', sig, 'signalements')

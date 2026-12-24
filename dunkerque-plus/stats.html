@@ -11,7 +11,7 @@
 fetch('https://app.metropoleintheair.com/data/stats/dunkerque-plus.json?t='+Date.now()).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){
  var d=j.jours||{},ks=Object.keys(d),tot=ks.reduce(function(a,k){return a+d[k]},0),mx=Math.max.apply(null,ks.map(function(k){return d[k]}).concat([1])),app=0,nav=0;
  Object.keys(j.par_type||{}).forEach(function(p){if(/appli/.test(p))app+=j.par_type[p];else nav+=j.par_type[p]});
- document.getElementById('k').innerHTML='<div><b>'+tot+'</b><small>visites sur 30 jours</small></div><div><b>'+(ks.length?d[ks[ks.length-1]]:0)+'</b><small>visites hier/aujourd\'hui</small></div><div><b>'+app+'</b><small>depuis l\'appli installée</small></div><div><b>'+(j.signalements||0)+'</b><small>signalements envoyés</small></div>';
+ document.getElementById('k').innerHTML='<div><b>'+tot+'</b><small>visites sur 30 jours</small></div><div><b>'+(ks.length?d[ks[ks.length-1]]:0)+'</b><small>visites aujourd\'hui</small></div><div><b>'+app+'</b><small>depuis l\'appli installée</small></div><div><b>'+(j.signalements||0)+'</b><small>signalements envoyés</small></div>';
  document.getElementById('b').innerHTML=ks.map(function(k){return '<i style="height:'+(100*d[k]/mx)+'%" data-t="'+k.slice(8,10)+'/'+k.slice(5,7)+' : '+d[k]+'"></i>'}).join('');
  document.getElementById('p').textContent='Du '+j.du+' au '+j.au+'.';document.getElementById('m').textContent='Mis à jour le '+j.maj.replace('T',' à ').replace('Z',' UTC')+'. Source : GoatCounter.';
 }).catch(function(){document.getElementById('k').innerHTML='<div><b>—</b><small>Les statistiques s\'afficheront après le premier relevé automatique.</small></div>'});
