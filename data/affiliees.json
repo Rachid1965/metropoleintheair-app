@@ -369,8 +369,8 @@
   {
    "cle": "bruxelles",
    "nom": "BruxellesInTheAir",
-   "adresse": "https://app.metropoleintheair.com/bruxelles/ (provisoire, 24/12/2026 ; prévue : https://bruxelles.metropoleintheair.com)",
-   "depot": "Rachid1965/metropoleintheair-app, dossier bruxelles/ (provisoire)",
+   "adresse": "https://bruxelles.metropoleintheair.com",
+   "depot": "Rachid1965/bruxelles-app",
    "donnees": "bruxelles",
    "commune": "Bruxelles",
    "rayon_km": 20,
