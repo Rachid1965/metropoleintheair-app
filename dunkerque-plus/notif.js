@@ -1,5 +1,5 @@
 /* Notifications (OneSignal, web push) – démo Ma ville Dunkerque. S'active quand ONESIGNAL_APP_ID est renseigné. */
-(function(){var ONESIGNAL_APP_ID='';if(!ONESIGNAL_APP_ID)return;
+(function(){var ONESIGNAL_APP_ID='31508742-3c0b-44d1-b0d6-670c772b4aa6';if(!ONESIGNAL_APP_ID)return;
 var L=function(){return String(document.documentElement.lang||'fr').slice(0,2)},i=function(){return {fr:0,en:1,nl:2,de:3,es:4}[L()]||0};
 var TX={on:['🔔 Recevoir les alertes de la ville','🔔 Get city alerts','🔔 Waarschuwingen van de stad ontvangen','🔔 Warnungen der Stadt erhalten','🔔 Recibir las alertas de la ciudad'],ok:['🔔 Alertes activées','🔔 Alerts on','🔔 Waarschuwingen aan','🔔 Warnungen aktiviert','🔔 Alertas activadas'],
  ios:["Sur iPhone : ajoutez d'abord l'appli à l'écran d'accueil (Partager › Sur l'écran d'accueil), puis ouvrez-la depuis l'icône.","On iPhone: first add the app to your Home Screen (Share › Add to Home Screen), then open it from the icon.","Op iPhone: voeg de app eerst toe aan het beginscherm (Deel › Zet op beginscherm) en open ze via het icoon.","Auf dem iPhone: zuerst die App zum Home-Bildschirm hinzufügen (Teilen › Zum Home-Bildschirm) und über das Symbol öffnen.","En iPhone: primero añada la app a la pantalla de inicio (Compartir › Añadir a pantalla de inicio) y ábrala desde el icono."]};
