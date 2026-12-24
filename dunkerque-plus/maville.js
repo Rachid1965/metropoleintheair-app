@@ -34,10 +34,16 @@ var D={
  manque:['Choisissez un thème et décrivez le problème.','Choose a topic and describe the problem.','Kies een onderwerp en beschrijf het probleem.','Wählen Sie ein Thema und beschreiben Sie das Problem.','Elija un tema y describa el problema.'],
  rgpd:['Vos informations servent seulement à traiter ce signalement.','Your information is only used to handle this report.','Uw gegevens dienen alleen om deze melding te behandelen.','Ihre Angaben dienen nur der Bearbeitung dieser Meldung.','Sus datos solo sirven para tratar este aviso.'],
  noact:['Pas d\'actualité pour le moment.','No news at the moment.','Momenteel geen nieuws.','Zurzeit keine Neuigkeiten.','Sin noticias por ahora.'],
+ srv:['Services utiles','Useful places','Nuttige adressen','Nützliche Orte','Lugares útiles'],
+ tous:['Tout','All','Alles','Alle','Todo'],
+ yaller:['Y aller','Directions','Route','Route','Cómo llegar'],
+ osm:['Données : © contributeurs OpenStreetMap (ODbL).','Data: © OpenStreetMap contributors (ODbL).','Gegevens: © OpenStreetMap-bijdragers (ODbL).','Daten: © OpenStreetMap-Mitwirkende (ODbL).','Datos: © colaboradores de OpenStreetMap (ODbL).'],
+ plus:['Voir plus','Show more','Meer tonen','Mehr anzeigen','Ver más'],
  fermer:['Fermer','Close','Sluiten','Schließen','Cerrar']
 };
 var THEMES=[['🚧','Voirie – Signalisation','Roads – Signs','Wegen – Verkeersborden','Straßen – Beschilderung','Vías – Señalización'],['🌳','Espaces verts – Cimetières','Green spaces – Cemeteries','Groen – Begraafplaatsen','Grünflächen – Friedhöfe','Zonas verdes – Cementerios'],['🗑️','Déchets','Waste','Afval','Abfall','Residuos'],['🧹','Propreté urbaine – Sanitaires','Cleanliness – Toilets','Netheid – Toiletten','Sauberkeit – Toiletten','Limpieza – Aseos'],['💧','Eau – Assainissement','Water – Sewage','Water – Riolering','Wasser – Abwasser','Agua – Saneamiento'],['🚌','Transport – Stationnement','Transport – Parking','Vervoer – Parkeren','Verkehr – Parken','Transporte – Aparcamiento'],['💡','Éclairage public – Feux tricolores','Street lights – Traffic lights','Straatverlichting – Verkeerslichten','Beleuchtung – Ampeln','Alumbrado – Semáforos'],['🐾','Animal','Animal','Dier','Tier','Animal'],['🛝','Mobilier urbain – Jeux','Street furniture – Playgrounds','Straatmeubilair – Speeltuinen','Stadtmobiliar – Spielplätze','Mobiliario urbano – Juegos']];
 var DEM=[['🗂️','Faire une démarche administrative','https://demarches.cud.fr/'],['🏗️',"Faire une demande d'urbanisme",'https://urbanisme-cud.pu.sirap.com/recherche-commune'],['🛠️','Faire un signalement (site de la CUD)','https://signalements.cud.fr/'],['🎟️','Réserver une activité','https://activites.cud.fr/'],['🧒',"Espace enfance (Dunkerque)",'https://enfance.ville-dunkerque.fr/dunkerque/espace-citoyens/'],['👵','Portail senior (Dunkerque)','https://www.dunkerque-seniors.fr/dunkerque/'],['🇫🇷','Service-Public.fr (papiers, état civil…)','https://www.service-public.fr/']];
+var SC={mairie:['🏛️','Mairies','Town halls','Gemeentehuizen','Rathäuser','Ayuntamientos'],decheterie:['♻️','Déchetteries','Recycling centres','Recyclageparken','Wertstoffhöfe','Puntos limpios'],pharmacie:['💊','Pharmacies','Pharmacies','Apotheken','Apotheken','Farmacias'],sante:['🏥','Hôpitaux et cliniques','Hospitals','Ziekenhuizen','Krankenhäuser','Hospitales'],poste:['📮','La Poste','Post offices','Postkantoren','Postämter','Correos'],police:['👮','Police','Police','Politie','Polizei','Policía'],bibliotheque:['📚','Bibliothèques','Libraries','Bibliotheken','Bibliotheken','Bibliotecas'],toilettes:['🚻','Toilettes publiques','Public toilets','Openbare toiletten','Öffentliche Toiletten','Aseos públicos'],recharge:['🔌','Bornes de recharge','EV charging','Laadpalen','Ladesäulen','Puntos de recarga'],velo:['🚲','Vélos en libre-service','Bike sharing','Deelfietsen','Leihräder','Bicis compartidas'],parking:['🅿️','Parkings','Car parks','Parkeerplaatsen','Parkplätze','Aparcamientos']};
 var APPS=[["🚌","DK'BUS Live – horaires en temps réel","https://play.google.com/store/search?q=DK%27BUS%20Live&c=apps"],["🚐","DK'BUS@ la demande – transport à la demande","https://apps.apple.com/fr/app/id1589913686"],["🅿️","Whoosh! – payer son stationnement","https://play.google.com/store/search?q=Whoosh%20stationnement&c=apps"],["🎭","DK Sorties – agenda de la CUD","https://www.dunkerque-sorties.fr/"]];
 function t(k){var a=D[k]||[k];return a[{fr:0,en:1,nl:2,de:3,es:4}[lg()]||0]||a[0]}
 function ix(){return {fr:0,en:1,nl:2,de:3,es:4}[lg()]||0}
@@ -53,7 +59,7 @@ var css=document.createElement('style');css.textContent=
 '.mvD{display:flex;align-items:center;gap:9px;padding:7px 0;border-top:1px solid var(--line)}.mvD .ln{min-width:30px;text-align:center;border-radius:7px;padding:3px 6px;font:700 13px Inter,sans-serif}.mvD .d{flex:1;font-size:13.5px}.mvD .h{text-align:right;font:700 15px Inter,sans-serif}.mvD .h small{display:block;font:500 11px Inter,sans-serif;color:var(--muted)}.mvD .h small.rt{color:#2e7d32}.mvD .h small.rt:before{content:"● "}'+
 '.mvL a{display:flex;gap:10px;align-items:center;padding:10px 4px;border-top:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:14.5px}.mvL a span{font-size:20px}.mvL a:after{content:"↗";margin-left:auto;color:var(--muted)}'+
 '.mvA{border-top:1px solid var(--line);padding:10px 2px}.mvA small{color:var(--muted)}.mvA b{display:block;margin:2px 0;font-size:15px}.mvA p{margin:4px 0;font-size:14px}'+
-'#mvPh img{max-width:140px;border-radius:10px;margin:4px 0;display:block}.mvOk{background:#e8f5e9;color:#1b5e20;border-radius:10px;padding:10px;margin:6px 0;font-weight:600}.mvKo{background:#fdecea;color:#b71c1c;border-radius:10px;padding:10px;margin:6px 0}';
+'.mvC{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}.mvC button{border:1px solid var(--line);background:#fff;border-radius:18px;padding:6px 10px;font:500 13px Inter,sans-serif;cursor:pointer;color:var(--ink)}.mvC button.on{background:var(--navy);color:#fff;border-color:var(--navy)}.mvV{border-top:1px solid var(--line);padding:9px 2px}.mvV b{font-size:14.5px}.mvV small{display:block;color:var(--muted);font-size:12.5px}.mvV a{font-size:13px;margin-right:10px}#mvPh img{max-width:140px;border-radius:10px;margin:4px 0;display:block}.mvOk{background:#e8f5e9;color:#1b5e20;border-radius:10px;padding:10px;margin:6px 0;font-weight:600}.mvKo{background:#fdecea;color:#b71c1c;border-radius:10px;padding:10px;margin:6px 0}';
 document.head.appendChild(css);
 var hdr=document.querySelector('header');var al=document.createElement('div');al.id='mvAl';hdr.insertAdjacentElement('afterend',al);
 var sec=document.createElement('details');sec.className='sec';sec.id='maville';sec.open=true;sec.setAttribute('translate','no');
@@ -62,14 +68,15 @@ var ANNS=null,STOPS=null,ROUTES=null,RTD=null,cur='',curStop=null;
 function draw(){
  var i=ix();
  sec.innerHTML='<summary><span class="ic">🏛️</span><span class="h">'+t('titre')+'</span><span class="c"></span></summary><div class="body"><p class="intro">'+t('intro')+'</p><div class="mvT">'+
- [['bus','🚌'],['sig','🛠️'],['act','📰'],['dem','📋'],['app','📲']].map(function(x){return '<button type="button" data-p="'+x[0]+'" class="'+(cur===x[0]?'on':'')+'"><span>'+x[1]+'</span>'+t(x[0])+'</button>'}).join('')+'</div>'+
+ [['bus','🚌'],['srv','📍'],['sig','🛠️'],['act','📰'],['dem','📋'],['app','📲']].map(function(x){return '<button type="button" data-p="'+x[0]+'" class="'+(cur===x[0]?'on':'')+'"><span>'+x[1]+'</span>'+t(x[0])+'</button>'}).join('')+'</div>'+
  '<div class="mvP" id="mvP_bus"><h4>🚌 '+t('bus')+'</h4><div class="n">'+t('gratuit')+'</div><input type="search" id="mvQ" placeholder="'+esc(t('cherche'))+'"><button type="button" class="mvB l" id="mvGeo">'+t('autour')+'</button><div id="mvSl"></div><div id="mvDep"></div><div class="n">'+t('src')+'</div></div>'+
+ '<div class="mvP" id="mvP_srv"><h4>📍 '+t('srv')+'</h4><div id="mvSc" class="mvC"></div><button type="button" class="mvB l" id="mvSg">'+t('autour')+'</button><div id="mvMap" style="height:260px;border-radius:12px;margin:6px 0;display:none"></div><div id="mvSv"></div><div class="n">'+t('osm')+'</div></div>'+
  '<div class="mvP" id="mvP_sig"><h4>🛠️ '+t('sig')+'</h4><label>'+t('theme')+'<select id="mvTh"><option value=""></option>'+THEMES.map(function(x,k){return '<option value="'+k+'">'+x[0]+' '+esc(x[1+i])+'</option>'}).join('')+'</select></label><label>'+t('desc')+'<textarea id="mvDs"></textarea></label><button type="button" class="mvB l" id="mvPos">'+t('pos')+'</button><label class="mvB l" style="position:relative;overflow:hidden">'+t('photo')+'<input type="file" accept="image/*" capture="environment" id="mvFi" style="position:absolute;opacity:0;inset:0"></label><div id="mvPo" class="n"></div><div id="mvPh"></div><input type="email" id="mvEm" placeholder="'+esc(t('mail'))+'"><div class="n">'+t('rgpd')+'</div><button type="button" class="mvB" id="mvGo">'+t('env')+'</button><a class="mvB l" href="https://signalements.cud.fr/" target="_blank" rel="noopener">'+t('cud')+'</a><div id="mvRes"></div><div class="n">'+t('demo')+'</div></div>'+
  '<div class="mvP" id="mvP_act"><h4>📰 '+t('act')+'</h4><div id="mvAct"></div></div>'+
  '<div class="mvP mvL" id="mvP_dem"><h4>📋 '+t('dem')+'</h4>'+DEM.map(function(x){return '<a href="'+x[2]+'" target="_blank" rel="noopener"><span>'+x[0]+'</span>'+esc(x[1])+'</a>'}).join('')+'</div>'+
  '<div class="mvP mvL" id="mvP_app"><h4>📲 '+t('app')+'</h4>'+APPS.map(function(x){return '<a href="'+x[2]+'" target="_blank" rel="noopener"><span>'+x[0]+'</span>'+esc(x[1])+'</a>'}).join('')+'</div></div>';
- sec.querySelectorAll('.mvT button').forEach(function(b){b.onclick=function(){cur=cur===b.dataset.p?'':b.dataset.p;show();if(cur==='bus')loadStops();if(cur==='act')drawAct()}});
- show();bindBus();bindSig();if(cur==='act')drawAct();if(curStop)openStop(curStop);
+ sec.querySelectorAll('.mvT button').forEach(function(b){b.onclick=function(){cur=cur===b.dataset.p?'':b.dataset.p;show();if(cur==='bus')loadStops();if(cur==='act')drawAct();if(cur==='srv')loadSrv()}});
+ show();bindBus();bindSig();if(cur==='srv')loadSrv();if(cur==='act')drawAct();if(curStop)openStop(curStop);
 }
 function show(){sec.querySelectorAll('.mvT button').forEach(function(b){b.classList.toggle('on',b.dataset.p===cur)});sec.querySelectorAll('.mvP').forEach(function(p){p.classList.toggle('on',p.id==='mvP_'+cur)})}
 /* ---------- alertes et actualités ---------- */
@@ -111,6 +118,30 @@ function openStop(s){curStop=s;var box=document.getElementById('mvDep');if(!box)
    return '<div class="mvD">'+badge(x.r)+'<div class="d">'+esc(nom(String(x.dir||'').replace(new RegExp('^'+((ROUTES[x.r]||[''])[0]).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'\\s+'),'')))+'</div><div class="h">'+(w<=60&&!x.tom?(w<=0?'↓':t('dans')+' '+w+' min'):String(hh).padStart(2,'0')+':'+String(mm).padStart(2,'0'))+'<small class="'+(live?'rt':'')+'">'+(live?t('direct'):(x.tom?t('demain'):t('theo')))+'</small></div></div>'}).join(''):'<p class="n">'+t('aucun')+'</p>');
  });
  clearTimeout(stopTimer);stopTimer=setTimeout(function(){if(cur==='bus'&&curStop===s)openStop(s)},30000)}
+
+/* ---------- services utiles ---------- */
+var SRV=null,SCAT='',SPOS=null,SN=15,MAP=null,LAY=null;
+function loadSrv(){if(SRV){drawSrv();return}fetch(HUB+'/data/services/dunkerque.json').then(function(r){return r.ok?r.json():{lieux:[]}}).then(function(j){SRV=j.lieux||[];drawSrv()}).catch(function(){SRV=[];drawSrv()})}
+function dist(a,b,c,d){var dx=(d-b)*111320*Math.cos(a*Math.PI/180),dy=(c-a)*110540;return Math.sqrt(dx*dx+dy*dy)}
+function fd(m){return m<1000?Math.round(m/10)*10+' m':(m/1000).toFixed(1).replace('.',',')+' km'}
+function drawSrv(){var c=document.getElementById('mvSc');if(!c||!SRV)return;var i=ix(),n={};SRV.forEach(function(x){n[x[0]]=(n[x[0]]||0)+1});
+ c.innerHTML='<button type="button" data-c="" class="'+(SCAT===''?'on':'')+'">'+t('tous')+' '+SRV.length+'</button>'+Object.keys(SC).filter(function(k){return n[k]}).map(function(k){return '<button type="button" data-c="'+k+'" class="'+(SCAT===k?'on':'')+'">'+SC[k][0]+' '+esc(SC[k][1+i])+' '+n[k]+'</button>'}).join('');
+ c.querySelectorAll('button').forEach(function(b){b.onclick=function(){SCAT=b.dataset.c;SN=15;drawSrv()}});
+ document.getElementById('mvSg').onclick=function(){navigator.geolocation&&navigator.geolocation.getCurrentPosition(function(p){SPOS=[p.coords.latitude,p.coords.longitude];SN=15;drawSrv()},function(){},{enableHighAccuracy:true,timeout:10000})};
+ var o=SPOS||[51.0343,2.3768],L=SRV.filter(function(x){return !SCAT||x[0]===SCAT}).map(function(x){return {x:x,d:dist(o[0],o[1],x[2],x[3])}}).sort(function(a,b){return a.d-b.d});
+ var v=document.getElementById('mvSv');
+ v.innerHTML=L.slice(0,SN).map(function(e){var x=e.x,nm=x[1]||SC[x[0]][1+i];return '<div class="mvV"><b>'+SC[x[0]][0]+' '+esc(nm)+'</b> <small style="display:inline">· '+fd(e.d)+'</small><small>'+esc([x[4],x[5]].filter(Boolean).join(', '))+(x[6]?' · 🕒 '+esc(x[6]):'')+(x[9]?' · '+esc(x[9])+' places':'')+'</small>'+
+  '<a href="https://www.google.com/maps/dir/?api=1&destination='+x[2]+','+x[3]+'" target="_blank" rel="noopener">🧭 '+t('yaller')+'</a>'+(x[7]?'<a href="tel:'+esc(x[7].replace(/\s/g,''))+'">📞 '+esc(x[7])+'</a>':'')+(x[8]?'<a href="'+esc(x[8])+'" target="_blank" rel="noopener">🌐 Site</a>':'')+'</div>'}).join('')+(L.length>SN?'<button type="button" class="mvB l" id="mvSm">'+t('plus')+' ('+(L.length-SN)+')</button>':'');
+ var m=document.getElementById('mvSm');if(m)m.onclick=function(){SN+=30;drawSrv()};
+ drawMap(L.slice(0,Math.max(SN,60)),o)}
+function drawMap(L,o){var el=document.getElementById('mvMap');if(!el)return;el.style.display='block';
+ function go(){if(MAP&&MAP.getContainer()!==el){MAP.remove();MAP=null}
+  if(!MAP){MAP=window.L.map(el,{scrollWheelZoom:false});window.L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap'}).addTo(MAP)}
+  if(LAY)LAY.remove();LAY=window.L.layerGroup().addTo(MAP);var pts=[];
+  L.forEach(function(e){var x=e.x;pts.push([x[2],x[3]]);window.L.marker([x[2],x[3]],{icon:window.L.divIcon({className:'',html:'<div style="font-size:20px;line-height:20px">'+SC[x[0]][0]+'</div>',iconSize:[22,22],iconAnchor:[11,11]})}).bindPopup('<b>'+esc(x[1]||SC[x[0]][1])+'</b><br>'+esc(x[4]||'')).addTo(LAY)});
+  if(SPOS){window.L.circleMarker(SPOS,{radius:7,color:'#1565c0',fillOpacity:.8}).addTo(LAY);pts.push(SPOS)}
+  if(pts.length)MAP.fitBounds(pts.slice(0,25),{padding:[20,20],maxZoom:15});else MAP.setView(o,12);setTimeout(function(){MAP.invalidateSize()},50)}
+ if(window.L&&window.L.map)go();else{if(!document.getElementById('mvLfc')){var l=document.createElement('link');l.id='mvLfc';l.rel='stylesheet';l.href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';document.head.appendChild(l)}var sc=document.createElement('script');sc.src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';sc.onload=go;document.head.appendChild(sc)}}
 /* ---------- signalement ---------- */
 var POS=null,PHOTO=null;
 function bindSig(){var b=document.getElementById('mvPos');if(!b)return;
