@@ -6,7 +6,7 @@ for f in os.listdir(S):
     if f.endswith(('.png', '.svg', '.js', '.json')) and f != 'sw.js': shutil.copy(f'{S}/{f}', D)
 def R(s, a, b, n=1):
     assert s.count(a) >= n, a[:90]; return s.replace(a, b)
-VJ, VS = 7, 'v7'
+VJ, VS = 8, 'v8'
 # --- page
 h = open(S + '/index.html').read()
 h = R(h, '<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="robots" content="noindex,nofollow">')
@@ -27,6 +27,7 @@ assert 'dunkerque' not in o and 'unkerque' not in o
 open(D + '/notif.js', 'w').write(o)
 s = "try{importScripts('https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js')}catch(e){}\n" + open(S + '/sw.js').read()
 s = re.sub(r"const V='aac-v\d+'.*", f"const V='aap-{VS}';const CORE=['./','./index.html','./config.js','./manifest.json','./icon-192.png','./icon-512.png','./apple-touch-icon.png','./favicon-32.png','./beffroi.svg','./ajouts.json','./maville.js','./notif.js'];", s, count=1).replace("'aac-'", "'aap-'").replace('live|ajouts|annonces|selection', 'live|ajouts|annonces|selection|transport|services')
+s = R(s, r"/^\/(cadeau|ma-ville)(\/|$)/.test", r"/\/cadeau(\/|$)/.test")  # l'exclusion de ma-ville ne vaut que pour l'appli publique
 assert "startsWith('aap-')" in s and s.count('const CORE') == 1
 open(D + '/sw.js', 'w').write(s)
 m = json.load(open(S + '/manifest.json')); m['name'] = 'AnnoeullinInTheAir – Ma ville (démo)'
