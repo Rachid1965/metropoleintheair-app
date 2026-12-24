@@ -1,0 +1,411 @@
+{
+ "source": "guide bruxelles",
+ "manger": {
+  "du": "2026-12-21",
+  "au": "2026-12-27",
+  "Z": [
+   [
+    "Centre, Grand-Place",
+    [
+     {
+      "n": "Selecto",
+      "a": "95 rue de Flandre, Bruxelles",
+      "d": {
+       "fr": "Bistrot de cuisine française moderne, avec menu à deux ou trois plats. Bib Gourmand du Guide Michelin. Fermé dimanche et lundi.",
+       "en": "Bistro serving modern French cooking, with a two- or three-course menu. Michelin Guide Bib Gourmand. Closed Sunday and Monday.",
+       "nl": "Bistro met moderne Franse keuken en een menu met twee of drie gangen. Bib Gourmand in de Michelingids. Gesloten op zondag en maandag.",
+       "de": "Bistro mit moderner französischer Küche und Menü in zwei oder drei Gängen. Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen.",
+       "es": "Bistró de cocina francesa moderna, con menú de dos o tres platos. Bib Gourmand de la Guía Michelin. Cierra domingo y lunes."
+      },
+      "lat": 50.8527231,
+      "lon": 4.3458751
+     },
+     {
+      "n": "Strofilia",
+      "a": "11 rue du Marché aux Porcs, Bruxelles",
+      "d": {
+       "fr": "Mezzés grecs à partager et vins de Grèce, près du Marché aux Poissons. Bib Gourmand du Guide Michelin. Fermé dimanche.",
+       "en": "Greek mezze to share and Greek wines, near the old fish market. Michelin Guide Bib Gourmand. Closed Sunday.",
+       "nl": "Griekse mezze om te delen en Griekse wijnen, vlak bij de Vismarkt. Bib Gourmand in de Michelingids. Gesloten op zondag.",
+       "de": "Griechische Meze zum Teilen und griechische Weine, nahe dem alten Fischmarkt. Bib Gourmand im Guide Michelin. Sonntag geschlossen.",
+       "es": "Mezes griegos para compartir y vinos de Grecia, cerca del antiguo mercado de pescado. Bib Gourmand de la Guía Michelin. Cierra el domingo."
+      },
+      "lat": 50.8530943,
+      "lon": 4.3459406
+     },
+     {
+      "n": "Alley Mian",
+      "a": "45 rue de l’Écuyer, Bruxelles",
+      "d": {
+       "fr": "Nouilles de Lanzhou étirées à la main, près de la Monnaie ; petits prix, sans réservation. Bib Gourmand du Guide Michelin.",
+       "en": "Hand-pulled Lanzhou noodles near La Monnaie; low prices, no bookings. Michelin Guide Bib Gourmand.",
+       "nl": "Handgetrokken noedels uit Lanzhou, vlak bij de Munt; zachte prijzen, zonder reservatie. Bib Gourmand in de Michelingids.",
+       "de": "Handgezogene Lanzhou-Nudeln nahe der Oper La Monnaie; günstig, ohne Reservierung. Bib Gourmand im Guide Michelin.",
+       "es": "Fideos de Lanzhou estirados a mano, cerca de La Monnaie; precios bajos, sin reserva. Bib Gourmand de la Guía Michelin."
+      },
+      "lat": 50.8489266,
+      "lon": 4.3547243
+     }
+    ]
+   ],
+   [
+    "Mont des Arts, Sablon",
+    [
+     {
+      "n": "Au Vieux Saint Martin",
+      "a": "38 place du Grand Sablon, Bruxelles",
+      "d": {
+       "fr": "Brasserie animée sur la place du Sablon : classiques belges, steak tartare et vol-au-vent. Sélection du Guide Michelin.",
+       "en": "Lively brasserie on the Sablon square: Belgian classics, steak tartare and vol-au-vent. Michelin Guide selection.",
+       "nl": "Levendige brasserie op de Grote Zavel: Belgische klassiekers, filet americain en vol-au-vent. Selectie van de Michelingids.",
+       "de": "Lebhafte Brasserie am Sablon-Platz: belgische Klassiker, Tatar und Vol-au-vent. Auswahl des Guide Michelin.",
+       "es": "Animada brasserie en la plaza del Sablon: clásicos belgas, steak tartar y vol-au-vent. Selección de la Guía Michelin."
+      },
+      "lat": 50.8409123,
+      "lon": 4.3544938
+     },
+     {
+      "n": "Lola",
+      "a": "33 place du Grand Sablon, Bruxelles",
+      "d": {
+       "fr": "Brasserie claire et moderne, installée depuis 1994 : classiques français et cuisine de saison. Sélection du Guide Michelin.",
+       "en": "Bright, modern brasserie, here since 1994: French classics and seasonal cooking. Michelin Guide selection.",
+       "nl": "Lichte, moderne brasserie, hier sinds 1994: Franse klassiekers en seizoenskeuken. Selectie van de Michelingids.",
+       "de": "Helle, moderne Brasserie, seit 1994 am Platz: französische Klassiker und saisonale Küche. Auswahl des Guide Michelin.",
+       "es": "Brasserie luminosa y moderna, abierta desde 1994: clásicos franceses y cocina de temporada. Selección de la Guía Michelin."
+      },
+      "lat": 50.8406137,
+      "lon": 4.354837
+     },
+     {
+      "n": "Pois Chiche",
+      "a": "15 place de la Chapelle, Bruxelles",
+      "d": {
+       "fr": "Cuisine libanaise simple et abordable, entre Sablon et Marolles : galettes garnies et plats.",
+       "en": "Simple, affordable Lebanese food between the Sablon and the Marolles: filled flatbreads and main dishes.",
+       "nl": "Eenvoudige, betaalbare Libanese keuken tussen Zavel en Marollen: belegde platbroden en hoofdgerechten.",
+       "de": "Einfache, günstige libanesische Küche zwischen Sablon und Marollen: gefüllte Fladenbrote und Hauptgerichte.",
+       "es": "Cocina libanesa sencilla y asequible, entre el Sablon y las Marolles: panes planos rellenos y platos."
+      },
+      "lat": 50.841001,
+      "lon": 4.351286
+     }
+    ]
+   ],
+   [
+    "Canal, Molenbeek",
+    [
+     {
+      "n": "Barge",
+      "a": "33 boulevard d’Ypres, Bruxelles",
+      "d": {
+       "fr": "Menu surprise autour des produits de Bruxelles et de sa région, au fil des micro-saisons. Une étoile au Guide Michelin. Fermé dimanche et lundi.",
+       "en": "Surprise menu built on produce from Brussels and its region, following micro-seasons. One Michelin star. Closed Sunday and Monday.",
+       "nl": "Verrassingsmenu met producten uit Brussel en omgeving, op het ritme van microseizoenen. Eén ster in de Michelingids. Gesloten op zondag en maandag.",
+       "de": "Überraschungsmenü mit Produkten aus Brüssel und Umgebung, im Rhythmus der Mikrosaisons. Ein Stern im Guide Michelin. Sonntag und Montag geschlossen.",
+       "es": "Menú sorpresa con productos de Bruselas y su región, al ritmo de las microestaciones. Una estrella en la Guía Michelin. Cierra domingo y lunes."
+      },
+      "lat": 50.8568731,
+      "lon": 4.3469912
+     },
+     {
+      "n": "Kline",
+      "a": "162 rue de Flandre, Bruxelles",
+      "d": {
+       "fr": "Assiettes à partager, produits locaux et nombreuses options végétariennes, le soir. Bib Gourmand du Guide Michelin. Fermé dimanche et lundi.",
+       "en": "Sharing plates, local produce and plenty of vegetarian options, evenings only. Michelin Guide Bib Gourmand. Closed Sunday and Monday.",
+       "nl": "Gerechten om te delen, lokale producten en veel vegetarische opties, enkel ’s avonds. Bib Gourmand in de Michelingids. Gesloten op zondag en maandag.",
+       "de": "Gerichte zum Teilen, lokale Produkte und viele vegetarische Optionen, nur abends. Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen.",
+       "es": "Platos para compartir, productos locales y muchas opciones vegetarianas, solo por la noche. Bib Gourmand de la Guía Michelin. Cierra domingo y lunes."
+      },
+      "lat": 50.8529685,
+      "lon": 4.3435641
+     },
+     {
+      "n": "Koul",
+      "a": "7 quai du Hainaut, Bruxelles",
+      "d": {
+       "fr": "Café au bord du canal, en journée : brunch, petits plats salés et douceurs, avec options végétariennes.",
+       "en": "Daytime café by the canal: brunch, small savoury dishes and sweet treats, with vegetarian options.",
+       "nl": "Café aan het kanaal, overdag open: brunch, kleine hartige gerechten en zoetigheden, met vegetarische opties.",
+       "de": "Tagescafé am Kanal: Brunch, kleine herzhafte Gerichte und Süßes, mit vegetarischen Optionen.",
+       "es": "Café de día junto al canal: brunch, platos salados ligeros y dulces, con opciones vegetarianas."
+      },
+      "lat": 50.852884,
+      "lon": 4.340287
+     }
+    ]
+   ],
+   [
+    "Heysel, Laeken",
+    [
+     {
+      "n": "Brussels Royal Yacht Club",
+      "a": "1 chaussée de Vilvorde, Bruxelles",
+      "d": {
+       "fr": "Bistrot du port de plaisance, avec poissons et fruits de mer. Fermé lundi.",
+       "en": "Bistro at the marina, with fish and seafood. Closed Monday.",
+       "nl": "Bistro aan de jachthaven, met vis en zeevruchten. Gesloten op maandag.",
+       "de": "Bistro am Jachthafen mit Fisch und Meeresfrüchten. Montag geschlossen.",
+       "es": "Bistró del puerto deportivo, con pescados y mariscos. Cierra el lunes."
+      },
+      "lat": 50.881995,
+      "lon": 4.374734
+     },
+     {
+      "n": "Café Palto",
+      "a": "8 place Saint-Lambert, Bruxelles",
+      "d": {
+       "fr": "Café de quartier à petits prix : phở, croque-monsieur et planches apéro. Fermé lundi et mardi.",
+       "en": "Low-cost neighbourhood café: phở, croque-monsieur and sharing boards. Closed Monday and Tuesday.",
+       "nl": "Buurtcafé met zachte prijzen: phở, croque-monsieur en aperitiefplanken. Gesloten op maandag en dinsdag.",
+       "de": "Günstiges Nachbarschaftscafé: Phở, Croque-Monsieur und Aperitifplatten. Montag und Dienstag geschlossen.",
+       "es": "Café de barrio a precios bajos: phở, croque-monsieur y tablas de aperitivo. Cierra lunes y martes."
+      },
+      "lat": 50.890338,
+      "lon": 4.34424
+     }
+    ]
+   ],
+   [
+    "Cinquantenaire, Etterbeek",
+    [
+     {
+      "n": "Le Buone Maniere",
+      "a": "59 avenue de Tervueren, Bruxelles",
+      "d": {
+       "fr": "Classiques italiens revisités dans une maison de maître avec terrasse. Sélection du Guide Michelin. Fermé dimanche.",
+       "en": "Updated Italian classics in a townhouse with a terrace. Michelin Guide selection. Closed Sunday.",
+       "nl": "Italiaanse klassiekers in een nieuw jasje, in een herenhuis met terras. Selectie van de Michelingids. Gesloten op zondag.",
+       "de": "Neu interpretierte italienische Klassiker in einem Stadthaus mit Terrasse. Auswahl des Guide Michelin. Sonntag geschlossen.",
+       "es": "Clásicos italianos renovados en una casa señorial con terraza. Selección de la Guía Michelin. Cierra el domingo."
+      },
+      "lat": 50.8382941,
+      "lon": 4.4017884
+     },
+     {
+      "n": "Origine",
+      "a": "36 rue Général Leman, Bruxelles",
+      "d": {
+       "fr": "Table de quartier au décor coloré, menu renouvelé chaque mois, végétarien, viande ou poisson. Sélection du Guide Michelin. Fermé du jeudi au dimanche.",
+       "en": "Colourful neighbourhood restaurant with a monthly menu: vegetarian, meat or fish. Michelin Guide selection. Closed Thursday to Sunday.",
+       "nl": "Kleurrijk buurtrestaurant met elke maand een nieuw menu: vegetarisch, vlees of vis. Selectie van de Michelingids. Gesloten van donderdag tot en met zondag.",
+       "de": "Farbenfrohes Nachbarschaftslokal mit monatlich neuem Menü: vegetarisch, Fleisch oder Fisch. Auswahl des Guide Michelin. Donnerstag bis Sonntag geschlossen.",
+       "es": "Restaurante de barrio de decoración colorida, con menú mensual: vegetariano, carne o pescado. Selección de la Guía Michelin. Cierra de jueves a domingo."
+      },
+      "lat": 50.8367672,
+      "lon": 4.3833184
+     },
+     {
+      "n": "Hanoi Station",
+      "a": "6 avenue des Celtes, Bruxelles",
+      "d": {
+       "fr": "Cuisine vietnamienne abordable, dont le phở. Fermé lundi.",
+       "en": "Affordable Vietnamese cooking, including phở. Closed Monday.",
+       "nl": "Betaalbare Vietnamese keuken, met onder meer phở. Gesloten op maandag.",
+       "de": "Günstige vietnamesische Küche, unter anderem Phở. Montag geschlossen.",
+       "es": "Cocina vietnamita asequible, con phở entre otros platos. Cierra el lunes."
+      },
+      "lat": 50.838776,
+      "lon": 4.398583
+     }
+    ]
+   ],
+   [
+    "Forest, Uccle, Saint-Gilles",
+    [
+     {
+      "n": "Brugmann",
+      "a": "52 avenue Brugmann, Bruxelles",
+      "d": {
+       "fr": "Brasserie élégante avec art moderne et grande terrasse à l’arrière : plats français aux touches asiatiques. Sélection du Guide Michelin.",
+       "en": "Elegant brasserie with modern art and a large rear terrace: French dishes with Asian touches. Michelin Guide selection.",
+       "nl": "Elegante brasserie met moderne kunst en een groot terras achteraan: Franse gerechten met Aziatische toetsen. Selectie van de Michelingids.",
+       "de": "Elegante Brasserie mit moderner Kunst und großer Terrasse hinter dem Haus: französische Gerichte mit asiatischen Akzenten. Auswahl des Guide Michelin.",
+       "es": "Brasserie elegante con arte moderno y gran terraza trasera: platos franceses con toques asiáticos. Selección de la Guía Michelin."
+      },
+      "lat": 50.8200241,
+      "lon": 4.3521426
+     },
+     {
+      "n": "Mangiavino",
+      "a": "96 avenue Oscar Van Goidtsnoven, Bruxelles",
+      "d": {
+       "fr": "Table italienne du soir : antipasti, charcuteries et pâtes. Fermé lundi et mardi.",
+       "en": "Evening Italian spot: antipasti, cured meats and pasta. Closed Monday and Tuesday.",
+       "nl": "Italiaans adres voor ’s avonds: antipasti, charcuterie en pasta. Gesloten op maandag en dinsdag.",
+       "de": "Italienisches Abendlokal: Antipasti, Wurstwaren und Pasta. Montag und Dienstag geschlossen.",
+       "es": "Italiano para la noche: antipasti, embutidos y pasta. Cierra lunes y martes."
+      },
+      "lat": 50.8159113,
+      "lon": 4.337284
+     },
+     {
+      "n": "L’Altitude",
+      "a": "2 avenue Molière, Bruxelles",
+      "d": {
+       "fr": "Bistrot de quartier aux assiettes à partager, avec brunch le week-end. Fermé lundi et mardi.",
+       "en": "Neighbourhood bistro with sharing plates and a weekend brunch. Closed Monday and Tuesday.",
+       "nl": "Buurtbistro met gerechten om te delen en brunch in het weekend. Gesloten op maandag en dinsdag.",
+       "de": "Nachbarschaftsbistro mit Gerichten zum Teilen und Brunch am Wochenende. Montag und Dienstag geschlossen.",
+       "es": "Bistró de barrio con platos para compartir y brunch de fin de semana. Cierra lunes y martes."
+      },
+      "lat": 50.815546,
+      "lon": 4.339859
+     }
+    ]
+   ]
+  ]
+ },
+ "dormir": {
+  "mois": "2026-12",
+  "Z": [
+   [
+    "Centre, Grand-Place",
+    [
+     {
+      "n": "Hôtel Amigo",
+      "a": "Rue de l’Amigo 1-3, Bruxelles",
+      "d": {
+       "fr": "Grand hôtel de 171 chambres dans une ancienne prison, tout près de la Grand-Place. Une Clef au Guide Michelin.",
+       "en": "Grand 171-room hotel in a former prison, moments from the Grand-Place. One Michelin Key.",
+       "nl": "Groot hotel met 171 kamers in een voormalige gevangenis, vlak bij de Grote Markt. Eén Michelin-sleutel.",
+       "de": "Grandhotel mit 171 Zimmern in einem ehemaligen Gefängnis, ganz nah an der Grand-Place. Ein Michelin Key.",
+       "es": "Gran hotel de 171 habitaciones en una antigua prisión, muy cerca de la Grand-Place. Una Llave Michelin."
+      },
+      "lat": 50.846097884632,
+      "lon": 4.351387917995453,
+      "site": "https://www.roccofortehotels.com/hotels-and-resorts/hotel-amigo/"
+     },
+     {
+      "n": "Hôtel des Galeries",
+      "a": "Rue des Bouchers 38, Bruxelles",
+      "d": {
+       "fr": "Quatre étoiles de 23 chambres dans les Galeries Royales Saint-Hubert. Sélection du Guide Michelin.",
+       "en": "Four-star hotel with 23 rooms in the Galeries Royales Saint-Hubert. Michelin Guide selection.",
+       "nl": "Viersterrenhotel met 23 kamers in de Koninklijke Sint-Hubertusgalerijen. Selectie van de Michelingids.",
+       "de": "Vier-Sterne-Hotel mit 23 Zimmern in den Galeries Royales Saint-Hubert. Auswahl des Guide Michelin.",
+       "es": "Cuatro estrellas con 23 habitaciones en las Galerías Reales Saint-Hubert. Selección de la Guía Michelin."
+      },
+      "lat": 50.847925,
+      "lon": 4.35487,
+      "site": "https://www.hoteldesgaleries.be/nl"
+     },
+     {
+      "n": "OPO Hotel",
+      "a": "Rue Sainte-Catherine 1-3, Bruxelles",
+      "d": {
+       "fr": "Petite adresse moderne du quartier Sainte-Catherine, avec ascenseur, climatisation et chambres insonorisées.",
+       "en": "Modern little place in the Sainte-Catherine area, with a lift, air conditioning and soundproofed rooms.",
+       "nl": "Modern adresje in de Sint-Katelijnewijk, met lift, airconditioning en geluiddichte kamers.",
+       "de": "Kleine, moderne Adresse im Viertel Sainte-Catherine, mit Aufzug, Klimaanlage und schallisolierten Zimmern.",
+       "es": "Pequeño hotel moderno en el barrio de Sainte-Catherine, con ascensor, aire acondicionado y habitaciones insonorizadas."
+      },
+      "lat": 50.8497278,
+      "lon": 4.3489704
+     }
+    ]
+   ],
+   [
+    "Mont des Arts, Sablon",
+    [
+     {
+      "n": "NH Collection Brussels Grand Sablon",
+      "a": "Rue Bodenbroek 2-4, Bruxelles",
+      "d": {
+       "fr": "Grand hôtel de 217 chambres modernes, au cœur du quartier des antiquaires et des chocolatiers. Sélection du Guide Michelin.",
+       "en": "Large hotel with 217 modern rooms, in the heart of the antiques and chocolate district. Michelin Guide selection.",
+       "nl": "Groot hotel met 217 moderne kamers, midden in de wijk van antiquairs en chocolatiers. Selectie van de Michelingids.",
+       "de": "Großes Hotel mit 217 modernen Zimmern, mitten im Viertel der Antiquitätenhändler und Chocolatiers. Auswahl des Guide Michelin.",
+       "es": "Gran hotel de 217 habitaciones modernas, en pleno barrio de anticuarios y chocolaterías. Selección de la Guía Michelin."
+      },
+      "lat": 50.84085,
+      "lon": 4.3558
+     },
+     {
+      "n": "9Hotel Sablon",
+      "a": "Rue de la Paille 2-8, Bruxelles",
+      "d": {
+       "fr": "Quatre étoiles de 34 chambres, entre Sablon et Mont des Arts. Piscine intérieure, sauna et hammam.",
+       "en": "Four-star hotel with 34 rooms, between the Sablon and the Mont des Arts. Indoor pool, sauna and steam room.",
+       "nl": "Viersterrenhotel met 34 kamers, tussen de Zavel en de Kunstberg. Binnenzwembad, sauna en stoombad.",
+       "de": "Vier-Sterne-Hotel mit 34 Zimmern zwischen Sablon und Mont des Arts. Hallenbad, Sauna und Dampfbad.",
+       "es": "Cuatro estrellas con 34 habitaciones, entre el Sablon y el Mont des Arts. Piscina cubierta, sauna y baño de vapor."
+      },
+      "lat": 50.84208,
+      "lon": 4.354964,
+      "site": "https://www.9-hotel-sablon-brussels.be/nl/"
+     },
+     {
+      "n": "Pillows City Hotel Brussels Centre",
+      "a": "Rue des Paroissiens 15-27, Bruxelles",
+      "d": {
+       "fr": "Quatre étoiles de 70 chambres près de la gare Centrale, avec bar-bistrot et terrasse.",
+       "en": "Four-star hotel with 70 rooms near Central Station, with a bar-bistro and terrace.",
+       "nl": "Viersterrenhotel met 70 kamers bij het Centraal Station, met bar-bistro en terras.",
+       "de": "Vier-Sterne-Hotel mit 70 Zimmern nahe dem Zentralbahnhof, mit Bar-Bistro und Terrasse.",
+       "es": "Cuatro estrellas con 70 habitaciones cerca de la estación Central, con bar-bistró y terraza."
+      },
+      "lat": 50.847097075403255,
+      "lon": 4.359474778175354
+     }
+    ]
+   ],
+   [
+    "Canal, Molenbeek",
+    [
+     {
+      "n": "Fishmarket B&B",
+      "a": "Rue du Grand Hospice 15, Bruxelles",
+      "d": {
+       "fr": "Maison d’hôtes entre l’ancien marché aux poissons et le canal. Sauna et petit-déjeuner inclus, sans ascenseur.",
+       "en": "Guest house between the old fish market and the canal. Sauna and breakfast included, no lift.",
+       "nl": "B&B tussen de oude vismarkt en het kanaal. Met sauna en inbegrepen ontbijt, zonder lift.",
+       "de": "Pension zwischen dem alten Fischmarkt und dem Kanal. Sauna vorhanden, Frühstück inklusive, kein Aufzug.",
+       "es": "Casa de huéspedes entre el antiguo mercado de pescado y el canal. Con sauna y desayuno incluido, sin ascensor."
+      },
+      "lat": 50.853683,
+      "lon": 4.34829
+     }
+    ]
+   ],
+   [
+    "Cinquantenaire, Etterbeek",
+    [
+     {
+      "n": "Sofitel Brussels Europe",
+      "a": "Place Jourdan 1, Bruxelles",
+      "d": {
+       "fr": "Cinq étoiles de 149 chambres sur la place Jourdan, avec toit-terrasse. Sélection du Guide Michelin.",
+       "en": "Five-star hotel with 149 rooms on Place Jourdan, with a rooftop terrace. Michelin Guide selection.",
+       "nl": "Vijfsterrenhotel met 149 kamers op het Jourdanplein, met dakterras. Selectie van de Michelingids.",
+       "de": "Fünf-Sterne-Hotel mit 149 Zimmern an der Place Jourdan, mit Dachterrasse. Auswahl des Guide Michelin.",
+       "es": "Cinco estrellas con 149 habitaciones en la Place Jourdan, con terraza en la azotea. Selección de la Guía Michelin."
+      },
+      "lat": 50.8376,
+      "lon": 4.381565,
+      "site": "https://all.accor.com/hotel/5282/index.fr.shtml"
+     }
+    ]
+   ],
+   [
+    "Forest, Uccle, Saint-Gilles",
+    [
+     {
+      "n": "B&B Brigitte & Alain",
+      "a": "Rue Joseph Bens 191, Bruxelles",
+      "d": {
+       "fr": "Deux chambres chez l’habitant, avec jardin. Arrivée entre 17 h et 20 h, sans ascenseur.",
+       "en": "Two rooms in a private home with a garden. Check-in from 5pm to 8pm, no lift.",
+       "nl": "Twee kamers bij particulieren, met tuin. Inchecken tussen 17 en 20 uur, geen lift.",
+       "de": "Zwei Zimmer in einem Privathaus mit Garten. Anreise zwischen 17 und 20 Uhr, kein Aufzug.",
+       "es": "Dos habitaciones en casa particular, con jardín. Llegada entre las 17 y las 20 h, sin ascensor."
+      },
+      "lat": 50.80657,
+      "lon": 4.32857
+     }
+    ]
+   ]
+  ]
+ }
+}

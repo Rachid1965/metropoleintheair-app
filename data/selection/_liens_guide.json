@@ -505,5 +505,40 @@
     "Blagnac"
    ]
   ]
+ },
+ "bruxelles": {
+  "edition": "bruxelles",
+  "zones": [
+   [
+    "centre",
+    "Centre, Grand-Place",
+    "Bruxelles"
+   ],
+   [
+    "montdesarts",
+    "Mont des Arts, Sablon",
+    "Bruxelles"
+   ],
+   [
+    "kanal",
+    "Canal, Molenbeek",
+    "Bruxelles"
+   ],
+   [
+    "heysel",
+    "Heysel, Laeken",
+    "Bruxelles"
+   ],
+   [
+    "cinquantenaire",
+    "Cinquantenaire, Etterbeek",
+    "Bruxelles"
+   ],
+   [
+    "forest",
+    "Forest, Uccle, Saint-Gilles",
+    "Bruxelles"
+   ]
+  ]
  }
 }

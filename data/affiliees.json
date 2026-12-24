@@ -365,6 +365,19 @@
     "DATAtourisme (Licence Ouverte Etalab 2.0)",
     "OpenAgenda (mêmes agendas que l'édition du guide)"
    ]
+  },
+  {
+   "cle": "bruxelles",
+   "nom": "BruxellesInTheAir",
+   "adresse": "https://app.metropoleintheair.com/bruxelles/ (provisoire, 24/12/2026 ; prévue : https://bruxelles.metropoleintheair.com)",
+   "depot": "Rachid1965/metropoleintheair-app, dossier bruxelles/ (provisoire)",
+   "donnees": "bruxelles",
+   "commune": "Bruxelles",
+   "rayon_km": 20,
+   "etat": "agenda fabriqué par tools/ny_app.py à partir de l'édition Bruxelles du guide : ajouter les événements dans data/guide/bruxelles.json, pas dans data/ajouts ; quartiers : tools/quartiers_bruxelles.json",
+   "sources": [
+    "édition Bruxelles du guide MetropoleInTheAir (data/guide/bruxelles.json)"
+   ]
   }
  ]
 }
