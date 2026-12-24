@@ -43,6 +43,7 @@ CIBLES = {
     'niort': _metros('niort'),
     'mulhouse': _metros('mulhouse'),  # appli MulhouseInTheAir (22/12/2026)
     'bergerac': _metros('bergerac'),
+    'biarritz': _metros('biarritz'),  # appli BiarritzInTheAir (24/12/2026)
     'cannes': _metros('cannes'),
     'saintsardos': _metros('saintsardos'),
     'martigny': dict(_metros('martigny'), source='osm'),

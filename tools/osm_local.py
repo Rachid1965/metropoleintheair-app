@@ -28,7 +28,7 @@ ZONE_REG = {
     'annoeullin': ['nord-pas-de-calais'], 'roubaix': ['nord-pas-de-calais', 'belgium'],
     'dunkerque': ['nord-pas-de-calais'], 'lille': ['nord-pas-de-calais', 'belgium'],
     'saintchamond': ['rhone-alpes'], 'lyon': ['rhone-alpes'], 'montpellier': ['languedoc-roussillon'],
-    'limoges': ['limousin'], 'quimper': ['bretagne'], 'niort': ['poitou-charentes'], 'mulhouse': ['alsace'], 'bergerac': ['aquitaine'],
+    'limoges': ['limousin'], 'quimper': ['bretagne'], 'niort': ['poitou-charentes'], 'mulhouse': ['alsace'], 'bergerac': ['aquitaine'], 'biarritz': ['aquitaine'],
     'bordeaux': ['aquitaine'], 'cannes': ['provence-alpes-cote-d-azur'], 'saintsardos': ['midi-pyrenees'],
     'toulouse': ['midi-pyrenees'], 'paris': ['ile-de-france'], 'strasbourg': ['alsace'],
     'nantes': ['pays-de-la-loire'], 'martigny': ['switzerland'], 'londres': ['greater-london'],
