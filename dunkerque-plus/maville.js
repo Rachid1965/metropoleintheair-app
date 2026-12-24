@@ -38,6 +38,7 @@ var D={
  son:['Sondage','Poll','Peiling','Umfrage','Encuesta'],
  nosond:['Pas de sondage en cours.','No poll at the moment.','Momenteel geen peiling.','Zurzeit keine Umfrage.','No hay encuestas en curso.'],
  avote:['Merci, votre réponse est prise en compte.','Thank you, your answer has been recorded.','Bedankt, uw antwoord is geregistreerd.','Danke, Ihre Antwort wurde gespeichert.','Gracias, su respuesta ha sido registrada.'],
+ vote1:['réponse','answer','antwoord','Antwort','respuesta'],
  votes:['réponses','answers','antwoorden','Antworten','respuestas'],
  sondn:['Une réponse par téléphone. Anonyme.','One answer per phone. Anonymous.','Eén antwoord per telefoon. Anoniem.','Eine Antwort pro Telefon. Anonym.','Una respuesta por teléfono. Anónima.'],
  noact:['Pas d\'actualité pour le moment.','No news at the moment.','Momenteel geen nieuws.','Zurzeit keine Neuigkeiten.','Sin noticias por ahora.'],
@@ -122,7 +123,7 @@ function drawSon(){var b=document.getElementById('mvSon');if(!b)return;var l=(AN
  if(!l.length){b.innerHTML='<p class="n">'+t('nosond')+'</p>';return}
  b.innerHTML=l.map(function(q){var v=null;try{v=localStorage.getItem('mv_vote_'+q.id)}catch(e){}var tot=q.res.reduce(function(a,x){return a+x},0);
   return '<div class="mvA" data-q="'+esc(q.id)+'"><b>'+esc(tr(q.question))+'</b>'+(v===null?q.choix.map(function(c,k){return '<button type="button" class="mvB l mvVo" data-k="'+k+'" style="display:block;width:100%;text-align:left;margin:6px 0">'+esc(tr(c))+'</button>'}).join(''):
-  q.choix.map(function(c,k){var pc=tot?Math.round(100*q.res[k]/tot):0;return '<div style="margin:6px 0"><div style="display:flex;justify-content:space-between;font-size:14px"><span>'+(String(k)===v?'✔ ':'')+esc(tr(c))+'</span><b>'+pc+' %</b></div><div style="background:var(--line);border-radius:6px;height:8px"><div style="background:var(--navy);width:'+pc+'%;height:8px;border-radius:6px"></div></div></div>'}).join('')+'<small>'+tot+' '+t('votes')+'</small>')+'</div>'}).join('');
+  q.choix.map(function(c,k){var pc=tot?Math.round(100*q.res[k]/tot):0;return '<div style="margin:6px 0"><div style="display:flex;justify-content:space-between;font-size:14px"><span>'+(String(k)===v?'✔ ':'')+esc(tr(c))+'</span><b>'+pc+' %</b></div><div style="background:var(--line);border-radius:6px;height:8px"><div style="background:var(--navy);width:'+pc+'%;height:8px;border-radius:6px"></div></div></div>'}).join('')+'<small>'+tot+' '+t(tot>1?'votes':'vote1')+'</small>')+'</div>'}).join('');
  b.querySelectorAll('.mvVo').forEach(function(x){x.onclick=function(){var box=x.closest('[data-q]'),id=box.dataset.q,k=+x.dataset.k;box.querySelectorAll('.mvVo').forEach(function(y){y.disabled=true});
   fetch(GAS,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({type:'vote',id:id,choix:k,langue:lg()})}).then(function(r){return r.json()}).then(function(j){if(!j||!j.success)throw 0;try{localStorage.setItem('mv_vote_'+id,String(k))}catch(e){}
    ANNS.sondages.forEach(function(q){if(q.id===id)q.res=j.res});drawSon();try{window.goatcounter&&goatcounter.count({path:'sondage-dunkerque-plus',event:true})}catch(e){}}).catch(function(){box.querySelectorAll('.mvVo').forEach(function(y){y.disabled=false})})}})}
