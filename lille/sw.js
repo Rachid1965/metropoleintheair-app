@@ -2,7 +2,7 @@
 const V='lil-6f67fd09';const CORE=['./','./manifest.json','./icon-192.png','./apple-touch-icon.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('lil-')&&k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
-self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET')return;const u=new URL(r.url);
+self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET')return;const u=new URL(r.url);if(/\/cadeau(\/|$)/.test(u.pathname))return;
  if(r.mode==='navigate'){const net=fetch(r.url,{cache:'no-cache',credentials:'same-origin'}).then(res=>{if(res.ok){const cp=res.clone();caches.open(V).then(c=>c.put('./',cp))}return res});e.respondWith(net.catch(()=>caches.open(V).then(c=>c.match('./'))));return}
  // petits programmes du guide : réseau d'abord, une seule copie en mémoire (sans le ?t=)
  if(u.origin===location.origin&&/^\/data\/guide\/[a-z_]+\.js$/.test(u.pathname)){const key=u.origin+u.pathname;const net=fetch(key,{cache:'no-cache'}).then(res=>{if(res.ok){const cp=res.clone();caches.open(V).then(c=>c.put(key,cp))}return res});e.waitUntil(net.catch(()=>{}));e.respondWith(caches.open(V).then(c=>c.match(key)).then(m=>m?Promise.race([net.catch(()=>m),new Promise(r=>setTimeout(()=>r(m),2500))]):net));return}
