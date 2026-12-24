@@ -38,6 +38,31 @@ def cat(t):
     if a == 'charging_station': return 'recharge'
     if a == 'bicycle_rental': return 'velo'
     if a == 'parking': return 'parking'
+
+# commune de chaque lieu (contours officiels, geo.api.gouv.fr) pour le filtre « Où ? » de l'appli
+def contours():
+    u='https://geo.api.gouv.fr/communes?codeDepartement=59&fields=nom&format=geojson&geometry=contour'
+    return json.load(urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'InTheAir'}),timeout=120))['features']
+def dans(x,y,ring):
+    c=False;j=len(ring)-1
+    for i in range(len(ring)):
+        xi,yi=ring[i];xj,yj=ring[j]
+        if (yi>y)!=(yj>y) and x<(xj-xi)*(y-yi)/(yj-yi)+xi: c=not c
+        j=i
+    return c
+try:
+    COM=[]
+    for f in contours():
+        g=f['geometry'];polys=g['coordinates'] if g['type']=='MultiPolygon' else [g['coordinates']]
+        xs=[p[0] for poly in polys for p in poly[0]];ys=[p[1] for poly in polys for p in poly[0]]
+        if max(xs)<2.0 or min(ys)>51.15 or max(ys)<50.85: continue
+        COM.append((f['properties']['nom'],polys,(min(xs),min(ys),max(xs),max(ys))))
+except Exception as e:
+    print('contours', e); COM=[]
+def commune(lat,lon):
+    for nom,polys,b in COM:
+        if b[0]<=lon<=b[2] and b[1]<=lat<=b[3] and any(dans(lon,lat,poly[0]) for poly in polys): return nom
+    return ''
 out = []
 for e in data['elements']:
     t = e.get('tags', {}); c = cat(t)
@@ -47,8 +72,8 @@ for e in data['elements']:
     adr = ' '.join(x for x in (t.get('addr:housenumber', ''), t.get('addr:street', '')) if x).strip()
     out.append([c, t.get('name') or t.get('operator') or '', round(lat, 6), round(lon, 6), adr, t.get('addr:city', ''),
                 t.get('opening_hours', ''), t.get('phone') or t.get('contact:phone', ''), t.get('website') or t.get('contact:website', ''),
-                t.get('capacity', ''), t.get('fee', '')])
+                t.get('capacity', ''), t.get('fee', ''), commune(lat, lon)])
 os.makedirs('data/services', exist_ok=True)
 json.dump({'maj': datetime.date.today().isoformat(), 'source': '© contributeurs OpenStreetMap (ODbL)', 'lieux': out},
           open('data/services/dunkerque.json', 'w'), ensure_ascii=False, separators=(',', ':'))
-from collections import Counter; print(len(out), Counter(x[0] for x in out))
+from collections import Counter; print(len(out), Counter(x[0] for x in out)); print(Counter(x[11] for x in out).most_common(25))
