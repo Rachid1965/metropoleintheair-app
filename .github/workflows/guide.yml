@@ -15,12 +15,12 @@ jobs:
         with: { python-version: '3.12' }
       - name: Contrôler et assembler
         run: python3 tools/guide_build.py
-      - name: Agendas de NewYorkInTheAir et LondonInTheAir
-        run: python3 tools/ny_app.py || echo "::warning::data/live/nyc.json ou london.json non mis à jour"
+      - name: Agendas de NewYorkInTheAir, LondonInTheAir et BruxellesInTheAir
+        run: python3 tools/ny_app.py || echo "::warning::data/live/nyc.json, london.json ou bruxelles.json non mis à jour"
       - name: Publier
         run: |
           git config user.name "MetropoleInTheAir"; git config user.email "contact@metropoleintheair.com"
-          git add data/guide/guide-data.js data/guide/guide-data-*.js data/guide/ed data/guide/_dernier_assemblage.txt data/guide/_compteurs.json data/live/nyc.json data/live/london.json
+          git add data/guide/guide-data.js data/guide/guide-data-*.js data/guide/ed data/guide/_dernier_assemblage.txt data/guide/_compteurs.json data/live/nyc.json data/live/london.json data/live/bruxelles.json
           git diff --cached --quiet && echo "guide-data.js déjà à jour" && exit 0
           git commit -m "Guide assemblé $(date -u +%F' '%H:%M)"
-          git pull --rebase -q && git push
+          git pull --rebase -q -X theirs && git push
