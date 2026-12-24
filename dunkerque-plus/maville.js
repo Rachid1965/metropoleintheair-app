@@ -39,6 +39,8 @@ var D={
  yaller:['Y aller','Directions','Route','Route','Cómo llegar'],
  osm:['Données : © contributeurs OpenStreetMap (ODbL).','Data: © OpenStreetMap contributors (ODbL).','Gegevens: © OpenStreetMap-bijdragers (ODbL).','Daten: © OpenStreetMap-Mitwirkende (ODbL).','Datos: © colaboradores de OpenStreetMap (ODbL).'],
  plus:['Voir plus','Show more','Meer tonen','Mehr anzeigen','Ver más'],
+ intro3:['Les services de votre ville, au même endroit : alertes, bus, signalements, démarches.','Your city services in one place: alerts, buses, reports, online services.','De diensten van uw stad op één plek: waarschuwingen, bussen, meldingen, online diensten.','Die Dienste Ihrer Stadt an einem Ort: Warnungen, Busse, Meldungen, Online-Dienste.','Los servicios de su ciudad en un solo lugar: alertas, autobuses, avisos, trámites.'],
+ sous:['La ville au quotidien','Your city, every day','Uw stad, elke dag','Ihre Stadt im Alltag','Su ciudad, cada día'],
  pratique:['Infos pratiques','Practical info','Praktische info','Praktische Infos','Información práctica'],
  intro2:['Bus, services utiles et alertes pendant votre séjour.','Buses, useful places and alerts during your stay.','Bussen, nuttige adressen en waarschuwingen tijdens uw verblijf.','Busse, nützliche Orte und Warnungen während Ihres Aufenthalts.','Autobuses, lugares útiles y alertas durante su estancia.'],
  qui:['Vous habitez ici ou vous êtes de passage ?','Do you live here or are you visiting?','Woont u hier of bent u op bezoek?','Wohnen Sie hier oder sind Sie zu Besuch?','¿Vive aquí o está de paso?'],
@@ -84,7 +86,7 @@ function draw(){
  if(vis&&['sig','act','dem'].indexOf(cur)>=0)cur='';
  sec.innerHTML='<summary><span class="ic">'+(vis?'🧭':'🏛️')+'</span><span class="h">'+t(vis?'pratique':'titre')+'</span><span class="c"></span></summary><div class="body">'+
  (ask?'<div class="mvQ"><b>'+t('qui')+'</b><div><button type="button" class="mvB" data-m="habitant">'+t('hab')+'</button><button type="button" class="mvB l" data-m="visiteur">'+t('vis')+'</button></div></div>':'')+
- '<p class="intro">'+t(vis?'intro2':'intro')+(FORM!=='ville'&&MODE?' <a href="#" class="mvChg">'+(vis?t('hab'):t('vis'))+'</a>':'')+'</p><div class="mvT">'+
+ '<p class="intro">'+t(FORM==='ville'?'intro3':vis?'intro2':'intro')+(FORM!=='ville'&&MODE?' <a href="#" class="mvChg">'+(vis?t('hab'):t('vis'))+'</a>':'')+'</p><div class="mvT">'+
  TL.map(function(x){return '<button type="button" data-p="'+x[0]+'" class="'+(cur===x[0]?'on':'')+'"><span>'+x[1]+'</span>'+t(x[0])+'</button>'}).join('')+'</div>'+
  '<div class="mvP" id="mvP_bus"><h4>🚌 '+t('bus')+'</h4><div class="n">'+t('gratuit')+'</div><input type="search" id="mvQ" placeholder="'+esc(t('cherche'))+'"><button type="button" class="mvB l" id="mvGeo">'+t('autour')+'</button><div id="mvSl"></div><div id="mvDep"></div><div class="n">'+t('src')+'</div></div>'+
  '<div class="mvP" id="mvP_srv"><h4>📍 '+t('srv')+'</h4><div id="mvSc" class="mvC"></div><button type="button" class="mvB l" id="mvSg">'+t('autour')+'</button><div id="mvMap" style="height:260px;border-radius:12px;margin:6px 0;display:none"></div><div id="mvSv"></div><div class="n">'+t('osm')+'</div></div>'+
@@ -177,6 +179,7 @@ function bindSig(){var b=document.getElementById('mvPos');if(!b)return;
   fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(body)}).then(function(r){return r.json()}).then(function(j){btn.disabled=false;if(j&&j.success){res.innerHTML='<div class="mvOk">'+t('merci')+'</div>';document.getElementById('mvDs').value='';POS=null;PHOTO=null;document.getElementById('mvPo').innerHTML='';document.getElementById('mvPh').innerHTML='';try{window.goatcounter&&goatcounter.count({path:'signalement-dunkerque-plus',event:true})}catch(e){}}else res.innerHTML='<div class="mvKo">Erreur – <a href="https://signalements.cud.fr/" target="_blank" rel="noopener">signalements.cud.fr</a></div>'}).catch(function(){btn.disabled=false;res.innerHTML='<div class="mvKo">Erreur réseau – <a href="https://signalements.cud.fr/" target="_blank" rel="noopener">signalements.cud.fr</a></div>'})}}
 if(!MODE&&FORM!=='ville'&&lg()!=='fr'){MODE='visiteur';try{localStorage.setItem('mv_mode','visiteur')}catch(e){}window.MV_MODE=MODE}
 place();draw();loadAnn();
+function sous(){if(FORM!=='ville')return;var w=document.createTreeWalker(document.querySelector('header'),NodeFilter.SHOW_TEXT),n;while(n=w.nextNode()){if(/sorties|outings|uitjes|Ausflüge|salidas|what|Dunkirk|Dünkirchen|Duinkerke/i.test(n.nodeValue)&&n.parentElement.tagName!=='B'&&n.nodeValue.length>15){n.nodeValue=t('sous');break}}}sous();new MutationObserver(function(){setTimeout(sous,30)}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 document.addEventListener('change',function(e){if(e.target&&e.target.id==='ou'&&cur==='srv')setTimeout(drawSrv,50)});
 new MutationObserver(function(){draw();drawAl()}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 })();
