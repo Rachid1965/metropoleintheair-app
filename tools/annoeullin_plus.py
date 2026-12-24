@@ -1,12 +1,12 @@
-"""Fabrique annoeullin-plus/ (démo « Ma ville » d'Annœullin) : appli AnnoeullinInTheAir + module Ma ville de la démo de Dunkerque, adapté.
+"""Fabrique <annoeullin-app>/ma-ville/, servi sur https://annoeullin.metropoleintheair.com/ma-ville/ (démo « Ma ville » d'Annœullin) : appli AnnoeullinInTheAir + module Ma ville de la démo de Dunkerque, adapté.
 Usage : python3 tools/annoeullin_plus.py <dossier annoeullin-app>"""
 import json, os, re, shutil, sys
-S = sys.argv[1]; D = 'annoeullin-plus'; os.makedirs(D, exist_ok=True)
+S = sys.argv[1].rstrip('/'); D = S + '/ma-ville'; os.makedirs(D, exist_ok=True)
 for f in os.listdir(S):
     if f.endswith(('.png', '.svg', '.js', '.json')) and f != 'sw.js': shutil.copy(f'{S}/{f}', D)
 def R(s, a, b, n=1):
     assert s.count(a) >= n, a[:90]; return s.replace(a, b)
-VJ, VS = 6, 'v6'
+VJ, VS = 7, 'v7'
 # --- page
 h = open(S + '/index.html').read()
 h = R(h, '<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="robots" content="noindex,nofollow">')
@@ -21,8 +21,9 @@ h = R(h, "navigator.serviceWorker.register('sw.js',{scope:'./'}).then(reg=>", "n
 open(D + '/index.html', 'w').write(h)
 # --- notifications : appli OneSignal propre à Annœullin
 o = open('dunkerque-plus/notif.js').read()
-o = R(o, '31508742-3c0b-44d1-b0d6-670c772b4aa6', 'f5a141d4-6afa-46b7-a5ba-00f412d9aa22').replace('dunkerque-plus', 'annoeullin-plus').replace('Dunkerque', 'Annœullin')
-assert 'unkerque' not in o
+o = R(o, '31508742-3c0b-44d1-b0d6-670c772b4aa6', 'f5a141d4-6afa-46b7-a5ba-00f412d9aa22')
+o = o.replace('dunkerque-plus/sw.js', 'ma-ville/sw.js').replace('/dunkerque-plus/', '/ma-ville/').replace('Dunkerque', 'Annœullin')
+assert 'dunkerque' not in o and 'unkerque' not in o
 open(D + '/notif.js', 'w').write(o)
 s = "try{importScripts('https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js')}catch(e){}\n" + open(S + '/sw.js').read()
 s = re.sub(r"const V='aac-v\d+'.*", f"const V='aap-{VS}';const CORE=['./','./index.html','./config.js','./manifest.json','./icon-192.png','./icon-512.png','./apple-touch-icon.png','./favicon-32.png','./beffroi.svg','./ajouts.json','./maville.js','./notif.js'];", s, count=1).replace("'aac-'", "'aap-'").replace('live|ajouts|annonces|selection', 'live|ajouts|annonces|selection|transport|services')
