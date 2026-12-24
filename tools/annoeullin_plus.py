@@ -6,7 +6,7 @@ for f in os.listdir(S):
     if f.endswith(('.png', '.svg', '.js', '.json')) and f != 'sw.js': shutil.copy(f'{S}/{f}', D)
 def R(s, a, b, n=1):
     assert s.count(a) >= n, a[:90]; return s.replace(a, b)
-VJ, VS = 9, 'v9'
+VJ, VS = 10, 'v10'
 # --- page
 h = open(S + '/index.html').read()
 h = R(h, '<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="robots" content="noindex,nofollow">')
@@ -18,6 +18,11 @@ h = R(h, '</body>', f'''<script>(function(){{var f="complete";try{{var q=new URL
 h = R(h, '<script src="maville.js?v=', '<script src="notif.js?v=2" defer></script>\n<script src="maville.js?v=')
 # le service worker est enregistré par OneSignal (même fichier sw.js, avec ses paramètres) : l'appli ne l'enregistre pas elle-même
 h = R(h, "navigator.serviceWorker.register('sw.js',{scope:'./'}).then(reg=>", "navigator.serviceWorker.getRegistration('./').then(r=>r||Promise.reject('pas encore de service worker')).then(reg=>")
+# démo « Ma ville » : beffroi dessiné à la place du blason (le blason viendra avec l'accord de la ville)
+h = R(h, """src="https://upload.wikimedia.org/wikipedia/commons/b/b7/Blason_Annoeullin_59.svg" alt="Blason d'Annœullin" onerror="this.onerror=null;this.src='blason.svg'\"""", 'src="beffroi.svg" alt="Beffroi d\'Annœullin"')
+h, _n = re.subn(r'<div>Blason : Manassas,.*?</a>\. Beffroi : dessin original MetropoleInTheAir\.</div>', '<div>Beffroi : dessin original MetropoleInTheAir.</div>', h); assert _n == 1
+h = R(h, '"Blason : Manassas,":["Coat of arms', '"Beffroi : dessin original MetropoleInTheAir.":["Belfry: original drawing by MetropoleInTheAir.","Belfort: eigen tekening van MetropoleInTheAir."],"Blason : Manassas,":["Coat of arms')
+h = R(h, '"Blason : Manassas,":["Wappen', '"Beffroi : dessin original MetropoleInTheAir.":["Belfried: eigene Zeichnung von MetropoleInTheAir.","Torre: dibujo original de MetropoleInTheAir."],"Blason : Manassas,":["Wappen')
 open(D + '/index.html', 'w').write(h)
 # --- notifications : appli OneSignal propre à Annœullin
 o = open('dunkerque-plus/notif.js').read()
