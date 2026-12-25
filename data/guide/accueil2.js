@@ -65,10 +65,10 @@ function ecr(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
 /* ---------- styles ---------- */
 function css(){if($('acc2S'))return;var s=document.createElement('style');s.id='acc2S';s.textContent=
 '.acc2band{background:#e9c46a;color:#0b1d3a;font:600 13px/1.35 Inter,system-ui,sans-serif;text-align:center;padding:6px 10px}'+
-'#acc2N{margin:14px 0 6px;border:2px solid #e9c46a;border-radius:16px;background:#0b1d3a;color:#f5ecd6;padding:14px 16px;font-family:Inter,system-ui,sans-serif}'+
-'#acc2N .top{display:flex;justify-content:space-between;align-items:center;gap:8px}#acc2N .top b{font:italic 400 26px/1.1 Georgia,serif;color:#e9c46a}'+
+'#acc2N{margin:6px 0 6px;border:2px solid #e9c46a;border-radius:16px;background:#0b1d3a;color:#f5ecd6;padding:10px 14px 12px;font-family:Inter,system-ui,sans-serif}'+
+'#acc2N .top{padding:0!important;margin:0!important;background:none!important;min-height:0!important;display:flex;justify-content:space-between;align-items:center;gap:8px}#acc2N .top b{font:italic 400 26px/1.1 Georgia,serif;color:#e9c46a}'+
 '.acc2badge{background:#e9c46a;color:#0b1d3a;border-radius:999px;padding:2px 10px;font-size:12.5px;font-weight:700}'+
-'#acc2N .acc{opacity:.9;margin:4px 0 0;font-size:14.5px}'+
+'#acc2N .acc{opacity:.9;margin:2px 0 0;font-size:14px}#acc2N .acc2big{margin-top:10px}#acc2N .acc2arrG img{width:92px;height:92px}#acc2N .acc2arr{margin:10px 0 0}.acc2mini{display:flex;align-items:center;gap:12px;margin:10px 0 0}.acc2mini img{width:92px;height:92px;border-radius:10px;flex:none;border:1px solid rgba(233,196,106,.5)}.acc2mini b{display:block;font:italic 16px/1.25 Georgia,serif;color:#e9c46a}.acc2mini span{display:block;font-size:13.5px;opacity:.9;margin-top:4px}'+
 '.acc2arr{display:flex;align-items:center;gap:14px;padding:12px 14px;margin:12px 0 4px;border-radius:14px;background:rgba(233,196,106,.1);border:1px dashed rgba(233,196,106,.6)}'+
 '.acc2arr strong{display:block;color:#e9c46a;font:700 18px/1.2 Georgia,serif}.acc2arr span.t{display:block;font-size:13.5px;opacity:.9;margin-top:2px}'+
 '.acc2run{position:relative;display:inline-block;width:72px;height:46px;flex:none}.acc2run b,.acc2run u{position:absolute;top:4px;font-size:32px;font-weight:400;text-decoration:none;display:inline-block;transform-origin:50% 90%}.acc2run b{left:4px;animation:acc2dA 1.1s ease-in-out infinite}.acc2run u{left:34px;animation:acc2dB 1.1s ease-in-out infinite}.acc2run i{position:absolute;left:26px;top:-6px;font-size:16px;font-style:normal;animation:acc2br 1.1s ease-in-out infinite}'+
@@ -156,7 +156,7 @@ function carteNuit(){var r=$('recherche');if(!r)return;var n=$('acc2N');if(!n){n
  if(n.nextElementSibling!==r||n.parentNode!==r.parentNode)r.parentNode.insertBefore(n,r);var t=T(),k=metro()+lg();if(n.dataset.k===k)return;n.dataset.k=k;
  n.innerHTML='<div class="top"><b>🌙 '+esc(t.nuit)+'</b><span class="acc2badge">'+esc(t.nouv)+'</span></div><p class="acc">'+esc(t.accroche)+'</p>'+(AVEC_NUIT.indexOf(metro())<0?teaser():'<div class="acc2nl"></div>')+'<button type="button" class="acc2big" id="acc2Nb">'+esc(t.voir.replace('{v}',nomV()))+'</button>';
  $('acc2Nb').addEventListener('click',function(){ouvre('nuit')});
- var nl=n.querySelector('.acc2nl');if(nl)chargeNuit(function(){var f=futurs();nl.innerHTML=revBloc()+'<p class="acc2nb">'+esc(NXT().nb.replace('{n}',f.length))+'</p>'})}
+ var nl=n.querySelector('.acc2nl');if(nl)chargeNuit(function(){var f=futurs();var r=f.filter(function(x){return x.d==='2026-12-31'}).length,x=NXT();nl.innerHTML='<div class="acc2mini">'+(r?'<img src="'+B0+'data/guide/reveillon-lille.gif" alt="" width="92" height="92">':'')+'<div>'+(r?'<b>'+esc(x.rev.replace('{n}',r))+'</b>':'')+'<span>'+esc(x.nb.replace('{n}',f.length))+'</span></div></div>'})}
 
 /* ---------- panneaux ---------- */
 var CH=false,LGCH=null;
