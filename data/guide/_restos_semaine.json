@@ -2345,6 +2345,88 @@
      -1.547261
     ]
    ]
+  },
+  "suivante": {
+   "du": "2026-12-28",
+   "au": "2027-01-03",
+   "C": {
+    "centre": [
+     [
+      "Melon",
+      "6 rue Copernic",
+      "Bistrot de cuisine moderne à deux pas de Graslin. Sélection du Guide Michelin, recommandé par Les Tables de Nantes.",
+      "Modern bistro cooking a stone’s throw from Place Graslin. Selected by the Michelin Guide and recommended by Les Tables de Nantes.",
+      "Bistro met moderne keuken vlak bij Place Graslin. Selectie van de Michelingids, aanbevolen door Les Tables de Nantes.",
+      "Bistro mit moderner Küche nahe der Place Graslin. Auswahl des Guide Michelin, empfohlen von Les Tables de Nantes.",
+      "Bistró de cocina moderna a dos pasos de la plaza Graslin. Selección de la Guía Michelin, recomendado por Les Tables de Nantes.",
+      47.2150246,
+      -1.5647445
+     ]
+    ],
+    "chateau": [
+     [
+      "Bairoz",
+      "40 bis rue Fouré",
+      "Cuisine moderne à deux pas de la Cité des Congrès. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+      "Modern cooking just round the corner from the Cité des Congrès. Selected by the Michelin Guide. Closed Sunday and Monday.",
+      "Moderne keuken vlak bij de Cité des Congrès. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+      "Moderne Küche gleich bei der Cité des Congrès. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+      "Cocina moderna junto a la Cité des Congrès. Selección de la Guía Michelin. Cierra domingo y lunes.",
+      47.2112218,
+      -1.5470368
+     ],
+     [
+      "Les Chants d’Avril",
+      "2 rue Laennec",
+      "Cuisine du marché entre la gare et la Cité des Congrès. Sélection du Guide Michelin. Fermé le week-end, dîner seulement jeudi et vendredi.",
+      "Market-led cooking between the station and the Cité des Congrès. Selected by the Michelin Guide. Closed at weekends; dinner Thursday and Friday only.",
+      "Marktkeuken tussen het station en de Cité des Congrès. Selectie van de Michelingids. Gesloten in het weekend, diner enkel donderdag en vrijdag.",
+      "Marktküche zwischen Bahnhof und Cité des Congrès. Auswahl des Guide Michelin. Am Wochenende geschlossen, Abendessen nur Do. und Fr.",
+      "Cocina de mercado entre la estación y la Cité des Congrès. Selección de la Guía Michelin. Cierra el fin de semana; cenas solo jueves y viernes.",
+      47.2124647,
+      -1.5481205
+     ]
+    ],
+    "ile": [
+     [
+      "Le 1",
+      "1 rue Olympe de Gouges",
+      "Brasserie contemporaine avec vue sur la Loire et terrasse, formules à prix raisonnables. Recommandé par Gault&Millau et par Les Tables de Nantes.",
+      "Contemporary brasserie with Loire views and a terrace, plus reasonably priced set menus. Recommended by Gault&Millau and Les Tables de Nantes.",
+      "Eigentijdse brasserie met zicht op de Loire en terras, betaalbare formules. Aanbevolen door Gault&Millau en Les Tables de Nantes.",
+      "Moderne Brasserie mit Loireblick und Terrasse, preiswerte Menüs. Empfohlen von Gault&Millau und Les Tables de Nantes.",
+      "Brasserie contemporánea con vistas al Loira y terraza, menús a precio razonable. Recomendado por Gault&Millau y Les Tables de Nantes.",
+      47.208031,
+      -1.560439
+     ]
+    ],
+    "erdre": [
+     [
+      "Les Bouteilles",
+      "11 rue de Bel-Air",
+      "Cuisine traditionnelle et produits locaux près du marché de Talensac. Sélection du Guide Michelin. Fermé dimanche, lundi et mardi.",
+      "Traditional cooking with local produce near Talensac market. Selected by the Michelin Guide. Closed Sunday, Monday and Tuesday.",
+      "Traditionele keuken met lokale producten vlak bij de markt van Talensac. Selectie van de Michelingids. Gesloten op zondag, maandag en dinsdag.",
+      "Traditionelle Küche mit regionalen Produkten nahe dem Talensac-Markt. Auswahl des Guide Michelin. So., Mo. und Di. geschlossen.",
+      "Cocina tradicional con producto local junto al mercado de Talensac. Selección de la Guía Michelin. Cierra domingo, lunes y martes.",
+      47.2210539,
+      -1.5591412
+     ]
+    ],
+    "chantenay": [
+     [
+      "Jaleo",
+      "33 place Jean Macé",
+      "Tapas, paella et tortilla à partager dans un esprit bar espagnol. Recommandé par Les Tables de Nantes.",
+      "Spanish-style bar serving tapas, paella and tortilla to share. Recommended by Les Tables de Nantes.",
+      "Spaanse bar met tapas, paella en tortilla om te delen. Aanbevolen door Les Tables de Nantes.",
+      "Spanische Bar mit Tapas, Paella und Tortilla zum Teilen. Empfohlen von Les Tables de Nantes.",
+      "Bar de espíritu español con tapas, paella y tortilla para compartir. Recomendado por Les Tables de Nantes.",
+      47.19982,
+      -1.589426
+     ]
+    ]
+   }
   }
  },
  "montpellier": {
