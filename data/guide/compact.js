@@ -8,7 +8,7 @@ var s=document.createElement('style');s.id='itaCompact';s.textContent=
 'body header.top #recherche details.dur{margin:0 0 2px!important}'+
 'body header.top #recherche .sr{padding-bottom:10px!important}'+
 'body header.top .w>#prefb{display:inline-flex;align-items:center;width:auto;max-width:calc(100% - 40px);white-space:nowrap;min-height:40px;margin:10px 0 0!important;padding:6px 14px!important;font-size:14px!important;vertical-align:middle}'+
-'body header.top .w>#prefb+.acc2g.inl{display:inline-flex!important;align-items:center;gap:4px;margin:10px 0 0 8px!important;font-size:13px!important;vertical-align:middle}'+
+'body header.top .w>#prefb+.acc2g.inl{display:none!important}'+
 'body header.top .w>#prefb+.acc2g.inl>span:last-child{display:none!important}'+
 'body header.top #pour-vous{margin-top:10px!important}'+
 'body header.top #pour-vous .pv{padding:8px 14px 6px!important;margin-top:0!important;border-radius:14px!important}'+
