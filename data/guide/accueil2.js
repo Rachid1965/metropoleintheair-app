@@ -147,7 +147,7 @@ function kmD(a,b,c,d){var x=(d-b)*Math.PI/180*Math.cos((a+c)/2*Math.PI/180),y=(c
 function fmtD(k){return k<1?Math.round(k*1000/50)*50+' m':(k<10?k.toFixed(1).replace('.',lg()==='en'?'.':','):Math.round(k))+' km'}
 function chargeNuit(cb){if(window.ITA_NUIT_LILLE)return cb();var s=document.createElement('script');s.src=B0+'data/guide/nuit-lille.js?t='+Math.floor(Date.now()/12e4);s.onload=cb;document.head.appendChild(s)}
 function futurs(){var A=isoJ(new Date());return (window.ITA_NUIT_LILLE||[]).filter(function(s){return s.d>=A})}
-function revBloc(){var L=futurs().filter(function(s){return s.d==='2026-12-31'});if(!L.length)return '';return '<figure class="acc2rev"><img src="'+B0+'data/guide/reveillon-lille.gif" alt="'+esc(NXT().rev.replace('{n}',L.length))+'" width="320" height="320" loading="lazy"><figcaption>'+esc(NXT().rev.replace('{n}',L.length))+'</figcaption></figure>'}
+function revBloc(){var L=futurs().filter(function(s){return s.d==='2026-12-31'});if(!L.length)return '';return '<figure class="acc2rev"><img src="'+B0+'data/guide/reveillon-lille-'+lg()+'.gif" alt="'+esc(NXT().rev.replace('{n}',L.length))+'" width="320" height="320" loading="lazy"><figcaption>'+esc(NXT().rev.replace('{n}',L.length))+'</figcaption></figure>'}
 function listeNuit(box){var x=NXT(),now=new Date(),A=isoJ(now),D=isoJ(new Date(now.getFullYear(),now.getMonth(),now.getDate()+1)),we=[];for(var i=0;i<7;i++){var d=new Date(now.getFullYear(),now.getMonth(),now.getDate()+i);if([5,6,0].indexOf(d.getDay())>=0)we.push(isoJ(d));if(d.getDay()===0&&i>0)break}
  var QF={soir:function(s){return s.d===A},demain:function(s){return s.d===D},we:function(s){return we.indexOf(s.d)>=0},tout:function(){return true}},QI=['soir','demain','we','tout'];
  var KI=['tous','dj','concert','cave','club','spec','fam','fete','gratuit'];
@@ -167,7 +167,7 @@ function carteNuit(){var r=$('recherche');if(!r)return;var n=$('acc2N');if(!n){n
  if(n.nextElementSibling!==r||n.parentNode!==r.parentNode)r.parentNode.insertBefore(n,r);var t=T(),k=metro()+lg();if(n.dataset.k===k)return;n.dataset.k=k;
  n.innerHTML='<div class="top"><b>🌙 '+esc(t.nuit)+'</b><span class="acc2badge">'+esc(t.nouv)+'</span></div><p class="acc">'+esc(t.accroche)+'</p>'+(AVEC_NUIT.indexOf(metro())<0?miniArr():'<div class="acc2nl"></div>')+'<button type="button" class="acc2big" id="acc2Nb">'+esc(t.voir.replace('{v}',nomV()))+'</button>';
  $('acc2Nb').addEventListener('click',function(){ouvre('nuit')});
- var nl=n.querySelector('.acc2nl');if(nl)chargeNuit(function(){var f=futurs();var r=f.filter(function(x){return x.d==='2026-12-31'}).length,x=NXT();nl.innerHTML='<div class="acc2mini">'+(r?'<img src="'+B0+'data/guide/reveillon-lille.gif" alt="" width="92" height="92">':'')+'<div>'+(r?'<b>'+esc(x.rev.replace('{n}',r))+'</b>':'')+'<span>'+esc(x.nb.replace('{n}',f.length))+'</span></div></div>'})}
+ var nl=n.querySelector('.acc2nl');if(nl)chargeNuit(function(){var f=futurs();var r=f.filter(function(x){return x.d==='2026-12-31'}).length,x=NXT();nl.innerHTML='<div class="acc2mini">'+(r?'<img src="'+B0+'data/guide/reveillon-lille-'+lg()+'.gif" alt="" width="92" height="92">':'')+'<div>'+(r?'<b>'+esc(x.rev.replace('{n}',r))+'</b>':'')+'<span>'+esc(x.nb.replace('{n}',f.length))+'</span></div></div>'})}
 
 /* ---------- panneaux ---------- */
 var CH=false,LGCH=null;
