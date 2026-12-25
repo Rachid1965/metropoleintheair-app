@@ -50,7 +50,7 @@ es:{bande:'Vista previa privada · nueva presentación, no visible para el públ
 };
 var NOMS={lille:['Lille','Lille','Rijsel','Lille','Lille'],paris:['Paris','Paris','Parijs','Paris','París'],londres:['Londres','London','Londen','London','Londres'],bruxelles:['Bruxelles','Brussels','Brussel','Brüssel','Bruselas'],lyon:['Lyon','Lyon','Lyon','Lyon','Lyon'],strasbourg:['Strasbourg','Strasbourg','Straatsburg','Straßburg','Estrasburgo'],toulouse:['Toulouse','Toulouse','Toulouse','Toulouse','Toulouse'],bordeaux:['Bordeaux','Bordeaux','Bordeaux','Bordeaux','Burdeos'],nantes:['Nantes','Nantes','Nantes','Nantes','Nantes'],montpellier:['Montpellier','Montpellier','Montpellier','Montpellier','Montpellier'],kortrijk:['Courtrai','Kortrijk','Kortrijk','Kortrijk','Cortrique'],marseille:['Marseille','Marseille','Marseille','Marseille','Marsella'],nice:['Nice','Nice','Nice','Nizza','Niza']};
 /* métropoles dont les soirées sont publiées (vide jusqu'à la com du 31/12) */
-var AVEC_NUIT=['lille','paris','bruxelles'];
+var AVEC_NUIT=['lille','paris','bruxelles','londres','lyon'];
 
 function lg(){var q='';try{q=(typeof LANG!=='undefined'&&LANG)||new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')||document.documentElement.lang||''}catch(e){}q=String(q||'fr').slice(0,2);return U[q]?q:'fr'}
 function T(){return U[lg()]}
