@@ -19801,11 +19801,10 @@
     -73.8942
    ],
    "vu": "2026-12-25",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (25/12/2026) : 250 Bedford Park Blvd West, Fine Arts Building, Bronx, NY 10468 (lehmangallery.org) ; géocodé Lehman College 40.872282, -73.894892 (Nominatim), à environ 130 m",
    "au_point": "Music Building, 2921 Paul Avenue, New York",
-   "sig": "Lehman College Art Gallery|40.87330|-73.89420",
-   "note": "25/12/2026 20 h : adresse officielle 250 Bedford Park Blvd West, Fine Arts Building, Bronx, NY 10468 (lehmangallery.org/visit) ; aucun point GPS publié, point non changé (même point que le flux), à confirmer"
+   "sig": "Lehman College Art Gallery|40.87330|-73.89420"
   },
   "ny_noguchi": {
    "nom": "The Noguchi Museum",
