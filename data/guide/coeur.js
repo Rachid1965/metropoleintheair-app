@@ -37,8 +37,8 @@ var J=null;
 (function(){var s=document.createElement('script');s.src=B+'data/guide/duree.js'+NT;s.async=true;document.head.appendChild(s)})();
 /* plan des sorties : noms des quartiers sans chevauchement, carte bien centrée (plan_noms.js, 22/12/2026) */
 (function(){var s=document.createElement('script');s.src=B+'data/guide/plan_noms.js'+NT;s.async=true;document.head.appendChild(s)})();
-/* nouvelle présentation de l'accueil, en APERÇU PRIVÉ seulement (?apercu=1) : La nuit (teaser), onglets, Mes envies en 3 étapes (accueil2.js, 25/12/2026) */
-(function(){try{if(!/[?&]apercu=1/.test(location.search)&&sessionStorage.getItem('ita-apercu')!=='1')return}catch(e){return}var s=document.createElement('script');s.src=B+'data/guide/accueil2.js'+NT;s.async=true;document.head.appendChild(s)})();
+/* nouvelle présentation de l'accueil, ouverte au public le 25/12/2026 (Christophe) : La nuit (teaser), onglets, Mes envies en 3 étapes (accueil2.js, 25/12/2026) */
+(function(){var s=document.createElement('script');s.src=B+'data/guide/accueil2.js'+NT;s.async=true;document.head.appendChild(s)})();
 /* « Mentions légales » dans la langue affichée (langue_liens.js, 22/12/2026) */
 (function(){var s=document.createElement('script');s.src=B+'data/guide/langue_liens.js'+NT;s.async=true;document.head.appendChild(s)})();
 /* mention de droits en bas de page (droits.js, 22/12/2026) */
