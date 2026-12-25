@@ -50,7 +50,7 @@ es:{bande:'Vista previa privada · nueva presentación, no visible para el públ
 };
 var NOMS={lille:['Lille','Lille','Rijsel','Lille','Lille'],paris:['Paris','Paris','Parijs','Paris','París'],londres:['Londres','London','Londen','London','Londres'],bruxelles:['Bruxelles','Brussels','Brussel','Brüssel','Bruselas'],lyon:['Lyon','Lyon','Lyon','Lyon','Lyon'],strasbourg:['Strasbourg','Strasbourg','Straatsburg','Straßburg','Estrasburgo'],toulouse:['Toulouse','Toulouse','Toulouse','Toulouse','Toulouse'],bordeaux:['Bordeaux','Bordeaux','Bordeaux','Bordeaux','Burdeos'],nantes:['Nantes','Nantes','Nantes','Nantes','Nantes'],montpellier:['Montpellier','Montpellier','Montpellier','Montpellier','Montpellier'],kortrijk:['Courtrai','Kortrijk','Kortrijk','Kortrijk','Cortrique'],marseille:['Marseille','Marseille','Marseille','Marseille','Marsella'],nice:['Nice','Nice','Nice','Nizza','Niza']};
 /* métropoles dont les soirées sont publiées (vide jusqu'à la com du 31/12) */
-var AVEC_NUIT=[];
+var AVEC_NUIT=['lille'];
 
 function lg(){var q='';try{q=(typeof LANG!=='undefined'&&LANG)||new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')||document.documentElement.lang||''}catch(e){}q=String(q||'fr').slice(0,2);return U[q]?q:'fr'}
 function T(){return U[lg()]}
@@ -93,6 +93,10 @@ function css(){if($('acc2S'))return;var s=document.createElement('style');s.id='
 '@media (min-width:900px){.acc2bar{display:none}}@media (max-width:899px){body{padding-bottom:72px!important}}'+
 '.acc2g{display:flex;align-items:center;gap:8px;color:#e9c46a;font:700 14.5px/1.3 Inter,system-ui,sans-serif;margin:10px 0 6px;pointer-events:none}.acc2g .f{display:inline-block;font-size:22px;line-height:1}.acc2g .f.b{animation:acc2b 1s ease-in-out infinite}.acc2g .f.g{animation:acc2p 1s ease-in-out infinite}.acc2g.inl{display:inline-flex;margin:0 0 0 8px}'+
 '@keyframes acc2b{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}@keyframes acc2p{0%,100%{transform:translateX(0)}50%{transform:translateX(-9px)}}'+
+'.acc2arrG img{width:120px;height:120px;border-radius:12px;flex:none}'+
+'.acc2rev{margin:12px auto 6px;text-align:center;max-width:320px}.acc2rev img{width:100%;height:auto;border-radius:14px;display:block}.acc2rev figcaption{font:italic 15px/1.3 Georgia,serif;color:#e9c46a;margin-top:6px}.acc2nb{margin:6px 0 2px;font-size:14px;opacity:.9;text-align:center}'+
+'.acc2q,.acc2k{margin:10px 0 4px}.acc2j{margin:16px 0 6px;font:700 15px Georgia,serif;color:#e9c46a;text-transform:capitalize}'+
+'.acc2s{padding:10px 12px;margin:6px 0;border-radius:12px;background:rgba(255,255,255,.06);border:1px solid rgba(233,196,106,.25)}.acc2s .h{display:flex;justify-content:space-between;gap:10px}.acc2s .h b{color:#e9c46a;white-space:nowrap}.acc2s .m{font-size:13.5px;opacity:.85;margin-top:3px}.acc2s .a{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px;font-size:13.5px}.acc2s .a a{color:#e9c46a}.acc2v,.acc2src{font-size:13px;opacity:.8}'+
 '@media (prefers-reduced-motion:reduce){.acc2run b,.acc2run i,.acc2run u,.acc2g .f{animation:none!important}}';
 document.head.appendChild(s)}
 
@@ -122,11 +126,37 @@ function appliquer(){var g=$('itaBas'),m=masqCarte(),n=$('acc2N');var it=items()
  if(!off.length){m.classList.remove('ouv');g.classList.remove('acc2-voir')}}
 
 /* ---------- carte « La nuit » ---------- */
-function teaser(){var t=T();return '<div class="acc2arr"><span class="acc2run" aria-hidden="true"><i>✨</i><b>💃</b><u>🕺</u></span><div><strong>'+esc(t.arr)+'</strong><span class="t">'+esc(t.arrT.replace('{v}',nomV()))+'</span></div></div>'}
+function teaser(){var t=T();return '<div class="acc2arr acc2arrG"><img src="'+B0+'data/guide/ca-arrive-'+lg()+'.gif" alt="" width="120" height="120" loading="lazy"><div><strong>'+esc(t.arr)+'</strong><span class="t">'+esc(t.arrT.replace('{v}',nomV()))+'</span></div></div>'}
+var B0=/^app\./.test(location.hostname)?'/':'https://app.metropoleintheair.com/';
+var NX={fr:{q:['Ce soir','Demain','Ce week-end','Tout'],c:{dj:'Bars à DJ',concert:'Pubs & concerts',cave:'Caves',club:'Clubs',spec:'Théâtre & humour',fam:'En famille',fete:'Dîners & fêtes'},tout:'Tout',gr:'Gratuit',go:'Y aller',bil:'Programme / billets',vide:'Aucune soirée annoncée pour ce choix. Essayez « Tout ».',met:'métro',pied:'min à pied',nb:'{n} soirées à venir',rev:'Réveillon : {n} sorties le 31 décembre',src:'Soirées vérifiées sur les sites des lieux et leurs billetteries officielles.',loc:'fr-FR'},
+en:{q:['Tonight','Tomorrow','This weekend','All'],c:{dj:'DJ bars',concert:'Pubs & live music',cave:'Cellar bars',club:'Clubs',spec:'Theatre & comedy',fam:'Family',fete:'Dinners & parties'},tout:'All',gr:'Free',go:'Get there',bil:'Programme / tickets',vide:'Nothing listed for this choice. Try “All”.',met:'metro',pied:'min walk',nb:'{n} upcoming nights out',rev:'New Year’s Eve: {n} events on 31 December',src:'Events checked on the venues’ websites and official ticketing.',loc:'en-GB'},
+nl:{q:['Vanavond','Morgen','Dit weekend','Alles'],c:{dj:'DJ-bars',concert:'Pubs & concerten',cave:'Kelderbars',club:'Clubs',spec:'Theater & humor',fam:'Met het gezin',fete:'Diners & feesten'},tout:'Alles',gr:'Gratis',go:'Erheen',bil:'Programma / tickets',vide:'Niets gepland voor deze keuze. Probeer “Alles”.',met:'metro',pied:'min lopen',nb:'{n} komende avonden',rev:'Oudejaarsavond: {n} uitjes op 31 december',src:'Gecontroleerd op de websites van de zalen en hun officiële ticketverkoop.',loc:'nl-BE'},
+de:{q:['Heute Abend','Morgen','Am Wochenende','Alle'],c:{dj:'DJ-Bars',concert:'Pubs & Konzerte',cave:'Kellerbars',club:'Clubs',spec:'Theater & Comedy',fam:'Mit Familie',fete:'Dinner & Feste'},tout:'Alle',gr:'Gratis',go:'Hinkommen',bil:'Programm / Tickets',vide:'Für diese Auswahl ist nichts angekündigt. Versuchen Sie „Alle“.',met:'Metro',pied:'Min. zu Fuß',nb:'{n} kommende Abende',rev:'Silvester: {n} Angebote am 31. Dezember',src:'Geprüft auf den Websites der Veranstaltungsorte und ihren offiziellen Ticketseiten.',loc:'de-DE'},
+es:{q:['Esta noche','Mañana','Este fin de semana','Todo'],c:{dj:'Bares con DJ',concert:'Pubs y conciertos',cave:'Bodegas',club:'Clubes',spec:'Teatro y humor',fam:'En familia',fete:'Cenas y fiestas'},tout:'Todo',gr:'Gratis',go:'Cómo llegar',bil:'Programa / entradas',vide:'No hay nada anunciado para esta opción. Pruebe «Todo».',met:'metro',pied:'min a pie',nb:'{n} próximas noches',rev:'Nochevieja: {n} planes el 31 de diciembre',src:'Comprobado en las webs de los locales y sus taquillas oficiales.',loc:'es-ES'}};
+function NXT(){return NX[lg()]||NX.fr}
+function isoJ(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+var NUITQ='tout',NUITK='tous';
+function chargeNuit(cb){if(window.ITA_NUIT_LILLE)return cb();var s=document.createElement('script');s.src=B0+'data/guide/nuit-lille.js?t='+Math.floor(Date.now()/12e4);s.onload=cb;document.head.appendChild(s)}
+function futurs(){var A=isoJ(new Date());return (window.ITA_NUIT_LILLE||[]).filter(function(s){return s.d>=A})}
+function revBloc(){var L=futurs().filter(function(s){return s.d==='2026-12-31'});if(!L.length)return '';return '<figure class="acc2rev"><img src="'+B0+'data/guide/reveillon-lille.gif" alt="'+esc(NXT().rev.replace('{n}',L.length))+'" width="320" height="320" loading="lazy"><figcaption>'+esc(NXT().rev.replace('{n}',L.length))+'</figcaption></figure>'}
+function listeNuit(box){var x=NXT(),now=new Date(),A=isoJ(now),D=isoJ(new Date(now.getFullYear(),now.getMonth(),now.getDate()+1)),we=[];for(var i=0;i<7;i++){var d=new Date(now.getFullYear(),now.getMonth(),now.getDate()+i);if([5,6,0].indexOf(d.getDay())>=0)we.push(isoJ(d));if(d.getDay()===0&&i>0)break}
+ var QF={soir:function(s){return s.d===A},demain:function(s){return s.d===D},we:function(s){return we.indexOf(s.d)>=0},tout:function(){return true}},QI=['soir','demain','we','tout'];
+ var KI=['tous','dj','concert','cave','club','spec','fam','fete','gratuit'];
+ function lib(s){var p=s.split('-');return new Date(+p[0],+p[1]-1,+p[2]).toLocaleDateString(x.loc,{weekday:'long',day:'numeric',month:'long'})}
+ function rend(){var L=futurs().filter(function(s){return QF[NUITQ](s)&&(NUITK==='tous'||(NUITK==='gratuit'?s.g:s.k===NUITK))}),o=[],j='';
+  L.forEach(function(s){if(s.d!==j){j=s.d;o.push('<div class="acc2j">'+esc(lib(s.d))+'</div>')}
+   var map='https://www.openstreetmap.org/?mlat='+s.la+'&mlon='+s.lo+'#map=17/'+s.la+'/'+s.lo;
+   o.push('<div class="acc2s"><div class="h"><strong>'+esc(s.t)+'</strong><b>'+esc(s.h||'—')+'</b></div><div class="m">'+esc(x.c[s.k]||'')+' · '+esc(s.l)+' · '+esc(s.c)+(s.p?' · '+esc(s.p):'')+'</div><div class="a">'+(s.la!=null?'<a href="'+map+'" target="_blank" rel="noopener">'+esc(x.go)+(s.s?' · '+esc(x.met)+' '+esc(s.s):'')+'</a>':'')+(s.u?'<a href="'+esc(s.u)+'" target="_blank" rel="noopener">'+esc(x.bil)+'</a>':'')+'</div></div>')});
+  box.querySelector('.acc2L').innerHTML=o.join('')||'<p class="acc2v">'+esc(x.vide)+'</p>';
+  box.querySelectorAll('.acc2q button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.q===NUITQ)});
+  box.querySelectorAll('.acc2k button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.k===NUITK)})}
+ box.innerHTML='<div class="acc2ch acc2q">'+QI.map(function(q,i){return '<button type="button" data-q="'+q+'">'+esc(x.q[i])+'</button>'}).join('')+'</div><div class="acc2ch acc2k">'+KI.map(function(k){return '<button type="button" data-k="'+k+'">'+esc(k==='tous'?x.tout:k==='gratuit'?x.gr:x.c[k])+'</button>'}).join('')+'</div><div class="acc2L" aria-live="polite"></div><p class="acc2src">'+esc(x.src)+'</p>';
+ box.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;if(b.dataset.q){NUITQ=b.dataset.q;rend()}else if(b.dataset.k){NUITK=b.dataset.k;rend()}});rend()}
 function carteNuit(){var r=$('recherche');if(!r)return;var n=$('acc2N');if(!n){n=document.createElement('section');n.id='acc2N';n.setAttribute('aria-label',T().nuit)}
  if(n.nextElementSibling!==r||n.parentNode!==r.parentNode)r.parentNode.insertBefore(n,r);var t=T(),k=metro()+lg();if(n.dataset.k===k)return;n.dataset.k=k;
- n.innerHTML='<div class="top"><b>🌙 '+esc(t.nuit)+'</b><span class="acc2badge">'+esc(t.nouv)+'</span></div><p class="acc">'+esc(t.accroche)+'</p>'+teaser()+'<button type="button" class="acc2big" id="acc2Nb">'+esc(t.voir.replace('{v}',nomV()))+'</button>';
- $('acc2Nb').addEventListener('click',function(){ouvre('nuit')})}
+ n.innerHTML='<div class="top"><b>🌙 '+esc(t.nuit)+'</b><span class="acc2badge">'+esc(t.nouv)+'</span></div><p class="acc">'+esc(t.accroche)+'</p>'+(AVEC_NUIT.indexOf(metro())<0?teaser():'<div class="acc2nl"></div>')+'<button type="button" class="acc2big" id="acc2Nb">'+esc(t.voir.replace('{v}',nomV()))+'</button>';
+ $('acc2Nb').addEventListener('click',function(){ouvre('nuit')});
+ var nl=n.querySelector('.acc2nl');if(nl)chargeNuit(function(){var f=futurs();nl.innerHTML=revBloc()+'<p class="acc2nb">'+esc(NXT().nb.replace('{n}',f.length))+'</p>'})}
 
 /* ---------- panneaux ---------- */
 var CH=false,LGCH=null;
@@ -136,8 +166,9 @@ function ferme(silence){var o=false;['acc2PN','acc2PE'].forEach(function(i){var 
  if(!silence&&(CH||LGCH)){var q=new URLSearchParams(location.search);if(LGCH){q.set('lang',LGCH);try{localStorage.setItem('ita-lang',LGCH)}catch(e){}}try{localStorage.setItem('mita-vu','1')}catch(e){}location.href=location.pathname+'?'+q+location.hash;return}return o}
 addEventListener('popstate',function(){ferme()});
 function remplitNuit(p){var t=T();var rt=metro()==='lille'?'<details class="acc2rt"><summary>'+esc(t.rt)+' <small>'+esc(t.rtS)+'</small></summary><ul>'+t.rtL.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul></details>':'';
- p.innerHTML='<div class="in"><button type="button" class="acc2ret">'+esc(t.retour)+'</button><h2>🌙 '+esc(t.nuit)+' · '+esc(nomV())+'</h2>'+(AVEC_NUIT.indexOf(metro())<0?teaser():'')+rt+'</div>';
- p.querySelector('.acc2ret').addEventListener('click',function(){ferme()})}
+ p.innerHTML='<div class="in"><button type="button" class="acc2ret">'+esc(t.retour)+'</button><h2>🌙 '+esc(t.nuit)+' · '+esc(nomV())+'</h2>'+(AVEC_NUIT.indexOf(metro())<0?teaser():'<div class="acc2rv"></div>')+rt+(AVEC_NUIT.indexOf(metro())<0?'':'<div class="acc2box"></div>')+'</div>';
+ p.querySelector('.acc2ret').addEventListener('click',function(){ferme()});
+ if(AVEC_NUIT.indexOf(metro())>=0)chargeNuit(function(){p.querySelector('.acc2rv').innerHTML=revBloc();listeNuit(p.querySelector('.acc2box'))})}
 function remplitEnv(p){var t=T(),q=Q();var prof=lit('mita-profil',null)||{lang:lg(),likes:[]};if(!prof.likes)prof.likes=[];
  function ch(key,opts,multi){return '<div class="acc2ch">'+opts.map(function(o){var on=multi?prof[key].indexOf(o[0])>=0:prof[key]===o[0];return '<button type="button" data-key="'+key+'" data-v="'+o[0]+'"'+(multi?' data-multi="1"':'')+' aria-pressed="'+on+'">'+(o[1]?o[1]+' ':'')+esc(o[2])+'</button>'}).join('')+'</div>'}
  var langs='<div class="acc2ch">'+LGS.map(function(l){return '<button type="button" data-lang="'+l[0]+'" aria-pressed="'+((LGCH||lg())===l[0])+'">'+l[1]+'</button>'}).join('')+'</div>';
