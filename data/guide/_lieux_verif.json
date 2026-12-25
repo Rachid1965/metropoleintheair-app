@@ -4528,6 +4528,26 @@
    "score": 1.0,
    "etat": "ok",
    "sig": "Ludomédiathèque Colette|50.73897|3.18039"
+  },
+  "maloot": {
+   "nom": "Maloot – HiFi Bar",
+   "quartier": "lille",
+   "point": [
+    50.638864,
+    3.058546
+   ],
+   "vu": "2026-12-25",
+   "osm": [
+    "Maloot Bar",
+    50.638844,
+    3.058549,
+    "photon",
+    "Lille"
+   ],
+   "ecart_m": 2,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Maloot – HiFi Bar|50.63886|3.05855"
   }
  },
  "londres": {
