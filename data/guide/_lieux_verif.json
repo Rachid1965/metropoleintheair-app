@@ -8118,6 +8118,26 @@
    "score": 1.0,
    "etat": "ok",
    "sig": "Southwark Playhouse Elephant|51.49233|-0.10255"
+  },
+  "p_o2_islington": {
+   "nom": "O2 Academy Islington",
+   "quartier": "camden",
+   "point": [
+    51.534459,
+    -0.106601
+   ],
+   "vu": "2026-12-25",
+   "osm": [
+    "O2 Academy Islington",
+    51.534574,
+    -0.105697,
+    "photon",
+    "Londres"
+   ],
+   "ecart_m": 64,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "O2 Academy Islington|51.53446|-0.10660"
   }
  },
  "lyon": {
