@@ -72,10 +72,25 @@ function apply(){if(busy||!mets)return;busy=1;try{
  if(lockUntil>Date.now()&&lockTo&&m!==lockTo&&fam(m)!==fam(lockTo)&&tile(lockTo)){var t=tile(lockTo);busy=0;t.click();return}
  var f=fam(m);ls('ita-metro-'+f,m);if(chosen!==f){chosen=f;ls('ita-famille',f)}
  var B=bar(),x=X();if(B){[].forEach.call(B.querySelectorAll('button'),function(b){var on=String(b.dataset.f===f);if(b.getAttribute('aria-pressed')!==on)b.setAttribute('aria-pressed',on);var s=b.querySelector('span');if(s.textContent!==x[b.dataset.f])s.textContent=x[b.dataset.f]});B.setAttribute('aria-label',x.lab)}
- nyTile();
+ nyTile();doigt();
  [].forEach.call(eg.children,function(c){var k=c.dataset.m||c.dataset.s||(c.classList.contains('itaNY')?'newyork':'');if(!k)return;var hide=fam(k)!==f;if(c.classList.contains('itaFx')!==hide)c.classList.toggle('itaFx',hide)});
  }finally{busy=0}}
 
+
+// doigt animé sur la brique de la ville : « touchez ici pour voir les autres métropoles » (Christophe, 26/12/2026)
+// Visible tant que la personne n'a jamais touché la brique ; disparaît dès le premier toucher.
+var DG={fr:'Touchez pour changer de ville',en:'Tap to change city',nl:'Tik om van stad te wisselen',de:'Tippen, um die Stadt zu wechseln',es:'Toque para cambiar de ciudad'};
+(function(){var c=document.createElement('style');c.textContent='#metF{position:relative}#itaDoigt{position:absolute;left:52%;bottom:-16px;z-index:3;pointer-events:none;display:flex;align-items:center;gap:6px}'+
+ '#itaDoigt .d{font-size:30px;line-height:1;filter:drop-shadow(0 2px 3px rgba(0,0,0,.45));animation:itaTap 1.6s ease-in-out infinite;transform-origin:50% 0}'+
+ '#itaDoigt .r{position:absolute;left:4px;top:-6px;width:22px;height:22px;border-radius:50%;border:2px solid #e9c46a;opacity:0;animation:itaRing 1.6s ease-out infinite}'+
+ '#itaDoigt .t{font:600 12px/1.2 system-ui,-apple-system,sans-serif;color:#0b1d3a;background:#e9c46a;border-radius:999px;padding:4px 9px;white-space:nowrap;box-shadow:0 2px 6px rgba(0,0,0,.3)}'+
+ '@keyframes itaTap{0%,100%{transform:translateY(0) rotate(-12deg)}45%{transform:translateY(-10px) rotate(-12deg)}55%{transform:translateY(-2px) scale(.92) rotate(-12deg)}}'+
+ '@keyframes itaRing{0%,50%{opacity:0;transform:scale(.4)}60%{opacity:.9}100%{opacity:0;transform:scale(1.8)}}'+
+ '#mets:not(.itaCol) #itaDoigt{display:none}@media(prefers-reduced-motion:reduce){#itaDoigt .d,#itaDoigt .r{animation:none}}';document.head.appendChild(c)})();
+function doigt(){if(ls('ita-doigt'))return;var F=document.getElementById('metF');if(!F||document.getElementById('itaDoigt'))return;
+ var d=document.createElement('div');d.id='itaDoigt';d.setAttribute('aria-hidden','true');d.innerHTML='<span class="r"></span><span class="d">👆</span>';
+ d.setAttribute('title',DG[lg()]||DG.fr);F.appendChild(d);
+ F.addEventListener('click',function(){ls('ita-doigt','1');var x=document.getElementById('itaDoigt');if(x)x.remove()},{once:true})}
 // écran de première ouverture : seulement les deux choix
 function choix(){var x=X(),cnt=(document.querySelector('#mets .cptT b,#mets .cptT')||{}).textContent||'';var n=(cnt.match(/[\d\s\u00a0\u202f]{3,}/)||[''])[0].trim();
  var open={fr:[],intl:[]},soon={fr:[],intl:[]};
