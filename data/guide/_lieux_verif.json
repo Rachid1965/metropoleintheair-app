@@ -20559,8 +20559,8 @@
     -73.9934
    ],
    "vu": "2026-12-25",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (2026-12-25) : 4 Pennsylvania Plaza, sous Madison Square Garden (Wikipédia, point 40.75063, -73.99374, à environ 30 m)",
    "au_point": "Starbucks, West 33rd Street, New York",
    "sig": "Infosys Theater at Madison Square Garden|40.75050|-73.99340"
   }
