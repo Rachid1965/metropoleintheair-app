@@ -57,24 +57,6 @@
     "fin": "2027-01-03"
   },
   {
-    "d": "2026-12-22",
-    "h": "",
-    "t": "Atelier « Les petits personnages de Noël » (enfants)",
-    "en": "“Little Christmas characters” craft workshop (children)",
-    "nl": "Knutselatelier “Kerstfiguurtjes” (kinderen)",
-    "de": "Bastelwerkstatt „Kleine Weihnachtsfiguren“ (Kinder)",
-    "es": "Taller «Personajitos de Navidad» (niños)",
-    "lieu": "L'Atelier Média, place de la Gare, Carvin",
-    "commune": "Carvin",
-    "key": "carvin",
-    "lat": 50.49141,
-    "lng": 2.95317,
-    "type": "atel",
-    "prix": "",
-    "enfants": true,
-    "source": "sortir.carvin.fr"
-  },
-  {
     "d": "2026-12-23",
     "h": "",
     "t": "Ciné Bambino : « Abner, le chien magique »",

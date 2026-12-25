@@ -4326,7 +4326,8 @@
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "1 2 3 soleil, Rue d'Austerlitz, Tourcoing",
-   "sig": "Matériaux Authentiques|50.72000|3.15000"
+   "sig": "Matériaux Authentiques|50.72000|3.15000",
+   "note": "25/12/2026 : 13 rue Michel-Raillard (opalis.eu, non officiel ; mapstr dit 212 rue du Flocon) géocodé 50.71191, 3.14700 (BAN), à environ 930 m du point actuel ; point non changé faute d'adresse officielle"
   },
   "bulle": {
    "nom": "La Bulle Café",
@@ -19687,8 +19688,8 @@
    ],
    "ecart_m": 2424,
    "score": 0.67,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (2026-12-25) : 208 West 23rd Street, New York (gothamcomedyclub.com) ; Nominatim 40.74414, -73.99644, à environ 25 m",
    "sig": "Gotham Comedy Club|40.74430|-73.99670"
   },
   "ny_aquarium": {
