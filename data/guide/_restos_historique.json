@@ -64,6 +64,38 @@
      50.64436,
      3.0594
     ]
+   },
+   {
+    "sem": [
+     "2026-12-28"
+    ],
+    "r": [
+     "Sébastopol",
+     "1 place Sébastopol",
+     "Cuisine moderne et de saison face au théâtre Sébastopol, avec un menu dégustation. Sélection du Guide Michelin. Fermé le dimanche.",
+     "Seasonal modern cooking opposite the Théâtre Sébastopol, with a tasting menu option. Selected in the Michelin Guide. Closed on Sundays.",
+     "Moderne seizoenskeuken tegenover het Théâtre Sébastopol, met een degustatiemenu. Selectie van de Michelingids. Gesloten op zondag.",
+     "Moderne, saisonale Küche gegenüber dem Théâtre Sébastopol, auch mit Degustationsmenü. Auswahl des Guide Michelin. Sonntags geschlossen.",
+     "Cocina moderna de temporada frente al Théâtre Sébastopol, con menú degustación. Selección de la Guía Michelin. Cierra los domingos.",
+     50.6289783,
+     3.0589891
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-28"
+    ],
+    "r": [
+     "Krevette",
+     "66 boulevard Jean-Baptiste-Lebas",
+     "Poissons et fruits de mer locaux signés Florent Ladeyn, dont des croquettes de crevettes grises. Sélection du Guide Michelin. Fermé le lundi.",
+     "Local fish and seafood from chef Florent Ladeyn, including grey shrimp croquettes. Selected in the Michelin Guide. Closed on Mondays.",
+     "Lokale vis en zeevruchten van chef Florent Ladeyn, met onder meer grijze garnaalkroketten. Selectie van de Michelingids. Gesloten op maandag.",
+     "Regionaler Fisch und Meeresfrüchte von Florent Ladeyn, etwa Kroketten mit Nordseekrabben. Auswahl des Guide Michelin. Montags geschlossen.",
+     "Pescado y marisco local del chef Florent Ladeyn, con croquetas de quisquilla gris. Selección de la Guía Michelin. Cierra los lunes.",
+     50.625001,
+     3.068264
+    ]
    }
   ],
   "roubaix": [
@@ -262,23 +294,72 @@
      50.62639,
      3.15011
     ]
+   },
+   {
+    "sem": [
+     "2026-12-28"
+    ],
+    "r": [
+     "Harmonie",
+     "98 avenue de Flandre",
+     "Table créative et raffinée, idéale pour un repas de fête. Une étoile au Guide Michelin. Fermé le dimanche et le lundi.",
+     "Refined, creative cooking, ideal for a festive meal. One star in the Michelin Guide. Closed on Sundays and Mondays.",
+     "Verfijnde, creatieve keuken, ideaal voor een feestmaal. Eén ster in de Michelingids. Gesloten op zondag en maandag.",
+     "Raffinierte, kreative Küche, ideal für ein festliches Essen. Ein Stern im Guide Michelin. Sonntags und montags geschlossen.",
+     "Cocina creativa y refinada, ideal para una comida festiva. Una estrella en la Guía Michelin. Cierra domingos y lunes.",
+     50.664144,
+     3.1458716
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-28"
+    ],
+    "r": [
+     "Pigments",
+     "Musée LaM, 1 allée du Musée",
+     "Le restaurant du musée LaM, où Florent Ladeyn sublime les produits du Nord dans un décor épuré. Sélection du Guide Michelin. Fermé le lundi.",
+     "The LaM museum’s restaurant, where Florent Ladeyn showcases northern French produce in a pared-back setting. Selected in the Michelin Guide. Closed on Mondays.",
+     "Het restaurant van museum LaM, waar Florent Ladeyn Noord-Franse producten in de kijker zet in een sober kader. Selectie van de Michelingids. Gesloten op maandag.",
+     "Restaurant des Museums LaM, in dem Florent Ladeyn Produkte aus Nordfrankreich in schlichtem Rahmen inszeniert. Auswahl des Guide Michelin. Montags geschlossen.",
+     "El restaurante del museo LaM, donde Florent Ladeyn realza los productos del norte en un espacio sobrio. Selección de la Guía Michelin. Cierra los lunes.",
+     50.6374866,
+     3.1496713
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-28"
+    ],
+    "r": [
+     "Bistrot iodé",
+     "73 avenue de Flandre",
+     "Poissons et fruits de mer selon la pêche du jour, avec une formule midi abordable. Recommandé par Gault&Millau. Fermé le lundi et le mardi.",
+     "Fish and seafood driven by the day’s catch, with a good-value lunch set menu. Recommended by Gault&Millau. Closed on Mondays and Tuesdays.",
+     "Vis en zeevruchten volgens de vangst van de dag, met een betaalbare lunchformule. Aanbevolen door Gault&Millau. Gesloten op maandag en dinsdag.",
+     "Fisch und Meeresfrüchte je nach Tagesfang, mittags mit günstigem Menü. Empfohlen von Gault&Millau. Montags und dienstags geschlossen.",
+     "Pescado y marisco según la captura del día, con un menú de mediodía asequible. Recomendado por Gault&Millau. Cierra lunes y martes.",
+     null,
+     null
+    ]
    }
   ],
   "croix": [
    {
     "sem": [
-     "2026-12-21"
+     "2026-12-21",
+     "2026-12-28"
     ],
     "r": [
      "Arborescence",
      "76 rue de la Gare",
-     "Cuisine créative. Une étoile au Guide Michelin. Fermé lundi et mardi.",
-     "Creative cooking. One Michelin star. Closed Monday and Tuesday.",
-     "Creatieve keuken. Eén Michelinster. Gesloten op maandag en dinsdag.",
-     "Kreative Küche. Ein Michelin-Stern. Montag und Dienstag geschlossen.",
-     "Cocina creativa. Una estrella Michelin. Cerrado lunes y martes.",
-     50.67692,
-     3.14182
+     "Cuisine créative et locale, pour une grande occasion. Une étoile au Guide Michelin. Fermé le lundi et le mardi.",
+     "Creative cooking built on local produce, for a special occasion. One star in the Michelin Guide. Closed on Mondays and Tuesdays.",
+     "Creatieve keuken met lokale producten, voor een bijzondere gelegenheid. Eén ster in de Michelingids. Gesloten op maandag en dinsdag.",
+     "Kreative Küche mit regionalen Produkten, für besondere Anlässe. Ein Stern im Guide Michelin. Montags und dienstags geschlossen.",
+     "Cocina creativa con producto local, para una ocasión especial. Una estrella en la Guía Michelin. Cierra lunes y martes.",
+     50.676915,
+     3.141823
     ]
    },
    {
