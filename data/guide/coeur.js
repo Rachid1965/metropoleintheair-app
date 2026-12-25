@@ -41,6 +41,8 @@ var J=null;
 (function(){var s=document.createElement('script');s.src=B+'data/guide/accueil2.js'+NT;s.async=true;document.head.appendChild(s)})();
 /* deux applis, France et International : choix à la première ouverture, bouton France / International, villes de l'appli choisie (familles.js, 25/12/2026) */
 (function(){var s=document.createElement('script');s.src=B+'data/guide/familles.js'+NT;s.async=true;document.head.appendChild(s)})();
+/* accueil plus compact : moins de vide, cartes du bas plus basses (compact.js, 26/12/2026) */
+(function(){var s=document.createElement('script');s.src=B+'data/guide/compact.js'+NT;s.async=true;document.head.appendChild(s)})();
 /* accueil du site et de l'appli : 5 drapeaux sur une ligne, « Choisissez votre ville » dès l'ouverture (accueil_haut.js, 25/12/2026) */
 (function(){var s=document.createElement('script');s.src=B+'data/guide/accueil_haut.js'+NT;s.async=true;document.head.appendChild(s)})();
 /* « Mentions légales » dans la langue affichée (langue_liens.js, 22/12/2026) */
