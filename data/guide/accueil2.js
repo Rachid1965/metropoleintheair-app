@@ -153,7 +153,7 @@ function listeNuit(box){var x=NXT(),now=new Date(),A=isoJ(now),D=isoJ(new Date(n
  var QF={soir:function(s){return s.d===A},demain:function(s){return s.d===D},we:function(s){return we.indexOf(s.d)>=0},tout:function(){return true}},QI=['soir','demain','we','tout'];
  var KI=['tous','dj','concert','cave','club','spec','fam','fete','gratuit'];
  function lib(s){var p=s.split('-');return new Date(+p[0],+p[1]-1,+p[2]).toLocaleDateString(x.loc,{weekday:'long',day:'numeric',month:'long'})}
- function rend(){var L=futurs().filter(function(s){return QF[NUITQ](s)&&(NUITK==='tous'||(NUITK==='gratuit'?s.g:s.k===NUITK))}),o=[],j='';
+ function rend(){var FU=futurs(),hasK=function(k){return k==='tous'||FU.some(function(s){return k==='gratuit'?s.g:s.k===k})};if(!hasK(NUITK))NUITK='tous';box.querySelectorAll('.acc2k button').forEach(function(b){b.hidden=!hasK(b.dataset.k)});var L=futurs().filter(function(s){return QF[NUITQ](s)&&(NUITK==='tous'||(NUITK==='gratuit'?s.g:s.k===NUITK))}),o=[],j='';
   if(NUITP)L=L.map(function(s){s._k=s.la!=null?kmD(NUITP[0],NUITP[1],s.la,s.lo):1e4;return s}).sort(function(a,b){return a.d<b.d?-1:a.d>b.d?1:a._k-b._k});
   L.forEach(function(s){if(s.d!==j){j=s.d;o.push('<div class="acc2j">'+esc(lib(s.d))+'</div>')}
    var map='https://www.google.com/maps/dir/?api=1'+(NUITP?'&origin='+NUITP[0].toFixed(5)+','+NUITP[1].toFixed(5):'')+'&destination='+s.la+','+s.lo+'&travelmode=transit';
