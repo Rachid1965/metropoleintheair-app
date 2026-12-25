@@ -22,8 +22,8 @@ var ICF='<svg viewBox="0 0 48 48" width="22" height="22" fill="none" aria-hidden
 var ICI='<svg viewBox="0 0 48 48" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><circle cx="24" cy="24" r="15"/><path d="M9 24h30M24 9c-5 5-5 25 0 30M24 9c5 5 5 25 0 30"/><path d="M4 30c8 6 32 2 40-14" stroke-linecap="round"/></svg>';
 var st=document.createElement('style');st.textContent=
  '#itaFam{display:flex;gap:6px;margin:0 0 8px;padding:3px;border-radius:999px;border:1px solid rgba(233,196,106,.55);background:rgba(11,29,58,.35)}'+
- '#itaFam button{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:38px;border:0;border-radius:999px;background:transparent;color:#f5ecd6;font:600 14px/1 system-ui,-apple-system,sans-serif;cursor:pointer;padding:0 10px}'+
- '#itaFam button[aria-pressed=true]{background:#e9c46a;color:#0b1d3a}#itaFam button:focus-visible{outline:3px solid #e9c46a;outline-offset:2px}'+
+ 'html body #mets #itaFam button{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px!important;border:0;border-radius:999px;background:transparent;color:#f5ecd6;font:700 19px/1 Georgia,serif!important;cursor:pointer;padding:0 10px!important}html body #mets #itaFam button svg{width:28px!important;height:28px!important}html body #mets #itaFam button span{font:inherit!important}'+
+ 'html body #mets #itaFam button[aria-pressed=true]{background:#e9c46a!important;color:#0b1d3a!important}#itaFam button:focus-visible{outline:3px solid #e9c46a;outline-offset:2px}'+
  '#mets .eg .itaFx{display:none!important}'+
  '#mets .eg a.itaNY{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:7px 4px 6px;border-radius:11px;border:1px solid rgba(233,196,106,.45);background:rgba(255,255,255,.06);color:#f5ecd6;text-decoration:none}'+
  '#mets .eg a.itaNY .fl{font-size:17px}#mets .eg a.itaNY .nm{font-size:12.5px;margin-top:3px;font-family:Georgia,serif;font-weight:700}#mets .eg a.itaNY .bt{font-size:10px;margin-top:2px;color:#e9c46a}'+
