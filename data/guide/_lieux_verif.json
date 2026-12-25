@@ -3347,7 +3347,7 @@
     50.66681,
     3.10682
    ],
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "35 Rue de l'Herrengrie, Marcq-en-Barœul",
@@ -4252,7 +4252,7 @@
     50.619,
     3.068
    ],
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "38 Rue Fénelon, Lille",
@@ -4322,7 +4322,7 @@
     50.72,
     3.15
    ],
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "1 2 3 soleil, Rue d'Austerlitz, Tourcoing",
@@ -12924,7 +12924,7 @@
     48.874,
     2.244
    ],
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "osm": [
     "Château de Bagatelle",
     48.871738,
@@ -13089,7 +13089,7 @@
     48.838,
     2.378
    ],
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "osm": [
     "Le Bateau phare",
     48.833386,
@@ -15520,7 +15520,7 @@
     48.614,
     7.756
    ],
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "8 Rue de la Marne, Bischheim",
@@ -17154,7 +17154,7 @@
     43.621,
     1.48
    ],
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Allée Suzanne Deilhes-Sorano, Toulouse",
@@ -19677,7 +19677,7 @@
     40.7443,
     -73.9967
    ],
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "osm": [
     "Broadway Comedy Club",
     40.764457,
@@ -19689,8 +19689,7 @@
    "score": 0.67,
    "etat": "à vérifier",
    "raison": "plusieurs lieux possibles",
-   "sig": "Gotham Comedy Club|40.74430|-73.99670",
-   "note": "24/12 : adresse officielle 208 West 23rd Street, entre 7e et 8e avenues (gothamcomedyclub.com/about) ; point actuel sur ce tronçon de rue, mais aucun point GPS sourcé"
+   "sig": "Gotham Comedy Club|40.74430|-73.99670"
   },
   "ny_aquarium": {
    "nom": "New York Aquarium",
@@ -19779,7 +19778,7 @@
     40.8733,
     -73.8942
    ],
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Music Building, 2921 Paul Avenue, New York",
