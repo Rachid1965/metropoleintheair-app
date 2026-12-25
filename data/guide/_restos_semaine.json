@@ -708,6 +708,204 @@
      2.239347
     ]
    ]
+  },
+  "suivante": {
+   "du": "2026-12-28",
+   "au": "2027-01-03",
+   "C": {
+    "centre": [
+     [
+      "Tekés",
+      "4 bis rue Saint-Sauveur",
+      "Cuisine israélienne et moyen-orientale à partager, près de Montorgueil. Sélection du Guide Michelin.",
+      "Israeli and Middle Eastern sharing plates near Rue Montorgueil. Michelin Guide selection.",
+      "Israëlische en Midden-Oosterse gerechten om te delen, vlak bij Montorgueil. Selectie van de Michelingids.",
+      "Israelische und nahöstliche Gerichte zum Teilen nahe der Rue Montorgueil. Auswahl des Guide Michelin.",
+      "Cocina israelí y de Oriente Medio para compartir, cerca de Montorgueil. Selección de la Guía Michelin.",
+      48.8659229,
+      2.3495388
+     ],
+     [
+      "La Poule au Pot",
+      "9 rue Vauvilliers",
+      "Bistrot parisien historique près des Halles, cuisine française traditionnelle. Fermé dimanche et lundi. Sélection du Guide Michelin.",
+      "Historic Parisian bistro near Les Halles serving traditional French cooking. Closed Sunday and Monday. Michelin Guide selection.",
+      "Historische Parijse bistro bij Les Halles met traditionele Franse keuken. Gesloten op zondag en maandag. Selectie van de Michelingids.",
+      "Historisches Pariser Bistro bei Les Halles mit traditioneller französischer Küche. Sonntag und Montag geschlossen. Auswahl des Guide Michelin.",
+      "Bistró parisino histórico junto a Les Halles, con cocina francesa tradicional. Cierra domingo y lunes. Selección de la Guía Michelin.",
+      48.861851,
+      2.3433271
+     ]
+    ],
+    "marais": [
+     [
+      "Clamato",
+      "80 rue de Charonne",
+      "Cuisine de poissons et fruits de mer, près de la Bastille. Bib Gourmand du Guide Michelin.",
+      "Fish and seafood cooking near Bastille. Bib Gourmand in the Michelin Guide.",
+      "Vis en zeevruchten vlak bij de Bastille. Bib Gourmand van de Michelingids.",
+      "Fisch und Meeresfrüchte nahe der Bastille. Bib Gourmand im Guide Michelin.",
+      "Cocina de pescados y mariscos cerca de la Bastilla. Bib Gourmand de la Guía Michelin.",
+      48.8536111,
+      2.3806195
+     ]
+    ],
+    "rivegauche": [
+     [
+      "Baca’v par Gilles Choukroun",
+      "6 rue des Fossés-Saint-Marcel",
+      "Cuisine française traditionnelle revisitée, dans le 5e. Fermé le dimanche, le soir seulement le samedi. Bib Gourmand du Guide Michelin.",
+      "Traditional French cooking with a modern touch in the 5th. Closed Sunday, dinner only on Saturday. Bib Gourmand in the Michelin Guide.",
+      "Traditionele Franse keuken met een eigentijdse toets in het 5e. Gesloten op zondag, zaterdag enkel ’s avonds. Bib Gourmand van de Michelingids.",
+      "Traditionelle französische Küche mit modernem Einschlag im 5. Arrondissement. Sonntag geschlossen, samstags nur abends. Bib Gourmand im Guide Michelin.",
+      "Cocina francesa tradicional con un toque actual en el distrito 5. Cierra el domingo; el sábado, solo cenas. Bib Gourmand de la Guía Michelin.",
+      48.839165,
+      2.3560498
+     ],
+     [
+      "Le Cornichon",
+      "34 rue Gassendi",
+      "Bistrot de cuisine moderne près de Denfert-Rochereau, à prix sage. Bib Gourmand du Guide Michelin.",
+      "Modern bistro near Denfert-Rochereau at fair prices. Bib Gourmand in the Michelin Guide.",
+      "Moderne bistro vlak bij Denfert-Rochereau, aan schappelijke prijzen. Bib Gourmand van de Michelingids.",
+      "Moderne Bistroküche nahe Denfert-Rochereau zu fairen Preisen. Bib Gourmand im Guide Michelin.",
+      "Bistró de cocina moderna cerca de Denfert-Rochereau, a precios moderados. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Aux Plumes",
+      "45 rue Boulard",
+      "Cuisine moderne et de saison dans une rue calme du 14e. Fermé dimanche et lundi. Bib Gourmand du Guide Michelin.",
+      "Modern seasonal cooking on a quiet street in the 14th. Closed Sunday and Monday. Bib Gourmand in the Michelin Guide.",
+      "Moderne seizoenskeuken in een rustige straat in het 14e. Gesloten op zondag en maandag. Bib Gourmand van de Michelingids.",
+      "Moderne, saisonale Küche in einer ruhigen Straße im 14. Arrondissement. Sonntag und Montag geschlossen. Bib Gourmand im Guide Michelin.",
+      "Cocina moderna de temporada en una calle tranquila del distrito 14. Cierra domingo y lunes. Bib Gourmand de la Guía Michelin.",
+      48.8321771,
+      2.3275939
+     ]
+    ],
+    "opera": [
+     [
+      "Kisin",
+      "7-9 rue de Ponthieu",
+      "Cuisine japonaise à deux pas des Champs-Élysées. Fermé le week-end. Bib Gourmand du Guide Michelin.",
+      "Japanese cooking a short walk from the Champs-Élysées. Closed at weekends. Bib Gourmand in the Michelin Guide.",
+      "Japanse keuken op een boogscheut van de Champs-Élysées. Gesloten in het weekend. Bib Gourmand van de Michelingids.",
+      "Japanische Küche nur wenige Schritte von den Champs-Élysées. Am Wochenende geschlossen. Bib Gourmand im Guide Michelin.",
+      "Cocina japonesa a un paso de los Campos Elíseos. Cierra el fin de semana. Bib Gourmand de la Guía Michelin.",
+      48.870302,
+      2.3105362
+     ]
+    ],
+    "eiffel": [
+     [
+      "Bistrot des Fables",
+      "139 rue Saint-Dominique",
+      "Bistrot de cuisine française traditionnelle, à quelques rues de la tour Eiffel. Bib Gourmand du Guide Michelin.",
+      "Traditional French bistro a few streets from the Eiffel Tower. Bib Gourmand in the Michelin Guide.",
+      "Bistro met traditionele Franse keuken, op enkele straten van de Eiffeltoren. Bib Gourmand van de Michelingids.",
+      "Bistro mit traditioneller französischer Küche, wenige Straßen vom Eiffelturm entfernt. Bib Gourmand im Guide Michelin.",
+      "Bistró de cocina francesa tradicional, a pocas calles de la torre Eiffel. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Le Radis Beurre",
+      "51 boulevard Garibaldi",
+      "Cuisine française traditionnelle de bistrot, boulevard Garibaldi. Fermé le week-end. Bib Gourmand du Guide Michelin.",
+      "Traditional French bistro cooking on Boulevard Garibaldi. Closed at weekends. Bib Gourmand in the Michelin Guide.",
+      "Traditionele Franse bistrokeuken aan de Boulevard Garibaldi. Gesloten in het weekend. Bib Gourmand van de Michelingids.",
+      "Traditionelle französische Bistroküche am Boulevard Garibaldi. Am Wochenende geschlossen. Bib Gourmand im Guide Michelin.",
+      "Cocina francesa tradicional de bistró en el bulevar Garibaldi. Cierra el fin de semana. Bib Gourmand de la Guía Michelin.",
+      48.8463108,
+      2.3078408
+     ]
+    ],
+    "montmartre": [
+     [
+      "Adami",
+      "19 bis rue Pierre-Fontaine",
+      "Pâtes fraîches et petites assiettes italiennes, près de Pigalle. Bib Gourmand du Guide Michelin.",
+      "Fresh pasta and Italian small plates near Pigalle. Bib Gourmand in the Michelin Guide.",
+      "Verse pasta en kleine Italiaanse gerechten vlak bij Pigalle. Bib Gourmand van de Michelingids.",
+      "Frische Pasta und kleine italienische Gerichte nahe Pigalle. Bib Gourmand im Guide Michelin.",
+      "Pasta fresca y platos pequeños italianos cerca de Pigalle. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Le Tire-Bouchon Rodier",
+      "47 rue Claude-Rodier",
+      "Cuisine française traditionnelle dans un bistrot de quartier, au pied de la butte. Bib Gourmand du Guide Michelin.",
+      "Traditional French cooking in a neighbourhood bistro at the foot of the hill. Bib Gourmand in the Michelin Guide.",
+      "Traditionele Franse keuken in een buurtbistro aan de voet van de heuvel. Bib Gourmand van de Michelingids.",
+      "Traditionelle französische Küche in einem Nachbarschaftsbistro am Fuß des Hügels. Bib Gourmand im Guide Michelin.",
+      "Cocina francesa tradicional en un bistró de barrio al pie de la colina. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "BRU",
+      "28 rue Jean-Baptiste-Pigalle",
+      "Cuisine moderne dans le sud de Pigalle. Bib Gourmand du Guide Michelin.",
+      "Modern cooking in South Pigalle. Bib Gourmand in the Michelin Guide.",
+      "Moderne keuken in South Pigalle. Bib Gourmand van de Michelingids.",
+      "Moderne Küche im Viertel South Pigalle. Bib Gourmand im Guide Michelin.",
+      "Cocina moderna en el sur de Pigalle. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ],
+     [
+      "Le Coucou",
+      "14 rue Bochart-de-Saron",
+      "Bistrot de quartier à la cuisine moderne, près du métro Anvers. Bib Gourmand du Guide Michelin.",
+      "Neighbourhood bistro with modern cooking near Anvers Métro. Bib Gourmand in the Michelin Guide.",
+      "Buurtbistro met moderne keuken vlak bij metrostation Anvers. Bib Gourmand van de Michelingids.",
+      "Nachbarschaftsbistro mit moderner Küche nahe der Métro-Station Anvers. Bib Gourmand im Guide Michelin.",
+      "Bistró de barrio con cocina moderna cerca del metro Anvers. Bib Gourmand de la Guía Michelin.",
+      null,
+      null
+     ]
+    ],
+    "ouest": [
+     [
+      "Plantxa",
+      "58 rue Gallieni",
+      "Cuisine moderne aux touches sud-américaines à Boulogne. Fermé dimanche et lundi. Sélection du Guide Michelin.",
+      "Modern cooking with South American touches in Boulogne. Closed Sunday and Monday. Michelin Guide selection.",
+      "Moderne keuken met Zuid-Amerikaanse invloeden in Boulogne. Gesloten op zondag en maandag. Selectie van de Michelingids.",
+      "Moderne Küche mit südamerikanischen Akzenten in Boulogne. Sonntag und Montag geschlossen. Auswahl des Guide Michelin.",
+      "Cocina moderna con toques sudamericanos en Boulogne. Cierra domingo y lunes. Selección de la Guía Michelin.",
+      48.8375385,
+      2.2470878
+     ],
+     [
+      "Albufera",
+      "38 rue de Meudon",
+      "Cuisine méditerranéenne et portugaise à Boulogne ; le dimanche, service du midi seulement. Sélection du Guide Michelin.",
+      "Mediterranean and Portuguese cooking in Boulogne; lunch only on Sunday. Michelin Guide selection.",
+      "Mediterrane en Portugese keuken in Boulogne; op zondag enkel ’s middags. Selectie van de Michelingids.",
+      "Mediterrane und portugiesische Küche in Boulogne; sonntags nur mittags. Auswahl des Guide Michelin.",
+      "Cocina mediterránea y portuguesa en Boulogne; el domingo, solo almuerzos. Selección de la Guía Michelin.",
+      48.82797,
+      2.24218
+     ]
+    ],
+    "defense": [
+     [
+      "L’Andouille",
+      "6 rue Collin",
+      "Bistrot de cuisine française traditionnelle à Puteaux. Fermé le lundi. Sélection du Guide Michelin.",
+      "Traditional French bistro in Puteaux. Closed on Monday. Michelin Guide selection.",
+      "Bistro met traditionele Franse keuken in Puteaux. Gesloten op maandag. Selectie van de Michelingids.",
+      "Bistro mit traditioneller französischer Küche in Puteaux. Montags geschlossen. Auswahl des Guide Michelin.",
+      "Bistró de cocina francesa tradicional en Puteaux. Cierra los lunes. Selección de la Guía Michelin.",
+      48.880605,
+      2.241081
+     ]
+    ]
+   }
   }
  },
  "londres": {
