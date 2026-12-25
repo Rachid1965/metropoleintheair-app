@@ -3,7 +3,7 @@
    Pour annuler : retirer la ligne accueil_haut.js de coeur.js. */
 (function(){
 if(window.itaAH)return;window.itaAH=1;
-var TX={fr:['Choisissez votre ville','Votre langue'],en:['Choose your city','Your language'],nl:['Kies uw stad','Uw taal'],de:['Wählen Sie Ihre Stadt','Ihre Sprache'],es:['Elija su ciudad','Su idioma']};
+var TX={fr:['Choisissez votre ville','Votre langue','Les villes de la métropole de Lille'],en:['Choose your city','Your language','Towns in the Lille metropolis'],nl:['Kies uw stad','Uw taal','De steden van de metropool Rijsel'],de:['Wählen Sie Ihre Stadt','Ihre Sprache','Die Städte der Metropole Lille'],es:['Elija su ciudad','Su idioma','Las ciudades de la metrópolis de Lille']};
 var CSS='.mita .hero.itaH{padding:clamp(14px,2.2vw,26px) clamp(14px,4vw,44px) clamp(18px,3vw,36px)}'+
 '.mita .hero.itaH .itaLg{margin:0 0 14px;padding:0;border:0;background:none;max-width:none}'+
 '.mita .hero.itaH .itaLg .pf{flex-wrap:nowrap;justify-content:flex-end;margin:0;gap:8px}'+
@@ -25,6 +25,12 @@ function go(){
  [].forEach.call(p.querySelectorAll('a[lang]'),function(a){var sp=a.querySelector('span'),n=sp.textContent.trim(),g=sp.querySelector('svg');sp.textContent='';if(g)sp.appendChild(g);
   var b=document.createElement('b'),i=document.createElement('i');b.style.fontWeight='inherit';b.textContent=n;i.textContent=a.getAttribute('lang').toUpperCase();i.setAttribute('aria-hidden','true');sp.appendChild(b);sp.appendChild(i);
   a.setAttribute('aria-label',n);if(a===on)a.setAttribute('aria-current','true')});
- var w=document.createElement('div');w.className='pick itaLg notranslate';w.setAttribute('translate','no');w.setAttribute('role','group');w.setAttribute('aria-label',t[1]);w.appendChild(p);h.insertBefore(w,h.firstChild)}
+ var w=document.createElement('div');w.className='pick itaLg notranslate';w.setAttribute('translate','no');w.setAttribute('role','group');w.setAttribute('aria-label',t[1]);w.appendChild(p);h.insertBefore(w,h.firstChild);
+ /* 25/12/2026, accord de Christophe : menu « Votre métropole » retiré (les tuiles du haut font ce choix) */
+ f.remove();
+ /* bloc du bas : seulement les villes de la métropole de Lille ; « Et aussi » (métropoles déjà en haut) retiré */
+ var m=h.closest('.mita'),c=m&&[].filter.call(m.querySelectorAll('.cities'),function(x){return x.querySelector('a[href*="?c="],a[href*="&c="]')})[0];if(!c)return;
+ var n=c.previousElementSibling;if(n&&n.matches('.note')){var h2=n.previousElementSibling;if(h2&&h2.matches('h2')){var g2=h2.querySelector('span');h2.textContent='';if(g2)h2.appendChild(g2);h2.appendChild(document.createTextNode(' '+t[2]));n.remove()}}
+ var d=c.nextElementSibling,k=d&&d.nextElementSibling;if(d&&d.matches('.note')&&k&&k.matches('.cities')&&!k.querySelector('a[href*="?c="],a[href*="&c="]')){d.remove();k.remove()}}
 if(document.readyState!=='loading')go();else document.addEventListener('DOMContentLoaded',go);
 })();
