@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['natif/metropole/**', '.github/workflows/android-metropole.yml']
+    paths: ['natif/metropole/**', '.github/workflows/android-metropole.yml', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png']
 permissions: { contents: write }
 concurrency: { group: android-metropole, cancel-in-progress: true }
 jobs:
