@@ -102,7 +102,9 @@ function fini(id){VU[id]=1;ecr('ita-acc2-guides',VU);document.querySelectorAll('
 function guide(id,cible,txt,dir,inl){if(VU[id]||!cible||document.querySelector('.acc2g[data-g="'+id+'"]'))return;var g=document.createElement(inl?'span':'div');g.className='acc2g'+(inl?' inl':'');g.dataset.g=id;g.setAttribute('aria-hidden','true');g.innerHTML='<span class="f '+(dir==='⬅'?'g':'b')+'">'+dir+'</span><span>'+esc(txt)+'</span>';if(inl)cible.after(g);else cible.before(g)}
 
 /* ---------- accueil : rubriques ---------- */
-var R=lit('ita-acc2',{ordre:[],off:[]});
+/* 25/12/2026 19 h 34 (Christophe) : MetropoleInTheAir = guide du voyageur ; ordre « visiteur » par défaut pour tous, plus de réglage « habitant » */
+var DEF={ordre:['nuit','agenda','manger','dormir','carte','expos','sport'],off:[]};
+var R=lit('ita-acc2',null);if(!R||!R.ordre||!R.ordre.length)R={ordre:DEF.ordre.slice(),off:(R&&R.off)||[]};
 function secs(){var g=$('itaBas');if(!g)return[];return Array.prototype.filter.call(g.children,function(e){return e.classList&&e.classList.contains('sec')&&e.id})}
 function nomSec(s){var h=s.querySelector('h2');if(!h)return s.id;var c=h.cloneNode(true);c.querySelectorAll('.spPill,.itaN,.pvn,small').forEach(function(x){x.remove()});var t=(c.textContent||'').replace(/\s+/g,' ').replace(/^[\s✦]+/,'').replace(/[\s\d  .,]+$/,'').trim();return t||s.id}
 function items(){var L=[{k:'nuit',n:'🌙 '+T().nuit}];secs().forEach(function(s){L.push({k:s.id,n:nomSec(s)})});var o=R.ordre.filter(function(k){return L.some(function(x){return x.k===k})});L.forEach(function(x){if(o.indexOf(x.k)<0)o.push(x.k)});o=['nuit'].concat(o.filter(function(k){return k!=='nuit'}));return o.map(function(k){return L.filter(function(x){return x.k===k})[0]})}
@@ -118,8 +120,6 @@ function appliquer(){var g=$('itaBas'),m=masqCarte(),n=$('acc2N');var it=items()
  m.hidden=!off.length;var t=T();m.querySelector('.t').textContent=t.masq;m.querySelector('.n').textContent=off.length;m.querySelector('small').textContent=m.classList.contains('ouv')?'':t.masqT;
  m.querySelector('.l').innerHTML=off.map(function(x){return '<div><span>'+esc(x.n)+'</span><button type="button" data-k="'+esc(x.k)+'">'+esc(t.remet)+'</button></div>'}).join('');
  if(!off.length){m.classList.remove('ouv');g.classList.remove('acc2-voir')}}
-function preset(who){var P=who==='local'?{ordre:['nuit','agenda','carte','expos','sport','manger','dormir'],off:['dormir']}:(who==='passage'||who==='sejour')?{ordre:['nuit','agenda','manger','dormir','carte','expos','sport'],off:['sport']}:{ordre:[],off:[]};
- R={ordre:P.ordre.slice(),off:P.off.slice()};ecr('ita-acc2',R);appliquer();liste();var x=P.off[0]&&$(P.off[0]);return x?nomSec(x):''}
 
 /* ---------- carte « La nuit » ---------- */
 function teaser(){var t=T();return '<div class="acc2arr"><span class="acc2run" aria-hidden="true"><i>✨</i><b>💃</b><u>🕺</u></span><div><strong>'+esc(t.arr)+'</strong><span class="t">'+esc(t.arrT.replace('{v}',nomV()))+'</span></div></div>'}
@@ -143,7 +143,7 @@ function remplitEnv(p){var t=T(),q=Q();var prof=lit('mita-profil',null)||{lang:l
  var langs='<div class="acc2ch">'+LGS.map(function(l){return '<button type="button" data-lang="'+l[0]+'" aria-pressed="'+((LGCH||lg())===l[0])+'">'+l[1]+'</button>'}).join('')+'</div>';
  p.innerHTML='<div class="in"><button type="button" class="acc2ret">'+esc(t.retour)+'</button><h2>✦ '+esc(t.env)+'</h2>'+
  '<div class="acc2tabs" role="tablist"><button type="button" role="tab" data-p="1" aria-selected="true">'+esc(t.e1)+'</button><button type="button" role="tab" data-p="2" aria-selected="false">'+esc(t.e2)+'</button><button type="button" role="tab" data-p="3" aria-selected="false">'+esc(t.e3)+'</button></div>'+
- '<div data-g="1"><p class="sous">'+esc(t.s1)+'</p><div class="acc2q">'+esc(q.lang)+'</div>'+langs+'<div class="acc2q">'+esc(q.q1)+'</div>'+ch('who',q.q1o)+'<p class="acc2msg" id="acc2msg" aria-live="polite"></p><div class="acc2q">'+esc(q.q2)+'</div>'+ch('with',q.q2o)+'<div class="acc2q">'+esc(q.q4)+'</div>'+ch('budget',q.q4o)+'</div>'+
+ '<div data-g="1"><p class="sous">'+esc(t.s1)+'</p><div class="acc2q">'+esc(q.lang)+'</div>'+langs+'<div class="acc2q">'+esc(q.q1)+'</div>'+ch('who',q.q1o)+'<div class="acc2q">'+esc(q.q2)+'</div>'+ch('with',q.q2o)+'<div class="acc2q">'+esc(q.q4)+'</div>'+ch('budget',q.q4o)+'</div>'+
  '<div data-g="2" hidden><p class="sous">'+esc(t.s2)+'</p><div class="acc2q">'+esc(q.q3s)+'</div>'+ch('likes',q.q3o,1)+'</div>'+
  '<div data-g="3" hidden><p class="sous">'+esc(t.s3)+'</p><ul class="acc2reg" id="acc2reg"></ul><button type="button" class="acc2raz" id="acc2raz">'+esc(t.raz)+'</button></div>'+
  '<button type="button" class="acc2big" id="acc2fin" style="margin-top:18px">'+esc(t.fini)+'</button><p class="sous" style="font-size:12.5px;opacity:.7">'+esc(q.demo)+'</p></div>';
@@ -153,9 +153,9 @@ function remplitEnv(p){var t=T(),q=Q();var prof=lit('mita-profil',null)||{lang:l
   if(b.dataset.lang){LGCH=b.dataset.lang===lg()?null:b.dataset.lang;p.querySelectorAll('button[data-lang]').forEach(function(x){x.setAttribute('aria-pressed',x===b)});return}
   var k=b.dataset.key,v=b.dataset.v;if(b.dataset.multi){var i=prof[k].indexOf(v);if(i>=0)prof[k].splice(i,1);else prof[k].push(v);b.setAttribute('aria-pressed',i<0)}
   else{prof[k]=prof[k]===v?undefined:v;p.querySelectorAll('button[data-key="'+k+'"]').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.v===prof[k])});
-   if(k==='who'){var x=preset(prof.who),tt=T(),msg=$('acc2msg'),mm=!prof.who?tt.pRaz:(prof.who==='local'?tt.pLoc:tt.pPas);if(prof.who)mm=x?mm.replace('{x}',x):mm.replace(/\s*;[^.]*\{x\}[^.]*\./,'.');msg.textContent=mm}}
+}
   if(!prof.lang)prof.lang=lg();ecr('mita-profil',prof);CH=true});
- $('acc2raz').addEventListener('click',function(){R={ordre:[],off:[]};ecr('ita-acc2',R);appliquer();liste()});
+ $('acc2raz').addEventListener('click',function(){R={ordre:DEF.ordre.slice(),off:[]};ecr('ita-acc2',R);appliquer();liste()});
  $('acc2reg').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;fini('sw');var o=items().map(function(x){return x.k});
   if(b.dataset.sw){var k=b.dataset.sw;R.off=R.off.indexOf(k)>=0?R.off.filter(function(x){return x!==k}):R.off.concat([k])}
   else{var i=+(b.dataset.up||b.dataset.down),j=b.dataset.up?i-1:i+1;if(j<1||j>=o.length||i<1)return;var tmp=o[i];o[i]=o[j];o[j]=tmp;R.ordre=o}
