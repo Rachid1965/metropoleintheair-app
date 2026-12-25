@@ -20550,6 +20550,19 @@
    "score": 0.67,
    "etat": "ok",
    "sig": "Coney Island USA|40.57530|-73.97970"
+  },
+  "ny_infosys": {
+   "nom": "Infosys Theater at Madison Square Garden",
+   "quartier": "midtown",
+   "point": [
+    40.7505,
+    -73.9934
+   ],
+   "vu": "2026-12-25",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Starbucks, West 33rd Street, New York",
+   "sig": "Infosys Theater at Madison Square Garden|40.75050|-73.99340"
   }
  }
 }
