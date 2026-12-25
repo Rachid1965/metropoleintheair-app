@@ -1,0 +1,32 @@
+name: GIF du réveillon (La nuit)
+# Refait les GIF « Réveillon » d'une métropole, dans les 5 langues, dès que le nombre de ses soirées du 31 change
+# (demande de Christophe, 26/12/2026). Seules les villes dont les chiffres ont changé sont refaites.
+on:
+  push:
+    paths:
+      - 'data/guide/nuit-*.js'
+      - 'tools/gif_nuit/**'
+  workflow_dispatch:
+permissions: { contents: write }
+concurrency: { group: gif-nuit, cancel-in-progress: false }
+jobs:
+  gif:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Outils
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji libcairo2 >/dev/null
+          mkdir -p ~/.local/share/fonts && cp tools/gif_nuit/fonts/*.[ot]tf ~/.local/share/fonts/ && fc-cache -f >/dev/null
+          pip install -q cairocffi pillow numpy
+      - name: Refaire les GIF dont les chiffres ont changé
+        run: GIF_TMP=$RUNNER_TEMP python3 tools/gif_nuit/build.py
+      - name: Publier
+        run: |
+          git config user.name "metropoleintheair-bot"
+          git config user.email "bot@metropoleintheair.com"
+          git add data/guide/reveillon-*.gif data/guide/_gif_nuit.json
+          if git diff --cached --quiet; then echo "Rien à publier"; exit 0; fi
+          git commit -q -m "GIF du réveillon mis à jour selon le nombre de soirées"
+          git pull --rebase -q -X theirs && git push
