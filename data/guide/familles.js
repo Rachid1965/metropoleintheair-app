@@ -7,7 +7,7 @@
 if(window.itaFAM)return;window.itaFAM=1;
 var INTL={londres:1,bruxelles:1,kortrijk:1,gand:1,newyork:1};
 var DEF={fr:'lille',intl:'londres'};
-var GEO={montpellier:[43.6108,3.8767],paris:[48.8566,2.3522],londres:[51.5074,-0.1278],bruxelles:[50.8503,4.3517],lille:[50.6292,3.0573],lyon:[45.764,4.8357],strasbourg:[48.5734,7.7521],toulouse:[43.6047,1.4442],bordeaux:[44.8378,-0.5792],nantes:[47.2184,-1.5536]};
+var GEO={newyork:[40.758,-73.9855],montpellier:[43.6108,3.8767],paris:[48.8566,2.3522],londres:[51.5074,-0.1278],bruxelles:[50.8503,4.3517],lille:[50.6292,3.0573],lyon:[45.764,4.8357],strasbourg:[48.5734,7.7521],toulouse:[43.6047,1.4442],bordeaux:[44.8378,-0.5792],nantes:[47.2184,-1.5536]};
 var TX={
  fr:{fr:'France',intl:'International',q:'Où sortez-vous ?',ev:'événements à venir, en 5 langues',go:'Entrer →',soon:'Bientôt :',keep:'Votre choix est gardé pour la prochaine fois.',nyc:'Le guide de New York',lab:'Choisir l\u2019appli',met:'métropoles',wait:'Recherche de la métropole la plus proche…'},
  en:{fr:'France',intl:'International',q:'Where are you going out?',ev:'upcoming events, in 5 languages',go:'Enter →',soon:'Soon:',keep:'Your choice is kept for next time.',nyc:'The New York guide',lab:'Choose the app',met:'cities',wait:'Finding the nearest city…'},
@@ -62,7 +62,8 @@ function bar(){var B=document.getElementById('itaFam');if(B)return B;var F=docum
  F.parentNode.insertBefore(B,F);
  B.addEventListener('click',function(e){var b=e.target.closest('button[data-f]');if(!b)return;e.stopPropagation();var f=b.dataset.f;if(fam(cur())===f)return;setFam(f);pick(f,false)});
  return B}
-function nyTile(){var a=eg.querySelector('a.itaNY');if(a)return a;a=document.createElement('a');a.className='itaNY';a.href='https://newyork.metropoleintheair.com/';a.setAttribute('translate','no');
+/* 26/12/2026 : New York est une édition du guide ; la tuile qui menait à l'appli séparée ne sert plus que si l'édition manque */
+function nyTile(){var a=eg.querySelector('a.itaNY');if(tile('newyork')){if(a)a.remove();return}if(a)return a;a=document.createElement('a');a.className='itaNY';a.href='https://newyork.metropoleintheair.com/';a.setAttribute('translate','no');
  a.innerHTML='<span class="fl">🗽</span><span class="nm">New York</span><span class="bt">↗</span>';eg.appendChild(a);return a}
 var busy=0;
 function apply(){if(busy||!mets)return;busy=1;try{
@@ -95,7 +96,7 @@ setInterval(doigt,1500);
 function choix(){var x=X(),cnt=(document.querySelector('#mets .cptT b,#mets .cptT')||{}).textContent||'';var n=(cnt.match(/[\d\s\u00a0\u202f]{3,}/)||[''])[0].trim();
  var open={fr:[],intl:[]},soon={fr:[],intl:[]};
  [].forEach.call(eg.querySelectorAll('button[data-m]'),function(b){var k=b.dataset.m;open[fam(k)].push([(b.querySelector('.fl')||{}).textContent||'✦',(b.querySelector('.nm')||{}).textContent||k,k])});
- open.intl.push(['🗽','New York','newyork']);
+ if(!tile('newyork'))open.intl.push(['🗽','New York','newyork']);
  [].forEach.call(eg.querySelectorAll('button.itaSoon'),function(b){soon[fam(b.dataset.s)].push(b.dataset.n||b.textContent)});
  var o=document.createElement('div');o.id='itaCh';o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');o.setAttribute('aria-label',x.q);o.setAttribute('translate','no');
  var brick=function(f){var L=open[f];return '<button type="button" class="cB" data-f="'+f+'"><span class="cH"><span class="cK">'+(f==='fr'?ICF:ICI)+'</span><span class="cT"><b>'+x[f]+'</b><span>'+L.length+' '+x.met+'</span></span><span class="cGo">'+x.go+'</span></span>'+
@@ -104,7 +105,7 @@ function choix(){var x=X(),cnt=(document.querySelector('#mets .cptT b,#mets .cpt
  o.innerHTML='<div class="cX"><div class="cD"><div class="cR">MetropoleInTheAir</div><h2>'+x.q+'</h2>'+(n?'<div class="cE"><b>'+n+'</b> '+x.ev+'</div>':'')+'</div>'+brick('fr')+brick('intl')+'<div class="cF">'+x.keep+'</div></div>';
  document.body.appendChild(o);document.documentElement.style.overflow='hidden';
  o.addEventListener('click',function(e){var bk=e.target.closest('.cB');if(!bk)return;var f=bk.dataset.f,c=e.target.closest('.cG [data-m]'),m=c&&c.dataset.m;
-  if(m==='newyork'){location.href='https://newyork.metropoleintheair.com/';return}
+  if(m==='newyork'&&!tile(m)){location.href='https://newyork.metropoleintheair.com/';return}
   setFam(f);ls('ita-choix','1');
   var close=function(){o.remove();document.documentElement.style.overflow='';try{window.scrollTo(0,0)}catch(e){}};
   if(m){go(m);close();return}

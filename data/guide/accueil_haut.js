@@ -19,6 +19,11 @@ function go(){
  var e=document.querySelector('.mita .hero .edx');if(!e)return;var h=e.closest('.hero');if(h.classList.contains('itaH'))return;
  var f=h.querySelector('form.pick'),p=f&&f.querySelector('.pf'),on=p&&p.querySelector('a.on'),L=(on&&on.getAttribute('lang'))||'fr',t=TX[L]||TX.fr;
  var s=document.createElement('style');s.textContent=CSS;document.head.appendChild(s);h.classList.add('itaH');
+ /* New York ouverte le 26/12/2026 (accord de Christophe) : tuile ajoutée ici tant qu'elle n'est pas dans l'accueil de Squarespace */
+ var nyG=e.querySelector('.eg'),nyB=nyG&&nyG.querySelector('a[href*="m=bruxelles"]');
+ if(nyB&&!nyG.querySelector('a[href*="m=newyork"]')){var ny=nyB.cloneNode(true);ny.setAttribute('href',nyB.getAttribute('href').replace('m=bruxelles','m=newyork'));
+  var nyQ=function(c,v){var x=ny.querySelector(c);if(x)x.textContent=v};nyQ('.fl','🗽');nyQ('.nm',L==='es'?'Nueva York':'New York');nyQ('.sb',{fr:'Manhattan, Brooklyn, Queens…',en:'Manhattan, Brooklyn, Queens…',nl:'Manhattan, Brooklyn, Queens…',de:'Manhattan, Brooklyn, Queens…',es:'Manhattan, Brooklyn, Queens…'}[L]);
+  [].forEach.call(ny.querySelectorAll('.bt,.ct'),function(x){x.remove()});nyG.appendChild(ny)}
  var et=e.querySelector('.et');if(et)et.textContent='✦ '+t[0];
  if(!p)return;
  var lb=p.previousElementSibling;if(lb&&lb.classList.contains('pl'))lb.remove();

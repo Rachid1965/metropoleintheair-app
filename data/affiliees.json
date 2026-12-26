@@ -307,7 +307,7 @@
    "donnees": "nyc",
    "commune": "New York",
    "rayon_km": 80,
-   "etat": "tenue à jour par la tâche « InTheAir – New York (tous les jours) » ; agenda fabriqué par tools/ny_app.py à partir de data/guide/newyork.json (édition toujours cachée dans le guide : ne pas toucher à meta) ; ne rien ajouter dans data/ajouts",
+   "etat": "tenue à jour par la tâche « InTheAir – New York (tous les jours) » ; agenda fabriqué par tools/ny_app.py à partir de data/guide/newyork.json (édition ouverte aussi dans le guide depuis le 26/12/2026) ; ne rien ajouter dans data/ajouts",
    "sources": [
     "édition New York du guide (data/guide/newyork.json) ; sources : claude/new-york-etude-sources.md"
    ]
