@@ -6,7 +6,7 @@ for f in os.listdir(S):
     if f.endswith(('.png', '.svg', '.js', '.json')) and f != 'sw.js': shutil.copy(f'{S}/{f}', D)
 def R(s, a, b, n=1):
     assert s.count(a) >= n, a[:90]; return s.replace(a, b)
-VJ, VS = 13, 'v13'
+VJ, VS = 14, 'v14'
 # --- page
 h = open(S + '/index.html').read()
 h = R(h, '<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="robots" content="noindex,nofollow">')
@@ -16,6 +16,7 @@ h = R(h, '</body>', f'''<script>(function(){{var f="complete";try{{var q=new URL
 <script src="maville.js?v={VJ}" defer></script>
 </body>''')
 h = R(h, '<script src="maville.js?v=', '<script src="notif.js?v=2" defer></script>\n<script src="maville.js?v=')
+h = R(h, '<script src="notif.js?v=2" defer></script>', '<script>window.ITA_A11Y={app:"annoeullin",nom:"AnnoeullinInTheAir – Ma ville"}</script>\n<script src="https://app.metropoleintheair.com/data/a11y/a11y.js?v=1" defer></script>\n<script src="notif.js?v=2" defer></script>')
 # le service worker est enregistré par OneSignal (même fichier sw.js, avec ses paramètres) : l'appli ne l'enregistre pas elle-même
 h = R(h, "navigator.serviceWorker.register('sw.js',{scope:'./'}).then(reg=>", "navigator.serviceWorker.getRegistration('./').then(r=>r||Promise.reject('pas encore de service worker')).then(reg=>")
 # démo « Ma ville » : beffroi dessiné à la place du blason (le blason viendra avec l'accord de la ville)

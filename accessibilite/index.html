@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Déclaration d'accessibilité – InTheAir</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon-32.png">
+<style>
+:root{--n:#0b1d3a;--n2:#16376b;--o:#e9c46a;--c:#f5ecd6}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:#1a1a1a;background:#f7f4ec}
+header{background:linear-gradient(180deg,var(--n),var(--n2));color:#fff;padding:22px 18px;border-bottom:3px solid var(--o)}
+header p{margin:4px 0 0;color:var(--c)}
+h1{font:italic 700 26px/1.2 Georgia,serif;color:var(--o);margin:0}
+main{max-width:760px;margin:0 auto;padding:18px}
+h2{font:700 21px/1.3 Georgia,serif;color:var(--n);margin:28px 0 8px;border-bottom:2px solid var(--o);padding-bottom:4px}
+h3{font-size:18px;margin:18px 0 6px;color:var(--n)}
+a{color:#0b4f9c}
+:focus-visible{outline:3px solid #b8860b;outline-offset:2px}
+.etat{background:#fff;border-left:5px solid #b34700;padding:12px 14px;border-radius:8px}
+.ok{background:#fff;border-left:5px solid #1b5e20;padding:12px 14px;border-radius:8px}
+ul{padding-left:22px}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;background:#fff;font-size:16px}th,td{border:1px solid #c9c2b0;padding:8px;text-align:left;vertical-align:top}th{background:#efe8d6}
+.en{margin-top:36px;padding-top:12px;border-top:1px dashed #999;font-size:16px}
+footer{max-width:760px;margin:0 auto;padding:18px;color:#444;font-size:15px}
+</style>
+</head>
+<body>
+<header>
+ <h1>Déclaration d'accessibilité</h1>
+ <p id="app">Applis InTheAir</p>
+</header>
+<main>
+<p>L'équipe InTheAir s'engage à rendre ses applis accessibles, conformément à l'article 47 de la loi n° 2005-102 du 11 février 2005. Cette déclaration s'applique à <b id="app2">l'appli</b> (<a id="url" href="#"></a>).</p>
+
+<h2>État de conformité</h2>
+<p class="etat"><b>Non conforme</b> au référentiel général d'amélioration de l'accessibilité (RGAA), version 4.1 : aucun audit RGAA complet n'a encore été réalisé. Un contrôle interne a été fait le 26 décembre 2026 et les défauts trouvés ont été corrigés (voir ci-dessous).</p>
+
+<h2>Contrôle interne du 26 décembre 2026</h2>
+<p>Méthode : outil de test automatique axe-core 4 (règles WCAG 2.1 niveaux A et AA et bonnes pratiques), sur téléphone (390 px) en français, complété de vérifications à la main.</p>
+<table>
+<thead><tr><th>Point contrôlé</th><th>Résultat</th></tr></thead>
+<tbody>
+<tr><td>Contraste des textes (4,5:1, 3:1 pour les grands textes)</td><td>Corrigé : les textes trop pâles sont foncés automatiquement, en gardant les couleurs de la ville.</td></tr>
+<tr><td>Zones de la page (en-tête, contenu principal, pied de page, fenêtres)</td><td>Corrigé.</td></tr>
+<tr><td>Ordre des niveaux de titres</td><td>Corrigé.</td></tr>
+<tr><td>Navigation au clavier et focus visible</td><td>Corrigé : contour doré épais sur l'élément actif.</td></tr>
+<tr><td>Agrandissement du texte jusqu'à 130 % sans perte de contenu</td><td>Conforme, avec le bouton « Aa ».</td></tr>
+<tr><td>Langue de la page déclarée</td><td>Conforme (français, anglais, néerlandais, allemand, espagnol).</td></tr>
+<tr><td>Textes alternatifs des images</td><td>Conforme sur les pages contrôlées.</td></tr>
+</tbody>
+</table>
+<p class="ok">Résultat de l'outil automatique après correction : <b>0 défaut</b> sur les pages contrôlées. Un outil automatique ne détecte qu'une partie des problèmes : seul un audit complet permettra de donner un taux de conformité.</p>
+
+<h2>Aides proposées dans l'appli</h2>
+<ul>
+ <li><b>Bouton « Aa »</b>, à côté des langues : taille du texte normale, grande (115 %) ou très grande (130 %).</li>
+ <li><b>Contraste renforcé</b>, dans le même panneau.</li>
+ <li>Ces réglages restent enregistrés sur le téléphone.</li>
+</ul>
+
+<h2>Contenus non accessibles connus</h2>
+<ul>
+ <li>Les cartes interactives (plan des sorties, services utiles) ne sont pas utilisables au clavier seul ; la liste des lieux, à côté de la carte, donne les mêmes informations.</li>
+ <li>Les photos jointes aux signalements n'ont pas de description.</li>
+ <li>Les textes publiés par la mairie et par les organisateurs d'événements sont repris tels quels.</li>
+ <li>Tests avec lecteur d'écran (VoiceOver, TalkBack, NVDA) : à faire.</li>
+</ul>
+
+<h2>Établissement de cette déclaration</h2>
+<p>Déclaration établie le 26 décembre 2026. Technologies utilisées : HTML, CSS, JavaScript. Environnement de test : Chromium sur téléphone simulé. Outil : axe-core 4.</p>
+
+<h2>Retour d'information et contact</h2>
+<p>Si vous n'arrivez pas à accéder à un contenu ou à un service, écrivez-nous : <a href="mailto:contact@metropoleintheair.com?subject=Accessibilit%C3%A9">contact@metropoleintheair.com</a>. Nous vous répondrons et vous proposerons une autre façon d'obtenir l'information.</p>
+
+<h2>Voies de recours</h2>
+<p>Si vous nous avez signalé un défaut d'accessibilité sans obtenir de réponse satisfaisante, vous pouvez :</p>
+<ul>
+ <li>écrire un message au <a href="https://formulaire.defenseurdesdroits.fr/">Défenseur des droits</a> ;</li>
+ <li>contacter le délégué du Défenseur des droits de votre région (<a href="https://www.defenseurdesdroits.fr/carte-des-delegues">carte des délégués</a>) ;</li>
+ <li>envoyer un courrier, gratuitement et sans timbre : Défenseur des droits, Libre réponse 71120, 75342 Paris CEDEX 07.</li>
+</ul>
+
+<section class="en" lang="en">
+<h2>Accessibility statement (summary)</h2>
+<p>This app is <b>not yet compliant</b> with the French accessibility standard RGAA 4.1, as no full audit has been carried out. An internal check on 26 December 2026 (axe-core, WCAG 2.1 A and AA) found contrast, landmark and heading issues, all fixed. The “Aa” button next to the languages enlarges text up to 130 % and offers a high-contrast mode. Contact: <a href="mailto:contact@metropoleintheair.com">contact@metropoleintheair.com</a>.</p>
+</section>
+</main>
+<footer>© 2026 MetropoleInTheAir · <a href="https://www.metropoleintheair.com/mentions-legales">Mentions légales</a></footer>
+<script>
+(function(){var A={annoeullin:['AnnoeullinInTheAir – Ma ville','https://annoeullin.metropoleintheair.com/ma-ville/'],dunkerque:['DunkerqueInTheAir – Ma ville','https://app.metropoleintheair.com/dunkerque-plus/']};
+var q=new URLSearchParams(location.search),k=q.get('app')||'',a=A[k];
+if(!a&&/^[a-z-]{2,30}$/.test(k))a=[k.charAt(0).toUpperCase()+k.slice(1)+'InTheAir','https://'+k+'.metropoleintheair.com/'];
+if(!a)a=['les applis InTheAir','https://app.metropoleintheair.com/'];
+document.getElementById('app').textContent=a[0];document.getElementById('app2').textContent=a[0];
+var u=document.getElementById('url');u.href=a[1];u.textContent=a[1].replace('https://','');
+document.title='Déclaration d’accessibilité – '+a[0];
+if(q.get('l')&&q.get('l')!=='fr'){var e=document.querySelector('.en');e&&e.scrollIntoView()}})();
+</script>
+</body>
+</html>
