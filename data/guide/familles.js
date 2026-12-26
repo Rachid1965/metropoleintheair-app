@@ -119,7 +119,7 @@ function start(){mets=document.getElementById('mets');if(!mets||!mets.querySelec
  new MutationObserver(function(){apply()}).observe(mets,{subtree:true,childList:true,attributes:true,attributeFilter:['aria-pressed']});
  var q=new URLSearchParams(location.search),app=/^app\.|^localhost$|^127\./.test(location.hostname);
 
- var lien=q.get('m')||q.get('c')||location.hash.length>1;
+ var lien=q.get('m')||q.get('c')||location.hash.length>1;try{if(sessionStorage.getItem('ita-lien')==='1')lien=true}catch(e){} /* 27/12/2026 : lien vers une ville noté dès l'arrivée (index.html) */
  if(q.get('choix')==='1'||(app&&neuf&&!lien))choix();
  else if(!ls('ita-famille'))ls('ita-famille',fam(cur()));
  return true}

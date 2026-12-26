@@ -224,6 +224,12 @@ function envies(){['prefb','itaEnv'].forEach(function(id){var b=$(id);if(!b||b.d
 function bande(){if(!AP||document.querySelector('.acc2band'))return;var m=document.querySelector('.mita');if(!m)return;var d=document.createElement('div');d.className='acc2band';d.textContent=T().bande;m.insertBefore(d,m.firstChild)}
 
 function tour(){if(!document.querySelector('.mita')||!$('recherche'))return false;css();bande();carteNuit();envies();barre(($('acc2PN')&&!$('acc2PN').hidden)?'nuit':(($('acc2PE')&&!$('acc2PE').hidden)?'env':''));appliquer();return true}
-var n=0,iv=setInterval(function(){n++;if(tour()&&n>40)clearInterval(iv);if(n>200)clearInterval(iv)},400);
+/* 27/12/2026 (Christophe) : arrivée par un lien « ?nuit=1 » (page vidéo du réveillon…) : pas de fenêtre de bienvenue, ouverture directe de « La nuit » */
+var NUITDIR=/[?&]nuit=1(&|$)/.test(location.search),nuitFait=false,nuitT0=Date.now();try{if(sessionStorage.getItem('ita-nuit')==='1'){NUITDIR=true;sessionStorage.removeItem('ita-nuit')}}catch(e){}
+function nuitDirecte(){if(!NUITDIR)return;var ob=$('ob');if(ob&&!ob.hidden){ob.hidden=true;document.body.style.overflow=''}
+ if(!nuitFait&&$('acc2Nb')){nuitFait=true;try{ouvre('nuit')}catch(e){}}
+ if(Date.now()-nuitT0<6000)setTimeout(nuitDirecte,150)}
+if(NUITDIR)nuitDirecte();
+var n=0,iv=setInterval(function(){n++;var ok=tour();if(ok)nuitDirecte();if(ok&&n>40)clearInterval(iv);if(n>200)clearInterval(iv)},400);
 setInterval(function(){try{tour()}catch(e){}},2500);
 })();

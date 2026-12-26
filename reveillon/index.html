@@ -28,15 +28,15 @@ video{width:100%;height:100%;object-fit:cover;display:block;background:var(--nig
 </style>
 </head>
 <body>
-<a class="film" id="film" href="https://app.metropoleintheair.com/?m=lille" aria-label="Ouvrir MetropoleInTheAir sur Lille">
+<a class="film" id="film" href="https://app.metropoleintheair.com/?m=lille&nuit=1" aria-label="Ouvrir MetropoleInTheAir sur Lille">
 <video id="v" src="film.mp4" poster="poster.jpg" autoplay loop playsinline preload="auto"></video>
 <button id="son" type="button">🔊 Avec le son</button>
 </a>
-<a class="go" id="go" href="https://app.metropoleintheair.com/?m=lille">🌙 Ouvrir l'appli · La nuit à Lille</a>
+<a class="go" id="go" href="https://app.metropoleintheair.com/?m=lille&nuit=1">🌙 Ouvrir l'appli · La nuit à Lille</a>
 <script>
 (function(){
   /* Les codes de suivi (utm_…) de l'adresse de cette page passent à l'appli ; sinon utm_source=page */
-  var q=new URLSearchParams(location.search),p=new URLSearchParams();p.set('m','lille');
+  var q=new URLSearchParams(location.search),p=new URLSearchParams();p.set('m','lille');p.set('nuit','1');
   ['utm_source','utm_medium','utm_campaign','utm_content'].forEach(function(k){if(q.get(k))p.set(k,q.get(k))});
   if(!p.get('utm_source'))p.set('utm_source','page');if(!p.get('utm_campaign'))p.set('utm_campaign','reveillon-lille');
   var u='https://app.metropoleintheair.com/?'+p.toString();
