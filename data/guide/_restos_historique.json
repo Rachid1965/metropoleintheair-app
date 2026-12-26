@@ -2913,6 +2913,54 @@
      43.6078179,
      1.4461199
     ]
+   },
+   {
+    "sem": [
+     "2026-12-28"
+    ],
+    "r": [
+     "Émile",
+     "13 place Saint-Georges",
+     "Adresse de la place Saint-Georges, cuisine du terroir avec cassoulet à la carte. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+     "Address on Place Saint-Georges, regional cooking with cassoulet on the menu. Michelin Guide selection. Closed Sunday and Monday.",
+     "Adres aan de Place Saint-Georges, streekkeuken met cassoulet op de kaart. Michelin-selectie. Gesloten op zondag en maandag.",
+     "Adresse an der Place Saint-Georges, regionale Küche mit Cassoulet. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+     "Dirección en la plaza Saint-Georges, cocina regional con cassoulet en la carta. Selección de la Guía Michelin. Cierra domingo y lunes.",
+     43.6022225,
+     1.4473025
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-28"
+    ],
+    "r": [
+     "Les Jardins de l’Opéra",
+     "1 place du Capitole",
+     "Table gastronomique de Stéphane Tournié sur la place du Capitole. Une étoile au Guide Michelin. Fermé dimanche et lundi.",
+     "Stéphane Tournié’s fine-dining table on Place du Capitole. One Michelin star. Closed Sunday and Monday.",
+     "Gastronomisch restaurant van Stéphane Tournié aan de Place du Capitole. Eén Michelinster. Gesloten op zondag en maandag.",
+     "Gourmetrestaurant von Stéphane Tournié an der Place du Capitole. Ein Michelin-Stern. Sonntag und Montag geschlossen.",
+     "Mesa gastronómica de Stéphane Tournié en la plaza del Capitolio. Una estrella Michelin. Cierra domingo y lunes.",
+     43.60391,
+     1.44401
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-28"
+    ],
+    "r": [
+     "Py-r",
+     "19 descente de la Halle-aux-Poissons",
+     "Cuisine créative de Pierre Lambinon près du Pont-Neuf, pour une grande occasion. Fermé samedi et dimanche. Deux étoiles au Guide Michelin.",
+     "Pierre Lambinon’s creative cooking near the Pont-Neuf, for a special occasion. Closed Saturday and Sunday. Two Michelin stars.",
+     "Creatieve keuken van Pierre Lambinon vlak bij de Pont-Neuf, voor een bijzondere gelegenheid. Gesloten op zaterdag en zondag. Twee Michelinsterren.",
+     "Kreative Küche von Pierre Lambinon nahe dem Pont-Neuf, für besondere Anlässe. Samstag und Sonntag geschlossen. Zwei Michelin-Sterne.",
+     "Cocina creativa de Pierre Lambinon cerca del Pont-Neuf, para una ocasión especial. Cierra sábado y domingo. Dos estrellas Michelin.",
+     43.599313,
+     1.4408583
+    ]
    }
   ],
   "carmes": [
@@ -2979,6 +3027,70 @@
      43.5946982,
      1.4435657
     ]
+   },
+   {
+    "sem": [
+     "2026-12-28"
+    ],
+    "r": [
+     "Cécile",
+     "43 place des Carmes",
+     "Bistrot moderne à carte courte sur la place des Carmes. Le midi en semaine seulement. Sélection du Guide Michelin.",
+     "Modern bistro with a short menu on Place des Carmes. Weekday lunch only. Michelin Guide selection.",
+     "Moderne bistro met korte kaart aan de Place des Carmes. Alleen weekdagen ’s middags. Michelin-selectie.",
+     "Modernes Bistro mit kurzer Karte an der Place des Carmes. Nur werktags mittags. Auswahl des Guide Michelin.",
+     "Bistró moderno de carta corta en la plaza des Carmes. Solo almuerzos entre semana. Selección de la Guía Michelin.",
+     43.5974291,
+     1.4444186
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-28"
+    ],
+    "r": [
+     "Solides",
+     "38 rue des Polinaires",
+     "Cuisine moderne face au marché des Carmes, aussi saluée par Gault&Millau. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+     "Modern cooking opposite the Carmes market, also praised by Gault&Millau. Michelin Guide selection. Closed Sunday and Monday.",
+     "Moderne keuken tegenover de markt van Les Carmes, ook geprezen door Gault&Millau. Michelin-selectie. Gesloten op zondag en maandag.",
+     "Moderne Küche gegenüber der Markthalle Les Carmes, auch von Gault&Millau gelobt. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+     "Cocina moderna frente al mercado de Les Carmes, también elogiada por Gault&Millau. Selección de la Guía Michelin. Cierra domingo y lunes.",
+     43.597942,
+     1.444046
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-28"
+    ],
+    "r": [
+     "Hortùs",
+     "17 rue Croix-Baragnon",
+     "Cuisine moderne près de la cathédrale, aussi saluée par Gault&Millau. Sélection du Guide Michelin. Fermé samedi et dimanche.",
+     "Modern cooking near the cathedral, also praised by Gault&Millau. Michelin Guide selection. Closed Saturday and Sunday.",
+     "Moderne keuken vlak bij de kathedraal, ook geprezen door Gault&Millau. Michelin-selectie. Gesloten op zaterdag en zondag.",
+     "Moderne Küche nahe der Kathedrale, auch von Gault&Millau gelobt. Auswahl des Guide Michelin. Samstag und Sonntag geschlossen.",
+     "Cocina moderna cerca de la catedral, también elogiada por Gault&Millau. Selección de la Guía Michelin. Cierra sábado y domingo.",
+     43.5996329,
+     1.4466623
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-28"
+    ],
+    "r": [
+     "SEPT",
+     "11 rue Théodore-Ozenne",
+     "Table gastronomique intimiste du quartier des antiquaires, près des Carmes. Une étoile au Guide Michelin. Fermé dimanche et lundi.",
+     "Intimate fine-dining table in the antiques quarter, near Les Carmes. One Michelin star. Closed Sunday and Monday.",
+     "Intiem gastronomisch restaurant in de antiekwijk, vlak bij Les Carmes. Eén Michelinster. Gesloten op zondag en maandag.",
+     "Intimes Gourmetrestaurant im Antiquitätenviertel, nahe Les Carmes. Ein Michelin-Stern. Sonntag und Montag geschlossen.",
+     "Mesa gastronómica íntima en el barrio de anticuarios, cerca de Les Carmes. Una estrella Michelin. Cierra domingo y lunes.",
+     43.5967943,
+     1.4467407
+    ]
    }
   ],
   "saintcyprien": [
@@ -3010,6 +3122,54 @@
      "Traditionele bistro met mooie producten en goed gekozen wijnen. Geselecteerd in de Michelin-gids.",
      "Traditionelles Bistro mit guten Produkten und sorgfältig ausgewählten Weinen. Im Guide Michelin empfohlen.",
      "Bistró tradicional centrado en el buen producto, con vinos bien elegidos. Seleccionado por la Guía Michelin.",
+     null,
+     null
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-28"
+    ],
+    "r": [
+     "Faire Sens",
+     "35 Grande Rue Saint-Nicolas",
+     "Assiettes à partager sur la rive gauche, à Saint-Cyprien. Recommandé par Le Fooding.",
+     "Sharing plates on the left bank, in Saint-Cyprien. Recommended by Le Fooding.",
+     "Gerechten om te delen op de linkeroever, in Saint-Cyprien. Aanbevolen door Le Fooding.",
+     "Teller zum Teilen am linken Ufer, in Saint-Cyprien. Empfohlen von Le Fooding.",
+     "Platos para compartir en la orilla izquierda, en Saint-Cyprien. Recomendado por Le Fooding.",
+     null,
+     null
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-28"
+    ],
+    "r": [
+     "Reflets",
+     "27 rue Charles-Viguerie",
+     "Bistrot de quartier à Saint-Cyprien, près de l’hôpital de La Grave. Recommandé par Le Fooding.",
+     "Neighbourhood bistro in Saint-Cyprien, near La Grave hospital. Recommended by Le Fooding.",
+     "Buurtbistro in Saint-Cyprien, vlak bij het hospitaal La Grave. Aanbevolen door Le Fooding.",
+     "Nachbarschaftsbistro in Saint-Cyprien, nahe dem Hospital La Grave. Empfohlen von Le Fooding.",
+     "Bistró de barrio en Saint-Cyprien, cerca del hospital de La Grave. Recomendado por Le Fooding.",
+     null,
+     null
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-28"
+    ],
+    "r": [
+     "Toulouse Pasta Club",
+     "25 avenue Étienne-Billières",
+     "Bistrot de pâtes abordable à Saint-Cyprien. Recommandé par Le Fooding.",
+     "Affordable pasta bistro in Saint-Cyprien. Recommended by Le Fooding.",
+     "Betaalbare pastabistro in Saint-Cyprien. Aanbevolen door Le Fooding.",
+     "Günstiges Pasta-Bistro in Saint-Cyprien. Empfohlen von Le Fooding.",
+     "Bistró de pasta asequible en Saint-Cyprien. Recomendado por Le Fooding.",
      null,
      null
     ]
