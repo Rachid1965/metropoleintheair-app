@@ -8137,6 +8137,27 @@
    "score": 1.0,
    "etat": "ok",
    "sig": "O2 Academy Islington|51.53446|-0.10660"
+  },
+  "p_actors_church": {
+   "nom": "St Paul's Church (Actors' Church)",
+   "quartier": "westend",
+   "point": [
+    51.511552,
+    -0.123706
+   ],
+   "vu": "2026-12-26",
+   "osm": [
+    "St Paul's Church",
+    51.545748,
+    -0.130721,
+    "photon",
+    "Londres"
+   ],
+   "ecart_m": 3833,
+   "score": 1.0,
+   "etat": "à vérifier",
+   "raison": "plusieurs lieux possibles",
+   "sig": "St Paul's Church (Actors' Church)|51.51155|-0.12371"
   }
  },
  "lyon": {
