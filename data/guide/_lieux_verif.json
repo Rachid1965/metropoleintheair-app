@@ -3347,7 +3347,7 @@
     50.66681,
     3.10682
    ],
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "35 Rue de l'Herrengrie, Marcq-en-Barœul",
@@ -4252,7 +4252,7 @@
     50.619,
     3.068
    ],
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "38 Rue Fénelon, Lille",
@@ -4322,12 +4322,11 @@
     50.72,
     3.15
    ],
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "1 2 3 soleil, Rue d'Austerlitz, Tourcoing",
-   "sig": "Matériaux Authentiques|50.72000|3.15000",
-   "note": "25/12/2026 : 13 rue Michel-Raillard (opalis.eu, non officiel ; mapstr dit 212 rue du Flocon) géocodé 50.71191, 3.14700 (BAN), à environ 930 m du point actuel ; point non changé faute d'adresse officielle"
+   "sig": "Matériaux Authentiques|50.72000|3.15000"
   },
   "bulle": {
    "nom": "La Bulle Café",
@@ -12945,7 +12944,7 @@
     48.874,
     2.244
    ],
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "osm": [
     "Château de Bagatelle",
     48.871738,
@@ -13110,7 +13109,7 @@
     48.838,
     2.378
    ],
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "osm": [
     "Le Bateau phare",
     48.833386,
@@ -15541,7 +15540,7 @@
     48.614,
     7.756
    ],
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "8 Rue de la Marne, Bischheim",
@@ -17175,12 +17174,11 @@
     43.621,
     1.48
    ],
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Allée Suzanne Deilhes-Sorano, Toulouse",
-   "sig": "O Club by Charleston|43.62100|1.48000",
-   "note": "25/12/2026 18 h : aucune adresse officielle trouvée (xceed, nightflow : « près du métro » ; mobypark : « autour du 101 route d'Agde », non confirmé ; site oclub-toulouse.com non lu). Point non modifié."
+   "sig": "O Club by Charleston|43.62100|1.48000"
   },
   "t_downtown": {
    "nom": "Downtown Factory",
