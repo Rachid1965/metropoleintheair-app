@@ -29,7 +29,7 @@ video{width:100%;height:100%;object-fit:cover;display:block;background:var(--nig
 </head>
 <body>
 <a class="film" id="film" href="https://app.metropoleintheair.com/?m=lille" aria-label="Ouvrir MetropoleInTheAir sur Lille">
-<video id="v" src="film.mp4" poster="poster.jpg" autoplay muted loop playsinline preload="auto"></video>
+<video id="v" src="film.mp4" poster="poster.jpg" autoplay loop playsinline preload="auto"></video>
 <button id="son" type="button">🔊 Avec le son</button>
 </a>
 <a class="go" id="go" href="https://app.metropoleintheair.com/?m=lille">🌙 Ouvrir l'appli · La nuit à Lille</a>
@@ -41,9 +41,17 @@ video{width:100%;height:100%;object-fit:cover;display:block;background:var(--nig
   if(!p.get('utm_source'))p.set('utm_source','page');if(!p.get('utm_campaign'))p.set('utm_campaign','reveillon-lille');
   var u='https://app.metropoleintheair.com/?'+p.toString();
   document.getElementById('film').href=u;document.getElementById('go').href=u;
-  var v=document.getElementById('v'),b=document.getElementById('son');
-  b.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();v.muted=!v.muted;if(!v.muted){v.currentTime=0;v.play()}b.textContent=v.muted?'🔊 Avec le son':'🔇 Couper le son'});
-  var t=v.play();if(t&&t.catch)t.catch(function(){});
+  var v=document.getElementById('v'),b=document.getElementById('son'),f=document.getElementById('film');
+  function lab(){b.textContent=v.muted?'🔊 Avec le son':'🔇 Couper le son'}
+  /* 27/12/2026 : on lance avec le son. Si le navigateur le refuse (règle des navigateurs sans geste de l'utilisateur), on repart sans le son et le premier toucher n'importe où remet le son */
+  v.muted=false;
+  var t=v.play();
+  if(t&&t.catch)t.catch(function(){v.muted=true;lab();v.play().catch(function(){})});
+  lab();
+  function sonOn(){if(v.muted){v.muted=false;v.currentTime=0;v.play().catch(function(){});lab();return true}return false}
+  f.addEventListener('click',function(e){if(e.target===b)return;if(sonOn()){e.preventDefault()}});
+  document.body.addEventListener('click',function(e){if(!e.target.closest('a'))sonOn()});
+  b.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();if(v.muted){sonOn()}else{v.muted=true;lab()}});
 })();
 </script>
 <script>window.goatcounter={path:()=>'/reveillon/page',title:'Réveillon Lille : page vidéo'}</script><script data-goatcounter="https://stats.metropoleintheair.com/count" async src="https://stats.metropoleintheair.com/count.js"></script>
