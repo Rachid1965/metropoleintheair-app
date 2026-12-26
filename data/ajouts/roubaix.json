@@ -675,5 +675,24 @@
   "prix": "",
   "enfants": false,
   "source": "laconditionpublique.com"
+ },
+ {
+  "d": "2026-12-02",
+  "h": "",
+  "t": "« Des balles de coton aux boîtes d’archives », exposition permanente (lun. – ven., 9 h – 18 h)",
+  "en": "« Des balles de coton aux boîtes d’archives », permanent exhibition: from cotton bales to archive boxes (Mon – Fri, 9 am – 6 pm)",
+  "nl": "« Des balles de coton aux boîtes d’archives », permanente tentoonstelling: van katoenbalen tot archiefdozen (ma – vr, 9 – 18 uur)",
+  "de": "« Des balles de coton aux boîtes d’archives », Dauerausstellung: von Baumwollballen zu Archivkartons (Mo – Fr, 9 – 18 Uhr)",
+  "es": "« Des balles de coton aux boîtes d’archives », exposición permanente: de las balas de algodón a las cajas de archivo (lun. – vie., 9 – 18 h)",
+  "lieu": "Archives nationales du monde du travail, Rond-point de l'Europe (métro Eurotéléport)",
+  "commune": "Roubaix",
+  "key": "roubaix",
+  "lat": 50.69,
+  "lng": 3.17897,
+  "type": "expo",
+  "prix": "gratuit",
+  "enfants": false,
+  "fin": "2027-12-31",
+  "source": "archives-nationales-travail.culture.gouv.fr"
  }
 ]
