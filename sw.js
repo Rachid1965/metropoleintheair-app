@@ -1,5 +1,5 @@
 // MetropoleInTheAir – service worker : réseau d'abord pour la page (mises à jour), cache en secours (hors ligne)
-const V='ita-v46';const CORE=['./','./index.html','./accueil.html','./manifest.json','./icon-192.png','./icon-512.png','./apple-touch-icon.png','./favicon-32.png'];
+const V='ita-v47';const CORE=['./','./index.html','./accueil.html','./manifest.json','./icon-192.png','./icon-512.png','./apple-touch-icon.png','./favicon-32.png'];
 /* 22/12/2026 : avec le lien d'aperçu, toujours la dernière version (réseau d'abord) */
 const AP=x=>/[?&]apercu=1/.test(x||'');
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
