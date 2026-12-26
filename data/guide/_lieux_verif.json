@@ -3351,7 +3351,8 @@
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "35 Rue de l'Herrengrie, Marcq-en-Barœul",
-   "sig": "Danse Création|50.66681|3.10682"
+   "sig": "Danse Création|50.66681|3.10682",
+   "note": "2026-12-26 (20 h 13) : aucune adresse officielle trouvée (recherche web) ; point inchangé."
   },
   "equestre_marcq": {
    "nom": "Centre équestre régional René-Dujardin",
@@ -4256,7 +4257,8 @@
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "38 Rue Fénelon, Lille",
-   "sig": "L'Impérial|50.61900|3.06800"
+   "sig": "L'Impérial|50.61900|3.06800",
+   "note": "2026-12-26 (20 h 13) : aucune adresse officielle trouvée (recherche web) ; point inchangé."
   },
   "nulille": {
    "nom": "Nū",
