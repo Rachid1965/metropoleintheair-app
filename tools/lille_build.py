@@ -89,6 +89,8 @@ fin = ''.join(f'<script src="{x}" defer></script>\n' for x in ('recherche_haut.j
 fin += "<script>['reduit','bas','plan_noms','droits','langue_liens'].forEach(function(f){var s=document.createElement('script');s.src='/data/guide/'+f+'.js?t='+Math.floor(Date.now()/12e4);s.async=true;document.head.appendChild(s)})</script>\n"
 fin += '<script>window.ITA_A11Y={app:"lille",nom:"LilleInTheAir"}</script><script src="/data/a11y/a11y.js?v=1" async></script>'
 p = rep(p, '<!--GUIDE:END-->', '<!--GUIDE:END-->\n' + fin)
+# 26/12/2026 : mention « non éditée par la Ville » (traduite par data/guide/independante.js, chargé par sport.js)
+p = rep(p, '· initiative indépendante, ouverte aux partenariats · <a href="mailto:contact@metropoleintheair.com">contact@metropoleintheair.com</a></p>', '· initiative indépendante, ouverte aux partenariats · <a href="mailto:contact@metropoleintheair.com">contact@metropoleintheair.com</a></p>\n<p id="indep">Appli indépendante, non éditée par la Ville de Lille ni par la Métropole européenne de Lille.</p>')
 # rubrique « Sport et loisirs » (data/sport/sport.js, données data/sport/lille.json)
 p = rep(p, '</body>', '<script>window.ITA_SPORT={key:"lille",home:[50.6369,3.0635],commune:"Lille"}</script><script src="/data/sport/sport.js?v=9" defer></script><script>window.ITA_METRO="lille"</script><script src="/data/guide/contacts.js?v=1" defer></script>\n</body>')
 p = rep(p, 'r[7],r[8]||1,', 'r[7],r[8]===0?0:(r[8]||1),')  # ajouts vérifiés à la main : pas de mention DATAtourisme
