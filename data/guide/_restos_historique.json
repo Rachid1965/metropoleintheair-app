@@ -4199,12 +4199,77 @@
      43.609508,
      3.875633
     ]
+   },
+   {
+    "sem": [
+     "2026-12-28"
+    ],
+    "r": [
+     "Mahé",
+     "581 avenue de la Pompignane",
+     "Cuisine franche avec terrasse, petite carte de vins locaux, près du Lez. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+     "Straightforward cooking with a terrace and a short list of local wines, near the Lez. Michelin Guide selection. Closed Sunday and Monday.",
+     "Eerlijke keuken met terras en korte kaart met lokale wijnen, vlak bij de Lez. Michelin-selectie. Gesloten op zondag en maandag.",
+     "Ehrliche Küche mit Terrasse und kleiner Karte lokaler Weine, nahe dem Lez. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+     "Cocina sincera con terraza y una breve carta de vinos locales, cerca del Lez. Selección de la Guía Michelin. Cierra domingo y lunes.",
+     43.6116152,
+     3.8983477
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-28"
+    ],
+    "r": [
+     "Ambeis",
+     "4 rue du Puits-des-Esquilles",
+     "Petite adresse de l’Écusson : assiettes créatives à partager, pain maison. Le soir seulement. Sélection du Guide Michelin. Fermé le dimanche.",
+     "Small spot in the old town: creative plates to share, homemade bread. Evenings only. Michelin Guide selection. Closed on Sunday.",
+     "Klein adres in de oude stad: creatieve gerechten om te delen, huisgemaakt brood. Alleen ’s avonds. Michelin-selectie. Gesloten op zondag.",
+     "Kleines Lokal in der Altstadt: kreative Teller zum Teilen, hausgemachtes Brot. Nur abends. Auswahl des Guide Michelin. Sonntags geschlossen.",
+     "Pequeño local en el casco antiguo: platos creativos para compartir, pan casero. Solo cenas. Selección de la Guía Michelin. Cierra el domingo.",
+     43.6114484,
+     3.8754489
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-28"
+    ],
+    "r": [
+     "Terminal #1",
+     "1408 avenue de la Mer",
+     "Bistrot méditerranéen des frères Pourcel dans un ancien chai transformé. Sélection du Guide Michelin. Ouvert tous les jours.",
+     "The Pourcel brothers’ Mediterranean bistro in a converted wine store. Michelin Guide selection. Open every day.",
+     "Mediterrane bistro van de broers Pourcel in een omgebouwde wijnkelder. Michelin-selectie. Elke dag open.",
+     "Mediterranes Bistro der Brüder Pourcel in einem umgebauten Weinlager. Auswahl des Guide Michelin. Täglich geöffnet.",
+     "Bistró mediterráneo de los hermanos Pourcel en una antigua bodega reformada. Selección de la Guía Michelin. Abierto todos los días.",
+     43.5928,
+     3.90737
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-28"
+    ],
+    "r": [
+     "Leclère",
+     "8 rue André-Michel",
+     "Menu unique renouvelé selon les arrivages. Une étoile au Guide Michelin. Fermé dimanche et lundi.",
+     "A single menu that changes with deliveries. One Michelin star. Closed Sunday and Monday.",
+     "Eén menu dat wisselt met het aanbod. Eén Michelinster. Gesloten op zondag en maandag.",
+     "Ein einziges Menü je nach Lieferung. Ein Michelin-Stern. Sonntag und Montag geschlossen.",
+     "Menú único que cambia según el género. Una estrella Michelin. Cierra domingo y lunes.",
+     43.6067486,
+     3.8739319
+    ]
    }
   ],
   "castelnau": [
    {
     "sem": [
-     "2026-12-21"
+     "2026-12-21",
+     "2026-12-28"
     ],
     "r": [
      "Marcelle – Domaine de Verchant",
@@ -4222,7 +4287,8 @@
   "lattes": [
    {
     "sem": [
-     "2026-12-21"
+     "2026-12-21",
+     "2026-12-28"
     ],
     "r": [
      "Le Temps d'Aime",
@@ -4240,7 +4306,8 @@
   "laverune": [
    {
     "sem": [
-     "2026-12-21"
+     "2026-12-21",
+     "2026-12-28"
     ],
     "r": [
      "La Table de Biar",
@@ -4258,7 +4325,8 @@
   "palavas": [
    {
     "sem": [
-     "2026-12-21"
+     "2026-12-21",
+     "2026-12-28"
     ],
     "r": [
      "Le Saint-Georges",
@@ -4276,7 +4344,8 @@
   "stgely": [
    {
     "sem": [
-     "2026-12-21"
+     "2026-12-21",
+     "2026-12-28"
     ],
     "r": [
      "Le Clos des Oliviers",

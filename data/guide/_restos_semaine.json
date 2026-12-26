@@ -3147,6 +3147,123 @@
      3.8154505
     ]
    ]
+  },
+  "suivante": {
+   "du": "2026-12-28",
+   "au": "2027-01-03",
+   "C": {
+    "montpellier": [
+     [
+      "Mahé",
+      "581 avenue de la Pompignane",
+      "Cuisine franche avec terrasse, petite carte de vins locaux, près du Lez. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+      "Straightforward cooking with a terrace and a short list of local wines, near the Lez. Michelin Guide selection. Closed Sunday and Monday.",
+      "Eerlijke keuken met terras en korte kaart met lokale wijnen, vlak bij de Lez. Michelin-selectie. Gesloten op zondag en maandag.",
+      "Ehrliche Küche mit Terrasse und kleiner Karte lokaler Weine, nahe dem Lez. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+      "Cocina sincera con terraza y una breve carta de vinos locales, cerca del Lez. Selección de la Guía Michelin. Cierra domingo y lunes.",
+      43.6116152,
+      3.8983477
+     ],
+     [
+      "Ambeis",
+      "4 rue du Puits-des-Esquilles",
+      "Petite adresse de l’Écusson : assiettes créatives à partager, pain maison. Le soir seulement. Sélection du Guide Michelin. Fermé le dimanche.",
+      "Small spot in the old town: creative plates to share, homemade bread. Evenings only. Michelin Guide selection. Closed on Sunday.",
+      "Klein adres in de oude stad: creatieve gerechten om te delen, huisgemaakt brood. Alleen ’s avonds. Michelin-selectie. Gesloten op zondag.",
+      "Kleines Lokal in der Altstadt: kreative Teller zum Teilen, hausgemachtes Brot. Nur abends. Auswahl des Guide Michelin. Sonntags geschlossen.",
+      "Pequeño local en el casco antiguo: platos creativos para compartir, pan casero. Solo cenas. Selección de la Guía Michelin. Cierra el domingo.",
+      43.6114484,
+      3.8754489
+     ],
+     [
+      "Terminal #1",
+      "1408 avenue de la Mer",
+      "Bistrot méditerranéen des frères Pourcel dans un ancien chai transformé. Sélection du Guide Michelin. Ouvert tous les jours.",
+      "The Pourcel brothers’ Mediterranean bistro in a converted wine store. Michelin Guide selection. Open every day.",
+      "Mediterrane bistro van de broers Pourcel in een omgebouwde wijnkelder. Michelin-selectie. Elke dag open.",
+      "Mediterranes Bistro der Brüder Pourcel in einem umgebauten Weinlager. Auswahl des Guide Michelin. Täglich geöffnet.",
+      "Bistró mediterráneo de los hermanos Pourcel en una antigua bodega reformada. Selección de la Guía Michelin. Abierto todos los días.",
+      43.5928,
+      3.90737
+     ],
+     [
+      "Leclère",
+      "8 rue André-Michel",
+      "Menu unique renouvelé selon les arrivages. Une étoile au Guide Michelin. Fermé dimanche et lundi.",
+      "A single menu that changes with deliveries. One Michelin star. Closed Sunday and Monday.",
+      "Eén menu dat wisselt met het aanbod. Eén Michelinster. Gesloten op zondag en maandag.",
+      "Ein einziges Menü je nach Lieferung. Ein Michelin-Stern. Sonntag und Montag geschlossen.",
+      "Menú único que cambia según el género. Una estrella Michelin. Cierra domingo y lunes.",
+      43.6067486,
+      3.8739319
+     ]
+    ],
+    "castelnau": [
+     [
+      "Marcelle – Domaine de Verchant",
+      "1 boulevard Philippe-Lamour",
+      "À l'entrée du domaine de Verchant, une cuisine méditerranéenne nourrie par le potager du domaine. Sélection du Guide Michelin. Fermé dimanche et lundi, le soir seulement mardi et mercredi.",
+      "At the entrance to the Domaine de Verchant, Mediterranean cooking fed by the estate's kitchen garden. Michelin Guide selection. Closed Sunday and Monday; dinner only on Tuesday and Wednesday.",
+      "Bij de ingang van het Domaine de Verchant, mediterrane keuken met groenten uit de eigen moestuin. Michelin-selectie. Gesloten op zondag en maandag; dinsdag en woensdag alleen 's avonds.",
+      "Am Eingang der Domaine de Verchant, mediterrane Küche mit Gemüse aus dem eigenen Garten. Auswahl des Guide Michelin. Sonntag und Montag geschlossen, Di. und Mi. nur abends.",
+      "A la entrada del Domaine de Verchant, cocina mediterránea con productos de su propio huerto. Selección de la Guía Michelin. Cierra domingo y lunes; martes y miércoles solo cena.",
+      43.6252365,
+      3.9215376
+     ]
+    ],
+    "lattes": [
+     [
+      "Le Temps d'Aime",
+      "2 rue des Consuls",
+      "Adresse familiale, père et fils, au bord de la marina de Port Ariane : ardoise du marché renouvelée chaque semaine. Bib Gourmand du Guide Michelin. Fermé le lundi.",
+      "Family-run (father and son) by the Port Ariane marina, with a market menu that changes every week. Michelin Guide Bib Gourmand. Closed on Monday.",
+      "Familiezaak van vader en zoon aan de jachthaven Port Ariane, met een marktkaart die elke week wisselt. Bib Gourmand in de Michelin-gids. Gesloten op maandag.",
+      "Familienbetrieb von Vater und Sohn am Yachthafen Port Ariane, Marktkarte jede Woche neu. Bib Gourmand im Guide Michelin. Montags geschlossen.",
+      "Negocio familiar de padre e hijo junto al puerto deportivo de Port Ariane, con carta de mercado que cambia cada semana. Bib Gourmand de la Guía Michelin. Cierra el lunes.",
+      43.5727527,
+      3.8982964
+     ]
+    ],
+    "laverune": [
+     [
+      "La Table de Biar",
+      "Chemin du Mas-de-Biar",
+      "Dans un ancien chai du domaine de Biar, demeure du XVIIIe siècle : cuisine de saison en menus surprise. Sélection du Guide Michelin. Fermé le lundi.",
+      "In a former wine store on the 18th-century Domaine de Biar: seasonal cooking served as surprise tasting menus. Michelin Guide selection. Closed on Monday.",
+      "In een voormalige wijnkelder van het 18e-eeuwse Domaine de Biar: seizoenskeuken met verrassingsmenu's. Michelin-selectie. Gesloten op maandag.",
+      "In einem alten Weinkeller der Domaine de Biar aus dem 18. Jahrhundert: Saisonküche als Überraschungsmenü. Auswahl des Guide Michelin. Montags geschlossen.",
+      "En una antigua bodega del Domaine de Biar, del siglo XVIII: cocina de temporada en menús sorpresa. Selección de la Guía Michelin. Cierra el lunes.",
+      43.5969241,
+      3.8145258
+     ]
+    ],
+    "palavas": [
+     [
+      "Le Saint-Georges",
+      "4 boulevard Maréchal-Foch",
+      "Près du casino, une cuisine régionale généreuse et lumineuse, accueil chaleureux. Bib Gourmand du Guide Michelin. Fermé lundi et mardi, le midi seulement le dimanche.",
+      "Near the casino, generous and bright regional cooking with a warm welcome. Michelin Guide Bib Gourmand. Closed Monday and Tuesday; lunch only on Sunday.",
+      "Vlak bij het casino, royale en lichte streekkeuken met een warm onthaal. Bib Gourmand in de Michelin-gids. Gesloten op maandag en dinsdag; zondag alleen 's middags.",
+      "Nahe dem Casino, großzügige, helle Regionalküche und herzlicher Empfang. Bib Gourmand im Guide Michelin. Montag und Dienstag geschlossen, sonntags nur mittags.",
+      "Cerca del casino, cocina regional generosa y luminosa, con una acogida cálida. Bib Gourmand de la Guía Michelin. Cierra lunes y martes; el domingo solo a mediodía.",
+      43.5265905,
+      3.9312468
+     ]
+    ],
+    "stgely": [
+     [
+      "Le Clos des Oliviers",
+      "53 rue de l'Aven",
+      "Salle rénovée, grande terrasse sous les canisses et vins choisis avec le caviste voisin. Sélection du Guide Michelin. Fermé le lundi, le midi seulement le dimanche.",
+      "Renovated dining room, a large terrace under reed shades and wines chosen with the wine shop next door. Michelin Guide selection. Closed on Monday; lunch only on Sunday.",
+      "Gerenoveerde zaal, groot terras onder rietmatten en wijnen gekozen met de wijnhandel ernaast. Michelin-selectie. Gesloten op maandag; zondag alleen 's middags.",
+      "Renovierter Speiseraum, große Terrasse unter Schilfmatten, Weine mit dem Weinhändler nebenan ausgewählt. Auswahl des Guide Michelin. Montags geschlossen, sonntags nur mittags.",
+      "Sala renovada, gran terraza bajo cañizos y vinos elegidos con la vinoteca de al lado. Selección de la Guía Michelin. Cierra el lunes; el domingo solo a mediodía.",
+      43.6782203,
+      3.8154505
+     ]
+    ]
+   }
   }
  },
  "newyork": {
