@@ -5,7 +5,7 @@
  "lang": "fr",
  "start_url": "./?source=app",
  "scope": "./",
- "id": "./",
+ "id": "/dunkerque-plus/",
  "display": "standalone",
  "background_color": "#16414d",
  "theme_color": "#16414d",

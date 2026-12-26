@@ -6,7 +6,7 @@ for f in os.listdir(S):
     if f.endswith(('.png', '.svg', '.js', '.json')) and f != 'sw.js': shutil.copy(f'{S}/{f}', D)
 def R(s, a, b, n=1):
     assert s.count(a) >= n, a[:90]; return s.replace(a, b)
-VJ, VS = 16, 'v17'
+VJ, VS = 16, 'v18'
 # --- page
 h = open(S + '/index.html').read()
 h = re.sub(r'<script>window\.ITA_A11Y=\{[^<]*</script>\n?<script src="https://app\.metropoleintheair\.com/data/a11y/a11y\.js[^"]*" defer></script>\n?', '', h)
@@ -37,7 +37,7 @@ s = re.sub(r"const V='aac-v\d+'.*", f"const V='aap-{VS}';const CORE=['./','./ind
 s = R(s, r"/^\/(cadeau|ma-ville)(\/|$)/.test", r"/\/cadeau(\/|$)/.test")  # l'exclusion de ma-ville ne vaut que pour l'appli publique
 assert "startsWith('aap-')" in s and s.count('const CORE') == 1
 open(D + '/sw.js', 'w').write(s)
-m = json.load(open(S + '/manifest.json')); m['name'] = 'AnnoeullinInTheAir – Ma ville (démo)'
+m = json.load(open(S + '/manifest.json')); m['name'] = 'AnnoeullinInTheAir – Ma ville (démo)'; m['id'] = '/ma-ville/'
 json.dump(m, open(D + '/manifest.json', 'w'), ensure_ascii=False, indent=1)
 # --- module Ma ville
 v = open('dunkerque-plus/maville.js').read()
