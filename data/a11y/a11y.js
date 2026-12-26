@@ -6,6 +6,7 @@
    Réglage facultatif : window.ITA_A11Y = { app: 'annoeullin', nom: 'AnnoeullinInTheAir' }. */
 (function () {
   if (window.itaA11y) return; window.itaA11y = 1;
+  if (window.__itaA11y) return; window.__itaA11y = 1;
   var HUB = 'https://app.metropoleintheair.com';
   var CFG = window.ITA_A11Y || {};
   var TX = {
@@ -15,6 +16,11 @@
     de: ['Barrierefreiheit: Textgröße und Kontrast', 'Textgröße', 'Normal', 'Groß', 'Sehr groß', 'Hoher Kontrast', 'Erklärung zur Barrierefreiheit', 'Schließen', 'Warnung der Stadt', 'Barrierefreiheit'],
     es: ['Accesibilidad: tamaño del texto y contraste', 'Tamaño del texto', 'Normal', 'Grande', 'Muy grande', 'Contraste alto', 'Declaración de accesibilidad', 'Cerrar', 'Alerta de la ciudad', 'Accesibilidad']
   };
+  var X = {
+    fr: ['Aller au contenu', 'nouvelle fenêtre'], en: ['Skip to content', 'new window'], nl: ['Naar de inhoud', 'nieuw venster'],
+    de: ['Zum Inhalt springen', 'neues Fenster'], es: ['Ir al contenido', 'nueva ventana']
+  };
+  function x(i) { return (X[lg()] || X.fr)[i]; }
   function lg() { var l = String(document.documentElement.lang || 'fr').slice(0, 2); return TX[l] ? l : 'fr'; }
   function t(i) { return TX[lg()][i]; }
   var K = 'ita_a11y';
@@ -26,6 +32,12 @@
   st.textContent =
     ':focus-visible{outline:3px solid #ffbf47!important;outline-offset:2px!important;box-shadow:0 0 0 5px #0b1d3a!important}' +
     '#mvAl.o{background:#b34700!important}' +
+    '.hero>p,.hero .cpt,.hero .cpt span{opacity:1!important}' +
+    'main input[type=search],main input[type=text],main input[type=email],main input:not([type]),main textarea{border-color:#5f7f8a!important}' +
+    '#itaSkip{position:fixed;left:8px;top:-80px;z-index:2147483001;background:#0b1d3a;color:#fff!important;padding:12px 16px;border-radius:10px;font:600 15px/1.2 system-ui,sans-serif;text-decoration:underline}#itaSkip:focus{top:8px}' +
+    'label:has(> input[type=file]:focus-visible),label:has(> input[type=file]:focus){outline:3px solid #ffbf47!important;outline-offset:2px!important;box-shadow:0 0 0 5px #0b1d3a!important}' +
+    '.itaFin:focus-visible{outline-offset:-4px!important;box-shadow:inset 0 0 0 7px #0b1d3a!important}' +
+    '@media (max-width:340px){header{flex-wrap:wrap!important;row-gap:6px!important}header .brand{min-width:0!important;flex:1 1 150px!important}}' +
     '.itaSr{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important}' +
     '#itaAa{min-width:44px;min-height:36px;font:700 15px/1 Georgia,serif;cursor:pointer}' +
     '#itaAaP{position:fixed;z-index:2147483000;left:50%;top:72px;transform:translateX(-50%);width:min(340px,92vw);background:#0b1d3a;color:#fff;border:2px solid #e9c46a;border-radius:16px;padding:14px 16px;box-shadow:0 10px 30px rgba(0,0,0,.45);font:15px/1.4 Inter,system-ui,sans-serif}' +
@@ -107,12 +119,27 @@
       if (!o.getAttribute('role')) { o.setAttribute('role', 'dialog'); o.setAttribute('aria-modal', 'true'); var h = o.querySelector('h2,h3'); if (h) { h.id = h.id || ('itaD' + Math.random().toString(36).slice(2, 7)); o.setAttribute('aria-labelledby', h.id); } }
     });
     document.querySelectorAll('body > .toast').forEach(function (o) { if (!o.getAttribute('role')) { o.setAttribute('role', 'status'); o.setAttribute('aria-live', 'polite'); } });
-    var prec = 1;
-    document.querySelectorAll('h1,h2,h3,h4,h5,h6').forEach(function (h) {
-      if (!h.offsetParent) return;
-      var n = +h.tagName[1]; if (h.dataset.itaL) n = +h.dataset.itaL0;
-      if (n > prec + 1) { h.dataset.itaL = 1; h.dataset.itaL0 = n; h.setAttribute('role', 'heading'); h.setAttribute('aria-level', String(prec + 1)); prec = prec + 1; }
-      else prec = n;
+    var lastO = 1, lastA = 1;
+    document.querySelectorAll('h1,h2,h3,h4,h5,h6,[role=heading]').forEach(function (h) {
+      if (!h.offsetParent || h.closest('.ov,[role=dialog],dialog,#itaAaP')) return;
+      var tag = /^H\d$/.test(h.tagName) ? +h.tagName[1] : 0;
+      if (!h.dataset.itaL0) h.dataset.itaL0 = String(tag || +h.getAttribute('aria-level') || 2);
+      var o = +h.dataset.itaL0, a;
+      if (o > lastO) a = Math.min(o, lastA + 1); else if (o === lastO) a = lastA; else a = Math.min(o, lastA);
+      if (tag) {
+        if (a === tag) { if (h.dataset.itaL) { h.removeAttribute('role'); h.removeAttribute('aria-level'); delete h.dataset.itaL; } }
+        else { h.dataset.itaL = 1; h.setAttribute('role', 'heading'); h.setAttribute('aria-level', String(a)); }
+      } else h.setAttribute('aria-level', String(a));
+      lastO = o; lastA = a;
+    });
+    document.querySelectorAll('.langs button,.lgsw button,.mvT button,.chips button,.tabs button,.seg button').forEach(function (b) {
+      if (b.id === 'itaAa' || b.id === 'itaShr') return;
+      var on = /(^|\s)(on|sel|active)(\s|$)/.test(b.className); if (b.getAttribute('aria-pressed') !== String(on)) b.setAttribute('aria-pressed', String(on));
+    });
+    document.querySelectorAll('.in, #ex, #pv, #ag, .mres, .cards, .list').forEach(function (d) {
+      var k = d.children; if (k.length < 2 || d.getAttribute('role') || /^(DETAILS|SUMMARY|LI|TR)$/.test(k[0].tagName)) return;
+      var c0 = k[0].className; for (var i = 0; i < k.length; i++) if (k[i].className !== c0 || k[i].tagName !== k[0].tagName) return;
+      d.setAttribute('role', 'list'); for (var j = 0; j < k.length; j++) if (!k[j].getAttribute('role')) k[j].setAttribute('role', 'listitem');
     });
     document.querySelectorAll('button:not([aria-label])').forEach(function (b) {
       if (!b.textContent.trim() && b.title) b.setAttribute('aria-label', b.title);
@@ -125,6 +152,111 @@
     ['logo-app', 'odr-app'].forEach(function (id) { var e = document.getElementById(id); if (!e || e.closest('main,header,nav,footer,aside,[role=region],[role=banner]')) return; var p = e.parentElement; if (p && p !== document.body) { p.setAttribute('role', 'region'); p.setAttribute('aria-label', CFG.nom || document.title); } });
     document.querySelectorAll('button').forEach(function (b) { if (/^\s*[×✕]\s*$/.test(b.textContent) && !b.getAttribute('aria-label')) b.setAttribute('aria-label', t(7)); });
   }
+
+  /* ---------- lien d'évitement, nouvelles fenêtres, langues, champs, titres ---------- */
+  var GEN = /^(y aller|go there|erheen|ga erheen|hingehen|ir allí|ir|site|site web|website|voir|en savoir plus|plus d.infos|réserver|billets?|tickets?|programme|itinéraire)$/i;
+  var LGN = { FR: 'fr', EN: 'en', NL: 'nl', DE: 'de', ES: 'es', 'Français': 'fr', 'English': 'en', 'Nederlands': 'nl', 'Deutsch': 'de', 'Español': 'es' };
+  function vis(e) { var q = e.getBoundingClientRect(); return q.width > 0 && q.height > 0; }
+  function sansEmoji(s) { return String(s).replace(/[\u2190-\u2BFF\u2600-\u27BF\uFE0F\u200D]|[\uD83C-\uDBFF][\uDC00-\uDFFF]/g, '').replace(/\s+/g, ' ').trim(); }
+  function texteVisible(a) { var c = a.cloneNode(true); c.querySelectorAll('.itaNw,.itaSr').forEach(function (z) { z.remove(); }); return c.textContent.replace(/\s+/g, ' ').trim(); }
+  function titreProche(a) {
+    var p = a.parentElement;
+    for (var i = 0; p && i < 5; i++, p = p.parentElement) {
+      var h = p.querySelector('h2,h3,h4,h5,strong,b,.t,.n,.nm,.ti,.title');
+      if (h && !a.contains(h) && !h.contains(a)) { var v = sansEmoji(h.textContent); if (v.length > 1 && v.length < 90) return v; }
+    }
+    return '';
+  }
+  function ameliorer() {
+    var m = document.querySelector('main');
+    if (m) {
+      if (!m.id) m.id = 'itaMain';
+      if (!m.hasAttribute('tabindex')) m.setAttribute('tabindex', '-1');
+      var k = document.getElementById('itaSkip');
+      if (!k) { k = document.createElement('a'); k.id = 'itaSkip'; document.body.insertBefore(k, document.body.firstChild); k.addEventListener('click', function (e) { e.preventDefault(); var mm = document.querySelector('main'); mm.focus(); mm.scrollIntoView(); }); }
+      k.href = '#' + m.id; if (k.textContent !== x(0)) k.textContent = x(0);
+    }
+    var w = x(1);
+    document.querySelectorAll('a[href]').forEach(function (a) {
+      if (a.id === 'itaSkip') return;
+      var nw = a.target === '_blank';
+      var vt = texteVisible(a), base = sansEmoji(vt);
+      var cle = w + '|' + vt;
+      if (a.dataset.itaNw === cle) return;
+      var propre = a.dataset.itaNw ? a.dataset.itaLab : a.getAttribute('aria-label');
+      var lab = propre || '';
+      if (!lab && GEN.test(base)) { var ti = titreProche(a); if (ti) lab = vt + ' – ' + ti; }
+      if (nw) {
+        if (lab) { a.setAttribute('aria-label', lab + ' (' + w + ')'); var o = a.querySelector('.itaNw'); if (o) o.remove(); }
+        else { var sp = a.querySelector('.itaNw'); if (!sp) { sp = document.createElement('span'); sp.className = 'itaSr itaNw'; a.appendChild(sp); } sp.textContent = ' (' + w + ')'; }
+      } else if (lab && lab !== propre) a.setAttribute('aria-label', lab);
+      a.dataset.itaLab = propre || ''; a.dataset.itaNw = cle;
+    });
+    document.querySelectorAll('button,a').forEach(function (b) {
+      if (b.hasAttribute('lang')) return;
+      var tx = sansEmoji(b.textContent); var l = LGN[tx];
+      if (l && tx.length < 14) b.setAttribute('lang', l);
+    });
+    document.querySelectorAll('input:not([type=hidden]):not([type=checkbox]):not([type=radio]):not([type=file]),textarea,select').forEach(function (f) {
+      if ((f.labels && f.labels.length) || f.getAttribute('aria-label') || f.getAttribute('aria-labelledby')) return;
+      var d = f.closest('details'), h = d && d.querySelector('summary .h, summary h2, summary h3');
+      if (h && d.contains(f)) { if (!h.id) h.id = 'itaH' + Math.random().toString(36).slice(2, 8); f.setAttribute('aria-labelledby', h.id); }
+      else if (f.placeholder) f.setAttribute('aria-label', f.placeholder);
+    });
+    document.querySelectorAll('details > summary > .h').forEach(function (h) {
+      if (/^H\d$/.test(h.tagName) || h.getAttribute('role')) return;
+      var lv = 2, p = h.closest('details').parentElement;
+      while (p) { if (p.tagName === 'DETAILS') lv++; p = p.parentElement; }
+      var cs = getComputedStyle(h), garde = ['display', 'font-size', 'font-family', 'font-weight', 'font-style', 'line-height', 'margin', 'padding', 'color', 'letter-spacing', 'flex', 'text-transform', 'white-space'].map(function (k) { return k + ':' + cs.getPropertyValue(k); }).join(';');
+      var n = document.createElement('h' + Math.min(lv, 6));
+      for (var a = 0; a < h.attributes.length; a++) n.setAttribute(h.attributes[a].name, h.attributes[a].value);
+      n.classList.add('itaHx'); n.style.cssText += ';' + garde; while (h.firstChild) n.appendChild(h.firstChild); h.replaceWith(n);
+    });
+  }
+
+  /* ---------- fenêtres (dialogues) au clavier ---------- */
+  var ouvreur = null, dlg = null;
+  function foc(c) { return [].slice.call(c.querySelectorAll('a[href],button:not([disabled]),input:not([disabled]):not([type=hidden]),select,textarea,summary,[tabindex]:not([tabindex="-1"])')).filter(function (e) { return vis(e) && getComputedStyle(e).visibility !== 'hidden'; }); }
+  function dialogues() {
+    var d = [].slice.call(document.querySelectorAll('.ov.on,[role=dialog]:not([hidden]),dialog[open]')).filter(function (e) { return e.id !== 'itaAaP' && vis(e); }).pop() || null;
+    if (d && d !== dlg) {
+      if (!dlg) ouvreur = document.activeElement;
+      dlg = d;
+      var h = d.querySelector('h2,h3,[role=heading]'), cible = h || foc(d)[0] || d;
+      if (cible === h || cible === d) cible.setAttribute('tabindex', '-1');
+      setTimeout(function () { if (dlg === d && !d.contains(document.activeElement)) cible.focus(); }, 40);
+    } else if (!d && dlg) {
+      dlg = null;
+      if (ouvreur && document.contains(ouvreur) && vis(ouvreur)) ouvreur.focus();
+      ouvreur = null;
+    }
+  }
+  document.addEventListener('keydown', function (e) {
+    if (!dlg || !document.contains(dlg) || !vis(dlg)) return;
+    if (e.key === 'Escape') {
+      var p = document.getElementById('itaAaP'); if (p && !p.hidden) return;
+      var bx = [].slice.call(dlg.querySelectorAll('button,a')).filter(function (b) { return /^\s*[×✕]\s*$/.test(b.textContent) || /^(fermer|close|sluiten|schließen|cerrar|plus tard|later|später|más tarde|passer|skip)/i.test((b.getAttribute('aria-label') || b.textContent).trim()); })[0];
+      if (bx) bx.click(); else { dlg.classList.remove('on'); if (dlg.tagName === 'DIALOG') dlg.close(); }
+      e.preventDefault(); setTimeout(dialogues, 60); return;
+    }
+    if (e.key === 'Tab') {
+      var f = foc(dlg); if (!f.length) return;
+      var a = document.activeElement;
+      if (!dlg.contains(a)) { (e.shiftKey ? f[f.length - 1] : f[0]).focus(); e.preventDefault(); }
+      else if (e.shiftKey && a === f[0]) { f[f.length - 1].focus(); e.preventDefault(); }
+      else if (!e.shiftKey && a === f[f.length - 1]) { f[0].focus(); e.preventDefault(); }
+    }
+  }, true);
+  document.addEventListener('focusin', function (e) {
+    var el = e.target; if (!el || !el.getBoundingClientRect || el === document.body) return;
+    var r = el.getBoundingClientRect(), p = el.parentElement, clip = false;
+    while (p && p !== document.body) {
+      var c = getComputedStyle(p);
+      if (/hidden|clip|auto|scroll/.test(c.overflow + c.overflowX + c.overflowY)) { var q = p.getBoundingClientRect(); if (r.left - q.left < 6 || q.right - r.right < 6 || r.top - q.top < 6 || q.bottom - r.bottom < 6) { clip = true; break; } }
+      p = p.parentElement;
+    }
+    el.classList.toggle('itaFin', clip);
+  });
 
   /* ---------- bouton Aa ---------- */
   function lien() { return HUB + '/accessibilite/?app=' + encodeURIComponent(CFG.app || location.hostname.split('.')[0]) + '&l=' + lg(); }
@@ -167,12 +299,14 @@
 
   /* ---------- démarrage ---------- */
   var tm = 0;
-  function tout() { clearTimeout(tm); tm = setTimeout(function () { reperes(); bouton(); contrastes(); }, 250); }
+  function tout() { clearTimeout(tm); tm = setTimeout(function () { reperes(); ameliorer(); bouton(); contrastes(); dialogues(); }, 250); }
   function go() {
     appliquer(); tout();
     new MutationObserver(function (l) {
       for (var i = 0; i < l.length; i++) if (!(l[i].target.closest && l[i].target.closest('#itaAaP'))) { tout(); break; }
     }).observe(document.body, { childList: true, subtree: true });
+    var rq = 0;
+    new MutationObserver(function () { cancelAnimationFrame(rq); rq = requestAnimationFrame(dialogues); }).observe(document.body, { attributes: true, attributeFilter: ['class', 'hidden', 'open'], subtree: true });
     new MutationObserver(function () {
       document.querySelectorAll('[data-ita-c]').forEach(function (e) { delete e.dataset.itaC; });
       var b = document.getElementById('itaAa'); if (b) b.setAttribute('aria-label', 'Aa, ' + t(0));

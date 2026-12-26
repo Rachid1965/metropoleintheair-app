@@ -112,6 +112,7 @@ html.installee #instFoot,html.installee #instBox{display:none!important}
 .qbox{display:flex;gap:8px;margin-top:12px}.qbox input{flex:1;font:16px Inter,sans-serif;padding:11px 14px;border:1px solid #bcd4dd;border-radius:24px;background:#fff;color:var(--ink);min-width:0}.qbox button{border:none;background:transparent;font-size:18px;color:var(--muted);cursor:pointer;padding:0 6px}#q::-webkit-search-cancel-button{display:none}#qN:empty{display:none}.qhint{font-size:13px;color:var(--muted);margin:8px 4px}
 details.sec.vp{border:2px solid var(--gold)}details.sec.vp>summary{background:linear-gradient(90deg,#fff4cc,#fff)}#fvp{padding:0 4px 6px}
 </style>
+<style>#itaShr{display:block;margin:-4px auto 12px;font:600 13px/1.2 Inter,system-ui,sans-serif;color:var(--ink,#0b1d3a);background:var(--gold,#e9c46a);border:0;border-radius:16px;padding:6px 14px;min-height:32px;cursor:pointer}#itaShr:focus-visible{outline:3px solid #fff;outline-offset:2px}</style>
 </head>
 <body>
 <header>
@@ -473,7 +474,7 @@ function run(){const x=TX[L]||TX.fr,qi=$('q');if(!qi)return;$('qH').textContent=
 let tm;document.addEventListener('input',ev=>{if(ev.target&&ev.target.id==='q'){clearTimeout(tm);tm=setTimeout(run,150)}});
 document.addEventListener('click',ev=>{if(ev.target&&ev.target.id==='qX'){$('q').value='';run();$('q').focus()}});
 const R=window.render;window.render=function(){R.apply(this,arguments);try{run()}catch(e){console.warn('recherche',e)}};try{run()}catch(e){}})();</script>
-<div class="ov" id="ovA" translate="no"><div class="sheet"><h3 id="anT"></h3><p id="anX" style="text-align:center;margin:12px 0;white-space:pre-line"></p><a class="cta" id="anL" target="_blank" rel="noopener" style="display:none"></a><button class="cta alt" type="button" id="anOk"></button></div></div>
+<div class="ov" id="ovA" translate="no"><div class="sheet"><h3 id="anT"></h3><p id="anX" style="text-align:center;margin:12px 0;white-space:pre-line"></p><a class="cta" id="anL" href="#" target="_blank" rel="noopener" style="display:none"></a><button class="cta alt" type="button" id="anOk"></button></div></div>
 <script>/* Annonce en pop-up (ventes privées…) : data/annonces/<cle>.json du Hub {id, actif, du, au, titre:{fr,en,nl,de,es}, texte:{…}, lien, lien_texte:{…}}. Affichée une seule fois par appareil et par id, entre du et au. */
 (function(){const OK={fr:"J'ai compris",en:'Got it',nl:'Begrepen',de:'Verstanden',es:'Entendido'};let A=null;
 const pick=o=>o?(o[L]||o.fr||''):'';
@@ -527,7 +528,7 @@ const R=window.render;window.render=function(){
 $('ou').onchange=ev=>{W=ev.target.value;store.set('ou',W);try{window.goatcounter&&window.goatcounter.count({path:'ou-'+CFG.key+'-'+(W||'defaut'),title:'Où ?',event:true})}catch(e){}render();const a=$('agenda');if(W&&a){a.open=true}};
 opts()})();</script>
 <!-- PARTAGE : bouton « Partagez l'appli » sous les langues (20/12/2026, à garder dans toutes les applis) -->
-<style>#itaShr{display:block;margin:-4px auto 12px;font:600 13px/1.2 Inter,system-ui,sans-serif;color:var(--ink,#0b1d3a);background:var(--gold,#e9c46a);border:0;border-radius:16px;padding:6px 14px;min-height:32px;cursor:pointer}#itaShr:focus-visible{outline:3px solid #fff;outline-offset:2px}</style>
+
 <script>(function(){var TX={fr:["📲 Partagez l'appli","✓ Lien copié !","Les sorties près de chez vous, chaque jour"],en:['📲 Share the app','✓ Link copied!','What’s on near you, every day'],nl:['📲 Deel de app','✓ Link gekopieerd!','Wat er te doen is bij u in de buurt, elke dag'],de:['📲 App teilen','✓ Link kopiert!','Was in Ihrer Nähe los ist, jeden Tag'],es:['📲 Comparte la app','✓ ¡Enlace copiado!','Qué hacer cerca de usted, cada día']};
 function lg(){var l='fr';try{l=(typeof L!=='undefined'&&L)||document.documentElement.lang||'fr'}catch(e){}l=String(l).slice(0,2);return TX[l]?l:'fr'}
 function go(){var w=document.querySelector('.langs');if(!w){setTimeout(go,300);return}if(document.getElementById('itaShr'))return;
@@ -541,8 +542,8 @@ if(document.readyState!=='loading')go();else document.addEventListener('DOMConte
 <script src="natif.js" defer></script><script src="https://app.metropoleintheair.com/data/sport/sport.js" defer></script><script src="https://app.metropoleintheair.com/data/durable/durable.js" defer></script>
 <script>(function(){var f="complete";try{var q=new URLSearchParams(location.search).get("formule");if(q==="ville"||q==="complete"){sessionStorage.setItem("mv_formule",q)}f=sessionStorage.getItem("mv_formule")||f}catch(e){}window.MV_FORMULE=f})()</script>
 <script>window.ITA_A11Y={app:"dunkerque",nom:"DunkerqueInTheAir – Ma ville"}</script>
-<script src="/data/a11y/a11y.js?v=1" defer></script>
-<script src="maville.js?v=14" defer></script>
+<script src="/data/a11y/a11y.js?v=2" defer></script>
+<script src="maville.js?v=16" defer></script>
 <script src="notif.js?v=6" defer></script>
 </body>
 </html>
