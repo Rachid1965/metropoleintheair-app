@@ -43,7 +43,7 @@ try{if(navigator.standalone===true||['standalone','fullscreen','minimal-ui'].som
 var e='';if(k==='metropole'){var q=new URLSearchParams(location.search);e='/'+(/accueil/.test(location.pathname)?'accueil':((q.get('m')||(q.has('c')?'lille':'guide')).replace(/[^a-z0-9-]/gi,'').slice(0,30)||'guide'))}
 window.goatcounter={path:function(){return '/'+k+e+'/'+m},title:k+(m==='appli'?' : appli installée':' : navigateur')};
 addEventListener('appinstalled',function(){try{window.goatcounter.count({path:'installation-'+k,title:k+' : installation',event:true})}catch(e){}})})();</script>
-<script data-goatcounter="https://metropoleintheair.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script data-goatcounter="https://stats.metropoleintheair.com/count" async src="https://stats.metropoleintheair.com/count.js"></script>
 </head>
 <body>
 <div class="app-bar"><img src="apple-touch-icon.png" alt=""><span translate="no" class="notranslate"><b>Metropole</b><i>InTheAir</i></span><a id="odr-app" href="index.html?m=lille&dormir=1">🛏 Où dormir</a><a class="site" href="https://www.metropoleintheair.com/" target="_blank" rel="noopener" translate="no">metropoleintheair.com</a></div>

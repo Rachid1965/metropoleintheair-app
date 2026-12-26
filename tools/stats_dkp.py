@@ -3,7 +3,7 @@ Il faut un jeton GoatCounter en lecture seule (« Read statistics ») dans le se
 import json, os, urllib.request, urllib.error, urllib.parse, datetime
 tok = os.environ.get('GOATCOUNTER_TOKEN')
 if not tok: print('GOATCOUNTER_TOKEN absent : rien à faire'); raise SystemExit(0)
-API = 'https://metropoleintheair.goatcounter.com/api/v0'
+API = 'https://stats.metropoleintheair.com/api/v0'
 def get(p, **q):
     r = urllib.request.Request(API + p + '?' + urllib.parse.urlencode(q), headers={'Authorization': 'Bearer ' + tok, 'Content-Type': 'application/json'})
     try: return json.load(urllib.request.urlopen(r, timeout=60))

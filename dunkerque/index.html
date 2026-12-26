@@ -21,7 +21,7 @@ try{if((window.Capacitor&&Capacitor.isNativePlatform&&Capacitor.isNativePlatform
 var e='';if(k==='metropole'){var q=new URLSearchParams(location.search);e='/'+(/accueil/.test(location.pathname)?'accueil':((q.get('m')||(q.has('c')?'lille':'guide')).replace(/[^a-z0-9-]/gi,'').slice(0,30)||'guide'))}
 window.goatcounter={path:function(){return '/'+k+e+'/'+m},title:k+(m==='appli'?' : appli installée':' : navigateur')};
 addEventListener('appinstalled',function(){try{window.goatcounter.count({path:'installation-'+k,title:k+' : installation',event:true})}catch(e){}})})();</script>
-<script data-goatcounter="https://metropoleintheair.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script data-goatcounter="https://stats.metropoleintheair.com/count" async src="https://stats.metropoleintheair.com/count.js"></script>
 <style>
 :root{--navy:#16414d;--navy2:#2c7e9a;--gold:#ffda6f;--gold2:#009bbd;--cream:#f2f8fa;--ink:#0e2a32;--muted:#4d6a73;--card:#fff;--line:#d6e5eb}
 *{box-sizing:border-box;margin:0;padding:0}
