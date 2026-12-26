@@ -1,47 +1,5 @@
 [
  {
-  "d": "2026-12-23",
-  "h": "",
-  "t": "Atelier maquillage, paillettes et tatouages éphémères pour les enfants",
-  "lieu": "L'Usine Roubaix, 228 avenue Alfred-Motte",
-  "commune": "Roubaix",
-  "key": "roubaix",
-  "lat": 50.67509,
-  "lng": 3.1974,
-  "type": "atel",
-  "prix": "gratuit",
-  "enfants": true,
-  "source": "usineroubaix.fr"
- },
- {
-  "d": "2026-12-23",
-  "h": "10:00",
-  "t": "Rencontre avec le Père Noël et photo souvenir (10 h – 18 h)",
-  "lieu": "L'Usine Roubaix, 228 avenue Alfred-Motte",
-  "commune": "Roubaix",
-  "key": "roubaix",
-  "lat": 50.67509,
-  "lng": 3.1974,
-  "type": "fete",
-  "prix": "gratuit",
-  "enfants": true,
-  "source": "usineroubaix.fr"
- },
- {
-  "d": "2026-12-23",
-  "h": "10:30",
-  "t": "Les racontées : histoires pour les 3 – 6 ans",
-  "lieu": "Médiathèque La Grand-Plage, 2 rue Pierre-Motte",
-  "commune": "Roubaix",
-  "key": "roubaix",
-  "lat": 50.69051,
-  "lng": 3.17528,
-  "type": "atel",
-  "prix": "gratuit",
-  "enfants": true,
-  "source": "mediathequederoubaix.fr"
- },
- {
   "d": "2026-12-24",
   "h": "11:00",
   "t": "Rencontre avec le Père Noël et photo souvenir (11 h – 15 h)",
