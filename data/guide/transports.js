@@ -4,7 +4,7 @@
    New York : la MTA demande de ne pas présenter ses horaires comme exacts ou « en direct » garanti ; ni logo ni pastille de ligne (étiquettes neutres). */
 (function(){
 if(window.itaTRANS)return;window.itaTRANS=1;
-var API='https://api.metropoleintheair.com/transports/',PUB={newyork:1},OK=PUB,ouv=null,min=0;
+var API='https://api.metropoleintheair.com/transports/',PUB={newyork:1,londres:1},OK=PUB,ouv=null,min=0;
 try{if(/[?&]apercu=1/.test(location.search)||sessionStorage.getItem('ita-apercu')==='1')OK={newyork:1,londres:1,bruxelles:1}}catch(e){}
 /* Bourse (Bruxelles) : notée 🚇 mais desservie par des trams souterrains */
 var TRAM=/^(4|7|8|9|10|18|19|25|35|39|44|51|55|62|81|82|92|93|97)$/;
