@@ -66,9 +66,18 @@
     }
     return { r: 255, g: 255, b: 255, a: 1 };
   }
+  var REG = {}, regSt = null;
+  function regle(el, col) {
+    var cl = [].slice.call(el.classList).filter(function (c) { return /^[A-Za-z][\w-]*$/.test(c); });
+    if (!cl.length) return;
+    var sel = el.tagName.toLowerCase() + '.' + cl.join('.');
+    if (REG[sel]) return; REG[sel] = col;
+    if (!regSt) { regSt = document.createElement('style'); regSt.id = 'itaA11yReg'; (document.head || document.documentElement).appendChild(regSt); }
+    regSt.textContent += sel + '{color:' + col + '!important}';
+  }
   function contrastes() {
-    var n = 0, els = document.querySelectorAll('main *, header *, footer *, #mvAl, #mvAl *, .hero *, .ov *');
-    for (var i = 0; i < els.length && n < 4000; i++) {
+    var n = 0, els = document.querySelectorAll(document.querySelector('main') ? 'main *, header *, footer *, #mvAl, #mvAl *, .hero *, .ov *' : 'body *');
+    for (var i = 0; i < els.length && n < 6000; i++) {
       var el = els[i]; if (el.dataset.itaC) continue;
       var txt = false; for (var c = el.firstChild; c; c = c.nextSibling) if (c.nodeType === 3 && c.nodeValue.trim()) { txt = true; break; }
       if (!txt || !el.offsetParent && getComputedStyle(el).position !== 'fixed') continue;
@@ -81,7 +90,9 @@
       for (var k = 0; k < 30 && ratio(f, bg) < min; k++) {
         f = clair ? { r: f.r + (255 - f.r) * 0.12, g: f.g + (255 - f.g) * 0.12, b: f.b + (255 - f.b) * 0.12 } : { r: f.r * 0.9, g: f.g * 0.9, b: f.b * 0.9 };
       }
-      el.style.setProperty('color', 'rgb(' + Math.round(f.r) + ',' + Math.round(f.g) + ',' + Math.round(f.b) + ')', 'important');
+      var col = 'rgb(' + Math.round(f.r) + ',' + Math.round(f.g) + ',' + Math.round(f.b) + ')';
+      el.style.setProperty('color', col, 'important');
+      regle(el, col);
     }
   }
 
@@ -139,6 +150,8 @@
     var f = document.querySelector('footer');
     if (f && !document.getElementById('itaAaF')) { var a = document.createElement('a'); a.id = 'itaAaF'; a.href = lien(); a.target = '_blank'; a.rel = 'noopener'; a.textContent = t(9); a.style.cssText = 'display:inline-block;margin:8px 0;min-height:32px'; f.appendChild(a); }
   }
+  document.addEventListener('toggle', function () { tout(); }, true);
+  document.addEventListener('click', function () { setTimeout(tout, 150); }, true);
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { var p = document.getElementById('itaAaP'); if (p && !p.hidden) fermer(); } });
 
   /* ---------- démarrage ---------- */
