@@ -124,3 +124,4 @@ function start(){mets=document.getElementById('mets');if(!mets||!mets.querySelec
  return true}
 var k=0,iv=setInterval(function(){if(start()||++k>200)clearInterval(iv)},100);
 })();
+;(function(){try{if(document.getElementById('itaFamW'))return;var s=document.createElement('style');s.id='itaFamW';s.textContent='html body #mets #itaFam{overflow:hidden}html body #mets #itaFam button{min-width:0!important;white-space:nowrap!important}html body #mets #itaFam button[data-f=fr]{flex:0 1 40%!important;font-size:16px!important;justify-content:flex-start!important;padding:0 8px 0 12px!important;gap:6px!important}html body #mets #itaFam button[data-f=fr] svg{width:24px!important;height:24px!important}html body #mets #itaFam button[data-f=intl]{flex:1 1 60%!important;padding:0 10px!important}';(document.head||document.documentElement).appendChild(s)}catch(e){}})();
