@@ -26,6 +26,7 @@ tous = [k for t in ter.values() for k in t['k']]
 assert len(tous) == len(set(tous)) == 95 == len(com), 'les 8 territoires doivent couvrir les 95 communes'
 # 22/12/2026 : guide-data.js est allégé (éditions à la demande) ; la version complète sert ici
 src = lire('data/guide/guide-data-complet.js'); G, _ = json.JSONDecoder().raw_decode(src[src.index('{'):])
+G['X'] = [x for x in G['X'] if x[1] != 'anmt']  # déjà dans l'agenda de cette appli (data/ajouts/roubaix.json) : pas de doublon
 for c in com: G['C'].setdefault(c['cle'], [c['nom'], round(c['lat'], 5), round(c['lon'], 5)])
 G['C'] = {k: G['C'][k] for k in tous}
 def textes(x, a):
