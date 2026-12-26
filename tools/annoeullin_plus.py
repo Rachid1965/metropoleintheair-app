@@ -6,7 +6,7 @@ for f in os.listdir(S):
     if f.endswith(('.png', '.svg', '.js', '.json')) and f != 'sw.js': shutil.copy(f'{S}/{f}', D)
 def R(s, a, b, n=1):
     assert s.count(a) >= n, a[:90]; return s.replace(a, b)
-VJ, VS = 12, 'v12'
+VJ, VS = 13, 'v13'
 # --- page
 h = open(S + '/index.html').read()
 h = R(h, '<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="robots" content="noindex,nofollow">')
