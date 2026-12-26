@@ -1756,6 +1756,106 @@
      4.871637
     ]
    ]
+  },
+  "suivante": {
+   "du": "2026-12-28",
+   "au": "2027-01-03",
+   "C": {
+    "presquile": [
+     [
+      "Le Cochon qui Boit",
+      "23 rue Royale",
+      "Bistrot convivial des pentes de la Croix-Rousse, produits de la région. Bib Gourmand du Guide Michelin. Fermé dimanche et lundi.",
+      "Friendly bistro at the foot of the Croix-Rousse, with regional produce. Michelin Guide Bib Gourmand. Closed Sunday and Monday.",
+      "Gezellige bistro aan de voet van de Croix-Rousse, met streekproducten. Bib Gourmand in de Michelingids. Gesloten op zondag en maandag.",
+      "Geselliges Bistro am Fuß der Croix-Rousse, mit regionalen Produkten. Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen.",
+      "Bistró acogedor al pie de la Croix-Rousse, con productos de la región. Bib Gourmand de la Guía Michelin. Cierra domingo y lunes.",
+      45.7706919,
+      4.8373009
+     ]
+    ],
+    "partdieu": [
+     [
+      "La Virée",
+      "21 rue Jean-Larrivé",
+      "Néobistrot dans un ancien bouchon au décor rétro, assiettes à partager. Bib Gourmand du Guide Michelin. Fermé dimanche et lundi.",
+      "Modern bistro in a former bouchon with retro décor, plates to share. Michelin Guide Bib Gourmand. Closed Sunday and Monday.",
+      "Neobistro in een voormalige bouchon met retro-interieur, gerechten om te delen. Bib Gourmand in de Michelingids. Gesloten op zondag en maandag.",
+      "Neo-Bistro in einem ehemaligen Bouchon mit Retro-Dekor, Teller zum Teilen. Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen.",
+      "Neobistró en un antiguo bouchon de decoración retro, platos para compartir. Bib Gourmand de la Guía Michelin. Cierra domingo y lunes.",
+      45.7574792,
+      4.8413674
+     ],
+     [
+      "À ma vigne",
+      "23 rue Jean-Larrivé",
+      "Bouchon lyonnais simple et abordable : steak au beurre, frites maison. Sélection du Guide Michelin. Fermé samedi et dimanche.",
+      "Simple, affordable Lyon bouchon: steak with butter, homemade chips. Michelin Guide selection. Closed Saturday and Sunday.",
+      "Eenvoudige, betaalbare Lyonese bouchon: steak met boter, huisgemaakte frietjes. Michelin-selectie. Gesloten op zaterdag en zondag.",
+      "Einfacher, günstiger Lyoner Bouchon: Steak mit Butter, hausgemachte Pommes. Auswahl des Guide Michelin. Samstag und Sonntag geschlossen.",
+      "Bouchon lionés sencillo y asequible: filete con mantequilla, patatas fritas caseras. Selección de la Guía Michelin. Cierra sábado y domingo.",
+      45.757341,
+      4.8412986
+     ],
+     [
+      "M Restaurant",
+      "47 avenue Maréchal-Foch",
+      "Cuisine du marché à prix doux aux Brotteaux, bar et mezzanine. Bib Gourmand du Guide Michelin. Fermé samedi et dimanche.",
+      "Good-value market cooking in Les Brotteaux, with a bar and mezzanine. Michelin Guide Bib Gourmand. Closed Saturday and Sunday.",
+      "Marktkeuken tegen zachte prijzen in Les Brotteaux, met bar en mezzanine. Bib Gourmand in de Michelingids. Gesloten op zaterdag en zondag.",
+      "Preiswerte Marktküche in Les Brotteaux, mit Bar und Galerie. Bib Gourmand im Guide Michelin. Samstag und Sonntag geschlossen.",
+      "Cocina de mercado a buen precio en Les Brotteaux, con barra y entreplanta. Bib Gourmand de la Guía Michelin. Cierra sábado y domingo.",
+      45.7705693,
+      4.8437151
+     ],
+     [
+      "Le Jean Moulin",
+      "45 rue de Sèze",
+      "Bistrot organisé autour d’une cave vitrée, cuisine du marché. Bib Gourmand du Guide Michelin. Fermé dimanche et lundi.",
+      "Bistro built around a glass-walled wine cellar, market cooking. Michelin Guide Bib Gourmand. Closed Sunday and Monday.",
+      "Bistro rond een glazen wijnkelder, marktkeuken. Bib Gourmand in de Michelingids. Gesloten op zondag en maandag.",
+      "Bistro rund um einen verglasten Weinkeller, Marktküche. Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen.",
+      "Bistró en torno a una bodega acristalada, cocina de mercado. Bib Gourmand de la Guía Michelin. Cierra domingo y lunes.",
+      45.7683788,
+      4.8479404
+     ]
+    ],
+    "confluence": [
+     [
+      "Siprès",
+      "2 place du Prado",
+      "Cuisine du marché près de la Guillotière, pâté en croûte maison. Bib Gourmand du Guide Michelin. Fermé samedi et dimanche.",
+      "Market cooking near La Guillotière, homemade pâté en croûte. Michelin Guide Bib Gourmand. Closed Saturday and Sunday.",
+      "Marktkeuken vlak bij La Guillotière, huisgemaakte pâté en croûte. Bib Gourmand in de Michelingids. Gesloten op zaterdag en zondag.",
+      "Marktküche nahe La Guillotière, hausgemachte Pastete im Teigmantel. Bib Gourmand im Guide Michelin. Samstag und Sonntag geschlossen.",
+      "Cocina de mercado cerca de La Guillotière, pâté en croûte casero. Bib Gourmand de la Guía Michelin. Cierra sábado y domingo.",
+      45.7492356,
+      4.8413213
+     ],
+     [
+      "Le Kitchen",
+      "34 rue Chevreul",
+      "Café-cantine locavore du petit-déjeuner au goûter, pâtisseries maison. Ouvert en journée. Bib Gourmand du Guide Michelin. Fermé mardi et mercredi.",
+      "Locavore café-canteen from breakfast to afternoon tea, homemade pastries. Daytime only. Michelin Guide Bib Gourmand. Closed Tuesday and Wednesday.",
+      "Locavore café-kantine van ontbijt tot vieruurtje, huisgemaakt gebak. Alleen overdag. Bib Gourmand in de Michelingids. Gesloten op dinsdag en woensdag.",
+      "Lokale Café-Kantine vom Frühstück bis zum Nachmittag, hausgemachtes Gebäck. Nur tagsüber. Bib Gourmand im Guide Michelin. Dienstag und Mittwoch geschlossen.",
+      "Café-cantina de producto local del desayuno a la merienda, repostería casera. Solo de día. Bib Gourmand de la Guía Michelin. Cierra martes y miércoles.",
+      45.7485041,
+      4.8398381
+     ],
+     [
+      "Veronatuti",
+      "122 rue Montesquieu",
+      "Trattoria italienne faite maison, carte courte et fraîche. Bib Gourmand du Guide Michelin. Fermé dimanche et lundi.",
+      "Homemade Italian trattoria with a short, fresh menu. Michelin Guide Bib Gourmand. Closed Sunday and Monday.",
+      "Huisgemaakte Italiaanse trattoria met een korte, verse kaart. Bib Gourmand in de Michelingids. Gesloten op zondag en maandag.",
+      "Hausgemachte italienische Trattoria mit kurzer, frischer Karte. Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen.",
+      "Trattoria italiana casera con una carta corta y fresca. Bib Gourmand de la Guía Michelin. Cierra domingo y lunes.",
+      45.7496876,
+      4.8475868
+     ]
+    ]
+   }
   }
  },
  "strasbourg": {
