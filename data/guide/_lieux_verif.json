@@ -4527,6 +4527,26 @@
    "score": 1.0,
    "etat": "ok",
    "sig": "Ludomédiathèque Colette|50.73897|3.18039"
+  },
+  "anmt": {
+   "nom": "Archives nationales du monde du travail",
+   "quartier": "roubaix",
+   "point": [
+    50.69,
+    3.17897
+   ],
+   "vu": "2026-12-26",
+   "osm": [
+    "Archives Nationales du Monde du Travail",
+    50.690004,
+    3.178971,
+    "photon",
+    "Roubaix"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Archives nationales du monde du travail|50.69000|3.17897"
   }
  },
  "londres": {
