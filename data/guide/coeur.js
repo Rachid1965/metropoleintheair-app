@@ -23,7 +23,7 @@ var J=null;
 (function(){var s=document.createElement('script');s.src=B+'data/guide/adresses.js'+NT;s.async=true;document.head.appendChild(s)})();
 /* agenda : un menu déroulant par jour (jours.js, 21/12/2026) */
 (function(){var s=document.createElement('script');s.src=B+'data/guide/jours.js'+NT;s.async=true;document.head.appendChild(s)})();
-/* prochains passages Londres et Bruxelles (transports.js, 26/12/2026) : APERÇU PRIVÉ, seulement avec ?apercu=1, tant que Christophe n'a pas dit oui */
+/* prochains passages Londres, Bruxelles et New York (transports.js, 27/12/2026) : APERÇU PRIVÉ, seulement avec ?apercu=1, tant que Christophe n'a pas dit oui */
 (function(){var ap=0;try{ap=/[?&]apercu=1/.test(location.search)||sessionStorage.getItem('ita-apercu')==='1'}catch(e){}if(!ap)return;var s=document.createElement('script');s.src=B+'data/guide/transports.js'+NT;s.async=true;document.head.appendChild(s)})();
 /* « Autour de moi » : toutes les catégories (autour.js, 22/12/2026) */
 (function(){var s=document.createElement('script');s.src=B+'data/guide/autour.js'+NT;s.async=true;document.head.appendChild(s)})();
