@@ -6,7 +6,7 @@ for f in os.listdir(S):
     if f.endswith(('.png', '.svg', '.js', '.json')) and f != 'sw.js': shutil.copy(f'{S}/{f}', D)
 def R(s, a, b, n=1):
     assert s.count(a) >= n, a[:90]; return s.replace(a, b)
-VJ, VS = 16, 'v16'
+VJ, VS = 16, 'v17'
 # --- page
 h = open(S + '/index.html').read()
 h = re.sub(r'<script>window\.ITA_A11Y=\{[^<]*</script>\n?<script src="https://app\.metropoleintheair\.com/data/a11y/a11y\.js[^"]*" defer></script>\n?', '', h)
@@ -20,11 +20,7 @@ h = R(h, '<script src="maville.js?v=', '<script src="notif.js?v=2" defer></scrip
 h = R(h, '<script src="notif.js?v=2" defer></script>', '<script>window.ITA_A11Y={app:"annoeullin",nom:"AnnoeullinInTheAir – Ma ville"}</script>\n<script src="https://app.metropoleintheair.com/data/a11y/a11y.js?v=2" defer></script>\n<script src="notif.js?v=2" defer></script>')
 # le service worker est enregistré par OneSignal (même fichier sw.js, avec ses paramètres) : l'appli ne l'enregistre pas elle-même
 h = R(h, "navigator.serviceWorker.register('sw.js',{scope:'./'}).then(reg=>", "navigator.serviceWorker.getRegistration('./').then(r=>r||Promise.reject('pas encore de service worker')).then(reg=>")
-# démo « Ma ville » : beffroi dessiné à la place du blason (le blason viendra avec l'accord de la ville)
-h = R(h, """src="https://upload.wikimedia.org/wikipedia/commons/b/b7/Blason_Annoeullin_59.svg" alt="Blason d'Annœullin" onerror="this.onerror=null;this.src='blason.svg'\"""", 'src="beffroi.svg" alt="Beffroi d\'Annœullin"')
-h, _n = re.subn(r'<div>Blason : Manassas,.*?</a>\. Beffroi : dessin original MetropoleInTheAir\.</div>', '<div>Beffroi : dessin original MetropoleInTheAir.</div>', h); assert _n == 1
-h = R(h, '"Blason : Manassas,":["Coat of arms', '"Beffroi : dessin original MetropoleInTheAir.":["Belfry: original drawing by MetropoleInTheAir.","Belfort: eigen tekening van MetropoleInTheAir."],"Blason : Manassas,":["Coat of arms')
-h = R(h, '"Blason : Manassas,":["Wappen', '"Beffroi : dessin original MetropoleInTheAir.":["Belfried: eigene Zeichnung von MetropoleInTheAir.","Torre: dibujo original de MetropoleInTheAir."],"Blason : Manassas,":["Wappen')
+# emblème original (beffroi) : le même que dans l'appli publique, plus de blason officiel (26/12)
 # démo « Ma ville » : pas de « Ventes privées » (rubrique, type d'événement, pop-up d'annonce) ; l'appli publique les garde
 h = R(h, '<details class="sec vp" id="ventes"', '<style>#ventes{display:none!important}</style>\n <details class="sec vp" id="ventes"')
 h = R(h, '<option value="vp">Ventes privées</option>', '')
@@ -37,7 +33,7 @@ o = o.replace('dunkerque-plus/sw.js', 'ma-ville/sw.js').replace('/dunkerque-plus
 assert 'dunkerque' not in o and 'unkerque' not in o
 open(D + '/notif.js', 'w').write(o)
 s = "try{importScripts('https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js')}catch(e){}\n" + open(S + '/sw.js').read()
-s = re.sub(r"const V='aac-v\d+'.*", f"const V='aap-{VS}';const CORE=['./','./index.html','./config.js','./manifest.json','./icon-192.png','./icon-512.png','./apple-touch-icon.png','./favicon-32.png','./beffroi.svg','./ajouts.json','./maville.js','./notif.js'];", s, count=1).replace("'aac-'", "'aap-'").replace('live|ajouts|annonces|selection', 'live|ajouts|annonces|selection|transport|services')
+s = re.sub(r"const V='aac-v\d+'.*", f"const V='aap-{VS}';const CORE=['./','./index.html','./config.js','./manifest.json','./icon-192.png','./icon-512.png','./apple-touch-icon.png','./favicon-32.png','./beffroi.svg','./blason.svg','./ajouts.json','./maville.js','./notif.js'];", s, count=1).replace("'aac-'", "'aap-'").replace('live|ajouts|annonces|selection', 'live|ajouts|annonces|selection|transport|services')
 s = R(s, r"/^\/(cadeau|ma-ville)(\/|$)/.test", r"/\/cadeau(\/|$)/.test")  # l'exclusion de ma-ville ne vaut que pour l'appli publique
 assert "startsWith('aap-')" in s and s.count('const CORE') == 1
 open(D + '/sw.js', 'w').write(s)
