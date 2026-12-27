@@ -20655,8 +20655,8 @@
     5.38464
    ],
    "vu": "2026-12-27",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (27/12/2026) : le point tombe sur le bâtiment « L'Odéon », La Canebière (OpenStreetMap, indice au_point)",
    "au_point": "L'Odéon, La Canebière, Marseille",
    "sig": "Théâtre de l'Odéon|43.29865|5.38464"
   },
@@ -21023,8 +21023,8 @@
    ],
    "ecart_m": 1291,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (27/12/2026) : 2 place Henri-Verneuil, 13002 Marseille (marseille-tourisme.com ; point publié à environ 50 m)",
    "sig": "Théâtre Joliette|43.30918|5.36772"
   },
   "ma_docks": {
@@ -21176,8 +21176,8 @@
     5.3779
    ],
    "vu": "2026-12-27",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (27/12/2026) : 16 promenade Léo-Ferré, 13003 Marseille (marseille-tourisme.com ; point publié identique)",
    "au_point": "Passage Léo Ferré, Marseille",
    "sig": "LaMAM|43.31574|5.37790"
   },
@@ -21302,8 +21302,8 @@
     5.399
    ],
    "vu": "2026-12-27",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (27/12/2026) : 106 boulevard Françoise-Duparc, 13004 Marseille (marseille-tourisme.com ; point publié à environ 170 m)",
    "au_point": "Le Foch, Avenue des Chartreux, Marseille",
    "sig": "Théâtre du HangArt|43.30600|5.39900"
   },
@@ -21355,8 +21355,8 @@
     5.39591
    ],
    "vu": "2026-12-27",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (27/12/2026) : le point tombe sur le stade, 3 boulevard Michelet (OpenStreetMap, indice au_point ; nom OSM actuel : CEPAC Vélodrome)",
    "au_point": "CEPAC Vélodrome, 3 Boulevard Michelet, Marseille",
    "sig": "Orange Vélodrome|43.26985|5.39591"
   },
@@ -22331,8 +22331,8 @@
     7.268376
    ],
    "vu": "2026-12-27",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (27/12/2026) : le point tombe dans le jardin Albert-Ier (OpenStreetMap, indice au_point)",
    "au_point": "Jardin Albert 1er, Nice",
    "sig": "Jardin Albert-Ier|43.69613|7.26838"
   },
@@ -22404,8 +22404,8 @@
     7.282038
    ],
    "vu": "2026-12-27",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (27/12/2026) : le point tombe sur l'Acropolis, avenue de la République (OpenStreetMap, indice au_point)",
    "au_point": "l'Acropolis, Avenue de la République, Nice",
    "sig": "Acropolis|43.70441|7.28204"
   },
@@ -22768,8 +22768,8 @@
    ],
    "ecart_m": 6772,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "écart de plus de 3 km",
+   "etat": "ok",
+   "raison": "vérifié à la main (27/12/2026) : 155 boulevard du Mercantour, 06200 Nice (nice.fr, cotedazurfrance.fr ; point identique au lien d'itinéraire publié)",
    "sig": "Théâtre national de Nice – salle de La Cuisine|43.67659|7.19978"
   },
   "ni_grimaldi": {
@@ -23363,8 +23363,8 @@
     2.151739
    ],
    "vu": "2026-12-27",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (27/12/2026) : le point tombe sur la Font Màgica de Montjuïc (OpenStreetMap, indice au_point)",
    "au_point": "Fontaine Magique de Montjuïc, Barcelone",
    "sig": "Font Màgica de Montjuïc|41.37116|2.15174"
   },
@@ -23959,8 +23959,8 @@
     -3.688197
    ],
    "vu": "2026-12-27",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (27/12/2026) : le point tombe sur le stade Santiago-Bernabéu (OpenStreetMap, indice au_point)",
    "au_point": "Bernabéu, Acceso Parking, Madrid",
    "sig": "Estadio Santiago Bernabéu|40.45304|-3.68820"
   },
