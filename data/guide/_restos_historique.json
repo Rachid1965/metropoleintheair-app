@@ -2573,6 +2573,70 @@
      48.5796599,
      7.7487445
     ]
+   },
+   {
+    "sem": [
+     "2026-12-28"
+    ],
+    "r": [
+     "Chez Yvonne – S’Burjerstuewel",
+     "10 rue du Sanglier",
+     "Winstub animée : coq au riesling, choucroute et joues de porc au pinot noir. Bib Gourmand du Guide Michelin. Fermé lundi, dimanche midi seulement.",
+     "Lively winstub: coq au riesling, sauerkraut and pork cheeks in pinot noir. Michelin Guide Bib Gourmand. Closed Monday; Sunday lunch only.",
+     "Levendige winstub: haan in riesling, zuurkool en varkenswangen in pinot noir. Bib Gourmand van de Michelingids. Gesloten op maandag; zondag alleen ’s middags.",
+     "Lebhafte Winstub: Coq au Riesling, Sauerkraut und Schweinebäckchen in Pinot noir. Bib Gourmand im Guide Michelin. Montag Ruhetag, sonntags nur mittags.",
+     "Winstub animada: gallo al riesling, chucrut y carrilleras al pinot noir. Bib Gourmand de la Guía Michelin. Cierra lunes; domingo solo a mediodía.",
+     null,
+     null
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-28"
+    ],
+    "r": [
+     "La Vieille Enseigne",
+     "9 rue des Tonneliers",
+     "Nouvelle winstub boisée, lithographies de Tomi Ungerer : presskopf, choucroute, gibier. Sélection du Guide Michelin. Fermé mardi.",
+     "New wood-panelled winstub with Tomi Ungerer prints: presskopf, sauerkraut, game. Michelin Guide selection. Closed Tuesday.",
+     "Nieuwe winstub met houten lambrisering en litho’s van Tomi Ungerer: presskopf, zuurkool, wild. Selectie van de Michelingids. Gesloten op dinsdag.",
+     "Neue holzgetäfelte Winstub mit Lithografien von Tomi Ungerer: Presskopf, Sauerkraut, Wild. Auswahl des Guide Michelin. Dienstag Ruhetag.",
+     "Nueva winstub con boiserie y litografías de Tomi Ungerer: presskopf, chucrut, caza. Selección de la Guía Michelin. Cierra martes.",
+     48.5800141,
+     7.74922
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-28"
+    ],
+    "r": [
+     "Au Crocodile",
+     "10 rue de l’Outre",
+     "Maison historique au crocodile en vitrine, cuisine raffinée : huîtres, turbot sauvage. Une étoile au Guide Michelin. Fermé dimanche et lundi.",
+     "Historic house with a crocodile in the window, refined cooking: oysters, wild turbot. One star in the Michelin Guide. Closed Sunday and Monday.",
+     "Historisch huis met een krokodil in de etalage, verfijnde keuken: oesters, wilde tarbot. Eén ster in de Michelingids. Gesloten op zondag en maandag.",
+     "Historisches Haus mit Krokodil im Fenster, feine Küche: Austern, wilder Steinbutt. Ein Stern im Guide Michelin. Sonntag und Montag geschlossen.",
+     "Casa histórica con un cocodrilo en el escaparate, cocina refinada: ostras, rodaballo salvaje. Una estrella en la Guía Michelin. Cierra domingo y lunes.",
+     48.58372,
+     7.747566
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-28"
+    ],
+    "r": [
+     "La Casserole",
+     "24 rue des Juifs",
+     "Cadre élégant, tartare au caviar et crêpes Suzette flambées en salle. Sélection du Guide Michelin.",
+     "Elegant setting, caviar tartare and crêpes Suzette flambéed at the table. Michelin Guide selection.",
+     "Elegant kader, tartaar met kaviaar en crêpes Suzette die aan tafel geflambeerd worden. Selectie van de Michelingids.",
+     "Elegantes Ambiente, Tatar mit Kaviar und am Tisch flambierte Crêpes Suzette. Auswahl des Guide Michelin.",
+     "Ambiente elegante, tartar con caviar y crêpes Suzette flambeadas en la mesa. Selección de la Guía Michelin.",
+     null,
+     null
+    ]
    }
   ],
   "petitefrance": [
@@ -2622,6 +2686,70 @@
      "Generosa cocina alsaciana en una casa de esquina cubierta de hiedra. Cerrado domingo y lunes.",
      48.578773,
      7.742834
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-28"
+    ],
+    "r": [
+     "Régent Petite France",
+     "5 rue des Moulins",
+     "Table du soir d’un hôtel au bord de l’Ill : truites de Sparsbach, pigeon, légumes de ferme. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+     "Evening restaurant in a hotel on the Ill: Sparsbach trout, squab, farm vegetables. Michelin Guide selection. Closed Sunday and Monday.",
+     "Avondrestaurant van een hotel aan de Ill: forel uit Sparsbach, duif, boerderijgroenten. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+     "Abendrestaurant eines Hotels an der Ill: Forelle aus Sparsbach, Taube, Hofgemüse. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+     "Restaurante de noche de un hotel junto al Ill: trucha de Sparsbach, pichón, verduras de granja. Selección de la Guía Michelin. Cierra domingo y lunes.",
+     48.5808361,
+     7.7418031
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-28"
+    ],
+    "r": [
+     "Ondine",
+     "10 petite rue des Dentelles",
+     "Toute petite salle, menu surtout végétal de petits producteurs, vins nature et kombucha maison. Sélection du Guide Michelin.",
+     "Tiny dining room, mostly plant-based menu from small producers, natural wines and house kombucha. Michelin Guide selection.",
+     "Piepklein zaaltje, vooral plantaardig menu van kleine producenten, natuurwijn en huisgemaakte kombucha. Selectie van de Michelingids.",
+     "Winziger Raum, überwiegend pflanzliches Menü von kleinen Erzeugern, Naturweine und hausgemachte Kombucha. Auswahl des Guide Michelin.",
+     "Sala diminuta, menú sobre todo vegetal de pequeños productores, vinos naturales y kombucha casera. Selección de la Guía Michelin.",
+     null,
+     null
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-28"
+    ],
+    "r": [
+     "Umami",
+     "8 rue des Dentelles",
+     "Le chef cuisine seul pour seize couverts, en plein cœur de la Petite France. Une étoile au Guide Michelin.",
+     "The chef cooks alone for sixteen guests in the heart of Petite France. One star in the Michelin Guide.",
+     "De chef kookt alleen voor zestien gasten, midden in Petite France. Eén ster in de Michelingids.",
+     "Der Koch kocht allein für sechzehn Gäste, mitten in der Petite France. Ein Stern im Guide Michelin.",
+     "El chef cocina solo para dieciséis comensales, en pleno corazón de la Petite France. Una estrella en la Guía Michelin.",
+     null,
+     null
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-28"
+    ],
+    "r": [
+     "Køkken",
+     "33 rue Adolphe-Seyboth",
+     "Salle d’esprit scandinave : fermentation, fumage, produits alsaciens. Sélection du Guide Michelin. Fermé samedi et dimanche.",
+     "Scandinavian-style room: fermenting, smoking and Alsatian produce. Michelin Guide selection. Closed Saturday and Sunday.",
+     "Zaal in Scandinavische stijl: fermenteren, roken en Elzasser producten. Selectie van de Michelingids. Gesloten op zaterdag en zondag.",
+     "Raum im skandinavischen Stil: Fermentieren, Räuchern, elsässische Produkte. Auswahl des Guide Michelin. Samstag und Sonntag geschlossen.",
+     "Sala de estilo escandinavo: fermentación, ahumados y productos alsacianos. Selección de la Guía Michelin. Cierra sábado y domingo.",
+     48.5824174,
+     7.7389674
     ]
    }
   ],
@@ -2673,6 +2801,38 @@
      48.5788917,
      7.7518956
     ]
+   },
+   {
+    "sem": [
+     "2026-12-28"
+    ],
+    "r": [
+     "Gavroche",
+     "4 rue Klein",
+     "Salle intime dans une rue calme de la Krutenau : langoustine, saint-jacques, terrine de foie gras. Sélection du Guide Michelin.",
+     "Intimate room on a quiet Krutenau street: langoustine, scallops, foie gras terrine. Michelin Guide selection.",
+     "Intieme zaal in een rustige straat van de Krutenau: langoustine, sint-jakobsschelpen, terrine van foie gras. Selectie van de Michelingids.",
+     "Intimer Raum in einer ruhigen Straße der Krutenau: Kaisergranat, Jakobsmuscheln, Foie-gras-Terrine. Auswahl des Guide Michelin.",
+     "Sala íntima en una calle tranquila de la Krutenau: cigala, vieiras, terrina de foie gras. Selección de la Guía Michelin.",
+     null,
+     null
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-28"
+    ],
+    "r": [
+     "1741",
+     "22 quai des Bateliers",
+     "Comptoir face au palais Rohan, sauces délicates d’un ancien de Robuchon. Une étoile au Guide Michelin. Fermé du dimanche au mardi.",
+     "Counter seating opposite the Palais Rohan, delicate sauces from a Robuchon alumnus. One star in the Michelin Guide. Closed Sunday to Tuesday.",
+     "Toog tegenover het Palais Rohan, verfijnde sauzen van een oud-leerling van Robuchon. Eén ster in de Michelingids. Gesloten van zondag tot dinsdag.",
+     "Thekenplätze gegenüber dem Palais Rohan, feine Saucen eines früheren Robuchon-Schülers. Ein Stern im Guide Michelin. Sonntag bis Dienstag geschlossen.",
+     "Barra frente al palacio Rohan, salsas delicadas de un antiguo discípulo de Robuchon. Una estrella en la Guía Michelin. Cierra de domingo a martes.",
+     48.5805005,
+     7.7535355
+    ]
    }
   ],
   "neustadt": [
@@ -2706,6 +2866,22 @@
      "Cocina moderna y cuidada en una sala sobria. Una estrella en la Guía Michelin. Cerrado sábado y domingo.",
      48.5869813,
      7.7678043
+    ]
+   },
+   {
+    "sem": [
+     "2026-12-28"
+    ],
+    "r": [
+     "Guillaume Scheer – Les Plaisirs Gourmands",
+     "21 quai Mullenheim",
+     "Rue calme au bord de l’Ill, sauces riches et terrasse : saint-jacques, lièvre à la royale. Une étoile au Guide Michelin. Fermé du dimanche au mardi.",
+     "Quiet street by the Ill, rich sauces and a terrace: scallops, hare à la royale. One star in the Michelin Guide. Closed Sunday to Tuesday.",
+     "Rustige straat aan de Ill, rijke sauzen en een terras: sint-jakobsschelpen, haas à la royale. Eén ster in de Michelingids. Gesloten van zondag tot dinsdag.",
+     "Ruhige Straße an der Ill, kräftige Saucen und Terrasse: Jakobsmuscheln, Hase à la royale. Ein Stern im Guide Michelin. Sonntag bis Dienstag geschlossen.",
+     "Calle tranquila junto al Ill, salsas intensas y terraza: vieiras, liebre a la royale. Una estrella en la Guía Michelin. Cierra de domingo a martes.",
+     48.5896587,
+     7.7633035
     ]
    }
   ],
