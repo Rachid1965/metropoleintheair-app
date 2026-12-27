@@ -25068,6 +25068,86 @@
    "score": 1.0,
    "etat": "ok",
    "sig": "Palau Blaugrana|41.38003|2.12009"
+  },
+  "bc_rcde": {
+   "nom": "RCDE Stadium (Cornellà-El Prat)",
+   "quartier": "hospitalet",
+   "point": [
+    41.347857,
+    2.07563
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "RCDE Stadium",
+    41.347857,
+    2.07563,
+    "photon",
+    "Cornellà de Llobregat"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "RCDE Stadium (Cornellà-El Prat)|41.34786|2.07563"
+  },
+  "bc_mollfusta": {
+   "nom": "Moll de la Fusta (Port Vell)",
+   "quartier": "ciutatvella",
+   "point": [
+    41.378824,
+    2.180272
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Port Vell. Moll Bosch i Alsina",
+    41.379695,
+    2.182306,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 195,
+   "score": 0.6,
+   "etat": "ok",
+   "sig": "Moll de la Fusta (Port Vell)|41.37882|2.18027"
+  },
+  "bc_picassopg": {
+   "nom": "Passeig de Picasso",
+   "quartier": "ciutatvella",
+   "point": [
+    41.386337,
+    2.184861
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Passeig de Picasso",
+    41.387273,
+    2.183622,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 147,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Passeig de Picasso|41.38634|2.18486"
+  },
+  "bc_santantoni": {
+   "nom": "Mercat de Sant Antoni",
+   "quartier": "esquerra",
+   "point": [
+    41.378625,
+    2.162049
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Mercat de Sant Antoni",
+    41.378625,
+    2.162049,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Mercat de Sant Antoni|41.37862|2.16205"
   }
  },
  "madrid": {
