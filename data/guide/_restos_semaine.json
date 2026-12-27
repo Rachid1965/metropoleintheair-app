@@ -1606,6 +1606,119 @@
      4.339859
     ]
    ]
+  },
+  "suivante": {
+   "du": "2026-12-28",
+   "au": "2027-01-03",
+   "C": {
+    "centre": [
+     [
+      "Belga Queen",
+      "rue du Fossé aux Loups 32",
+      "Brasserie belge dans une ancienne banque du XVIIIe siècle : bar à fruits de mer, waterzooi, gaufre minute. Sélection du Guide Michelin. Ouvert tous les jours.",
+      "Belgian brasserie in an 18th-century former bank: seafood bar, waterzooi, waffles made to order. Michelin Guide selection. Open every day.",
+      "Belgische brasserie in een voormalige 18e-eeuwse bank: zeevruchtenbar, waterzooi, verse wafel. Selectie van de Michelingids. Elke dag open.",
+      "Belgische Brasserie in einer ehemaligen Bank aus dem 18. Jahrhundert: Meeresfrüchtebar, Waterzooi, frische Waffel. Auswahl des Guide Michelin. Täglich geöffnet.",
+      "Brasserie belga en un antiguo banco del siglo XVIII: barra de marisco, waterzooi, gofre al momento. Selección de la Guía Michelin. Abierto todos los días.",
+      50.8503383,
+      4.3547524
+     ],
+     [
+      "La Belle Maraîchère",
+      "place Sainte-Catherine 11a",
+      "Maison familiale depuis 1973, poissons et classiques franco-belges : croquettes de crevettes, turbot. Sélection du Guide Michelin. Fermé du mardi au jeudi.",
+      "Family-run since 1973, fish and Franco-Belgian classics: shrimp croquettes, turbot. Michelin Guide selection. Closed Tuesday to Thursday.",
+      "Familiezaak sinds 1973, vis en Frans-Belgische klassiekers: garnaalkroketten, tarbot. Selectie van de Michelingids. Gesloten van dinsdag tot donderdag.",
+      "Familienbetrieb seit 1973, Fisch und französisch-belgische Klassiker: Garnelenkroketten, Steinbutt. Auswahl des Guide Michelin. Dienstag bis Donnerstag geschlossen.",
+      "Casa familiar desde 1973, pescado y clásicos franco-belgas: croquetas de gambas, rodaballo. Selección de la Guía Michelin. Cierra de martes a jueves.",
+      50.8509244,
+      4.347886
+     ],
+     [
+      "le Petit bon bon",
+      "rue Royale 103",
+      "Brasserie chic de l’hôtel Corinthia : croquette de crevettes, vol-au-vent aux ris de veau. Sélection du Guide Michelin. Ouvert tous les jours.",
+      "Smart brasserie in the Corinthia hotel: shrimp croquette, vol-au-vent with sweetbreads. Michelin Guide selection. Open every day.",
+      "Chique brasserie in het Corinthia-hotel: garnaalkroket, vol-au-vent met kalfszwezerik. Selectie van de Michelingids. Elke dag open.",
+      "Schicke Brasserie im Hotel Corinthia: Garnelenkrokette, Vol-au-vent mit Kalbsbries. Auswahl des Guide Michelin. Täglich geöffnet.",
+      "Brasserie elegante del hotel Corinthia: croqueta de gambas, vol-au-vent de mollejas. Selección de la Guía Michelin. Abierto todos los días.",
+      50.8512699,
+      4.3649345
+     ]
+    ],
+    "montdesarts": [
+     [
+      "Bozar Restaurant",
+      "rue Baron Horta 3",
+      "Cuisine de Karen Torosyan dans le palais Horta, célèbre pour ses pâtés en croûte. Deux étoiles au Guide Michelin. Fermé dimanche et lundi.",
+      "Karen Torosyan’s cooking in Horta’s palace, famed for its pâté en croûte. Two stars in the Michelin Guide. Closed Sunday and Monday.",
+      "De keuken van Karen Torosyan in het Hortapaleis, bekend om zijn pâté en croûte. Twee sterren in de Michelingids. Gesloten op zondag en maandag.",
+      "Die Küche von Karen Torosyan im Horta-Palast, bekannt für Pastete im Teigmantel. Zwei Sterne im Guide Michelin. Sonntag und Montag geschlossen.",
+      "La cocina de Karen Torosyan en el palacio de Horta, famosa por su pâté en croûte. Dos estrellas en la Guía Michelin. Cierra domingo y lunes.",
+      50.8442419,
+      4.359821
+     ],
+     [
+      "Les Petits Oignons",
+      "rue de la Régence 25",
+      "Brasserie cossue avec terrasse en bois, classiques comme la tagliata de bœuf et le pain perdu. Sélection du Guide Michelin. Ouvert tous les jours.",
+      "Plush brasserie with a wooden terrace, classics such as beef tagliata and pain perdu. Michelin Guide selection. Open every day.",
+      "Weelderige brasserie met houten terras, klassiekers zoals rundertagliata en wentelteefjes. Selectie van de Michelingids. Elke dag open.",
+      "Gediegene Brasserie mit Holzterrasse, Klassiker wie Rindertagliata und Arme Ritter. Auswahl des Guide Michelin. Täglich geöffnet.",
+      "Brasserie señorial con terraza de madera, clásicos como la tagliata de ternera y la torrija. Selección de la Guía Michelin. Abierto todos los días.",
+      50.8392201,
+      4.3551061
+     ]
+    ],
+    "kanal": [
+     [
+      "Henri",
+      "rue de Flandre 113",
+      "Bistrot détendu avec terrasse : moules au pastis, tartare à la thaïe, sole meunière. Sélection du Guide Michelin. Fermé samedi et dimanche.",
+      "Relaxed bistro with a terrace: mussels with pastis, Thai-style tartare, sole meunière. Michelin Guide selection. Closed Saturday and Sunday.",
+      "Ontspannen bistro met terras: mosselen met pastis, tartaar op Thaise wijze, tong meunière. Selectie van de Michelingids. Gesloten op zaterdag en zondag.",
+      "Entspanntes Bistro mit Terrasse: Muscheln mit Pastis, Tatar nach Thai-Art, Seezunge Müllerin. Auswahl des Guide Michelin. Samstag und Sonntag geschlossen.",
+      "Bistró relajado con terraza: mejillones al pastís, tartar a la tailandesa, lenguado a la meunière. Selección de la Guía Michelin. Cierra sábado y domingo.",
+      50.852955,
+      4.3450659
+     ],
+     [
+      "Correspondance",
+      "rue Picard 9",
+      "Brasserie de la Gare Maritime à Tour & Taxis, mélange de saveurs belges, péruviennes et asiatiques. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+      "Brasserie in the Gare Maritime at Tour & Taxis, blending Belgian, Peruvian and Asian flavours. Michelin Guide selection. Closed Sunday and Monday.",
+      "Brasserie in de Gare Maritime op Thurn & Taxis, met Belgische, Peruaanse en Aziatische smaken. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+      "Brasserie in der Gare Maritime bei Tour & Taxis, belgische, peruanische und asiatische Aromen. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+      "Brasserie en la Gare Maritime de Tour & Taxis, con sabores belgas, peruanos y asiáticos. Selección de la Guía Michelin. Cierra domingo y lunes.",
+      50.8643839,
+      4.3448471
+     ]
+    ],
+    "cinquantenaire": [
+     [
+      "Stirwen",
+      "chaussée Saint-Pierre 15",
+      "Salle claire et élégante du quartier européen, cuisine française revisitée et gibier en saison. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+      "Bright, elegant room in the European quarter, revisited French cooking and game in season. Michelin Guide selection. Closed Sunday and Monday.",
+      "Lichte, elegante zaal in de Europese wijk, herwerkte Franse keuken en wild in het seizoen. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+      "Heller, eleganter Raum im Europaviertel, neu interpretierte französische Küche und Wild in der Saison. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+      "Sala luminosa y elegante en el barrio europeo, cocina francesa revisitada y caza en temporada. Selección de la Guía Michelin. Cierra domingo y lunes.",
+      50.8361461,
+      4.3827388
+     ],
+     [
+      "Le Monde est Petit",
+      "rue des Bataves 65",
+      "Petite salle entre Montgomery et le parc du Cinquantenaire, menu au fil du marché. Sélection du Guide Michelin. Fermé du samedi au lundi.",
+      "Intimate room between Montgomery and Cinquantenaire Park, menu following the market. Michelin Guide selection. Closed Saturday to Monday.",
+      "Intiem zaaltje tussen Montgomery en het Jubelpark, menu volgens de markt. Selectie van de Michelingids. Gesloten van zaterdag tot maandag.",
+      "Kleiner Raum zwischen Montgomery und dem Jubelpark, Menü nach Marktangebot. Auswahl des Guide Michelin. Samstag bis Montag geschlossen.",
+      "Sala íntima entre Montgomery y el parque del Cincuentenario, menú según el mercado. Selección de la Guía Michelin. Cierra de sábado a lunes.",
+      50.8377025,
+      4.4041562
+     ]
+    ]
+   }
   }
  },
  "lyon": {
