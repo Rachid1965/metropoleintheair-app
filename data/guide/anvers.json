@@ -525,6 +525,20 @@
    "Nieuwjaarsdrink, slot van Winter in Antwerpen"
   ],
   [
+   "2027-01-04",
+   "20:00",
+   "« To Your Eternity » par le Ballet Del'Art (danse)",
+   "an_stadsschouwburg",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "\"To Your Eternity\" by Ballet Del'Art (dance)",
+   "\"To Your Eternity\" door Ballet Del'Art (dans)"
+  ],
+  [
    "2027-01-05",
    "",
    "La Traviata (Verdi), Opera Ballet Vlaanderen",
@@ -1044,7 +1058,7 @@
   ],
   [
    "2027-01-23",
-   "",
+   "20:00",
    "Julien Clerc en concert",
    "an_elisabethzaal",
    "",
@@ -2035,6 +2049,20 @@
    "",
    "Zoë Demoustier – A Wave (ballet)",
    "Zoë Demoustier – A Wave (ballet)"
+  ],
+  [
+   "2027-03-13",
+   "20:00",
+   "Club Classics 2027 (soirée)",
+   "an_lotto",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Club Classics 2027 (party night)",
+   "Club Classics 2027 (feestavond)"
   ],
   [
    "2027-03-14",
@@ -3368,6 +3396,13 @@
     "Poissons et fruits de mer au bord du bassin, une étoile au Guide Michelin.",
     51.230488,
     4.408127
+   ],
+   [
+    "Bistrot L'îlot",
+    "Kribbestraat 15",
+    "Cuisine du marché à l'Eilandje, sélection du Guide Michelin.",
+    51.230249,
+    4.410239
    ]
   ],
   "meir": [
@@ -3407,6 +3442,13 @@
     "Cuisine classique dans le vieil Anvers, une étoile au Guide Michelin.",
     51.218864,
     4.399518
+   ],
+   [
+    "InVINcible",
+    "Haarstraat 7",
+    "Cuisine française moderne et créative dans le vieil Anvers, sélection du Guide Michelin.",
+    51.2205,
+    4.397999
    ]
   ],
   "zuid": [
@@ -3518,7 +3560,7 @@
   "Édition en français · aussi en English et Nederlands"
  ],
  "lead": "Une première sélection de rendez-vous publics à Anvers : Winter in Antwerpen jusqu'au 3 janvier, concerts à De Roma et à la Koningin Elisabethzaal, danse, théâtre et musique à deSingel, Opera Ballet Vlaanderen, grandes expositions du KMSKA, du MAS et du M HKA, les 450 ans de Rubens tout au long de 2027 et Tomorrowland en juillet. La sélection s'étoffe chaque jour.",
- "src": "Dates, heures et tarifs relevés le 27/12/2026 auprès de la Ville d'Anvers (antwerpen.be, Winter in Antwerpen), de De Roma, de la Koningin Elisabethzaal et de l'Antwerp Symphony Orchestra, de la Stadsschouwburg Antwerpen, de deSingel, du Trix, de Live Nation (AFAS Dome), des musées KMSKA, MAS, M HKA et Rubenshuis, du Guide Michelin ; Opera Ballet Vlaanderen d'après Bachtrack et Music & Opera ; 450 ans de Rubens et Tomorrowland d'après la presse (The Brussels Times, The Art Newspaper, DJ Mag). Coordonnées : OpenStreetMap. Vérifiez avant de vous déplacer.",
+ "src": "Dates, heures et tarifs relevés le 27/12/2026 auprès de la Ville d'Anvers (antwerpen.be, Winter in Antwerpen), de De Roma, de la Koningin Elisabethzaal et de l'Antwerp Symphony Orchestra, de la Stadsschouwburg Antwerpen, de la billetterie be-at (Lotto Arena), de deSingel, du Trix, de Live Nation (AFAS Dome), des musées KMSKA, MAS, M HKA et Rubenshuis, du Guide Michelin ; Opera Ballet Vlaanderen d'après Bachtrack et Music & Opera ; 450 ans de Rubens et Tomorrowland d'après la presse (The Brussels Times, The Art Newspaper, DJ Mag). Coordonnées : OpenStreetMap. Vérifiez avant de vous déplacer.",
  "note": "Édition d'Anvers en préparation, visible seulement avec le lien d'aperçu.",
  "dt": false,
  "meta": {

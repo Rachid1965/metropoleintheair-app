@@ -3095,6 +3095,18 @@
      51.220466,
      4.403412,
      ""
+    ],
+    [
+     "Hotel Julien",
+     "Korte Nieuwstraat 24",
+     "Maison de ville de 21 chambres près de la cathédrale, cour intérieure et terrasse sur le toit. Sélection du Guide Michelin.",
+     "21-room townhouse near the cathedral, with an inner courtyard and a roof terrace. Michelin Guide selection.",
+     "Herenhuis met 21 kamers vlak bij de kathedraal, met binnenplaats en dakterras. Selectie van de Michelingids.",
+     "Stadthaus mit 21 Zimmern nahe der Kathedrale, mit Innenhof und Dachterrasse. Auswahl des Guide Michelin.",
+     "Casa señorial de 21 habitaciones junto a la catedral, con patio interior y terraza en la azotea. Selección de la Guía Michelin.",
+     51.220195,
+     4.403967,
+     ""
     ]
    ],
    "meir": [
@@ -3108,6 +3120,20 @@
      "108 habitaciones cerca del barrio de los teatros. Dos Llaves Michelin.",
      51.213483,
      4.405346,
+     ""
+    ]
+   ],
+   "zurenborg": [
+    [
+     "August",
+     "Jules Bordetstraat 5",
+     "Ancien couvent des Augustines aménagé par Vincent Van Duysen dans le Groen Kwartier : 44 chambres, jardins clos et piscine. Sélection du Guide Michelin.",
+     "Former Augustinian convent redesigned by Vincent Van Duysen in the Groen Kwartier: 44 rooms, walled gardens and a pool. Michelin Guide selection.",
+     "Voormalig augustinessenklooster, ingericht door Vincent Van Duysen in het Groen Kwartier: 44 kamers, ommuurde tuinen en zwembad. Selectie van de Michelingids.",
+     "Ehemaliges Augustinerinnenkloster im Groen Kwartier, gestaltet von Vincent Van Duysen: 44 Zimmer, ummauerte Gärten und Pool. Auswahl des Guide Michelin.",
+     "Antiguo convento de agustinas reformado por Vincent Van Duysen en el Groen Kwartier: 44 habitaciones, jardines cerrados y piscina. Selección de la Guía Michelin.",
+     51.203655,
+     4.423543,
      ""
     ]
    ]
