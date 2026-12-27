@@ -22144,5 +22144,736 @@
    "etat": "ok",
    "sig": "nhow Marseille|43.26856|5.36965"
   }
+ },
+ "nice": {
+  "ni_opera": {
+   "nom": "Opéra de Nice",
+   "quartier": "vieuxnice",
+   "point": [
+    43.695706,
+    7.272637
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Opéra de Nice",
+    43.695424,
+    7.272499,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 33,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Opéra de Nice|43.69571|7.27264"
+  },
+  "ni_tnnfr": {
+   "nom": "Théâtre national de Nice – salle des Franciscains",
+   "quartier": "vieuxnice",
+   "point": [
+    43.698873,
+    7.27803
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Théâtre National de Nice",
+    43.699085,
+    7.278045,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 24,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre national de Nice – salle des Franciscains|43.69887|7.27803"
+  },
+  "ni_gag": {
+   "nom": "Théâtre Francis-Gag",
+   "quartier": "vieuxnice",
+   "point": [
+    43.698043,
+    7.278009
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Théâtre Francis Gag",
+    43.697945,
+    7.278019,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 11,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre Francis-Gag|43.69804|7.27801"
+  },
+  "ni_lascaris": {
+   "nom": "Palais Lascaris",
+   "quartier": "vieuxnice",
+   "point": [
+    43.697682,
+    7.277154
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Palais Lascaris",
+    43.697682,
+    7.277154,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Palais Lascaris|43.69768|7.27715"
+  },
+  "ni_saleya": {
+   "nom": "Cours Saleya",
+   "quartier": "vieuxnice",
+   "point": [
+    43.69561,
+    7.275104
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Cours Saleya",
+    43.69561,
+    7.275104,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Cours Saleya|43.69561|7.27510"
+  },
+  "ni_cathedrale": {
+   "nom": "Cathédrale Sainte-Réparate",
+   "quartier": "vieuxnice",
+   "point": [
+    43.697133,
+    7.275728
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Cathédrale Sainte-Réparate",
+    43.697133,
+    7.275728,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Cathédrale Sainte-Réparate|43.69713|7.27573"
+  },
+  "ni_chateau": {
+   "nom": "Colline du Château",
+   "quartier": "vieuxnice",
+   "point": [
+    43.696342,
+    7.280625
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Colline du Château",
+    43.696342,
+    7.280625,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Colline du Château|43.69634|7.28062"
+  },
+  "ni_photo": {
+   "nom": "Musée de la Photographie Charles Nègre",
+   "quartier": "vieuxnice",
+   "point": [
+    43.695915,
+    7.274599
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Musée de la photographie Charles Nègre",
+    43.695915,
+    7.274599,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Musée de la Photographie Charles Nègre|43.69591|7.27460"
+  },
+  "ni_massena": {
+   "nom": "Place Masséna",
+   "quartier": "centre",
+   "point": [
+    43.696949,
+    7.270324
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Place Masséna",
+    43.696949,
+    7.270324,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Place Masséna|43.69695|7.27032"
+  },
+  "ni_albert": {
+   "nom": "Jardin Albert-Ier",
+   "quartier": "centre",
+   "point": [
+    43.696131,
+    7.268376
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Jardin Albert 1er, Nice",
+   "sig": "Jardin Albert-Ier|43.69613|7.26838"
+  },
+  "ni_paillon": {
+   "nom": "Promenade du Paillon",
+   "quartier": "centre",
+   "point": [
+    43.697411,
+    7.27179
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Promenade du Paillon",
+    43.697411,
+    7.27179,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Promenade du Paillon|43.69741|7.27179"
+  },
+  "ni_mamac": {
+   "nom": "MAMAC – Musée d'art moderne et d'art contemporain",
+   "quartier": "centre",
+   "point": [
+    43.701442,
+    7.278227
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Musée d'art moderne et d'art contemporain",
+    43.701442,
+    7.278227,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 0,
+   "score": 0.8,
+   "etat": "ok",
+   "sig": "MAMAC – Musée d'art moderne et d'art contemporain|43.70144|7.27823"
+  },
+  "ni_verdure": {
+   "nom": "Théâtre de Verdure",
+   "quartier": "centre",
+   "point": [
+    43.695626,
+    7.26779
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Théâtre de Verdure",
+    43.695626,
+    7.26779,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre de Verdure|43.69563|7.26779"
+  },
+  "ni_acropolis": {
+   "nom": "Acropolis",
+   "quartier": "port",
+   "point": [
+    43.704407,
+    7.282038
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "l'Acropolis, Avenue de la République, Nice",
+   "sig": "Acropolis|43.70441|7.28204"
+  },
+  "ni_jeanbouin": {
+   "nom": "Palais des sports Jean-Bouin",
+   "quartier": "port",
+   "point": [
+    43.707991,
+    7.281069
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Palais des sports Jean Bouin",
+    43.707991,
+    7.281069,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Palais des sports Jean-Bouin|43.70799|7.28107"
+  },
+  "ni_museum": {
+   "nom": "Muséum d'histoire naturelle",
+   "quartier": "port",
+   "point": [
+    43.701776,
+    7.27958
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Museum d'Histoire Naturelle",
+    43.701776,
+    7.27958,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Muséum d'histoire naturelle|43.70178|7.27958"
+  },
+  "ni_port": {
+   "nom": "Port Lympia",
+   "quartier": "port",
+   "point": [
+    43.694158,
+    7.284552
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Port Lympia",
+    43.698296,
+    7.284453,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 460,
+   "score": 1.0,
+   "etat": "à vérifier",
+   "raison": "nom trop courant",
+   "sig": "Port Lympia|43.69416|7.28455"
+  },
+  "ni_promenade": {
+   "nom": "Promenade des Anglais (quai des États-Unis)",
+   "quartier": "promenade",
+   "point": [
+    43.694966,
+    7.276602
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Promenade des Anglais",
+    43.694245,
+    7.258044,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 1494,
+   "score": 1.0,
+   "etat": "à vérifier",
+   "raison": "plusieurs lieux possibles",
+   "sig": "Promenade des Anglais (quai des États-Unis)|43.69497|7.27660"
+  },
+  "ni_massenamusee": {
+   "nom": "Musée Masséna",
+   "quartier": "promenade",
+   "point": [
+    43.695165,
+    7.259033
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Musée Masséna",
+    43.695165,
+    7.259033,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Musée Masséna|43.69517|7.25903"
+  },
+  "ni_beauxarts": {
+   "nom": "Musée des Beaux-Arts Jules-Chéret",
+   "quartier": "ouest",
+   "point": [
+    43.694931,
+    7.248901
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Musée des Beaux Arts",
+    43.694615,
+    7.248873,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 35,
+   "score": 0.6,
+   "etat": "ok",
+   "sig": "Musée des Beaux-Arts Jules-Chéret|43.69493|7.24890"
+  },
+  "ni_matisse": {
+   "nom": "Musée Matisse",
+   "quartier": "cimiez",
+   "point": [
+    43.719445,
+    7.275974
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Musée Matisse",
+    43.719445,
+    7.275974,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Musée Matisse|43.71945|7.27597"
+  },
+  "ni_archeo": {
+   "nom": "Musée d'archéologie de Nice-Cimiez",
+   "quartier": "cimiez",
+   "point": [
+    43.719175,
+    7.275372
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Musée d'Archéologie de Nice-Cimiez",
+    43.719175,
+    7.275372,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Musée d'archéologie de Nice-Cimiez|43.71917|7.27537"
+  },
+  "ni_monastere": {
+   "nom": "Monastère de Cimiez",
+   "quartier": "cimiez",
+   "point": [
+    43.720763,
+    7.277072
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Monastère franciscain de Cimiez",
+    43.71984,
+    7.279242,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 202,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Monastère de Cimiez|43.72076|7.27707"
+  },
+  "ni_chagall": {
+   "nom": "Musée national Marc Chagall",
+   "quartier": "cimiez",
+   "point": [
+    43.709136,
+    7.269527
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Musée Marc Chagall",
+    43.709136,
+    7.269527,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 0,
+   "score": 0.75,
+   "etat": "ok",
+   "sig": "Musée national Marc Chagall|43.70914|7.26953"
+  },
+  "ni_109": {
+   "nom": "Le 109 – Pôle de cultures contemporaines",
+   "quartier": "cimiez",
+   "point": [
+    43.716551,
+    7.284307
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Le 109",
+    43.717359,
+    7.284109,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 91,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Le 109 – Pôle de cultures contemporaines|43.71655|7.28431"
+  },
+  "ni_villaarson": {
+   "nom": "Villa Arson",
+   "quartier": "liberation",
+   "point": [
+    43.721899,
+    7.252931
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Villa Arson",
+    43.720797,
+    7.253167,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 124,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Villa Arson|43.72190|7.25293"
+  },
+  "ni_phoenix": {
+   "nom": "Parc Phoenix",
+   "quartier": "ouest",
+   "point": [
+    43.668347,
+    7.217631
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Parc Phoenix",
+    43.668347,
+    7.217631,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Parc Phoenix|43.66835|7.21763"
+  },
+  "ni_asiatiques": {
+   "nom": "Musée des Arts asiatiques",
+   "quartier": "ouest",
+   "point": [
+    43.66799,
+    7.216009
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Musée des Arts Asiatiques",
+    43.66799,
+    7.216009,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Musée des Arts asiatiques|43.66799|7.21601"
+  },
+  "ni_artnaif": {
+   "nom": "Musée international d'art naïf Anatole-Jakovsky",
+   "quartier": "ouest",
+   "point": [
+    43.685954,
+    7.232623
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Musée international d'art naïf Anatole Jakovsky",
+    43.685954,
+    7.232623,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Musée international d'art naïf Anatole-Jakovsky|43.68595|7.23262"
+  },
+  "ni_allianz": {
+   "nom": "Allianz Riviera",
+   "quartier": "saintisidore",
+   "point": [
+    43.705148,
+    7.192603
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Allianz Riviera",
+    43.705148,
+    7.192603,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Allianz Riviera|43.70515|7.19260"
+  },
+  "ni_nikaia": {
+   "nom": "Palais Nikaïa",
+   "quartier": "saintisidore",
+   "point": [
+    43.678703,
+    7.199914
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Palais Nikaia",
+    43.678512,
+    7.198991,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 77,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Palais Nikaïa|43.67870|7.19991"
+  },
+  "ni_tnncuisine": {
+   "nom": "Théâtre national de Nice – salle de La Cuisine",
+   "quartier": "saintisidore",
+   "point": [
+    43.676587,
+    7.199784
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Théâtre National de Nice",
+    43.699085,
+    7.278045,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 6772,
+   "score": 1.0,
+   "etat": "à vérifier",
+   "raison": "écart de plus de 3 km",
+   "sig": "Théâtre national de Nice – salle de La Cuisine|43.67659|7.19978"
+  },
+  "ni_grimaldi": {
+   "nom": "Château-musée Grimaldi (Haut-de-Cagnes)",
+   "quartier": "cagnes",
+   "point": [
+    43.667047,
+    7.145484
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Château Grimaldi",
+    43.667047,
+    7.145484,
+    "nominatim",
+    ""
+   ],
+   "ecart_m": 0,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Château-musée Grimaldi (Haut-de-Cagnes)|43.66705|7.14548"
+  },
+  "ni_hippodrome": {
+   "nom": "Hippodrome de la Côte d'Azur",
+   "quartier": "cagnes",
+   "point": [
+    43.649282,
+    7.145867
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Hippodrome de la Côte d'Azur",
+    43.649282,
+    7.145867,
+    "photon",
+    "Cagnes-sur-Mer"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Hippodrome de la Côte d'Azur|43.64928|7.14587"
+  },
+  "ni_citadelle": {
+   "nom": "Citadelle Saint-Elme",
+   "quartier": "villefranche",
+   "point": [
+    43.701375,
+    7.310985
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Citadelle Saint-Elme",
+    43.701375,
+    7.310985,
+    "photon",
+    "Villefranche-sur-Mer"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Citadelle Saint-Elme|43.70137|7.31098"
+  },
+  "ni_ephrussi": {
+   "nom": "Villa Ephrussi de Rothschild (Saint-Jean-Cap-Ferrat)",
+   "quartier": "villefranche",
+   "point": [
+    43.696604,
+    7.3285
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Villa Ephrussi de Rothschild",
+    43.696604,
+    7.3285,
+    "photon",
+    "Saint-Jean-Cap-Ferrat"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Villa Ephrussi de Rothschild (Saint-Jean-Cap-Ferrat)|43.69660|7.32850"
+  },
+  "ni_rosaire": {
+   "nom": "Chapelle du Rosaire (Matisse)",
+   "quartier": "vence",
+   "point": [
+    43.72751,
+    7.112864
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Chapelle du Rosaire",
+    43.72751,
+    7.112864,
+    "photon",
+    "Vence"
+   ],
+   "ecart_m": 0,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Chapelle du Rosaire (Matisse)|43.72751|7.11286"
+  }
  }
 }
