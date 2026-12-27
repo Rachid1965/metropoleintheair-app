@@ -26800,6 +26800,86 @@
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Siroco, 3 Calle de San Dimas, Madrid",
    "sig": "Sala Siroco|40.42692|-3.70774"
+  },
+  "md_ifema": {
+   "nom": "IFEMA Madrid – Recinto Ferial",
+   "quartier": "sanblas",
+   "point": [
+    40.466371,
+    -3.617214
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Recinto Ferial de IFEMA",
+    40.466371,
+    -3.617214,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 0.75,
+   "etat": "ok",
+   "sig": "IFEMA Madrid – Recinto Ferial|40.46637|-3.61721"
+  },
+  "md_cajamagica": {
+   "nom": "Caja Mágica",
+   "quartier": "arganzuela",
+   "point": [
+    40.371328,
+    -3.681809
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Caja Mágica",
+    40.371328,
+    -3.681809,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Caja Mágica|40.37133|-3.68181"
+  },
+  "md_gcr": {
+   "nom": "Galería de las Colecciones Reales",
+   "quartier": "centro",
+   "point": [
+    40.415657,
+    -3.715326
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Galería de las Colecciones Reales",
+    40.415657,
+    -3.715326,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Galería de las Colecciones Reales|40.41566|-3.71533"
+  },
+  "md_colon": {
+   "nom": "Plaza de Colón",
+   "quartier": "salamanca",
+   "point": [
+    40.425348,
+    -3.690513
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Plaza de Colón",
+    40.425348,
+    -3.690513,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Plaza de Colón|40.42535|-3.69051"
   }
  },
  "gand": {
