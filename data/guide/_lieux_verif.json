@@ -23634,6 +23634,65 @@
    "score": 1.0,
    "etat": "ok",
    "sig": "Grotte préhistorique du Lazaret|43.69103|7.29372"
+  },
+  "ni_semeuse": {
+   "nom": "Théâtre de la Semeuse",
+   "quartier": "vieuxnice",
+   "point": [
+    43.69654,
+    7.277873
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "15 Montée Auguste Charles Kerl, Nice",
+   "sig": "Théâtre de la Semeuse|43.69654|7.27787"
+  },
+  "ni_bocal": {
+   "nom": "Théâtre du Bocal",
+   "quartier": "liberation",
+   "point": [
+    43.709162,
+    7.25909
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "6 Rue Prince Maurice, Nice",
+   "sig": "Théâtre du Bocal|43.70916|7.25909"
+  },
+  "ni_negresco": {
+   "nom": "Hôtel Le Negresco (salon royal)",
+   "quartier": "promenade",
+   "point": [
+    43.694312,
+    7.258057
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Promenade des Anglais, Nice",
+   "sig": "Hôtel Le Negresco (salon royal)|43.69431|7.25806"
+  },
+  "ni_sablettes": {
+   "nom": "Plage des Sablettes (Menton)",
+   "quartier": "menton",
+   "point": [
+    43.778428,
+    7.508118
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Plage des Sablettes",
+    43.778428,
+    7.508118,
+    "photon",
+    "Menton"
+   ],
+   "ecart_m": 0,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Plage des Sablettes (Menton)|43.77843|7.50812"
   }
  },
  "barcelone": {
