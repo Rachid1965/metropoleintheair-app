@@ -28,7 +28,7 @@ a:focus-visible{outline:3px solid #fff;outline-offset:3px}
 <nav class="bar"><a href="https://www.metropoleintheair.com/"><img src="/icon-192.png" alt="" width="34" height="34" style="border-radius:8px">MetropoleInTheAir</a><span class="lg"><button data-l="fr" aria-pressed="true">FR</button><button data-l="en" aria-pressed="false">EN</button><button data-l="nl" aria-pressed="false">NL</button><button data-l="de" aria-pressed="false">DE</button><button data-l="es" aria-pressed="false">ES</button></span><a class="app" href="https://app.metropoleintheair.com/?lang=fr">Ouvrir l'appli ›</a></nav>
 <header class="top">
 <div><h1>Qui <span class="nw">sommes-nous&nbsp;?</span></h1>
-<p class="lede"><b translate="no">MetropoleInTheAir</b> n'est pas qu'un guide supplémentaire gratuit de sorties, d'événements et de loisirs, sans inscription !<span class="pa">En vous connectant à MetropoleInTheAir, vous vous connectez à la ville dans laquelle vous vous trouvez.</span><span class="pa">Vous allez ressentir ce que ressent un habitant qui connaît tous les bons endroits.</span></p></div>
+<p class="lede"><b translate="no">MetropoleInTheAir</b> n'est pas qu'un guide supplémentaire gratuit de sorties, d'événements et de loisirs, sans inscription !<span class="pa">En vous connectant à MetropoleInTheAir, vous vous connectez à la ville dans laquelle vous vous trouvez.</span><span class="pa">Vous allez ressentir ce que ressent un habitant qui connaît tous les bons endroits.</span><span class="pa pl">Prendre son pouls, sentir son cœur battre…</span></p></div>
 <svg viewBox="0 0 600 380" role="img" aria-label="Une ville la nuit, une étoile dorée au-dessus des toits">
 <rect width="600" height="380" rx="22" fill="#16376b"/>
 <g fill="#f5ecd6"><circle cx="80" cy="60" r="2"/><circle cx="170" cy="110" r="1.6"/><circle cx="260" cy="45" r="2.2"/><circle cx="510" cy="70" r="2"/><circle cx="560" cy="140" r="1.6"/></g>
@@ -41,13 +41,12 @@ a:focus-visible{outline:3px solid #fff;outline-offset:3px}
 <style>
 .clics{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px) 30px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .clics p{margin:0;background:var(--b);border-radius:16px;padding:18px 22px;font-size:clamp(17px,2vw,20px);color:#fff;line-height:1.5}
-.lede .pa{display:block;margin-top:14px}.pouls{max-width:1240px;margin:8px auto 18px;padding:0 16px;text-align:center;color:#f5c518;font-weight:700;font-size:clamp(21px,2.8vw,30px)}html:not([lang=fr]) .pouls{display:none}
+.lede .pa{display:block;margin-top:14px}.lede .pl{color:#f5c518;font-weight:700;margin-top:18px}.x-pouls{font-weight:700;font-size:clamp(21px,2.8vw,30px)}html:not([lang=fr]) .fr-only{display:none}.facts .cap{margin:6px 0 0}
 .slogan{max-width:1240px;margin:0 auto 26px;padding:0 16px;text-align:center;color:var(--o);font-weight:700;font-style:italic;font-size:clamp(20px,2.6vw,28px)}
 .ve{max-width:1240px;margin:0 auto 12px;text-align:center;font-weight:700;font-size:clamp(19px,2.2vw,22px);color:#fff}
 .clics .li{vertical-align:middle;border-radius:7px;margin:0 2px}
 @media(max-width:760px){.clics{grid-template-columns:1fr}}
 </style>
-<div class="pouls">Vous allez prendre son pouls, sentir son cœur battre…</div>
 <p class="slogan">Alors venez, on vous accompagne avec complicité, tout en sécurité !</p>
 <p class="ve">Vous êtes :</p>
 <div class="clics"><p>habitué(e) de <img class="li" src="https://app.metropoleintheair.com/icon-192.png" alt="" width="28" height="28"> <b translate="no">MetropoleInTheAir</b> : votre soirée en <b class="or">3 clics</b>.</p><p>Vous venez pour la première fois ?<br>Prenez le temps de répondre à <b>4 questions</b>,<br>puis profitez de votre soirée en <b class="or">3 clics</b> !</p></div>
@@ -59,8 +58,8 @@ section h2{font-size:clamp(24px,3.4vw,32px);color:#fff;margin-bottom:16px}
 @media(max-width:760px){.two{grid-template-columns:1fr}}
 .cites{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:14px 0 0}
 .cites li{background:var(--b);border-radius:20px;padding:5px 13px;font-size:15px}
-.big{font-size:clamp(40px,6vw,56px);font-weight:700;color:var(--o);line-height:1}
-.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:10px}
+.big{font-size:clamp(30px,4.2vw,42px);font-weight:700;color:var(--o);line-height:1}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:10px}
 .facts p{margin:6px 0 0}
 @media(max-width:900px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.facts{grid-template-columns:1fr}}
 ul.pr{padding-left:1.2em;margin:0}ul.pr li{margin-bottom:.7em}
@@ -115,6 +114,8 @@ ul.pr{padding-left:1.2em;margin:0}ul.pr li{margin-bottom:.7em}
 <div><div class="big">5</div><p>langues : français, anglais, néerlandais, allemand, espagnol</p></div>
 <div><div class="big">365</div><p>jours par an de mise à jour, week-ends et jours fériés compris</p></div>
 <div><div class="big">0 €</div><p>gratuit, sans inscription ni compte à créer</p></div>
+<div class="fr-only"><div class="big" id="nb-ev">35 214</div><div class="cap">événements référencés aujourd'hui dans le guide : concerts, spectacles, expositions, sport, soirées…</div></div>
+<div class="fr-only"><div class="big">40 000 +</div><div class="cap">visés en 2027, avec nos nouvelles connexions en Belgique et les agendas officiels branchés en automatique</div></div>
 </div>
 <ul class="cites"><li>Lille</li><li>Paris</li><li>Lyon</li><li>Marseille</li><li>Nice</li><li>Strasbourg</li><li>Nantes</li><li>Toulouse</li><li>Bordeaux</li><li>Montpellier</li><li>Londres</li><li>Bruxelles</li><li>Barcelone</li><li>Madrid</li><li>New York</li></ul>
 </section>
@@ -159,4 +160,5 @@ if(l!=='fr')set(l);
 (function(){try{if(!/(^|; )ita_nous=1/.test(document.cookie))return;document.cookie='ita_nous=1;domain=.metropoleintheair.com;path=/;max-age=34560000;SameSite=Lax;Secure';
 var b=navigator.sendBeacon.bind(navigator);navigator.sendBeacon=function(u,d){try{if(String(u).indexOf('https://stats.metropoleintheair.com/count?')===0){var x=new URL(u),p=x.searchParams;p.set('p','nous:'+p.get('p'));p.set('t','Nos appareils : '+(p.get('t')||''));p.set('e','true');b(x.href)}}catch(e){}return d===undefined?b(u):b(u,d)}}catch(e){}})();</script>
 <script data-goatcounter="https://stats.metropoleintheair.com/count" async src="https://stats.metropoleintheair.com/count.js"></script>
+<script>fetch("/data/guide/_compteurs.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{const e=document.getElementById("nb-ev");if(e&&j.total>1000)e.textContent=j.total.toLocaleString("fr-FR").replace(/\s/g,"\u00a0")}).catch(()=>{})</script>
 </body></html>
