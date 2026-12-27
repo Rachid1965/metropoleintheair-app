@@ -427,14 +427,27 @@ def _guide_E(slug):
         p = g['P'].get(e[3])
         if p and isinstance(p[2], (int, float)):
             out.append((e[0], p[2], p[3], e[1], e[9] if len(e) > 9 else ''))
+    for k in g.get('K', []) + g.get('X', []):  # « en continu » et expositions : même lieu, période en cours
+        try:
+            p = g['P'].get(k[1])
+            fin = next((x for x in reversed(k) if isinstance(x, str) and re.match(r'\d{4}-\d\d-\d\d$', x)), '') or '2099-12-31'
+            if p and isinstance(p[2], (int, float)):
+                out.append(('0000-00-00', p[2], p[3], re.sub(r'[^a-z0-9]', '', _txt(k[0]).lower()), fin))
+        except (IndexError, TypeError, AttributeError):
+            pass
     return out
 
 
-def _deja_E(gE, d, lat, lon, hm):
+def _deja_E(gE, d, lat, lon, hm, titre=''):
     import math
     for d0, la, lo, h0, end in gE:
         if d0 == d or (end and d0 <= d <= end):
             dd = math.hypot((la - lat) * 111000, (lo - lon) * 70000)
+            if d0 == '0000-00-00':  # « en continu » ou exposition : même lieu ET titre repris dans le texte du guide
+                t = re.sub(r'[^a-z0-9]', '', _txt(titre).lower())
+                if not hm and dd < 200 and len(t) >= 5 and t[:25] in h0:
+                    return True
+                continue
             if dd < 200 and (not hm or not h0 or hm == h0):
                 return True
     return False
@@ -443,7 +456,7 @@ def _deja_E(gE, d, lat, lon, hm):
 def _add_be(events, places, seen_t, stats, m, zone_of, norm, gE, title, lat, lon, pname, out, price, free, fam, ty, who, en='', nl=''):
     keep = []
     for d, hm, end in out:
-        if _deja_E(gE, d, lat, lon, hm):
+        if _deja_E(gE, d, lat, lon, hm, title):
             stats['deja_dans_guide'] = stats.get('deja_dans_guide', 0) + 1
         else:
             keep.append((d, hm, end))
@@ -473,8 +486,11 @@ def _gent(m, events, places, seen_t, stats, today, horizon, zone_of, norm):
         x = ev.get(b['e']['value'])
         if x is not None:
             x['name'][b['l']['value'] or 'nl'] = b['n']['value'].strip()
-    for b in _sparql(P + 'SELECT ?e ?w ?pn WHERE { GRAPH %s { %s ?e (s:location|s:contactPoint) ?x . ?x s:geometry ?g . ?g ?gp ?w . '
-                         'FILTER(isLiteral(?w) && CONTAINS(STR(?w), "POINT")) OPTIONAL { ?x s:name ?pn } } }' % (G, sel)):
+    geo = _sparql(P + 'SELECT ?e ?w ?pn WHERE { GRAPH %s { %s ?e s:location ?x . ?x s:geometry ?g . ?g ?gp ?w . '
+                      'FILTER(isLiteral(?w) && CONTAINS(STR(?w), "POINT")) OPTIONAL { ?x s:name ?pn } } }' % (G, sel))
+    geo += _sparql(P + 'SELECT ?e ?w ?pn WHERE { GRAPH %s { %s ?e s:contactPoint ?x . ?x s:geometry ?g . ?g ?gp ?w . '
+                       'FILTER(isLiteral(?w) && CONTAINS(STR(?w), "POINT")) OPTIONAL { ?x s:name ?pn } } }' % (G, sel))
+    for b in geo:  # lieu de l'événement d'abord, adresse de contact ensuite
         x = ev.get(b['e']['value'])
         mm = re.search(r'POINT\s*\(\s*([-\d.]+)\s+([-\d.]+)', b['w']['value'])
         if x is not None and mm and x['geo'] is None:
@@ -514,6 +530,9 @@ def _gent(m, events, places, seen_t, stats, today, horizon, zone_of, norm):
             if vf and vf == vt and re.match(r'\d\d:\d\d$', op) and op not in ('00:00', '23:59'):
                 hrs[vf] = op
         span = (e - b).days
+        if span > 730:  # offres permanentes (marchés hebdomadaires, visites guidées, horaires d'ouverture) : pas des rendez-vous
+            stats['gent_permanents'] = stats.get('gent_permanents', 0) + 1
+            continue
         if span == 0:
             out = [(b.isoformat(), hrs.get(b.isoformat(), ''), '')]
         elif span > 10:
