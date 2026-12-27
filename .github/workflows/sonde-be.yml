@@ -3,10 +3,10 @@ on:
   workflow_dispatch: {}
   push:
     branches: [main]
-    paths: ['tools/sonde_be.txt', 'tools/sonde_be.py']
+    paths: ['tools/sonde_be.txt', 'tools/sonde_be.py', 'tools/sonde_be2.py']
 jobs:
   s:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 tools/sonde_be.py
+      - run: python3 tools/sonde_be2.py
