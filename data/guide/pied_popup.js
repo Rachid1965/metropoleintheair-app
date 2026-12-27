@@ -7,8 +7,9 @@ if(window.itaPied)return;window.itaPied=1;
 var TX={fr:['Sources, données et mentions légales','Fermer'],en:['Sources, data and legal notice','Close'],nl:['Bronnen, gegevens en juridische vermeldingen','Sluiten'],de:['Quellen, Daten und Impressum','Schließen'],es:['Fuentes, datos y aviso legal','Cerrar']};
 var IDS=['ftsrc','ftdt','ftqf','ftnote'];
 function lang(){var l=(document.documentElement.lang||'fr').slice(0,2).toLowerCase();return TX[l]?l:'fr'}
-var CSS='#ftsrc,#ftdt,#ftqf,#ftnote{display:none!important}'+
- '#ftPlus{background:none;border:0;padding:0;margin:2px 0 4px;color:#e3c171;font:inherit;font-size:11px;text-decoration:underline;text-underline-offset:3px;cursor:pointer;opacity:.95;text-align:left}#ftPlus:hover,#ftPlus:focus-visible{opacity:1}'+
+var CSS='#ftsrc,#ftdt,#ftqf,#ftnote{display:none!important}footer.ft{padding:6px 0!important}footer.ft .w p{margin:1px 0!important}'+
+ '#itaAaF.ftIn{display:inline!important;margin:0!important;min-height:0!important;font-size:inherit!important;line-height:inherit!important}'+
+ '#ftPlus{background:none;border:0;padding:0;margin:1px 0;color:#e3c171;font:inherit;font-size:10px;line-height:1.3;text-decoration:underline;text-underline-offset:3px;cursor:pointer;opacity:.95;text-align:left}#ftPlus:hover,#ftPlus:focus-visible{opacity:1}'+
  '#ftPop{position:fixed;inset:0;z-index:99999;background:rgba(5,12,30,.72);display:flex;align-items:center;justify-content:center;padding:16px}'+
  '#ftPop .bx{background:#0f1d3a;color:#f3ead6;border:1px solid #c9a24a;border-radius:14px;max-width:640px;width:100%;max-height:80vh;overflow:auto;padding:20px 22px;font-size:14px;line-height:1.5;box-shadow:0 10px 40px rgba(0,0,0,.5);text-align:left}'+
  '#ftPop h3{margin:0 0 10px;color:#e3c171;font:600 18px Gelasio,Georgia,serif}#ftPop p{margin:0 0 10px}#ftPop a{color:#e3c171}'+
@@ -25,7 +26,10 @@ function go(){var w=document.querySelector('footer.ft .w');if(!w)return;
  if(!document.getElementById('ftPiedCss')){var s=document.createElement('style');s.id='ftPiedCss';s.textContent=CSS;document.head.appendChild(s)}
  var b=document.getElementById('ftPlus'),t=TX[lang()];
  if(!b){var first=w.querySelector('p');if(!first)return;b=document.createElement('button');b.type='button';b.id='ftPlus';b.addEventListener('click',open);first.after(b)}
- var txt='ⓘ '+t[0]+' ›';if(b.textContent!==txt)b.textContent=txt}
+ var txt='ⓘ '+t[0]+' ›';if(b.textContent!==txt)b.textContent=txt;
+ /* 27/12/2026, 17 h 10 (Christophe) : « Accessibilité » au même format, à la suite de l'adresse e-mail */
+ var a=document.getElementById('itaAaF'),fp=w.querySelector('p');
+ if(a&&fp&&a.parentNode!==fp){fp.appendChild(document.createTextNode(' · '));a.classList.add('ftIn');fp.appendChild(a)}}
 go();var n=0,iv=setInterval(function(){go();if(++n>40)clearInterval(iv)},500);
 new MutationObserver(function(){go()}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 })();
