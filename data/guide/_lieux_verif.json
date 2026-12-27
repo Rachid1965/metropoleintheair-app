@@ -27952,5 +27952,1262 @@
    "au_point": "Botermarkt, Gand",
    "sig": "Musées de Gand (plusieurs lieux)|51.05430|3.72500"
   }
+ },
+ "anvers": {
+  "an_antwerpen": {
+   "nom": "Anvers – plusieurs lieux du centre",
+   "quartier": "centre",
+   "point": [
+    51.2205,
+    4.4015
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Anvers",
+    51.22111,
+    4.399708,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 142,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Anvers – plusieurs lieux du centre|51.22050|4.40150"
+  },
+  "an_grotemarkt": {
+   "nom": "Grote Markt",
+   "quartier": "centre",
+   "point": [
+    51.221171,
+    4.400351
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Grote Markt",
+    51.221171,
+    4.400351,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Grote Markt|51.22117|4.40035"
+  },
+  "an_kathedraal": {
+   "nom": "Cathédrale Notre-Dame (Onze-Lieve-Vrouwekathedraal)",
+   "quartier": "centre",
+   "point": [
+    51.22029,
+    4.401356
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Cathédrale Notre-Dame d'Anvers",
+    51.22029,
+    4.401356,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 0,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Cathédrale Notre-Dame (Onze-Lieve-Vrouwekathedraal)|51.22029|4.40136"
+  },
+  "an_steen": {
+   "nom": "Het Steen",
+   "quartier": "centre",
+   "point": [
+    51.222767,
+    4.397418
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Het Steen",
+    51.222767,
+    4.397418,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Het Steen|51.22277|4.39742"
+  },
+  "an_plantin": {
+   "nom": "Museum Plantin-Moretus",
+   "quartier": "centre",
+   "point": [
+    51.218496,
+    4.39816
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Museum Plantin-Moretus / Prentenkabinet",
+    51.218219,
+    4.39811,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 31,
+   "score": 0.75,
+   "etat": "ok",
+   "sig": "Museum Plantin-Moretus|51.21850|4.39816"
+  },
+  "an_vleeshuis": {
+   "nom": "Vleeshuis",
+   "quartier": "centre",
+   "point": [
+    51.222688,
+    4.39925
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Vleeshuis",
+    51.222688,
+    4.39925,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Vleeshuis|51.22269|4.39925"
+  },
+  "an_sintpaulus": {
+   "nom": "Église Saint-Paul (Sint-Pauluskerk)",
+   "quartier": "centre",
+   "point": [
+    51.223943,
+    4.401378
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Sint-Pauluskerk, 22 Sint-Paulusstraat, Anvers",
+   "sig": "Église Saint-Paul (Sint-Pauluskerk)|51.22394|4.40138"
+  },
+  "an_carolus": {
+   "nom": "Église Saint-Charles-Borromée (Sint-Carolus Borromeuskerk)",
+   "quartier": "centre",
+   "point": [
+    51.220961,
+    4.404784
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "L'église Saint-Charles-Borromée",
+    51.221018,
+    4.404369,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 30,
+   "score": 0.57,
+   "etat": "ok",
+   "sig": "Église Saint-Charles-Borromée (Sint-Carolus Borromeuskerk)|51.22096|4.40478"
+  },
+  "an_conscience": {
+   "nom": "Hendrik Conscienceplein",
+   "quartier": "centre",
+   "point": [
+    51.220946,
+    4.404166
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Hendrik Conscienceplein",
+    51.220946,
+    4.404166,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Hendrik Conscienceplein|51.22095|4.40417"
+  },
+  "an_groenplaats": {
+   "nom": "Groenplaats",
+   "quartier": "centre",
+   "point": [
+    51.218614,
+    4.401639
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Groenplaats",
+    51.218614,
+    4.401639,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Groenplaats|51.21861|4.40164"
+  },
+  "an_letterenhuis": {
+   "nom": "Letterenhuis",
+   "quartier": "centre",
+   "point": [
+    51.222809,
+    4.404728
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Het Letterenhuis",
+    51.222809,
+    4.404728,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 0,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Letterenhuis|51.22281|4.40473"
+  },
+  "an_rockox": {
+   "nom": "Snijders&Rockoxhuis",
+   "quartier": "centre",
+   "point": [
+    51.221728,
+    4.40608
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Snijders & Rockoxhuis",
+    51.221728,
+    4.40608,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Snijders&Rockoxhuis|51.22173|4.40608"
+  },
+  "an_sintjacob": {
+   "nom": "Église Saint-Jacques (Sint-Jacobskerk)",
+   "quartier": "centre",
+   "point": [
+    51.220096,
+    4.410493
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Sint-Jacobskerk, 9 Sint-Jacobstraat, Anvers",
+   "sig": "Église Saint-Jacques (Sint-Jacobskerk)|51.22010|4.41049"
+  },
+  "an_steenplein": {
+   "nom": "Steenplein et quais de l'Escaut",
+   "quartier": "centre",
+   "point": [
+    51.222048,
+    4.397228
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Steenplein, Anvers",
+   "sig": "Steenplein et quais de l'Escaut|51.22205|4.39723"
+  },
+  "an_momu": {
+   "nom": "MoMu – musée de la Mode",
+   "quartier": "centre",
+   "point": [
+    51.217296,
+    4.399598
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "MoMu",
+    51.217296,
+    4.399598,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "MoMu – musée de la Mode|51.21730|4.39960"
+  },
+  "an_diva": {
+   "nom": "DIVA – musée du Diamant",
+   "quartier": "centre",
+   "point": [
+    51.221115,
+    4.398277
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "DIVA",
+    51.221115,
+    4.398277,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "DIVA – musée du Diamant|51.22111|4.39828"
+  },
+  "an_zuidpool": {
+   "nom": "Theater Zuidpool",
+   "quartier": "centre",
+   "point": [
+    51.224416,
+    4.406026
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Theater Zuidpool",
+    51.224416,
+    4.406026,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Theater Zuidpool|51.22442|4.40603"
+  },
+  "an_fakkel": {
+   "nom": "Fakkeltheater",
+   "quartier": "centre",
+   "point": [
+    51.220406,
+    4.398791
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Fakkeltheater",
+    51.220406,
+    4.398791,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Fakkeltheater|51.22041|4.39879"
+  },
+  "an_sintandries": {
+   "nom": "Église Saint-André (Sint-Andrieskerk)",
+   "quartier": "centre",
+   "point": [
+    51.216484,
+    4.397928
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "L'église Saint-André",
+    51.216652,
+    4.397508,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 35,
+   "score": 0.6,
+   "etat": "ok",
+   "sig": "Église Saint-André (Sint-Andrieskerk)|51.21648|4.39793"
+  },
+  "an_cartoons": {
+   "nom": "Cinéma Cartoon's",
+   "quartier": "centre",
+   "point": [
+    51.221544,
+    4.398037
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Cartoon's",
+    51.221544,
+    4.398037,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 0,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Cinéma Cartoon's|51.22154|4.39804"
+  },
+  "an_tunnel": {
+   "nom": "Tunnel piéton Sint-Anna",
+   "quartier": "centre",
+   "point": [
+    51.219683,
+    4.39214
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Sint-Annatunnel, Anvers",
+   "sig": "Tunnel piéton Sint-Anna|51.21968|4.39214"
+  },
+  "an_rubenshuis": {
+   "nom": "Rubenshuis (maison de Rubens)",
+   "quartier": "meir",
+   "point": [
+    51.217008,
+    4.409636
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Rubenshuis",
+    51.217008,
+    4.409636,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Rubenshuis (maison de Rubens)|51.21701|4.40964"
+  },
+  "an_stadsschouwburg": {
+   "nom": "Stadsschouwburg Antwerpen",
+   "quartier": "meir",
+   "point": [
+    51.215714,
+    4.409891
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Stadsschouwburg Antwerpen",
+    51.215714,
+    4.409891,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Stadsschouwburg Antwerpen|51.21571|4.40989"
+  },
+  "an_paleis": {
+   "nom": "Palais sur le Meir (Paleis op de Meir)",
+   "quartier": "meir",
+   "point": [
+    51.217849,
+    4.408675
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Paleis op de Meir, 50 Meir, Anvers",
+   "sig": "Palais sur le Meir (Paleis op de Meir)|51.21785|4.40867"
+  },
+  "an_stadsfeestzaal": {
+   "nom": "Stadsfeestzaal",
+   "quartier": "meir",
+   "point": [
+    51.217637,
+    4.411308
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Shopping Stadsfeestzaal",
+    51.217637,
+    4.411308,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 0,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Stadsfeestzaal|51.21764|4.41131"
+  },
+  "an_arenberg": {
+   "nom": "Arenbergschouwburg",
+   "quartier": "meir",
+   "point": [
+    51.215245,
+    4.407963
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Arenbergschouwburg",
+    51.215245,
+    4.407963,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Arenbergschouwburg|51.21525|4.40796"
+  },
+  "an_bourla": {
+   "nom": "Toneelhuis – théâtre Bourla",
+   "quartier": "meir",
+   "point": [
+    51.215699,
+    4.407745
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Toneelhuis",
+    51.215699,
+    4.407745,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 0,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Toneelhuis – théâtre Bourla|51.21570|4.40775"
+  },
+  "an_theaterplein": {
+   "nom": "Theaterplein",
+   "quartier": "meir",
+   "point": [
+    51.214621,
+    4.410025
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Theaterplein, Anvers",
+   "sig": "Theaterplein|51.21462|4.41003"
+  },
+  "an_studio": {
+   "nom": "DE Studio",
+   "quartier": "meir",
+   "point": [
+    51.213319,
+    4.404251
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "DE Studio",
+    51.213319,
+    4.404251,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "DE Studio|51.21332|4.40425"
+  },
+  "an_mas": {
+   "nom": "MAS – Museum aan de Stroom",
+   "quartier": "eilandje",
+   "point": [
+    51.228935,
+    4.404732
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Museum aan de Stroom",
+    51.228935,
+    4.404732,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 0,
+   "score": 0.75,
+   "etat": "ok",
+   "sig": "MAS – Museum aan de Stroom|51.22893|4.40473"
+  },
+  "an_redstar": {
+   "nom": "Red Star Line Museum",
+   "quartier": "eilandje",
+   "point": [
+    51.233332,
+    4.403412
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Red Star Line Museum",
+    51.233332,
+    4.403412,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Red Star Line Museum|51.23333|4.40341"
+  },
+  "an_havenhuis": {
+   "nom": "Maison du Port (Havenhuis, Zaha Hadid)",
+   "quartier": "eilandje",
+   "point": [
+    51.240587,
+    4.407354
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Havenhuis, Mexicostraat, Anvers",
+   "sig": "Maison du Port (Havenhuis, Zaha Hadid)|51.24059|4.40735"
+  },
+  "an_felix": {
+   "nom": "FelixArchief (archives de la Ville, Sint-Felixpakhuis)",
+   "quartier": "eilandje",
+   "point": [
+    51.227639,
+    4.407821
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Felixarchief",
+    51.2272,
+    4.40821,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 56,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "FelixArchief (archives de la Ville, Sint-Felixpakhuis)|51.22764|4.40782"
+  },
+  "an_hetbos": {
+   "nom": "Het Bos",
+   "quartier": "eilandje",
+   "point": [
+    51.227412,
+    4.410346
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Het Bos",
+    51.227412,
+    4.410346,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Het Bos|51.22741|4.41035"
+  },
+  "an_kmska": {
+   "nom": "KMSKA – Musée royal des beaux-arts",
+   "quartier": "zuid",
+   "point": [
+    51.208593,
+    4.394631
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Koninklijk Museum voor Schone Kunsten Antwerpen, 1 Leopold de Waelplaats, Anvers",
+   "sig": "KMSKA – Musée royal des beaux-arts|51.20859|4.39463"
+  },
+  "an_fomu": {
+   "nom": "FOMU – musée de la Photographie",
+   "quartier": "zuid",
+   "point": [
+    51.209033,
+    4.387625
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Fotomuseum Antwerpen, 47 Waalsekaai, Anvers",
+   "sig": "FOMU – musée de la Photographie|51.20903|4.38762"
+  },
+  "an_muhka": {
+   "nom": "M HKA – musée d'Art contemporain",
+   "quartier": "zuid",
+   "point": [
+    51.211487,
+    4.38986
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "M HKA",
+    51.211015,
+    4.390344,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 62,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "M HKA – musée d'Art contemporain|51.21149|4.38986"
+  },
+  "an_zuiderpershuis": {
+   "nom": "Zuiderpershuis",
+   "quartier": "zuid",
+   "point": [
+    51.211777,
+    4.390969
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Zuiderpershuis",
+    51.211777,
+    4.390969,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Zuiderpershuis|51.21178|4.39097"
+  },
+  "an_lumiere": {
+   "nom": "Cinéma Lumière",
+   "quartier": "zuid",
+   "point": [
+    51.209064,
+    4.387719
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Cinema Lumière",
+    51.209064,
+    4.387719,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Cinéma Lumière|51.20906|4.38772"
+  },
+  "an_justitie": {
+   "nom": "Palais de justice (Justitiepaleis)",
+   "quartier": "zuid",
+   "point": [
+    51.204673,
+    4.387679
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Justitiepaleis, Bolivarplaats, Anvers",
+   "sig": "Palais de justice (Justitiepaleis)|51.20467|4.38768"
+  },
+  "an_centraal": {
+   "nom": "Gare d'Anvers-Central",
+   "quartier": "centraal",
+   "point": [
+    51.216743,
+    4.421585
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Antwerpen-Centraal, 27 Koningin Astridplein, Anvers",
+   "sig": "Gare d'Anvers-Central|51.21674|4.42159"
+  },
+  "an_zoo": {
+   "nom": "Zoo d'Anvers",
+   "quartier": "centraal",
+   "point": [
+    51.21644,
+    4.42342
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Maxi Zoo",
+    51.228315,
+    4.468462,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 3403,
+   "score": 0.5,
+   "etat": "à vérifier",
+   "raison": "écart de plus de 3 km",
+   "sig": "Zoo d'Anvers|51.21644|4.42342"
+  },
+  "an_elisabethzaal": {
+   "nom": "Koningin Elisabethzaal",
+   "quartier": "centraal",
+   "point": [
+    51.218181,
+    4.422397
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Koningin Elisabethzaal",
+    51.218181,
+    4.422397,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Koningin Elisabethzaal|51.21818|4.42240"
+  },
+  "an_opera": {
+   "nom": "Opera Antwerpen (Opera Ballet Vlaanderen)",
+   "quartier": "centraal",
+   "point": [
+    51.217088,
+    4.41519
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Campus Antwerpen - Opera",
+    51.219132,
+    4.414534,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 232,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Opera Antwerpen (Opera Ballet Vlaanderen)|51.21709|4.41519"
+  },
+  "an_operaplein": {
+   "nom": "Operaplein",
+   "quartier": "centraal",
+   "point": [
+    51.218147,
+    4.415656
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Operaplein",
+    51.217983,
+    4.415694,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 18,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Operaplein|51.21815|4.41566"
+  },
+  "an_stadspark": {
+   "nom": "Stadspark",
+   "quartier": "centraal",
+   "point": [
+    51.21248,
+    4.414368
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Stadspark",
+    51.21248,
+    4.414368,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Stadspark|51.21248|4.41437"
+  },
+  "an_elckerlyc": {
+   "nom": "Theater Elckerlyc",
+   "quartier": "centraal",
+   "point": [
+    51.214338,
+    4.412878
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Elckerlyc",
+    51.214338,
+    4.412878,
+    "nominatim",
+    ""
+   ],
+   "ecart_m": 0,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Theater Elckerlyc|51.21434|4.41288"
+  },
+  "an_oudbelgie": {
+   "nom": "Zaal Oud België",
+   "quartier": "centraal",
+   "point": [
+    51.218639,
+    4.414205
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Zaal Oud België",
+    51.218639,
+    4.414205,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Zaal Oud België|51.21864|4.41420"
+  },
+  "an_roma": {
+   "nom": "De Roma",
+   "quartier": "zurenborg",
+   "point": [
+    51.213388,
+    4.440014
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "De Roma",
+    51.213388,
+    4.440014,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "De Roma|51.21339|4.44001"
+  },
+  "an_dageraad": {
+   "nom": "Dageraadplaats",
+   "quartier": "zurenborg",
+   "point": [
+    51.207193,
+    4.430585
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Dageraadplaats",
+    51.207522,
+    4.430535,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 37,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Dageraadplaats|51.20719|4.43058"
+  },
+  "an_cogels": {
+   "nom": "Cogels-Osylei (maisons Art nouveau)",
+   "quartier": "zurenborg",
+   "point": [
+    51.204569,
+    4.43316
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Cogels-Osylei",
+    51.204569,
+    4.43316,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Cogels-Osylei (maisons Art nouveau)|51.20457|4.43316"
+  },
+  "an_trix": {
+   "nom": "Trix",
+   "quartier": "deurne",
+   "point": [
+    51.219578,
+    4.448373
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Trix",
+    51.219578,
+    4.448373,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Trix|51.21958|4.44837"
+  },
+  "an_afas": {
+   "nom": "AFAS Dome (ex-Sportpaleis)",
+   "quartier": "deurne",
+   "point": [
+    51.231837,
+    4.440906
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "AFAS Dome - Parking Vaart",
+    51.232059,
+    4.441816,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 68,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "AFAS Dome (ex-Sportpaleis)|51.23184|4.44091"
+  },
+  "an_lotto": {
+   "nom": "Lotto Arena",
+   "quartier": "deurne",
+   "point": [
+    51.23014,
+    4.441895
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Lotto Arena",
+    51.23014,
+    4.441895,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Lotto Arena|51.23014|4.44189"
+  },
+  "an_bosuil": {
+   "nom": "Stade du Bosuil (Royal Antwerp FC)",
+   "quartier": "deurne",
+   "point": [
+    51.23257,
+    4.471772
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Bosuilstadion, 54A Oude Bosuilbaan, Anvers",
+   "sig": "Stade du Bosuil (Royal Antwerp FC)|51.23257|4.47177"
+  },
+  "an_rivierenhof": {
+   "nom": "Parc du Rivierenhof",
+   "quartier": "deurne",
+   "point": [
+    51.215398,
+    4.470192
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Rivierenhof, Anvers",
+   "sig": "Parc du Rivierenhof|51.21540|4.47019"
+  },
+  "an_sterckshof": {
+   "nom": "Château Sterckshof",
+   "quartier": "deurne",
+   "point": [
+    51.214891,
+    4.462137
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Sterckshof, 160 Hooftvunderlei, Anvers",
+   "sig": "Château Sterckshof|51.21489|4.46214"
+  },
+  "an_boekenberg": {
+   "nom": "Parc Boekenberg",
+   "quartier": "deurne",
+   "point": [
+    51.19795,
+    4.462879
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Boekenbergpark, Anvers",
+   "sig": "Parc Boekenberg|51.19795|4.46288"
+  },
+  "an_desingel": {
+   "nom": "deSingel",
+   "quartier": "berchem",
+   "point": [
+    51.19316,
+    4.402963
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "deSingel",
+    51.19316,
+    4.402963,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "deSingel|51.19316|4.40296"
+  },
+  "an_expo": {
+   "nom": "Antwerp Expo",
+   "quartier": "berchem",
+   "point": [
+    51.190837,
+    4.398896
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Antwerp Expo",
+    51.190837,
+    4.398896,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Antwerp Expo|51.19084|4.39890"
+  },
+  "an_middelheim": {
+   "nom": "Middelheimmuseum (sculptures en plein air)",
+   "quartier": "berchem",
+   "point": [
+    51.180749,
+    4.409048
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Middelheimmuseum",
+    51.180749,
+    4.409048,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 319,
+   "score": 1.0,
+   "etat": "corrigé",
+   "ancien": [
+    51.181348,
+    4.41352
+   ],
+   "sig": "Middelheimmuseum (sculptures en plein air)|51.18075|4.40905"
+  },
+  "an_berchemstation": {
+   "nom": "Gare d'Anvers-Berchem",
+   "quartier": "berchem",
+   "point": [
+    51.199702,
+    4.432335
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Anvers-Berchem, Binnensingel, Anvers",
+   "sig": "Gare d'Anvers-Berchem|51.19970|4.43234"
+  },
+  "an_provinciehuis": {
+   "nom": "Provinciehuis Antwerpen",
+   "quartier": "berchem",
+   "point": [
+    51.19935,
+    4.41029
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Provinciehuis Antwerpen",
+    51.19935,
+    4.41029,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Provinciehuis Antwerpen|51.19935|4.41029"
+  },
+  "an_hofvanleysen": {
+   "nom": "Hof van Leysen",
+   "quartier": "berchem",
+   "point": [
+    51.19836,
+    4.400557
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Hof Van Leysen",
+    51.19836,
+    4.400557,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Hof van Leysen|51.19836|4.40056"
+  },
+  "an_spoornoord": {
+   "nom": "Park Spoor Noord",
+   "quartier": "nord",
+   "point": [
+    51.230029,
+    4.423527
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Park Spoor Noord",
+    51.230029,
+    4.423527,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Park Spoor Noord|51.23003|4.42353"
+  },
+  "an_annastrand": {
+   "nom": "Plage Sint-Anna (rive gauche)",
+   "quartier": "centre",
+   "point": [
+    51.235246,
+    4.39411
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Sint-Anna-Linkeroever",
+    51.223661,
+    4.386195,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 1401,
+   "score": 0.67,
+   "etat": "à vérifier",
+   "raison": "plusieurs lieux possibles",
+   "sig": "Plage Sint-Anna (rive gauche)|51.23525|4.39411"
+  },
+  "an_kattendijk": {
+   "nom": "Kattendijkdok",
+   "quartier": "eilandje",
+   "point": [
+    51.235571,
+    4.406953
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Kattendijkdok",
+    51.235571,
+    4.406953,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Kattendijkdok|51.23557|4.40695"
+  },
+  "an_schorre": {
+   "nom": "De Schorre (Boom)",
+   "quartier": "boom",
+   "point": [
+    51.089778,
+    4.384297
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Boom De Schorre",
+    51.089686,
+    4.375867,
+    "photon",
+    "Boom"
+   ],
+   "ecart_m": 589,
+   "score": 1.0,
+   "etat": "à vérifier",
+   "raison": "plusieurs lieux possibles",
+   "sig": "De Schorre (Boom)|51.08978|4.38430"
+  }
  }
 }
