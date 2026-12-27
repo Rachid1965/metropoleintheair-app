@@ -565,6 +565,30 @@
    "malasana",
    40.42692,
    -3.707737
+  ],
+  "md_ifema": [
+   "IFEMA Madrid – Recinto Ferial",
+   "sanblas",
+   40.466371,
+   -3.617214
+  ],
+  "md_cajamagica": [
+   "Caja Mágica",
+   "arganzuela",
+   40.371328,
+   -3.681809
+  ],
+  "md_gcr": [
+   "Galería de las Colecciones Reales",
+   "centro",
+   40.415657,
+   -3.715326
+  ],
+  "md_colon": [
+   "Plaza de Colón",
+   "salamanca",
+   40.425348,
+   -3.690513
   ]
  },
  "E": [
@@ -877,6 +901,104 @@
    "„Hamlet” (Shakespeare, voor het hele gezin vanaf 9 jaar, zaal Tirso de Molina)"
   ],
   [
+   "2026-12-27",
+   "",
+   "Marché de Noël de la Plaza Mayor (104 chalets)",
+   "md_plazamayor",
+   "gratuit",
+   1,
+   1,
+   "fete",
+   0,
+   "2026-12-31",
+   "Plaza Mayor Christmas market (104 stalls)",
+   "Kerstmarkt op de Plaza Mayor (104 kraampjes)"
+  ],
+  [
+   "2026-12-27",
+   "",
+   "« La Navideña » : marché de Noël, patinoire et maison du Père Noël (patinoire payante)",
+   "md_plazaespana",
+   "gratuit",
+   1,
+   1,
+   "fete",
+   0,
+   "2027-01-07",
+   "“La Navideña”: Christmas market, ice rink and Santa’s house (rink charged)",
+   "„La Navideña”: kerstmarkt, ijsbaan en huis van de Kerstman (ijsbaan betalend)"
+  ],
+  [
+   "2026-12-27",
+   "",
+   "Marché de Noël et patinoire de la place de Colón",
+   "md_colon",
+   "gratuit",
+   1,
+   1,
+   "fete",
+   0,
+   "2027-01-06",
+   "Christmas market and ice rink at Plaza de Colón",
+   "Kerstmarkt en ijsbaan op de Plaza de Colón"
+  ],
+  [
+   "2026-12-27",
+   "",
+   "Marché de Noël de Madrid Río, de Matadero au pont du Roi (10 h – 22 h)",
+   "md_matadero",
+   "gratuit",
+   1,
+   1,
+   "fete",
+   0,
+   "2027-01-07",
+   "Madrid Río Christmas market, from Matadero to Puente del Rey (10 am – 10 pm)",
+   "Kerstmarkt van Madrid Río, van Matadero tot de Puente del Rey (10 – 22 u)"
+  ],
+  [
+   "2026-12-27",
+   "",
+   "Marché de Noël et patinoire couverte devant le musée Reina Sofía",
+   "md_reinasofia",
+   "gratuit",
+   1,
+   1,
+   "fete",
+   0,
+   "2027-01-07",
+   "Christmas market and covered ice rink outside the Reina Sofía",
+   "Kerstmarkt en overdekte ijsbaan voor het Reina Sofía"
+  ],
+  [
+   "2026-12-27",
+   "",
+   "Feria Mercado de Artesanía, salon de l'artisanat sur le paseo de Recoletos (11 h – 21 h)",
+   "md_cibeles",
+   "",
+   0,
+   1,
+   "fete",
+   0,
+   "2026-12-30",
+   "Feria Mercado de Artesanía, crafts fair on Paseo de Recoletos (11 am – 9 pm)",
+   "Feria Mercado de Artesanía, ambachtsbeurs op de Paseo de Recoletos (11 – 21 u)"
+  ],
+  [
+   "2026-12-27",
+   "",
+   "Patinoire de Matadero (11 h – 21 h 30, fermée les 31/12 et 1/01)",
+   "md_matadero",
+   "dès 6,50 €",
+   0,
+   1,
+   "fete",
+   0,
+   "2027-01-06",
+   "Matadero ice rink (11 am – 9.30 pm, closed 31/12 and 1/01)",
+   "IJsbaan van Matadero (11 – 21.30 u, gesloten op 31/12 en 1/01)"
+  ],
+  [
    "2026-12-28",
    "13:30",
    "Voces para la convivencia (concert de Noël, place de Matadero)",
@@ -973,6 +1095,48 @@
    "",
    "“Intruso” (Ara Malikian, violin)",
    "„Intruso” (Ara Malikian, viool)"
+  ],
+  [
+   "2026-12-28",
+   "17:30",
+   "« Carillón de Navidad », spectacle de rue",
+   "md_plazaespana",
+   "gratuit",
+   1,
+   1,
+   "fete",
+   0,
+   "",
+   "“Carillón de Navidad”, street show",
+   "„Carillón de Navidad”, straatvoorstelling"
+  ],
+  [
+   "2026-12-28",
+   "18:30",
+   "« Carillón de Navidad », spectacle de rue",
+   "md_plazaespana",
+   "gratuit",
+   1,
+   1,
+   "fete",
+   0,
+   "",
+   "“Carillón de Navidad”, street show",
+   "„Carillón de Navidad”, straatvoorstelling"
+  ],
+  [
+   "2026-12-28",
+   "20:30",
+   "« Carillón de Navidad », spectacle de rue",
+   "md_plazaespana",
+   "gratuit",
+   1,
+   1,
+   "fete",
+   0,
+   "",
+   "“Carillón de Navidad”, street show",
+   "„Carillón de Navidad”, straatvoorstelling"
   ],
   [
    "2026-12-29",
@@ -1087,6 +1251,48 @@
    "‘En el viento’ (Corral de García, Canal Teatralia Kerst)"
   ],
   [
+   "2026-12-29",
+   "13:00",
+   "« Carillón de Navidad », spectacle de rue",
+   "md_daoiz",
+   "gratuit",
+   1,
+   1,
+   "fete",
+   0,
+   "",
+   "“Carillón de Navidad”, street show",
+   "„Carillón de Navidad”, straatvoorstelling"
+  ],
+  [
+   "2026-12-29",
+   "17:00",
+   "« Carillón de Navidad », spectacle de rue",
+   "md_daoiz",
+   "gratuit",
+   1,
+   1,
+   "fete",
+   0,
+   "",
+   "“Carillón de Navidad”, street show",
+   "„Carillón de Navidad”, straatvoorstelling"
+  ],
+  [
+   "2026-12-29",
+   "18:00",
+   "« Carillón de Navidad », spectacle de rue",
+   "md_daoiz",
+   "gratuit",
+   1,
+   1,
+   "fete",
+   0,
+   "",
+   "“Carillón de Navidad”, street show",
+   "„Carillón de Navidad”, straatvoorstelling"
+  ],
+  [
    "2026-12-30",
    "13:30",
    "Folkids (concert de Noël, place de Matadero)",
@@ -1185,6 +1391,20 @@
    "‘En el viento’ (Corral de García, Canal Teatralia Kerst)"
   ],
   [
+   "2026-12-30",
+   "",
+   "« Preúvas » : répétition des douze coups de minuit à la Puerta del Sol (accès contrôlé, places limitées)",
+   "md_sol",
+   "gratuit",
+   1,
+   0,
+   "fete",
+   0,
+   "",
+   "“Preúvas”: rehearsal of the twelve midnight chimes at Puerta del Sol (controlled access, limited space)",
+   "„Preúvas”: generale van de twaalf klokslagen op de Puerta del Sol (gecontroleerde toegang, beperkt aantal plaatsen)"
+  ],
+  [
    "2026-12-31",
    "12:00",
    "Neuvième symphonie de Beethoven (Orquesta Clásica Santa Cecilia)",
@@ -1225,6 +1445,20 @@
    "",
    "San Silvestre Vallecana: international race",
    "San Silvestre Vallecana: internationale wedstrijd"
+  ],
+  [
+   "2026-12-31",
+   "",
+   "Les douze coups de minuit et les douze raisins à la Puerta del Sol (accès contrôlé, places limitées)",
+   "md_sol",
+   "gratuit",
+   1,
+   0,
+   "fete",
+   0,
+   "",
+   "The twelve midnight chimes and twelve grapes at Puerta del Sol (controlled access, limited space)",
+   "De twaalf klokslagen en de twaalf druiven op de Puerta del Sol (gecontroleerde toegang, beperkt aantal plaatsen)"
   ],
   [
    "2027-01-01",
@@ -1536,7 +1770,7 @@
   ],
   [
    "2027-01-05",
-   "",
+   "18:00",
    "Cavalcade des Rois mages : de la place San Juan de la Cruz à Cibeles",
    "md_sjc",
    "gratuit",
@@ -2683,6 +2917,20 @@
    "Kariatides (Inverfest, concert)"
   ],
   [
+   "2027-01-23",
+   "10:00",
+   "FITUR, salon international du tourisme : journées grand public",
+   "md_ifema",
+   "",
+   0,
+   1,
+   "fete",
+   0,
+   "2027-01-24",
+   "FITUR, international tourism fair: public days",
+   "FITUR, internationale toerismebeurs: publieksdagen"
+  ],
+  [
    "2027-01-24",
    "11:30",
    "Orchestre national d'Espagne : Kristiina Poska, Tabea Zimmermann (Hindemith, Mendelssohn)",
@@ -3311,6 +3559,20 @@
    "",
    "La Pantera (concert)",
    "La Pantera (concert)"
+  ],
+  [
+   "2027-02-01",
+   "09:00",
+   "Madrid Fusión, congrès international de gastronomie (25e édition)",
+   "md_ifema",
+   "",
+   0,
+   0,
+   "fete",
+   0,
+   "2027-02-03",
+   "Madrid Fusión, international gastronomy summit (25th edition)",
+   "Madrid Fusión, internationaal gastronomiecongres (25e editie)"
   ],
   [
    "2027-02-02",
@@ -5075,6 +5337,20 @@
    "",
    "Lorena Álvarez (Inverfest, concert)",
    "Lorena Álvarez (Inverfest, concert)"
+  ],
+  [
+   "2027-03-05",
+   "15:00",
+   "ARCOmadrid, foire internationale d’art contemporain : journées grand public",
+   "md_ifema",
+   "dès 30 €",
+   0,
+   0,
+   "expo",
+   0,
+   "2027-03-07",
+   "ARCOmadrid, international contemporary art fair: public days",
+   "ARCOmadrid, internationale beurs voor hedendaagse kunst: publieksdagen"
   ],
   [
    "2027-03-06",
@@ -6953,6 +7229,20 @@
    "„Norma” (Bellini, opera)"
   ],
   [
+   "2027-04-19",
+   "",
+   "Tennis : Mutua Madrid Open",
+   "md_cajamagica",
+   "",
+   0,
+   0,
+   "sport",
+   0,
+   "2027-05-02",
+   "Tennis: Mutua Madrid Open",
+   "Tennis: Mutua Madrid Open"
+  ],
+  [
    "2027-04-20",
    "19:30",
    "« Norma » (Bellini, opéra)",
@@ -7175,6 +7465,20 @@
    "2027-06-08",
    "“Orlando” (Virginia Woolf, directed by Marta Pazos)",
    "‘Orlando’ (Virginia Woolf, regie Marta Pazos)"
+  ],
+  [
+   "2027-04-25",
+   "",
+   "Marathon et semi-marathon de Madrid (Zurich Rock ’n’ Roll Running Series), arrivée sur la Castellana",
+   "md_colon",
+   "",
+   0,
+   0,
+   "sport",
+   0,
+   "",
+   "Madrid Marathon and Half Marathon (Zurich Rock ’n’ Roll Running Series), finish on the Castellana",
+   "Marathon en halve marathon van Madrid (Zurich Rock ’n’ Roll Running Series), finish op de Castellana"
   ],
   [
    "2027-04-26",
@@ -8365,6 +8669,20 @@
    "",
    "Spanish National Orchestra: Kent Nagano, Emanuel Ax (Mozart, Brahms)",
    "Spaans Nationaal Orkest: Kent Nagano, Emanuel Ax (Mozart, Brahms)"
+  ],
+  [
+   "2027-06-05",
+   "",
+   "Football : finale de la Ligue des champions",
+   "md_metropolitano",
+   "",
+   0,
+   0,
+   "sport",
+   0,
+   "",
+   "Football: UEFA Champions League final",
+   "Voetbal: finale van de Champions League"
   ],
   [
    "2027-06-06",
@@ -9627,6 +9945,20 @@
    "Ultraligera (concert)"
   ],
   [
+   "2027-09-10",
+   "",
+   "Formule 1 : Grand Prix d’Espagne sur le circuit Madring",
+   "md_ifema",
+   "",
+   0,
+   0,
+   "sport",
+   0,
+   "2027-09-12",
+   "Formula 1: Spanish Grand Prix at the Madring circuit",
+   "Formule 1: Grand Prix van Spanje op het circuit Madring"
+  ],
+  [
    "2027-09-17",
    "",
    "Dellafuente (concert)",
@@ -10337,6 +10669,17 @@
    "spec",
    0,
    ""
+  ],
+  [
+   "Les illuminations de Noël dans les 21 districts de Madrid (plus de 14 millions de LED).",
+   "md_sol",
+   "tous les soirs dès 18 h, jusqu'à minuit (1 h le vendredi et le samedi, 3 h les 24/12 et 5/01, 6 h le 31/12)",
+   "gratuit",
+   1,
+   1,
+   "fete",
+   0,
+   "2027-01-06"
   ]
  ],
  "X": [
@@ -10479,6 +10822,69 @@
    "jusqu'au 3 janvier 2027",
    1,
    "2027-01-03"
+  ],
+  [
+   "« Femmes artistes : itinéraires préraphaélites (1850-1914) » à la Fundación MAPFRE.",
+   "md_mapfre",
+   "jusqu'au 10 janvier 2027",
+   0,
+   "2027-01-10"
+  ],
+  [
+   "« L'autre visage de l'avant-garde » à la Fundación MAPFRE.",
+   "md_mapfre",
+   "jusqu'au 10 janvier 2027",
+   0,
+   "2027-01-10"
+  ],
+  [
+   "« Minor White » (photographie) à la Fundación MAPFRE.",
+   "md_mapfre",
+   "jusqu'au 10 janvier 2027",
+   0,
+   "2027-01-10"
+  ],
+  [
+   "« Sargent et sa vision de l'Espagne. Au-delà des clichés » à la Fundación MAPFRE.",
+   "md_mapfre",
+   "du 11 février 2027 au 16 mai 2027",
+   0,
+   "2027-05-16"
+  ],
+  [
+   "« L'Espagne noire. Darío de Regoyos et José Gutiérrez Solana » à la Fundación MAPFRE.",
+   "md_mapfre",
+   "du 11 février 2027 au 16 mai 2027",
+   0,
+   "2027-05-16"
+  ],
+  [
+   "« American Images », photographies de Dana Lixenberg, à la Fundación MAPFRE.",
+   "md_mapfre",
+   "du 11 février 2027 au 16 mai 2027",
+   0,
+   "2027-05-16"
+  ],
+  [
+   "« Merveilles insolites. Curiosités et raretés des collections royales » à la Galería de las Colecciones Reales.",
+   "md_gcr",
+   "jusqu'au 28 mars 2027",
+   0,
+   "2027-03-28"
+  ],
+  [
+   "« Miniatures » à la Galería de las Colecciones Reales.",
+   "md_gcr",
+   "jusqu'au 28 mars 2027",
+   0,
+   "2027-03-28"
+  ],
+  [
+   "« Interior Berlanga. Cine, vida y humor » à CaixaForum Madrid.",
+   "md_caixaforum",
+   "jusqu'au 23 mai 2027",
+   0,
+   "2027-05-23"
   ]
  ],
  "R": {
@@ -10616,7 +11022,7 @@
    "centro",
    "La cavalcade des Rois mages",
    "Le soir du 5 janvier, les Rois mages défilent de la place San Juan de la Cruz jusqu'à Cibeles par la Castellana et le paseo de Recoletos ; d'autres cavalcades parcourent les quartiers du 2 au 5 janvier.",
-   "mardi 5/01 · en fin d'après-midi · gratuit",
+   "mardi 5/01 · départ à 18 h · gratuit",
    1,
    "2027-01-05"
   ],
@@ -10667,6 +11073,30 @@
    "du 7/01 au 18/03",
    0,
    "2027-03-18"
+  ],
+  [
+   "arganzuela",
+   "Le Mutua Madrid Open",
+   "Le grand tournoi de tennis de Madrid réunit les meilleurs joueurs et joueuses du monde sur la terre battue de la Caja Mágica.",
+   "du 19/04 au 2/05",
+   0,
+   "2027-05-02"
+  ],
+  [
+   "sanblas",
+   "La finale de la Ligue des champions au Metropolitano",
+   "Le stade de l'Atlético de Madrid accueille la finale de la Ligue des champions, pour la deuxième fois après 2019.",
+   "samedi 5/06",
+   0,
+   "2027-06-05"
+  ],
+  [
+   "sanblas",
+   "ARCOmadrid",
+   "La grande foire d'art contemporain de Madrid, à IFEMA ; ouverte au public du vendredi après-midi au dimanche.",
+   "du 5 au 7/03 · dès 30 €",
+   0,
+   "2027-03-07"
   ]
  ],
  "LA": [
@@ -10686,7 +11116,7 @@
   "Édition en français · aussi en English et Nederlands"
  ],
  "lead": "Une première sélection de rendez-vous publics à Madrid : saison du Teatro Real et du Teatro de la Zarzuela, concerts de l'Orchestre national au Auditorio Nacional, danse à Matadero, Noël et cavalcade des Rois, grands musées, matchs du Real Madrid et de l'Atlético, Mad Cool en juillet. La sélection s'étoffe chaque jour.",
- "src": "Dates, heures et tarifs relevés le 27/12/2026 auprès du Teatro Real (billetterie officielle et programme de saison), du Teatro de la Zarzuela (brochure et tarifs de la saison 2026-27), de l'Orquesta y Coro Nacionales de España (livre de saison), du Centro Dramático Nacional, des Teatros del Canal (Comunidad de Madrid), du Movistar Arena, du Palacio Vistalegre, de la salle La Riviera, de la Ville de Madrid (programme de Noël 2026-2027, saison 2027 du Centro Danza Matadero, calendrier officiel des jours fériés 2027), des musées du Prado, Thyssen-Bornemisza et Reina Sofía, de LaLiga, du Real Madrid, de l'Atlético de Madrid et du Rayo Vallecano, de la Compañía Nacional de Teatro Clásico (programme de la saison 2026-27), du festival Inverfest (programmation officielle), de Stage Entertainment (El Rey León), du Guide Michelin ; Mad Cool d'après la presse (La Ganzúa). Coordonnées : OpenStreetMap et datos.madrid.es. Vérifiez avant de vous déplacer.",
+ "src": "Dates, heures et tarifs relevés le 27/12/2026 auprès du Teatro Real (billetterie officielle et programme de saison), du Teatro de la Zarzuela (brochure et tarifs de la saison 2026-27), de l'Orquesta y Coro Nacionales de España (livre de saison), du Centro Dramático Nacional, des Teatros del Canal (Comunidad de Madrid), du Movistar Arena, du Palacio Vistalegre, de la salle La Riviera, de la Ville de Madrid (programme de Noël 2026-2027, saison 2027 du Centro Danza Matadero, calendrier officiel des jours fériés 2027), des musées du Prado, Thyssen-Bornemisza et Reina Sofía, de LaLiga, du Real Madrid, de l'Atlético de Madrid et du Rayo Vallecano, de la Compañía Nacional de Teatro Clásico (programme de la saison 2026-27), du festival Inverfest (programmation officielle), de Stage Entertainment (El Rey León), du Guide Michelin ; Mad Cool d'après la presse (La Ganzúa). Coordonnées : OpenStreetMap et datos.madrid.es. Vérifiez avant de vous déplacer. Compléments du 27/12/2026 au soir : Ville de Madrid (diario.madrid.es : marchés de Noël, Noël en famille ; madrid.es), IFEMA (FITUR, ARCOmadrid, Madrid Fusión, calendrier 2027), Fundación MAPFRE, Patrimonio Nacional (billetterie de la Galería de las Colecciones Reales), UEFA (finale 2027), mutuamadridopen.com, LaLiga.",
  "note": "Édition de Madrid lancée le 27/12/2026 : la sélection s'étoffe chaque jour.",
  "dt": false,
  "meta": {
