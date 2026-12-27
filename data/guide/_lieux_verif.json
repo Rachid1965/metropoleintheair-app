@@ -4547,6 +4547,26 @@
    "score": 1.0,
    "etat": "ok",
    "sig": "Archives nationales du monde du travail|50.69000|3.17897"
+  },
+  "hommelet": {
+   "nom": "Comité de quartier de l'Hommelet",
+   "quartier": "roubaix",
+   "point": [
+    50.696186,
+    3.186943
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Comité de Quartier de l'Hommelet",
+    50.69621,
+    3.187079,
+    "photon",
+    "Roubaix"
+   ],
+   "ecart_m": 10,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Comité de quartier de l'Hommelet|50.69619|3.18694"
   }
  },
  "londres": {
