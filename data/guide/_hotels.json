@@ -3067,5 +3067,50 @@
     ]
    ]
   }
+ },
+ "anvers": {
+  "mois": "2026-12",
+  "C": {
+   "centre": [
+    [
+     "Hotel De Witte Lelie",
+     "Keizerstraat 16-18",
+     "Petit hôtel de dix chambres dans le centre historique. Une Clef Michelin.",
+     "Small ten-room hotel in the historic centre. One Michelin Key.",
+     "Klein hotel met tien kamers in het historisch centrum. Eén Michelin-sleutel.",
+     "Kleines Hotel mit zehn Zimmern im historischen Zentrum. Ein Michelin-Schlüssel.",
+     "Pequeño hotel de diez habitaciones en el centro histórico. Una Llave Michelin.",
+     51.221664,
+     4.40672,
+     ""
+    ],
+    [
+     "Hotel Flora",
+     "Korte Nieuwstraat 12",
+     "Sept chambres près de la Grote Markt, réservé aux adultes. Une Clef Michelin.",
+     "Seven rooms near the Grote Markt, adults only. One Michelin Key.",
+     "Zeven kamers vlak bij de Grote Markt, enkel voor volwassenen. Eén Michelin-sleutel.",
+     "Sieben Zimmer nahe dem Grote Markt, nur für Erwachsene. Ein Michelin-Schlüssel.",
+     "Siete habitaciones cerca de la Grote Markt, solo para adultos. Una Llave Michelin.",
+     51.220466,
+     4.403412,
+     ""
+    ]
+   ],
+   "meir": [
+    [
+     "Botanic Sanctuary Antwerp",
+     "Leopoldstraat 26",
+     "108 chambres près du quartier des théâtres. Deux Clefs Michelin.",
+     "108 rooms near the theatre district. Two Michelin Keys.",
+     "108 kamers vlak bij de Theaterbuurt. Twee Michelin-sleutels.",
+     "108 Zimmer nahe dem Theaterviertel. Zwei Michelin-Schlüssel.",
+     "108 habitaciones cerca del barrio de los teatros. Dos Llaves Michelin.",
+     51.213483,
+     4.405346,
+     ""
+    ]
+   ]
+  }
  }
 }
