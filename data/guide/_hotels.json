@@ -2610,5 +2610,166 @@
     ]
    ]
   }
+ },
+ "barcelone": {
+  "mois": "2026-12",
+  "C": {
+   "ciutatvella": [
+    [
+     "Hotel Neri",
+     "Carrer de Sant Sever, 5",
+     "Dans un palais médiéval du quartier gothique. Une Clef Michelin.",
+     "In a medieval palace in the Gothic Quarter. One Michelin Key.",
+     "In een middeleeuws paleis in de Gotische wijk. Eén Michelin-sleutel.",
+     "In einem mittelalterlichen Palast im Gotischen Viertel. Ein Michelin-Schlüssel.",
+     "En un palacio medieval del Barrio Gótico. Una Llave Michelin.",
+     41.383172,
+     2.175393,
+     ""
+    ],
+    [
+     "Mercer Barcelona",
+     "Carrer de Lledó, 7",
+     "Dans le quartier gothique. Une Clef Michelin.",
+     "In the Gothic Quarter. One Michelin Key.",
+     "In de Gotische wijk. Eén Michelin-sleutel.",
+     "Im Gotischen Viertel. Ein Michelin-Schlüssel.",
+     "En el Barrio Gótico. Una Llave Michelin.",
+     41.382581,
+     2.178966,
+     ""
+    ],
+    [
+     "The Wittmore",
+     "Carrer de Riudarenes",
+     "Dans une ruelle du quartier gothique. Une Clef Michelin.",
+     "In a Gothic Quarter side street. One Michelin Key.",
+     "In een steegje van de Gotische wijk. Eén Michelin-sleutel.",
+     "In einer Gasse des Gotischen Viertels. Ein Michelin-Schlüssel.",
+     "En un callejón del Barrio Gótico. Una Llave Michelin.",
+     41.380967,
+     2.179585,
+     ""
+    ],
+    [
+     "Antiga Casa Buenavista",
+     "Ronda de Sant Antoni",
+     "À la lisière du Raval. Une Clef Michelin.",
+     "On the edge of the Raval. One Michelin Key.",
+     "Aan de rand van de Raval. Eén Michelin-sleutel.",
+     "Am Rand des Raval. Ein Michelin-Schlüssel.",
+     "En el límite del Raval. Una Llave Michelin.",
+     41.383888,
+     2.164011,
+     ""
+    ]
+   ],
+   "eixample": [
+    [
+     "Mandarin Oriental Barcelona",
+     "Passeig de Gràcia, 38-40",
+     "Dans une ancienne banque du Passeig de Gràcia, avec spa et piscine sur le toit. Deux Clefs Michelin.",
+     "In a former bank on Passeig de Gràcia, with spa and rooftop pool. Two Michelin Keys.",
+     "In een voormalige bank aan de Passeig de Gràcia, met spa en zwembad op het dak. Twee Michelin-sleutels.",
+     "In einer ehemaligen Bank am Passeig de Gràcia, mit Spa und Pool auf dem Dach. Zwei Michelin-Schlüssel.",
+     "En un antiguo banco del Paseo de Gracia, con spa y piscina en la azotea. Dos Llaves Michelin.",
+     41.391381,
+     2.166914,
+     ""
+    ],
+    [
+     "Monument Hotel",
+     "Passeig de Gràcia, 75",
+     "Sur le Passeig de Gràcia. Une Clef Michelin.",
+     "On Passeig de Gràcia. One Michelin Key.",
+     "Aan de Passeig de Gràcia. Eén Michelin-sleutel.",
+     "Am Passeig de Gràcia. Ein Michelin-Schlüssel.",
+     "En el Paseo de Gracia. Una Llave Michelin.",
+     41.393757,
+     2.162242,
+     ""
+    ],
+    [
+     "Almanac Barcelona",
+     "Gran Via de les Corts Catalanes, 619-621",
+     "Sur la Gran Via, dans le Quadrat d'Or. Une Clef Michelin.",
+     "On the Gran Via, in the Quadrat d'Or. One Michelin Key.",
+     "Aan de Gran Via, in de Quadrat d'Or. Eén Michelin-sleutel.",
+     "An der Gran Via, im Quadrat d'Or. Ein Michelin-Schlüssel.",
+     "En la Gran Via, en el Quadrat d'Or. Una Llave Michelin.",
+     41.390753,
+     2.169413,
+     ""
+    ],
+    [
+     "The One Barcelona",
+     "Carrer de Pau Claris",
+     "Dans le Quadrat d'Or de l'Eixample. Une Clef Michelin.",
+     "In the Quadrat d'Or of the Eixample. One Michelin Key.",
+     "In de Quadrat d'Or van de Eixample. Eén Michelin-sleutel.",
+     "Im Quadrat d'Or des Eixample. Ein Michelin-Schlüssel.",
+     "En el Quadrat d'Or del Ensanche. Una Llave Michelin.",
+     41.396214,
+     2.162962,
+     ""
+    ]
+   ],
+   "montjuic": [
+    [
+     "Hotel Miramar Barcelona",
+     "Montjuïc",
+     "Sur la colline de Montjuïc, face au port. Une Clef Michelin.",
+     "On Montjuïc hill, overlooking the port. One Michelin Key.",
+     "Op de heuvel Montjuïc, met uitzicht op de haven. Eén Michelin-sleutel.",
+     "Auf dem Montjuïc, mit Blick auf den Hafen. Ein Michelin-Schlüssel.",
+     "En la montaña de Montjuïc, frente al puerto. Una Llave Michelin.",
+     41.370272,
+     2.171469,
+     ""
+    ]
+   ],
+   "poblenou": [
+    [
+     "Hotel Arts Barcelona",
+     "Avinguda del Litoral",
+     "Tour face à la mer, près du Port Olímpic. Une Clef Michelin.",
+     "Seafront tower near the Port Olímpic. One Michelin Key.",
+     "Toren aan zee, bij de Port Olímpic. Eén Michelin-sleutel.",
+     "Turm am Meer, nahe dem Port Olímpic. Ein Michelin-Schlüssel.",
+     "Torre frente al mar, junto al Port Olímpic. Una Llave Michelin.",
+     41.386891,
+     2.196222,
+     ""
+    ]
+   ],
+   "sarria": [
+    [
+     "ABaC Restaurant & Hotel",
+     "Avinguda del Tibidabo, 1",
+     "Au pied du Tibidabo. Une Clef Michelin.",
+     "At the foot of Tibidabo. One Michelin Key.",
+     "Aan de voet van de Tibidabo. Eén Michelin-sleutel.",
+     "Am Fuß des Tibidabo. Ein Michelin-Schlüssel.",
+     "Al pie del Tibidabo. Una Llave Michelin.",
+     41.410444,
+     2.136539,
+     ""
+    ]
+   ],
+   "horta": [
+    [
+     "METT Barcelona",
+     "Carretera del Tibidabo, 83",
+     "Sur les hauteurs de Collserola. Une Clef Michelin.",
+     "In the Collserola hills. One Michelin Key.",
+     "In de heuvels van Collserola. Eén Michelin-sleutel.",
+     "In den Hügeln von Collserola. Ein Michelin-Schlüssel.",
+     "En las alturas de Collserola. Una Llave Michelin.",
+     41.42541,
+     2.120711,
+     ""
+    ]
+   ]
+  }
  }
 }
