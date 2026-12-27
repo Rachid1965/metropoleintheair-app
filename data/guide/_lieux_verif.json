@@ -22128,8 +22128,8 @@
    "nom": "nhow Marseille",
    "quartier": "corniche",
    "point": [
-    43.28156,
-    5.35392
+    43.26856,
+    5.36965
    ],
    "vu": "2026-12-27",
    "osm": [
@@ -22139,11 +22139,10 @@
     "photon",
     "Marseille"
    ],
-   "ecart_m": 1926,
+   "ecart_m": 0,
    "score": 0.5,
-   "etat": "à vérifier",
-   "raison": "nom approchant seulement",
-   "sig": "nhow Marseille|43.28156|5.35392"
+   "etat": "ok",
+   "sig": "nhow Marseille|43.26856|5.36965"
   }
  }
 }
