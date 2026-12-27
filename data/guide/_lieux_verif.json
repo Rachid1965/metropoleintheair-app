@@ -29208,6 +29208,26 @@
    "etat": "à vérifier",
    "raison": "plusieurs lieux possibles",
    "sig": "De Schorre (Boom)|51.08978|4.38430"
+  },
+  "an_scheldekaaien": {
+   "nom": "Quais de l'Escaut – Sint-Michielskaai",
+   "quartier": "zuid",
+   "point": [
+    51.214447,
+    4.392227
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Sint-Michielskaai",
+    51.214447,
+    4.392227,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Quais de l'Escaut – Sint-Michielskaai|51.21445|4.39223"
   }
  }
 }
