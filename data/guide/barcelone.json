@@ -483,9 +483,47 @@
    "lescorts",
    41.380032,
    2.120089
+  ],
+  "bc_rcde": [
+   "RCDE Stadium (Cornellà-El Prat)",
+   "hospitalet",
+   41.347857,
+   2.07563
+  ],
+  "bc_mollfusta": [
+   "Moll de la Fusta (Port Vell)",
+   "ciutatvella",
+   41.378824,
+   2.180272
+  ],
+  "bc_picassopg": [
+   "Passeig de Picasso",
+   "ciutatvella",
+   41.386337,
+   2.184861
+  ],
+  "bc_santantoni": [
+   "Mercat de Sant Antoni",
+   "esquerra",
+   41.378625,
+   2.162049
   ]
  },
  "E": [
+  [
+   "2026-12-27",
+   "11:00",
+   "Patinoire de Noël du Port (glace synthétique), tous les jours 11 h – 23 h",
+   "bc_mollfusta",
+   "8,50 € (12 min)",
+   0,
+   1,
+   "sport",
+   0,
+   "2027-01-06",
+   "Port Christmas ice rink (synthetic ice), daily 11 am – 11 pm",
+   "Kerstijsbaan in de haven (kunstijs), dagelijks 11–23 uur"
+  ],
   [
    "2026-12-27",
    "17:00",
@@ -499,6 +537,20 @@
    "",
    "“Kaamos”, Anna Rubirola (family show)",
    "„Kaamos”, Anna Rubirola (familievoorstelling)"
+  ],
+  [
+   "2026-12-27",
+   "21:00",
+   "Basket : Barça – Real Madrid (Liga ACB)",
+   "bc_palaublaugrana",
+   "",
+   0,
+   0,
+   "sport",
+   0,
+   "",
+   "Basketball: Barça v Real Madrid (Liga ACB)",
+   "Basketbal: Barça – Real Madrid (Liga ACB)"
   ],
   [
    "2026-12-27",
@@ -631,7 +683,7 @@
    "",
    "« L'hostal de les tres Camèlies » (théâtre)",
    "bc_tnc",
-   "",
+   "34 €",
    0,
    0,
    "spec",
@@ -867,6 +919,20 @@
   [
    "2026-12-28",
    "",
+   "Patinoire du Tibidabo, plaça dels Somnis (les 28, 29, 30/12 et du 2 au 5/01)",
+   "bc_tibidabo",
+   "5 € en plus de l'entrée du parc",
+   0,
+   1,
+   "sport",
+   0,
+   "2027-01-05",
+   "Tibidabo ice rink, Plaça dels Somnis (28, 29, 30 Dec and 2–5 Jan)",
+   "IJsbaan van Tibidabo, Plaça dels Somnis (28, 29, 30/12 en 2–5/01)"
+  ],
+  [
+   "2026-12-28",
+   "",
    "Soulful Christmas (concert)",
    "bc_poliorama",
    "",
@@ -1062,6 +1128,20 @@
   ],
   [
    "2026-12-31",
+   "23:50",
+   "Fête officielle du Nouvel An : musique, feu d'artifice et drones, avinguda de la Reina Maria Cristina (jusqu'à 0 h 10)",
+   "bc_fontmagica",
+   "gratuit",
+   1,
+   1,
+   "fete",
+   0,
+   "",
+   "Official New Year's Eve show: music, fireworks and drones, Avinguda de la Reina Maria Cristina (until 12.10 am)",
+   "Officieel oudejaarsfeest: muziek, vuurwerk en drones, Avinguda de la Reina Maria Cristina (tot 0.10 uur)"
+  ],
+  [
+   "2026-12-31",
    "",
    "Réveillon du Nouvel An aux Razzmatazz Clubs",
    "bc_razzmatazz",
@@ -1115,6 +1195,20 @@
    "",
    "“La bohème” by Puccini (opera)",
    "„La bohème” van Puccini (opera)"
+  ],
+  [
+   "2027-01-02",
+   "21:00",
+   "RCD Espanyol – FC Barcelone (Liga, derby)",
+   "bc_rcde",
+   "",
+   0,
+   0,
+   "sport",
+   0,
+   "",
+   "RCD Espanyol v FC Barcelona (LaLiga, derby)",
+   "RCD Espanyol – FC Barcelona (Liga, derby)"
   ],
   [
    "2027-01-02",
@@ -1227,6 +1321,62 @@
    "",
    "“La bohème” by Puccini (opera)",
    "„La bohème” van Puccini (opera)"
+  ],
+  [
+   "2027-01-03",
+   "",
+   "Entrée gratuite toute la journée au MNAC (1er dimanche du mois)",
+   "bc_mnac",
+   "gratuit",
+   1,
+   1,
+   "expo",
+   0,
+   "",
+   "Free admission all day at the MNAC (first Sunday of the month)",
+   "Gratis toegang de hele dag in MNAC (eerste zondag van de maand)"
+  ],
+  [
+   "2027-01-03",
+   "",
+   "Entrée gratuite toute la journée au Museu Etnològic i de Cultures del Món (1er dimanche du mois)",
+   "bc_etnologic",
+   "gratuit",
+   1,
+   1,
+   "expo",
+   0,
+   "",
+   "Free admission all day at Museu Etnològic i de Cultures del Món (first Sunday of the month)",
+   "Gratis toegang de hele dag in Museu Etnològic i de Cultures del Món (eerste zondag van de maand)"
+  ],
+  [
+   "2027-01-03",
+   "",
+   "Entrée gratuite toute la journée au Museu Frederic Marès (1er dimanche du mois)",
+   "bc_mares",
+   "gratuit",
+   1,
+   1,
+   "expo",
+   0,
+   "",
+   "Free admission all day at Museu Frederic Marès (first Sunday of the month)",
+   "Gratis toegang de hele dag in Museu Frederic Marès (eerste zondag van de maand)"
+  ],
+  [
+   "2027-01-03",
+   "",
+   "Entrée gratuite toute la journée au Museu del Disseny (1er dimanche du mois)",
+   "bc_disseny",
+   "gratuit",
+   1,
+   1,
+   "expo",
+   0,
+   "",
+   "Free admission all day at Museu del Disseny (first Sunday of the month)",
+   "Gratis toegang de hele dag in Museu del Disseny (eerste zondag van de maand)"
   ],
   [
    "2027-01-03",
@@ -1367,6 +1517,20 @@
    "",
    "“Nallar” (family show)",
    "„Nallar” (familievoorstelling)"
+  ],
+  [
+   "2027-01-06",
+   "",
+   "Basket : Barça – Beşiktaş (EuroLigue)",
+   "bc_palaublaugrana",
+   "",
+   0,
+   0,
+   "sport",
+   0,
+   "",
+   "Basketball: Barça v Beşiktaş (EuroLeague)",
+   "Basketbal: Barça – Beşiktaş (EuroLeague)"
   ],
   [
    "2027-01-07",
@@ -1667,7 +1831,7 @@
    "",
    "« La Ràbia », Josep Julien (théâtre)",
    "bc_tnc",
-   "",
+   "24 €",
    0,
    0,
    "spec",
@@ -1717,6 +1881,20 @@
    "",
    "“…i les idees volen!”, Animal Religion (family show)",
    "„…i les idees volen!”, Animal Religion (familievoorstelling)"
+  ],
+  [
+   "2027-01-10",
+   "16:15",
+   "RCD Espanyol – Real Betis (Liga)",
+   "bc_rcde",
+   "",
+   0,
+   0,
+   "sport",
+   0,
+   "",
+   "RCD Espanyol v Real Betis (LaLiga)",
+   "RCD Espanyol – Real Betis (Liga)"
   ],
   [
    "2027-01-10",
@@ -1919,7 +2097,7 @@
    "",
    "« Roig i violeta », Daniela Feixas et Magda Puyo (théâtre)",
    "bc_tnc",
-   "",
+   "28 €",
    0,
    0,
    "spec",
@@ -2476,6 +2654,20 @@
   ],
   [
    "2027-01-23",
+   "10:30",
+   "Cavalcade des Tres Tombs de Sant Antoni : chevaux et attelages, bénédiction des animaux (date selon la règle de la Ville, à confirmer)",
+   "bc_santantoni",
+   "gratuit",
+   1,
+   1,
+   "fete",
+   0,
+   "",
+   "Tres Tombs parade in Sant Antoni: horses and carriages, blessing of the animals (date according to the City rule, to be confirmed)",
+   "Tres Tombs-optocht in Sant Antoni: paarden en koetsen, zegening van de dieren (datum volgens de regel van de Stad, te bevestigen)"
+  ],
+  [
+   "2027-01-23",
    "18:30",
    "Pop-rock symphonique (Orquestra Simfònica del Vallès et Cor de Teatre)",
    "bc_palau",
@@ -2699,6 +2891,20 @@
    "Jalezz (concert)"
   ],
   [
+   "2027-01-24",
+   "",
+   "RCD Espanyol – Villarreal CF (Liga)",
+   "bc_rcde",
+   "",
+   0,
+   0,
+   "sport",
+   0,
+   "",
+   "RCD Espanyol v Villarreal CF (LaLiga)",
+   "RCD Espanyol – Villarreal CF (Liga)"
+  ],
+  [
    "2027-01-25",
    "20:00",
    "Deutsche Radio Philharmonie et Josep Pons : Wagner et Strauss",
@@ -2815,7 +3021,7 @@
    "",
    "« La tercera fuga », Victoria Szpunberg (théâtre)",
    "bc_tnc",
-   "",
+   "34 €",
    0,
    0,
    "spec",
@@ -3303,6 +3509,76 @@
   [
    "2027-02-07",
    "",
+   "Entrée gratuite toute la journée au MNAC (1er dimanche du mois)",
+   "bc_mnac",
+   "gratuit",
+   1,
+   1,
+   "expo",
+   0,
+   "",
+   "Free admission all day at the MNAC (first Sunday of the month)",
+   "Gratis toegang de hele dag in MNAC (eerste zondag van de maand)"
+  ],
+  [
+   "2027-02-07",
+   "",
+   "Entrée gratuite toute la journée au Museu Etnològic i de Cultures del Món (1er dimanche du mois)",
+   "bc_etnologic",
+   "gratuit",
+   1,
+   1,
+   "expo",
+   0,
+   "",
+   "Free admission all day at Museu Etnològic i de Cultures del Món (first Sunday of the month)",
+   "Gratis toegang de hele dag in Museu Etnològic i de Cultures del Món (eerste zondag van de maand)"
+  ],
+  [
+   "2027-02-07",
+   "",
+   "Entrée gratuite toute la journée au Museu Frederic Marès (1er dimanche du mois)",
+   "bc_mares",
+   "gratuit",
+   1,
+   1,
+   "expo",
+   0,
+   "",
+   "Free admission all day at Museu Frederic Marès (first Sunday of the month)",
+   "Gratis toegang de hele dag in Museu Frederic Marès (eerste zondag van de maand)"
+  ],
+  [
+   "2027-02-07",
+   "",
+   "Entrée gratuite toute la journée au Museu del Disseny (1er dimanche du mois)",
+   "bc_disseny",
+   "gratuit",
+   1,
+   1,
+   "expo",
+   0,
+   "",
+   "Free admission all day at Museu del Disseny (first Sunday of the month)",
+   "Gratis toegang de hele dag in Museu del Disseny (eerste zondag van de maand)"
+  ],
+  [
+   "2027-02-07",
+   "",
+   "RCD Espanyol – Rayo Vallecano (Liga)",
+   "bc_rcde",
+   "",
+   0,
+   0,
+   "sport",
+   0,
+   "",
+   "RCD Espanyol v Rayo Vallecano (LaLiga)",
+   "RCD Espanyol – Rayo Vallecano (Liga)"
+  ],
+  [
+   "2027-02-07",
+   "",
    "Trial indoor de Barcelone (50e édition) et Women's Trophy",
    "bc_psj",
    "",
@@ -3649,6 +3925,20 @@
    "",
    "Mozart's piano (Marta Gardolińska, Saskia Giorgini)",
    "De piano van Mozart (Marta Gardolińska, Saskia Giorgini)"
+  ],
+  [
+   "2027-02-14",
+   "",
+   "Semi-marathon de Barcelone (37e édition, départ passeig de Picasso)",
+   "bc_picassopg",
+   "",
+   1,
+   0,
+   "sport",
+   0,
+   "",
+   "Barcelona Half Marathon (37th edition, start on Passeig de Picasso)",
+   "Halve marathon van Barcelona (37e editie, start op de Passeig de Picasso)"
   ],
   [
    "2027-02-14",
@@ -4101,6 +4391,20 @@
   [
    "2027-02-21",
    "",
+   "RCD Espanyol – CA Osasuna (Liga)",
+   "bc_rcde",
+   "",
+   0,
+   0,
+   "sport",
+   0,
+   "",
+   "RCD Espanyol v CA Osasuna (LaLiga)",
+   "RCD Espanyol – CA Osasuna (Liga)"
+  ],
+  [
+   "2027-02-21",
+   "",
    "« Los 3 Tenores (Comandante Lara & Cía) » (humour)",
    "bc_apolo",
    "",
@@ -4145,7 +4449,7 @@
    "",
    "« 450 Volts », Marta Gil Polo (théâtre)",
    "bc_tnc",
-   "",
+   "24 €",
    0,
    0,
    "spec",
@@ -4493,6 +4797,20 @@
   [
    "2027-03-03",
    "",
+   "Fête de Sant Medir : les colles lancent des bonbons dans les rues de Gràcia",
+   "bc_plvila",
+   "gratuit",
+   1,
+   1,
+   "fete",
+   0,
+   "",
+   "Sant Medir festival: the colles throw sweets in the streets of Gràcia",
+   "Sant Medir-feest: de colles gooien snoepjes in de straten van Gràcia"
+  ],
+  [
+   "2027-03-03",
+   "",
    "« A puerta cerrada (Sartre) » (théâtre)",
    "bc_apolo",
    "",
@@ -4559,6 +4877,20 @@
    "",
    "La Pantera (concert)",
    "La Pantera (concert)"
+  ],
+  [
+   "2027-03-05",
+   "",
+   "Basket : Barça – Real Madrid (EuroLigue)",
+   "bc_palaublaugrana",
+   "",
+   0,
+   0,
+   "sport",
+   0,
+   "",
+   "Basketball: Barça v Real Madrid (EuroLeague)",
+   "Basketbal: Barça – Real Madrid (EuroLeague)"
   ],
   [
    "2027-03-05",
@@ -4657,6 +4989,20 @@
    "",
    "FC Barcelona – Real Betis (LaLiga)",
    "FC Barcelona – Real Betis (La Liga)"
+  ],
+  [
+   "2027-03-07",
+   "",
+   "RCD Espanyol – Racing de Santander (Liga)",
+   "bc_rcde",
+   "",
+   0,
+   0,
+   "sport",
+   0,
+   "",
+   "RCD Espanyol v Racing de Santander (LaLiga)",
+   "RCD Espanyol – Racing de Santander (Liga)"
   ],
   [
    "2027-03-07",
@@ -5431,6 +5777,20 @@
   [
    "2027-03-21",
    "",
+   "RCD Espanyol – Athletic Club (Liga)",
+   "bc_rcde",
+   "",
+   0,
+   0,
+   "sport",
+   0,
+   "",
+   "RCD Espanyol v Athletic Club (LaLiga)",
+   "RCD Espanyol – Athletic Club (Liga)"
+  ],
+  [
+   "2027-03-21",
+   "",
    "« Delay the Sadness », Sharon Eyal (danse)",
    "bc_tnc",
    "",
@@ -5963,6 +6323,20 @@
   [
    "2027-04-11",
    "",
+   "RCD Espanyol – Málaga CF (Liga)",
+   "bc_rcde",
+   "",
+   0,
+   0,
+   "sport",
+   0,
+   "",
+   "RCD Espanyol v Málaga CF (LaLiga)",
+   "RCD Espanyol – Málaga CF (Liga)"
+  ],
+  [
+   "2027-04-11",
+   "",
    "Wagner et Strauss (Pietari Inkinen, Saskia Giorgini)",
    "bc_auditori",
    "",
@@ -6127,6 +6501,20 @@
    "",
    "Cano (concert)",
    "Cano (concert)"
+  ],
+  [
+   "2027-04-16",
+   "",
+   "Basket : Barça – Partizan (EuroLigue)",
+   "bc_palaublaugrana",
+   "",
+   0,
+   0,
+   "sport",
+   0,
+   "",
+   "Basketball: Barça v Partizan (EuroLeague)",
+   "Basketbal: Barça – Partizan (EuroLeague)"
   ],
   [
    "2027-04-16",
@@ -6491,6 +6879,20 @@
    "",
    "SFDK (concert)",
    "SFDK (concert)"
+  ],
+  [
+   "2027-04-23",
+   "",
+   "Sant Jordi : livres et roses dans toute la ville (Rambla, passeig de Gràcia…)",
+   "bc_placacat",
+   "gratuit",
+   1,
+   1,
+   "fete",
+   0,
+   "",
+   "Sant Jordi: books and roses all over the city (La Rambla, Passeig de Gràcia…)",
+   "Sant Jordi: boeken en rozen in de hele stad (Rambla, Passeig de Gràcia…)"
   ],
   [
    "2027-04-23",
@@ -8215,6 +8617,20 @@
    "„De Toverfluit” van Mozart (opera, regie Marcos Morau)"
   ],
   [
+   "2027-07-07",
+   "",
+   "Cruïlla 2027 (Jungle, Daniel Caesar, Kneecap, Jorge Drexler, Beirut…)",
+   "bc_forum",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-07-10",
+   "Cruïlla 2027 (Jungle, Daniel Caesar, Kneecap, Jorge Drexler, Beirut…)",
+   "Cruïlla 2027 (Jungle, Daniel Caesar, Kneecap, Jorge Drexler, Beirut…)"
+  ],
+  [
    "2027-07-08",
    "19:30",
    "« La Flûte enchantée » de Mozart (opéra, mise en scène Marcos Morau)",
@@ -8732,6 +9148,17 @@
    "expo",
    0,
    ""
+  ],
+  [
+   "Le dimanche dès 15 h, entrée gratuite dans les musées municipaux : Museu d'Història de Barcelona, Museu del Disseny, Museu Frederic Marès, Museu Etnològic, Museu de la Música, Museu Blau, Museu Marítim, château de Montjuïc ; CCCB de 15 h à 20 h sur réservation.",
+   "bc_mares",
+   "tous les dimanches dès 15 h · gratuit toute la journée le 1er dimanche du mois",
+   "gratuit",
+   1,
+   1,
+   "expo",
+   0,
+   ""
   ]
  ],
  "X": [
@@ -9071,6 +9498,14 @@
    "du 13/05 au 11/07/2027",
    0,
    "2027-07-11"
+  ],
+  [
+   "ciutatvella",
+   "Sant Jordi, la fête du livre et de la rose",
+   "Le 23 avril, Barcelone se couvre de stands de livres et de roses : Rambla, passeig de Gràcia et places des quartiers.",
+   "vendredi 23/04/2027 · toute la journée · gratuit",
+   1,
+   "2027-04-23"
   ]
  ],
  "LA": [
