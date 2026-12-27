@@ -26874,6 +26874,19 @@
    "score": 1.0,
    "etat": "ok",
    "sig": "Korenlei|51.05474|3.72011"
+  },
+  "ga_musees": {
+   "nom": "Musées de Gand (plusieurs lieux)",
+   "quartier": "centre",
+   "point": [
+    51.0543,
+    3.725
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Botermarkt, Gand",
+   "sig": "Musées de Gand (plusieurs lieux)|51.05430|3.72500"
   }
  }
 }
