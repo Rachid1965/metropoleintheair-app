@@ -25657,5 +25657,1223 @@
    "etat": "ok",
    "sig": "Iberdrola Music (Villaverde)|40.32909|-3.71243"
   }
+ },
+ "gand": {
+  "ga_gent": {
+   "nom": "Gand – plusieurs lieux du centre",
+   "quartier": "centre",
+   "point": [
+    51.0543,
+    3.725
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Gand",
+    51.053829,
+    3.725012,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 52,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Gand – plusieurs lieux du centre|51.05430|3.72500"
+  },
+  "ga_sintbaafs": {
+   "nom": "Cathédrale Saint-Bavon (Sint-Baafskathedraal)",
+   "quartier": "centre",
+   "point": [
+    51.052979,
+    3.727161
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Cathédrale Saint-Bavon",
+    51.052979,
+    3.727161,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 0.6,
+   "etat": "ok",
+   "sig": "Cathédrale Saint-Bavon (Sint-Baafskathedraal)|51.05298|3.72716"
+  },
+  "ga_belfort": {
+   "nom": "Beffroi de Gand (Belfort)",
+   "quartier": "centre",
+   "point": [
+    51.053629,
+    3.724675
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Le beffroi de Gand",
+    51.053629,
+    3.724675,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Beffroi de Gand (Belfort)|51.05363|3.72467"
+  },
+  "ga_stadshal": {
+   "nom": "Stadshal (halle municipale)",
+   "quartier": "centre",
+   "point": [
+    51.05401,
+    3.724379
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Stadshal",
+    51.05401,
+    3.724379,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Stadshal (halle municipale)|51.05401|3.72438"
+  },
+  "ga_braun": {
+   "nom": "Emile Braunplein",
+   "quartier": "centre",
+   "point": [
+    51.053739,
+    3.724632
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Emile Braunplein",
+    51.05371,
+    3.724668,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 4,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Emile Braunplein|51.05374|3.72463"
+  },
+  "ga_korenmarkt": {
+   "nom": "Korenmarkt",
+   "quartier": "centre",
+   "point": [
+    51.054656,
+    3.721915
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Korenmarkt",
+    51.054656,
+    3.721915,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Korenmarkt|51.05466|3.72192"
+  },
+  "ga_graslei": {
+   "nom": "Graslei",
+   "quartier": "centre",
+   "point": [
+    51.054814,
+    3.720771
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Graslei",
+    51.054814,
+    3.720771,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Graslei|51.05481|3.72077"
+  },
+  "ga_sintniklaas": {
+   "nom": "Église Saint-Nicolas (Sint-Niklaaskerk)",
+   "quartier": "centre",
+   "point": [
+    51.053979,
+    3.722886
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "iglesia de san nicolas, Cataloniëstraat, Gand",
+   "sig": "Église Saint-Nicolas (Sint-Niklaaskerk)|51.05398|3.72289"
+  },
+  "ga_stadhuis": {
+   "nom": "Hôtel de ville de Gand",
+   "quartier": "centre",
+   "point": [
+    51.054527,
+    3.725274
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Stadhuis Gent, 1 Botermarkt, Gand",
+   "sig": "Hôtel de ville de Gand|51.05453|3.72527"
+  },
+  "ga_sintmichiels": {
+   "nom": "Église Saint-Michel (Sint-Michielskerk)",
+   "quartier": "centre",
+   "point": [
+    51.053499,
+    3.719815
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Église Saint-Michel",
+    51.053499,
+    3.719815,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 0.6,
+   "etat": "ok",
+   "sig": "Église Saint-Michel (Sint-Michielskerk)|51.05350|3.71982"
+  },
+  "ga_sintmichielsplein": {
+   "nom": "Sint-Michielsplein",
+   "quartier": "centre",
+   "point": [
+    51.053393,
+    3.71924
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Sint-Michielsplein",
+    51.053393,
+    3.71924,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Sint-Michielsplein|51.05339|3.71924"
+  },
+  "ga_groentenmarkt": {
+   "nom": "Groentenmarkt",
+   "quartier": "centre",
+   "point": [
+    51.055849,
+    3.722214
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Groentenmarkt",
+    51.055849,
+    3.722214,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Groentenmarkt|51.05585|3.72221"
+  },
+  "ga_ajuinlei": {
+   "nom": "Ajuinlei (marché aux livres)",
+   "quartier": "centre",
+   "point": [
+    51.051391,
+    3.720316
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Ajuinlei",
+    51.051391,
+    3.720316,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Ajuinlei (marché aux livres)|51.05139|3.72032"
+  },
+  "ga_sphinx": {
+   "nom": "Sphinx Cinema",
+   "quartier": "centre",
+   "point": [
+    51.053729,
+    3.721596
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Sphinx",
+    51.053729,
+    3.721596,
+    "nominatim",
+    ""
+   ],
+   "ecart_m": 0,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Sphinx Cinema|51.05373|3.72160"
+  },
+  "ga_gravensteen": {
+   "nom": "Gravensteen (château des Comtes)",
+   "quartier": "patershol",
+   "point": [
+    51.057181,
+    3.720765
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Château des comtes",
+    51.057181,
+    3.720765,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Gravensteen (château des Comtes)|51.05718|3.72077"
+  },
+  "ga_vrijdagmarkt": {
+   "nom": "Vrijdagmarkt",
+   "quartier": "patershol",
+   "point": [
+    51.057155,
+    3.72617
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Vrijdagmarkt",
+    51.057155,
+    3.72617,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Vrijdagmarkt|51.05716|3.72617"
+  },
+  "ga_alijn": {
+   "nom": "Huis van Alijn",
+   "quartier": "patershol",
+   "point": [
+    51.057556,
+    3.723452
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Huis van Alijn",
+    51.057556,
+    3.723452,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Huis van Alijn|51.05756|3.72345"
+  },
+  "ga_designmuseum": {
+   "nom": "Design Museum Gent",
+   "quartier": "patershol",
+   "point": [
+    51.055743,
+    3.719759
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Design Museum Gent",
+    51.055743,
+    3.719759,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Design Museum Gent|51.05574|3.71976"
+  },
+  "ga_industrie": {
+   "nom": "Industriemuseum",
+   "quartier": "patershol",
+   "point": [
+    51.05938,
+    3.729154
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Musée de l'industrie, 10 Minnemeers, Gand",
+   "sig": "Industriemuseum|51.05938|3.72915"
+  },
+  "ga_caermers": {
+   "nom": "Caermersklooster",
+   "quartier": "patershol",
+   "point": [
+    51.058584,
+    3.722329
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Caermersklooster",
+    51.058584,
+    3.722329,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Caermersklooster|51.05858|3.72233"
+  },
+  "ga_tinnenpot": {
+   "nom": "Tinnenpot",
+   "quartier": "patershol",
+   "point": [
+    51.058208,
+    3.717808
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Tinnenpot",
+    51.058208,
+    3.717808,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Tinnenpot|51.05821|3.71781"
+  },
+  "ga_sintjacobs": {
+   "nom": "Église Saint-Jacques (Sint-Jacobskerk)",
+   "quartier": "patershol",
+   "point": [
+    51.056547,
+    3.727646
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Église Saint-Jacques",
+    51.056547,
+    3.727646,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 0.6,
+   "etat": "ok",
+   "sig": "Église Saint-Jacques (Sint-Jacobskerk)|51.05655|3.72765"
+  },
+  "ga_oudebeestenmarkt": {
+   "nom": "Oude Beestenmarkt",
+   "quartier": "patershol",
+   "point": [
+    51.054282,
+    3.731467
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Oude Beestenmarkt",
+    51.054282,
+    3.731467,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Oude Beestenmarkt|51.05428|3.73147"
+  },
+  "ga_portusganda": {
+   "nom": "Portus Ganda – Voorhoutkaai",
+   "quartier": "patershol",
+   "point": [
+    51.054787,
+    3.734979
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Portus Ganda",
+    51.053895,
+    3.734319,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 109,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Portus Ganda – Voorhoutkaai|51.05479|3.73498"
+  },
+  "ga_campo": {
+   "nom": "CAMPO Nieuwpoort",
+   "quartier": "patershol",
+   "point": [
+    51.056207,
+    3.729983
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "CAMPO Nieuwpoort",
+    51.05614,
+    3.730158,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 14,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "CAMPO Nieuwpoort|51.05621|3.72998"
+  },
+  "ga_kopergietery": {
+   "nom": "De Kopergietery",
+   "quartier": "dampoort",
+   "point": [
+    51.059542,
+    3.732409
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Kopergietery",
+    51.059542,
+    3.732409,
+    "nominatim",
+    ""
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "De Kopergietery|51.05954|3.73241"
+  },
+  "ga_kouter": {
+   "nom": "Kouter",
+   "quartier": "kouter",
+   "point": [
+    51.050241,
+    3.723831
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Kouter",
+    51.050241,
+    3.723831,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Kouter|51.05024|3.72383"
+  },
+  "ga_opera": {
+   "nom": "Opera Gent",
+   "quartier": "kouter",
+   "point": [
+    51.049533,
+    3.721913
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Opera Vlaanderen",
+    51.049533,
+    3.721913,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Opera Gent|51.04953|3.72191"
+  },
+  "ga_handelsbeurs": {
+   "nom": "Handelsbeurs Concertzaal",
+   "quartier": "kouter",
+   "point": [
+    51.049565,
+    3.723223
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Handelsbeurs Concertzaal",
+    51.049604,
+    3.723222,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 4,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Handelsbeurs Concertzaal|51.04957|3.72322"
+  },
+  "ga_capitole": {
+   "nom": "Capitole Gent",
+   "quartier": "kouter",
+   "point": [
+    51.048111,
+    3.73214
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Capitole",
+    51.048111,
+    3.73214,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Capitole Gent|51.04811|3.73214"
+  },
+  "ga_boekentoren": {
+   "nom": "Boekentoren (tour des livres)",
+   "quartier": "kouter",
+   "point": [
+    51.044958,
+    3.725419
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Boekentoren",
+    51.044958,
+    3.725419,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Boekentoren (tour des livres)|51.04496|3.72542"
+  },
+  "ga_sterrenwacht": {
+   "nom": "Observatoire populaire Armand Pien",
+   "quartier": "kouter",
+   "point": [
+    51.045614,
+    3.724387
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Volkssterrenwacht Armand Pien, 22 Jozef Plateaustraat, Gand",
+   "sig": "Observatoire populaire Armand Pien|51.04561|3.72439"
+  },
+  "ga_wintercircus": {
+   "nom": "Wintercircus",
+   "quartier": "kouter",
+   "point": [
+    51.048406,
+    3.728028
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Wintercircus",
+    51.048406,
+    3.728028,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Wintercircus|51.04841|3.72803"
+  },
+  "ga_studioskoop": {
+   "nom": "Studio Skoop",
+   "quartier": "kouter",
+   "point": [
+    51.048783,
+    3.733907
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Studio Skoop",
+    51.048783,
+    3.733907,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Studio Skoop|51.04878|3.73391"
+  },
+  "ga_vooruit": {
+   "nom": "Viernulvier (Vooruit)",
+   "quartier": "stpieters",
+   "point": [
+    51.047576,
+    3.727293
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "VIERNULVIER",
+    51.047582,
+    3.727953,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 46,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Viernulvier (Vooruit)|51.04758|3.72729"
+  },
+  "ga_sintpieters": {
+   "nom": "Sint-Pietersplein",
+   "quartier": "stpieters",
+   "point": [
+    51.042566,
+    3.725878
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Sint-Pietersplein",
+    51.042566,
+    3.725878,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Sint-Pietersplein|51.04257|3.72588"
+  },
+  "ga_abdij": {
+   "nom": "Abbaye Saint-Pierre (Sint-Pietersabdij)",
+   "quartier": "stpieters",
+   "point": [
+    51.041775,
+    3.727438
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "L'Abbaye Saint-Pierre",
+    51.042321,
+    3.72669,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 80,
+   "score": 0.6,
+   "etat": "ok",
+   "sig": "Abbaye Saint-Pierre (Sint-Pietersabdij)|51.04178|3.72744"
+  },
+  "ga_mariahendrika": {
+   "nom": "Gare Gent-Sint-Pieters",
+   "quartier": "stpieters",
+   "point": [
+    51.036095,
+    3.710805
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Gent-Sint-Pieters",
+    51.036095,
+    3.710805,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 0.75,
+   "etat": "ok",
+   "sig": "Gare Gent-Sint-Pieters|51.03610|3.71081"
+  },
+  "ga_zebrastraat": {
+   "nom": "Zebrastraat",
+   "quartier": "stpieters",
+   "point": [
+    51.040082,
+    3.734082
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Zebrastraat",
+    51.040096,
+    3.733856,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 16,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Zebrastraat|51.04008|3.73408"
+  },
+  "ga_smak": {
+   "nom": "S.M.A.K. (musée municipal d'art actuel)",
+   "quartier": "citadel",
+   "point": [
+    51.038432,
+    3.723084
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Jan Hoetplein, Gand",
+   "sig": "S.M.A.K. (musée municipal d'art actuel)|51.03843|3.72308"
+  },
+  "ga_msk": {
+   "nom": "MSK – musée des Beaux-Arts de Gand",
+   "quartier": "citadel",
+   "point": [
+    51.037975,
+    3.724244
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Musée des Beaux-Arts de Gand",
+    51.037975,
+    3.724244,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 0.8,
+   "etat": "ok",
+   "sig": "MSK – musée des Beaux-Arts de Gand|51.03798|3.72424"
+  },
+  "ga_icc": {
+   "nom": "ICC Gent",
+   "quartier": "citadel",
+   "point": [
+    51.037106,
+    3.721011
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Gent I.C.C.",
+    51.037106,
+    3.721011,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "ICC Gent|51.03711|3.72101"
+  },
+  "ga_citadelpark": {
+   "nom": "Citadelpark",
+   "quartier": "citadel",
+   "point": [
+    51.038131,
+    3.718496
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Citadelpark",
+    51.038131,
+    3.718496,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Citadelpark|51.03813|3.71850"
+  },
+  "ga_gum": {
+   "nom": "GUM – musée de l'université de Gand",
+   "quartier": "citadel",
+   "point": [
+    51.035932,
+    3.7233
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Musée de l’Université de Gand",
+    51.035932,
+    3.7233,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 0.75,
+   "etat": "ok",
+   "sig": "GUM – musée de l'université de Gand|51.03593|3.72330"
+  },
+  "ga_plantentuin": {
+   "nom": "Jardin botanique de l'université (Plantentuin)",
+   "quartier": "citadel",
+   "point": [
+    51.035359,
+    3.722534
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Plantentuin UGent, Gand",
+   "sig": "Jardin botanique de l'université (Plantentuin)|51.03536|3.72253"
+  },
+  "ga_bijloke": {
+   "nom": "Muziekcentrum De Bijloke",
+   "quartier": "bijloke",
+   "point": [
+    51.045095,
+    3.718715
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Muziekcentrum De Bijloke",
+    51.044546,
+    3.719252,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 72,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Muziekcentrum De Bijloke|51.04510|3.71871"
+  },
+  "ga_stam": {
+   "nom": "STAM – musée de la ville de Gand",
+   "quartier": "bijloke",
+   "point": [
+    51.043967,
+    3.717372
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Stadsmuseum Gent, 2 Godshuizenlaan, Gand",
+   "sig": "STAM – musée de la ville de Gand|51.04397|3.71737"
+  },
+  "ga_bijlokesite": {
+   "nom": "Site de la Bijloke",
+   "quartier": "bijloke",
+   "point": [
+    51.04396,
+    3.719935
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Bijlokekaai, Gand",
+   "sig": "Site de la Bijloke|51.04396|3.71993"
+  },
+  "ga_dok": {
+   "nom": "DOK Brewing Company",
+   "quartier": "dampoort",
+   "point": [
+    51.065774,
+    3.731968
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Dok Brewing Company",
+    51.065774,
+    3.731968,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "DOK Brewing Company|51.06577|3.73197"
+  },
+  "ga_baafsabdij": {
+   "nom": "Abbaye Saint-Bavon (Sint-Baafsabdij)",
+   "quartier": "dampoort",
+   "point": [
+    51.053914,
+    3.736288
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Abbaye Saint-Bavon",
+    51.053914,
+    3.736288,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 0.6,
+   "etat": "ok",
+   "sig": "Abbaye Saint-Bavon (Sint-Baafsabdij)|51.05391|3.73629"
+  },
+  "ga_guislain": {
+   "nom": "Museum Dr. Guislain",
+   "quartier": "dampoort",
+   "point": [
+    51.066851,
+    3.703321
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Museum Dr. Guislain",
+    51.066851,
+    3.703321,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Museum Dr. Guislain|51.06685|3.70332"
+  },
+  "ga_vanbeveren": {
+   "nom": "Van Beverenplein",
+   "quartier": "dampoort",
+   "point": [
+    51.072691,
+    3.710119
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Edmond Van Beverenplein",
+    51.072691,
+    3.710119,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Van Beverenplein|51.07269|3.71012"
+  },
+  "ga_ledebergplein": {
+   "nom": "Ledebergplein",
+   "quartier": "ledeberg",
+   "point": [
+    51.037191,
+    3.741751
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Ledebergplein",
+    51.037191,
+    3.741751,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Ledebergplein|51.03719|3.74175"
+  },
+  "ga_arsenaal": {
+   "nom": "Site de l'Arsenaal",
+   "quartier": "ledeberg",
+   "point": [
+    51.030861,
+    3.757107
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Het Arsenaal, Gand",
+   "sig": "Site de l'Arsenaal|51.03086|3.75711"
+  },
+  "ga_planetarena": {
+   "nom": "Planet Group Arena (KAA Gent)",
+   "quartier": "stade",
+   "point": [
+    51.016075,
+    3.732526
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Planet Group Arena",
+    51.016075,
+    3.732526,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 0.6,
+   "etat": "ok",
+   "sig": "Planet Group Arena (KAA Gent)|51.01608|3.73253"
+  },
+  "ga_topsporthal": {
+   "nom": "Topsporthal Vlaanderen",
+   "quartier": "stade",
+   "point": [
+    51.048989,
+    3.685363
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Topsporthal Vlaanderen",
+    51.048989,
+    3.685363,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Topsporthal Vlaanderen|51.04899|3.68536"
+  },
+  "ga_blaarmeersen": {
+   "nom": "Blaarmeersen",
+   "quartier": "stade",
+   "point": [
+    51.045551,
+    3.686411
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Blaarmeersen",
+    51.045551,
+    3.686411,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Blaarmeersen|51.04555|3.68641"
+  },
+  "ga_flandersexpo": {
+   "nom": "Flanders Expo",
+   "quartier": "stade",
+   "point": [
+    51.026821,
+    3.692025
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Flanders Expo",
+    51.026821,
+    3.692025,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Flanders Expo|51.02682|3.69203"
+  },
+  "ga_ntgent": {
+   "nom": "NTGent Schouwburg",
+   "quartier": "centre",
+   "point": [
+    51.053858,
+    3.726042
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Koninklijke Nederlandse Schouwburg, 17 Sint-Baafsplein, Gand",
+   "sig": "NTGent Schouwburg|51.05386|3.72604"
+  },
+  "ga_arca": {
+   "nom": "NTGent Arca",
+   "quartier": "patershol",
+   "point": [
+    51.057429,
+    3.719768
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "NTGent Arca",
+    51.057429,
+    3.719768,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "NTGent Arca|51.05743|3.71977"
+  },
+  "ga_kunsthal": {
+   "nom": "Kunsthal Gent",
+   "quartier": "patershol",
+   "point": [
+    51.058782,
+    3.721777
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Kunsthal Gent",
+    51.058782,
+    3.721777,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Kunsthal Gent|51.05878|3.72178"
+  },
+  "ga_kuipke": {
+   "nom": "Vélodrome 't Kuipke",
+   "quartier": "citadel",
+   "point": [
+    51.03875,
+    3.720769
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Kuipke, Eugène Felixdreef, Gand",
+   "sig": "Vélodrome 't Kuipke|51.03875|3.72077"
+  },
+  "ga_oudedokken": {
+   "nom": "Oude Dokken (Handelsdok)",
+   "quartier": "dampoort",
+   "point": [
+    51.067459,
+    3.73419
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Handelsdok, Gand",
+   "sig": "Oude Dokken (Handelsdok)|51.06746|3.73419"
+  },
+  "ga_sintbaafsplein": {
+   "nom": "Sint-Baafsplein",
+   "quartier": "centre",
+   "point": [
+    51.053328,
+    3.726063
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Sint-Baafsplein",
+    51.053328,
+    3.726063,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Sint-Baafsplein|51.05333|3.72606"
+  },
+  "ga_korenlei": {
+   "nom": "Korenlei",
+   "quartier": "centre",
+   "point": [
+    51.05474,
+    3.720107
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Korenlei",
+    51.05474,
+    3.720107,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Korenlei|51.05474|3.72011"
+  }
  }
 }
