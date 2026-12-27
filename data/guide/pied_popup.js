@@ -33,3 +33,6 @@ function go(){var w=document.querySelector('footer.ft .w');if(!w)return;
 go();var n=0,iv=setInterval(function(){go();if(++n>40)clearInterval(iv)},500);
 new MutationObserver(function(){go()}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 })();
+
+/* 27/12/2026 : le lien « par notre formulaire » (Proposer un événement) ouvre le formulaire dans la langue du guide */
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href^="https://www.metropoleintheair.com/proposer-un-evenement"]');if(!a)return;var l='fr';try{l=(typeof LANG!=='undefined'&&LANG)||document.documentElement.lang||'fr'}catch(x){}l=String(l).slice(0,2).toLowerCase();a.href='https://www.metropoleintheair.com/proposer-un-evenement'+(/^(en|nl|de|es)$/.test(l)?'?lang='+l:'')},true);
