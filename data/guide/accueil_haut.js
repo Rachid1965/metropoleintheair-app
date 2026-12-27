@@ -24,6 +24,10 @@ function go(){
  if(nyB&&!nyG.querySelector('a[href*="m=newyork"]')){var ny=nyB.cloneNode(true);ny.setAttribute('href',nyB.getAttribute('href').replace('m=bruxelles','m=newyork'));
   var nyQ=function(c,v){var x=ny.querySelector(c);if(x)x.textContent=v};nyQ('.fl','🗽');nyQ('.nm',L==='es'?'Nueva York':'New York');nyQ('.sb',{fr:'Manhattan, Brooklyn, Queens…',en:'Manhattan, Brooklyn, Queens…',nl:'Manhattan, Brooklyn, Queens…',de:'Manhattan, Brooklyn, Queens…',es:'Manhattan, Brooklyn, Queens…'}[L]);
   [].forEach.call(ny.querySelectorAll('.bt,.ct'),function(x){x.remove()});nyG.appendChild(ny)}
+ /* Marseille, Nice, Barcelone, Madrid ouvertes le 27/12/2026 (accord de Christophe) : tuiles ajoutées comme New York */
+ [['marseille','⚓',{fr:'Marseille',es:'Marsella'},'Marseille, Aix, Aubagne, Cassis…'],['nice','🌴',{fr:'Nice',de:'Nizza',es:'Niza'},'Nice, Antibes, Menton…'],['barcelone','🏖️',{fr:'Barcelone',en:'Barcelona',nl:'Barcelona',de:'Barcelona',es:'Barcelona'},'Eixample, Gràcia, Ciutat Vella…'],['madrid','🐻',{fr:'Madrid'},'Sol, Malasaña, Retiro, Salamanca…']].forEach(function(z){
+  if(!nyB||nyG.querySelector('a[href*="m='+z[0]+'"]'))return;var c=nyB.cloneNode(true);c.setAttribute('href',nyB.getAttribute('href').replace('m=bruxelles','m='+z[0]));
+  var q=function(k,v){var x=c.querySelector(k);if(x)x.textContent=v};q('.fl',z[1]);q('.nm',z[2][L]||z[2].fr);q('.sb',z[3]);[].forEach.call(c.querySelectorAll('.bt,.ct'),function(x){x.remove()});nyG.appendChild(c)});
  var et=e.querySelector('.et');if(et)et.textContent='✦ '+t[0];
  if(!p)return;
  var lb=p.previousElementSibling;if(lb&&lb.classList.contains('pl'))lb.remove();
