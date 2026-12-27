@@ -23317,6 +23317,147 @@
    "score": 1.0,
    "etat": "ok",
    "sig": "Fondation Maeght (Saint-Paul-de-Vence)|43.70093|7.11484"
+  },
+  "ni_cinematheque": {
+   "nom": "Cinémathèque de Nice",
+   "quartier": "port",
+   "point": [
+    43.709499,
+    7.287065
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Cinémathèque de Nice",
+    43.709499,
+    7.287065,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Cinémathèque de Nice|43.70950|7.28707"
+  },
+  "ni_forum": {
+   "nom": "Théâtre Forum Jorge-François",
+   "quartier": "promenade",
+   "point": [
+    43.696049,
+    7.257329
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Forum Jorge François",
+    43.696049,
+    7.257329,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre Forum Jorge-François|43.69605|7.25733"
+  },
+  "ni_galmarine": {
+   "nom": "Galerie de la Marine",
+   "quartier": "vieuxnice",
+   "point": [
+    43.695147,
+    7.27613
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Galerie de la Marine",
+    43.695147,
+    7.27613,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Galerie de la Marine|43.69515|7.27613"
+  },
+  "ni_garesud": {
+   "nom": "Halle de la Gare du Sud",
+   "quartier": "liberation",
+   "point": [
+    43.70911,
+    7.260968
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Gare du Sud",
+    43.709274,
+    7.261254,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 29,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Halle de la Gare du Sud|43.70911|7.26097"
+  },
+  "ni_botanique": {
+   "nom": "Jardin botanique de la Ville de Nice",
+   "quartier": "ouest",
+   "point": [
+    43.685243,
+    7.210603
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Nice-Ville",
+    43.704754,
+    7.261861,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 4657,
+   "score": 0.5,
+   "etat": "à vérifier",
+   "raison": "écart de plus de 3 km",
+   "sig": "Jardin botanique de la Ville de Nice|43.68524|7.21060"
+  },
+  "ni_eze": {
+   "nom": "Jardin exotique d'Èze",
+   "quartier": "villefranche",
+   "point": [
+    43.728199,
+    7.361245
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Jardin exotique d'Èze",
+    43.728199,
+    7.361245,
+    "photon",
+    "Èze"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Jardin exotique d'Èze|43.72820|7.36125"
+  },
+  "ni_vencemusee": {
+   "nom": "Musée de Vence – Fondation Émile-Hugues",
+   "quartier": "vence",
+   "point": [
+    43.72289,
+    7.112494
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Musée",
+    43.72289,
+    7.112494,
+    "photon",
+    "Vence"
+   ],
+   "ecart_m": 0,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Musée de Vence – Fondation Émile-Hugues|43.72289|7.11249"
   }
  },
  "barcelone": {
