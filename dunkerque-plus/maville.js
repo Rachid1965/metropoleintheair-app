@@ -205,7 +205,7 @@ function drawMap(L,o){var el=document.getElementById('mvMap');if(!el)return;el.s
   L.forEach(function(e){var x=e.x;pts.push([x[2],x[3]]);window.L.marker([x[2],x[3]],{icon:window.L.divIcon({className:'',html:'<div style="font-size:20px;line-height:20px">'+SC[x[0]][0]+'</div>',iconSize:[22,22],iconAnchor:[11,11]})}).bindPopup('<b>'+esc(x[1]||SC[x[0]][1])+'</b><br>'+esc(x[4]||'')).addTo(LAY)});
   if(SPOS){window.L.circleMarker(SPOS,{radius:7,color:'#1565c0',fillOpacity:.8}).addTo(LAY);pts.push(SPOS)}
   if(pts.length)MAP.fitBounds(pts.slice(0,25),{padding:[20,20],maxZoom:15});else MAP.setView(o,12);setTimeout(function(){MAP.invalidateSize()},50)}
- if(window.L&&window.L.map)go();else{if(!document.getElementById('mvLfc')){var l=document.createElement('link');l.id='mvLfc';l.rel='stylesheet';l.href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';document.head.appendChild(l)}var sc=document.createElement('script');sc.src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';sc.onload=go;document.head.appendChild(sc)}}
+ if(window.L&&window.L.map)go();else{if(!document.getElementById('mvLfc')){var l=document.createElement('link');l.id='mvLfc';l.rel='stylesheet';l.href='https://app.metropoleintheair.com/data/lib/leaflet/leaflet.css';document.head.appendChild(l)}var sc=document.createElement('script');sc.src='https://app.metropoleintheair.com/data/lib/leaflet/leaflet.js';sc.onload=go;document.head.appendChild(sc)}}
 /* ---------- signalement ---------- */
 var POS=null,PHOTO=null,MES={};
 function abId(){try{return window.MV_PUSH_ID?String(window.MV_PUSH_ID()||''):''}catch(e){return ''}}

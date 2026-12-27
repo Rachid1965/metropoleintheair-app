@@ -1,5 +1,5 @@
 // MetropoleInTheAir – service worker : réseau d'abord pour la page (mises à jour), cache en secours (hors ligne)
-const V='ita-v52';const CORE=['./','./index.html','./accueil.html','./manifest.json','./icon-192.png','./icon-512.png','./apple-touch-icon.png','./favicon-32.png'];
+const V='ita-v53';const CORE=['./','./index.html','./accueil.html','./manifest.json','./icon-192.png','./icon-512.png','./apple-touch-icon.png','./favicon-32.png'];
 /* 22/12/2026 : avec le lien d'aperçu, toujours la dernière version (réseau d'abord) */
 const AP=x=>/[?&]apercu=1/.test(x||'');
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
@@ -16,5 +16,5 @@ self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET')return;c
  if(u.origin===location.origin&&/^\/data\/guide\/[a-z_]+\.js$/.test(u.pathname)){const key=u.origin+u.pathname;const net=fetch(key,{cache:'no-cache'}).then(res=>{if(res.ok){const cp=res.clone();caches.open('ita-data').then(c=>c.put(key,cp))}return res});e.waitUntil(net.catch(()=>{}));e.respondWith(caches.match(key).then(m=>m?Promise.race([net.catch(()=>m),new Promise(r=>setTimeout(()=>r(m),2500))]):net));return}
  /* données : affichage immédiat depuis le cache s'il existe, mise à jour en arrière-plan (nouvelles données à l'ouverture suivante) ; sans cache : réseau */
  if(u.origin===location.origin&&/\/data\/(live|guide|ajouts)\//.test(u.pathname)){const key=u.origin+u.pathname;const net=fetch(r.url,{cache:'no-cache'}).then(res=>{if(res.ok){const cp=res.clone();caches.open('ita-data').then(c=>c.put(key,cp))}return res});if(AP(r.referrer)){e.respondWith(net.catch(()=>caches.match(key)));return}e.respondWith(caches.match(key).then(m=>{if(m){e.waitUntil(net.catch(()=>{}));return m}return net.catch(()=>caches.match(r.url))}));return}
- if(u.origin===location.origin||/fonts\.(googleapis|gstatic)\.com$/.test(u.hostname)){e.respondWith(caches.match(r).then(m=>{const f=fetch(r).then(res=>{if(res&&(res.ok||res.type==='opaque')){const cp=res.clone();caches.open(V).then(c=>c.put(r,cp))}return res}).catch(()=>m);return m||f}))}
+ if(u.origin===location.origin||(/fonts\.(googleapis|gstatic)\.com$/.test(u.hostname)||(u.hostname==='app.metropoleintheair.com'&&u.pathname.startsWith('/data/fonts/')))){e.respondWith(caches.match(r).then(m=>{const f=fetch(r).then(res=>{if(res&&(res.ok||res.type==='opaque')){const cp=res.clone();caches.open(V).then(c=>c.put(r,cp))}return res}).catch(()=>m);return m||f}))}
 });
