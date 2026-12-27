@@ -26884,8 +26884,8 @@
     3.725274
    ],
    "vu": "2026-12-27",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (2026-12-27) : Botermarkt 1, 9000 Gent (stad.gent)",
    "au_point": "Stadhuis Gent, 1 Botermarkt, Gand",
    "sig": "Hôtel de ville de Gand|51.05453|3.72527"
   },
@@ -27077,8 +27077,8 @@
     3.729154
    ],
    "vu": "2026-12-27",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (2026-12-27) : Minnemeers 10, 9000 Gent (stad.gent)",
    "au_point": "Musée de l'industrie, 10 Minnemeers, Gand",
    "sig": "Industriemuseum|51.05938|3.72915"
   },
@@ -27330,8 +27330,8 @@
     3.724387
    ],
    "vu": "2026-12-27",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (2026-12-27) : Gezusters Lovelingstraat 1, 9000 Gent, sur le toit du bâtiment UGent de la Jozef Plateaustraat (visit.gent.be)",
    "au_point": "Volkssterrenwacht Armand Pien, 22 Jozef Plateaustraat, Gand",
    "sig": "Observatoire populaire Armand Pien|51.04561|3.72439"
   },
@@ -27483,8 +27483,8 @@
     3.723084
    ],
    "vu": "2026-12-27",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (2026-12-27) : Jan Hoetplein 1, 9000 Gent (stad.gent)",
    "au_point": "Jan Hoetplein, Gand",
    "sig": "S.M.A.K. (musée municipal d'art actuel)|51.03843|3.72308"
   },
@@ -27609,8 +27609,8 @@
     3.717372
    ],
    "vu": "2026-12-27",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (2026-12-27) : Godshuizenlaan 2, 9000 Gent (stad.gent)",
    "au_point": "Stadsmuseum Gent, 2 Godshuizenlaan, Gand",
    "sig": "STAM – musée de la ville de Gand|51.04397|3.71737"
   },
@@ -27828,8 +27828,8 @@
     3.726042
    ],
    "vu": "2026-12-27",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (2026-12-27) : Sint-Baafsplein 17, 9000 Gent (ntgent.be)",
    "au_point": "Koninklijke Nederlandse Schouwburg, 17 Sint-Baafsplein, Gand",
    "sig": "NTGent Schouwburg|51.05386|3.72604"
   },
@@ -28397,7 +28397,8 @@
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Paleis op de Meir, 50 Meir, Anvers",
-   "sig": "Palais sur le Meir (Paleis op de Meir)|51.21785|4.40867"
+   "sig": "Palais sur le Meir (Paleis op de Meir)|51.21785|4.40867",
+   "note": "2026-12-27 : adresse officielle non trouvée (Meir 50 citée partout, mais sur aucune page officielle) ; point inchangé"
   },
   "an_stadsfeestzaal": {
    "nom": "Stadsfeestzaal",
@@ -28593,8 +28594,8 @@
     4.394631
    ],
    "vu": "2026-12-27",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (2026-12-27) : Leopold De Waelplaats 1, 2000 Antwerpen (kmska.be)",
    "au_point": "Koninklijk Museum voor Schone Kunsten Antwerpen, 1 Leopold de Waelplaats, Anvers",
    "sig": "KMSKA – Musée royal des beaux-arts|51.20859|4.39463"
   },
@@ -28606,8 +28607,8 @@
     4.387625
    ],
    "vu": "2026-12-27",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (2026-12-27) : Waalsekaai 47, 2000 Antwerpen (fomu.be)",
    "au_point": "Fotomuseum Antwerpen, 47 Waalsekaai, Anvers",
    "sig": "FOMU – musée de la Photographie|51.20903|4.38762"
   },
@@ -28995,7 +28996,8 @@
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Sterckshof, 160 Hooftvunderlei, Anvers",
-   "sig": "Château Sterckshof|51.21489|4.46214"
+   "sig": "Château Sterckshof|51.21489|4.46214",
+   "note": "2026-12-27 : adresse officielle non trouvée ; château vendu en 2025 selon la presse (projet de musée) : vérifier qu'il est encore ouvert au public ; point inchangé"
   },
   "an_boekenberg": {
    "nom": "Parc Boekenberg",
