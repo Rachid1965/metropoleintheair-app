@@ -1,8 +1,0 @@
-https://stad.gent/sparql?format=json&query=PREFIX%20s%3A%20%3Chttp%3A//schema.org/%3E%20SELECT%20%3Fe%20%3Fp%20%3Fo%20WHERE%20%7B%20GRAPH%20%3Chttp%3A//stad.gent/tourism/events/%3E%20%7B%20%7B%20SELECT%20%3Fe%20WHERE%20%7B%20%3Fe%20a%20s%3AEvent%20%7D%20LIMIT%202%20%7D%20%3Fe%20%3Fp%20%3Fo%20%7D%20%7D
-https://stad.gent/sparql?format=json&query=PREFIX%20s%3A%20%3Chttp%3A//schema.org/%3E%20SELECT%20%3Fx%20%3Fp%20%3Fo%20WHERE%20%7B%20GRAPH%20%3Chttp%3A//stad.gent/tourism/events/%3E%20%7B%20%7B%20SELECT%20%3Fe%20WHERE%20%7B%20%3Fe%20a%20s%3AEvent%20%7D%20LIMIT%201%20%7D%20%3Fe%20%3Fq%20%3Fx%20.%20%3Fx%20%3Fp%20%3Fo%20%7D%20%7D%20LIMIT%20150
-https://stad.gent/sparql?format=json&query=SELECT%20%3Fs%20%3Fp%20%3Fo%20WHERE%20%7B%20GRAPH%20%3Chttp%3A//stad.gent/tourism/events/%3E%20%7B%20%3Fs%20%3Fp%20%3Fo%20.%20FILTER%28CONTAINS%28LCASE%28STR%28%3Fp%29%29%2C%22licen%22%29%20%7C%7C%20CONTAINS%28LCASE%28STR%28%3Fp%29%29%2C%22rights%22%29%29%20%7D%20%7D%20LIMIT%2010
-https://www.haconcerts.be/nl/concertagenda/data.ics
-https://www.haconcerts.be/nl/concertagenda/data.ics?concertid=5193
-https://www.deroma.be/nl/agenda?type%5B0%5D=event&page=2
-# essai 13:55:22
-# essai 2 14:00:37

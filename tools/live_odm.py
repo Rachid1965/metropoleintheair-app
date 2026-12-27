@@ -438,7 +438,7 @@ def _guide_E(slug):
     return out
 
 
-def _deja_E(gE, d, lat, lon, hm, titre=''):
+def _deja_E(gE, d, lat, lon, hm, titre='', rayon=200):
     import math
     for d0, la, lo, h0, end in gE:
         if d0 == d or (end and d0 <= d <= end):
@@ -448,15 +448,15 @@ def _deja_E(gE, d, lat, lon, hm, titre=''):
                 if not hm and dd < 200 and len(t) >= 5 and t[:25] in h0:
                     return True
                 continue
-            if dd < 200 and (not hm or not h0 or hm == h0):
+            if (dd < 200 or (hm and hm == h0 and dd < rayon)) and (not hm or not h0 or hm == h0):
                 return True
     return False
 
 
-def _add_be(events, places, seen_t, stats, m, zone_of, norm, gE, title, lat, lon, pname, out, price, free, fam, ty, who, en='', nl=''):
+def _add_be(events, places, seen_t, stats, m, zone_of, norm, gE, title, lat, lon, pname, out, price, free, fam, ty, who, en='', nl='', rayon=200):
     keep = []
     for d, hm, end in out:
-        if _deja_E(gE, d, lat, lon, hm, title):
+        if _deja_E(gE, d, lat, lon, hm, title, rayon):
             stats['deja_dans_guide'] = stats.get('deja_dans_guide', 0) + 1
         else:
             keep.append((d, hm, end))
@@ -488,16 +488,17 @@ def _gent(m, events, places, seen_t, stats, today, horizon, zone_of, norm):
             x['name'][b['l']['value'] or 'nl'] = b['n']['value'].strip()
     geo = _sparql(P + 'SELECT ?e ?w ?pn WHERE { GRAPH %s { %s ?e s:location ?x . ?x s:geometry ?g . ?g ?gp ?w . '
                       'FILTER(isLiteral(?w) && CONTAINS(STR(?w), "POINT")) OPTIONAL { ?x s:name ?pn } } }' % (G, sel))
+    n_loc = len(geo)
     geo += _sparql(P + 'SELECT ?e ?w ?pn WHERE { GRAPH %s { %s ?e s:contactPoint ?x . ?x s:geometry ?g . ?g ?gp ?w . '
                        'FILTER(isLiteral(?w) && CONTAINS(STR(?w), "POINT")) OPTIONAL { ?x s:name ?pn } } }' % (G, sel))
-    for b in geo:  # lieu de l'événement d'abord, adresse de contact ensuite
+    for i, b in enumerate(geo):  # lieu de l'événement d'abord, adresse de contact ensuite
         x = ev.get(b['e']['value'])
         mm = re.search(r'POINT\s*\(\s*([-\d.]+)\s+([-\d.]+)', b['w']['value'])
         if x is not None and mm and x['geo'] is None:
             lon, lat = float(mm.group(1)), float(mm.group(2))
             if abs(lat) < abs(lon):  # ordre inversé
                 lat, lon = lon, lat
-            x['geo'] = (lat, lon); x['pn'] = b.get('pn', {}).get('value', '')
+            x['geo'] = (lat, lon); x['pn'] = b.get('pn', {}).get('value', ''); x['cp'] = i >= n_loc
     for b in _sparql(P + 'SELECT ?e ?op ?vf ?vt WHERE { GRAPH %s { %s ?e s:openingHoursSpecification ?o . ?o s:opens ?op . '
                          'OPTIONAL { ?o s:validFrom ?vf } OPTIONAL { ?o s:validThrough ?vt } } }' % (G, sel)):
         x = ev.get(b['e']['value'])
@@ -558,7 +559,7 @@ def _gent(m, events, places, seen_t, stats, today, horizon, zone_of, norm):
             'sport' if re.search(r'sport', kw, re.I) else 'spec' if re.search(r'concert|muziek|theater|dans|podium|opera|comedy', kw, re.I) else _kind(kw, title)
         fam = 1 if re.search(r'kinder|famil|gezin', kw + ' ' + nlt, re.I) else 0
         _add_be(events, places, seen_t, stats, m, zone_of, norm, gE, title, x['geo'][0], x['geo'][1], x['pn'] or 'Gent', out, price, free, fam, ty,
-                'Visit Gent', x['name'].get('en', ''), nlt)
+                'Visit Gent', x['name'].get('en', ''), nlt, 3000 if x.get('cp') else 200)  # point d'adresse de contact : même date et même heure à moins de 3 km = doublon
 
 
 def _ld_events(html_txt):
