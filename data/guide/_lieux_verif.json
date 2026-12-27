@@ -22872,5 +22872,641 @@
    "etat": "ok",
    "sig": "Chapelle du Rosaire (Matisse)|43.72751|7.11286"
   }
+ },
+ "barcelone": {
+  "bc_liceu": {
+   "nom": "Gran Teatre del Liceu",
+   "quartier": "ciutatvella",
+   "point": [
+    41.380242,
+    2.173395
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Gran Teatre del Liceu",
+    41.380242,
+    2.173395,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Gran Teatre del Liceu|41.38024|2.17340"
+  },
+  "bc_palau": {
+   "nom": "Palau de la Música Catalana",
+   "quartier": "ciutatvella",
+   "point": [
+    41.387584,
+    2.175232
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Palau de la Música Catalana",
+    41.387607,
+    2.17492,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 26,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Palau de la Música Catalana|41.38758|2.17523"
+  },
+  "bc_romea": {
+   "nom": "Teatre Romea",
+   "quartier": "ciutatvella",
+   "point": [
+    41.38058501914723,
+    2.1710825823110196
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Teatre Romea",
+    41.380594,
+    2.171048,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 3,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Teatre Romea|41.38059|2.17108"
+  },
+  "bc_poliorama": {
+   "nom": "Teatre Poliorama",
+   "quartier": "ciutatvella",
+   "point": [
+    41.38417592716741,
+    2.1707408640195456
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Poliorama",
+    41.384078,
+    2.170737,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 11,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Teatre Poliorama|41.38418|2.17074"
+  },
+  "bc_macba": {
+   "nom": "MACBA – Museu d'Art Contemporani de Barcelona",
+   "quartier": "ciutatvella",
+   "point": [
+    41.383101,
+    2.166766
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Museu d'Art Contemporani de Barcelona",
+    41.383101,
+    2.166766,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 0.8,
+   "etat": "ok",
+   "sig": "MACBA – Museu d'Art Contemporani de Barcelona|41.38310|2.16677"
+  },
+  "bc_cccb": {
+   "nom": "CCCB – Centre de Cultura Contemporània de Barcelona",
+   "quartier": "ciutatvella",
+   "point": [
+    41.383693,
+    2.166244
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Centre de Cultura Contemporània de Barcelona",
+    41.383693,
+    2.166244,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 0.75,
+   "etat": "ok",
+   "sig": "CCCB – Centre de Cultura Contemporània de Barcelona|41.38369|2.16624"
+  },
+  "bc_picasso": {
+   "nom": "Museu Picasso",
+   "quartier": "ciutatvella",
+   "point": [
+    41.385104,
+    2.181201
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Museu Picasso",
+    41.385104,
+    2.181201,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Museu Picasso|41.38510|2.18120"
+  },
+  "bc_mares": {
+   "nom": "Museu Frederic Marès",
+   "quartier": "ciutatvella",
+   "point": [
+    41.384365,
+    2.176731
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Museu Frederic Marès",
+    41.384365,
+    2.176731,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Museu Frederic Marès|41.38437|2.17673"
+  },
+  "bc_arxiu": {
+   "nom": "Arxiu Fotogràfic de Barcelona",
+   "quartier": "ciutatvella",
+   "point": [
+    41.386912,
+    2.181791
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Arxiu Fotogràfic de Barcelona",
+    41.386912,
+    2.181791,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Arxiu Fotogràfic de Barcelona|41.38691|2.18179"
+  },
+  "bc_portalpau": {
+   "nom": "Portal de la Pau – Monument a Colom",
+   "quartier": "ciutatvella",
+   "point": [
+    41.375802,
+    2.177774
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Monument a Colom",
+    41.375802,
+    2.177774,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Portal de la Pau – Monument a Colom|41.37580|2.17777"
+  },
+  "bc_ciutadella": {
+   "nom": "Parc de la Ciutadella",
+   "quartier": "ciutatvella",
+   "point": [
+    41.388416,
+    2.186255
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Parc de la Ciutadella",
+    41.388736,
+    2.183575,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 226,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Parc de la Ciutadella|41.38842|2.18626"
+  },
+  "bc_arc": {
+   "nom": "Arc de Triomf",
+   "quartier": "eixample",
+   "point": [
+    41.392114,
+    2.180909
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Arc de Triomf",
+    41.392114,
+    2.180909,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Arc de Triomf|41.39211|2.18091"
+  },
+  "bc_placacat": {
+   "nom": "Plaça de Catalunya",
+   "quartier": "eixample",
+   "point": [
+    41.386234,
+    2.170577
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Plaça de Catalunya",
+    41.38615,
+    2.169782,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 67,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Plaça de Catalunya|41.38623|2.17058"
+  },
+  "bc_auditori": {
+   "nom": "L'Auditori",
+   "quartier": "eixample",
+   "point": [
+    41.39877242493477,
+    2.185159128100962
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "L'Auditori",
+    41.39854,
+    2.185657,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 49,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "L'Auditori|41.39877|2.18516"
+  },
+  "bc_tnc": {
+   "nom": "Teatre Nacional de Catalunya (TNC)",
+   "quartier": "eixample",
+   "point": [
+    41.399976,
+    2.185709
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Teatre Nacional de Catalunya",
+    41.399976,
+    2.185709,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 0.75,
+   "etat": "ok",
+   "sig": "Teatre Nacional de Catalunya (TNC)|41.39998|2.18571"
+  },
+  "bc_tivoli": {
+   "nom": "Teatre Tívoli",
+   "quartier": "eixample",
+   "point": [
+    41.389084073932224,
+    2.17073857309556
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Teatre Tívoli",
+    41.388806,
+    2.17027,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 50,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Teatre Tívoli|41.38908|2.17074"
+  },
+  "bc_granvia": {
+   "nom": "Gran Via de les Corts Catalanes (fira de Santo Tomàs i Reis)",
+   "quartier": "esquerra",
+   "point": [
+    41.383078,
+    2.16057
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Gran Via de les Corts Catalanes",
+    41.384956,
+    2.162331,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 255,
+   "score": 1.0,
+   "etat": "à vérifier",
+   "raison": "plusieurs lieux possibles",
+   "sig": "Gran Via de les Corts Catalanes (fira de Santo Tomàs i Reis)|41.38308|2.16057"
+  },
+  "bc_psj": {
+   "nom": "Palau Sant Jordi",
+   "quartier": "montjuic",
+   "point": [
+    41.362000114137196,
+    2.1523962021929672
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Palau Sant Jordi",
+    41.361572,
+    2.152934,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 65,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Palau Sant Jordi|41.36200|2.15240"
+  },
+  "bc_sjclub": {
+   "nom": "Sant Jordi Club",
+   "quartier": "montjuic",
+   "point": [
+    41.362471,
+    2.152536
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Sant Jordi Club",
+    41.362471,
+    2.152536,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Sant Jordi Club|41.36247|2.15254"
+  },
+  "bc_mnac": {
+   "nom": "Museu Nacional d'Art de Catalunya (MNAC)",
+   "quartier": "montjuic",
+   "point": [
+    41.368885103834,
+    2.153381227899417
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Botiga Museu Nacional d'Art de Catalunya",
+    41.368869,
+    2.153127,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 21,
+   "score": 0.8,
+   "etat": "ok",
+   "sig": "Museu Nacional d'Art de Catalunya (MNAC)|41.36889|2.15338"
+  },
+  "bc_miro": {
+   "nom": "Fundació Joan Miró",
+   "quartier": "montjuic",
+   "point": [
+    41.368292261821246,
+    2.1601492925476364
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Fundació Joan Miró",
+    41.368645,
+    2.160084,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 40,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Fundació Joan Miró|41.36829|2.16015"
+  },
+  "bc_caixaforum": {
+   "nom": "CaixaForum Barcelona",
+   "quartier": "montjuic",
+   "point": [
+    41.37129346461749,
+    2.1495740199541986
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "CaixaForum Barcelona",
+    41.371482,
+    2.14972,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 24,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "CaixaForum Barcelona|41.37129|2.14957"
+  },
+  "bc_mercatflors": {
+   "nom": "Mercat de les Flors",
+   "quartier": "montjuic",
+   "point": [
+    41.370538264069474,
+    2.157271883570921
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Teatre Mercat de les Flors",
+    41.371184,
+    2.156596,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 91,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Mercat de les Flors|41.37054|2.15727"
+  },
+  "bc_apolo": {
+   "nom": "Teatre Apolo",
+   "quartier": "montjuic",
+   "point": [
+    41.37478866980459,
+    2.17033375490776
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Teatre Apolo",
+    41.374746,
+    2.170363,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 5,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Teatre Apolo|41.37479|2.17033"
+  },
+  "bc_fontmagica": {
+   "nom": "Font Màgica de Montjuïc",
+   "quartier": "montjuic",
+   "point": [
+    41.371156,
+    2.151739
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Fontaine Magique de Montjuïc, Barcelone",
+   "sig": "Font Màgica de Montjuïc|41.37116|2.15174"
+  },
+  "bc_etnologic": {
+   "nom": "Museu Etnològic i de Cultures del Món (Montjuïc)",
+   "quartier": "montjuic",
+   "point": [
+    41.368766,
+    2.156336
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Refugi climàtic Museu Etnològic i de Cultures del Món - Parc Montjuïc",
+    41.368841,
+    2.156319,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 8,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Museu Etnològic i de Cultures del Món (Montjuïc)|41.36877|2.15634"
+  },
+  "bc_razzmatazz": {
+   "nom": "Razzmatazz",
+   "quartier": "poblenou",
+   "point": [
+    41.3977561996673,
+    2.1910974309944122
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Razzmatazz",
+    41.397586,
+    2.191249,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 23,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Razzmatazz|41.39776|2.19110"
+  },
+  "bc_disseny": {
+   "nom": "Disseny Hub Barcelona – Museu del Disseny",
+   "quartier": "poblenou",
+   "point": [
+    41.402601,
+    2.18805
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Disseny Hub Barcelona (DHUB)",
+    41.402572,
+    2.188002,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 5,
+   "score": 0.6,
+   "etat": "ok",
+   "sig": "Disseny Hub Barcelona – Museu del Disseny|41.40260|2.18805"
+  },
+  "bc_forum": {
+   "nom": "Parc del Fòrum",
+   "quartier": "poblenou",
+   "point": [
+    41.410111,
+    2.220417
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Parc del Fòrum",
+    41.410111,
+    2.220417,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Parc del Fòrum|41.41011|2.22042"
+  },
+  "bc_campnou": {
+   "nom": "Spotify Camp Nou",
+   "quartier": "lescorts",
+   "point": [
+    41.380881,
+    2.122818
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Spotify Camp Nou",
+    41.380881,
+    2.122818,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Spotify Camp Nou|41.38088|2.12282"
+  },
+  "bc_carmel": {
+   "nom": "Mercat del Carmel",
+   "quartier": "horta",
+   "point": [
+    41.423658,
+    2.155757
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Mercat del Carmel",
+    41.423658,
+    2.155757,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Mercat del Carmel|41.42366|2.15576"
+  },
+  "bc_firagranvia": {
+   "nom": "Fira Gran Via",
+   "quartier": "hospitalet",
+   "point": [
+    41.356866,
+    2.125859
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Fira Gran Via",
+    41.356866,
+    2.125859,
+    "photon",
+    "l'Hospitalet de Llobregat"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Fira Gran Via|41.35687|2.12586"
+  }
  }
 }
