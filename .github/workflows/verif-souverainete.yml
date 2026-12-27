@@ -1,0 +1,19 @@
+name: Vérification en ligne (polices et carte)
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/verif-souverainete.yml']
+  workflow_dispatch: {}
+jobs:
+  verif:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for u in https://app.metropoleintheair.com/data/fonts/fonts.css https://app.metropoleintheair.com/data/fonts/files/inter-latin-400-normal.woff2 https://app.metropoleintheair.com/data/lib/leaflet/leaflet.js https://app.metropoleintheair.com/data/lib/leaflet/leaflet.css https://app.metropoleintheair.com/data/lib/leaflet/images/marker-icon.png; do
+            echo "VERIF $(curl -s -o /dev/null -w '%{http_code} %{content_type} %{size_download}' -H 'Origin: https://roubaix.metropoleintheair.com' $u) $u"
+            curl -sI -H 'Origin: https://roubaix.metropoleintheair.com' $u | grep -i 'access-control-allow-origin' | sed 's/^/VERIF   /'
+          done
+          for s in app roubaix annoeullin saintchamond; do
+            echo "VERIF $s : $(curl -s https://$s.metropoleintheair.com/ | grep -oE 'fonts\.googleapis\.com|data/fonts/fonts\.css|unpkg\.com|data/lib/leaflet' | sort | uniq -c | tr '\n' ' ')"
+          done
+          echo "VERIF lille : $(curl -s https://lille.metropoleintheair.com/ | grep -oE 'fonts\.googleapis\.com|data/fonts/fonts\.css|unpkg\.com|data/lib/leaflet' | sort | uniq -c | tr '\n' ' ')"
