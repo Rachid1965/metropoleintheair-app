@@ -54,6 +54,11 @@
    "Vence",
    43.7225,
    7.1119
+  ],
+  "est": [
+   "Nice est – Saint-Roch, Pasteur, Ariane",
+   43.718,
+   7.295
   ]
  },
  "P": {
@@ -240,8 +245,8 @@
   "ni_nikaia": [
    "Palais Nikaïa",
    "saintisidore",
-   43.678703,
-   7.199914
+   43.678943,
+   7.20009
   ],
   "ni_tnncuisine": [
    "Théâtre national de Nice – salle de La Cuisine",
@@ -278,6 +283,144 @@
    "vence",
    43.72751,
    7.112864
+  ],
+  "ni_linoventura": [
+   "Théâtre Lino Ventura",
+   "est",
+   43.739135,
+   7.308038
+  ],
+  "ni_stockfish": [
+   "Stockfish (salle de concert)",
+   "est",
+   43.71034,
+   7.28522
+  ],
+  "ni_cite": [
+   "Théâtre de la Cité",
+   "centre",
+   43.701851,
+   7.263917
+  ],
+  "ni_alphabet": [
+   "Théâtre de l'Alphabet",
+   "centre",
+   43.70207,
+   7.274532
+  ],
+  "ni_impertinent": [
+   "Théâtre L'Impertinent",
+   "centre",
+   43.701227,
+   7.274938
+  ],
+  "ni_libe": [
+   "Théâtre de la Libé",
+   "liberation",
+   43.707344,
+   7.263273
+  ],
+  "ni_bouffscene": [
+   "Café-théâtre Bouff'Scène",
+   "port",
+   43.706041,
+   7.282807
+  ],
+  "ni_palaisexpos": [
+   "Palais des Expositions",
+   "port",
+   43.70756,
+   7.28239
+  ],
+  "ni_oceanice": [
+   "OcéaNice – Centre de congrès",
+   "port",
+   43.69333,
+   7.28332
+  ],
+  "ni_terraamata": [
+   "Musée de paléontologie humaine de Terra Amata",
+   "port",
+   43.700172,
+   7.288081
+  ],
+  "ni_nucera": [
+   "Bibliothèque Louis-Nucéra",
+   "centre",
+   43.702196,
+   7.279026
+  ],
+  "ni_ponchettes": [
+   "Galerie des Ponchettes",
+   "vieuxnice",
+   43.695364,
+   7.273769
+  ],
+  "ni_cum": [
+   "Centre universitaire méditerranéen (CUM)",
+   "promenade",
+   43.69292,
+   7.25182
+  ],
+  "ni_cathrusse": [
+   "Cathédrale orthodoxe russe Saint-Nicolas",
+   "ouest",
+   43.703825,
+   7.253886
+  ],
+  "ni_valrose": [
+   "Parc Valrose",
+   "cimiez",
+   43.718064,
+   7.26805
+  ],
+  "ni_arenes": [
+   "Arènes et jardins de Cimiez",
+   "cimiez",
+   43.719958,
+   7.275289
+  ],
+  "ni_conservatoire": [
+   "Conservatoire à rayonnement régional Pierre-Cochereau",
+   "cimiez",
+   43.72561,
+   7.272415
+  ],
+  "ni_ehrmann": [
+   "Stade Charles-Ehrmann",
+   "saintisidore",
+   43.67901,
+   7.197138
+  ],
+  "ni_museesport": [
+   "Musée national du Sport",
+   "saintisidore",
+   43.706263,
+   7.192379
+  ],
+  "ni_renoir": [
+   "Musée Renoir (Cagnes-sur-Mer)",
+   "cagnes",
+   43.66766,
+   7.156942
+  ],
+  "ni_kerylos": [
+   "Villa Kérylos (Beaulieu-sur-Mer)",
+   "villefranche",
+   43.703306,
+   7.333807
+  ],
+  "ni_portsante": [
+   "Port de la Santé (Villefranche-sur-Mer)",
+   "villefranche",
+   43.70337,
+   7.31219
+  ],
+  "ni_maeght": [
+   "Fondation Maeght (Saint-Paul-de-Vence)",
+   "vence",
+   43.70093,
+   7.11484
   ]
  },
  "E": [
@@ -338,6 +481,20 @@
    "„De Schone Slaapster”, ballet op muziek van Tsjaikovski (choreografie Pontus Lidberg)"
   ],
   [
+   "2026-12-31",
+   "",
+   "« Burlesque Follies » (cabaret)",
+   "ni_cite",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Burlesque Follies” (cabaret)",
+   "„Burlesque Follies” (cabaret)"
+  ],
+  [
    "2027-01-01",
    "",
    "Représentation gratuite du 1er janvier à l'Opéra (heure sur le site de l'Opéra)",
@@ -350,6 +507,62 @@
    "",
    "Free New Year's Day performance at the Opera (time on the Opera's website)",
    "Gratis voorstelling op 1 januari in de Opera (uur op de website van de Opera)"
+  ],
+  [
+   "2027-01-02",
+   "",
+   "« Guss le photographe » (spectacle)",
+   "ni_alphabet",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Guss le photographe” (show)",
+   "„Guss le photographe” (voorstelling)"
+  ],
+  [
+   "2027-01-02",
+   "",
+   "« Le Sceptre des Éléments » (spectacle)",
+   "ni_alphabet",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Le Sceptre des Éléments” (show)",
+   "„Le Sceptre des Éléments” (voorstelling)"
+  ],
+  [
+   "2027-01-03",
+   "",
+   "« Les Précieuses ridicules » (théâtre)",
+   "ni_alphabet",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Les Précieuses ridicules” (theatre)",
+   "„Les Précieuses ridicules” (theater)"
+  ],
+  [
+   "2027-01-03",
+   "",
+   "« P'tit Croco » (spectacle)",
+   "ni_alphabet",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“P'tit Croco” (show)",
+   "„P'tit Croco” (voorstelling)"
   ],
   [
    "2027-01-07",
@@ -382,6 +595,20 @@
   [
    "2027-01-08",
    "20:00",
+   "Ana Godefroy (humour)",
+   "ni_linoventura",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Ana Godefroy (comedy)",
+   "Ana Godefroy (humor)"
+  ],
+  [
+   "2027-01-08",
+   "20:00",
    "« Petite balade aux enfers » (marionnettes)",
    "ni_tnncuisine",
    "dès 5 €",
@@ -392,6 +619,20 @@
    "",
    "“A Little Stroll Through the Underworld” (puppetry)",
    "„Een wandelingetje door de onderwereld” (poppenspel)"
+  ],
+  [
+   "2027-01-08",
+   "",
+   "« Edouard et Miky » (théâtre)",
+   "ni_libe",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-03-06",
+   "“Edouard et Miky” (theatre)",
+   "„Edouard et Miky” (theater)"
   ],
   [
    "2027-01-09",
@@ -410,6 +651,20 @@
   [
    "2027-01-09",
    "20:30",
+   "Tristan Lucas, « Décennies » (humour)",
+   "ni_cite",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Tristan Lucas, “Décennies” (comedy)",
+   "Tristan Lucas, „Décennies” (humor)"
+  ],
+  [
+   "2027-01-09",
+   "20:30",
    "« One Night of Queen » (concert hommage)",
    "ni_nikaia",
    "",
@@ -420,6 +675,48 @@
    "",
    "“One Night of Queen” (tribute concert)",
    "„One Night of Queen” (tributeconcert)"
+  ],
+  [
+   "2027-01-09",
+   "",
+   "« Fausse note » (théâtre)",
+   "ni_libe",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-02-20",
+   "“Fausse note” (theatre)",
+   "„Fausse note” (theater)"
+  ],
+  [
+   "2027-01-09",
+   "",
+   "« Improv'Games » (improvisation)",
+   "ni_bouffscene",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Improv'Games” (improv)",
+   "„Improv'Games” (improvisatie)"
+  ],
+  [
+   "2027-01-09",
+   "",
+   "« Un léger doute » (théâtre)",
+   "ni_impertinent",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-04-11",
+   "“Un léger doute” (theatre)",
+   "„Un léger doute” (theater)"
   ],
   [
    "2027-01-10",
@@ -464,6 +761,34 @@
    "„Ennio Morricone & Nino Rota – Er was eens” (concert)"
   ],
   [
+   "2027-01-10",
+   "",
+   "« T'inquiète, je gère ! » (théâtre)",
+   "ni_libe",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-03-23",
+   "“T'inquiète, je gère !” (theatre)",
+   "„T'inquiète, je gère !” (theater)"
+  ],
+  [
+   "2027-01-14",
+   "20:00",
+   "Bedou (humour)",
+   "ni_stockfish",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Bedou (comedy)",
+   "Bedou (humor)"
+  ],
+  [
    "2027-01-14",
    "20:00",
    "« L'incandescente et le gang des chercheuses de sang » (théâtre)",
@@ -506,6 +831,62 @@
    "„L'incandescente et le gang des chercheuses de sang” (theater)"
   ],
   [
+   "2027-01-15",
+   "20:30",
+   "Le Comte de Bouderbala, « Bouderbala & Friends » (humour)",
+   "ni_linoventura",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Le Comte de Bouderbala, “Bouderbala & Friends” (comedy)",
+   "Le Comte de Bouderbala, „Bouderbala & Friends” (humor)"
+  ],
+  [
+   "2027-01-15",
+   "",
+   "« Jules et Marcel » (théâtre)",
+   "ni_gag",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Jules et Marcel” (theatre)",
+   "„Jules et Marcel” (theater)"
+  ],
+  [
+   "2027-01-15",
+   "",
+   "« Le Noir te va si bien » (théâtre)",
+   "ni_impertinent",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-01-17",
+   "“Le Noir te va si bien” (theatre)",
+   "„Le Noir te va si bien” (theater)"
+  ],
+  [
+   "2027-01-15",
+   "",
+   "« Match Impro » (improvisation)",
+   "ni_bouffscene",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-05-14",
+   "“Match Impro” (improv)",
+   "„Match Impro” (improvisatie)"
+  ],
+  [
    "2027-01-16",
    "15:00",
    "« Les résistantes » (théâtre participatif, débats et chants)",
@@ -518,6 +899,48 @@
    "",
    "“Les résistantes” (participatory theatre, debates and songs)",
    "„Les résistantes” (participatief theater, debatten en liederen)"
+  ],
+  [
+   "2027-01-16",
+   "19:00",
+   "Cabaret Manasah (cabaret)",
+   "ni_stockfish",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Cabaret Manasah (cabaret)",
+   "Cabaret Manasah (cabaret)"
+  ],
+  [
+   "2027-01-16",
+   "20:00",
+   "Alexis Tramoni, « Le Meilleur et le Pire » (humour)",
+   "ni_linoventura",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Alexis Tramoni, “Le Meilleur et le Pire” (comedy)",
+   "Alexis Tramoni, „Le Meilleur et le Pire” (humor)"
+  ],
+  [
+   "2027-01-16",
+   "20:30",
+   "Guillaume Fosko, « Darons fragiles » (humour)",
+   "ni_cite",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Guillaume Fosko, “Darons fragiles” (comedy)",
+   "Guillaume Fosko, „Darons fragiles” (humor)"
   ],
   [
    "2027-01-16",
@@ -534,6 +957,62 @@
    "OGC Nice – Le Havre (Ligue 1; dag en uur vastgelegd door de competitie)"
   ],
   [
+   "2027-01-16",
+   "",
+   "« Flash Back » (spectacle)",
+   "ni_bouffscene",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Flash Back” (show)",
+   "„Flash Back” (voorstelling)"
+  ],
+  [
+   "2027-01-16",
+   "",
+   "« Opéra Bastringue » (spectacle)",
+   "ni_gag",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Opéra Bastringue” (show)",
+   "„Opéra Bastringue” (voorstelling)"
+  ],
+  [
+   "2027-01-17",
+   "17:00",
+   "Podkassos (concert)",
+   "ni_cite",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Podkassos (concert)",
+   "Podkassos (concert)"
+  ],
+  [
+   "2027-01-17",
+   "",
+   "« Le bal des crapules » (spectacle)",
+   "ni_bouffscene",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Le bal des crapules” (show)",
+   "„Le bal des crapules” (voorstelling)"
+  ],
+  [
    "2027-01-20",
    "20:00",
    "« Presque Hamlet », avec Gilles Privat (seul en scène)",
@@ -546,6 +1025,20 @@
    "",
    "“Presque Hamlet”, with Gilles Privat (one-man show)",
    "„Presque Hamlet”, met Gilles Privat (solovoorstelling)"
+  ],
+  [
+   "2027-01-20",
+   "",
+   "« Pierre et le Loup » (spectacle)",
+   "ni_gag",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Pierre et le Loup” (show)",
+   "„Pierre et le Loup” (voorstelling)"
   ],
   [
    "2027-01-21",
@@ -578,16 +1071,16 @@
   [
    "2027-01-21",
    "20:00",
-   "« Presque Hamlet », avec Gilles Privat (seul en scène)",
-   "ni_tnnfr",
-   "dès 5 €",
-   0,
+   "« Fragments d'Arman II » : performance dansée et musicale en hommage à Arman",
+   "ni_gag",
+   "gratuit",
+   1,
    0,
    "spec",
    0,
    "",
-   "“Presque Hamlet”, with Gilles Privat (one-man show)",
-   "„Presque Hamlet”, met Gilles Privat (solovoorstelling)"
+   "“Fragments d'Arman II”: dance and music performance in tribute to Arman",
+   "„Fragments d'Arman II”: dans- en muziekperformance als eerbetoon aan Arman"
   ],
   [
    "2027-01-21",
@@ -606,20 +1099,6 @@
   [
    "2027-01-21",
    "20:00",
-   "« Fragments d'Arman II » : performance dansée et musicale en hommage à Arman",
-   "ni_gag",
-   "gratuit",
-   1,
-   0,
-   "spec",
-   0,
-   "",
-   "“Fragments d'Arman II”: dance and music performance in tribute to Arman",
-   "„Fragments d'Arman II”: dans- en muziekperformance als eerbetoon aan Arman"
-  ],
-  [
-   "2027-01-21",
-   "20:00",
    "« Les Quatre Saisons » de Vivaldi (concert)",
    "ni_nikaia",
    "",
@@ -630,6 +1109,48 @@
    "",
    "Vivaldi's “The Four Seasons” (concert)",
    "„De vier jaargetijden” van Vivaldi (concert)"
+  ],
+  [
+   "2027-01-21",
+   "20:00",
+   "« Presque Hamlet », avec Gilles Privat (seul en scène)",
+   "ni_tnnfr",
+   "dès 5 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Presque Hamlet”, with Gilles Privat (one-man show)",
+   "„Presque Hamlet”, met Gilles Privat (solovoorstelling)"
+  ],
+  [
+   "2027-01-21",
+   "20:30",
+   "D'Jal, nouveau spectacle en rodage (humour)",
+   "ni_cite",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "D'Jal, new show in try-out (comedy)",
+   "D'Jal, nieuwe voorstelling in try-out (humor)"
+  ],
+  [
+   "2027-01-21",
+   "20:30",
+   "Sofia Belabbes, « Ketchup Mayo » (humour)",
+   "ni_linoventura",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Sofia Belabbes, “Ketchup Mayo” (comedy)",
+   "Sofia Belabbes, „Ketchup Mayo” (humor)"
   ],
   [
    "2027-01-22",
@@ -648,16 +1169,16 @@
   [
    "2027-01-22",
    "20:00",
-   "« Presque Hamlet », avec Gilles Privat (seul en scène)",
-   "ni_tnnfr",
-   "dès 5 €",
+   "Félix Junier (humour)",
+   "ni_stockfish",
+   "",
    0,
    0,
    "spec",
    0,
    "",
-   "“Presque Hamlet”, with Gilles Privat (one-man show)",
-   "„Presque Hamlet”, met Gilles Privat (solovoorstelling)"
+   "Félix Junier (comedy)",
+   "Félix Junier (humor)"
   ],
   [
    "2027-01-22",
@@ -672,6 +1193,76 @@
    "",
    "“The Carpathian Castle”, after Jules Verne (musical theatre, for families)",
    "„Het kasteel in de Karpaten”, naar Jules Verne (muziektheater, voor het gezin)"
+  ],
+  [
+   "2027-01-22",
+   "20:00",
+   "« Presque Hamlet », avec Gilles Privat (seul en scène)",
+   "ni_tnnfr",
+   "dès 5 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Presque Hamlet”, with Gilles Privat (one-man show)",
+   "„Presque Hamlet”, met Gilles Privat (solovoorstelling)"
+  ],
+  [
+   "2027-01-22",
+   "20:30",
+   "D'Jal, nouveau spectacle en rodage (humour)",
+   "ni_cite",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "D'Jal, new show in try-out (comedy)",
+   "D'Jal, nieuwe voorstelling in try-out (humor)"
+  ],
+  [
+   "2027-01-22",
+   "20:30",
+   "Houria les yeux verts, « Enfin moi » (humour)",
+   "ni_linoventura",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Houria les yeux verts, “Enfin moi” (comedy)",
+   "Houria les yeux verts, „Enfin moi” (humor)"
+  ],
+  [
+   "2027-01-22",
+   "",
+   "« Mariette a tué Robert » (théâtre)",
+   "ni_bouffscene",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-02-14",
+   "“Mariette a tué Robert” (theatre)",
+   "„Mariette a tué Robert” (theater)"
+  ],
+  [
+   "2027-01-22",
+   "",
+   "« Si c'était cela la fin ? » (théâtre)",
+   "ni_gag",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Si c'était cela la fin ?” (theatre)",
+   "„Si c'était cela la fin ?” (theater)"
   ],
   [
    "2027-01-23",
@@ -689,6 +1280,20 @@
   ],
   [
    "2027-01-23",
+   "17:30",
+   "« Journal (partie 3) » (théâtre)",
+   "ni_gag",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Journal (partie 3)” (theatre)",
+   "„Journal (partie 3)” (theater)"
+  ],
+  [
+   "2027-01-23",
    "20:00",
    "Nawell Madani (humour)",
    "ni_nikaia",
@@ -700,6 +1305,48 @@
    "",
    "Nawell Madani (comedy)",
    "Nawell Madani (humor)"
+  ],
+  [
+   "2027-01-23",
+   "",
+   "« Pays Bonheur » (spectacle)",
+   "ni_gag",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Pays Bonheur” (show)",
+   "„Pays Bonheur” (voorstelling)"
+  ],
+  [
+   "2027-01-23",
+   "",
+   "« Un banc pour deux » (théâtre)",
+   "ni_impertinent",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-02-28",
+   "“Un banc pour deux” (theatre)",
+   "„Un banc pour deux” (theater)"
+  ],
+  [
+   "2027-01-26",
+   "20:00",
+   "Emma Bojan, « Attends-moi j'arrive ! » (humour)",
+   "ni_gag",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Emma Bojan, “Attends-moi j'arrive !” (comedy)",
+   "Emma Bojan, „Attends-moi j'arrive !” (humor)"
   ],
   [
    "2027-01-27",
@@ -714,6 +1361,20 @@
    "",
    "Wagner's “Tristan und Isolde” (opera, new production)",
    "„Tristan und Isolde” van Wagner (opera, nieuwe productie)"
+  ],
+  [
+   "2027-01-27",
+   "20:00",
+   "Morgane Cadignan, « La nuit je mens » (humour)",
+   "ni_gag",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Morgane Cadignan, “La nuit je mens” (comedy)",
+   "Morgane Cadignan, „La nuit je mens” (humor)"
   ],
   [
    "2027-01-27",
@@ -800,6 +1461,48 @@
    "Edgar-Yves (humor)"
   ],
   [
+   "2027-01-29",
+   "20:30",
+   "Youness Hanifi, « 7 Vies » (humour)",
+   "ni_linoventura",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Youness Hanifi, “7 Vies” (comedy)",
+   "Youness Hanifi, „7 Vies” (humor)"
+  ],
+  [
+   "2027-01-29",
+   "20:30",
+   "« Niki, la femme au fusil » (théâtre)",
+   "ni_cite",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Niki, la femme au fusil” (theatre)",
+   "„Niki, la femme au fusil” (theater)"
+  ],
+  [
+   "2027-01-29",
+   "",
+   "Flodor (spectacle)",
+   "ni_gag",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Flodor (show)",
+   "Flodor (voorstelling)"
+  ],
+  [
    "2027-01-30",
    "14:00",
    "« Fragments d'Arman II » au MAMAC : performance chorégraphique dans les salles (sur réservation)",
@@ -829,6 +1532,20 @@
   ],
   [
    "2027-01-30",
+   "19:00",
+   "PACT (concert)",
+   "ni_stockfish",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "PACT (concert)",
+   "PACT (concert)"
+  ],
+  [
+   "2027-01-30",
    "20:00",
    "« 60 minutes de Wagner » (concert : Mahler, Wagner)",
    "ni_opera",
@@ -854,6 +1571,34 @@
    "",
    "Éric Fraticelli (comedy)",
    "Éric Fraticelli (humor)"
+  ],
+  [
+   "2027-01-30",
+   "20:30",
+   "Caroline Estremo, « Enfin, normalement » (humour)",
+   "ni_cite",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Caroline Estremo, “Enfin, normalement” (comedy)",
+   "Caroline Estremo, „Enfin, normalement” (humor)"
+  ],
+  [
+   "2027-01-30",
+   "20:30",
+   "Jean-Benoît Diallo, « Libre Arbitre » (humour)",
+   "ni_linoventura",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Jean-Benoît Diallo, “Libre Arbitre” (comedy)",
+   "Jean-Benoît Diallo, „Libre Arbitre” (humor)"
   ],
   [
    "2027-01-31",
@@ -926,6 +1671,20 @@
    "„Tristan und Isolde” van Wagner (opera, nieuwe productie)"
   ],
   [
+   "2027-02-03",
+   "",
+   "« Instabile » (théâtre, TNN)",
+   "ni_tnncuisine",
+   "dès 5 €",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-02-05",
+   "“Instabile” (theatre, TNN)",
+   "„Instabile” (theater, TNN)"
+  ],
+  [
    "2027-02-04",
    "15:00",
    "Shen Yun (danse et musique)",
@@ -940,6 +1699,20 @@
    "Shen Yun (dans en muziek)"
   ],
   [
+   "2027-02-04",
+   "19:00",
+   "Cherry Pie (concert)",
+   "ni_stockfish",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Cherry Pie (concert)",
+   "Cherry Pie (concert)"
+  ],
+  [
    "2027-02-05",
    "15:00",
    "Shen Yun (danse et musique)",
@@ -955,10 +1728,10 @@
   ],
   [
    "2027-02-05",
-   "",
+   "20:00",
    "« Scaramuccia » (théâtre, TNN)",
    "ni_tnncuisine",
-   "",
+   "dès 5 €",
    0,
    0,
    "spec",
@@ -966,6 +1739,48 @@
    "",
    "“Scaramuccia” (theatre, TNN)",
    "„Scaramuccia” (theater, TNN)"
+  ],
+  [
+   "2027-02-05",
+   "20:30",
+   "Kemmler (concert de rap)",
+   "ni_linoventura",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Kemmler (rap concert)",
+   "Kemmler (rapconcert)"
+  ],
+  [
+   "2027-02-05",
+   "",
+   "Louise Bouriffé, « Hashtag et tête de bois » (humour)",
+   "ni_libe",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-02-07",
+   "Louise Bouriffé, “Hashtag et tête de bois” (comedy)",
+   "Louise Bouriffé, „Hashtag et tête de bois” (humor)"
+  ],
+  [
+   "2027-02-05",
+   "",
+   "« Mission Artémis » (spectacle)",
+   "ni_gag",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Mission Artémis” (show)",
+   "„Mission Artémis” (voorstelling)"
   ],
   [
    "2027-02-06",
@@ -983,6 +1798,34 @@
   ],
   [
    "2027-02-06",
+   "15:00",
+   "« Scaramuccia » (théâtre, TNN)",
+   "ni_tnncuisine",
+   "dès 5 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Scaramuccia” (theatre, TNN)",
+   "„Scaramuccia” (theater, TNN)"
+  ],
+  [
+   "2027-02-06",
+   "18:00",
+   "Kévin Levy, « Cocu » (humour)",
+   "ni_linoventura",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Kévin Levy, “Cocu” (comedy)",
+   "Kévin Levy, „Cocu” (humor)"
+  ],
+  [
+   "2027-02-06",
    "20:00",
    "Shen Yun (danse et musique)",
    "ni_nikaia",
@@ -997,6 +1840,34 @@
   ],
   [
    "2027-02-06",
+   "20:30",
+   "Julien Santini (humour)",
+   "ni_linoventura",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Julien Santini (comedy)",
+   "Julien Santini (humor)"
+  ],
+  [
+   "2027-02-06",
+   "20:30",
+   "Léandre, « Sablier » (spectacle)",
+   "ni_cite",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Léandre, “Sablier” (show)",
+   "Léandre, „Sablier” (voorstelling)"
+  ],
+  [
+   "2027-02-06",
    "",
    "OGC Nice – Brest (Ligue 1 ; jour et heure fixés par la Ligue)",
    "ni_allianz",
@@ -1008,6 +1879,20 @@
    "",
    "OGC Nice v Brest (Ligue 1; day and time set by the league)",
    "OGC Nice – Brest (Ligue 1; dag en uur vastgelegd door de competitie)"
+  ],
+  [
+   "2027-02-06",
+   "",
+   "« Néron XIII » (théâtre)",
+   "ni_gag",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-04-17",
+   "“Néron XIII” (theatre)",
+   "„Néron XIII” (theater)"
   ],
   [
    "2027-02-07",
@@ -1052,11 +1937,25 @@
    "Luc Langevin (magie)"
   ],
   [
-   "2027-02-11",
+   "2027-02-09",
    "",
+   "« Sono io ? » (théâtre, TNN)",
+   "ni_tnncuisine",
+   "dès 5 €",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-02-10",
+   "“Sono io ?” (theatre, TNN)",
+   "„Sono io ?” (theater, TNN)"
+  ],
+  [
+   "2027-02-11",
+   "20:00",
    "« Hautes perchées » (théâtre, TNN)",
    "ni_tnncuisine",
-   "",
+   "dès 5 €",
    0,
    0,
    "spec",
@@ -1064,6 +1963,48 @@
    "",
    "“Hautes perchées” (theatre, TNN)",
    "„Hautes perchées” (theater, TNN)"
+  ],
+  [
+   "2027-02-12",
+   "20:00",
+   "« Hautes perchées » (théâtre, TNN)",
+   "ni_tnncuisine",
+   "dès 5 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Hautes perchées” (theatre, TNN)",
+   "„Hautes perchées” (theater, TNN)"
+  ],
+  [
+   "2027-02-13",
+   "20:30",
+   "Guillaume Guisset, « En spectacle » (humour)",
+   "ni_cite",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Guillaume Guisset, “En spectacle” (comedy)",
+   "Guillaume Guisset, „En spectacle” (humor)"
+  ],
+  [
+   "2027-02-13",
+   "20:30",
+   "Pauline Croze (concert)",
+   "ni_linoventura",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Pauline Croze (concert)",
+   "Pauline Croze (concert)"
   ],
   [
    "2027-02-13",
@@ -1122,6 +2063,62 @@
    "Carnaval van Nice: bloemenslag"
   ],
   [
+   "2027-02-17",
+   "",
+   "« Les Gaulois » (théâtre, TNN)",
+   "ni_tnncuisine",
+   "dès 5 €",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-02-20",
+   "“Les Gaulois” (theatre, TNN)",
+   "„Les Gaulois” (theater, TNN)"
+  ],
+  [
+   "2027-02-19",
+   "19:00",
+   "DJ Kheops (IAM) (concert)",
+   "ni_stockfish",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "DJ Kheops (IAM) (concert)",
+   "DJ Kheops (IAM) (concert)"
+  ],
+  [
+   "2027-02-19",
+   "20:00",
+   "Marine Leonardi (spectacle)",
+   "ni_nikaia",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Marine Leonardi (show)",
+   "Marine Leonardi (voorstelling)"
+  ],
+  [
+   "2027-02-19",
+   "20:00",
+   "Nick Curly (électro)",
+   "ni_109",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Nick Curly (electronic music)",
+   "Nick Curly (elektronische muziek)"
+  ],
+  [
    "2027-02-19",
    "20:00",
    "Rachmaninov et Brahms : Rhapsodie sur un thème de Paganini, Symphonie n° 1 (concert symphonique)",
@@ -1165,6 +2162,34 @@
   ],
   [
    "2027-02-20",
+   "19:00",
+   "In Other Climes (concert)",
+   "ni_stockfish",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "In Other Climes (concert)",
+   "In Other Climes (concert)"
+  ],
+  [
+   "2027-02-20",
+   "20:00",
+   "Véronic DiCaire (spectacle)",
+   "ni_nikaia",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Véronic DiCaire (show)",
+   "Véronic DiCaire (voorstelling)"
+  ],
+  [
+   "2027-02-20",
    "20:30",
    "Carnaval de Nice : corso carnavalesque illuminé",
    "ni_massena",
@@ -1179,6 +2204,20 @@
   ],
   [
    "2027-02-20",
+   "20:30",
+   "« Legado », soirée flamenco de Nexus (danse)",
+   "ni_linoventura",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Legado”, a flamenco evening by Nexus (dance)",
+   "„Legado”, flamencoavond van Nexus (dans)"
+  ],
+  [
+   "2027-02-20",
    "",
    "OGC Nice – Auxerre (Ligue 1 ; jour et heure fixés par la Ligue)",
    "ni_allianz",
@@ -1190,6 +2229,20 @@
    "",
    "OGC Nice v Auxerre (Ligue 1; day and time set by the league)",
    "OGC Nice – Auxerre (Ligue 1; dag en uur vastgelegd door de competitie)"
+  ],
+  [
+   "2027-02-20",
+   "",
+   "PE Jennar, « Ça ne s'est pas passé comme prévu » (humour)",
+   "ni_cite",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "PE Jennar, “Ça ne s'est pas passé comme prévu” (comedy)",
+   "PE Jennar, „Ça ne s'est pas passé comme prévu” (humor)"
   ],
   [
    "2027-02-21",
@@ -1248,6 +2301,34 @@
    "Carnaval van Nice: bloemenslag"
   ],
   [
+   "2027-02-26",
+   "20:00",
+   "Holiday on Ice, « Cinema of Dreams » (spectacle sur glace)",
+   "ni_nikaia",
+   "",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "Holiday on Ice, “Cinema of Dreams” (ice show)",
+   "Holiday on Ice, „Cinema of Dreams” (ijsshow)"
+  ],
+  [
+   "2027-02-26",
+   "20:00",
+   "Joe Yorke (concert)",
+   "ni_109",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Joe Yorke (concert)",
+   "Joe Yorke (concert)"
+  ],
+  [
    "2027-02-27",
    "14:30",
    "Carnaval de Nice : bataille de fleurs",
@@ -1260,6 +2341,34 @@
    "",
    "Nice Carnival: Battle of Flowers",
    "Carnaval van Nice: bloemenslag"
+  ],
+  [
+   "2027-02-27",
+   "15:00",
+   "Holiday on Ice, « Cinema of Dreams » (spectacle sur glace)",
+   "ni_nikaia",
+   "",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "Holiday on Ice, “Cinema of Dreams” (ice show)",
+   "Holiday on Ice, „Cinema of Dreams” (ijsshow)"
+  ],
+  [
+   "2027-02-27",
+   "19:00",
+   "Holiday on Ice, « Cinema of Dreams » (spectacle sur glace)",
+   "ni_nikaia",
+   "",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "Holiday on Ice, “Cinema of Dreams” (ice show)",
+   "Holiday on Ice, „Cinema of Dreams” (ijsshow)"
   ],
   [
    "2027-02-27",
@@ -1276,6 +2385,160 @@
    "Carnaval van Nice: slotfestiviteiten en verlichte stoet"
   ],
   [
+   "2027-02-27",
+   "20:30",
+   "JeanJass (concert de rap)",
+   "ni_linoventura",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "JeanJass (rap concert)",
+   "JeanJass (rapconcert)"
+  ],
+  [
+   "2027-02-28",
+   "13:00",
+   "Holiday on Ice, « Cinema of Dreams » (spectacle sur glace)",
+   "ni_nikaia",
+   "",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "Holiday on Ice, “Cinema of Dreams” (ice show)",
+   "Holiday on Ice, „Cinema of Dreams” (ijsshow)"
+  ],
+  [
+   "2027-02-28",
+   "16:30",
+   "Holiday on Ice, « Cinema of Dreams » (spectacle sur glace)",
+   "ni_nikaia",
+   "",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "Holiday on Ice, “Cinema of Dreams” (ice show)",
+   "Holiday on Ice, „Cinema of Dreams” (ijsshow)"
+  ],
+  [
+   "2027-03-05",
+   "20:30",
+   "Michka Assayas, « Very Strange Trip » (spectacle-conférence)",
+   "ni_linoventura",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Michka Assayas, “Very Strange Trip” (lecture-performance)",
+   "Michka Assayas, „Very Strange Trip” (lezing-voorstelling)"
+  ],
+  [
+   "2027-03-06",
+   "19:00",
+   "André Manoukian Quartet (concert)",
+   "ni_stockfish",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "André Manoukian Quartet (concert)",
+   "André Manoukian Quartet (concert)"
+  ],
+  [
+   "2027-03-06",
+   "20:00",
+   "« Le Lac des cygnes » (ballet)",
+   "ni_nikaia",
+   "dès 47 €",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "“Le Lac des cygnes” (ballet)",
+   "„Le Lac des cygnes” (ballet)"
+  ],
+  [
+   "2027-03-06",
+   "20:30",
+   "Hugo Le Van (humour)",
+   "ni_linoventura",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Hugo Le Van (comedy)",
+   "Hugo Le Van (humor)"
+  ],
+  [
+   "2027-03-06",
+   "",
+   "Gabrielle Giraud, « Gabrielle au naturel » (humour)",
+   "ni_cite",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Gabrielle Giraud, “Gabrielle au naturel” (comedy)",
+   "Gabrielle Giraud, „Gabrielle au naturel” (humor)"
+  ],
+  [
+   "2027-03-06",
+   "",
+   "« Un banc pour trois » (théâtre)",
+   "ni_bouffscene",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-03-07",
+   "“Un banc pour trois” (theatre)",
+   "„Un banc pour trois” (theater)"
+  ],
+  [
+   "2027-03-07",
+   "",
+   "The Australian Pink Floyd Show, « Echoes of '77 » (concert)",
+   "ni_nikaia",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "The Australian Pink Floyd Show, “Echoes of '77” (concert)",
+   "The Australian Pink Floyd Show, „Echoes of '77” (concert)"
+  ],
+  [
+   "2027-03-07",
+   "",
+   "« Madame Marguerite » (théâtre)",
+   "ni_libe",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-06-25",
+   "“Madame Marguerite” (theatre)",
+   "„Madame Marguerite” (theater)"
+  ],
+  [
    "2027-03-09",
    "20:00",
    "« Alice au pays des merveilles » d'Unsuk Chin (opéra)",
@@ -1290,11 +2553,39 @@
    "„Alice in Wonderland” van Unsuk Chin (opera)"
   ],
   [
-   "2027-03-11",
+   "2027-03-10",
    "",
+   "« Comptes & légendes de famille » (théâtre, TNN)",
+   "ni_tnncuisine",
+   "dès 5 €",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-03-12",
+   "“Comptes & légendes de famille” (theatre, TNN)",
+   "„Comptes & légendes de famille” (theater, TNN)"
+  ],
+  [
+   "2027-03-10",
+   "",
+   "« Les Marquis • Liberté, Égalité... Privilèges ! » (spectacle)",
+   "ni_libe",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-03-14",
+   "“Les Marquis • Liberté, Égalité... Privilèges !” (show)",
+   "„Les Marquis • Liberté, Égalité... Privilèges !” (voorstelling)"
+  ],
+  [
+   "2027-03-11",
+   "20:00",
    "« À la renverse » (théâtre, TNN)",
    "ni_tnncuisine",
-   "",
+   "dès 5 €",
    0,
    0,
    "spec",
@@ -1302,6 +2593,34 @@
    "",
    "“À la renverse” (theatre, TNN)",
    "„À la renverse” (theater, TNN)"
+  ],
+  [
+   "2027-03-11",
+   "20:30",
+   "« The World of Queen » (concert)",
+   "ni_nikaia",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“The World of Queen” (concert)",
+   "„The World of Queen” (concert)"
+  ],
+  [
+   "2027-03-12",
+   "20:00",
+   "Thomas Marty, nouveau spectacle (humour)",
+   "ni_nikaia",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Thomas Marty, new show (comedy)",
+   "Thomas Marty, nieuwe show (humor)"
   ],
   [
    "2027-03-12",
@@ -1319,17 +2638,45 @@
   ],
   [
    "2027-03-12",
+   "20:00",
+   "« À la renverse » (théâtre, TNN)",
+   "ni_tnncuisine",
+   "dès 5 €",
+   0,
+   0,
+   "spec",
+   0,
    "",
-   "Thomas Marty, nouveau spectacle (humour)",
-   "ni_nikaia",
+   "“À la renverse” (theatre, TNN)",
+   "„À la renverse” (theater, TNN)"
+  ],
+  [
+   "2027-03-12",
+   "20:30",
+   "Yann Guillarme, « Libre » (humour)",
+   "ni_linoventura",
    "",
    0,
    0,
    "spec",
    0,
    "",
-   "Thomas Marty, new show (comedy)",
-   "Thomas Marty, nieuwe show (humor)"
+   "Yann Guillarme, “Libre” (comedy)",
+   "Yann Guillarme, „Libre” (humor)"
+  ],
+  [
+   "2027-03-12",
+   "",
+   "« Femmes de dictateurs » (théâtre)",
+   "ni_gag",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Femmes de dictateurs” (theatre)",
+   "„Femmes de dictateurs” (theater)"
   ],
   [
    "2027-03-13",
@@ -1347,6 +2694,20 @@
   ],
   [
    "2027-03-13",
+   "20:00",
+   "La Caja Negra, « Or » (concert)",
+   "ni_gag",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "La Caja Negra, “Or” (concert)",
+   "La Caja Negra, „Or” (concert)"
+  ],
+  [
+   "2027-03-13",
    "",
    "OGC Nice – Toulouse (Ligue 1 ; jour et heure fixés par la Ligue)",
    "ni_allianz",
@@ -1358,6 +2719,34 @@
    "",
    "OGC Nice v Toulouse (Ligue 1; day and time set by the league)",
    "OGC Nice – Toulouse (Ligue 1; dag en uur vastgelegd door de competitie)"
+  ],
+  [
+   "2027-03-13",
+   "",
+   "« Cabaret Impro » (improvisation)",
+   "ni_bouffscene",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-04-10",
+   "“Cabaret Impro” (improv)",
+   "„Cabaret Impro” (improvisatie)"
+  ],
+  [
+   "2027-03-13",
+   "",
+   "« Le Roi Arthur... et la quête du graaal » (théâtre)",
+   "ni_bouffscene",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-04-10",
+   "“Le Roi Arthur... et la quête du graaal” (theatre)",
+   "„Le Roi Arthur... et la quête du graaal” (theater)"
   ],
   [
    "2027-03-14",
@@ -1374,8 +2763,36 @@
    "„Alice in Wonderland” van Unsuk Chin (opera)"
   ],
   [
-   "2027-03-17",
+   "2027-03-14",
+   "15:00",
+   "« Celtic Legends » (spectacle)",
+   "ni_nikaia",
    "",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "“Celtic Legends” (show)",
+   "„Celtic Legends” (voorstelling)"
+  ],
+  [
+   "2027-03-16",
+   "19:30",
+   "« K-Pop Forever ! » (concert)",
+   "ni_nikaia",
+   "dès 54 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“K-Pop Forever !” (concert)",
+   "„K-Pop Forever !” (concert)"
+  ],
+  [
+   "2027-03-17",
+   "20:00",
    "Beth Hart (concert)",
    "ni_nikaia",
    "",
@@ -1386,6 +2803,20 @@
    "",
    "Beth Hart (concert)",
    "Beth Hart (concert)"
+  ],
+  [
+   "2027-03-17",
+   "",
+   "« Ladies Football Club » (théâtre)",
+   "ni_gag",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Ladies Football Club” (theatre)",
+   "„Ladies Football Club” (theater)"
   ],
   [
    "2027-03-18",
@@ -1404,23 +2835,9 @@
   [
    "2027-03-18",
    "20:00",
-   "Ninho, « Quatro Tour » (concert)",
-   "ni_nikaia",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "Ninho, “Quatro Tour” (concert)",
-   "Ninho, „Quatro Tour” (concert)"
-  ],
-  [
-   "2027-03-18",
-   "",
    "« Zone d'attente » (théâtre, TNN)",
    "ni_tnncuisine",
-   "",
+   "dès 5 €",
    0,
    0,
    "spec",
@@ -1431,8 +2848,22 @@
   ],
   [
    "2027-03-19",
+   "14:00",
+   "« Zone d'attente » (théâtre, TNN)",
+   "ni_tnncuisine",
+   "dès 5 €",
+   0,
+   0,
+   "spec",
+   0,
    "",
-   "SDM (concert)",
+   "“Zone d'attente” (theatre, TNN)",
+   "„Zone d'attente” (theater, TNN)"
+  ],
+  [
+   "2027-03-19",
+   "20:00",
+   "SDM, « Infinitum Tour » (concert)",
    "ni_nikaia",
    "",
    0,
@@ -1440,8 +2871,50 @@
    "spec",
    0,
    "",
-   "SDM (concert)",
-   "SDM (concert)"
+   "SDM, “Infinitum Tour” (concert)",
+   "SDM, „Infinitum Tour” (concert)"
+  ],
+  [
+   "2027-03-19",
+   "20:00",
+   "« Zone d'attente » (théâtre, TNN)",
+   "ni_tnncuisine",
+   "dès 5 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Zone d'attente” (theatre, TNN)",
+   "„Zone d'attente” (theater, TNN)"
+  ],
+  [
+   "2027-03-19",
+   "20:30",
+   "Djamil le Shlag, « Exode(s) » (humour)",
+   "ni_linoventura",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Djamil le Shlag, “Exode(s)” (comedy)",
+   "Djamil le Shlag, „Exode(s)” (humor)"
+  ],
+  [
+   "2027-03-19",
+   "",
+   "« Aimer » (théâtre)",
+   "ni_libe",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-03-21",
+   "“Aimer” (theatre)",
+   "„Aimer” (theater)"
   ],
   [
    "2027-03-20",
@@ -1456,6 +2929,90 @@
    "",
    "Café Jazz in the Opera foyer (Conservatoire students)",
    "Café Jazz in de foyer van de Opera (studenten van het conservatorium)"
+  ],
+  [
+   "2027-03-20",
+   "15:00",
+   "« Zone d'attente » (théâtre, TNN)",
+   "ni_tnncuisine",
+   "dès 5 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Zone d'attente” (theatre, TNN)",
+   "„Zone d'attente” (theater, TNN)"
+  ],
+  [
+   "2027-03-20",
+   "20:00",
+   "Fabrice Éboué (humour)",
+   "ni_nikaia",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Fabrice Éboué (comedy)",
+   "Fabrice Éboué (humor)"
+  ],
+  [
+   "2027-03-20",
+   "20:00",
+   "MiiRa (concert)",
+   "ni_gag",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "MiiRa (concert)",
+   "MiiRa (concert)"
+  ],
+  [
+   "2027-03-20",
+   "20:00",
+   "Oria (concert)",
+   "ni_stockfish",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Oria (concert)",
+   "Oria (concert)"
+  ],
+  [
+   "2027-03-20",
+   "20:30",
+   "Dominique A, « Spirales » (concert)",
+   "ni_linoventura",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Dominique A, “Spirales” (concert)",
+   "Dominique A, „Spirales” (concert)"
+  ],
+  [
+   "2027-03-20",
+   "",
+   "« Journal (l'intégrale) » (théâtre)",
+   "ni_gag",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Journal (l'intégrale)” (theatre)",
+   "„Journal (l'intégrale)” (theater)"
   ],
   [
    "2027-03-21",
@@ -1486,11 +3043,109 @@
    "„Kom met je knuffel”: kennismaking met operazang (2-6 jaar)"
   ],
   [
-   "2027-03-24",
+   "2027-03-23",
+   "20:00",
+   "Messmer (spectacle)",
+   "ni_nikaia",
    "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Messmer (show)",
+   "Messmer (voorstelling)"
+  ],
+  [
+   "2027-03-24",
+   "20:00",
    "« Hernani » de Victor Hugo (théâtre, TNN)",
    "ni_tnncuisine",
+   "dès 5 €",
+   0,
+   0,
+   "spec",
+   0,
    "",
+   "Victor Hugo's “Hernani” (theatre, TNN)",
+   "„Hernani” van Victor Hugo (theater, TNN)"
+  ],
+  [
+   "2027-03-24",
+   "",
+   "Elena Nagapetyan, nouveau spectacle (humour)",
+   "ni_cite",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Elena Nagapetyan, new show (comedy)",
+   "Elena Nagapetyan, nieuwe voorstelling (humor)"
+  ],
+  [
+   "2027-03-25",
+   "20:00",
+   "« Hernani » de Victor Hugo (théâtre, TNN)",
+   "ni_tnncuisine",
+   "dès 5 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Victor Hugo's “Hernani” (theatre, TNN)",
+   "„Hernani” van Victor Hugo (theater, TNN)"
+  ],
+  [
+   "2027-03-25",
+   "20:00",
+   "« Les Quatre Saisons » (ballet)",
+   "ni_nikaia",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Les Quatre Saisons” (ballet)",
+   "„Les Quatre Saisons” (ballet)"
+  ],
+  [
+   "2027-03-25",
+   "",
+   "Mehdi Djaadi, « Couleur Framboise » (théâtre)",
+   "ni_gag",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Mehdi Djaadi, “Couleur Framboise” (theatre)",
+   "Mehdi Djaadi, „Couleur Framboise” (theater)"
+  ],
+  [
+   "2027-03-26",
+   "19:00",
+   "Stockfish Metal Fest (concert)",
+   "ni_stockfish",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-03-27",
+   "Stockfish Metal Fest (concert)",
+   "Stockfish Metal Fest (concert)"
+  ],
+  [
+   "2027-03-26",
+   "20:00",
+   "« Hernani » de Victor Hugo (théâtre, TNN)",
+   "ni_tnncuisine",
+   "dès 5 €",
    0,
    0,
    "spec",
@@ -1514,6 +3169,34 @@
    "„Loin” van Sidi Larbi Cherkaoui en een creatie van Fernando Melo (dans)"
   ],
   [
+   "2027-03-26",
+   "20:30",
+   "Rabih Abou-Khalil (concert)",
+   "ni_linoventura",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Rabih Abou-Khalil (concert)",
+   "Rabih Abou-Khalil (concert)"
+  ],
+  [
+   "2027-03-26",
+   "",
+   "« Parlons Cinéma » (spectacle)",
+   "ni_bouffscene",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-03-27",
+   "“Parlons Cinéma” (show)",
+   "„Parlons Cinéma” (voorstelling)"
+  ],
+  [
    "2027-03-27",
    "20:00",
    "« Loin » de Sidi Larbi Cherkaoui et création de Fernando Melo (danse)",
@@ -1526,6 +3209,34 @@
    "",
    "Sidi Larbi Cherkaoui's “Loin” and a new work by Fernando Melo (dance)",
    "„Loin” van Sidi Larbi Cherkaoui en een creatie van Fernando Melo (dans)"
+  ],
+  [
+   "2027-03-27",
+   "20:30",
+   "Karim Gharbi (humour)",
+   "ni_linoventura",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Karim Gharbi (comedy)",
+   "Karim Gharbi (humor)"
+  ],
+  [
+   "2027-03-27",
+   "",
+   "« Célimène et le Cardinal » (théâtre)",
+   "ni_gag",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Célimène et le Cardinal” (theatre)",
+   "„Célimène et le Cardinal” (theater)"
   ],
   [
    "2027-03-28",
@@ -1554,6 +3265,20 @@
    "",
    "Sidi Larbi Cherkaoui's “Loin” and a new work by Fernando Melo (dance)",
    "„Loin” van Sidi Larbi Cherkaoui en een creatie van Fernando Melo (dans)"
+  ],
+  [
+   "2027-03-30",
+   "",
+   "La P'tite Zoa, « Osez ! » (humour)",
+   "ni_libe",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-04-04",
+   "La P'tite Zoa, “Osez !” (comedy)",
+   "La P'tite Zoa, „Osez !” (humor)"
   ],
   [
    "2027-03-31",
@@ -1585,10 +3310,10 @@
   ],
   [
    "2027-04-01",
-   "",
+   "20:00",
    "« Roméo et Juliette » (danse, TNN)",
    "ni_tnncuisine",
-   "",
+   "dès 5 €",
    0,
    0,
    "spec",
@@ -1596,6 +3321,20 @@
    "",
    "“Romeo and Juliet” (dance, TNN)",
    "„Romeo en Julia” (dans, TNN)"
+  ],
+  [
+   "2027-04-02",
+   "19:00",
+   "Twelty Spring Fest (électro)",
+   "ni_stockfish",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-04-03",
+   "Twelty Spring Fest (electronic music)",
+   "Twelty Spring Fest (elektronische muziek)"
   ],
   [
    "2027-04-02",
@@ -1612,6 +3351,62 @@
    "„Loin” van Sidi Larbi Cherkaoui en een creatie van Fernando Melo (dans)"
   ],
   [
+   "2027-04-02",
+   "20:00",
+   "« Roméo et Juliette » (danse, TNN)",
+   "ni_tnncuisine",
+   "dès 5 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Romeo and Juliet” (dance, TNN)",
+   "„Romeo en Julia” (dans, TNN)"
+  ],
+  [
+   "2027-04-02",
+   "",
+   "Arthur Gomez, « Please Stand Up » (humour)",
+   "ni_cite",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Arthur Gomez, “Please Stand Up” (comedy)",
+   "Arthur Gomez, „Please Stand Up” (humor)"
+  ],
+  [
+   "2027-04-02",
+   "",
+   "« Thélonius & Lola » (théâtre, TNN)",
+   "ni_tnncuisine",
+   "dès 5 €",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-04-03",
+   "“Thélonius & Lola” (theatre, TNN)",
+   "„Thélonius & Lola” (theater, TNN)"
+  ],
+  [
+   "2027-04-03",
+   "15:00",
+   "« Roméo et Juliette » (danse, TNN)",
+   "ni_tnncuisine",
+   "dès 5 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Romeo and Juliet” (dance, TNN)",
+   "„Romeo en Julia” (dans, TNN)"
+  ],
+  [
    "2027-04-03",
    "20:00",
    "« Loin » de Sidi Larbi Cherkaoui et création de Fernando Melo (danse)",
@@ -1624,6 +3419,48 @@
    "",
    "Sidi Larbi Cherkaoui's “Loin” and a new work by Fernando Melo (dance)",
    "„Loin” van Sidi Larbi Cherkaoui en een creatie van Fernando Melo (dans)"
+  ],
+  [
+   "2027-04-03",
+   "20:30",
+   "PV, « Presque Vrai » (humour)",
+   "ni_linoventura",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "PV, “Presque Vrai” (comedy)",
+   "PV, „Presque Vrai” (humor)"
+  ],
+  [
+   "2027-04-03",
+   "20:30",
+   "Sebastian Marx, nouveau spectacle en rodage (humour)",
+   "ni_cite",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Sebastian Marx, new show in try-out (comedy)",
+   "Sebastian Marx, nieuwe voorstelling in try-out (humor)"
+  ],
+  [
+   "2027-04-03",
+   "",
+   "Coco Makmak, « Big Time » (spectacle)",
+   "ni_linoventura",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Coco Makmak, “Big Time” (show)",
+   "Coco Makmak, „Big Time” (voorstelling)"
   ],
   [
    "2027-04-03",
@@ -1652,6 +3489,34 @@
    "",
    "OGC Nice v Olympique Lyonnais (Ligue 1; day and time set by the league)",
    "OGC Nice – Olympique Lyonnais (Ligue 1; dag en uur vastgelegd door de competitie)"
+  ],
+  [
+   "2027-04-03",
+   "",
+   "« Le Monde merveilleux de Dissocia » (théâtre)",
+   "ni_gag",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Le Monde merveilleux de Dissocia” (theatre)",
+   "„Le Monde merveilleux de Dissocia” (theater)"
+  ],
+  [
+   "2027-04-03",
+   "",
+   "« Les Diaboliques (partie 1) » (théâtre)",
+   "ni_gag",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Les Diaboliques (partie 1)” (theatre)",
+   "„Les Diaboliques (partie 1)” (theater)"
   ],
   [
    "2027-04-04",
@@ -1700,7 +3565,7 @@
    "",
    "« La tendresse » (théâtre et danse, TNN)",
    "ni_tnncuisine",
-   "",
+   "dès 5 €",
    0,
    0,
    "spec",
@@ -1708,6 +3573,34 @@
    "",
    "“La tendresse” (theatre and dance, TNN)",
    "„La tendresse” (theater en dans, TNN)"
+  ],
+  [
+   "2027-04-08",
+   "",
+   "« La tendresse » (théâtre et danse, TNN)",
+   "ni_tnncuisine",
+   "dès 5 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“La tendresse” (theatre and dance, TNN)",
+   "„La tendresse” (theater en dans, TNN)"
+  ],
+  [
+   "2027-04-09",
+   "19:00",
+   "Magma (concert)",
+   "ni_stockfish",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Magma (concert)",
+   "Magma (concert)"
   ],
   [
    "2027-04-09",
@@ -1739,6 +3632,20 @@
   ],
   [
    "2027-04-10",
+   "19:00",
+   "Magma (concert)",
+   "ni_stockfish",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Magma (concert)",
+   "Magma (concert)"
+  ],
+  [
+   "2027-04-10",
    "20:00",
    "Nice Jazz Orchestra : hommage à Miles Davis",
    "ni_gag",
@@ -1753,6 +3660,34 @@
   ],
   [
    "2027-04-10",
+   "20:00",
+   "« Flashdance » (comédie musicale)",
+   "ni_nikaia",
+   "dès 49 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Flashdance” (musical)",
+   "„Flashdance” (musical)"
+  ],
+  [
+   "2027-04-10",
+   "20:30",
+   "Guigui Pop, « Full Contact » (humour)",
+   "ni_cite",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Guigui Pop, “Full Contact” (comedy)",
+   "Guigui Pop, „Full Contact” (humor)"
+  ],
+  [
+   "2027-04-10",
    "",
    "OGC Nice – Paris FC (Ligue 1 ; jour et heure fixés par la Ligue)",
    "ni_allianz",
@@ -1764,6 +3699,20 @@
    "",
    "OGC Nice v Paris FC (Ligue 1; day and time set by the league)",
    "OGC Nice – Paris FC (Ligue 1; dag en uur vastgelegd door de competitie)"
+  ],
+  [
+   "2027-04-10",
+   "",
+   "« Les Diaboliques (partie 2) » (théâtre)",
+   "ni_gag",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Les Diaboliques (partie 2)” (theatre)",
+   "„Les Diaboliques (partie 2)” (theater)"
   ],
   [
    "2027-04-11",
@@ -1794,6 +3743,20 @@
    "Nice Jazz Orchestra: eerbetoon aan Miles Davis"
   ],
   [
+   "2027-04-11",
+   "",
+   "Diego Origlia, « Migration Songs » (concert)",
+   "ni_libe",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Diego Origlia, “Migration Songs” (concert)",
+   "Diego Origlia, „Migration Songs” (concert)"
+  ],
+  [
    "2027-04-15",
    "20:00",
    "« Electro Symphony – Orchestra Dance Party » (concert)",
@@ -1812,7 +3775,7 @@
    "",
    "« L'amante anglaise » de Marguerite Duras (théâtre, TNN)",
    "ni_tnncuisine",
-   "",
+   "dès 5 €",
    0,
    0,
    "spec",
@@ -1820,6 +3783,62 @@
    "",
    "Marguerite Duras's “L'amante anglaise” (theatre, TNN)",
    "„L'amante anglaise” van Marguerite Duras (theater, TNN)"
+  ],
+  [
+   "2027-04-17",
+   "",
+   "« Format inédit » (improvisation)",
+   "ni_bouffscene",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Format inédit” (improv)",
+   "„Format inédit” (improvisatie)"
+  ],
+  [
+   "2027-04-17",
+   "",
+   "« L'amante anglaise » de Marguerite Duras (théâtre, TNN)",
+   "ni_tnncuisine",
+   "dès 5 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Marguerite Duras's “L'amante anglaise” (theatre, TNN)",
+   "„L'amante anglaise” van Marguerite Duras (theater, TNN)"
+  ],
+  [
+   "2027-04-17",
+   "",
+   "« Petite Plume » (spectacle)",
+   "ni_gag",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Petite Plume” (show)",
+   "„Petite Plume” (voorstelling)"
+  ],
+  [
+   "2027-04-20",
+   "19:00",
+   "Lizz Wright (concert)",
+   "ni_stockfish",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Lizz Wright (concert)",
+   "Lizz Wright (concert)"
   ],
   [
    "2027-04-21",
@@ -1836,6 +3855,62 @@
    "Tayc (concert)"
   ],
   [
+   "2027-04-23",
+   "19:00",
+   "Renan Luce (concert)",
+   "ni_stockfish",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Renan Luce (concert)",
+   "Renan Luce (concert)"
+  ],
+  [
+   "2027-04-24",
+   "19:00",
+   "Fills Monkey (concert)",
+   "ni_stockfish",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Fills Monkey (concert)",
+   "Fills Monkey (concert)"
+  ],
+  [
+   "2027-04-24",
+   "20:30",
+   "Abdelkader Secteur, « Marhaba » (humour)",
+   "ni_linoventura",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Abdelkader Secteur, “Marhaba” (comedy)",
+   "Abdelkader Secteur, „Marhaba” (humor)"
+  ],
+  [
+   "2027-04-24",
+   "",
+   "Cédric Salaun, « Déjà dix-sept heures » (humour)",
+   "ni_cite",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Cédric Salaun, “Déjà dix-sept heures” (comedy)",
+   "Cédric Salaun, „Déjà dix-sept heures” (humor)"
+  ],
+  [
    "2027-04-24",
    "",
    "OGC Nice – Angers (Ligue 1 ; jour et heure fixés par la Ligue)",
@@ -1850,6 +3925,62 @@
    "OGC Nice – Angers (Ligue 1; dag en uur vastgelegd door de competitie)"
   ],
   [
+   "2027-04-25",
+   "14:00",
+   "Festival Hip-Hop #2",
+   "ni_linoventura",
+   "",
+   0,
+   0,
+   "fete",
+   0,
+   "",
+   "Hip-Hop Festival #2",
+   "Hiphopfestival #2"
+  ],
+  [
+   "2027-04-29",
+   "20:30",
+   "Rodrigue (humour)",
+   "ni_linoventura",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Rodrigue (comedy)",
+   "Rodrigue (humor)"
+  ],
+  [
+   "2027-04-30",
+   "10:00",
+   "Journée internationale du jazz : « Les Aristochats », séance jeune public",
+   "ni_linoventura",
+   "",
+   0,
+   1,
+   "cine",
+   0,
+   "",
+   "International Jazz Day: “The Aristocats”, screening for young audiences",
+   "Internationale Jazzdag: „De Aristokatten”, jeugdvoorstelling"
+  ],
+  [
+   "2027-04-30",
+   "19:00",
+   "Nik West (concert)",
+   "ni_stockfish",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Nik West (concert)",
+   "Nik West (concert)"
+  ],
+  [
    "2027-04-30",
    "20:00",
    "« Manon Lescaut » de Puccini (opéra)",
@@ -1862,6 +3993,20 @@
    "",
    "Puccini's “Manon Lescaut” (opera)",
    "„Manon Lescaut” van Puccini (opera)"
+  ],
+  [
+   "2027-04-30",
+   "20:30",
+   "Journée internationale du jazz : concert de musiciens niçois et invités",
+   "ni_linoventura",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "International Jazz Day: concert by Nice musicians and guests",
+   "Internationale Jazzdag: concert van muzikanten uit Nice en gasten"
   ],
   [
    "2027-05-02",
@@ -1890,6 +4035,34 @@
    "",
    "Puccini's “Manon Lescaut” (opera)",
    "„Manon Lescaut” van Puccini (opera)"
+  ],
+  [
+   "2027-05-04",
+   "",
+   "« Alors, c'est qui le red flag ici ? » (théâtre)",
+   "ni_libe",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-05-29",
+   "“Alors, c'est qui le red flag ici ?” (theatre)",
+   "„Alors, c'est qui le red flag ici ?” (theater)"
+  ],
+  [
+   "2027-05-05",
+   "19:00",
+   "Agoria (électro)",
+   "ni_stockfish",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Agoria (electronic music)",
+   "Agoria (elektronische muziek)"
   ],
   [
    "2027-05-06",
@@ -1934,6 +4107,20 @@
    "OGC Nice – Olympique de Marseille (Ligue 1; dag en uur vastgelegd door de competitie)"
   ],
   [
+   "2027-05-12",
+   "",
+   "« La Terre » (théâtre, TNN)",
+   "ni_tnncuisine",
+   "dès 5 €",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-05-14",
+   "“La Terre” (theatre, TNN)",
+   "„La Terre” (theater, TNN)"
+  ],
+  [
    "2027-05-13",
    "20:00",
    "« 60 minutes de découvertes #3 » : Crawford Seeger, Rzewski, Górecki (concert de l'Orchestre de l'Opéra)",
@@ -1963,7 +4150,7 @@
   ],
   [
    "2027-05-19",
-   "",
+   "20:00",
    "« Night Fever », hommage aux Bee Gees (concert)",
    "ni_nikaia",
    "",
@@ -1974,6 +4161,20 @@
    "",
    "“Night Fever”, a tribute to the Bee Gees (concert)",
    "„Night Fever”, eerbetoon aan de Bee Gees (concert)"
+  ],
+  [
+   "2027-05-20",
+   "",
+   "« Eden » (théâtre, TNN)",
+   "ni_tnncuisine",
+   "dès 5 €",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-05-21",
+   "“Eden” (theatre, TNN)",
+   "„Eden” (theater, TNN)"
   ],
   [
    "2027-05-21",
@@ -1991,7 +4192,7 @@
   ],
   [
    "2027-05-21",
-   "",
+   "20:00",
    "Star Academy Tour 2027 (concert)",
    "ni_nikaia",
    "",
@@ -2076,6 +4277,20 @@
   [
    "2027-05-27",
    "20:00",
+   "« Le Lac des cygnes » (ballet)",
+   "ni_nikaia",
+   "dès 47 €",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "“Le Lac des cygnes” (ballet)",
+   "„Le Lac des cygnes” (ballet)"
+  ],
+  [
+   "2027-05-27",
+   "20:00",
    "« Pagliacci » de Leoncavallo (opéra)",
    "ni_opera",
    "dès 12 €",
@@ -2114,6 +4329,48 @@
    "",
    "Leoncavallo's “Pagliacci” (opera)",
    "„Pagliacci” van Leoncavallo (opera)"
+  ],
+  [
+   "2027-05-29",
+   "20:00",
+   "Nino Arial, « Pas comme eux » (humour)",
+   "ni_nikaia",
+   "dès 39 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Nino Arial, “Pas comme eux” (comedy)",
+   "Nino Arial, „Pas comme eux” (humor)"
+  ],
+  [
+   "2027-05-29",
+   "20:30",
+   "Marie de Brauer (humour)",
+   "ni_cite",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Marie de Brauer (comedy)",
+   "Marie de Brauer (humor)"
+  ],
+  [
+   "2027-05-29",
+   "",
+   "« Le Chat botté » (spectacle)",
+   "ni_gag",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Le Chat botté” (show)",
+   "„Le Chat botté” (voorstelling)"
   ],
   [
    "2027-05-30",
@@ -2201,7 +4458,7 @@
   ],
   [
    "2027-06-12",
-   "",
+   "20:30",
    "Le Chœur du Sud, « Il Cello » (concert)",
    "ni_nikaia",
    "",
@@ -2240,6 +4497,48 @@
    "",
    "“Circo!”, participatory opera for the whole family",
    "„Circo!”, participatieve opera voor het hele gezin"
+  ],
+  [
+   "2027-06-22",
+   "19:00",
+   "Cœur de pirate (concert)",
+   "ni_stockfish",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Cœur de pirate (concert)",
+   "Cœur de pirate (concert)"
+  ],
+  [
+   "2027-09-24",
+   "20:30",
+   "« Génération Céline » (concert)",
+   "ni_nikaia",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Génération Céline” (concert)",
+   "„Génération Céline” (concert)"
+  ],
+  [
+   "2027-10-07",
+   "20:00",
+   "Ninho, « Quattro Tour » (concert)",
+   "ni_nikaia",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Ninho, “Quattro Tour” (concert)",
+   "Ninho, „Quattro Tour” (concert)"
   ],
   [
    "2027-10-08",
@@ -2338,6 +4637,34 @@
    "",
    "Covertramp, Supertramp tribute (concert)",
    "Covertramp, eerbetoon aan Supertramp (concert)"
+  ],
+  [
+   "2027-12-12",
+   "17:30",
+   "« Festival mondial de la magie » (magie)",
+   "ni_nikaia",
+   "dès 35 €",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "“Festival mondial de la magie” (magic show)",
+   "„Festival mondial de la magie” (goochelshow)"
+  ],
+  [
+   "2027-12-17",
+   "20:00",
+   "« Forever 90's » (concert)",
+   "ni_nikaia",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Forever 90's” (concert)",
+   "„Forever 90's” (concert)"
   ]
  ],
  "K": [
@@ -2435,6 +4762,20 @@
    "jusqu'au 3 mai 2027",
    0,
    "2027-05-03"
+  ],
+  [
+   "« De la scène à la toile. Artistes et mondaines de la Belle Époque » au musée des Beaux-Arts.",
+   "ni_beauxarts",
+   "jusqu'au 9 mai 2027 · visites commentées le samedi à 11 h",
+   0,
+   "2027-05-09"
+  ],
+  [
+   "« Nice, ma ville, mes jardins » au musée Masséna.",
+   "ni_massenamusee",
+   "jusqu'au 28 février 2027 · 11 h – 18 h, fermé le mardi · 10 € (réduit 8 €)",
+   0,
+   "2027-02-28"
   ]
  ],
  "R": {
@@ -2540,6 +4881,15 @@
     43.731201,
     7.10675
    ]
+  ],
+  "villefranche": [
+   [
+    "Le Cap (Grand-Hôtel du Cap-Ferrat)",
+    "71 boulevard du Général-de-Gaulle, Saint-Jean-Cap-Ferrat",
+    "Table gastronomique du palace, face à la mer, menée par le chef Yoric Tièche. Table étoilée du Guide Michelin.",
+    43.683743,
+    7.325585
+   ]
   ]
  },
  "TF": [
@@ -2593,7 +4943,7 @@
   "Édition en français · aussi en English et Nederlands"
  ],
  "lead": "Une première sélection de rendez-vous publics dans la métropole niçoise : Village de Noël, saison de l'Opéra et du Théâtre national de Nice, Palais Nikaïa, Carnaval de février, matchs de l'OGC Nice et grands musées. La sélection s'étoffe chaque jour.",
- "src": "Dates, heures et tarifs relevés le 27/12/2026 auprès de l'Office de tourisme Nice Côte d'Azur, du Comité régional du tourisme Côte d'Azur France, de la Métropole Nice Côte d'Azur (agenda des lieux), de l'Opéra de Nice (brochure de saison), de la Ville de Nice et du Guide Michelin ; matchs de l'OGC Nice d'après le calendrier de la saison. Vérifiez avant de vous déplacer.",
+ "src": "Dates, heures et tarifs relevés le 27/12/2026 auprès de l'Office de tourisme Nice Côte d'Azur, du Comité régional du tourisme Côte d'Azur France, de la Ville de Nice (agenda des lieux, Nice Music Live, billetterie des théâtres, brochure du Théâtre Lino Ventura), de la Métropole Nice Côte d'Azur (agenda des lieux), de l'Opéra de Nice (brochure de saison) et du Guide Michelin ; matchs de l'OGC Nice d'après le calendrier de la saison. Vérifiez avant de vous déplacer.",
  "note": "Édition de Nice en préparation, visible seulement avec le lien d'aperçu.",
  "dt": false,
  "meta": {
