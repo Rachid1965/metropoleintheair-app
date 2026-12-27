@@ -20628,5 +20628,1522 @@
    "sig": "Infosys Theater at Madison Square Garden|40.75050|-73.99340"
   }
  },
- "emblemes": {}
+ "emblemes": {},
+ "marseille": {
+  "ma_opera": {
+   "nom": "Opéra de Marseille",
+   "quartier": "vieuxport",
+   "point": [
+    43.29366,
+    5.37574
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Opéra de Marseille",
+    43.293348,
+    5.37588,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 36,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Opéra de Marseille|43.29366|5.37574"
+  },
+  "ma_odeon": {
+   "nom": "Théâtre de l'Odéon",
+   "quartier": "vieuxport",
+   "point": [
+    43.29865,
+    5.38464
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "L'Odéon, La Canebière, Marseille",
+   "sig": "Théâtre de l'Odéon|43.29865|5.38464"
+  },
+  "ma_bourse": {
+   "nom": "Palais de la Bourse",
+   "quartier": "vieuxport",
+   "point": [
+    43.29615,
+    5.3754
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Palais de la Bourse",
+    43.296148,
+    5.375398,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Palais de la Bourse|43.29615|5.37540"
+  },
+  "ma_fraternite": {
+   "nom": "Quai de la Fraternité (Vieux-Port)",
+   "quartier": "vieuxport",
+   "point": [
+    43.29521,
+    5.37399
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Métro Vieux Port",
+    43.295546,
+    5.374188,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 41,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Quai de la Fraternité (Vieux-Port)|43.29521|5.37399"
+  },
+  "ma_quaiport": {
+   "nom": "Quai du Port (Vieux-Port)",
+   "quartier": "vieuxport",
+   "point": [
+    43.29606,
+    5.37085
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Vieux-Port",
+    43.29458,
+    5.369281,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 208,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Quai du Port (Vieux-Port)|43.29606|5.37085"
+  },
+  "ma_histoire": {
+   "nom": "Musée d'Histoire de Marseille",
+   "quartier": "vieuxport",
+   "point": [
+    43.29756,
+    5.37569
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Musée d'histoire de Marseille",
+    43.297557,
+    5.375686,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Musée d'Histoire de Marseille|43.29756|5.37569"
+  },
+  "ma_cantini": {
+   "nom": "Musée Cantini",
+   "quartier": "vieuxport",
+   "point": [
+    43.29221,
+    5.37821
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Musée Cantini",
+    43.292207,
+    5.378208,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Musée Cantini|43.29221|5.37821"
+  },
+  "ma_criee": {
+   "nom": "La Criée – Théâtre national de Marseille",
+   "quartier": "vieuxport",
+   "point": [
+    43.29263,
+    5.36813
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "La Criée",
+    43.292625,
+    5.368057,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 6,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "La Criée – Théâtre national de Marseille|43.29263|5.36813"
+  },
+  "ma_stvictor": {
+   "nom": "Abbaye Saint-Victor",
+   "quartier": "vieuxport",
+   "point": [
+    43.29031,
+    5.36558
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "L'abbaye Saint-Victor",
+    43.290611,
+    5.365606,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 34,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Abbaye Saint-Victor|43.29031|5.36558"
+  },
+  "ma_comedy": {
+   "nom": "Marseille Comedy Club",
+   "quartier": "vieuxport",
+   "point": [
+    43.29343,
+    5.37959
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "59 Rue de Rome, Marseille",
+   "sig": "Marseille Comedy Club|43.29343|5.37959"
+  },
+  "ma_fortstnicolas": {
+   "nom": "Fort Saint-Nicolas",
+   "quartier": "vieuxport",
+   "point": [
+    43.2911,
+    5.36233
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Fort Saint-Nicolas",
+    43.291097,
+    5.362335,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 1,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Fort Saint-Nicolas|43.29110|5.36233"
+  },
+  "ma_vieillecharite": {
+   "nom": "Centre de la Vieille Charité",
+   "quartier": "panier",
+   "point": [
+    43.30057,
+    5.36827
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Centre de la Vieille Charité",
+    43.300567,
+    5.368268,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Centre de la Vieille Charité|43.30057|5.36827"
+  },
+  "ma_diamantee": {
+   "nom": "Maison Diamantée",
+   "quartier": "panier",
+   "point": [
+    43.29698,
+    5.36938
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Maison Diamantée",
+    43.29698,
+    5.369376,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Maison Diamantée|43.29698|5.36938"
+  },
+  "ma_hoteldeville": {
+   "nom": "Hôtel de Ville de Marseille",
+   "quartier": "panier",
+   "point": [
+    43.29588,
+    5.37046
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Hôtel de ville de Marseille",
+    43.296534,
+    5.369842,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 88,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Hôtel de Ville de Marseille|43.29588|5.37046"
+  },
+  "ma_mucem": {
+   "nom": "MuCEM (J4)",
+   "quartier": "joliette",
+   "point": [
+    43.29673,
+    5.36103
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "MUCEM",
+    43.298433,
+    5.362774,
+    "nominatim",
+    ""
+   ],
+   "ecart_m": 236,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "MuCEM (J4)|43.29673|5.36103"
+  },
+  "ma_fortstjean": {
+   "nom": "Fort Saint-Jean (MuCEM)",
+   "quartier": "joliette",
+   "point": [
+    43.29545,
+    5.36181
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Fort Saint-Jean",
+    43.295454,
+    5.36181,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 0,
+   "score": 0.75,
+   "etat": "ok",
+   "sig": "Fort Saint-Jean (MuCEM)|43.29545|5.36181"
+  },
+  "ma_j4": {
+   "nom": "Esplanade Gisèle-Halimi (J4)",
+   "quartier": "joliette",
+   "point": [
+    43.29763,
+    5.36144
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Promenade Robert Laffont, Marseille",
+   "sig": "Esplanade Gisèle-Halimi (J4)|43.29763|5.36144"
+  },
+  "ma_villamed": {
+   "nom": "Villa Méditerranée",
+   "quartier": "joliette",
+   "point": [
+    43.29707,
+    5.36207
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Villa Méditerranée",
+    43.29707,
+    5.362072,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Villa Méditerranée|43.29707|5.36207"
+  },
+  "ma_major": {
+   "nom": "Cathédrale La Major",
+   "quartier": "joliette",
+   "point": [
+    43.29979,
+    5.36494
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Cathédrale de la Major",
+    43.29979,
+    5.364938,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Cathédrale La Major|43.29979|5.36494"
+  },
+  "ma_silo": {
+   "nom": "Le Cepac Silo",
+   "quartier": "joliette",
+   "point": [
+    43.31087,
+    5.36652
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Le Silo",
+    43.310866,
+    5.366521,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 0,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Le Cepac Silo|43.31087|5.36652"
+  },
+  "ma_joliette": {
+   "nom": "Théâtre Joliette",
+   "quartier": "joliette",
+   "point": [
+    43.30918,
+    5.36772
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Théâtre Joliette",
+    43.297647,
+    5.365909,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 1291,
+   "score": 1.0,
+   "etat": "à vérifier",
+   "raison": "plusieurs lieux possibles",
+   "sig": "Théâtre Joliette|43.30918|5.36772"
+  },
+  "ma_docks": {
+   "nom": "Les Docks Village",
+   "quartier": "joliette",
+   "point": [
+    43.30729,
+    5.36649
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Les Docks Village",
+    43.307292,
+    5.366492,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Les Docks Village|43.30729|5.36649"
+  },
+  "ma_terrasses": {
+   "nom": "Les Terrasses du Port",
+   "quartier": "joliette",
+   "point": [
+    43.30694,
+    5.36449
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Les Terrasses du Port",
+    43.331477,
+    5.106235,
+    "photon",
+    "Sausset-les-Pins"
+   ],
+   "ecart_m": 21070,
+   "score": 1.0,
+   "etat": "à vérifier",
+   "raison": "écart de plus de 3 km",
+   "sig": "Les Terrasses du Port|43.30694|5.36449"
+  },
+  "ma_frac": {
+   "nom": "FRAC Sud – Cité de l'art contemporain",
+   "quartier": "joliette",
+   "point": [
+    43.30567,
+    5.36788
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Frac Sud - Cité de l'art contemporain",
+    43.305278,
+    5.367796,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 44,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "FRAC Sud – Cité de l'art contemporain|43.30567|5.36788"
+  },
+  "ma_regards": {
+   "nom": "Musée Regards de Provence",
+   "quartier": "joliette",
+   "point": [
+    43.29774,
+    5.36357
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Musée Regards de Provence",
+    43.297745,
+    5.36357,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 1,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Musée Regards de Provence|43.29774|5.36357"
+  },
+  "ma_friche": {
+   "nom": "Friche la Belle de Mai",
+   "quartier": "bellemai",
+   "point": [
+    43.30959,
+    5.39037
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Friche Belle de Mai",
+    43.309508,
+    5.390287,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 11,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Friche la Belle de Mai|43.30959|5.39037"
+  },
+  "ma_massalia": {
+   "nom": "Théâtre Massalia (Friche la Belle de Mai)",
+   "quartier": "bellemai",
+   "point": [
+    43.30959,
+    5.39037
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Belle de Mai La Friche",
+    43.309551,
+    5.390227,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 12,
+   "score": 0.75,
+   "etat": "ok",
+   "sig": "Théâtre Massalia (Friche la Belle de Mai)|43.30959|5.39037"
+  },
+  "ma_klap": {
+   "nom": "KLAP Maison pour la danse",
+   "quartier": "bellemai",
+   "point": [
+    43.3121,
+    5.37774
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "KLAP - Maison pour la Danse",
+    43.312104,
+    5.377745,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 1,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "KLAP Maison pour la danse|43.31210|5.37774"
+  },
+  "ma_lamam": {
+   "nom": "LaMAM",
+   "quartier": "bellemai",
+   "point": [
+    43.31574,
+    5.3779
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Passage Léo Ferré, Marseille",
+   "sig": "LaMAM|43.31574|5.37790"
+  },
+  "ma_archives": {
+   "nom": "Archives municipales de Marseille",
+   "quartier": "bellemai",
+   "point": [
+    43.3092,
+    5.38748
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Archives Municipales",
+    43.309202,
+    5.387476,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 0,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Archives municipales de Marseille|43.30920|5.38748"
+  },
+  "ma_idealiste": {
+   "nom": "L'Idéaliste – Fabrique magique",
+   "quartier": "bellemai",
+   "point": [
+    43.3115,
+    5.3905
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "19 Rue François Simon, Marseille",
+   "sig": "L'Idéaliste – Fabrique magique|43.31150|5.39050"
+  },
+  "ma_dome": {
+   "nom": "Le Dôme",
+   "quartier": "longchamp",
+   "point": [
+    43.31514,
+    5.40371
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Le Dôme",
+    43.315315,
+    5.404423,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 61,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Le Dôme|43.31514|5.40371"
+  },
+  "ma_longchamp": {
+   "nom": "Palais Longchamp",
+   "quartier": "longchamp",
+   "point": [
+    43.30424,
+    5.39461
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Palais Longchamp",
+    43.304237,
+    5.394606,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Palais Longchamp|43.30424|5.39461"
+  },
+  "ma_museum": {
+   "nom": "Muséum d'histoire naturelle (Palais Longchamp)",
+   "quartier": "longchamp",
+   "point": [
+    43.30379,
+    5.39459
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Muséum d'Histoire Naturelle",
+    43.303786,
+    5.394595,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 1,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Muséum d'histoire naturelle (Palais Longchamp)|43.30379|5.39459"
+  },
+  "ma_beauxarts": {
+   "nom": "Musée des Beaux-Arts (Palais Longchamp)",
+   "quartier": "longchamp",
+   "point": [
+    43.3046,
+    5.39404
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Musée des Beaux-Arts",
+    43.304597,
+    5.39404,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Musée des Beaux-Arts (Palais Longchamp)|43.30460|5.39404"
+  },
+  "ma_hangart": {
+   "nom": "Théâtre du HangArt",
+   "quartier": "longchamp",
+   "point": [
+    43.306,
+    5.399
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Le Foch, Avenue des Chartreux, Marseille",
+   "sig": "Théâtre du HangArt|43.30600|5.39900"
+  },
+  "ma_espacejulien": {
+   "nom": "Espace Julien",
+   "quartier": "coursjulien",
+   "point": [
+    43.29431,
+    5.38344
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Espace Julien",
+    43.29431,
+    5.383435,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Espace Julien|43.29431|5.38344"
+  },
+  "ma_coursjulien": {
+   "nom": "Cours Julien",
+   "quartier": "coursjulien",
+   "point": [
+    43.2935,
+    5.38366
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Cours Julien",
+    43.293469,
+    5.383329,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 27,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Cours Julien|43.29350|5.38366"
+  },
+  "ma_velodrome": {
+   "nom": "Orange Vélodrome",
+   "quartier": "castellane",
+   "point": [
+    43.26985,
+    5.39591
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "CEPAC Vélodrome, 3 Boulevard Michelet, Marseille",
+   "sig": "Orange Vélodrome|43.26985|5.39591"
+  },
+  "ma_chanot": {
+   "nom": "Parc Chanot",
+   "quartier": "castellane",
+   "point": [
+    43.27284,
+    5.39568
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Pharmacie Parc Chanot",
+    43.274373,
+    5.394547,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 194,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Parc Chanot|43.27284|5.39568"
+  },
+  "ma_palaissports": {
+   "nom": "Palais des Sports de Marseille",
+   "quartier": "castellane",
+   "point": [
+    43.27106,
+    5.40115
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Palais des sports",
+    43.271057,
+    5.401153,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 0,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Palais des Sports de Marseille|43.27106|5.40115"
+  },
+  "ma_bigtop": {
+   "nom": "Big Top Village (Prado)",
+   "quartier": "castellane",
+   "point": [
+    43.27,
+    5.396
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "CEPAC Vélodrome, 3 Boulevard Michelet, Marseille",
+   "sig": "Big Top Village (Prado)|43.27000|5.39600"
+  },
+  "ma_citeradieuse": {
+   "nom": "Cité radieuse Le Corbusier",
+   "quartier": "castellane",
+   "point": [
+    43.26146,
+    5.39628
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Unité d'Habitation - \"Cité Radieuse\"",
+    43.26146,
+    5.396276,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 0,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Cité radieuse Le Corbusier|43.26146|5.39628"
+  },
+  "ma_borely": {
+   "nom": "Château Borély – Musée des arts décoratifs",
+   "quartier": "plages",
+   "point": [
+    43.25735,
+    5.38198
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Château Borely",
+    43.257348,
+    5.381982,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Château Borély – Musée des arts décoratifs|43.25735|5.38198"
+  },
+  "ma_parcborely": {
+   "nom": "Parc Borély",
+   "quartier": "plages",
+   "point": [
+    43.25961,
+    5.38289
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Parc Borély",
+    43.259611,
+    5.382887,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Parc Borély|43.25961|5.38289"
+  },
+  "ma_plagesprado": {
+   "nom": "Plages du Prado",
+   "quartier": "plages",
+   "point": [
+    43.26419,
+    5.36873
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Plages du Prado",
+    43.264191,
+    5.368732,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Plages du Prado|43.26419|5.36873"
+  },
+  "ma_mac": {
+   "nom": "[mac] Musée d'art contemporain",
+   "quartier": "plages",
+   "point": [
+    43.25045,
+    5.39018
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Musée d'art contemporain de Marseille",
+    43.250451,
+    5.390176,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 0,
+   "score": 0.75,
+   "etat": "ok",
+   "sig": "[mac] Musée d'art contemporain|43.25045|5.39018"
+  },
+  "ma_centaure": {
+   "nom": "Théâtre du Centaure",
+   "quartier": "plages",
+   "point": [
+    43.23689,
+    5.40277
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Théâtre du Centaure",
+    43.236894,
+    5.402768,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre du Centaure|43.23689|5.40277"
+  },
+  "ma_pastre": {
+   "nom": "Parc de la campagne Pastré",
+   "quartier": "plages",
+   "point": [
+    43.23358,
+    5.37255
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Dae du Parc Pastré",
+    43.239962,
+    5.367171,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 833,
+   "score": 0.67,
+   "etat": "à vérifier",
+   "raison": "nom approchant seulement",
+   "sig": "Parc de la campagne Pastré|43.23358|5.37255"
+  },
+  "ma_pharo": {
+   "nom": "Palais du Pharo",
+   "quartier": "corniche",
+   "point": [
+    43.29425,
+    5.35803
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Palais du Pharo",
+    43.294248,
+    5.358032,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Palais du Pharo|43.29425|5.35803"
+  },
+  "ma_ndgarde": {
+   "nom": "Notre-Dame-de-la-Garde",
+   "quartier": "corniche",
+   "point": [
+    43.28395,
+    5.37124
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Notre-Dame de la Garde",
+    43.28374,
+    5.371237,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 23,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Notre-Dame-de-la-Garde|43.28395|5.37124"
+  },
+  "ma_auffes": {
+   "nom": "Vallon des Auffes",
+   "quartier": "corniche",
+   "point": [
+    43.28513,
+    5.35222
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Vallon des Auffes",
+    43.285132,
+    5.352215,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Vallon des Auffes|43.28513|5.35222"
+  },
+  "ma_catalans": {
+   "nom": "Plage des Catalans",
+   "quartier": "corniche",
+   "point": [
+    43.29073,
+    5.3555
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Plage des Catalans",
+    43.290729,
+    5.355497,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Plage des Catalans|43.29073|5.35550"
+  },
+  "ma_if": {
+   "nom": "Château d'If",
+   "quartier": "corniche",
+   "point": [
+    43.27986,
+    5.32528
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Château d'If",
+    43.279856,
+    5.325284,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 1,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Château d'If|43.27986|5.32528"
+  },
+  "ma_moulin": {
+   "nom": "Le Moulin",
+   "quartier": "nord",
+   "point": [
+    43.31943,
+    5.40765
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Le Moulin de Mai",
+    43.311122,
+    5.379619,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 2449,
+   "score": 0.5,
+   "etat": "à vérifier",
+   "raison": "plusieurs lieux possibles",
+   "sig": "Le Moulin|43.31943|5.40765"
+  },
+  "ma_estaque": {
+   "nom": "Port de l'Estaque",
+   "quartier": "nord",
+   "point": [
+    43.359927,
+    5.315165
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Estaque Port",
+    43.359927,
+    5.315165,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 657,
+   "score": 1.0,
+   "etat": "corrigé",
+   "ancien": [
+    43.36374,
+    5.32138
+   ],
+   "sig": "Port de l'Estaque|43.35993|5.31517"
+  },
+  "ma_astronef": {
+   "nom": "Théâtre Astronef",
+   "quartier": "nord",
+   "point": [
+    43.38166,
+    5.35985
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Théâtre de l'Astronef",
+    43.381659,
+    5.359853,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre Astronef|43.38166|5.35985"
+  },
+  "ma_buzine": {
+   "nom": "Château de la Buzine",
+   "quartier": "est",
+   "point": [
+    43.29536,
+    5.50248
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Château de la Buzine",
+    43.295355,
+    5.50248,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 1,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Château de la Buzine|43.29536|5.50248"
+  },
+  "ma_gtp": {
+   "nom": "Grand Théâtre de Provence",
+   "quartier": "aix",
+   "point": [
+    43.52596,
+    5.44015
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Grand Théâtre de Provence",
+    43.52596,
+    5.44015,
+    "photon",
+    "Aix-en-Provence"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Grand Théâtre de Provence|43.52596|5.44015"
+  },
+  "ma_pavillonnoir": {
+   "nom": "Pavillon Noir",
+   "quartier": "aix",
+   "point": [
+    43.52537,
+    5.4403
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Pavillon Noir",
+    43.525339,
+    5.44009,
+    "photon",
+    "Aix-en-Provence"
+   ],
+   "ecart_m": 17,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Pavillon Noir|43.52537|5.44030"
+  },
+  "ma_jeudepaume": {
+   "nom": "Théâtre du Jeu de Paume",
+   "quartier": "aix",
+   "point": [
+    43.52739,
+    5.45375
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Théâtre du Jeu de Paume",
+    43.527393,
+    5.453751,
+    "photon",
+    "Aix-en-Provence"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre du Jeu de Paume|43.52739|5.45375"
+  },
+  "ma_granet": {
+   "nom": "Musée Granet",
+   "quartier": "aix",
+   "point": [
+    43.52535,
+    5.45295
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Musée Granet",
+    43.525354,
+    5.452949,
+    "photon",
+    "Aix-en-Provence"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Musée Granet|43.52535|5.45295"
+  },
+  "ma_arena": {
+   "nom": "Arena du Pays d'Aix",
+   "quartier": "aix",
+   "point": [
+    43.47266,
+    5.40493
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Aréna du Pays d'Aix",
+    43.472664,
+    5.404927,
+    "photon",
+    "Aix-en-Provence"
+   ],
+   "ecart_m": 1,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Arena du Pays d'Aix|43.47266|5.40493"
+  },
+  "ma_conservatoire": {
+   "nom": "Conservatoire Darius-Milhaud",
+   "quartier": "aix",
+   "point": [
+    43.52549,
+    5.43967
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Conservatoire Darius Milhaud",
+    43.525489,
+    5.439673,
+    "photon",
+    "Aix-en-Provence"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Conservatoire Darius-Milhaud|43.52549|5.43967"
+  },
+  "ma_archeveche": {
+   "nom": "Théâtre de l'Archevêché",
+   "quartier": "aix",
+   "point": [
+    43.53174,
+    5.44838
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Théâtre de l'Archevêché",
+    43.531611,
+    5.448188,
+    "photon",
+    "Aix-en-Provence"
+   ],
+   "ecart_m": 21,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre de l'Archevêché|43.53174|5.44838"
+  },
+  "ma_boisaune": {
+   "nom": "Théâtre du Bois de l'Aune",
+   "quartier": "aix",
+   "point": [
+    43.52654,
+    5.41462
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Théâtre du Bois de l'Aune",
+    43.526545,
+    5.414623,
+    "photon",
+    "Aix-en-Provence"
+   ],
+   "ecart_m": 1,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre du Bois de l'Aune|43.52654|5.41462"
+  },
+  "ma_vasarely": {
+   "nom": "Fondation Vasarely",
+   "quartier": "aix",
+   "point": [
+    43.52141,
+    5.42484
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Fondation Vasarely",
+    43.521411,
+    5.424842,
+    "photon",
+    "Aix-en-Provence"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Fondation Vasarely|43.52141|5.42484"
+  },
+  "ma_mirabeau": {
+   "nom": "Cours Mirabeau",
+   "quartier": "aix",
+   "point": [
+    43.52652,
+    5.44716
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Cours Mirabeau",
+    43.526962,
+    5.451048,
+    "photon",
+    "Aix-en-Provence"
+   ],
+   "ecart_m": 317,
+   "score": 1.0,
+   "etat": "à vérifier",
+   "raison": "plusieurs lieux possibles",
+   "sig": "Cours Mirabeau|43.52652|5.44716"
+  },
+  "ma_cezanne": {
+   "nom": "Atelier de Cézanne",
+   "quartier": "aix",
+   "point": [
+    43.5384,
+    5.44625
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Atelier Cézanne",
+    43.538403,
+    5.446254,
+    "nominatim",
+    ""
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Atelier de Cézanne|43.53840|5.44625"
+  },
+  "ma_comoedia": {
+   "nom": "Théâtre Comoedia",
+   "quartier": "aubagne",
+   "point": [
+    43.29329,
+    5.56699
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Théatre le Comœdia",
+    43.29329,
+    5.566993,
+    "photon",
+    "Aubagne"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre Comoedia|43.29329|5.56699"
+  },
+  "ma_aubagne_centre": {
+   "nom": "Centre-ville d'Aubagne",
+   "quartier": "aubagne",
+   "point": [
+    43.29237,
+    5.56949
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Centre-ville Voltaire",
+    43.29474,
+    5.568587,
+    "photon",
+    "Aubagne"
+   ],
+   "ecart_m": 273,
+   "score": 0.5,
+   "etat": "à vérifier",
+   "raison": "nom approchant seulement",
+   "sig": "Centre-ville d'Aubagne|43.29237|5.56949"
+  },
+  "ma_eden": {
+   "nom": "Eden Théâtre",
+   "quartier": "laciotat",
+   "point": [
+    43.17739,
+    5.61049
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Cinéma L'Eden Théatre",
+    43.177388,
+    5.610487,
+    "photon",
+    "La Ciotat"
+   ],
+   "ecart_m": 0,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Eden Théâtre|43.17739|5.61049"
+  },
+  "ma_vieuxportciotat": {
+   "nom": "Vieux-Port de La Ciotat",
+   "quartier": "laciotat",
+   "point": [
+    43.1734,
+    5.60267
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Vieux-Port",
+    43.173404,
+    5.602673,
+    "photon",
+    "La Ciotat"
+   ],
+   "ecart_m": 0,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Vieux-Port de La Ciotat|43.17340|5.60267"
+  },
+  "ma_cassisport": {
+   "nom": "Port de Cassis",
+   "quartier": "cassis",
+   "point": [
+    43.21395,
+    5.53606
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Port de Cassis",
+    43.213952,
+    5.536061,
+    "photon",
+    "Cassis"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Port de Cassis|43.21395|5.53606"
+  },
+  "ma_portmiou": {
+   "nom": "Calanque de Port-Miou",
+   "quartier": "cassis",
+   "point": [
+    43.20504,
+    5.51468
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Calanque de Port-Miou",
+    43.205042,
+    5.514684,
+    "photon",
+    ""
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Calanque de Port-Miou|43.20504|5.51468"
+  },
+  "ma_salins": {
+   "nom": "Théâtre des Salins – Scène nationale",
+   "quartier": "martigues",
+   "point": [
+    43.40709,
+    5.05184
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Théâtre des Salins",
+    43.407167,
+    5.051308,
+    "photon",
+    "Martigues"
+   ],
+   "ecart_m": 44,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre des Salins – Scène nationale|43.40709|5.05184"
+  },
+  "ma_ziem": {
+   "nom": "Musée Ziem",
+   "quartier": "martigues",
+   "point": [
+    43.40868,
+    5.05422
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Musée Ziem",
+    43.408676,
+    5.054219,
+    "photon",
+    "Martigues"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Musée Ziem|43.40868|5.05422"
+  },
+  "ma_nhow": {
+   "nom": "nhow Marseille",
+   "quartier": "corniche",
+   "point": [
+    43.28156,
+    5.35392
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "nhow Marseille Palm Beach",
+    43.268564,
+    5.369647,
+    "photon",
+    "Marseille"
+   ],
+   "ecart_m": 1926,
+   "score": 0.5,
+   "etat": "à vérifier",
+   "raison": "nom approchant seulement",
+   "sig": "nhow Marseille|43.28156|5.35392"
+  }
+ }
 }
