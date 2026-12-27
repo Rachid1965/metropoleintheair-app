@@ -670,6 +670,24 @@
   "source": "68.agendaculturel.fr"
  },
  {
+  "d": "2027-03-17",
+  "h": "20:00",
+  "t": "Le Mal de mère – théâtre, avec Max Boublil et Claire Nadeau",
+  "en": "Le Mal de mère – play, with Max Boublil and Claire Nadeau",
+  "nl": "Le Mal de mère – toneel, met Max Boublil en Claire Nadeau",
+  "de": "Le Mal de mère – Theater, mit Max Boublil und Claire Nadeau",
+  "es": "Le Mal de mère – teatro, con Max Boublil y Claire Nadeau",
+  "lieu": "Théâtre de la Sinne, 39 rue de la Sinne",
+  "commune": "Mulhouse",
+  "key": "mulhouse",
+  "lat": 47.7453,
+  "lng": 7.339218,
+  "type": "spec",
+  "prix": "8 à 40 €",
+  "enfants": false,
+  "source": "theatre-sinne.fr"
+ },
+ {
   "d": "2027-03-19",
   "h": "20:00",
   "t": "Pales – concert",
@@ -758,6 +776,24 @@
   "prix": "dès 25 €",
   "enfants": false,
   "source": "infoconcert.com"
+ },
+ {
+  "d": "2027-03-24",
+  "h": "20:00",
+  "t": "Les Gros patinent bien – cabaret de carton (Molière 2022)",
+  "en": "Les Gros patinent bien – cardboard cabaret (Molière award 2022)",
+  "nl": "Les Gros patinent bien – kartonnen cabaret (Molière 2022)",
+  "de": "Les Gros patinent bien – Pappkarton-Kabarett (Molière 2022)",
+  "es": "Les Gros patinent bien – cabaret de cartón (Molière 2022)",
+  "lieu": "Théâtre de la Sinne, 39 rue de la Sinne",
+  "commune": "Mulhouse",
+  "key": "mulhouse",
+  "lat": 47.7453,
+  "lng": 7.339218,
+  "type": "spec",
+  "prix": "8 à 40 €",
+  "enfants": false,
+  "source": "theatre-sinne.fr"
  },
  {
   "d": "2027-03-25",
@@ -884,6 +920,24 @@
   "prix": "",
   "enfants": false,
   "source": "infoconcert.com"
+ },
+ {
+  "d": "2027-04-14",
+  "h": "20:00",
+  "t": "Le temps qui reste – théâtre de Philippe Lellouche, avec David Douillet",
+  "en": "Le temps qui reste – play by Philippe Lellouche, with David Douillet",
+  "nl": "Le temps qui reste – toneel van Philippe Lellouche, met David Douillet",
+  "de": "Le temps qui reste – Theaterstück von Philippe Lellouche, mit David Douillet",
+  "es": "Le temps qui reste – teatro de Philippe Lellouche, con David Douillet",
+  "lieu": "Théâtre de la Sinne, 39 rue de la Sinne",
+  "commune": "Mulhouse",
+  "key": "mulhouse",
+  "lat": 47.7453,
+  "lng": 7.339218,
+  "type": "spec",
+  "prix": "8 à 40 €",
+  "enfants": false,
+  "source": "theatre-sinne.fr"
  },
  {
   "d": "2027-04-15",

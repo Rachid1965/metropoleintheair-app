@@ -15625,7 +15625,8 @@
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "8 Rue de la Marne, Bischheim",
-   "sig": "Place centrale du Marais, Schiltigheim|48.61400|7.75600"
+   "sig": "Place centrale du Marais, Schiltigheim|48.61400|7.75600",
+   "note": "27/12/2026 (12 h 13) : adresse officielle non trouvée depuis le cloud (fiche info-lux illisible) ; le point actuel tombe à Bischheim (8 rue de la Marne), à revoir."
   },
   "s_quaiscene": {
    "nom": "Quai de Scène",
