@@ -421,6 +421,48 @@
    "vence",
    43.70093,
    7.11484
+  ],
+  "ni_cinematheque": [
+   "Cinémathèque de Nice",
+   "port",
+   43.709499,
+   7.287065
+  ],
+  "ni_forum": [
+   "Théâtre Forum Jorge-François",
+   "promenade",
+   43.696049,
+   7.257329
+  ],
+  "ni_galmarine": [
+   "Galerie de la Marine",
+   "vieuxnice",
+   43.695147,
+   7.27613
+  ],
+  "ni_garesud": [
+   "Halle de la Gare du Sud",
+   "liberation",
+   43.70911,
+   7.260968
+  ],
+  "ni_botanique": [
+   "Jardin botanique de la Ville de Nice",
+   "ouest",
+   43.685243,
+   7.210603
+  ],
+  "ni_eze": [
+   "Jardin exotique d'Èze",
+   "villefranche",
+   43.728199,
+   7.361245
+  ],
+  "ni_vencemusee": [
+   "Musée de Vence – Fondation Émile-Hugues",
+   "vence",
+   43.72289,
+   7.112494
   ]
  },
  "E": [
@@ -482,10 +524,10 @@
   ],
   [
    "2026-12-31",
-   "",
+   "20:00",
    "« Burlesque Follies » (cabaret)",
    "ni_cite",
-   "",
+   "dès 50 €",
    0,
    0,
    "spec",
@@ -653,7 +695,7 @@
    "20:30",
    "Tristan Lucas, « Décennies » (humour)",
    "ni_cite",
-   "",
+   "dès 20,90 €",
    0,
    0,
    "spec",
@@ -933,7 +975,7 @@
    "20:30",
    "Guillaume Fosko, « Darons fragiles » (humour)",
    "ni_cite",
-   "",
+   "dès 25,90 €",
    0,
    0,
    "spec",
@@ -1129,7 +1171,7 @@
    "20:30",
    "D'Jal, nouveau spectacle en rodage (humour)",
    "ni_cite",
-   "",
+   "dès 29,90 €",
    0,
    0,
    "spec",
@@ -1213,7 +1255,7 @@
    "20:30",
    "D'Jal, nouveau spectacle en rodage (humour)",
    "ni_cite",
-   "",
+   "dès 29,90 €",
    0,
    0,
    "spec",
@@ -1479,7 +1521,7 @@
    "20:30",
    "« Niki, la femme au fusil » (théâtre)",
    "ni_cite",
-   "",
+   "dès 15,90 €",
    0,
    0,
    "spec",
@@ -1577,7 +1619,7 @@
    "20:30",
    "Caroline Estremo, « Enfin, normalement » (humour)",
    "ni_cite",
-   "",
+   "dès 30 €",
    0,
    0,
    "spec",
@@ -2232,10 +2274,10 @@
   ],
   [
    "2027-02-20",
-   "",
+   "20:30",
    "PE Jennar, « Ça ne s'est pas passé comme prévu » (humour)",
    "ni_cite",
-   "",
+   "dès 18,90 €",
    0,
    0,
    "spec",
@@ -2613,7 +2655,7 @@
    "20:00",
    "Thomas Marty, nouveau spectacle (humour)",
    "ni_nikaia",
-   "",
+   "dès 39 €",
    0,
    0,
    "spec",
@@ -2865,7 +2907,7 @@
    "20:00",
    "SDM, « Infinitum Tour » (concert)",
    "ni_nikaia",
-   "",
+   "dès 49 €",
    0,
    0,
    "spec",
@@ -2991,7 +3033,7 @@
    "20:30",
    "Dominique A, « Spirales » (concert)",
    "ni_linoventura",
-   "",
+   "dès 22,99 €",
    0,
    0,
    "spec",
@@ -3072,10 +3114,10 @@
   ],
   [
    "2027-03-24",
-   "",
+   "20:30",
    "Elena Nagapetyan, nouveau spectacle (humour)",
    "ni_cite",
-   "",
+   "dès 23 €",
    0,
    0,
    "spec",
@@ -3125,6 +3167,20 @@
    "",
    "Mehdi Djaadi, “Couleur Framboise” (theatre)",
    "Mehdi Djaadi, „Couleur Framboise” (theater)"
+  ],
+  [
+   "2027-03-25",
+   "20:30",
+   "Elena Nagapetyan, nouveau spectacle (humour)",
+   "ni_cite",
+   "dès 23 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Elena Nagapetyan, new show (comedy)",
+   "Elena Nagapetyan, nieuwe voorstelling (humor)"
   ],
   [
    "2027-03-26",
@@ -3197,6 +3253,20 @@
    "„Parlons Cinéma” (voorstelling)"
   ],
   [
+   "2027-03-26",
+   "20:30",
+   "Elena Nagapetyan, nouveau spectacle (humour)",
+   "ni_cite",
+   "dès 23 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Elena Nagapetyan, new show (comedy)",
+   "Elena Nagapetyan, nieuwe voorstelling (humor)"
+  ],
+  [
    "2027-03-27",
    "20:00",
    "« Loin » de Sidi Larbi Cherkaoui et création de Fernando Melo (danse)",
@@ -3239,11 +3309,25 @@
    "„Célimène et le Cardinal” (theater)"
   ],
   [
-   "2027-03-28",
+   "2027-03-27",
+   "20:30",
+   "Elena Nagapetyan, nouveau spectacle (humour)",
+   "ni_cite",
+   "dès 23 €",
+   0,
+   0,
+   "spec",
+   0,
    "",
+   "Elena Nagapetyan, new show (comedy)",
+   "Elena Nagapetyan, nieuwe voorstelling (humor)"
+  ],
+  [
+   "2027-03-28",
+   "17:00",
    "Les Chevaliers du Fiel, « Vacances à Dubaï » (humour)",
    "ni_nikaia",
-   "",
+   "dès 35,20 €",
    0,
    0,
    "spec",
@@ -3366,10 +3450,10 @@
   ],
   [
    "2027-04-02",
-   "",
+   "20:30",
    "Arthur Gomez, « Please Stand Up » (humour)",
    "ni_cite",
-   "",
+   "dès 22,90 €",
    0,
    0,
    "spec",
@@ -3439,7 +3523,7 @@
    "20:30",
    "Sebastian Marx, nouveau spectacle en rodage (humour)",
    "ni_cite",
-   "",
+   "dès 26,90 €",
    0,
    0,
    "spec",
@@ -3464,10 +3548,10 @@
   ],
   [
    "2027-04-03",
-   "",
+   "20:00",
    "Michèle Laroque et Kad Merad, « L'Âge bête » (comédie)",
    "ni_nikaia",
-   "",
+   "dès 53 €",
    0,
    0,
    "spec",
@@ -3898,10 +3982,10 @@
   ],
   [
    "2027-04-24",
-   "",
+   "20:30",
    "Cédric Salaun, « Déjà dix-sept heures » (humour)",
    "ni_cite",
-   "",
+   "dès 22,90 €",
    0,
    0,
    "spec",
@@ -4387,6 +4471,20 @@
    "„Pagliacci” van Leoncavallo (opera)"
   ],
   [
+   "2027-06-03",
+   "20:00",
+   "Jesse, « Message personnel » (humour)",
+   "ni_linoventura",
+   "dès 33 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Jesse, “Message personnel” (comedy)",
+   "Jesse, „Message personnel” (humor)"
+  ],
+  [
    "2027-06-04",
    "20:00",
    "Beethoven : Triple concerto et Symphonie « Eroica » (concert symphonique)",
@@ -4461,7 +4559,7 @@
    "20:30",
    "Le Chœur du Sud, « Il Cello » (concert)",
    "ni_nikaia",
-   "",
+   "dès 37,20 €",
    0,
    0,
    "spec",
@@ -4531,7 +4629,7 @@
    "20:00",
    "Ninho, « Quattro Tour » (concert)",
    "ni_nikaia",
-   "",
+   "dès 45 €",
    0,
    0,
    "spec",
@@ -4570,10 +4668,10 @@
   ],
   [
    "2027-10-17",
-   "",
+   "18:00",
    "« Mania – The Abba Tribute » (concert)",
    "ni_nikaia",
-   "",
+   "dès 26 €",
    0,
    0,
    "spec",
@@ -4846,6 +4944,13 @@
     "Cuisine niçoise traditionnelle dans une maison de famille. Bib Gourmand du Guide Michelin.",
     43.699001,
     7.26497
+   ],
+   [
+    "Café des Musiciens",
+    "13 avenue Auber",
+    "Bistrot de cuisine du marché, avec une carte qui suit les saisons. Bib Gourmand du Guide Michelin.",
+    43.700721,
+    7.261517
    ]
   ],
   "centre": [
