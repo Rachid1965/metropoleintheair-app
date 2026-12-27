@@ -1,0 +1,12 @@
+name: Échantillon open data Nice (ponctuel)
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  e:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/echantillon_nice.py
+      - run: |
+          git config user.name "MetropoleInTheAir"; git config user.email "contact@metropoleintheair.com"
+          git add data/_echantillons && git commit -m "Échantillon open data Nice" && git pull --rebase -q && git push
