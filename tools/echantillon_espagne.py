@@ -1,44 +1,25 @@
-"""Échantillon ponctuel des agendas open data de Barcelone (Open Data BCN, CC BY 4.0) et Madrid (datos.madrid.es)
-pour écrire le lecteur du flux (27/12/2026, accord de Christophe). Affiche la structure dans le journal, n'écrit rien."""
-import json, urllib.request, collections, io, csv
-UA = {'User-Agent': 'MetropoleInTheAir/1.0 (contact@metropoleintheair.com)', 'Accept': 'application/json, */*'}
-def get(u, raw=False):
-    r = urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=300)
-    b = r.read(); print('GET', u, r.status, len(b), r.headers.get('Content-Type'), r.headers.get('Last-Modified'))
-    return b if raw else json.loads(b.decode('utf-8-sig'))
-def show(data, n=2):
-    if isinstance(data, dict):
-        print('CLES', list(data.keys())[:30])
-        for k in ('@graph', 'result', 'records', 'data'):
-            if k in data: data = data[k]; break
-    if isinstance(data, list):
-        print('NB', len(data))
-        for o in data[:n]: print('EX', json.dumps(o, ensure_ascii=False)[:6000])
-        ks = collections.Counter(k for o in data[:500] if isinstance(o, dict) for k in o); print('CHAMPS', dict(ks))
-        return data
-for ds in ('agenda-diaria', 'agenda-cultural'):
+"""Échantillon ponctuel de l'agenda open data de Barcelone (Open Data BCN, CC BY 4.0), 2e essai :
+téléchargement direct, puis API officielle CKAN « datastore_search ». Affiche la structure dans le journal, n'écrit rien."""
+import json, urllib.request, urllib.error, collections
+UA = 'MetropoleInTheAir/1.0 (contact@metropoleintheair.com)'
+B = 'https://opendata-ajuntament.barcelona.cat/data'
+def get(u, hdr):
     try:
-        p = get('https://opendata-ajuntament.barcelona.cat/data/api/3/action/package_show?id=' + ds)['result']
-        print('DATASET', ds, p.get('metadata_modified'))
-        for r in p['resources']:
-            print('RES', r.get('name'), r.get('format'), r.get('url'), r.get('last_modified'))
-        for r in p['resources']:
-            if str(r.get('format')).upper() == 'JSON':
-                d = show(get(r['url']))
-                if d:
-                    dates = sorted(str(o.get('start_date') or o.get('dates') or '')[:10] for o in d if isinstance(o, dict))
-                    print('DATES', dates[:3], dates[-3:])
-                break
-    except Exception as e:
-        print('ECHEC', ds, e)
-for u in ('https://datos.madrid.es/egob/catalogo/206974-0-agenda-eventos-culturales-100.json',
-          'https://datos.madrid.es/egob/catalogo/300107-0-agenda-actividades-eventos.json'):
-    try:
-        show(get(u))
-    except Exception as e:
-        print('ECHEC', u, e)
-try:
-    j = get('https://datos.gob.es/apidata/catalog/dataset/l01280796-actividades-culturales-y-de-ocio-municipal-en-los-proximos-100-dias1.json')
-    print('DATOSGOB', json.dumps(j, ensure_ascii=False)[:3000])
-except Exception as e:
-    print('ECHEC datos.gob', e)
+        r = urllib.request.urlopen(urllib.request.Request(u, headers=hdr), timeout=300)
+        b = r.read(); print('GET', u, r.status, len(b), r.headers.get('Content-Type'), r.headers.get('Last-Modified')); return b
+    except urllib.error.HTTPError as e:
+        print('ECHEC', u, e.code, dict(e.headers).get('Server'), e.read()[:300]); return None
+def show(b):
+    d = json.loads(b.decode('utf-8-sig'))
+    if isinstance(d, dict) and 'result' in d:
+        r = d['result']; print('TOTAL', r.get('total')); print('FIELDS', [f.get('id') for f in r.get('fields', [])]); d = r.get('records', [])
+    print('NB', len(d))
+    for o in d[:3]: print('EX', json.dumps(o, ensure_ascii=False)[:5000])
+    print('CHAMPS', dict(collections.Counter(k for o in d[:500] for k in o)))
+for rid in ('da9e71de-0f8e-417d-928a-56380bfd0231', '59b9c807-f6c1-4c10-ac51-1ace65485079', 'ffa6d773-7998-4e0f-8e98-c80abce7126f', '877ccf66-9106-4ae2-be51-95a9f6469e4c'):
+    b = get(B + '/api/action/datastore_search?limit=5&resource_id=' + rid, {'User-Agent': UA})
+    if b: show(b)
+b = get(B + '/dataset/a25e60cd-3083-4252-9fce-81f733871cb1/resource/da9e71de-0f8e-417d-928a-56380bfd0231/download', {'User-Agent': UA})
+if b: show(b)
+b = get(B + '/dataset/a25e60cd-3083-4252-9fce-81f733871cb1/resource/877ccf66-9106-4ae2-be51-95a9f6469e4c/download', {'User-Agent': UA})
+if b: print('CSV', b[:3000].decode('utf-8', 'replace'))
