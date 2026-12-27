@@ -113,11 +113,11 @@
   {
     "d": "2026-12-29",
     "h": "08:30",
-    "t": "Marché du mardi (8 h 30 – 13 h)",
-    "en": "Tuesday market (8:30 am – 1 pm)",
-    "nl": "Dinsdagmarkt (8.30 – 13 u)",
-    "de": "Dienstagsmarkt (8:30 – 13 Uhr)",
-    "es": "Mercado del martes (8:30 – 13:00)",
+    "t": "Marché du mardi, chaque semaine (8 h 30 – 13 h)",
+    "en": "Tuesday market, every week (8:30 am – 1 pm)",
+    "nl": "Dinsdagmarkt, elke week (8.30 – 13 u)",
+    "de": "Dienstagsmarkt, jede Woche (8:30 – 13 Uhr)",
+    "es": "Mercado del martes, todas las semanas (8:30 – 13:00)",
     "lieu": "Place du Marché",
     "commune": "Annœullin",
     "key": "annoeullin",
@@ -126,7 +126,9 @@
     "type": "fete",
     "prix": "gratuit",
     "enfants": true,
-    "source": "annoeullin.fr"
+    "source": "annoeullin.fr",
+    "rec": "mardi",
+    "fin": "2099-12-31"
   },
   {
     "d": "2026-12-30",
@@ -163,24 +165,6 @@
     "nl": "Oudejaarsavondfeest (19 – 3 u), inschrijven vóór 19 december",
     "de": "Silvesterfeier (19 – 3 Uhr), Anmeldung bis 19. Dezember",
     "es": "Cena de Nochevieja (19:00 – 3:00), inscripción antes del 19 de diciembre"
-  },
-  {
-    "d": "2027-01-05",
-    "h": "08:30",
-    "t": "Marché du mardi (8 h 30 – 13 h)",
-    "en": "Tuesday market (8:30 am – 1 pm)",
-    "nl": "Dinsdagmarkt (8.30 – 13 u)",
-    "de": "Dienstagsmarkt (8:30 – 13 Uhr)",
-    "es": "Mercado del martes (8:30 – 13:00)",
-    "lieu": "Place du Marché",
-    "commune": "Annœullin",
-    "key": "annoeullin",
-    "lat": 50.530125,
-    "lng": 2.934949,
-    "type": "fete",
-    "prix": "gratuit",
-    "enfants": true,
-    "source": "annoeullin.fr"
   },
   {
     "d": "2027-01-09",
@@ -274,24 +258,6 @@
   },
   {
     "d": "2027-01-12",
-    "h": "08:30",
-    "t": "Marché du mardi (8 h 30 – 13 h)",
-    "en": "Tuesday market (8:30 am – 1 pm)",
-    "nl": "Dinsdagmarkt (8.30 – 13 u)",
-    "de": "Dienstagsmarkt (8:30 – 13 Uhr)",
-    "es": "Mercado del martes (8:30 – 13:00)",
-    "lieu": "Place du Marché",
-    "commune": "Annœullin",
-    "key": "annoeullin",
-    "lat": 50.530125,
-    "lng": 2.934949,
-    "type": "fete",
-    "prix": "gratuit",
-    "enfants": true,
-    "source": "annoeullin.fr"
-  },
-  {
-    "d": "2027-01-12",
     "h": "19:00",
     "t": "Présentation du projet immobilier de l'ancien site Aldi (réunion publique)",
     "en": "Public meeting: housing project on the former Aldi site",
@@ -303,7 +269,7 @@
     "key": "annoeullin",
     "lat": 50.52733,
     "lng": 2.93088,
-    "type": "fete",
+    "type": "vie",
     "prix": "",
     "enfants": false,
     "source": "annoeullin.fr"
@@ -357,7 +323,7 @@
     "key": "annoeullin",
     "lat": 50.52733,
     "lng": 2.93088,
-    "type": "fete",
+    "type": "vie",
     "prix": "",
     "enfants": false,
     "source": "annoeullin.fr"
@@ -417,24 +383,6 @@
     "source": "ville-seclin.fr"
   },
   {
-    "d": "2027-01-19",
-    "h": "08:30",
-    "t": "Marché du mardi (8 h 30 – 13 h)",
-    "en": "Tuesday market (8:30 am – 1 pm)",
-    "nl": "Dinsdagmarkt (8.30 – 13 u)",
-    "de": "Dienstagsmarkt (8:30 – 13 Uhr)",
-    "es": "Mercado del martes (8:30 – 13:00)",
-    "lieu": "Place du Marché",
-    "commune": "Annœullin",
-    "key": "annoeullin",
-    "lat": 50.530125,
-    "lng": 2.934949,
-    "type": "fete",
-    "prix": "gratuit",
-    "enfants": true,
-    "source": "annoeullin.fr"
-  },
-  {
     "d": "2027-01-22",
     "h": "20:00",
     "t": "Humour : Ana Godefroy, « On s'accroche »",
@@ -487,24 +435,6 @@
     "nl": "Beurs van handelaars en ambachtslui van Annœullin (10 – 18 u)",
     "de": "Messe der Händler und Handwerker von Annœullin (10 – 18 Uhr)",
     "es": "Feria de comerciantes y artesanos de Annœullin (10:00 – 18:00)"
-  },
-  {
-    "d": "2027-01-26",
-    "h": "08:30",
-    "t": "Marché du mardi (8 h 30 – 13 h)",
-    "en": "Tuesday market (8:30 am – 1 pm)",
-    "nl": "Dinsdagmarkt (8.30 – 13 u)",
-    "de": "Dienstagsmarkt (8:30 – 13 Uhr)",
-    "es": "Mercado del martes (8:30 – 13:00)",
-    "lieu": "Place du Marché",
-    "commune": "Annœullin",
-    "key": "annoeullin",
-    "lat": 50.530125,
-    "lng": 2.934949,
-    "type": "fete",
-    "prix": "gratuit",
-    "enfants": true,
-    "source": "annoeullin.fr"
   },
   {
     "d": "2027-01-29",
@@ -561,24 +491,6 @@
     "source": "ville-seclin.fr"
   },
   {
-    "d": "2027-02-02",
-    "h": "08:30",
-    "t": "Marché du mardi (8 h 30 – 13 h)",
-    "en": "Tuesday market (8:30 am – 1 pm)",
-    "nl": "Dinsdagmarkt (8.30 – 13 u)",
-    "de": "Dienstagsmarkt (8:30 – 13 Uhr)",
-    "es": "Mercado del martes (8:30 – 13:00)",
-    "lieu": "Place du Marché",
-    "commune": "Annœullin",
-    "key": "annoeullin",
-    "lat": 50.530125,
-    "lng": 2.934949,
-    "type": "fete",
-    "prix": "gratuit",
-    "enfants": true,
-    "source": "annoeullin.fr"
-  },
-  {
     "d": "2027-02-06",
     "h": "20:30",
     "t": "Élection de Miss Annœullin",
@@ -595,24 +507,6 @@
     "nl": "Verkiezing van Miss Annœullin",
     "de": "Wahl der Miss Annœullin",
     "es": "Elección de Miss Annœullin"
-  },
-  {
-    "d": "2027-02-09",
-    "h": "08:30",
-    "t": "Marché du mardi (8 h 30 – 13 h)",
-    "en": "Tuesday market (8:30 am – 1 pm)",
-    "nl": "Dinsdagmarkt (8.30 – 13 u)",
-    "de": "Dienstagsmarkt (8:30 – 13 Uhr)",
-    "es": "Mercado del martes (8:30 – 13:00)",
-    "lieu": "Place du Marché",
-    "commune": "Annœullin",
-    "key": "annoeullin",
-    "lat": 50.530125,
-    "lng": 2.934949,
-    "type": "fete",
-    "prix": "gratuit",
-    "enfants": true,
-    "source": "annoeullin.fr"
   },
   {
     "d": "2027-02-13",
@@ -670,24 +564,6 @@
   },
   {
     "d": "2027-02-16",
-    "h": "08:30",
-    "t": "Marché du mardi (8 h 30 – 13 h)",
-    "en": "Tuesday market (8:30 am – 1 pm)",
-    "nl": "Dinsdagmarkt (8.30 – 13 u)",
-    "de": "Dienstagsmarkt (8:30 – 13 Uhr)",
-    "es": "Mercado del martes (8:30 – 13:00)",
-    "lieu": "Place du Marché",
-    "commune": "Annœullin",
-    "key": "annoeullin",
-    "lat": 50.530125,
-    "lng": 2.934949,
-    "type": "fete",
-    "prix": "gratuit",
-    "enfants": true,
-    "source": "annoeullin.fr"
-  },
-  {
-    "d": "2027-02-16",
     "h": "10:00",
     "t": "Don du sang (10 h – 13 h et 15 h – 19 h, rendez-vous sur efs.sante.fr)",
     "en": "Blood donation (10 am – 1 pm and 3 – 7 pm, book on efs.sante.fr)",
@@ -699,7 +575,7 @@
     "key": "annoeullin",
     "lat": 50.52733,
     "lng": 2.93088,
-    "type": "fete",
+    "type": "vie",
     "prix": "gratuit",
     "enfants": false,
     "source": "annoeullin.fr"
@@ -738,24 +614,6 @@
     "type": "fete",
     "prix": "",
     "enfants": false,
-    "source": "annoeullin.fr"
-  },
-  {
-    "d": "2027-02-23",
-    "h": "08:30",
-    "t": "Marché du mardi (8 h 30 – 13 h)",
-    "en": "Tuesday market (8:30 am – 1 pm)",
-    "nl": "Dinsdagmarkt (8.30 – 13 u)",
-    "de": "Dienstagsmarkt (8:30 – 13 Uhr)",
-    "es": "Mercado del martes (8:30 – 13:00)",
-    "lieu": "Place du Marché",
-    "commune": "Annœullin",
-    "key": "annoeullin",
-    "lat": 50.530125,
-    "lng": 2.934949,
-    "type": "fete",
-    "prix": "gratuit",
-    "enfants": true,
     "source": "annoeullin.fr"
   },
   {
@@ -807,7 +665,7 @@
     "key": "annoeullin",
     "lat": 50.52733,
     "lng": 2.93088,
-    "type": "fete",
+    "type": "vie",
     "prix": "gratuit",
     "enfants": false,
     "source": "annoeullin.fr"
@@ -953,7 +811,7 @@
     "key": "annoeullin",
     "lat": 50.52963,
     "lng": 2.93136,
-    "type": "fete",
+    "type": "vie",
     "prix": "",
     "enfants": false,
     "source": "annoeullin.fr"
@@ -971,7 +829,7 @@
     "key": "annoeullin",
     "lat": 50.52963,
     "lng": 2.93136,
-    "type": "fete",
+    "type": "vie",
     "prix": "",
     "enfants": false,
     "source": "annoeullin.fr"
@@ -989,7 +847,7 @@
     "key": "annoeullin",
     "lat": 50.52963,
     "lng": 2.93136,
-    "type": "fete",
+    "type": "vie",
     "prix": "",
     "enfants": false,
     "source": "annoeullin.fr"
@@ -1007,7 +865,7 @@
     "key": "annoeullin",
     "lat": 50.52733,
     "lng": 2.93088,
-    "type": "fete",
+    "type": "vie",
     "prix": "gratuit",
     "enfants": false,
     "source": "annoeullin.fr"
@@ -1081,7 +939,7 @@
     "key": "annoeullin",
     "lat": 50.52963,
     "lng": 2.93136,
-    "type": "fete",
+    "type": "vie",
     "prix": "gratuit",
     "enfants": true,
     "source": "annoeullin.fr"
@@ -1191,7 +1049,7 @@
     "key": "annoeullin",
     "lat": 50.52733,
     "lng": 2.93088,
-    "type": "fete",
+    "type": "vie",
     "prix": "gratuit",
     "enfants": false,
     "source": "annoeullin.fr"
@@ -1209,7 +1067,7 @@
     "key": "annoeullin",
     "lat": 50.52733,
     "lng": 2.93088,
-    "type": "fete",
+    "type": "vie",
     "prix": "gratuit",
     "enfants": false,
     "source": "annoeullin.fr"
@@ -1318,7 +1176,7 @@
     "key": "annoeullin",
     "lat": 50.52963,
     "lng": 2.93136,
-    "type": "fete",
+    "type": "vie",
     "prix": "",
     "enfants": false,
     "source": "annoeullin.fr",
@@ -1355,7 +1213,7 @@
     "key": "annoeullin",
     "lat": 50.52733,
     "lng": 2.93088,
-    "type": "fete",
+    "type": "vie",
     "prix": "",
     "enfants": false,
     "source": "annoeullin.fr"
@@ -1392,7 +1250,7 @@
     "key": "annoeullin",
     "lat": 50.52733,
     "lng": 2.93088,
-    "type": "fete",
+    "type": "vie",
     "prix": "gratuit",
     "enfants": false,
     "source": "annoeullin.fr"
@@ -1410,7 +1268,7 @@
     "key": "annoeullin",
     "lat": 50.52963,
     "lng": 2.93136,
-    "type": "fete",
+    "type": "vie",
     "prix": "",
     "enfants": false,
     "source": "annoeullin.fr"
@@ -1428,7 +1286,7 @@
     "key": "annoeullin",
     "lat": 50.52733,
     "lng": 2.93088,
-    "type": "fete",
+    "type": "vie",
     "prix": "gratuit",
     "enfants": false,
     "source": "annoeullin.fr"

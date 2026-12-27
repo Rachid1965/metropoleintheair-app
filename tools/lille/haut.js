@@ -69,10 +69,13 @@ window.itaLdraw=draw;
 window.itaAJ=function(j){var C=window.ITA_G.C,TR=window.ITA_G.TRAD,key={};function nz(s){return String(s||'').toLowerCase().replace(/œ/g,'oe').normalize('NFD').replace(/[^a-z0-9]/g,'')}
  for(var k in C)key[nz(C[k][0])]=k;
  return Promise.all(['annoeullin','roubaix','mel'].map(function(a){return fetch('/data/ajouts/'+a+'.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():[]}).catch(function(){return []})})).then(function(R){
-  var ev=[];[].concat.apply([],R).forEach(function(x){var c=key[nz(x.commune)];if(!c||typeof x.lat!=='number')return;var p='aj_'+nz(x.lieu||x.commune)+'_'+c;
+  var JR={dimanche:0,lundi:1,mardi:2,mercredi:3,jeudi:4,vendredi:5,samedi:6},t0=new Date();t0.setHours(0,0,0,0);function iso(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
+  /* rendez-vous récurrents ("rec":"mardi") : une ligne par jour sur 9 semaines glissantes */
+  var X=[];[].concat.apply([],R).forEach(function(x){if(!x||!x.rec){X.push(x);return}var js=[].concat(x.rec).map(function(v){return JR[String(v).toLowerCase()]}),st=new Date(x.d+'T00:00:00'),lim=new Date(t0);lim.setDate(lim.getDate()+63);var fin=x.fin?new Date(x.fin+'T00:00:00'):lim;for(var d=new Date(st>t0?st:t0);d<=lim&&d<=fin;d.setDate(d.getDate()+1))if(js.indexOf(d.getDay())>=0){var y={};for(var q in x)y[q]=x[q];y.d=iso(d);y.fin='';y.rec=null;X.push(y)}});
+  var ev=[];X.forEach(function(x){if(!x)return;var c=key[nz(x.commune)];if(!c||typeof x.lat!=='number')return;var p='aj_'+nz(x.lieu||x.commune)+'_'+c;
    if(!j.places[p])j.places[p]=[x.lieu||x.commune,c,x.lat,x.lng];
    if(x.de&&TR.de)TR.de[x.t]=x.de;if(x.es&&TR.es)TR.es[x.t]=x.es;
    var gr=/^(gratuit|entr[ée]e libre|acc[èe]s libre)/i.test(x.prix||'');
-   ev.push([x.d,x.h||'',x.t,p,x.prix||'',gr,!!x.enfants,x.type||'spec',0,x.fin&&x.fin!==x.d?x.fin:'',x.en||'',x.nl||x.en||''])});
+   ev.push([x.d,x.h||'',x.t,p,x.prix||'',gr,!!x.enfants,x.type==='vie'?'fete':(x.type||'spec'),0,x.fin&&x.fin!==x.d?x.fin:'',x.en||'',x.nl||x.en||''])});
   j.events=ev.concat(j.events||[]);return j}).catch(function(){return j})};
 })();
