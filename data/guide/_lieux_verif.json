@@ -24225,6 +24225,808 @@
    "score": 1.0,
    "etat": "ok",
    "sig": "Fira Gran Via|41.35687|2.12586"
+  },
+  "bc_lliuregr": {
+   "nom": "Teatre Lliure – Lliure de Gràcia",
+   "quartier": "gracia",
+   "point": [
+    41.402761,
+    2.156031
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Teatre Lliure",
+    41.370633,
+    2.157163,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 3574,
+   "score": 0.67,
+   "etat": "à vérifier",
+   "raison": "écart de plus de 3 km",
+   "sig": "Teatre Lliure – Lliure de Gràcia|41.40276|2.15603"
+  },
+  "bc_cat": {
+   "nom": "Centre Artesà Tradicionàrius (CAT)",
+   "quartier": "gracia",
+   "point": [
+    41.402556,
+    2.154436
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Centre Artesa Tradicionarius",
+    41.402534,
+    2.154522,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 8,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Centre Artesà Tradicionàrius (CAT)|41.40256|2.15444"
+  },
+  "bc_teatreneu": {
+   "nom": "Teatreneu",
+   "quartier": "gracia",
+   "point": [
+    41.40324,
+    2.158559
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Teatreneu",
+    41.40324,
+    2.158559,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Teatreneu|41.40324|2.15856"
+  },
+  "bc_verdi": {
+   "nom": "Cinemes Verdi",
+   "quartier": "gracia",
+   "point": [
+    41.404015,
+    2.156881
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Cinemes Montcada",
+    41.494827,
+    2.180575,
+    "photon",
+    "Montcada i Reixac"
+   ],
+   "ecart_m": 10289,
+   "score": 0.5,
+   "etat": "à vérifier",
+   "raison": "écart de plus de 3 km",
+   "sig": "Cinemes Verdi|41.40402|2.15688"
+  },
+  "bc_vicens": {
+   "nom": "Casa Vicens",
+   "quartier": "gracia",
+   "point": [
+    41.403506,
+    2.150625
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Casa Vicens",
+    41.403506,
+    2.150625,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Casa Vicens|41.40351|2.15062"
+  },
+  "bc_guell": {
+   "nom": "Park Güell",
+   "quartier": "gracia",
+   "point": [
+    41.413395,
+    2.153049
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Park Güell",
+    41.413395,
+    2.153049,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Park Güell|41.41340|2.15305"
+  },
+  "bc_llibertat": {
+   "nom": "Mercat de la Llibertat",
+   "quartier": "gracia",
+   "point": [
+    41.399862,
+    2.153485
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Mercat de la Llibertat",
+    41.399862,
+    2.153485,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Mercat de la Llibertat|41.39986|2.15348"
+  },
+  "bc_plvila": {
+   "nom": "Plaça de la Vila de Gràcia",
+   "quartier": "gracia",
+   "point": [
+    41.400224,
+    2.157576
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Plaça de la Vila de Gràcia",
+    41.400224,
+    2.157576,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Plaça de la Vila de Gràcia|41.40022|2.15758"
+  },
+  "bc_plsol": {
+   "nom": "Plaça del Sol",
+   "quartier": "gracia",
+   "point": [
+    41.401625,
+    2.156711
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Plaça del Sol",
+    41.401625,
+    2.156711,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Plaça del Sol|41.40163|2.15671"
+  },
+  "bc_lliuremj": {
+   "nom": "Teatre Lliure de Montjuïc (Sala Fabià Puigserver, Espai Lliure)",
+   "quartier": "montjuic",
+   "point": [
+    41.370633,
+    2.157163
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Teatre Lliure",
+    41.370633,
+    2.157163,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Teatre Lliure de Montjuïc (Sala Fabià Puigserver, Espai Lliure)|41.37063|2.15716"
+  },
+  "bc_salaapolo": {
+   "nom": "Sala Apolo",
+   "quartier": "montjuic",
+   "point": [
+    41.374391,
+    2.169561
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Sala Apolo",
+    41.374391,
+    2.169561,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Sala Apolo|41.37439|2.16956"
+  },
+  "bc_victoria": {
+   "nom": "Teatre Victòria",
+   "quartier": "montjuic",
+   "point": [
+    41.37481,
+    2.169262
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Teatre Victòria",
+    41.374803,
+    2.168743,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 43,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Teatre Victòria|41.37481|2.16926"
+  },
+  "bc_estadi": {
+   "nom": "Estadi Olímpic Lluís Companys",
+   "quartier": "montjuic",
+   "point": [
+    41.36472,
+    2.155645
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Estadi Olímpic Lluís Companys",
+    41.36472,
+    2.155645,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Estadi Olímpic Lluís Companys|41.36472|2.15564"
+  },
+  "bc_par62": {
+   "nom": "Paral·lel 62",
+   "quartier": "montjuic",
+   "point": [
+    41.375171,
+    2.169584
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Paral·lel 62",
+    41.375171,
+    2.169584,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Paral·lel 62|41.37517|2.16958"
+  },
+  "bc_condal": {
+   "nom": "Teatre Condal",
+   "quartier": "montjuic",
+   "point": [
+    41.374789,
+    2.164752
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Condal",
+    41.374789,
+    2.164752,
+    "nominatim",
+    ""
+   ],
+   "ecart_m": 0,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Teatre Condal|41.37479|2.16475"
+  },
+  "bc_poble": {
+   "nom": "Poble Espanyol",
+   "quartier": "montjuic",
+   "point": [
+    41.369553,
+    2.146762
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Poble Espanyol",
+    41.369441,
+    2.146997,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 23,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Poble Espanyol|41.36955|2.14676"
+  },
+  "bc_grec": {
+   "nom": "Teatre Grec",
+   "quartier": "montjuic",
+   "point": [
+    41.369508,
+    2.159655
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Teatre Grec",
+    41.369508,
+    2.159655,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Teatre Grec|41.36951|2.15965"
+  },
+  "bc_tapies": {
+   "nom": "Museu Tàpies (Fundació Antoni Tàpies)",
+   "quartier": "eixample",
+   "point": [
+    41.391554,
+    2.163775
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Museu Tàpies",
+    41.391622,
+    2.163664,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 12,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Museu Tàpies (Fundació Antoni Tàpies)|41.39155|2.16377"
+  },
+  "bc_coliseum": {
+   "nom": "Teatre Coliseum",
+   "quartier": "eixample",
+   "point": [
+    41.388316,
+    2.165992
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Teatre Coliseum",
+    41.388316,
+    2.165992,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Teatre Coliseum|41.38832|2.16599"
+  },
+  "bc_sagrada": {
+   "nom": "Basílica de la Sagrada Família",
+   "quartier": "eixample",
+   "point": [
+    41.403505,
+    2.174428
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Basilique de la Sagrada Família",
+    41.403505,
+    2.174428,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Basílica de la Sagrada Família|41.40351|2.17443"
+  },
+  "bc_batllo": {
+   "nom": "Casa Batlló",
+   "quartier": "eixample",
+   "point": [
+    41.391545,
+    2.164696
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Casa Batlló",
+    41.391545,
+    2.164696,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Casa Batlló|41.39155|2.16470"
+  },
+  "bc_pedrera": {
+   "nom": "Casa Milà – La Pedrera",
+   "quartier": "eixample",
+   "point": [
+    41.3954,
+    2.161762
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Casa Milà",
+    41.3954,
+    2.161762,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Casa Milà – La Pedrera|41.39540|2.16176"
+  },
+  "bc_palaurobert": {
+   "nom": "Palau Robert",
+   "quartier": "eixample",
+   "point": [
+    41.396075,
+    2.159364
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Palau Robert",
+    41.396075,
+    2.159364,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Palau Robert|41.39608|2.15936"
+  },
+  "bc_goya": {
+   "nom": "Teatre Goya",
+   "quartier": "ciutatvella",
+   "point": [
+    41.384087,
+    2.164267
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Teatre Goya",
+    41.384087,
+    2.164267,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Teatre Goya|41.38409|2.16427"
+  },
+  "bc_borras": {
+   "nom": "Teatre Borràs",
+   "quartier": "ciutatvella",
+   "point": [
+    41.388848,
+    2.17359
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Teatre Borràs",
+    41.388848,
+    2.17359,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Teatre Borràs|41.38885|2.17359"
+  },
+  "bc_maritim": {
+   "nom": "Museu Marítim de Barcelona",
+   "quartier": "ciutatvella",
+   "point": [
+    41.3755,
+    2.176427
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Museu Marítim de Barcelona",
+    41.3755,
+    2.176427,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Museu Marítim de Barcelona|41.37550|2.17643"
+  },
+  "bc_palauguell": {
+   "nom": "Palau Güell",
+   "quartier": "ciutatvella",
+   "point": [
+    41.378825,
+    2.174234
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Palau Güell",
+    41.378825,
+    2.174234,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Palau Güell|41.37882|2.17423"
+  },
+  "bc_filmoteca": {
+   "nom": "Filmoteca de Catalunya",
+   "quartier": "ciutatvella",
+   "point": [
+    41.378513,
+    2.170966
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Filmoteca de Catalunya",
+    41.378513,
+    2.170966,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Filmoteca de Catalunya|41.37851|2.17097"
+  },
+  "bc_jamboree": {
+   "nom": "Jamboree",
+   "quartier": "ciutatvella",
+   "point": [
+    41.379713,
+    2.175193
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Jamboree",
+    41.379713,
+    2.175193,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Jamboree|41.37971|2.17519"
+  },
+  "bc_mhc": {
+   "nom": "Museu d'Història de Catalunya",
+   "quartier": "ciutatvella",
+   "point": [
+    41.380817,
+    2.185869
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Museu d'Història de Catalunya",
+    41.380817,
+    2.185869,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Museu d'Història de Catalunya|41.38082|2.18587"
+  },
+  "bc_raval": {
+   "nom": "Teatre del Raval",
+   "quartier": "ciutatvella",
+   "point": [
+    41.379322,
+    2.165002
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Teatre del Raval",
+    41.379322,
+    2.165002,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Teatre del Raval|41.37932|2.16500"
+  },
+  "bc_moco": {
+   "nom": "Moco Museum Barcelona",
+   "quartier": "ciutatvella",
+   "point": [
+    41.384727,
+    2.181564
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Moco museum",
+    41.384727,
+    2.181564,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Moco Museum Barcelona|41.38473|2.18156"
+  },
+  "bc_platja": {
+   "nom": "Platja de la Barceloneta",
+   "quartier": "ciutatvella",
+   "point": [
+    41.379328,
+    2.192971
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Platja de la Barceloneta",
+    41.379328,
+    2.192971,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Platja de la Barceloneta|41.37933|2.19297"
+  },
+  "bc_beckett": {
+   "nom": "Sala Beckett – Obrador Internacional de Dramatúrgia",
+   "quartier": "poblenou",
+   "point": [
+    41.404734,
+    2.199453
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Sala Beckett",
+    41.404582,
+    2.19945,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 17,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Sala Beckett – Obrador Internacional de Dramatúrgia|41.40473|2.19945"
+  },
+  "bc_alianca": {
+   "nom": "L'Aliança del Poblenou",
+   "quartier": "poblenou",
+   "point": [
+    41.399857,
+    2.203357
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "L'Aliança del Poblenou",
+    41.399707,
+    2.203228,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 20,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "L'Aliança del Poblenou|41.39986|2.20336"
+  },
+  "bc_cosmocaixa": {
+   "nom": "CosmoCaixa",
+   "quartier": "sarria",
+   "point": [
+    41.412453,
+    2.131665
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Cosmocaixa",
+    41.412453,
+    2.131665,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "CosmoCaixa|41.41245|2.13166"
+  },
+  "bc_tibidabo": {
+   "nom": "Parc d'Atraccions Tibidabo",
+   "quartier": "sarria",
+   "point": [
+    41.423153,
+    2.119944
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Parc d'Atraccions Tibidabo",
+    41.423153,
+    2.119944,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Parc d'Atraccions Tibidabo|41.42315|2.11994"
+  },
+  "bc_laberint": {
+   "nom": "Parc del Laberint d'Horta",
+   "quartier": "horta",
+   "point": [
+    41.440006,
+    2.14545
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Parc del Laberint d'Horta",
+    41.440006,
+    2.14545,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Parc del Laberint d'Horta|41.44001|2.14545"
+  },
+  "bc_rovira": {
+   "nom": "Turó de la Rovira (Búnquers del Carmel)",
+   "quartier": "horta",
+   "point": [
+    41.419262,
+    2.161542
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Turó de la Rovira",
+    41.419262,
+    2.161542,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Turó de la Rovira (Búnquers del Carmel)|41.41926|2.16154"
+  },
+  "bc_palaublaugrana": {
+   "nom": "Palau Blaugrana",
+   "quartier": "lescorts",
+   "point": [
+    41.380032,
+    2.120089
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Palau Blaugrana",
+    41.380032,
+    2.120089,
+    "photon",
+    "Barcelone"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Palau Blaugrana|41.38003|2.12009"
   }
  },
  "madrid": {
