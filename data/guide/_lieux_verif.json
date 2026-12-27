@@ -22453,8 +22453,8 @@
    "nom": "Port Lympia",
    "quartier": "port",
    "point": [
-    43.694158,
-    7.284552
+    43.698175,
+    7.285229
    ],
    "vu": "2026-12-27",
    "osm": [
@@ -22466,9 +22466,13 @@
    ],
    "ecart_m": 460,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "nom trop courant",
-   "sig": "Port Lympia|43.69416|7.28455"
+   "etat": "corrigé",
+   "raison": "vérifié à la main (2026-12-27) : Port de Nice (Port Lympia), 06300 Nice (point d'itinéraire de explorenicecotedazur.com, office de tourisme ; OSM à 70 m)",
+   "sig": "Port Lympia|43.69818|7.28523",
+   "ancien": [
+    43.694158,
+    7.284552
+   ]
   },
   "ni_promenade": {
    "nom": "Promenade des Anglais (quai des États-Unis)",

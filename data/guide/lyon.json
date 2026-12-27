@@ -1,5 +1,7 @@
 {"C":{"presquile":["Presqu'île",45.76,4.834],"vieux":["Vieux-Lyon",45.7625,4.824],"partdieu":["Part-Dieu",45.761,4.856],"confluence":["Confluence – Gerland",45.737,4.819],"monplaisir":["Monplaisir",45.745,4.87],"villeurbanne":["Villeurbanne",45.77,4.883],"vaulx":["Vaulx-en-Velin",45.779,4.921],"decines":["Décines",45.764,4.98]},
 "P":{"ouest_decines":["Théâtre à l'Ouest", "decines", 45.76826, 4.9798],
+"renaissance":["Théâtre de la Renaissance", "confluence", 45.716432, 4.810701],
+"basilique":["Basilique Notre-Dame de Fourvière", "vieux", 45.761915, 4.822541],
 "toboggan":["Le Toboggan", "decines", 45.768904, 4.955836],
 "kraspek":["Kraspek Myzik","presquile",45.77129,4.83578],
 "thoubout":["À Thou Bout d'Chant","presquile",45.770221,4.836458],
@@ -1218,7 +1220,19 @@
 ["2027-02-20", "", "Primitive Ring", "periscope", "8 à 16 €", 0, 0, "spec", 0, "", "Primitive Ring", "Primitive Ring"],
 ["2027-03-04", "", "Mopcut feat. MC Dälek", "periscope", "8 à 16 €", 0, 0, "spec", 0, "", "Mopcut feat. MC Dälek", "Mopcut feat. MC Dälek"],
 ["2027-03-09", "", "Blumi + Jonathan Personne", "periscope", "8 à 16 €", 0, 0, "spec", 0, "", "Blumi + Jonathan Personne", "Blumi + Jonathan Personne"],
-["2027-03-31", "", "Ak'chamel (festival Rage Sacrée)", "periscope", "8 à 16 €", 0, 0, "spec", 0, "", "Ak'chamel (Rage Sacrée festival)", "Ak'chamel (festival Rage Sacrée)"]
+["2027-03-31", "", "Ak'chamel (festival Rage Sacrée)", "periscope", "8 à 16 €", 0, 0, "spec", 0, "", "Ak'chamel (Rage Sacrée festival)", "Ak'chamel (festival Rage Sacrée)"],
+["2027-01-09", "19:00", "« Octet » de Dave Malloy (théâtre musical a cappella)", "renaissance", "6 à 30 €", 0, 0, "spec", 0, "", "\"Octet\" by Dave Malloy (a cappella musical theatre)", "‘Octet’ van Dave Malloy (a-capellamuziektheater)"],
+["2027-01-14", "19:00", "« Bloom Again », Yuval Pick – Cie Lignes Sauvages (danse)", "renaissance", "6 à 30 €", 0, 0, "spec", 0, "", "\"Bloom Again\", Yuval Pick – Cie Lignes Sauvages (dance)", "‘Bloom Again’, Yuval Pick – Cie Lignes Sauvages (dans)"],
+["2027-01-15", "20:00", "« Bloom Again », Yuval Pick – Cie Lignes Sauvages (danse)", "renaissance", "6 à 30 €", 0, 0, "spec", 0, "", "\"Bloom Again\", Yuval Pick – Cie Lignes Sauvages (dance)", "‘Bloom Again’, Yuval Pick – Cie Lignes Sauvages (dans)"],
+["2027-01-14", "20:30", "Le Requiem de Mozart par le Conservatoire de Lyon (150 artistes)", "basilique", "voir site", 0, 0, "spec", 0, "", "Mozart's Requiem by the Conservatoire de Lyon (150 performers)", "Requiem van Mozart door het Conservatoire de Lyon (150 artiesten)"],
+["2027-01-15", "20:30", "Le Requiem de Mozart par le Conservatoire de Lyon (150 artistes)", "basilique", "voir site", 0, 0, "spec", 0, "", "Mozart's Requiem by the Conservatoire de Lyon (150 performers)", "Requiem van Mozart door het Conservatoire de Lyon (150 artiesten)"],
+["2027-01-19", "19:00", "« Radio Cabaret », Noémi Boutin et Samuel Achache (théâtre musical)", "renaissance", "6 à 30 €", 0, 0, "spec", 0, "", "\"Radio Cabaret\", Noémi Boutin and Samuel Achache (musical theatre)", "‘Radio Cabaret’, Noémi Boutin en Samuel Achache (muziektheater)"],
+["2027-01-20", "20:00", "« Radio Cabaret », Noémi Boutin et Samuel Achache (théâtre musical)", "renaissance", "6 à 30 €", 0, 0, "spec", 0, "", "\"Radio Cabaret\", Noémi Boutin and Samuel Achache (musical theatre)", "‘Radio Cabaret’, Noémi Boutin en Samuel Achache (muziektheater)"],
+["2027-01-23", "18:00", "« Un flocon dans ma gorge », Compagnie Jabberwock (théâtre et musique)", "renaissance", "6 à 30 €", 0, 0, "spec", 0, "", "\"Un flocon dans ma gorge\", Compagnie Jabberwock (theatre and music)", "‘Un flocon dans ma gorge’, Compagnie Jabberwock (theater en muziek)"],
+["2027-02-02", "19:00", "« La Sœur de Jésus-Christ » d'Oscar De Summa (théâtre)", "renaissance", "6 à 30 €", 0, 0, "spec", 0, "", "\"La Sœur de Jésus-Christ\" by Oscar De Summa (theatre)", "‘La Sœur de Jésus-Christ’ van Oscar De Summa (theater)"],
+["2027-03-23", "19:00", "« Paradoxal », Marien Tillet – Le Cri de l'Armoire (récit)", "renaissance", "6 à 30 €", 0, 0, "spec", 0, "", "\"Paradoxal\", Marien Tillet – Le Cri de l'Armoire (storytelling)", "‘Paradoxal’, Marien Tillet – Le Cri de l'Armoire (vertelvoorstelling)"],
+["2027-04-01", "19:00", "« Juste une mise au point », Big Up Compagnie (festival Au fil d'Avril)", "renaissance", "6 à 30 €", 0, 0, "spec", 0, "", "\"Juste une mise au point\", Big Up Compagnie (Au fil d'Avril festival)", "‘Juste une mise au point’, Big Up Compagnie (festival Au fil d'Avril)"],
+["2027-04-08", "19:00", "« Les Misérables », Compagnie Karyatides (théâtre d'objets)", "renaissance", "6 à 30 €", 0, 0, "spec", 0, "", "\"Les Misérables\", Compagnie Karyatides (object theatre)", "‘Les Misérables’, Compagnie Karyatides (objecttheater)"]
 ],
 "K":[
 ["Marché de Noël : une centaine de chalets","carnot","jusqu'au 24/12 · lun.–jeu. 11 h – 20 h, ven. 11 h – 22 h, sam. 10 h 30 – 22 h, dim. 10 h 30 – 20 h","entrée libre",1,1,"fete",0,"2026-12-24"],

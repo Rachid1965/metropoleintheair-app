@@ -233,7 +233,7 @@
  },
  {
   "d": "2027-01-15",
-  "h": "",
+  "h": "20:00",
   "t": "Les parents viennent de Mars, les enfants du McDo… chez maman – humour",
   "en": "Les parents viennent de Mars, les enfants du McDo… chez maman – comedy",
   "nl": "Les parents viennent de Mars, les enfants du McDo… chez maman – humor",
@@ -247,7 +247,7 @@
   "type": "spec",
   "prix": "",
   "enfants": false,
-  "source": "jds.fr"
+  "source": "jds.fr ; billetreduc.com (heure)"
  },
  {
   "d": "2027-01-15",
