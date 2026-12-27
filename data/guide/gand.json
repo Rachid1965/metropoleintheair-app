@@ -1,0 +1,2142 @@
+{
+ "C": {
+  "centre": [
+   "Centre historique – Graslei, Korenmarkt, Saint-Bavon",
+   51.054,
+   3.7225
+  ],
+  "patershol": [
+   "Patershol – Gravensteen, Vrijdagmarkt",
+   51.0575,
+   3.724
+  ],
+  "kouter": [
+   "Kouter – Zuid, quartier des arts",
+   51.0485,
+   3.726
+  ],
+  "stpieters": [
+   "Sint-Pieters – Vooruit, gare Gent-Sint-Pieters",
+   51.041,
+   3.72
+  ],
+  "citadel": [
+   "Citadelpark – S.M.A.K., MSK",
+   51.038,
+   3.7215
+  ],
+  "bijloke": [
+   "Bijloke – STAM",
+   51.044,
+   3.7175
+  ],
+  "dampoort": [
+   "Nord – Dampoort, Oude Dokken, Sint-Amandsberg",
+   51.063,
+   3.733
+  ],
+  "ledeberg": [
+   "Ledeberg – Gentbrugge",
+   51.035,
+   3.748
+  ],
+  "stade": [
+   "Sud-ouest – Planet Group Arena, Flanders Expo, Blaarmeersen",
+   51.03,
+   3.705
+  ]
+ },
+ "P": {
+  "ga_gent": [
+   "Gand – plusieurs lieux du centre",
+   "centre",
+   51.0543,
+   3.725
+  ],
+  "ga_sintbaafs": [
+   "Cathédrale Saint-Bavon (Sint-Baafskathedraal)",
+   "centre",
+   51.052979,
+   3.727161
+  ],
+  "ga_belfort": [
+   "Beffroi de Gand (Belfort)",
+   "centre",
+   51.053629,
+   3.724675
+  ],
+  "ga_stadshal": [
+   "Stadshal (halle municipale)",
+   "centre",
+   51.05401,
+   3.724379
+  ],
+  "ga_braun": [
+   "Emile Braunplein",
+   "centre",
+   51.053739,
+   3.724632
+  ],
+  "ga_korenmarkt": [
+   "Korenmarkt",
+   "centre",
+   51.054656,
+   3.721915
+  ],
+  "ga_graslei": [
+   "Graslei",
+   "centre",
+   51.054814,
+   3.720771
+  ],
+  "ga_sintniklaas": [
+   "Église Saint-Nicolas (Sint-Niklaaskerk)",
+   "centre",
+   51.053979,
+   3.722886
+  ],
+  "ga_stadhuis": [
+   "Hôtel de ville de Gand",
+   "centre",
+   51.054527,
+   3.725274
+  ],
+  "ga_sintmichiels": [
+   "Église Saint-Michel (Sint-Michielskerk)",
+   "centre",
+   51.053499,
+   3.719815
+  ],
+  "ga_sintmichielsplein": [
+   "Sint-Michielsplein",
+   "centre",
+   51.053393,
+   3.71924
+  ],
+  "ga_groentenmarkt": [
+   "Groentenmarkt",
+   "centre",
+   51.055849,
+   3.722214
+  ],
+  "ga_ajuinlei": [
+   "Ajuinlei (marché aux livres)",
+   "centre",
+   51.051391,
+   3.720316
+  ],
+  "ga_sphinx": [
+   "Sphinx Cinema",
+   "centre",
+   51.053729,
+   3.721596
+  ],
+  "ga_gravensteen": [
+   "Gravensteen (château des Comtes)",
+   "patershol",
+   51.057181,
+   3.720765
+  ],
+  "ga_vrijdagmarkt": [
+   "Vrijdagmarkt",
+   "patershol",
+   51.057155,
+   3.72617
+  ],
+  "ga_alijn": [
+   "Huis van Alijn",
+   "patershol",
+   51.057556,
+   3.723452
+  ],
+  "ga_designmuseum": [
+   "Design Museum Gent",
+   "patershol",
+   51.055743,
+   3.719759
+  ],
+  "ga_industrie": [
+   "Industriemuseum",
+   "patershol",
+   51.05938,
+   3.729154
+  ],
+  "ga_caermers": [
+   "Caermersklooster",
+   "patershol",
+   51.058584,
+   3.722329
+  ],
+  "ga_tinnenpot": [
+   "Tinnenpot",
+   "patershol",
+   51.058208,
+   3.717808
+  ],
+  "ga_sintjacobs": [
+   "Église Saint-Jacques (Sint-Jacobskerk)",
+   "patershol",
+   51.056547,
+   3.727646
+  ],
+  "ga_oudebeestenmarkt": [
+   "Oude Beestenmarkt",
+   "patershol",
+   51.054282,
+   3.731467
+  ],
+  "ga_portusganda": [
+   "Portus Ganda – Voorhoutkaai",
+   "patershol",
+   51.054787,
+   3.734979
+  ],
+  "ga_campo": [
+   "CAMPO Nieuwpoort",
+   "patershol",
+   51.056207,
+   3.729983
+  ],
+  "ga_kopergietery": [
+   "De Kopergietery",
+   "dampoort",
+   51.059542,
+   3.732409
+  ],
+  "ga_kouter": [
+   "Kouter",
+   "kouter",
+   51.050241,
+   3.723831
+  ],
+  "ga_opera": [
+   "Opera Gent",
+   "kouter",
+   51.049533,
+   3.721913
+  ],
+  "ga_handelsbeurs": [
+   "Handelsbeurs Concertzaal",
+   "kouter",
+   51.049565,
+   3.723223
+  ],
+  "ga_capitole": [
+   "Capitole Gent",
+   "kouter",
+   51.048111,
+   3.73214
+  ],
+  "ga_boekentoren": [
+   "Boekentoren (tour des livres)",
+   "kouter",
+   51.044958,
+   3.725419
+  ],
+  "ga_sterrenwacht": [
+   "Observatoire populaire Armand Pien",
+   "kouter",
+   51.045614,
+   3.724387
+  ],
+  "ga_wintercircus": [
+   "Wintercircus",
+   "kouter",
+   51.048406,
+   3.728028
+  ],
+  "ga_studioskoop": [
+   "Studio Skoop",
+   "kouter",
+   51.048783,
+   3.733907
+  ],
+  "ga_vooruit": [
+   "Viernulvier (Vooruit)",
+   "stpieters",
+   51.047576,
+   3.727293
+  ],
+  "ga_sintpieters": [
+   "Sint-Pietersplein",
+   "stpieters",
+   51.042566,
+   3.725878
+  ],
+  "ga_abdij": [
+   "Abbaye Saint-Pierre (Sint-Pietersabdij)",
+   "stpieters",
+   51.041775,
+   3.727438
+  ],
+  "ga_mariahendrika": [
+   "Gare Gent-Sint-Pieters",
+   "stpieters",
+   51.036095,
+   3.710805
+  ],
+  "ga_zebrastraat": [
+   "Zebrastraat",
+   "stpieters",
+   51.040082,
+   3.734082
+  ],
+  "ga_smak": [
+   "S.M.A.K. (musée municipal d'art actuel)",
+   "citadel",
+   51.038432,
+   3.723084
+  ],
+  "ga_msk": [
+   "MSK – musée des Beaux-Arts de Gand",
+   "citadel",
+   51.037975,
+   3.724244
+  ],
+  "ga_icc": [
+   "ICC Gent",
+   "citadel",
+   51.037106,
+   3.721011
+  ],
+  "ga_citadelpark": [
+   "Citadelpark",
+   "citadel",
+   51.038131,
+   3.718496
+  ],
+  "ga_gum": [
+   "GUM – musée de l'université de Gand",
+   "citadel",
+   51.035932,
+   3.7233
+  ],
+  "ga_plantentuin": [
+   "Jardin botanique de l'université (Plantentuin)",
+   "citadel",
+   51.035359,
+   3.722534
+  ],
+  "ga_bijloke": [
+   "Muziekcentrum De Bijloke",
+   "bijloke",
+   51.045095,
+   3.718715
+  ],
+  "ga_stam": [
+   "STAM – musée de la ville de Gand",
+   "bijloke",
+   51.043967,
+   3.717372
+  ],
+  "ga_bijlokesite": [
+   "Site de la Bijloke",
+   "bijloke",
+   51.04396,
+   3.719935
+  ],
+  "ga_dok": [
+   "DOK Brewing Company",
+   "dampoort",
+   51.065774,
+   3.731968
+  ],
+  "ga_baafsabdij": [
+   "Abbaye Saint-Bavon (Sint-Baafsabdij)",
+   "dampoort",
+   51.053914,
+   3.736288
+  ],
+  "ga_guislain": [
+   "Museum Dr. Guislain",
+   "dampoort",
+   51.066851,
+   3.703321
+  ],
+  "ga_vanbeveren": [
+   "Van Beverenplein",
+   "dampoort",
+   51.072691,
+   3.710119
+  ],
+  "ga_ledebergplein": [
+   "Ledebergplein",
+   "ledeberg",
+   51.037191,
+   3.741751
+  ],
+  "ga_arsenaal": [
+   "Site de l'Arsenaal",
+   "ledeberg",
+   51.030861,
+   3.757107
+  ],
+  "ga_planetarena": [
+   "Planet Group Arena (KAA Gent)",
+   "stade",
+   51.016075,
+   3.732526
+  ],
+  "ga_topsporthal": [
+   "Topsporthal Vlaanderen",
+   "stade",
+   51.048989,
+   3.685363
+  ],
+  "ga_blaarmeersen": [
+   "Blaarmeersen",
+   "stade",
+   51.045551,
+   3.686411
+  ],
+  "ga_flandersexpo": [
+   "Flanders Expo",
+   "stade",
+   51.026821,
+   3.692025
+  ],
+  "ga_ntgent": [
+   "NTGent Schouwburg",
+   "centre",
+   51.053858,
+   3.726042
+  ],
+  "ga_arca": [
+   "NTGent Arca",
+   "patershol",
+   51.057429,
+   3.719768
+  ],
+  "ga_kunsthal": [
+   "Kunsthal Gent",
+   "patershol",
+   51.058782,
+   3.721777
+  ],
+  "ga_kuipke": [
+   "Vélodrome 't Kuipke",
+   "citadel",
+   51.03875,
+   3.720769
+  ],
+  "ga_oudedokken": [
+   "Oude Dokken (Handelsdok)",
+   "dampoort",
+   51.067459,
+   3.73419
+  ],
+  "ga_sintbaafsplein": [
+   "Sint-Baafsplein",
+   "centre",
+   51.053328,
+   3.726063
+  ],
+  "ga_korenlei": [
+   "Korenlei",
+   "centre",
+   51.05474,
+   3.720107
+  ]
+ },
+ "E": [
+  [
+   "2026-12-27",
+   "14:00",
+   "101 Dalmatiens, la comédie musicale (en néerlandais)",
+   "ga_capitole",
+   "",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "101 Dalmatians, the musical (in Dutch)",
+   "101 Dalmatiërs, de musical"
+  ],
+  [
+   "2026-12-27",
+   "19:30",
+   "101 Dalmatiens, la comédie musicale (en néerlandais)",
+   "ga_capitole",
+   "",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "101 Dalmatians, the musical (in Dutch)",
+   "101 Dalmatiërs, de musical"
+  ],
+  [
+   "2026-12-28",
+   "19:30",
+   "101 Dalmatiens, la comédie musicale (en néerlandais)",
+   "ga_capitole",
+   "",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "101 Dalmatians, the musical (in Dutch)",
+   "101 Dalmatiërs, de musical"
+  ],
+  [
+   "2026-12-29",
+   "19:30",
+   "101 Dalmatiens, la comédie musicale (en néerlandais)",
+   "ga_capitole",
+   "",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "101 Dalmatians, the musical (in Dutch)",
+   "101 Dalmatiërs, de musical"
+  ],
+  [
+   "2026-12-30",
+   "19:30",
+   "101 Dalmatiens, la comédie musicale (en néerlandais)",
+   "ga_capitole",
+   "",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "101 Dalmatians, the musical (in Dutch)",
+   "101 Dalmatiërs, de musical"
+  ],
+  [
+   "2026-12-31",
+   "23:00",
+   "Feu d'artifice du Nouvel An (à minuit, rendez-vous dès 23 h)",
+   "ga_portusganda",
+   "",
+   0,
+   1,
+   "fete",
+   0,
+   "",
+   "New Year fireworks (at midnight, gather from 11 pm)",
+   "Nieuwjaarsvuurwerk (om middernacht, verzamelen vanaf 23 uur)"
+  ],
+  [
+   "2027-01-02",
+   "15:00",
+   "101 Dalmatiens, la comédie musicale (en néerlandais)",
+   "ga_capitole",
+   "",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "101 Dalmatians, the musical (in Dutch)",
+   "101 Dalmatiërs, de musical"
+  ],
+  [
+   "2027-01-02",
+   "20:00",
+   "101 Dalmatiens, la comédie musicale (en néerlandais)",
+   "ga_capitole",
+   "",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "101 Dalmatians, the musical (in Dutch)",
+   "101 Dalmatiërs, de musical"
+  ],
+  [
+   "2027-01-03",
+   "12:00",
+   "101 Dalmatiens, la comédie musicale (en néerlandais)",
+   "ga_capitole",
+   "",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "101 Dalmatians, the musical (in Dutch)",
+   "101 Dalmatiërs, de musical"
+  ],
+  [
+   "2027-01-03",
+   "16:00",
+   "101 Dalmatiens, la comédie musicale (en néerlandais)",
+   "ga_capitole",
+   "",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "101 Dalmatians, the musical (in Dutch)",
+   "101 Dalmatiërs, de musical"
+  ],
+  [
+   "2027-01-09",
+   "19:00",
+   "Casse-Noisette (ballet)",
+   "ga_capitole",
+   "",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "The Nutcracker (ballet)",
+   "De Notenkraker (ballet)"
+  ],
+  [
+   "2027-01-15",
+   "20:00",
+   "De Mens Late Night (concert)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "De Mens Late Night (concert)",
+   "De Mens Late Night (concert)"
+  ],
+  [
+   "2027-01-17",
+   "",
+   "K-Pop Superstars (spectacle de K-pop)",
+   "ga_capitole",
+   "",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "K-Pop Superstars (K-pop show)",
+   "K-Pop Superstars (K-popshow)"
+  ],
+  [
+   "2027-01-20",
+   "",
+   "Tamza / Monty – « Hoe zeg je kom terug? » (théâtre documentaire)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Tamza / Monty – Hoe zeg je kom terug? (documentary theatre)",
+   "Tamza / Monty – Hoe zeg je 'kom terug'? (documentair theater)"
+  ],
+  [
+   "2027-01-20",
+   "20:00",
+   "Alexander Vantournhout – « Nimble » (danse)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Alexander Vantournhout – Nimble (dance)",
+   "Alexander Vantournhout – Nimble (dans)"
+  ],
+  [
+   "2027-01-21",
+   "",
+   "Tamza / Monty – « Hoe zeg je kom terug? » (théâtre documentaire)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Tamza / Monty – Hoe zeg je kom terug? (documentary theatre)",
+   "Tamza / Monty – Hoe zeg je 'kom terug'? (documentair theater)"
+  ],
+  [
+   "2027-01-21",
+   "20:00",
+   "Alexander Vantournhout – « Nimble » (danse)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Alexander Vantournhout – Nimble (dance)",
+   "Alexander Vantournhout – Nimble (dans)"
+  ],
+  [
+   "2027-01-22",
+   "20:00",
+   "Alexander Vantournhout – « Nimble » (danse)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Alexander Vantournhout – Nimble (dance)",
+   "Alexander Vantournhout – Nimble (dans)"
+  ],
+  [
+   "2027-01-26",
+   "19:30",
+   "Uitgelezen : club de lecture de Ruth Joos (en néerlandais)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Uitgelezen: Ruth Joos's book club (in Dutch)",
+   "Uitgelezen: boekenclub met Ruth Joos"
+  ],
+  [
+   "2027-02-07",
+   "20:15",
+   "Brussels Philharmonic : Mahler, Symphonie n° 9 (direction Kazushi Ono)",
+   "ga_bijloke",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Brussels Philharmonic: Mahler, Symphony No. 9 (conductor Kazushi Ono)",
+   "Brussels Philharmonic: Mahler, Symfonie nr. 9 (dirigent Kazushi Ono)"
+  ],
+  [
+   "2027-02-12",
+   "20:00",
+   "Jaha Koo – « Cuckoo » (théâtre)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Jaha Koo – Cuckoo (theatre)",
+   "Jaha Koo – Cuckoo (theater)"
+  ],
+  [
+   "2027-02-17",
+   "",
+   "Alberto Cortés – « El Corazón de Ester » (théâtre)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Alberto Cortés – El Corazón de Ester (theatre)",
+   "Alberto Cortés – El Corazón de Ester (theater)"
+  ],
+  [
+   "2027-02-18",
+   "",
+   "Alberto Cortés – « El Corazón de Ester » (théâtre)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Alberto Cortés – El Corazón de Ester (theatre)",
+   "Alberto Cortés – El Corazón de Ester (theater)"
+  ],
+  [
+   "2027-02-19",
+   "22:00",
+   "Full Circle Ghent : festival de nuit dans 35 lieux (jusqu'à 6 h)",
+   "ga_gent",
+   "dès 32,50 €",
+   0,
+   0,
+   "fete",
+   0,
+   "",
+   "Full Circle Ghent: night festival in 35 venues (until 6 am)",
+   "Full Circle Ghent: nachtfestival in 35 locaties (tot 6 uur)"
+  ],
+  [
+   "2027-02-19",
+   "23:00",
+   "Carolina Mendonça & Catalina Insignares – « useless land » (performance de nuit, jusqu'à 8 h 30)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Carolina Mendonça & Catalina Insignares – useless land (overnight performance, until 8:30 am)",
+   "Carolina Mendonça & Catalina Insignares – useless land (nachtvoorstelling, tot 8.30 uur)"
+  ],
+  [
+   "2027-02-20",
+   "22:00",
+   "Full Circle Ghent : festival de nuit dans 35 lieux (jusqu'à 6 h)",
+   "ga_gent",
+   "dès 32,50 €",
+   0,
+   0,
+   "fete",
+   0,
+   "",
+   "Full Circle Ghent: night festival in 35 venues (until 6 am)",
+   "Full Circle Ghent: nachtfestival in 35 locaties (tot 6 uur)"
+  ],
+  [
+   "2027-02-20",
+   "23:00",
+   "Carolina Mendonça & Catalina Insignares – « useless land » (performance de nuit, jusqu'à 8 h 30)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Carolina Mendonça & Catalina Insignares – useless land (overnight performance, until 8:30 am)",
+   "Carolina Mendonça & Catalina Insignares – useless land (nachtvoorstelling, tot 8.30 uur)"
+  ],
+  [
+   "2027-02-23",
+   "19:30",
+   "Uitgelezen : club de lecture de Ruth Joos (en néerlandais)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Uitgelezen: Ruth Joos's book club (in Dutch)",
+   "Uitgelezen: boekenclub met Ruth Joos"
+  ],
+  [
+   "2027-02-25",
+   "20:00",
+   "Christos Papadopoulos – « My Fierce Ignorant Step » (danse)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Christos Papadopoulos – My Fierce Ignorant Step (dance)",
+   "Christos Papadopoulos – My Fierce Ignorant Step (dans)"
+  ],
+  [
+   "2027-02-27",
+   "",
+   "Course cycliste Omloop Het Nieuwsblad",
+   "ga_gent",
+   "",
+   1,
+   0,
+   "sport",
+   0,
+   "",
+   "Omloop Het Nieuwsblad cycle race",
+   "Wielerwedstrijd Omloop Het Nieuwsblad"
+  ],
+  [
+   "2027-02-27",
+   "",
+   "Foire de la mi-carême (Halfvastenfoor), plus de 80 attractions",
+   "ga_sintpieters",
+   "",
+   0,
+   1,
+   "fete",
+   0,
+   "2027-03-21",
+   "Mid-Lent fun fair (Halfvastenfoor), over 80 rides",
+   "Halfvastenfoor, meer dan 80 attracties"
+  ],
+  [
+   "2027-03-03",
+   "",
+   "Jesse Vandamme & Lucie Plasschaert – « Silver Plate » (théâtre, d'après Sylvia Plath)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Jesse Vandamme & Lucie Plasschaert – Silver Plate (theatre, after Sylvia Plath)",
+   "Jesse Vandamme & Lucie Plasschaert – Silver Plate (theater, naar Sylvia Plath)"
+  ],
+  [
+   "2027-03-04",
+   "",
+   "Jesse Vandamme & Lucie Plasschaert – « Silver Plate » (théâtre, d'après Sylvia Plath)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Jesse Vandamme & Lucie Plasschaert – Silver Plate (theatre, after Sylvia Plath)",
+   "Jesse Vandamme & Lucie Plasschaert – Silver Plate (theater, naar Sylvia Plath)"
+  ],
+  [
+   "2027-03-04",
+   "20:00",
+   "« The Music of Ennio Morricone – 60 Years » (musiques de films)",
+   "ga_capitole",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "The Music of Ennio Morricone – 60 Years (film music)",
+   "The Music of Ennio Morricone – 60 Years (filmmuziek)"
+  ],
+  [
+   "2027-03-05",
+   "",
+   "Jesse Vandamme & Lucie Plasschaert – « Silver Plate » (théâtre, d'après Sylvia Plath)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Jesse Vandamme & Lucie Plasschaert – Silver Plate (theatre, after Sylvia Plath)",
+   "Jesse Vandamme & Lucie Plasschaert – Silver Plate (theater, naar Sylvia Plath)"
+  ],
+  [
+   "2027-03-06",
+   "",
+   "Jesse Vandamme & Lucie Plasschaert – « Silver Plate » (théâtre, d'après Sylvia Plath)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Jesse Vandamme & Lucie Plasschaert – Silver Plate (theatre, after Sylvia Plath)",
+   "Jesse Vandamme & Lucie Plasschaert – Silver Plate (theater, naar Sylvia Plath)"
+  ],
+  [
+   "2027-03-10",
+   "",
+   "Louis Janssens / Toneelhuis – « Amour » (danse-théâtre)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Louis Janssens / Toneelhuis – Amour (dance theatre)",
+   "Louis Janssens / Toneelhuis – Amour (danstheater)"
+  ],
+  [
+   "2027-03-11",
+   "",
+   "Louis Janssens / Toneelhuis – « Amour » (danse-théâtre)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Louis Janssens / Toneelhuis – Amour (dance theatre)",
+   "Louis Janssens / Toneelhuis – Amour (danstheater)"
+  ],
+  [
+   "2027-03-13",
+   "20:00",
+   "Bilal El Had – « Ch'ttahh » (danse)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Bilal El Had – Ch'ttahh (dance)",
+   "Bilal El Had – Ch'ttahh (dans)"
+  ],
+  [
+   "2027-03-17",
+   "",
+   "Julia Masli – « ha ha ha ha ha ha ha » (clown)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Julia Masli – ha ha ha ha ha ha ha (clowning)",
+   "Julia Masli – ha ha ha ha ha ha ha (clownerie)"
+  ],
+  [
+   "2027-03-18",
+   "",
+   "Julia Masli – « ha ha ha ha ha ha ha » (clown)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Julia Masli – ha ha ha ha ha ha ha (clowning)",
+   "Julia Masli – ha ha ha ha ha ha ha (clownerie)"
+  ],
+  [
+   "2027-03-18",
+   "",
+   "Badaff",
+   "ga_arsenaal",
+   "",
+   0,
+   0,
+   "fete",
+   0,
+   "",
+   "Badaff",
+   "Badaff"
+  ],
+  [
+   "2027-03-18",
+   "20:00",
+   "Anne Teresa De Keersmaeker / Rosas – « GLA55 » (danse, musique de Philip Glass)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Anne Teresa De Keersmaeker / Rosas – GLA55 (dance, music by Philip Glass)",
+   "Anne Teresa De Keersmaeker / Rosas – GLA55 (dans, muziek van Philip Glass)"
+  ],
+  [
+   "2027-03-19",
+   "",
+   "Badaff",
+   "ga_arsenaal",
+   "",
+   0,
+   0,
+   "fete",
+   0,
+   "",
+   "Badaff",
+   "Badaff"
+  ],
+  [
+   "2027-03-19",
+   "20:00",
+   "Anne Teresa De Keersmaeker / Rosas – « GLA55 » (danse, musique de Philip Glass)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Anne Teresa De Keersmaeker / Rosas – GLA55 (dance, music by Philip Glass)",
+   "Anne Teresa De Keersmaeker / Rosas – GLA55 (dans, muziek van Philip Glass)"
+  ],
+  [
+   "2027-03-19",
+   "20:00",
+   "Clara Furey – « For My Companions » (danse)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Clara Furey – For My Companions (dance)",
+   "Clara Furey – For My Companions (dans)"
+  ],
+  [
+   "2027-03-20",
+   "",
+   "Badaff",
+   "ga_arsenaal",
+   "",
+   0,
+   0,
+   "fete",
+   0,
+   "",
+   "Badaff",
+   "Badaff"
+  ],
+  [
+   "2027-03-20",
+   "20:00",
+   "Anne Teresa De Keersmaeker / Rosas – « GLA55 » (danse, musique de Philip Glass)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Anne Teresa De Keersmaeker / Rosas – GLA55 (dance, music by Philip Glass)",
+   "Anne Teresa De Keersmaeker / Rosas – GLA55 (dans, muziek van Philip Glass)"
+  ],
+  [
+   "2027-03-20",
+   "20:00",
+   "Clara Furey – « For My Companions » (danse)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Clara Furey – For My Companions (dance)",
+   "Clara Furey – For My Companions (dans)"
+  ],
+  [
+   "2027-03-21",
+   "",
+   "Badaff",
+   "ga_arsenaal",
+   "",
+   0,
+   0,
+   "fete",
+   0,
+   "",
+   "Badaff",
+   "Badaff"
+  ],
+  [
+   "2027-03-21",
+   "",
+   "Sofico Gent Marathon (départ et arrivée au Topsporthal)",
+   "ga_topsporthal",
+   "",
+   0,
+   0,
+   "sport",
+   0,
+   "",
+   "Sofico Gent Marathon (start and finish at the Topsporthal)",
+   "Sofico Gent Marathon (start en aankomst aan de Topsporthal)"
+  ],
+  [
+   "2027-03-22",
+   "",
+   "Hooverphonic – tournée des 30 ans, avec orchestre",
+   "ga_capitole",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Hooverphonic – 30th anniversary tour, with orchestra",
+   "Hooverphonic – jubileumtournee 30 jaar, met orkest"
+  ],
+  [
+   "2027-03-24",
+   "",
+   "Zoë Demoustier – « A Wave » (danse, création)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Zoë Demoustier – A Wave (dance, world premiere)",
+   "Zoë Demoustier – A Wave (dans, creatie)"
+  ],
+  [
+   "2027-03-25",
+   "",
+   "Zoë Demoustier – « A Wave » (danse, création)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Zoë Demoustier – A Wave (dance, world premiere)",
+   "Zoë Demoustier – A Wave (dans, creatie)"
+  ],
+  [
+   "2027-03-26",
+   "",
+   "Zoë Demoustier – « A Wave » (danse, création)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Zoë Demoustier – A Wave (dance, world premiere)",
+   "Zoë Demoustier – A Wave (dans, creatie)"
+  ],
+  [
+   "2027-03-27",
+   "",
+   "Zoë Demoustier – « A Wave » (danse, création)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Zoë Demoustier – A Wave (dance, world premiere)",
+   "Zoë Demoustier – A Wave (dans, creatie)"
+  ],
+  [
+   "2027-04-01",
+   "",
+   "« Vrouwen zingen Tura » (chansons de Will Tura)",
+   "ga_capitole",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Vrouwen zingen Tura (Will Tura songs)",
+   "Vrouwen zingen Tura"
+  ],
+  [
+   "2027-04-01",
+   "",
+   "Nona Demey Gallagher / KVS – « Don Quixote » (théâtre musical)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Nona Demey Gallagher / KVS – Don Quixote (music theatre)",
+   "Nona Demey Gallagher / KVS – Don Quixote (muziektheater)"
+  ],
+  [
+   "2027-04-02",
+   "",
+   "Nona Demey Gallagher / KVS – « Don Quixote » (théâtre musical)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Nona Demey Gallagher / KVS – Don Quixote (music theatre)",
+   "Nona Demey Gallagher / KVS – Don Quixote (muziektheater)"
+  ],
+  [
+   "2027-04-06",
+   "",
+   "Stef Bos et grand orchestre, direction Dirk Brossé",
+   "ga_capitole",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Stef Bos with large orchestra, conducted by Dirk Brossé",
+   "Stef Bos met groot orkest o.l.v. Dirk Brossé"
+  ],
+  [
+   "2027-04-16",
+   "",
+   "Preuteleute – « V » (spectacle d'humour)",
+   "ga_capitole",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Preuteleute – “V” (comedy show)",
+   "Preuteleute – V (comedyshow)"
+  ],
+  [
+   "2027-04-16",
+   "09:30",
+   "« L'Agneau mystique réuni » : le retable des frères Van Eyck au complet (jusqu'à 17 h 30)",
+   "ga_sintbaafs",
+   "gratuit",
+   1,
+   1,
+   "expo",
+   0,
+   "",
+   "The Ghent Altarpiece Reunited: the complete Van Eyck altarpiece (until 5:30 pm)",
+   "Het Lam Gods herenigd: het volledige retabel van de gebroeders Van Eyck (tot 17.30 uur)"
+  ],
+  [
+   "2027-04-17",
+   "09:30",
+   "« L'Agneau mystique réuni » : le retable des frères Van Eyck au complet (jusqu'à 17 h 30)",
+   "ga_sintbaafs",
+   "gratuit",
+   1,
+   1,
+   "expo",
+   0,
+   "",
+   "The Ghent Altarpiece Reunited: the complete Van Eyck altarpiece (until 5:30 pm)",
+   "Het Lam Gods herenigd: het volledige retabel van de gebroeders Van Eyck (tot 17.30 uur)"
+  ],
+  [
+   "2027-04-18",
+   "",
+   "Journée du patrimoine (Erfgoeddag), thème « Passion & talent »",
+   "ga_gent",
+   "",
+   0,
+   1,
+   "fete",
+   0,
+   "",
+   "Heritage Day (Erfgoeddag), theme “Passion & Talent”",
+   "Erfgoeddag, thema Passie & Talent"
+  ],
+  [
+   "2027-04-18",
+   "13:00",
+   "« L'Agneau mystique réuni » : le retable des frères Van Eyck au complet (jusqu'à 17 h 30)",
+   "ga_sintbaafs",
+   "gratuit",
+   1,
+   1,
+   "expo",
+   0,
+   "",
+   "The Ghent Altarpiece Reunited: the complete Van Eyck altarpiece (until 5:30 pm)",
+   "Het Lam Gods herenigd: het volledige retabel van de gebroeders Van Eyck (tot 17.30 uur)"
+  ],
+  [
+   "2027-04-22",
+   "20:00",
+   "Rébecca Chaillon – « La Parabole du seum » (théâtre)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Rébecca Chaillon – La Parabole du seum (theatre)",
+   "Rébecca Chaillon – La Parabole du seum (theater)"
+  ],
+  [
+   "2027-04-23",
+   "20:00",
+   "« De Draaischijf » de Tom Lanoye, avec Peter Van den Begin (en néerlandais)",
+   "ga_capitole",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "De Draaischijf by Tom Lanoye, with Peter Van den Begin (in Dutch)",
+   "De Draaischijf van Tom Lanoye, met Peter Van den Begin"
+  ],
+  [
+   "2027-04-24",
+   "20:00",
+   "« De Draaischijf » de Tom Lanoye, avec Peter Van den Begin (en néerlandais)",
+   "ga_capitole",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "De Draaischijf by Tom Lanoye, with Peter Van den Begin (in Dutch)",
+   "De Draaischijf van Tom Lanoye, met Peter Van den Begin"
+  ],
+  [
+   "2027-04-25",
+   "15:00",
+   "« De Draaischijf » de Tom Lanoye, avec Peter Van den Begin (en néerlandais)",
+   "ga_capitole",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "De Draaischijf by Tom Lanoye, with Peter Van den Begin (in Dutch)",
+   "De Draaischijf van Tom Lanoye, met Peter Van den Begin"
+  ],
+  [
+   "2027-04-27",
+   "20:00",
+   "« De Draaischijf » de Tom Lanoye, avec Peter Van den Begin (en néerlandais)",
+   "ga_capitole",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "De Draaischijf by Tom Lanoye, with Peter Van den Begin (in Dutch)",
+   "De Draaischijf van Tom Lanoye, met Peter Van den Begin"
+  ],
+  [
+   "2027-05-05",
+   "",
+   "Dries Verhoeven – « The NarcoSexuals » (performance, 18 ans et plus)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Dries Verhoeven – The NarcoSexuals (performance, 18+)",
+   "Dries Verhoeven – The NarcoSexuals (performance, 18+)"
+  ],
+  [
+   "2027-05-06",
+   "",
+   "Dries Verhoeven – « The NarcoSexuals » (performance, 18 ans et plus)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Dries Verhoeven – The NarcoSexuals (performance, 18+)",
+   "Dries Verhoeven – The NarcoSexuals (performance, 18+)"
+  ],
+  [
+   "2027-05-06",
+   "",
+   "Sophie Guisset – « Endless Summer Camp » (performance)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Sophie Guisset – Endless Summer Camp (performance)",
+   "Sophie Guisset – Endless Summer Camp (performance)"
+  ],
+  [
+   "2027-05-06",
+   "21:00",
+   "Marianne Chargois – « Dirty Closets » (performance documentaire)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Marianne Chargois – Dirty Closets (documentary performance)",
+   "Marianne Chargois – Dirty Closets (documentaire performance)"
+  ],
+  [
+   "2027-05-07",
+   "",
+   "Dries Verhoeven – « The NarcoSexuals » (performance, 18 ans et plus)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Dries Verhoeven – The NarcoSexuals (performance, 18+)",
+   "Dries Verhoeven – The NarcoSexuals (performance, 18+)"
+  ],
+  [
+   "2027-05-07",
+   "",
+   "Sophie Guisset – « Endless Summer Camp » (performance)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Sophie Guisset – Endless Summer Camp (performance)",
+   "Sophie Guisset – Endless Summer Camp (performance)"
+  ],
+  [
+   "2027-05-08",
+   "",
+   "Dries Verhoeven – « The NarcoSexuals » (performance, 18 ans et plus)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Dries Verhoeven – The NarcoSexuals (performance, 18+)",
+   "Dries Verhoeven – The NarcoSexuals (performance, 18+)"
+  ],
+  [
+   "2027-05-09",
+   "",
+   "Dries Verhoeven – « The NarcoSexuals » (performance, 18 ans et plus)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Dries Verhoeven – The NarcoSexuals (performance, 18+)",
+   "Dries Verhoeven – The NarcoSexuals (performance, 18+)"
+  ],
+  [
+   "2027-05-12",
+   "",
+   "Trajal Harrell – « Winterreise » (danse sur Schubert, avec Opera Ballet Vlaanderen)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Trajal Harrell – Winterreise (dance to Schubert, with Opera Ballet Vlaanderen)",
+   "Trajal Harrell – Winterreise (dans op Schubert, met Opera Ballet Vlaanderen)"
+  ],
+  [
+   "2027-05-13",
+   "",
+   "Trajal Harrell – « Winterreise » (danse sur Schubert, avec Opera Ballet Vlaanderen)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Trajal Harrell – Winterreise (dance to Schubert, with Opera Ballet Vlaanderen)",
+   "Trajal Harrell – Winterreise (dans op Schubert, met Opera Ballet Vlaanderen)"
+  ],
+  [
+   "2027-05-14",
+   "",
+   "Trajal Harrell – « Winterreise » (danse sur Schubert, avec Opera Ballet Vlaanderen)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Trajal Harrell – Winterreise (dance to Schubert, with Opera Ballet Vlaanderen)",
+   "Trajal Harrell – Winterreise (dans op Schubert, met Opera Ballet Vlaanderen)"
+  ],
+  [
+   "2027-05-15",
+   "",
+   "Trajal Harrell – « Winterreise » (danse sur Schubert, avec Opera Ballet Vlaanderen)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Trajal Harrell – Winterreise (dance to Schubert, with Opera Ballet Vlaanderen)",
+   "Trajal Harrell – Winterreise (dans op Schubert, met Opera Ballet Vlaanderen)"
+  ],
+  [
+   "2027-05-19",
+   "",
+   "Louis Vanhaverbeke – « Tractor Rapsodie » (performance)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-05-29",
+   "Louis Vanhaverbeke – Tractor Rapsodie (performance)",
+   "Louis Vanhaverbeke – Tractor Rapsodie (performance)"
+  ],
+  [
+   "2027-05-22",
+   "20:00",
+   "Brussels Philharmonic : Britten et Rachmaninov 3, avec Simone Lamsma",
+   "ga_bijloke",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Brussels Philharmonic: Britten and Rachmaninov 3, with Simone Lamsma",
+   "Brussels Philharmonic: Britten en Rachmaninov 3, met Simone Lamsma"
+  ],
+  [
+   "2027-06-03",
+   "",
+   "Braderie Publique (grande braderie)",
+   "ga_gent",
+   "",
+   0,
+   0,
+   "fete",
+   0,
+   "",
+   "Braderie Publique (street sale)",
+   "Braderie Publique"
+  ],
+  [
+   "2027-06-03",
+   "20:00",
+   "Kate McIntosh – « Volcano Time » (spectacle immersif)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Kate McIntosh – Volcano Time (immersive show)",
+   "Kate McIntosh – Volcano Time (immersieve voorstelling)"
+  ],
+  [
+   "2027-06-04",
+   "",
+   "Braderie Publique (grande braderie)",
+   "ga_gent",
+   "",
+   0,
+   0,
+   "fete",
+   0,
+   "",
+   "Braderie Publique (street sale)",
+   "Braderie Publique"
+  ],
+  [
+   "2027-06-05",
+   "",
+   "Braderie Publique (grande braderie)",
+   "ga_gent",
+   "",
+   0,
+   0,
+   "fete",
+   0,
+   "",
+   "Braderie Publique (street sale)",
+   "Braderie Publique"
+  ],
+  [
+   "2027-06-06",
+   "",
+   "Braderie Publique (grande braderie)",
+   "ga_gent",
+   "",
+   0,
+   0,
+   "fete",
+   0,
+   "",
+   "Braderie Publique (street sale)",
+   "Braderie Publique"
+  ],
+  [
+   "2027-06-12",
+   "20:00",
+   "Mette Ingvartsen – « Choreomania » (danse)",
+   "ga_vooruit",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Mette Ingvartsen – Choreomania (dance)",
+   "Mette Ingvartsen – Choreomania (dans)"
+  ],
+  [
+   "2027-06-18",
+   "20:00",
+   "Elvis Forever – spectacle hommage des 50 ans",
+   "ga_capitole",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Elvis Forever – 50th anniversary tribute show",
+   "Elvis Forever – tributeshow 50 jaar"
+  ],
+  [
+   "2027-07-01",
+   "",
+   "Gent Jazz (Thundercat, Herbie Hancock, Gregory Porter, Robert Plant, Feist…)",
+   "ga_bijlokesite",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-07-17",
+   "Gent Jazz (Thundercat, Herbie Hancock, Gregory Porter, Robert Plant, Feist…)",
+   "Gent Jazz (Thundercat, Herbie Hancock, Gregory Porter, Robert Plant, Feist…)"
+  ],
+  [
+   "2027-07-16",
+   "",
+   "Gentse Feesten : dix jours de fête dans le centre",
+   "ga_gent",
+   "",
+   0,
+   1,
+   "fete",
+   0,
+   "2027-07-25",
+   "Gentse Feesten (Ghent Festivities): ten days of festival in the centre",
+   "Gentse Feesten: tien dagen feest in het centrum"
+  ],
+  [
+   "2027-07-16",
+   "",
+   "Boomtown (festival de musique au Kouter, à la Handelsbeurs et à l'Opéra)",
+   "ga_kouter",
+   "",
+   0,
+   0,
+   "fete",
+   0,
+   "2027-07-22",
+   "Boomtown (music festival at the Kouter, Handelsbeurs and Opera)",
+   "Boomtown (muziekfestival op de Kouter, in de Handelsbeurs en de Opera)"
+  ],
+  [
+   "2027-07-16",
+   "",
+   "Polé Polé (concerts sur la Graslei)",
+   "ga_graslei",
+   "",
+   0,
+   0,
+   "fete",
+   0,
+   "2027-07-25",
+   "Polé Polé (concerts on the Graslei)",
+   "Polé Polé (concerten aan de Graslei)"
+  ],
+  [
+   "2027-07-23",
+   "",
+   "Cortège de Charles Quint et des « Stroppendragers »",
+   "ga_gent",
+   "",
+   0,
+   1,
+   "fete",
+   0,
+   "",
+   "Procession of Emperor Charles and the noose bearers (Stroppendragers)",
+   "Stoet van Keizer Karel en de Stroppendragers"
+  ]
+ ],
+ "K": [
+  [
+   "Le marché de Noël des fêtes d'hiver de Gand : plus de 150 chalets de la place Saint-Bavon au Korenmarkt, par la Botermarkt et Klein Turkije.",
+   "ga_sintbaafs",
+   "jusqu'au 3/01",
+   "",
+   1,
+   1,
+   "fete",
+   0,
+   "2027-01-03"
+  ],
+  [
+   "La patinoire des fêtes d'hiver, sous la Stadshal sur l'Emile Braunplein.",
+   "ga_braun",
+   "jusqu'au 3/01 · billets en ligne",
+   "",
+   0,
+   1,
+   "sport",
+   0,
+   "2027-01-03"
+  ],
+  [
+   "« Winterwonderkasteel » : le Gravensteen fête le solstice d'hiver (Joelfeest).",
+   "ga_gravensteen",
+   "jusqu'au 3/01 · fermé les 31/12 et 1er/01",
+   "15 € · 3 € jusqu'à 19 ans · gratuit jusqu'à 12 ans",
+   0,
+   1,
+   "fete",
+   0,
+   "2027-01-03"
+  ],
+  [
+   "La crèche de Noël (diorama) dans la cathédrale Saint-Bavon.",
+   "ga_sintbaafs",
+   "jusqu'au 17/01",
+   "gratuit",
+   1,
+   1,
+   "fete",
+   0,
+   "2027-01-17"
+  ],
+  [
+   "Les illuminations de fin d'année dans les rues de Gand.",
+   "ga_gent",
+   "jusqu'au 10/01",
+   "",
+   0,
+   1,
+   "fete",
+   0,
+   "2027-01-10"
+  ],
+  [
+   "Le Gravensteen, château des comtes de Flandre, au cœur de la ville (audioguide compris).",
+   "ga_gravensteen",
+   "tous les jours 10 h – 18 h, dernière entrée 16 h 40 · fermé les 24, 25 et 31/12 et le 1er/01",
+   "15 €",
+   0,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Le marché aux fleurs du Kouter, chaque dimanche.",
+   "ga_kouter",
+   "le dimanche",
+   "",
+   1,
+   1,
+   "fete",
+   0,
+   ""
+  ],
+  [
+   "Le marché du vendredi sur la Vrijdagmarkt : produits frais et marchandises.",
+   "ga_vrijdagmarkt",
+   "le vendredi",
+   "",
+   1,
+   0,
+   "fete",
+   0,
+   ""
+  ],
+  [
+   "Soirées publiques d'observation à l'observatoire Armand Pien de l'université de Gand.",
+   "ga_sterrenwacht",
+   "le mercredi soir",
+   "",
+   0,
+   1,
+   "atel",
+   0,
+   ""
+  ]
+ ],
+ "X": [
+  [
+   "« 40 ans de Chambres d'Amis » : retour sur l'exposition de 1986 qui fit entrer l'art dans les maisons gantoises, au S.M.A.K.",
+   "ga_smak",
+   "jusqu'au 10 janvier 2027 · mar.–ven. 9 h 30 – 17 h 30, sam.–dim. 10 h – 18 h",
+   0,
+   ""
+  ],
+  [
+   "« Ana Lupas & S P A T A R U : On Ritual Time » au S.M.A.K.",
+   "ga_smak",
+   "jusqu'au 21 février 2027 · mar.–ven. 9 h 30 – 17 h 30, sam.–dim. 10 h – 18 h",
+   0,
+   ""
+  ],
+  [
+   "« Ana Torfs : tongvlees (la chair de la langue) » au S.M.A.K.",
+   "ga_smak",
+   "du 27 février au 5 septembre 2027",
+   0,
+   ""
+  ],
+  [
+   "« Kasper Bosmans : Direct Lines, Queer Spirals » au S.M.A.K.",
+   "ga_smak",
+   "du 27 février au 5 septembre 2027",
+   0,
+   ""
+  ],
+  [
+   "« Mohammed Sami : Hostless », premières peintures du peintre montrées en Belgique, au S.M.A.K.",
+   "ga_smak",
+   "du 20 mars au 5 septembre 2027",
+   0,
+   ""
+  ],
+  [
+   "« Erika Verzutti », nouvelles sculptures, au S.M.A.K.",
+   "ga_smak",
+   "du 9 octobre 2027 au 5 mars 2028",
+   0,
+   ""
+  ],
+  [
+   "« Sex, Soup and Cigarettes », autour du « Great American Nude #45 » de Tom Wesselmann, au S.M.A.K.",
+   "ga_smak",
+   "du 9 octobre 2027 au 16 avril 2028",
+   0,
+   ""
+  ],
+  [
+   "« Jenny Montigny » : rétrospective de la peintre gantoise au MSK.",
+   "ga_msk",
+   "jusqu'au 10 janvier 2027",
+   0,
+   ""
+  ],
+  [
+   "« Heavenly Details » : l'Agneau mystique des frères Van Eyck vu de tout près, au MSK.",
+   "ga_msk",
+   "du 30 janvier au 8 avril 2027 · 19 €, gratuit pour les moins de 18 ans · réservation en ligne obligatoire",
+   0,
+   ""
+  ],
+  [
+   "« Queer Belgian Art 1400-1950 » : environ 150 œuvres de plus de 50 collections, au MSK.",
+   "ga_msk",
+   "du 20 février au 30 mai 2027",
+   0,
+   ""
+  ],
+  [
+   "« CONNECT », exposition interactive sur le fait de créer ensemble, au Design Museum Gent.",
+   "ga_designmuseum",
+   "jusqu'au 10 janvier 2027",
+   0,
+   ""
+  ],
+  [
+   "« Public Matter(s) : design et démocratie » au Design Museum Gent, rouvert après rénovation.",
+   "ga_designmuseum",
+   "jusqu'au 11 avril 2027",
+   0,
+   ""
+  ],
+  [
+   "« CO-LAB », design collaboratif et engagement social, au Design Museum Gent.",
+   "ga_designmuseum",
+   "jusqu'au 11 avril 2027",
+   0,
+   ""
+  ],
+  [
+   "« Designing Motherhood » au Design Museum Gent.",
+   "ga_designmuseum",
+   "du 9 mai au 7 novembre 2027",
+   0,
+   ""
+  ],
+  [
+   "« C'est Party! » : un siècle de vie nocturne en Flandre et à Bruxelles, au Huis van Alijn.",
+   "ga_alijn",
+   "jusqu'au 30 septembre 2027",
+   0,
+   ""
+  ],
+  [
+   "« Computer says Hello » : des premiers ordinateurs aux smartphones, à l'Industriemuseum.",
+   "ga_industrie",
+   "jusqu'au 26 septembre 2027",
+   0,
+   ""
+  ],
+  [
+   "« BORDERS » : artistes et scientifiques interrogent les frontières, au GUM.",
+   "ga_gum",
+   "jusqu'au 11 avril 2027",
+   0,
+   ""
+  ]
+ ],
+ "R": {
+  "patershol": [
+   [
+    "OAK",
+    "Burgstraat 16",
+    "Cuisine moderne près du Gravensteen, une étoile au Guide Michelin.",
+    51.056702,
+    3.719152
+   ],
+   [
+    "Le Baan Thaï",
+    "Corduwaniersstraat 57",
+    "Cuisine thaïe au cœur du Patershol, Bib Gourmand du Guide Michelin.",
+    51.057862,
+    3.723196
+   ]
+  ],
+  "kouter": [
+   [
+    "Vrijmoed",
+    "Vlaanderenstraat",
+    "Cuisine créative, deux étoiles au Guide Michelin.",
+    51.051046,
+    3.728898
+   ]
+  ],
+  "dampoort": [
+   [
+    "Publiek",
+    "Ham 39",
+    "Cuisine moderne près des Oude Dokken, une étoile au Guide Michelin.",
+    51.057778,
+    3.73294
+   ],
+   [
+    "Boris & Maurice",
+    "Verkortingstraat (Sint-Amandsberg)",
+    "Cuisine du marché à Sint-Amandsberg, Bib Gourmand du Guide Michelin.",
+    51.064759,
+    3.752572
+   ]
+  ],
+  "ledeberg": [
+   [
+    "Taberna Bask",
+    "Doorgang der Hallegasten 14 (Ledeberg)",
+    "Cuisine espagnole à Ledeberg, Bib Gourmand du Guide Michelin.",
+    51.040759,
+    3.74066
+   ]
+  ],
+  "stade": [
+   [
+    "Sensum",
+    "Kortrijksesteenweg (Sint-Denijs-Westrem)",
+    "Cuisine moderne à Sint-Denijs-Westrem, une étoile au Guide Michelin.",
+    51.024148,
+    3.701653
+   ]
+  ]
+ },
+ "TF": [
+  [
+   "centre",
+   "Les fêtes d'hiver de Gand",
+   "Plus de 150 chalets de la place Saint-Bavon au Korenmarkt, une patinoire sous la Stadshal et le Gravensteen en fête pour le solstice d'hiver.",
+   "jusqu'au dimanche 3/01",
+   0,
+   "2027-01-03"
+  ],
+  [
+   "centre",
+   "L'Agneau mystique réuni",
+   "Après « Heavenly Details » au MSK (du 30/01 au 8/04), le retable des frères Van Eyck se montre au complet dans la cathédrale Saint-Bavon, en entrée libre.",
+   "du 16 au 18/04 · gratuit",
+   1,
+   "2027-04-18"
+  ],
+  [
+   "bijloke",
+   "Gent Jazz",
+   "Deux semaines et demie de jazz sur le site de la Bijloke, avec Thundercat, Herbie Hancock, Gregory Porter, Robert Plant ou Feist.",
+   "du 1er au 17/07",
+   0,
+   "2027-07-17"
+  ],
+  [
+   "centre",
+   "Les Gentse Feesten",
+   "Dix jours de fête, de concerts et de spectacles de rue dans le centre historique, avec le cortège de Charles Quint le 23/07.",
+   "du 16 au 25/07",
+   0,
+   "2027-07-25"
+  ]
+ ],
+ "LA": [
+  51.01,
+  51.08
+ ],
+ "LO": [
+  3.67,
+  3.77
+ ],
+ "lbl": {},
+ "txt": [
+  "L'air du temps à Gand",
+  "",
+  "Gand, la ville des comtes de Flandre, entre la Lys et l'Escaut",
+  "Nos adresses pour se divertir, se cultiver, se régaler… du Gravensteen à la Graslei, du S.M.A.K. à la Bijloke, du Vooruit au Patershol",
+  "Édition en français · aussi en English et Nederlands"
+ ],
+ "lead": "Une première sélection de rendez-vous publics à Gand : fêtes d'hiver jusqu'au 3 janvier, comédies musicales et concerts au Capitole, danse et théâtre au Viernulvier, Brussels Philharmonic à la Bijloke, grandes expositions du S.M.A.K., du MSK et du Design Museum, l'Agneau mystique en avril, Gent Jazz et Gentse Feesten en juillet. La sélection s'étoffe chaque jour.",
+ "src": "Dates, heures et tarifs relevés le 27/12/2026 auprès de l'office de tourisme (visit.gent.be), de la Ville de Gand (stad.gent, historischehuizen.stad.gent), du Capitole Gent, de Viernulvier, de NTGent, de De Bijloke et du Brussels Philharmonic, d'Opera Ballet Vlaanderen, des musées S.M.A.K., MSK et Design Museum Gent, du Guide Michelin ; Gent Jazz d'après la presse (La Libre, Festivalinfo). Coordonnées : OpenStreetMap. Vérifiez avant de vous déplacer.",
+ "note": "Édition de Gand en préparation, visible seulement avec le lien d'aperçu.",
+ "dt": false,
+ "meta": {
+  "name": "Gand",
+  "ico": "🏰",
+  "sb": {
+   "fr": "Graslei, Gravensteen, Patershol, S.M.A.K.…",
+   "en": "Graslei, Gravensteen, Patershol, S.M.A.K.…",
+   "nl": "Graslei, Gravensteen, Patershol, S.M.A.K.…",
+   "de": "Graslei, Gravensteen, Patershol, S.M.A.K.…",
+   "es": "Graslei, Gravensteen, Patershol, S.M.A.K.…"
+  },
+  "comm": 0,
+  "city": "Gent",
+  "country": "Belgique",
+  "live": 0,
+  "from": "2099-01-01T00:00:00+01:00"
+ },
+ "n25": "Le 25 décembre et le 1er janvier, la plupart des musées et des salles de Gand sont fermés ; le Gravensteen ferme aussi les 24 et 31 décembre.",
+ "nE": "Pas de rendez-vous daté retenu à ce jour : profitez des fêtes d'hiver, du Gravensteen et des expositions en cours."
+}

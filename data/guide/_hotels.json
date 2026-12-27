@@ -2972,5 +2972,88 @@
     ]
    ]
   }
+ },
+ "gand": {
+  "mois": "2026-12",
+  "C": {
+   "centre": [
+    [
+     "1898 The Post",
+     "Graslei 16",
+     "Dans l'ancienne poste de la Korenmarkt. Une Clef Michelin.",
+     "In the former post office on the Korenmarkt. One Michelin Key.",
+     "In het voormalige postgebouw aan de Korenmarkt. Eén Michelin-sleutel.",
+     "Im ehemaligen Postgebäude am Korenmarkt. Ein Michelin-Schlüssel.",
+     "En la antigua oficina de correos del Korenmarkt. Una Llave Michelin.",
+     51.054138,
+     3.720935,
+     ""
+    ],
+    [
+     "Pillows Grand Boutique Hotel Reylof Ghent",
+     "Hoogstraat 36",
+     "Dans un hôtel particulier du centre historique. Une Clef Michelin.",
+     "In a mansion in the historic centre. One Michelin Key.",
+     "In een herenhuis in het historische centrum. Eén Michelin-sleutel.",
+     "In einem Stadtpalais im historischen Zentrum. Ein Michelin-Schlüssel.",
+     "En una casa señorial del centro histórico. Una Llave Michelin.",
+     51.054784,
+     3.715148,
+     ""
+    ],
+    [
+     "B&B The Verhaegen",
+     "Oude Houtlei 110",
+     "Maison d'hôtes dans un hôtel de maître du XVIIIe siècle. Sélection du Guide Michelin.",
+     "Guest house in an 18th-century mansion. Michelin Guide selection.",
+     "B&B in een 18de-eeuws herenhuis. Selectie van de Michelingids.",
+     "Gästehaus in einem Stadtpalais aus dem 18. Jahrhundert. Auswahl des Guide Michelin.",
+     "Casa de huéspedes en una mansión del siglo XVIII. Selección de la Guía Michelin.",
+     51.051944,
+     3.716789,
+     ""
+    ]
+   ],
+   "patershol": [
+    [
+     "Hotel Harmony",
+     "Kraanlei 37",
+     "Au bord de l'eau, dans le Patershol. Sélection du Guide Michelin.",
+     "On the waterfront in the Patershol. Michelin Guide selection.",
+     "Aan het water in het Patershol. Selectie van de Michelingids.",
+     "Am Wasser im Patershol. Auswahl des Guide Michelin.",
+     "A orillas del agua, en el Patershol. Selección de la Guía Michelin.",
+     51.05713,
+     3.722752,
+     ""
+    ],
+    [
+     "Ganda Rooms & Suites",
+     "Houtbriel 18",
+     "Près de la place Saint-Jacques. Sélection du Guide Michelin.",
+     "Near St James' Square. Michelin Guide selection.",
+     "Vlak bij Sint-Jacobs. Selectie van de Michelingids.",
+     "Nahe der Jakobskirche. Auswahl des Guide Michelin.",
+     "Cerca de la iglesia de Santiago. Selección de la Guía Michelin.",
+     51.055461,
+     3.72977,
+     ""
+    ]
+   ],
+   "kouter": [
+    [
+     "Yalo Urban Boutique Hotel Gent",
+     "Brabantdam 33",
+     "Sur le Brabantdam, près du Kouter. Sélection du Guide Michelin.",
+     "On Brabantdam, near the Kouter. Michelin Guide selection.",
+     "Aan de Brabantdam, vlak bij de Kouter. Selectie van de Michelingids.",
+     "Am Brabantdam, nahe dem Kouter. Auswahl des Guide Michelin.",
+     "En el Brabantdam, cerca del Kouter. Selección de la Guía Michelin.",
+     51.050657,
+     3.728754,
+     ""
+    ]
+   ]
+  }
  }
 }
