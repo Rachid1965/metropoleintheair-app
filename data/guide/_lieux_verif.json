@@ -26627,6 +26627,99 @@
    "score": 0.67,
    "etat": "ok",
    "sig": "Faro de Moncloa (belvédère)|40.43730|-3.72168"
+  },
+  "md_comedia": {
+   "nom": "Teatro de la Comedia (Compañía Nacional de Teatro Clásico)",
+   "quartier": "letras",
+   "point": [
+    40.415605,
+    -3.700471
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Teatro de la Comedia",
+    40.415605,
+    -3.700471,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Teatro de la Comedia (Compañía Nacional de Teatro Clásico)|40.41560|-3.70047"
+  },
+  "md_albeniz": {
+   "nom": "Teatro Albéniz",
+   "quartier": "centro",
+   "point": [
+    40.415422,
+    -3.704023
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Teatro Albéniz",
+    40.415422,
+    -3.704023,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Teatro Albéniz|40.41542|-3.70402"
+  },
+  "md_villanos": {
+   "nom": "Sala Villanos",
+   "quartier": "lavapies",
+   "point": [
+    40.403937,
+    -3.700005
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Sala Villanos",
+    40.403937,
+    -3.700005,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Sala Villanos|40.40394|-3.70000"
+  },
+  "md_salabut": {
+   "nom": "Sala But",
+   "quartier": "malasana",
+   "point": [
+    40.426986,
+    -3.699592
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Sala But",
+    40.426986,
+    -3.699592,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Sala But|40.42699|-3.69959"
+  },
+  "md_siroco": {
+   "nom": "Sala Siroco",
+   "quartier": "malasana",
+   "point": [
+    40.42692,
+    -3.707737
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Siroco, 3 Calle de San Dimas, Madrid",
+   "sig": "Sala Siroco|40.42692|-3.70774"
   }
  },
  "gand": {
