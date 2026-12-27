@@ -328,6 +328,14 @@ METROS = {
                   'aix': (43.5297, 5.4474), 'aubagne': (43.2927, 5.5708), 'laciotat': (43.1748, 5.6047), 'cassis': (43.2148, 5.5385),
                   'martigues': (43.4048, 5.0480)},
     },
+    # Édition Nice (27/12/2026, cachée jusqu'à l'accord de Christophe) : quartiers de Nice et communes de la
+    # Métropole Nice Côte d'Azur ; zones = clés C de data/guide/nice.json
+    'nice': {
+        'geo': '43.70,7.22,25km', 'bbox': '43.62,7.05,43.80,7.40', 'maxd': 5000,
+        'zones': {'vieuxnice': (43.6965, 7.2760), 'centre': (43.6995, 7.2730), 'promenade': (43.6950, 7.2600), 'port': (43.6995, 7.2840),
+                  'cimiez': (43.7160, 7.2730), 'liberation': (43.7160, 7.2570), 'ouest': (43.6800, 7.2300), 'saintisidore': (43.6920, 7.1970),
+                  'cagnes': (43.6636, 7.1489), 'villefranche': (43.7040, 7.3115), 'vence': (43.7225, 7.1119)},
+    },
 }
 
 SAMPLE = os.environ.get('SAMPLE') == '1'

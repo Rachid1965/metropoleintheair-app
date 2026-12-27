@@ -2563,5 +2563,52 @@
     ]
    ]
   }
+ },
+ "nice": {
+  "mois": "2026-12",
+  "C": {
+   "vieuxnice": [
+    [
+     "Hôtel du Couvent, a Luxury Collection Hotel",
+     "1 rue Honoré-Ugo",
+     "Un ancien couvent au pied de la colline du Vieux-Nice, avec jardins clos, bains et herboristerie. Une Clef Michelin.",
+     "A former convent at the foot of the Old Nice hill, with walled gardens, baths and an herbalist. One Michelin Key.",
+     "Een voormalig klooster aan de voet van de heuvel van Oud-Nice, met ommuurde tuinen, baden en kruidenwinkel. Eén Michelin-sleutel.",
+     "Ein ehemaliges Kloster am Fuß des Hügels der Altstadt, mit ummauerten Gärten, Bädern und Kräuterladen. Ein Michelin-Schlüssel.",
+     "Un antiguo convento al pie de la colina de la Niza vieja, con jardines cerrados, baños y herbolario. Una Llave Michelin.",
+     43.697171,
+     7.278817,
+     ""
+    ]
+   ],
+   "promenade": [
+    [
+     "Le Negresco",
+     "37 promenade des Anglais",
+     "Le palace à coupole rose de la Promenade des Anglais, avec œuvres d'art, spa et plage privée. Deux Clefs Michelin.",
+     "The pink-domed palace hotel on the Promenade des Anglais, with artworks, spa and private beach. Two Michelin Keys.",
+     "Het paleishotel met de roze koepel aan de Promenade des Anglais, met kunstwerken, spa en privéstrand. Twee Michelin-sleutels.",
+     "Das Palasthotel mit der rosa Kuppel an der Promenade des Anglais, mit Kunstwerken, Spa und Privatstrand. Zwei Michelin-Schlüssel.",
+     "El palacio de la cúpula rosa en el Paseo de los Ingleses, con obras de arte, spa y playa privada. Dos Llaves Michelin.",
+     43.694312,
+     7.258057,
+     ""
+    ]
+   ],
+   "vence": [
+    [
+     "Château Saint-Martin & Spa",
+     "2490 avenue des Templiers, Vence",
+     "Domaine sur les hauteurs de Vence, avec spa et restaurant gastronomique. Une Clef Michelin.",
+     "Estate on the heights above Vence, with spa and gourmet restaurant. One Michelin Key.",
+     "Domein op de heuvels boven Vence, met spa en gastronomisch restaurant. Eén Michelin-sleutel.",
+     "Anwesen auf den Höhen von Vence, mit Spa und Gourmetrestaurant. Ein Michelin-Schlüssel.",
+     "Finca en las alturas de Vence, con spa y restaurante gastronómico. Una Llave Michelin.",
+     43.731201,
+     7.10675,
+     ""
+    ]
+   ]
+  }
  }
 }

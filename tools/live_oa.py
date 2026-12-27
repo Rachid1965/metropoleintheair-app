@@ -50,6 +50,7 @@ MAX_AGENDAS = 60
 # Métropole Européenne de Lille entière : mêmes mots que « lille » + le nom de chacune des 95 communes
 _MEL = [c['nom'] for c in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'communes_mel.json'), encoding='utf-8'))]
 TERMS['marseille'] = ['Marseille', 'Aix-Marseille-Provence', 'Bouches-du-Rhône', 'Aix-en-Provence', 'Aubagne', 'La Ciotat', 'Cassis', 'Martigues', 'Provence']  # édition Marseille (27/12/2026, cachée)
+TERMS['nice'] = ['Nice', "Nice Côte d'Azur", 'Alpes-Maritimes', 'Cagnes-sur-Mer', 'Saint-Laurent-du-Var', 'Villefranche-sur-Mer', 'Vence', 'Saint-Jean-Cap-Ferrat']  # édition Nice (27/12/2026, cachée)
 TERMS['parisv'] = TERMS['paris']  # applis de métropole (23/12/2026) : mêmes recherches que les éditions du guide
 TERMS['bordeauxv'] = TERMS['bordeaux']
 TERMS['toulousev'] = TERMS['toulouse']
@@ -142,6 +143,7 @@ def agendas(slug, key):
             'mulhouse': r'mulhous|\bm2a\b|haut.rhin|kingersheim|wittenheim|illzach|riedisheim|rixheim|sausheim|lutterbach|pfastatt|brunstatt|ensisheim|ungersheim|thann|cernay|guebwiller|altkirch|sundgau|masevaux|saint.louis.agglo|huningue|village.neuf|blotzheim|alsace|\b68\b',
             'nantesv': r'nantes|rez[ée]|herblain|loire-atlantique|orvault|vertou|saint-s[ée]bastien|bouguenais|carquefou|cou[eë]ron|sautron|chapelle-sur-erdre|goulaine|sorini[eè]res|bouaye|indre|pellerin|thouar[ée]|mauves|sainte-luce|treilli[eè]res|suc[ée]',
             'marseille': r'marseill|aix.marseille|bouches.du.rh|aix.en.provence|pays d.aix|aubagne|ciotat|cassis|martigues|\b13\b',
+            'nice': r'\bnice\b|alpes.maritimes|c[ôo]te d.azur|cagnes|saint.laurent.du.var|villefranche.sur.mer|vence|cap.ferrat|\b06\b',
             'toulouse': r'toulouse|blagnac|haute-garonne|colomiers|tournefeuille|balma|occitanie|l.union|ramonville',
             'bordeaux': r'bordeaux|m[ée]rignac|pessac|gironde|b[èe]gles|talence|floirac|lormont|cenon|bruges|eysines',
             'toulousev': r'toulouse|blagnac|haute-garonne|colomiers|tournefeuille|balma|occitanie|l.union|ramonville|cugnaux|castanet|lab[eè]ge|saint.orens|aucamville|pibrac',
