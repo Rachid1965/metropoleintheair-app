@@ -23508,5 +23508,594 @@
    "etat": "ok",
    "sig": "Fira Gran Via|41.35687|2.12586"
   }
+ },
+ "madrid": {
+  "md_teatroreal": {
+   "nom": "Teatro Real",
+   "quartier": "centro",
+   "point": [
+    40.41822,
+    -3.710579
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Teatro Real",
+    40.41822,
+    -3.710579,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Teatro Real|40.41822|-3.71058"
+  },
+  "md_sol": {
+   "nom": "Puerta del Sol – Real Casa de Correos",
+   "quartier": "centro",
+   "point": [
+    40.41634,
+    -3.703439
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Puerta del Sol",
+    40.416863,
+    -3.703876,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 69,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Puerta del Sol – Real Casa de Correos|40.41634|-3.70344"
+  },
+  "md_plazamayor": {
+   "nom": "Plaza Mayor",
+   "quartier": "centro",
+   "point": [
+    40.415395,
+    -3.706997
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Plaza Mayor",
+    40.415395,
+    -3.706997,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Plaza Mayor|40.41539|-3.70700"
+  },
+  "md_casavilla": {
+   "nom": "Casa de la Villa (plaza de la Villa)",
+   "quartier": "centro",
+   "point": [
+    40.415197,
+    -3.710961
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Casa de la Villa",
+    40.415197,
+    -3.710961,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Casa de la Villa (plaza de la Villa)|40.41520|-3.71096"
+  },
+  "md_sanisidro": {
+   "nom": "Museo de San Isidro – Los Orígenes de Madrid",
+   "quartier": "centro",
+   "point": [
+    40.412332,
+    -3.710948
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Museo de San Isidro",
+    40.412332,
+    -3.710948,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Museo de San Isidro – Los Orígenes de Madrid|40.41233|-3.71095"
+  },
+  "md_palacioreal": {
+   "nom": "Palacio Real de Madrid",
+   "quartier": "centro",
+   "point": [
+    40.417825,
+    -3.715113
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Palacio Real de El Pardo",
+    40.521295,
+    -3.775075,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 12574,
+   "score": 0.5,
+   "etat": "à vérifier",
+   "raison": "écart de plus de 3 km",
+   "sig": "Palacio Real de Madrid|40.41783|-3.71511"
+  },
+  "md_carros": {
+   "nom": "Plaza de los Carros (La Latina)",
+   "quartier": "centro",
+   "point": [
+    40.411661,
+    -3.711312
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Plaza de los Carros",
+    40.411661,
+    -3.711312,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 0.75,
+   "etat": "ok",
+   "sig": "Plaza de los Carros (La Latina)|40.41166|-3.71131"
+  },
+  "md_corral": {
+   "nom": "Corral de la Morería",
+   "quartier": "centro",
+   "point": [
+    40.412742,
+    -3.714155
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Corral de la Morería",
+    40.412742,
+    -3.714155,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Corral de la Morería|40.41274|-3.71415"
+  },
+  "md_conde": {
+   "nom": "Centro Cultural Conde Duque",
+   "quartier": "malasana",
+   "point": [
+    40.427015,
+    -3.710837
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Centro Cultural Conde Duque",
+    40.427015,
+    -3.710837,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Centro Cultural Conde Duque|40.42701|-3.71084"
+  },
+  "md_historia": {
+   "nom": "Museo de Historia de Madrid",
+   "quartier": "malasana",
+   "point": [
+    40.42579,
+    -3.70076
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Museo de Historia de Madrid",
+    40.42579,
+    -3.70076,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Museo de Historia de Madrid|40.42579|-3.70076"
+  },
+  "md_lapalma": {
+   "nom": "Café La Palma",
+   "quartier": "malasana",
+   "point": [
+    40.426772,
+    -3.707992
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Café La Palma",
+    40.426772,
+    -3.707992,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Café La Palma|40.42677|-3.70799"
+  },
+  "md_zarzuela": {
+   "nom": "Teatro de la Zarzuela",
+   "quartier": "letras",
+   "point": [
+    40.417257,
+    -3.697193
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Teatro de la Zarzuela",
+    40.417257,
+    -3.697193,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Teatro de la Zarzuela|40.41726|-3.69719"
+  },
+  "md_prado": {
+   "nom": "Museo Nacional del Prado",
+   "quartier": "prado",
+   "point": [
+    40.413792,
+    -3.692041
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Museo del Prado",
+    40.413792,
+    -3.692041,
+    "nominatim",
+    ""
+   ],
+   "ecart_m": 0,
+   "score": 0.75,
+   "etat": "ok",
+   "sig": "Museo Nacional del Prado|40.41379|-3.69204"
+  },
+  "md_thyssen": {
+   "nom": "Museo Nacional Thyssen-Bornemisza",
+   "quartier": "prado",
+   "point": [
+    40.416216,
+    -3.694932
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Museo Thyssen-Bornemisza",
+    40.416216,
+    -3.694932,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 0.75,
+   "etat": "ok",
+   "sig": "Museo Nacional Thyssen-Bornemisza|40.41622|-3.69493"
+  },
+  "md_caixaforum": {
+   "nom": "CaixaForum Madrid",
+   "quartier": "prado",
+   "point": [
+    40.41114,
+    -3.693568
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "CaixaForum Madrid",
+    40.41114,
+    -3.693568,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "CaixaForum Madrid|40.41114|-3.69357"
+  },
+  "md_cibeles": {
+   "nom": "CentroCentro – Palacio de Cibeles",
+   "quartier": "prado",
+   "point": [
+    40.418845,
+    -3.691812
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Palacio de Cibeles",
+    40.418845,
+    -3.691812,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "CentroCentro – Palacio de Cibeles|40.41884|-3.69181"
+  },
+  "md_retiro": {
+   "nom": "Parque del Retiro",
+   "quartier": "prado",
+   "point": [
+    40.414946,
+    -3.683285
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Parque del Retiro",
+    40.414946,
+    -3.683285,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Parque del Retiro|40.41495|-3.68329"
+  },
+  "md_daoiz": {
+   "nom": "Centro Cultural Daoíz y Velarde",
+   "quartier": "prado",
+   "point": [
+    40.401802,
+    -3.67703
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Centro Cultural Daoiz y Velarde",
+    40.401802,
+    -3.67703,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Centro Cultural Daoíz y Velarde|40.40180|-3.67703"
+  },
+  "md_reinasofia": {
+   "nom": "Museo Nacional Centro de Arte Reina Sofía",
+   "quartier": "lavapies",
+   "point": [
+    40.408049,
+    -3.694422
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Museo Nacional Centro de Arte Reina Sofía",
+    40.408049,
+    -3.694422,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Museo Nacional Centro de Arte Reina Sofía|40.40805|-3.69442"
+  },
+  "md_price": {
+   "nom": "Teatro Circo Price",
+   "quartier": "lavapies",
+   "point": [
+    40.406186,
+    -3.698755
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Teatro Circo Price",
+    40.406186,
+    -3.698755,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Teatro Circo Price|40.40619|-3.69875"
+  },
+  "md_movistar": {
+   "nom": "Movistar Arena (ex-WiZink Center)",
+   "quartier": "salamanca",
+   "point": [
+    40.423862,
+    -3.671788
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Movistar Arena",
+    40.423862,
+    -3.671788,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Movistar Arena (ex-WiZink Center)|40.42386|-3.67179"
+  },
+  "md_auditorio": {
+   "nom": "Auditorio Nacional de Música",
+   "quartier": "chamartin",
+   "point": [
+    40.445983,
+    -3.677678
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Auditorio Nacional de Música",
+    40.445983,
+    -3.677678,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Auditorio Nacional de Música|40.44598|-3.67768"
+  },
+  "md_bernabeu": {
+   "nom": "Estadio Santiago Bernabéu",
+   "quartier": "chamartin",
+   "point": [
+    40.453044,
+    -3.688197
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Bernabéu, Acceso Parking, Madrid",
+   "sig": "Estadio Santiago Bernabéu|40.45304|-3.68820"
+  },
+  "md_conchaespina": {
+   "nom": "Départ de la San Silvestre Vallecana (calle de Concha Espina, près du Bernabéu)",
+   "quartier": "chamartin",
+   "point": [
+    40.453044,
+    -3.688197
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Bernabéu, Acceso Parking, Madrid",
+   "sig": "Départ de la San Silvestre Vallecana (calle de Concha Espina, près du Bernabéu)|40.45304|-3.68820"
+  },
+  "md_canal": {
+   "nom": "Teatros del Canal",
+   "quartier": "chamberi",
+   "point": [
+    40.438221,
+    -3.705154
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Teatros del Canal",
+    40.438221,
+    -3.705154,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Teatros del Canal|40.43822|-3.70515"
+  },
+  "md_sjc": {
+   "nom": "Plaza de San Juan de la Cruz",
+   "quartier": "chamberi",
+   "point": [
+    40.441272,
+    -3.693818
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Plaza de San Juan de la Cruz",
+    40.441272,
+    -3.693818,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Plaza de San Juan de la Cruz|40.44127|-3.69382"
+  },
+  "md_matadero": {
+   "nom": "Matadero Madrid (Centro Danza Matadero)",
+   "quartier": "arganzuela",
+   "point": [
+    40.391545,
+    -3.697662
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Matadero Madrid, Centro de creación Contemporánea",
+    40.391545,
+    -3.697662,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 0.6,
+   "etat": "ok",
+   "sig": "Matadero Madrid (Centro Danza Matadero)|40.39155|-3.69766"
+  },
+  "md_plazaespana": {
+   "nom": "Plaza de España",
+   "quartier": "moncloa",
+   "point": [
+    40.423449,
+    -3.710881
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Plaza de España",
+    40.423449,
+    -3.710881,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Plaza de España|40.42345|-3.71088"
+  },
+  "md_metropolitano": {
+   "nom": "Estadio Riyadh Air Metropolitano",
+   "quartier": "sanblas",
+   "point": [
+    40.43601,
+    -3.599699
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Riyadh Air Metropolitano",
+    40.43601,
+    -3.599699,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 0.75,
+   "etat": "ok",
+   "sig": "Estadio Riyadh Air Metropolitano|40.43601|-3.59970"
+  },
+  "md_iberdrola": {
+   "nom": "Iberdrola Music (Villaverde)",
+   "quartier": "villaverde",
+   "point": [
+    40.329089,
+    -3.712426
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Iberdrola Music",
+    40.329089,
+    -3.712426,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Iberdrola Music (Villaverde)|40.32909|-3.71243"
+  }
  }
 }
