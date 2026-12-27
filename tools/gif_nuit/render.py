@@ -19,11 +19,13 @@ LAB={'lille':None,'paris':['Paris et petite couronne','Paris and inner suburbs',
  'londres':['Grand Londres','Greater London','Groot-Londen','Großraum London','Gran Londres'],'lyon':['Métropole de Lyon','Lyon metropolitan area','Metropool Lyon','Metropole Lyon','Metrópoli de Lyon'],
  'bordeaux':['Bordeaux Métropole','Bordeaux metropolitan area','Metropool Bordeaux','Metropole Bordeaux','Metrópoli de Burdeos'],'nantes':['Nantes Métropole','Nantes metropolitan area','Metropool Nantes','Metropole Nantes','Metrópoli de Nantes'],'toulouse':['Toulouse Métropole','Toulouse metropolitan area','Metropool Toulouse','Metropole Toulouse','Metrópoli de Toulouse'],'strasbourg':['Eurométropole de Strasbourg','Strasbourg Eurometropolis','Eurometropool Straatsburg','Eurometropole Straßburg','Eurometrópoli de Estrasburgo'],'montpellier':['Montpellier Méditerranée Métropole','Montpellier metropolitan area','Metropool Montpellier','Metropole Montpellier','Metrópoli de Montpellier'],
  'newyork':['New York et environs','New York and surroundings','New York en omgeving','New York und Umgebung','Nueva York y alrededores'],
+ 'barcelone':['Barcelone','Barcelona','Barcelona','Barcelona','Barcelona'],'madrid':['Madrid','Madrid','Madrid','Madrid','Madrid'],
  'marseille':['Marseille et environs','Marseille and surroundings','Marseille en omgeving','Marseille und Umgebung','Marsella y alrededores'],
  'nice':['Nice et la Côte d’Azur','Nice and the Riviera','Nice en de Côte d’Azur','Nizza und die Côte d’Azur','Niza y la Costa Azul'],
  'bruxelles':['Bruxelles-Capitale','Brussels-Capital Region','Brussel-Hoofdstad','Region Brüssel-Hauptstadt','Bruselas-Capital']}
 if MET!='lille': K=list(K); K[2]=LAB[MET][['fr','en','nl','de','es'].index(LG)] if LAB.get(MET) else MET.capitalize()
 if MET in ('marseille','nice'): K=list(K); K[5]={'fr':'dans {c} quartiers et communes','en':'in {c} neighbourhoods and towns','nl':'in {c} wijken en gemeenten','de':'in {c} Vierteln und Orten','es':'en {c} barrios y municipios'}[LG]
+if MET in ('barcelone','madrid'): K=list(K); K[5]={'fr':'dans {c} quartiers','en':'in {c} neighbourhoods','nl':'in {c} wijken','de':'in {c} Vierteln','es':'en {c} barrios'}[LG]
 if MET=='newyork': K=list(K); K[5]={'fr':'dans {c} quartiers et secteurs','en':'in {c} neighbourhoods and areas','nl':'in {c} wijken en zones','de':'in {c} Vierteln und Gebieten','es':'en {c} barrios y zonas'}[LG]
 SG={'fr':[('réveillons','réveillon'),('soirées','soirée')],'en':[('evenings','evening'),('parties','party')],'nl':[('avonden','avond'),('feesten','feest')],'de':[('Abende','Abend'),('Partys','Party')],'es':[('veladas','velada'),('fiestas','fiesta')]}
 def nbs(i,n):
