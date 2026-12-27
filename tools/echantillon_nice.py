@@ -28,7 +28,16 @@ for name, ds, rid in [('evenements', 'liste-des-evenements-publics-recenses-par-
                 return None
             lst = d if isinstance(d, list) else (walk(d) or (None, [d]))[1]
             o['racine'] = list(d.keys())[:20] if isinstance(d, dict) else 'liste'
-            o['nombre'] = len(lst); o['exemples'] = lst[:6]
+            o['numFound'] = d.get('numFound') if isinstance(d, dict) else None
+            o['nombre'] = len(lst); o['exemples'] = lst[:3]
+            def pick(x):
+                ou = x.get('ouverture') or {}; loc = (x.get('localisation') or {}); ad = loc.get('adresse') or {}
+                return {'id': x.get('id'), 'type': x.get('type'), 'nom': (x.get('nom') or {}).get('libelleFr'),
+                        'commune': (ad.get('commune') or {}).get('nom'), 'geo': ((loc.get('geolocalisation') or {}).get('geoJson') or {}).get('coordinates'),
+                        'periodes': [(pp.get('dateDebut'), pp.get('dateFin'), pp.get('horaireOuverture'), pp.get('type')) for pp in ou.get('periodesOuvertures', [])][:6],
+                        'gratuit': (x.get('descriptionTarif') or {}).get('indicationTarif'),
+                        'categ': [c.get('libelleFr') for c in ((x.get('informationsFeteEtManifestation') or {}).get('categories') or [])]}
+            o['tous'] = [pick(x) for x in lst]
             break
         except Exception as e:
             o.setdefault('erreurs', []).append(f'{u}: {e}')
