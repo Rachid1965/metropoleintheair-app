@@ -535,6 +535,36 @@
    "moncloa",
    40.437298,
    -3.721676
+  ],
+  "md_comedia": [
+   "Teatro de la Comedia (Compañía Nacional de Teatro Clásico)",
+   "letras",
+   40.415605,
+   -3.700471
+  ],
+  "md_albeniz": [
+   "Teatro Albéniz",
+   "centro",
+   40.415422,
+   -3.704023
+  ],
+  "md_villanos": [
+   "Sala Villanos",
+   "lavapies",
+   40.403937,
+   -3.700005
+  ],
+  "md_salabut": [
+   "Sala But",
+   "malasana",
+   40.426986,
+   -3.699592
+  ],
+  "md_siroco": [
+   "Sala Siroco",
+   "malasana",
+   40.42692,
+   -3.707737
   ]
  },
  "E": [
@@ -831,6 +861,20 @@
    "2027-01-03",
    "“Cibeles, el ritual” (Ballet Español de la Comunidad de Madrid)",
    "‘Cibeles, el ritual’ (Ballet Español de la Comunidad de Madrid)"
+  ],
+  [
+   "2026-12-27",
+   "18:00",
+   "« Hamlet » (Shakespeare, pour toute la famille dès 9 ans, salle Tirso de Molina)",
+   "md_comedia",
+   "",
+   0,
+   1,
+   "spec",
+   0,
+   "2027-01-03",
+   "“Hamlet” (Shakespeare, family show from age 9, Sala Tirso de Molina)",
+   "„Hamlet” (Shakespeare, voor het hele gezin vanaf 9 jaar, zaal Tirso de Molina)"
   ],
   [
    "2026-12-28",
@@ -1589,6 +1633,34 @@
    "‘Viento blanco’ (Santiago Loza, Teatro Futuro)"
   ],
   [
+   "2027-01-07",
+   "20:00",
+   "« Farra » (Lope de Vega, María de Zayas…, spectacle familial)",
+   "md_comedia",
+   "7 € (moins de 12 ans : 3 €)",
+   0,
+   1,
+   "spec",
+   0,
+   "2027-01-24",
+   "“Farra” (Lope de Vega, María de Zayas…, family show)",
+   "„Farra” (Lope de Vega, María de Zayas…, familievoorstelling)"
+  ],
+  [
+   "2027-01-07",
+   "21:00",
+   "Bulo (Inverfest, concert)",
+   "md_elsol",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Bulo (Inverfest, concert)",
+   "Bulo (Inverfest, concert)"
+  ],
+  [
    "2027-01-08",
    "19:30",
    "« Simon Boccanegra » (Verdi, opéra)",
@@ -1643,6 +1715,20 @@
    "2027-01-10",
    "“Enowate” (Dickson Mbi, dance)",
    "‘Enowate’ (Dickson Mbi, dans)"
+  ],
+  [
+   "2027-01-08",
+   "21:00",
+   "Querido (Inverfest, concert)",
+   "md_elsol",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Querido (Inverfest, concert)",
+   "Querido (Inverfest, concert)"
   ],
   [
    "2027-01-09",
@@ -1715,6 +1801,20 @@
    "Tanxugueiras (Inverfest, concert)"
   ],
   [
+   "2027-01-09",
+   "21:00",
+   "Sarria (Inverfest, concert)",
+   "md_elsol",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Sarria (Inverfest, concert)",
+   "Sarria (Inverfest, concert)"
+  ],
+  [
    "2027-01-10",
    "12:30",
    "Basket : Real Madrid – FIATC Girona (Liga Endesa)",
@@ -1771,6 +1871,20 @@
    "Sho-Hai (Inverfest, concert)"
   ],
   [
+   "2027-01-10",
+   "21:00",
+   "The Crab Apples (Inverfest, concert)",
+   "md_elsol",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "The Crab Apples (Inverfest, concert)",
+   "The Crab Apples (Inverfest, concert)"
+  ],
+  [
    "2027-01-12",
    "",
    "« Rafael de León, el otro del 27 » (Juan Valderrama)",
@@ -1799,6 +1913,20 @@
    "Mon Laferte (concert)"
   ],
   [
+   "2027-01-13",
+   "21:00",
+   "Poster Boy (Inverfest, concert)",
+   "md_elsol",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Poster Boy (Inverfest, concert)",
+   "Poster Boy (Inverfest, concert)"
+  ],
+  [
    "2027-01-14",
    "20:45",
    "Basket : Real Madrid – Anadolu Efes (Euroligue)",
@@ -1825,6 +1953,20 @@
    "",
    "Funambulista (Inverfest, concert)",
    "Funambulista (Inverfest, concert)"
+  ],
+  [
+   "2027-01-14",
+   "21:00",
+   "Casino + Dinosaurio Meteorito (Inverfest, concert)",
+   "md_elsol",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Casino + Dinosaurio Meteorito (Inverfest, concert)",
+   "Casino + Dinosaurio Meteorito (Inverfest, concert)"
   ],
   [
    "2027-01-15",
@@ -1883,6 +2025,62 @@
    "Drugos (Inverfest, concert)"
   ],
   [
+   "2027-01-15",
+   "20:30",
+   "Rubén Pozo (Inverfest, concert)",
+   "md_joyeslava",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Rubén Pozo (Inverfest, concert)",
+   "Rubén Pozo (Inverfest, concert)"
+  ],
+  [
+   "2027-01-15",
+   "21:00",
+   "Begut (Inverfest, concert)",
+   "md_villanos",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Begut (Inverfest, concert)",
+   "Begut (Inverfest, concert)"
+  ],
+  [
+   "2027-01-15",
+   "21:00",
+   "Modelo (Inverfest, concert)",
+   "md_elsol",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Modelo (Inverfest, concert)",
+   "Modelo (Inverfest, concert)"
+  ],
+  [
+   "2027-01-15",
+   "21:30",
+   "Pavvla (Inverfest, concert)",
+   "md_siroco",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Pavvla (Inverfest, concert)",
+   "Pavvla (Inverfest, concert)"
+  ],
+  [
    "2027-01-16",
    "19:30",
    "Orchestre national d'Espagne : Kent Nagano, Ute Lemper, María Toledo (Beethoven, Weill)",
@@ -1923,6 +2121,48 @@
    "",
    "Vera Fauna (Inverfest, concert)",
    "Vera Fauna (Inverfest, concert)"
+  ],
+  [
+   "2027-01-16",
+   "20:00",
+   "Mikel Erentxun / Duncan Dhu (Inverfest, concert)",
+   "md_movistar",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Mikel Erentxun / Duncan Dhu (Inverfest, concert)",
+   "Mikel Erentxun / Duncan Dhu (Inverfest, concert)"
+  ],
+  [
+   "2027-01-16",
+   "21:00",
+   "Laia Alcolea (Inverfest, concert)",
+   "md_villanos",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Laia Alcolea (Inverfest, concert)",
+   "Laia Alcolea (Inverfest, concert)"
+  ],
+  [
+   "2027-01-16",
+   "21:30",
+   "Carmesi (Inverfest, concert)",
+   "md_siroco",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Carmesi (Inverfest, concert)",
+   "Carmesi (Inverfest, concert)"
   ],
   [
    "2027-01-17",
@@ -2037,6 +2277,20 @@
    "‘Los de ahí’ (Claudio Tolcachir, theater)"
   ],
   [
+   "2027-01-17",
+   "20:00",
+   "Alberto Vela (Inverfest, concert)",
+   "md_elsol",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Alberto Vela (Inverfest, concert)",
+   "Alberto Vela (Inverfest, concert)"
+  ],
+  [
    "2027-01-18",
    "19:30",
    "« NumEros II » (Compañía Nacional de Danza, danse)",
@@ -2149,6 +2403,34 @@
    "„Mirage” (Ballet du Grand Théâtre de Genève, dans)"
   ],
   [
+   "2027-01-21",
+   "18:00",
+   "« Guitón Onofre. El pícaro perdido » (théâtre classique, salle Tirso de Molina)",
+   "md_comedia",
+   "25 €",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-02-21",
+   "“Guitón Onofre. El pícaro perdido” (classical theatre, Sala Tirso de Molina)",
+   "„Guitón Onofre. El pícaro perdido” (klassiek theater, zaal Tirso de Molina)"
+  ],
+  [
+   "2027-01-21",
+   "21:00",
+   "Germán Salto (Inverfest, concert)",
+   "md_elsol",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Germán Salto (Inverfest, concert)",
+   "Germán Salto (Inverfest, concert)"
+  ],
+  [
    "2027-01-22",
    "19:30",
    "Orchestre national d'Espagne : Kristiina Poska, Tabea Zimmermann (Hindemith, Mendelssohn)",
@@ -2233,6 +2515,62 @@
    "‘La mujer fantasma’ (T de Teatre, theater)"
   ],
   [
+   "2027-01-22",
+   "20:30",
+   "Carlos Sadness (Inverfest, concert)",
+   "md_salabut",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Carlos Sadness (Inverfest, concert)",
+   "Carlos Sadness (Inverfest, concert)"
+  ],
+  [
+   "2027-01-22",
+   "20:30",
+   "Raimundo Amador (Inverfest, concert)",
+   "md_joyeslava",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Raimundo Amador (Inverfest, concert)",
+   "Raimundo Amador (Inverfest, concert)"
+  ],
+  [
+   "2027-01-22",
+   "21:00",
+   "Dear Joanne & Natalia Ferviu (Inverfest, concert)",
+   "md_elsol",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Dear Joanne & Natalia Ferviu (Inverfest, concert)",
+   "Dear Joanne & Natalia Ferviu (Inverfest, concert)"
+  ],
+  [
+   "2027-01-22",
+   "22:00",
+   "Espiritu System (Inverfest, concert)",
+   "md_siroco",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Espiritu System (Inverfest, concert)",
+   "Espiritu System (Inverfest, concert)"
+  ],
+  [
    "2027-01-23",
    "19:30",
    "Ermonela Jaho (concert lyrique)",
@@ -2301,6 +2639,48 @@
    "",
    "“Mirage” (Ballet du Grand Théâtre de Genève, dance)",
    "„Mirage” (Ballet du Grand Théâtre de Genève, dans)"
+  ],
+  [
+   "2027-01-23",
+   "21:00",
+   "Gazella (Inverfest, concert)",
+   "md_villanos",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Gazella (Inverfest, concert)",
+   "Gazella (Inverfest, concert)"
+  ],
+  [
+   "2027-01-23",
+   "21:00",
+   "Nat Simons (Inverfest, concert)",
+   "md_elsol",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Nat Simons (Inverfest, concert)",
+   "Nat Simons (Inverfest, concert)"
+  ],
+  [
+   "2027-01-23",
+   "21:30",
+   "Kariatides (Inverfest, concert)",
+   "md_siroco",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Kariatides (Inverfest, concert)",
+   "Kariatides (Inverfest, concert)"
   ],
   [
    "2027-01-24",
@@ -2401,6 +2781,20 @@
    "‘GRRRL’ (theater)"
   ],
   [
+   "2027-01-24",
+   "20:00",
+   "Floridablanca (Inverfest, concert)",
+   "md_elsol",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Floridablanca (Inverfest, concert)",
+   "Floridablanca (Inverfest, concert)"
+  ],
+  [
    "2027-01-25",
    "",
    "« Kazú y los hombres voladores » (marionnettes, Titerescena)",
@@ -2485,6 +2879,20 @@
    "El Yiyo y Cynthia Cano (flamenco, balzaal Isabel II)"
   ],
   [
+   "2027-01-27",
+   "21:30",
+   "Marilia Monzón (Inverfest, concert)",
+   "md_siroco",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Marilia Monzón (Inverfest, concert)",
+   "Marilia Monzón (Inverfest, concert)"
+  ],
+  [
    "2027-01-28",
    "19:30",
    "« Los gavilanes » (Guerrero, zarzuela)",
@@ -2539,6 +2947,20 @@
    "",
    "El Yiyo y Cynthia Cano (flamenco, Isabel II ballroom)",
    "El Yiyo y Cynthia Cano (flamenco, balzaal Isabel II)"
+  ],
+  [
+   "2027-01-28",
+   "21:00",
+   "Escandaloso Xposito (Inverfest, concert)",
+   "md_elsol",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Escandaloso Xposito (Inverfest, concert)",
+   "Escandaloso Xposito (Inverfest, concert)"
   ],
   [
    "2027-01-29",
@@ -2597,6 +3019,76 @@
    "El Yiyo y Cynthia Cano (flamenco, balzaal Isabel II)"
   ],
   [
+   "2027-01-29",
+   "20:00",
+   "Jorge Pardo 6tet (Inverfest, concert)",
+   "md_albeniz",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Jorge Pardo 6tet (Inverfest, concert)",
+   "Jorge Pardo 6tet (Inverfest, concert)"
+  ],
+  [
+   "2027-01-29",
+   "20:30",
+   "Dollar Selmouni (Inverfest, concert)",
+   "md_salabut",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Dollar Selmouni (Inverfest, concert)",
+   "Dollar Selmouni (Inverfest, concert)"
+  ],
+  [
+   "2027-01-29",
+   "21:00",
+   "Los Nikis de la Pradera (Inverfest, concert)",
+   "md_elsol",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Los Nikis de la Pradera (Inverfest, concert)",
+   "Los Nikis de la Pradera (Inverfest, concert)"
+  ],
+  [
+   "2027-01-29",
+   "21:00",
+   "Pancho Varona (Inverfest, concert)",
+   "md_villanos",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Pancho Varona (Inverfest, concert)",
+   "Pancho Varona (Inverfest, concert)"
+  ],
+  [
+   "2027-01-29",
+   "21:30",
+   "Canastereo (Inverfest, concert)",
+   "md_siroco",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Canastereo (Inverfest, concert)",
+   "Canastereo (Inverfest, concert)"
+  ],
+  [
    "2027-01-30",
    "19:30",
    "« Los gavilanes » (Guerrero, zarzuela)",
@@ -2651,6 +3143,62 @@
    "",
    "El Yiyo y Cynthia Cano (flamenco, Isabel II ballroom)",
    "El Yiyo y Cynthia Cano (flamenco, balzaal Isabel II)"
+  ],
+  [
+   "2027-01-30",
+   "20:00",
+   "Javier Ruibal (Inverfest, concert)",
+   "md_albeniz",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Javier Ruibal (Inverfest, concert)",
+   "Javier Ruibal (Inverfest, concert)"
+  ],
+  [
+   "2027-01-30",
+   "20:00",
+   "Yawners + Prince Daddy and the Hyenas (Inverfest, concert)",
+   "md_elsol",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Yawners + Prince Daddy and the Hyenas (Inverfest, concert)",
+   "Yawners + Prince Daddy and the Hyenas (Inverfest, concert)"
+  ],
+  [
+   "2027-01-30",
+   "21:00",
+   "El Nido (Inverfest, concert)",
+   "md_villanos",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "El Nido (Inverfest, concert)",
+   "El Nido (Inverfest, concert)"
+  ],
+  [
+   "2027-01-30",
+   "21:00",
+   "La Trinidad (Inverfest, concert)",
+   "md_siroco",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "La Trinidad (Inverfest, concert)",
+   "La Trinidad (Inverfest, concert)"
   ],
   [
    "2027-01-31",
@@ -2721,6 +3269,34 @@
    "",
    "Football: Rayo Vallecano – Real Madrid (LaLiga)",
    "Voetbal: Rayo Vallecano – Real Madrid (LaLiga)"
+  ],
+  [
+   "2027-01-31",
+   "19:00",
+   "Amancio Prada (Inverfest, concert)",
+   "md_albeniz",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Amancio Prada (Inverfest, concert)",
+   "Amancio Prada (Inverfest, concert)"
+  ],
+  [
+   "2027-01-31",
+   "20:00",
+   "Baloncesto (Inverfest, concert)",
+   "md_elsol",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Baloncesto (Inverfest, concert)",
+   "Baloncesto (Inverfest, concert)"
   ],
   [
    "2027-02-01",
@@ -2835,6 +3411,34 @@
    "Xoel López (Inverfest, concert)"
   ],
   [
+   "2027-02-04",
+   "20:00",
+   "« El anzuelo de Indias » (d'après Lope de Vega)",
+   "md_comedia",
+   "dès 6 €",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-02-21",
+   "“El anzuelo de Indias” (after Lope de Vega)",
+   "„El anzuelo de Indias” (naar Lope de Vega)"
+  ],
+  [
+   "2027-02-04",
+   "21:00",
+   "R de Rumba & Porcel (Inverfest, concert)",
+   "md_elsol",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "R de Rumba & Porcel (Inverfest, concert)",
+   "R de Rumba & Porcel (Inverfest, concert)"
+  ],
+  [
    "2027-02-05",
    "19:30",
    "Festival Schubert : Kent Nagano et l'Orchestre national d'Espagne",
@@ -2903,6 +3507,48 @@
    "",
    "“Barroco(co)” (Aracaladanza, dance)",
    "„Barroco(co)” (Aracaladanza, dans)"
+  ],
+  [
+   "2027-02-05",
+   "20:00",
+   "Rocío Márquez (Inverfest, concert)",
+   "md_albeniz",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Rocío Márquez (Inverfest, concert)",
+   "Rocío Márquez (Inverfest, concert)"
+  ],
+  [
+   "2027-02-05",
+   "20:30",
+   "Toundra (Inverfest, concert)",
+   "md_salabut",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Toundra (Inverfest, concert)",
+   "Toundra (Inverfest, concert)"
+  ],
+  [
+   "2027-02-05",
+   "21:00",
+   "Quinto Diario (Inverfest, concert)",
+   "md_elsol",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Quinto Diario (Inverfest, concert)",
+   "Quinto Diario (Inverfest, concert)"
   ],
   [
    "2027-02-06",
@@ -2975,6 +3621,48 @@
    "„Barroco(co)” (Aracaladanza, dans)"
   ],
   [
+   "2027-02-06",
+   "20:00",
+   "Salvador Sobral (Inverfest, concert)",
+   "md_albeniz",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Salvador Sobral (Inverfest, concert)",
+   "Salvador Sobral (Inverfest, concert)"
+  ],
+  [
+   "2027-02-06",
+   "21:00",
+   "Anier (Inverfest, concert)",
+   "md_elsol",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Anier (Inverfest, concert)",
+   "Anier (Inverfest, concert)"
+  ],
+  [
+   "2027-02-06",
+   "21:00",
+   "Razz (Inverfest, concert)",
+   "md_villanos",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Razz (Inverfest, concert)",
+   "Razz (Inverfest, concert)"
+  ],
+  [
    "2027-02-07",
    "18:00",
    "« Los gavilanes » (Guerrero, zarzuela)",
@@ -3029,6 +3717,34 @@
    "",
    "Basketball: Real Madrid – Kosner Baskonia (Liga Endesa)",
    "Basketbal: Real Madrid – Kosner Baskonia (Liga Endesa)"
+  ],
+  [
+   "2027-02-07",
+   "19:00",
+   "Falla y Ole (Inverfest, concert)",
+   "md_albeniz",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Falla y Ole (Inverfest, concert)",
+   "Falla y Ole (Inverfest, concert)"
+  ],
+  [
+   "2027-02-07",
+   "20:00",
+   "Junio + Aeronave Adolescente (Inverfest, concert)",
+   "md_elsol",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Junio + Aeronave Adolescente (Inverfest, concert)",
+   "Junio + Aeronave Adolescente (Inverfest, concert)"
   ],
   [
    "2027-02-09",
@@ -3199,6 +3915,20 @@
    "Disney On Ice ‘Un viaje mágico’"
   ],
   [
+   "2027-02-12",
+   "20:00",
+   "Martirio (Inverfest, concert)",
+   "md_albeniz",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Martirio (Inverfest, concert)",
+   "Martirio (Inverfest, concert)"
+  ],
+  [
    "2027-02-13",
    "19:30",
    "Festival Schubert : Kent Nagano et l'Orchestre national d'Espagne",
@@ -3283,6 +4013,34 @@
    "Disney On Ice ‘Un viaje mágico’"
   ],
   [
+   "2027-02-13",
+   "20:00",
+   "Sole Giménez (Inverfest, concert)",
+   "md_albeniz",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Sole Giménez (Inverfest, concert)",
+   "Sole Giménez (Inverfest, concert)"
+  ],
+  [
+   "2027-02-13",
+   "21:00",
+   "Laaza (Inverfest, concert)",
+   "md_villanos",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Laaza (Inverfest, concert)",
+   "Laaza (Inverfest, concert)"
+  ],
+  [
    "2027-02-14",
    "20:30",
    "Jacob Banks (concert)",
@@ -3337,6 +4095,20 @@
    "",
    "Disney On Ice “Un viaje mágico”",
    "Disney On Ice ‘Un viaje mágico’"
+  ],
+  [
+   "2027-02-14",
+   "19:00",
+   "Amor de Cine (Inverfest, concert)",
+   "md_albeniz",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Amor de Cine (Inverfest, concert)",
+   "Amor de Cine (Inverfest, concert)"
   ],
   [
    "2027-02-15",
@@ -3507,6 +4279,34 @@
    "Las Petunias (concert)"
   ],
   [
+   "2027-02-19",
+   "20:00",
+   "Carlos de Jacoba & Ciutat (Inverfest, concert)",
+   "md_albeniz",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Carlos de Jacoba & Ciutat (Inverfest, concert)",
+   "Carlos de Jacoba & Ciutat (Inverfest, concert)"
+  ],
+  [
+   "2027-02-19",
+   "20:30",
+   "Gara Durán (Inverfest, concert)",
+   "md_salabut",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Gara Durán (Inverfest, concert)",
+   "Gara Durán (Inverfest, concert)"
+  ],
+  [
    "2027-02-20",
    "10:30",
    "« De la Z a la A » (Diabolus in Música, spectacle familial)",
@@ -3589,6 +4389,20 @@
    "",
    "Éxtasis (Inverfest, concert)",
    "Éxtasis (Inverfest, concert)"
+  ],
+  [
+   "2027-02-20",
+   "20:00",
+   "Conchita (Inverfest, concert)",
+   "md_albeniz",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Conchita (Inverfest, concert)",
+   "Conchita (Inverfest, concert)"
   ],
   [
    "2027-02-21",
@@ -3701,6 +4515,34 @@
    "2027-04-06",
    "“Los nuestros” (Lucía Carballal, theatre)",
    "‘Los nuestros’ (Lucía Carballal, theater)"
+  ],
+  [
+   "2027-02-21",
+   "19:00",
+   "Harry Potter y Piratas del Caribe (Inverfest, concert)",
+   "md_albeniz",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Harry Potter y Piratas del Caribe (Inverfest, concert)",
+   "Harry Potter y Piratas del Caribe (Inverfest, concert)"
+  ],
+  [
+   "2027-02-21",
+   "20:30",
+   "Gara Durán (Inverfest, concert)",
+   "md_salabut",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Gara Durán (Inverfest, concert)",
+   "Gara Durán (Inverfest, concert)"
   ],
   [
    "2027-02-22",
@@ -3829,6 +4671,20 @@
    "„Brel” (Rosas, dans)"
   ],
   [
+   "2027-02-25",
+   "21:30",
+   "Billman (Inverfest, concert)",
+   "md_siroco",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Billman (Inverfest, concert)",
+   "Billman (Inverfest, concert)"
+  ],
+  [
    "2027-02-26",
    "19:30",
    "Orchestre national d'Espagne : Vasily Petrenko (Strauss, Mahler)",
@@ -3883,6 +4739,34 @@
    "",
    "“Brel” (Rosas, dance)",
    "„Brel” (Rosas, dans)"
+  ],
+  [
+   "2027-02-26",
+   "20:00",
+   "Chipi La Canalla (Inverfest, concert)",
+   "md_albeniz",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Chipi La Canalla (Inverfest, concert)",
+   "Chipi La Canalla (Inverfest, concert)"
+  ],
+  [
+   "2027-02-26",
+   "21:00",
+   "Yarea (Inverfest, concert)",
+   "md_villanos",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Yarea (Inverfest, concert)",
+   "Yarea (Inverfest, concert)"
   ],
   [
    "2027-02-27",
@@ -3941,6 +4825,20 @@
    "„Brel” (Rosas, dans)"
   ],
   [
+   "2027-02-27",
+   "20:00",
+   "Fetén Fetén (Inverfest, concert)",
+   "md_albeniz",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Fetén Fetén (Inverfest, concert)",
+   "Fetén Fetén (Inverfest, concert)"
+  ],
+  [
    "2027-02-28",
    "11:30",
    "Orchestre national d'Espagne : Vasily Petrenko (Strauss, Mahler)",
@@ -3995,6 +4893,20 @@
    "",
    "Real Madrid – Valencia (Liga)",
    "Real Madrid – Valencia (Liga)"
+  ],
+  [
+   "2027-02-28",
+   "19:00",
+   "Izaro (Inverfest, concert)",
+   "md_albeniz",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Izaro (Inverfest, concert)",
+   "Izaro (Inverfest, concert)"
   ],
   [
    "2027-03-02",
@@ -4137,6 +5049,34 @@
    "Ginebras (concert)"
   ],
   [
+   "2027-03-05",
+   "18:00",
+   "« Tinta y mujer, el oro de un siglo » (théâtre, salle Tirso de Molina)",
+   "md_comedia",
+   "25 €",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-03-21",
+   "“Tinta y mujer, el oro de un siglo” (theatre, Sala Tirso de Molina)",
+   "„Tinta y mujer, el oro de un siglo” (theater, zaal Tirso de Molina)"
+  ],
+  [
+   "2027-03-05",
+   "20:00",
+   "Lorena Álvarez (Inverfest, concert)",
+   "md_albeniz",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Lorena Álvarez (Inverfest, concert)",
+   "Lorena Álvarez (Inverfest, concert)"
+  ],
+  [
    "2027-03-06",
    "19:30",
    "Orchestre national d'Espagne : Santtu-Matias Rouvali, Bruce Liu (Tchaikovsky, Stravinsky)",
@@ -4191,6 +5131,20 @@
    "",
    "Kabrönes (concert)",
    "Kabrönes (concert)"
+  ],
+  [
+   "2027-03-06",
+   "20:00",
+   "Pedro Guerra (Inverfest, concert)",
+   "md_albeniz",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Pedro Guerra (Inverfest, concert)",
+   "Pedro Guerra (Inverfest, concert)"
   ],
   [
    "2027-03-07",
@@ -4499,6 +5453,20 @@
    "",
    "Triángulo de Amor Bizarro (concert)",
    "Triángulo de Amor Bizarro (concert)"
+  ],
+  [
+   "2027-03-12",
+   "21:00",
+   "Alejo (Inverfest, concert)",
+   "md_elsol",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Alejo (Inverfest, concert)",
+   "Alejo (Inverfest, concert)"
   ],
   [
    "2027-03-13",
@@ -4865,6 +5833,34 @@
    "„Peces borrosos” (Carmen Fumero, dans)"
   ],
   [
+   "2027-03-18",
+   "20:00",
+   "« El amor enamorado » (Lope de Vega, Jeune Compagnie nationale de théâtre classique)",
+   "md_comedia",
+   "dès 6 €",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-05-09",
+   "“El amor enamorado” (Lope de Vega, Young National Classical Theatre Company)",
+   "„El amor enamorado” (Lope de Vega, Jong Nationaal Gezelschap voor Klassiek Theater)"
+  ],
+  [
+   "2027-03-18",
+   "21:00",
+   "Omega (Inverfest, concert)",
+   "md_riviera",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Omega (Inverfest, concert)",
+   "Omega (Inverfest, concert)"
+  ],
+  [
    "2027-03-19",
    "19:30",
    "« La bruja » (Chapí, zarzuela)",
@@ -5199,6 +6195,20 @@
    "",
    "Tash Sultana (concert)",
    "Tash Sultana (concert)"
+  ],
+  [
+   "2027-04-01",
+   "18:00",
+   "« Jardín de flores curiosas » (théâtre, salle Tirso de Molina)",
+   "md_comedia",
+   "25 €",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-04-18",
+   "“Jardín de flores curiosas” (theatre, Sala Tirso de Molina)",
+   "„Jardín de flores curiosas” (theater, zaal Tirso de Molina)"
   ],
   [
    "2027-04-02",
@@ -6265,6 +7275,20 @@
    "Salomé Ramírez y Álvaro Mora (flamenco, balzaal Isabel II)"
   ],
   [
+   "2027-04-29",
+   "18:00",
+   "« La jácara de los cuerpos imposibles » (théâtre et danse, salle Tirso de Molina)",
+   "md_comedia",
+   "25 €",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-05-09",
+   "“La jácara de los cuerpos imposibles” (theatre and dance, Sala Tirso de Molina)",
+   "„La jácara de los cuerpos imposibles” (theater en dans, zaal Tirso de Molina)"
+  ],
+  [
    "2027-04-30",
    "19:30",
    "« Norma » (Bellini, opéra)",
@@ -6685,6 +7709,20 @@
    "The World of Hans Zimmer (concert)"
   ],
   [
+   "2027-05-14",
+   "20:15",
+   "« Enfoques » : rencontre avec l'équipe de « Tannhäuser »",
+   "md_teatroreal",
+   "",
+   0,
+   0,
+   "atel",
+   0,
+   "",
+   "“Enfoques”: meet the team of “Tannhäuser”",
+   "„Enfoques”: ontmoeting met het team van „Tannhäuser”"
+  ],
+  [
    "2027-05-15",
    "19:30",
    "Orchestre national d'Espagne : David Afkham, Christiane Karg (Schumann)",
@@ -6865,6 +7903,20 @@
    "",
    "Quevedo (concert)",
    "Quevedo (concert)"
+  ],
+  [
+   "2027-05-20",
+   "20:00",
+   "« El libro de buen amor » (Arcipreste de Hita, mise en scène de Ricardo Iniesta)",
+   "md_comedia",
+   "dès 6 €",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-06-06",
+   "“El libro de buen amor” (Arcipreste de Hita, directed by Ricardo Iniesta)",
+   "„El libro de buen amor” (Arcipreste de Hita, regie Ricardo Iniesta)"
   ],
   [
    "2027-05-21",
@@ -9274,6 +10326,17 @@
    "expo",
    0,
    ""
+  ],
+  [
+   "« El Rey León », la comédie musicale à l'affiche du Teatro Lope de Vega (Stage Entertainment).",
+   "md_lopedevega",
+   "à l'affiche",
+   "dès 29 €",
+   0,
+   1,
+   "spec",
+   0,
+   ""
   ]
  ],
  "X": [
@@ -9433,6 +10496,13 @@
     "Table gastronomique du célèbre tablao de flamenco, une étoile au Guide Michelin.",
     40.412742,
     -3.714155
+   ],
+   [
+    "Trèsde",
+    "Calle de la Cava Alta, 17",
+    "Cuisine actuelle dans le quartier de La Latina, Bib Gourmand du Guide Michelin.",
+    40.412118,
+    -3.709231
    ]
   ],
   "malasana": [
@@ -9442,6 +10512,20 @@
     "Cuisine d'avant-garde de Diego Guerrero, deux étoiles au Guide Michelin.",
     40.424594,
     -3.696332
+   ],
+   [
+    "Bolívar",
+    "Calle de Manuela Malasaña, 28",
+    "Cuisine traditionnelle au cœur de Malasaña, Bib Gourmand du Guide Michelin.",
+    40.428912,
+    -3.705405
+   ],
+   [
+    "Nacha",
+    "Calle del Conde Duque, 32",
+    "Cuisine de fusion face au centre culturel Conde Duque, Bib Gourmand du Guide Michelin.",
+    40.428008,
+    -3.709994
    ]
   ],
   "salamanca": [
@@ -9575,6 +10659,14 @@
    "de janvier à décembre",
    0,
    "2027-12-26"
+  ],
+  [
+   "centro",
+   "Inverfest, le festival d'hiver",
+   "Plus de 130 concerts dans les salles de Madrid, du Teatro Circo Price à La Riviera, en passant par le Teatro Albéniz, la Sala El Sol et Conde Duque : Fito & Fitipaldis, Xoel López, Salvador Sobral, Martirio, Pedro Guerra…",
+   "du 7/01 au 18/03",
+   0,
+   "2027-03-18"
   ]
  ],
  "LA": [
@@ -9594,7 +10686,7 @@
   "Édition en français · aussi en English et Nederlands"
  ],
  "lead": "Une première sélection de rendez-vous publics à Madrid : saison du Teatro Real et du Teatro de la Zarzuela, concerts de l'Orchestre national au Auditorio Nacional, danse à Matadero, Noël et cavalcade des Rois, grands musées, matchs du Real Madrid et de l'Atlético, Mad Cool en juillet. La sélection s'étoffe chaque jour.",
- "src": "Dates, heures et tarifs relevés le 27/12/2026 auprès du Teatro Real (billetterie officielle et programme de saison), du Teatro de la Zarzuela (brochure et tarifs de la saison 2026-27), de l'Orquesta y Coro Nacionales de España (livre de saison), du Centro Dramático Nacional, des Teatros del Canal (Comunidad de Madrid), du Movistar Arena, du Palacio Vistalegre, de la salle La Riviera, de la Ville de Madrid (programme de Noël 2026-2027, saison 2027 du Centro Danza Matadero, calendrier officiel des jours fériés 2027), des musées du Prado, Thyssen-Bornemisza et Reina Sofía, de LaLiga, du Real Madrid, de l'Atlético de Madrid et du Rayo Vallecano, du Guide Michelin ; Mad Cool d'après la presse (La Ganzúa). Coordonnées : OpenStreetMap et datos.madrid.es. Vérifiez avant de vous déplacer.",
+ "src": "Dates, heures et tarifs relevés le 27/12/2026 auprès du Teatro Real (billetterie officielle et programme de saison), du Teatro de la Zarzuela (brochure et tarifs de la saison 2026-27), de l'Orquesta y Coro Nacionales de España (livre de saison), du Centro Dramático Nacional, des Teatros del Canal (Comunidad de Madrid), du Movistar Arena, du Palacio Vistalegre, de la salle La Riviera, de la Ville de Madrid (programme de Noël 2026-2027, saison 2027 du Centro Danza Matadero, calendrier officiel des jours fériés 2027), des musées du Prado, Thyssen-Bornemisza et Reina Sofía, de LaLiga, du Real Madrid, de l'Atlético de Madrid et du Rayo Vallecano, de la Compañía Nacional de Teatro Clásico (programme de la saison 2026-27), du festival Inverfest (programmation officielle), de Stage Entertainment (El Rey León), du Guide Michelin ; Mad Cool d'après la presse (La Ganzúa). Coordonnées : OpenStreetMap et datos.madrid.es. Vérifiez avant de vous déplacer.",
  "note": "Édition de Madrid en préparation, visible seulement avec le lien d'aperçu.",
  "dt": false,
  "meta": {
