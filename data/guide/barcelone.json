@@ -488,6 +488,20 @@
  "E": [
   [
    "2026-12-27",
+   "17:00",
+   "« Kaamos », Anna Rubirola (spectacle familial)",
+   "bc_mercatflors",
+   "12 €",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "“Kaamos”, Anna Rubirola (family show)",
+   "„Kaamos”, Anna Rubirola (familievoorstelling)"
+  ],
+  [
+   "2026-12-27",
    "",
    "Doctor Prats (concert de Noël en famille)",
    "bc_salaapolo",
@@ -513,6 +527,20 @@
    "2027-03-07",
    "El Mago Pop : « Nada es imposible » (magic show)",
    "El Mago Pop : « Nada es imposible » (goochelshow)"
+  ],
+  [
+   "2026-12-27",
+   "",
+   "Impro Show (improvisation)",
+   "bc_teatreneu",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-02-28",
+   "Impro Show (improv)",
+   "Impro Show (improvisatie)"
   ],
   [
    "2026-12-27",
@@ -587,16 +615,16 @@
   [
    "2026-12-27",
    "",
-   "« Kaamos », Anna Rubirola (spectacle familial)",
-   "bc_mercatflors",
+   "« Inexplicable », Manu Llari (spectacle)",
+   "bc_teatreneu",
    "",
    0,
-   1,
+   0,
    "spec",
    0,
-   "2027-01-10",
-   "“Kaamos”, Anna Rubirola (family show)",
-   "„Kaamos”, Anna Rubirola (familievoorstelling)"
+   "2027-02-28",
+   "“Inexplicable”, Manu Llari (show)",
+   "„Inexplicable”, Manu Llari (voorstelling)"
   ],
   [
    "2026-12-27",
@@ -615,6 +643,34 @@
   [
    "2026-12-27",
    "",
+   "« La biblioteca secreta », Màgia Kids (spectacle familial)",
+   "bc_teatreneu",
+   "",
+   0,
+   1,
+   "spec",
+   0,
+   "2027-02-27",
+   "“La biblioteca secreta”, Màgia Kids (family show)",
+   "„La biblioteca secreta”, Màgia Kids (familievoorstelling)"
+  ],
+  [
+   "2026-12-27",
+   "",
+   "« La nit més màgica » (magie)",
+   "bc_teatreneu",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-01-05",
+   "“La nit més màgica” (magic show)",
+   "„La nit més màgica” (goochelshow)"
+  ],
+  [
+   "2026-12-27",
+   "",
    "« Los chicos del coro » (comédie musicale)",
    "bc_apolo",
    "",
@@ -625,6 +681,34 @@
    "2027-02-14",
    "“Los chicos del coro” (musical)",
    "„Los chicos del coro” (musical)"
+  ],
+  [
+   "2026-12-27",
+   "",
+   "« Los hijos – Adolescentes », Andrés Torres (spectacle)",
+   "bc_teatreneu",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-03-27",
+   "“Los hijos – Adolescentes”, Andrés Torres (show)",
+   "„Los hijos – Adolescentes”, Andrés Torres (voorstelling)"
+  ],
+  [
+   "2026-12-27",
+   "",
+   "« Magia a la carta », Daniel Sánchez (magie)",
+   "bc_teatreneu",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-03-27",
+   "“Magia a la carta”, Daniel Sánchez (magic show)",
+   "„Magia a la carta”, Daniel Sánchez (goochelshow)"
   ],
   [
    "2026-12-27",
@@ -657,6 +741,20 @@
   [
    "2026-12-27",
    "",
+   "« Monólogos & vermut » (stand-up, le dimanche à 12 h 30)",
+   "bc_teatreneu",
+   "18 €",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-01-31",
+   "“Monólogos & vermut” (stand-up, Sundays at 12.30 pm)",
+   "„Monólogos & vermut” (stand-up, zondag om 12.30 uur)"
+  ],
+  [
+   "2026-12-27",
+   "",
    "« Operació Òpera » (spectacle familial)",
    "bc_caixaforum",
    "",
@@ -681,6 +779,62 @@
    "2027-01-24",
    "“Titó El Musical” (family show)",
    "„Titó El Musical” (familievoorstelling)"
+  ],
+  [
+   "2026-12-27",
+   "",
+   "« Una capseta que batega » (spectacle familial)",
+   "bc_teatreneu",
+   "",
+   0,
+   1,
+   "spec",
+   0,
+   "2027-01-31",
+   "“Una capseta que batega” (family show)",
+   "„Una capseta que batega” (familievoorstelling)"
+  ],
+  [
+   "2026-12-27",
+   "",
+   "« Viejóvenes », Raquel Ramos et Borja Calvo (spectacle)",
+   "bc_teatreneu",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-02-27",
+   "“Viejóvenes”, Raquel Ramos and Borja Calvo (show)",
+   "„Viejóvenes”, Raquel Ramos en Borja Calvo (voorstelling)"
+  ],
+  [
+   "2026-12-27",
+   "",
+   "« Érase una vez los 80 », Jorge Santini (spectacle)",
+   "bc_teatreneu",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-03-21",
+   "“Érase una vez los 80”, Jorge Santini (show)",
+   "„Érase una vez los 80”, Jorge Santini (voorstelling)"
+  ],
+  [
+   "2026-12-28",
+   "17:00",
+   "« Kaamos », Anna Rubirola (spectacle familial)",
+   "bc_mercatflors",
+   "12 €",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "“Kaamos”, Anna Rubirola (family show)",
+   "„Kaamos”, Anna Rubirola (familievoorstelling)"
   ],
   [
    "2026-12-28",
@@ -725,11 +879,39 @@
    "Soulful Christmas (concert)"
   ],
   [
-   "2026-12-29",
+   "2026-12-28",
    "",
+   "« Nacido al revés », Gabriel Córdoba (spectacle)",
+   "bc_teatreneu",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-01-22",
+   "“Nacido al revés”, Gabriel Córdoba (show)",
+   "„Nacido al revés”, Gabriel Córdoba (voorstelling)"
+  ],
+  [
+   "2026-12-29",
+   "17:00",
+   "« Kaamos », Anna Rubirola (spectacle familial)",
+   "bc_mercatflors",
+   "12 €",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "“Kaamos”, Anna Rubirola (family show)",
+   "„Kaamos”, Anna Rubirola (familievoorstelling)"
+  ],
+  [
+   "2026-12-29",
+   "19:00",
    "Concert de fin d'année : Peyu et Arnau Tordera",
    "bc_auditori",
-   "",
+   "dès 20 €",
    0,
    0,
    "spec",
@@ -755,6 +937,20 @@
   [
    "2026-12-29",
    "",
+   "« Agència Matrimonial 7 d'Amor », Productora 23 (spectacle)",
+   "bc_teatreneu",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-03-12",
+   "“Agència Matrimonial 7 d'Amor”, Productora 23 (show)",
+   "„Agència Matrimonial 7 d'Amor”, Productora 23 (voorstelling)"
+  ],
+  [
+   "2026-12-29",
+   "",
    "« Gran Gala Flamenco » (spectacle)",
    "bc_poliorama",
    "",
@@ -765,6 +961,48 @@
    "",
    "“Gran Gala Flamenco” (show)",
    "„Gran Gala Flamenco” (voorstelling)"
+  ],
+  [
+   "2026-12-30",
+   "12:00",
+   "« …i les idees volen! », Animal Religion (spectacle familial)",
+   "bc_mercatflors",
+   "8 €",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "“…i les idees volen!”, Animal Religion (family show)",
+   "„…i les idees volen!”, Animal Religion (familievoorstelling)"
+  ],
+  [
+   "2026-12-30",
+   "17:00",
+   "« Kaamos », Anna Rubirola (spectacle familial)",
+   "bc_mercatflors",
+   "12 €",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "“Kaamos”, Anna Rubirola (family show)",
+   "„Kaamos”, Anna Rubirola (familievoorstelling)"
+  ],
+  [
+   "2026-12-30",
+   "19:00",
+   "Concert de fin d'année : Peyu et Arnau Tordera",
+   "bc_auditori",
+   "dès 20 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "End-of-year concert: Peyu and Arnau Tordera",
+   "Eindejaarsconcert: Peyu en Arnau Tordera"
   ],
   [
    "2026-12-30",
@@ -797,20 +1035,6 @@
   [
    "2026-12-30",
    "",
-   "Concert de fin d'année : Peyu et Arnau Tordera",
-   "bc_auditori",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "End-of-year concert: Peyu and Arnau Tordera",
-   "Eindejaarsconcert: Peyu en Arnau Tordera"
-  ],
-  [
-   "2026-12-30",
-   "",
    "Love of Lesbian (concert)",
    "bc_salaapolo",
    "",
@@ -837,20 +1061,6 @@
    "„Gran Gala Flamenco” (voorstelling)"
   ],
   [
-   "2026-12-30",
-   "",
-   "« …i les idees volen! », Animal Religion (spectacle familial)",
-   "bc_mercatflors",
-   "",
-   0,
-   1,
-   "spec",
-   0,
-   "2027-01-10",
-   "“…i les idees volen!”, Animal Religion (family show)",
-   "„…i les idees volen!”, Animal Religion (familievoorstelling)"
-  ],
-  [
    "2026-12-31",
    "",
    "Réveillon du Nouvel An aux Razzmatazz Clubs",
@@ -866,6 +1076,34 @@
   ],
   [
    "2027-01-02",
+   "12:00",
+   "« …i les idees volen! », Animal Religion (spectacle familial)",
+   "bc_mercatflors",
+   "8 €",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "“…i les idees volen!”, Animal Religion (family show)",
+   "„…i les idees volen!”, Animal Religion (familievoorstelling)"
+  ],
+  [
+   "2027-01-02",
+   "17:00",
+   "« Kaamos », Anna Rubirola (spectacle familial)",
+   "bc_mercatflors",
+   "12 €",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "“Kaamos”, Anna Rubirola (family show)",
+   "„Kaamos”, Anna Rubirola (familievoorstelling)"
+  ],
+  [
+   "2027-01-02",
    "19:00",
    "« La bohème » de Puccini (opéra)",
    "bc_liceu",
@@ -877,6 +1115,20 @@
    "",
    "“La bohème” by Puccini (opera)",
    "„La bohème” van Puccini (opera)"
+  ],
+  [
+   "2027-01-02",
+   "",
+   "« La llibreria màgica », Cia. Peixospeixeres (spectacle familial)",
+   "bc_teatreneu",
+   "",
+   0,
+   1,
+   "spec",
+   0,
+   "2027-03-27",
+   "“La llibreria màgica”, Cia. Peixospeixeres (family show)",
+   "„La llibreria màgica”, Cia. Peixospeixeres (familievoorstelling)"
   ],
   [
    "2027-01-02",
@@ -933,6 +1185,34 @@
    "",
    "Handel's “Messiah”, selection (Vespres d'Arnadí, cond. Xavier Puig)",
    "„Messiah” van Händel, selectie (Vespres d'Arnadí, dir. Xavier Puig)"
+  ],
+  [
+   "2027-01-03",
+   "12:00",
+   "« …i les idees volen! », Animal Religion (spectacle familial)",
+   "bc_mercatflors",
+   "8 €",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "“…i les idees volen!”, Animal Religion (family show)",
+   "„…i les idees volen!”, Animal Religion (familievoorstelling)"
+  ],
+  [
+   "2027-01-03",
+   "17:00",
+   "« Kaamos », Anna Rubirola (spectacle familial)",
+   "bc_mercatflors",
+   "12 €",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "“Kaamos”, Anna Rubirola (family show)",
+   "„Kaamos”, Anna Rubirola (familievoorstelling)"
   ],
   [
    "2027-01-03",
@@ -1146,6 +1426,20 @@
   ],
   [
    "2027-01-08",
+   "22:30",
+   "David Cepo : « No cruces los brazos » (humour)",
+   "bc_coliseum",
+   "dès 22 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "David Cepo: “No cruces los brazos” (comedy)",
+   "David Cepo: „No cruces los brazos” (humor)"
+  ],
+  [
+   "2027-01-08",
    "",
    "Barry B (concert)",
    "bc_sjclub",
@@ -1201,6 +1495,48 @@
    "„Dimanche” (theater)"
   ],
   [
+   "2027-01-08",
+   "",
+   "« L'eminència humana », Sr. Bohigues (spectacle)",
+   "bc_teatreneu",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-01-22",
+   "“L'eminència humana”, Sr. Bohigues (show)",
+   "„L'eminència humana”, Sr. Bohigues (voorstelling)"
+  ],
+  [
+   "2027-01-09",
+   "12:00",
+   "« …i les idees volen! », Animal Religion (spectacle familial)",
+   "bc_mercatflors",
+   "8 €",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "“…i les idees volen!”, Animal Religion (family show)",
+   "„…i les idees volen!”, Animal Religion (familievoorstelling)"
+  ],
+  [
+   "2027-01-09",
+   "17:00",
+   "« Kaamos », Anna Rubirola (spectacle familial)",
+   "bc_mercatflors",
+   "12 €",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "“Kaamos”, Anna Rubirola (family show)",
+   "„Kaamos”, Anna Rubirola (familievoorstelling)"
+  ],
+  [
    "2027-01-09",
    "18:00",
    "« La bohème » de Puccini (opéra)",
@@ -1227,6 +1563,20 @@
    "",
    "Hakuna (concert)",
    "Hakuna (concert)"
+  ],
+  [
+   "2027-01-09",
+   "22:30",
+   "David Cepo : « No cruces los brazos » (humour)",
+   "bc_coliseum",
+   "dès 22 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "David Cepo: “No cruces los brazos” (comedy)",
+   "David Cepo: „No cruces los brazos” (humor)"
   ],
   [
    "2027-01-09",
@@ -1356,6 +1706,34 @@
   ],
   [
    "2027-01-10",
+   "12:00",
+   "« …i les idees volen! », Animal Religion (spectacle familial)",
+   "bc_mercatflors",
+   "8 €",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "“…i les idees volen!”, Animal Religion (family show)",
+   "„…i les idees volen!”, Animal Religion (familievoorstelling)"
+  ],
+  [
+   "2027-01-10",
+   "17:00",
+   "« Kaamos », Anna Rubirola (spectacle familial)",
+   "bc_mercatflors",
+   "12 €",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "“Kaamos”, Anna Rubirola (family show)",
+   "„Kaamos”, Anna Rubirola (familievoorstelling)"
+  ],
+  [
+   "2027-01-10",
    "17:00",
    "« Les pêcheurs de perles » de Bizet (opéra en version de concert)",
    "bc_liceu",
@@ -1367,6 +1745,20 @@
    "",
    "“Les pêcheurs de perles” by Bizet (opera in concert)",
    "„Les pêcheurs de perles” van Bizet (opera in concertversie)"
+  ],
+  [
+   "2027-01-10",
+   "",
+   "« Oh! Quin dia a la granja », Anima Theatrum (spectacle familial)",
+   "bc_teatreneu",
+   "",
+   0,
+   1,
+   "spec",
+   0,
+   "2027-03-28",
+   "“Oh! Quin dia a la granja”, Anima Theatrum (family show)",
+   "„Oh! Quin dia a la granja”, Anima Theatrum (familievoorstelling)"
   ],
   [
    "2027-01-10",
@@ -1538,6 +1930,34 @@
   ],
   [
    "2027-01-15",
+   "19:00",
+   "La Cinquième de Prokofiev (OBC, Ludovic Morlot, Imogen Cooper)",
+   "bc_auditori",
+   "dès 25 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Prokofiev's Fifth (OBC, Ludovic Morlot, Imogen Cooper)",
+   "De Vijfde van Prokofjev (OBC, Ludovic Morlot, Imogen Cooper)"
+  ],
+  [
+   "2027-01-15",
+   "20:00",
+   "« Rush », Mette Ingvartsen (danse)",
+   "bc_mercatflors",
+   "20 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Rush”, Mette Ingvartsen (dance)",
+   "„Rush”, Mette Ingvartsen (dans)"
+  ],
+  [
+   "2027-01-15",
    "",
    "40e Festival Folk Internacional Tradicionàrius (musique folk)",
    "bc_cat",
@@ -1581,20 +2001,6 @@
   [
    "2027-01-15",
    "",
-   "La Cinquième de Prokofiev (OBC, Ludovic Morlot, Imogen Cooper)",
-   "bc_auditori",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "Prokofiev's Fifth (OBC, Ludovic Morlot, Imogen Cooper)",
-   "De Vijfde van Prokofjev (OBC, Ludovic Morlot, Imogen Cooper)"
-  ],
-  [
-   "2027-01-15",
-   "",
    "Tennessee (concert)",
    "bc_razzmatazz",
    "",
@@ -1609,16 +2015,16 @@
   [
    "2027-01-15",
    "",
-   "« Rush », Mette Ingvartsen (danse)",
-   "bc_mercatflors",
+   "« Viviendo a todo gas », Pepi Labrador (spectacle)",
+   "bc_teatreneu",
    "",
    0,
    0,
    "spec",
    0,
-   "",
-   "“Rush”, Mette Ingvartsen (dance)",
-   "„Rush”, Mette Ingvartsen (dans)"
+   "2027-01-29",
+   "“Viviendo a todo gas”, Pepi Labrador (show)",
+   "„Viviendo a todo gas”, Pepi Labrador (voorstelling)"
   ],
   [
    "2027-01-16",
@@ -1664,6 +2070,20 @@
   ],
   [
    "2027-01-16",
+   "19:00",
+   "La Cinquième de Prokofiev (OBC, Ludovic Morlot, Imogen Cooper)",
+   "bc_auditori",
+   "dès 25 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Prokofiev's Fifth (OBC, Ludovic Morlot, Imogen Cooper)",
+   "De Vijfde van Prokofjev (OBC, Ludovic Morlot, Imogen Cooper)"
+  ],
+  [
+   "2027-01-16",
    "19:30",
    "Anna Andreu (concert)",
    "bc_salaapolo",
@@ -1678,6 +2098,20 @@
   ],
   [
    "2027-01-16",
+   "20:00",
+   "« Rush », Mette Ingvartsen (danse)",
+   "bc_mercatflors",
+   "20 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Rush”, Mette Ingvartsen (dance)",
+   "„Rush”, Mette Ingvartsen (dans)"
+  ],
+  [
+   "2027-01-16",
    "21:00",
    "Viva Suecia (concert)",
    "bc_psj",
@@ -1689,6 +2123,20 @@
    "",
    "Viva Suecia (concert)",
    "Viva Suecia (concert)"
+  ],
+  [
+   "2027-01-16",
+   "22:30",
+   "Hovik Keuchkerian : « Grito » (humour)",
+   "bc_coliseum",
+   "dès 26 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Hovik Keuchkerian: “Grito” (comedy)",
+   "Hovik Keuchkerian: „Grito” (humor)"
   ],
   [
    "2027-01-16",
@@ -1721,20 +2169,6 @@
   [
    "2027-01-16",
    "",
-   "La Cinquième de Prokofiev (OBC, Ludovic Morlot, Imogen Cooper)",
-   "bc_auditori",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "Prokofiev's Fifth (OBC, Ludovic Morlot, Imogen Cooper)",
-   "De Vijfde van Prokofjev (OBC, Ludovic Morlot, Imogen Cooper)"
-  ],
-  [
-   "2027-01-16",
-   "",
    "Lluna Plena (concert)",
    "bc_razzmatazz",
    "",
@@ -1759,20 +2193,6 @@
    "",
    "“Imaginant identitats” (family workshop)",
    "„Imaginant identitats” (familieworkshop)"
-  ],
-  [
-   "2027-01-16",
-   "",
-   "« Rush », Mette Ingvartsen (danse)",
-   "bc_mercatflors",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "“Rush”, Mette Ingvartsen (dance)",
-   "„Rush”, Mette Ingvartsen (dans)"
   ],
   [
    "2027-01-17",
@@ -1972,6 +2392,20 @@
   ],
   [
    "2027-01-22",
+   "19:00",
+   "« La Walkyrie » de Wagner (OBC, Ludovic Morlot, Kathleen O'Mara)",
+   "bc_auditori",
+   "dès 25 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Wagner's “Die Walküre” (OBC, Ludovic Morlot, Kathleen O'Mara)",
+   "„Die Walküre” van Wagner (OBC, Ludovic Morlot, Kathleen O'Mara)"
+  ],
+  [
+   "2027-01-22",
    "20:00",
    "Tini (concert)",
    "bc_psj",
@@ -1983,6 +2417,20 @@
    "",
    "Tini (concert)",
    "Tini (concert)"
+  ],
+  [
+   "2027-01-22",
+   "20:00",
+   "« La Protagonista », Lorena Nogal (danse)",
+   "bc_mercatflors",
+   "18 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“La Protagonista”, Lorena Nogal (dance)",
+   "„La Protagonista”, Lorena Nogal (dans)"
   ],
   [
    "2027-01-22",
@@ -2027,34 +2475,6 @@
    "Kyr4 (concert)"
   ],
   [
-   "2027-01-22",
-   "",
-   "« La Protagonista », Lorena Nogal (danse)",
-   "bc_mercatflors",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "“La Protagonista”, Lorena Nogal (dance)",
-   "„La Protagonista”, Lorena Nogal (dans)"
-  ],
-  [
-   "2027-01-22",
-   "",
-   "« La Walkyrie » de Wagner (OBC, Ludovic Morlot, Kathleen O'Mara)",
-   "bc_auditori",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "Wagner's “Die Walküre” (OBC, Ludovic Morlot, Kathleen O'Mara)",
-   "„Die Walküre” van Wagner (OBC, Ludovic Morlot, Kathleen O'Mara)"
-  ],
-  [
    "2027-01-23",
    "18:30",
    "Pop-rock symphonique (Orquestra Simfònica del Vallès et Cor de Teatre)",
@@ -2070,6 +2490,20 @@
   ],
   [
    "2027-01-23",
+   "19:00",
+   "« La Walkyrie » de Wagner (OBC, Ludovic Morlot, Kathleen O'Mara)",
+   "bc_auditori",
+   "dès 25 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Wagner's “Die Walküre” (OBC, Ludovic Morlot, Kathleen O'Mara)",
+   "„Die Walküre” van Wagner (OBC, Ludovic Morlot, Kathleen O'Mara)"
+  ],
+  [
+   "2027-01-23",
    "20:00",
    "Tini (concert)",
    "bc_psj",
@@ -2081,6 +2515,20 @@
    "",
    "Tini (concert)",
    "Tini (concert)"
+  ],
+  [
+   "2027-01-23",
+   "20:00",
+   "« La Protagonista », Lorena Nogal (danse)",
+   "bc_mercatflors",
+   "18 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“La Protagonista”, Lorena Nogal (dance)",
+   "„La Protagonista”, Lorena Nogal (dans)"
   ],
   [
    "2027-01-23",
@@ -2169,34 +2617,6 @@
   [
    "2027-01-23",
    "",
-   "« La Protagonista », Lorena Nogal (danse)",
-   "bc_mercatflors",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "“La Protagonista”, Lorena Nogal (dance)",
-   "„La Protagonista”, Lorena Nogal (dans)"
-  ],
-  [
-   "2027-01-23",
-   "",
-   "« La Walkyrie » de Wagner (OBC, Ludovic Morlot, Kathleen O'Mara)",
-   "bc_auditori",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "Wagner's “Die Walküre” (OBC, Ludovic Morlot, Kathleen O'Mara)",
-   "„Die Walküre” van Wagner (OBC, Ludovic Morlot, Kathleen O'Mara)"
-  ],
-  [
-   "2027-01-23",
-   "",
    "« Una forma prestada » (atelier en famille)",
    "bc_picasso",
    "",
@@ -2221,6 +2641,20 @@
    "",
    "Tenor Viñas International Singing Contest: final concert",
    "Internationale zangwedstrijd Tenor Viñas: slotconcert"
+  ],
+  [
+   "2027-01-24",
+   "18:00",
+   "« La Protagonista », Lorena Nogal (danse)",
+   "bc_mercatflors",
+   "18 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“La Protagonista”, Lorena Nogal (dance)",
+   "„La Protagonista”, Lorena Nogal (dans)"
   ],
   [
    "2027-01-24",
@@ -2265,20 +2699,6 @@
    "Jalezz (concert)"
   ],
   [
-   "2027-01-24",
-   "",
-   "« La Protagonista », Lorena Nogal (danse)",
-   "bc_mercatflors",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "“La Protagonista”, Lorena Nogal (dance)",
-   "„La Protagonista”, Lorena Nogal (dans)"
-  ],
-  [
    "2027-01-25",
    "20:00",
    "Deutsche Radio Philharmonie et Josep Pons : Wagner et Strauss",
@@ -2309,6 +2729,20 @@
   [
    "2027-01-26",
    "20:00",
+   "Khatia Buniatishvili (récital de piano)",
+   "bc_auditori",
+   "dès 27 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Khatia Buniatishvili (piano recital)",
+   "Khatia Buniatishvili (pianorecital)"
+  ],
+  [
+   "2027-01-26",
+   "20:00",
    "Pablo Sainz-Villegas (récital de guitare)",
    "bc_palau",
    "dès 25 €",
@@ -2319,20 +2753,6 @@
    "",
    "Pablo Sainz-Villegas (guitar recital)",
    "Pablo Sainz-Villegas (gitaarrecital)"
-  ],
-  [
-   "2027-01-26",
-   "",
-   "Khatia Buniatishvili (récital de piano)",
-   "bc_auditori",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "Khatia Buniatishvili (piano recital)",
-   "Khatia Buniatishvili (pianorecital)"
   ],
   [
    "2027-01-26",
@@ -2364,10 +2784,10 @@
   ],
   [
    "2027-01-28",
-   "",
+   "19:00",
    "« La casa intempèrie », Psirc (danse)",
    "bc_mercatflors",
-   "",
+   "16 €",
    0,
    0,
    "spec",
@@ -2375,6 +2795,20 @@
    "",
    "“La casa intempèrie”, Psirc (dance)",
    "„La casa intempèrie”, Psirc (dans)"
+  ],
+  [
+   "2027-01-28",
+   "",
+   "Barnasants, 32e festival de la chanson d'auteur (Paral·lel 62, Palau de la Música, L'Aliança, Tradicionàrius et autres salles)",
+   "bc_par62",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-04-22",
+   "Barnasants, 32nd singer-songwriter festival (Paral·lel 62, Palau de la Música, L'Aliança, Tradicionàrius and other venues)",
+   "Barnasants, 32e festival van het singer-songwriterlied (Paral·lel 62, Palau de la Música, L'Aliança, Tradicionàrius en andere zalen)"
   ],
   [
    "2027-01-28",
@@ -2389,6 +2823,20 @@
    "2027-02-28",
    "“La tercera fuga”, Victoria Szpunberg (theatre)",
    "„La tercera fuga”, Victoria Szpunberg (theater)"
+  ],
+  [
+   "2027-01-29",
+   "19:00",
+   "« La casa intempèrie », Psirc (danse)",
+   "bc_mercatflors",
+   "16 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“La casa intempèrie”, Psirc (dance)",
+   "„La casa intempèrie”, Psirc (dans)"
   ],
   [
    "2027-01-29",
@@ -2463,20 +2911,6 @@
   [
    "2027-01-29",
    "",
-   "« La casa intempèrie », Psirc (danse)",
-   "bc_mercatflors",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "“La casa intempèrie”, Psirc (dance)",
-   "„La casa intempèrie”, Psirc (dans)"
-  ],
-  [
-   "2027-01-29",
-   "",
    "« Las hijas de Bernarda Alba », Taiat Dansa (danse)",
    "bc_mercatflors",
    "",
@@ -2503,6 +2937,20 @@
    "„Les dones Piñeiro” (theater)"
   ],
   [
+   "2027-01-29",
+   "",
+   "« Última planta » (spectacle)",
+   "bc_teatreneu",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Última planta” (show)",
+   "„Última planta” (voorstelling)"
+  ],
+  [
    "2027-01-30",
    "11:00",
    "« Al cor del Liceu » (spectacle familial)",
@@ -2515,6 +2963,34 @@
    "",
    "“Al cor del Liceu” (family show)",
    "„Al cor del Liceu” (familievoorstelling)"
+  ],
+  [
+   "2027-01-30",
+   "19:00",
+   "« La casa intempèrie », Psirc (danse)",
+   "bc_mercatflors",
+   "16 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“La casa intempèrie”, Psirc (dance)",
+   "„La casa intempèrie”, Psirc (dans)"
+  ],
+  [
+   "2027-01-30",
+   "19:00",
+   "« Roméo et Juliette » (Jaime Martín, Frank Peter Zimmermann)",
+   "bc_auditori",
+   "dès 20 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Romeo and Juliet” (Jaime Martín, Frank Peter Zimmermann)",
+   "„Romeo en Julia” (Jaime Martín, Frank Peter Zimmermann)"
   ],
   [
    "2027-01-30",
@@ -2575,20 +3051,6 @@
   [
    "2027-01-30",
    "",
-   "« La casa intempèrie », Psirc (danse)",
-   "bc_mercatflors",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "“La casa intempèrie”, Psirc (dance)",
-   "„La casa intempèrie”, Psirc (dans)"
-  ],
-  [
-   "2027-01-30",
-   "",
    "« Las hijas de Bernarda Alba », Taiat Dansa (danse)",
    "bc_mercatflors",
    "",
@@ -2603,20 +3065,6 @@
   [
    "2027-01-30",
    "",
-   "« Roméo et Juliette » (Jaime Martín, Frank Peter Zimmermann)",
-   "bc_auditori",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "“Romeo and Juliet” (Jaime Martín, Frank Peter Zimmermann)",
-   "„Romeo en Julia” (Jaime Martín, Frank Peter Zimmermann)"
-  ],
-  [
-   "2027-01-30",
-   "",
    "« Un traç, un braç, un croquis i fer la croqueta » (atelier en famille)",
    "bc_picasso",
    "",
@@ -2627,6 +3075,20 @@
    "",
    "“Un traç, un braç, un croquis i fer la croqueta” (family workshop)",
    "„Un traç, un braç, un croquis i fer la croqueta” (familieworkshop)"
+  ],
+  [
+   "2027-01-31",
+   "11:00",
+   "« Roméo et Juliette » (Jaime Martín, Frank Peter Zimmermann)",
+   "bc_auditori",
+   "dès 20 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Romeo and Juliet” (Jaime Martín, Frank Peter Zimmermann)",
+   "„Romeo en Julia” (Jaime Martín, Frank Peter Zimmermann)"
   ],
   [
    "2027-01-31",
@@ -2683,20 +3145,6 @@
    "",
    "“Las hijas de Bernarda Alba”, Taiat Dansa (dance)",
    "„Las hijas de Bernarda Alba”, Taiat Dansa (dans)"
-  ],
-  [
-   "2027-01-31",
-   "",
-   "« Roméo et Juliette » (Jaime Martín, Frank Peter Zimmermann)",
-   "bc_auditori",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "“Romeo and Juliet” (Jaime Martín, Frank Peter Zimmermann)",
-   "„Romeo en Julia” (Jaime Martín, Frank Peter Zimmermann)"
   ],
   [
    "2027-02-03",
@@ -2883,6 +3331,20 @@
   [
    "2027-02-08",
    "",
+   "La Septième de Bruckner (concert)",
+   "bc_auditori",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Bruckner's Seventh (concert)",
+   "De Zevende van Bruckner (concert)"
+  ],
+  [
+   "2027-02-08",
+   "",
    "« Cyrano (Paco Mir) » (théâtre)",
    "bc_poliorama",
    "",
@@ -2938,6 +3400,20 @@
   ],
   [
    "2027-02-11",
+   "20:00",
+   "« Momenta », Sydney Dance Company (danse)",
+   "bc_mercatflors",
+   "38 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Momenta”, Sydney Dance Company (dance)",
+   "„Momenta”, Sydney Dance Company (dans)"
+  ],
+  [
+   "2027-02-11",
    "",
    "nimino (concert)",
    "bc_salaapolo",
@@ -2949,20 +3425,6 @@
    "",
    "nimino (concert)",
    "nimino (concert)"
-  ],
-  [
-   "2027-02-11",
-   "",
-   "« Momenta », Sydney Dance Company (danse)",
-   "bc_mercatflors",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "“Momenta”, Sydney Dance Company (dance)",
-   "„Momenta”, Sydney Dance Company (dans)"
   ],
   [
    "2027-02-11",
@@ -2994,6 +3456,34 @@
   ],
   [
    "2027-02-12",
+   "20:00",
+   "Orchestre royal du Concertgebouw et Klaus Mäkelä",
+   "bc_auditori",
+   "dès 35 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Royal Concertgebouw Orchestra and Klaus Mäkelä",
+   "Koninklijk Concertgebouworkest en Klaus Mäkelä"
+  ],
+  [
+   "2027-02-12",
+   "20:00",
+   "« Momenta », Sydney Dance Company (danse)",
+   "bc_mercatflors",
+   "38 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Momenta”, Sydney Dance Company (dance)",
+   "„Momenta”, Sydney Dance Company (dans)"
+  ],
+  [
+   "2027-02-12",
    "",
    "Carlos Sadness (concert)",
    "bc_salaapolo",
@@ -3009,20 +3499,6 @@
   [
    "2027-02-12",
    "",
-   "Orchestre royal du Concertgebouw et Klaus Mäkelä",
-   "bc_auditori",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "Royal Concertgebouw Orchestra and Klaus Mäkelä",
-   "Koninklijk Concertgebouworkest en Klaus Mäkelä"
-  ],
-  [
-   "2027-02-12",
-   "",
    "Siloé (concert)",
    "bc_sjclub",
    "",
@@ -3033,20 +3509,6 @@
    "",
    "Siloé (concert)",
    "Siloé (concert)"
-  ],
-  [
-   "2027-02-12",
-   "",
-   "« Momenta », Sydney Dance Company (danse)",
-   "bc_mercatflors",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "“Momenta”, Sydney Dance Company (dance)",
-   "„Momenta”, Sydney Dance Company (dans)"
   ],
   [
    "2027-02-13",
@@ -3075,6 +3537,20 @@
    "",
    "“Das Rheingold” by Wagner (opera)",
    "„Das Rheingold” van Wagner (opera)"
+  ],
+  [
+   "2027-02-13",
+   "20:00",
+   "« Momenta », Sydney Dance Company (danse)",
+   "bc_mercatflors",
+   "38 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Momenta”, Sydney Dance Company (dance)",
+   "„Momenta”, Sydney Dance Company (dans)"
   ],
   [
    "2027-02-13",
@@ -3117,20 +3593,6 @@
    "",
    "Siloé (concert)",
    "Siloé (concert)"
-  ],
-  [
-   "2027-02-13",
-   "",
-   "« Momenta », Sydney Dance Company (danse)",
-   "bc_mercatflors",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "“Momenta”, Sydney Dance Company (dance)",
-   "„Momenta”, Sydney Dance Company (dans)"
   ],
   [
    "2027-02-13",
@@ -3288,6 +3750,20 @@
   ],
   [
    "2027-02-18",
+   "20:00",
+   "« La consagració de la primavera », Roger Bernat (danse)",
+   "bc_mercatflors",
+   "18 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“La consagració de la primavera”, Roger Bernat (dance)",
+   "„La consagració de la primavera”, Roger Bernat (dans)"
+  ],
+  [
+   "2027-02-18",
    "",
    "Le génie de Liszt : Saskia Giorgini (récital de piano)",
    "bc_auditori",
@@ -3315,11 +3791,11 @@
    "Puño Dragón (concert)"
   ],
   [
-   "2027-02-18",
-   "",
+   "2027-02-19",
+   "18:00",
    "« La consagració de la primavera », Roger Bernat (danse)",
    "bc_mercatflors",
-   "",
+   "18 €",
    0,
    0,
    "spec",
@@ -3355,6 +3831,20 @@
    "",
    "“Ryoan-ji” by John Cage, with Frederic Amat",
    "„Ryoan-ji” van John Cage, met Frederic Amat"
+  ],
+  [
+   "2027-02-19",
+   "20:00",
+   "« POV », Núria Guiu (danse)",
+   "bc_mercatflors",
+   "16 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“POV”, Núria Guiu (dance)",
+   "„POV”, Núria Guiu (dans)"
   ],
   [
    "2027-02-19",
@@ -3401,20 +3891,6 @@
   [
    "2027-02-19",
    "",
-   "« La consagració de la primavera », Roger Bernat (danse)",
-   "bc_mercatflors",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "“La consagració de la primavera”, Roger Bernat (dance)",
-   "„La consagració de la primavera”, Roger Bernat (dans)"
-  ],
-  [
-   "2027-02-19",
-   "",
    "« Los 3 Tenores (Comandante Lara & Cía) » (humour)",
    "bc_apolo",
    "",
@@ -3425,20 +3901,6 @@
    "",
    "“Los 3 Tenores (Comandante Lara & Cía)” (comedy)",
    "„Los 3 Tenores (Comandante Lara & Cía)” (humor)"
-  ],
-  [
-   "2027-02-19",
-   "",
-   "« POV », Núria Guiu (danse)",
-   "bc_mercatflors",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "“POV”, Núria Guiu (dance)",
-   "„POV”, Núria Guiu (dans)"
   ],
   [
    "2027-02-20",
@@ -3457,6 +3919,20 @@
   [
    "2027-02-20",
    "18:00",
+   "« La consagració de la primavera », Roger Bernat (danse)",
+   "bc_mercatflors",
+   "18 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“La consagració de la primavera”, Roger Bernat (dance)",
+   "„La consagració de la primavera”, Roger Bernat (dans)"
+  ],
+  [
+   "2027-02-20",
+   "18:00",
    "« La cuina de Rossini » (spectacle familial)",
    "bc_liceu",
    "dès 22 €",
@@ -3467,6 +3943,20 @@
    "",
    "“La cuina de Rossini” (family show)",
    "„La cuina de Rossini” (familievoorstelling)"
+  ],
+  [
+   "2027-02-20",
+   "20:00",
+   "« POV », Núria Guiu (danse)",
+   "bc_mercatflors",
+   "16 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“POV”, Núria Guiu (dance)",
+   "„POV”, Núria Guiu (dans)"
   ],
   [
    "2027-02-20",
@@ -3513,20 +4003,6 @@
   [
    "2027-02-20",
    "",
-   "« La consagració de la primavera », Roger Bernat (danse)",
-   "bc_mercatflors",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "“La consagració de la primavera”, Roger Bernat (dance)",
-   "„La consagració de la primavera”, Roger Bernat (dans)"
-  ],
-  [
-   "2027-02-20",
-   "",
    "« Los 3 Tenores (Comandante Lara & Cía) » (humour)",
    "bc_apolo",
    "",
@@ -3537,20 +4013,6 @@
    "",
    "“Los 3 Tenores (Comandante Lara & Cía)” (comedy)",
    "„Los 3 Tenores (Comandante Lara & Cía)” (humor)"
-  ],
-  [
-   "2027-02-20",
-   "",
-   "« POV », Núria Guiu (danse)",
-   "bc_mercatflors",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "“POV”, Núria Guiu (dance)",
-   "„POV”, Núria Guiu (dans)"
   ],
   [
    "2027-02-21",
@@ -3596,6 +4058,34 @@
   ],
   [
    "2027-02-21",
+   "18:00",
+   "« La consagració de la primavera », Roger Bernat (danse)",
+   "bc_mercatflors",
+   "18 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“La consagració de la primavera”, Roger Bernat (dance)",
+   "„La consagració de la primavera”, Roger Bernat (dans)"
+  ],
+  [
+   "2027-02-21",
+   "19:00",
+   "« POV », Núria Guiu (danse)",
+   "bc_mercatflors",
+   "16 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“POV”, Núria Guiu (dance)",
+   "„POV”, Núria Guiu (dans)"
+  ],
+  [
+   "2027-02-21",
    "",
    "FC Barcelone – Levante (Liga)",
    "bc_campnou",
@@ -3607,20 +4097,6 @@
    "",
    "FC Barcelona – Levante (LaLiga)",
    "FC Barcelona – Levante (La Liga)"
-  ],
-  [
-   "2027-02-21",
-   "",
-   "« La consagració de la primavera », Roger Bernat (danse)",
-   "bc_mercatflors",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "“La consagració de la primavera”, Roger Bernat (dance)",
-   "„La consagració de la primavera”, Roger Bernat (dans)"
   ],
   [
    "2027-02-21",
@@ -3649,20 +4125,6 @@
    "2027-06-13",
    "“Màgic Pablo – El Gran Repte” (family show)",
    "„Màgic Pablo – El Gran Repte” (familievoorstelling)"
-  ],
-  [
-   "2027-02-21",
-   "",
-   "« POV », Núria Guiu (danse)",
-   "bc_mercatflors",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "“POV”, Núria Guiu (dance)",
-   "„POV”, Núria Guiu (dans)"
   ],
   [
    "2027-02-21",
@@ -3708,6 +4170,20 @@
   ],
   [
    "2027-02-25",
+   "20:00",
+   "« EVERAFTER », laSADCUM (danse)",
+   "bc_mercatflors",
+   "20 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“EVERAFTER”, laSADCUM (dance)",
+   "„EVERAFTER”, laSADCUM (dans)"
+  ],
+  [
+   "2027-02-25",
    "",
    "Dominguinho (concert)",
    "bc_sjclub",
@@ -3737,20 +4213,6 @@
   [
    "2027-02-25",
    "",
-   "« EVERAFTER », laSADCUM (danse)",
-   "bc_mercatflors",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "“EVERAFTER”, laSADCUM (dance)",
-   "„EVERAFTER”, laSADCUM (dans)"
-  ],
-  [
-   "2027-02-25",
-   "",
    "« Grans bardisses », Llàtzer Garcia (théâtre, Espai Lliure)",
    "bc_lliuremj",
    "",
@@ -3761,6 +4223,20 @@
    "2027-03-21",
    "“Grans bardisses”, Llàtzer Garcia (theatre, Espai Lliure)",
    "„Grans bardisses”, Llàtzer Garcia (theater, Espai Lliure)"
+  ],
+  [
+   "2027-02-26",
+   "20:00",
+   "« EVERAFTER », laSADCUM (danse)",
+   "bc_mercatflors",
+   "20 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“EVERAFTER”, laSADCUM (dance)",
+   "„EVERAFTER”, laSADCUM (dans)"
   ],
   [
    "2027-02-26",
@@ -3805,20 +4281,6 @@
    "„Eroica”-symfonie van Beethoven (Sebastian Weigle)"
   ],
   [
-   "2027-02-26",
-   "",
-   "« EVERAFTER », laSADCUM (danse)",
-   "bc_mercatflors",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "“EVERAFTER”, laSADCUM (dance)",
-   "„EVERAFTER”, laSADCUM (dans)"
-  ],
-  [
    "2027-02-27",
    "11:00",
    "« La nit de Sant Joan » de Robert Gerhard (spectacle familial)",
@@ -3831,6 +4293,20 @@
    "",
    "“La nit de Sant Joan” by Robert Gerhard (family show)",
    "„La nit de Sant Joan” van Robert Gerhard (familievoorstelling)"
+  ],
+  [
+   "2027-02-27",
+   "20:00",
+   "« EVERAFTER », laSADCUM (danse)",
+   "bc_mercatflors",
+   "20 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“EVERAFTER”, laSADCUM (dance)",
+   "„EVERAFTER”, laSADCUM (dans)"
   ],
   [
    "2027-02-27",
@@ -3891,20 +4367,6 @@
   [
    "2027-02-27",
    "",
-   "« EVERAFTER », laSADCUM (danse)",
-   "bc_mercatflors",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "“EVERAFTER”, laSADCUM (dance)",
-   "„EVERAFTER”, laSADCUM (dans)"
-  ],
-  [
-   "2027-02-27",
-   "",
    "« Geometries per habitar » (atelier en famille)",
    "bc_picasso",
    "",
@@ -3932,10 +4394,24 @@
   ],
   [
    "2027-02-28",
+   "18:00",
+   "« EVERAFTER », laSADCUM (danse)",
+   "bc_mercatflors",
+   "20 €",
+   0,
+   0,
+   "spec",
+   0,
    "",
+   "“EVERAFTER”, laSADCUM (dance)",
+   "„EVERAFTER”, laSADCUM (dans)"
+  ],
+  [
+   "2027-02-28",
+   "19:00",
    "Les Petits Chanteurs de Vienne (concert)",
    "bc_auditori",
-   "",
+   "dès 25 €",
    0,
    0,
    "spec",
@@ -3957,20 +4433,6 @@
    "",
    "Beethoven's “Eroica” Symphony (Sebastian Weigle)",
    "„Eroica”-symfonie van Beethoven (Sebastian Weigle)"
-  ],
-  [
-   "2027-02-28",
-   "",
-   "« EVERAFTER », laSADCUM (danse)",
-   "bc_mercatflors",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "“EVERAFTER”, laSADCUM (dance)",
-   "„EVERAFTER”, laSADCUM (dans)"
   ],
   [
    "2027-02-28",
@@ -4044,6 +4506,20 @@
   ],
   [
    "2027-03-04",
+   "19:00",
+   "« Sax tango : hommage à Piazzolla » (concert, L'Auditori, Sala 4)",
+   "bc_auditori",
+   "10 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Sax tango: tribute to Piazzolla” (concert, L'Auditori, Sala 4)",
+   "„Sax tango: eerbetoon aan Piazzolla” (concert, L'Auditori, Sala 4)"
+  ],
+  [
+   "2027-03-04",
    "",
    "Wisin (concert)",
    "bc_sjclub",
@@ -4083,6 +4559,20 @@
    "",
    "La Pantera (concert)",
    "La Pantera (concert)"
+  ],
+  [
+   "2027-03-05",
+   "",
+   "« Decisiones », Daniel Sánchez (spectacle)",
+   "bc_teatreneu",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-03-28",
+   "“Decisiones”, Daniel Sánchez (show)",
+   "„Decisiones”, Daniel Sánchez (voorstelling)"
   ],
   [
    "2027-03-06",
@@ -4254,6 +4744,20 @@
   ],
   [
    "2027-03-11",
+   "19:00",
+   "Messiaen : « Quatuor pour la fin du temps » (L'Auditori, Sala 4)",
+   "bc_auditori",
+   "10 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Messiaen: “Quartet for the End of Time” (L'Auditori, Sala 4)",
+   "Messiaen: „Kwartet voor het einde der tijden” (L'Auditori, Sala 4)"
+  ],
+  [
+   "2027-03-11",
    "19:30",
    "« La fanciulla del West » de Puccini (opéra)",
    "bc_liceu",
@@ -4324,6 +4828,34 @@
   ],
   [
    "2027-03-12",
+   "19:00",
+   "La Première de Brahms (OBC, Ludovic Morlot)",
+   "bc_auditori",
+   "dès 25 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Brahms's First (OBC, Ludovic Morlot)",
+   "De Eerste van Brahms (OBC, Ludovic Morlot)"
+  ],
+  [
+   "2027-03-12",
+   "20:00",
+   "« Aibar/rabiA », Vanesa Aibar (danse)",
+   "bc_mercatflors",
+   "20 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Aibar/rabiA”, Vanesa Aibar (dance)",
+   "„Aibar/rabiA”, Vanesa Aibar (dans)"
+  ],
+  [
+   "2027-03-12",
    "",
    "Dollar Selmouni (concert)",
    "bc_salaapolo",
@@ -4335,20 +4867,6 @@
    "",
    "Dollar Selmouni (concert)",
    "Dollar Selmouni (concert)"
-  ],
-  [
-   "2027-03-12",
-   "",
-   "La Première de Brahms (OBC, Ludovic Morlot)",
-   "bc_auditori",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "Brahms's First (OBC, Ludovic Morlot)",
-   "De Eerste van Brahms (OBC, Ludovic Morlot)"
   ],
   [
    "2027-03-12",
@@ -4367,20 +4885,6 @@
   [
    "2027-03-12",
    "",
-   "« Aibar/rabiA », Vanesa Aibar (danse)",
-   "bc_mercatflors",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "“Aibar/rabiA”, Vanesa Aibar (dance)",
-   "„Aibar/rabiA”, Vanesa Aibar (dans)"
-  ],
-  [
-   "2027-03-12",
-   "",
    "« Barber Shop Chronicles », Junior Mthombeni (théâtre)",
    "bc_tnc",
    "",
@@ -4394,10 +4898,10 @@
   ],
   [
    "2027-03-13",
-   "",
+   "19:00",
    "La Première de Brahms (OBC, Ludovic Morlot)",
    "bc_auditori",
-   "",
+   "dès 25 €",
    0,
    0,
    "spec",
@@ -4405,6 +4909,20 @@
    "",
    "Brahms's First (OBC, Ludovic Morlot)",
    "De Eerste van Brahms (OBC, Ludovic Morlot)"
+  ],
+  [
+   "2027-03-13",
+   "20:00",
+   "« Aibar/rabiA », Vanesa Aibar (danse)",
+   "bc_mercatflors",
+   "20 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Aibar/rabiA”, Vanesa Aibar (dance)",
+   "„Aibar/rabiA”, Vanesa Aibar (dans)"
   ],
   [
    "2027-03-13",
@@ -4451,20 +4969,6 @@
   [
    "2027-03-13",
    "",
-   "« Aibar/rabiA », Vanesa Aibar (danse)",
-   "bc_mercatflors",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "“Aibar/rabiA”, Vanesa Aibar (dance)",
-   "„Aibar/rabiA”, Vanesa Aibar (dans)"
-  ],
-  [
-   "2027-03-13",
-   "",
    "« Barber Shop Chronicles », Junior Mthombeni (théâtre)",
    "bc_tnc",
    "",
@@ -4503,6 +5007,20 @@
    "",
    "“La fanciulla del West” by Puccini (opera)",
    "„La fanciulla del West” van Puccini (opera)"
+  ],
+  [
+   "2027-03-14",
+   "",
+   "Centenaire García Márquez (concert)",
+   "bc_auditori",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "García Márquez centenary (concert)",
+   "Honderdste verjaardag van García Márquez (concert)"
   ],
   [
    "2027-03-14",
@@ -4660,10 +5178,10 @@
   ],
   [
    "2027-03-18",
-   "",
+   "20:30",
    "« Brida », Ester Guntín (danse)",
    "bc_mercatflors",
-   "",
+   "20 €",
    0,
    0,
    "spec",
@@ -4685,6 +5203,20 @@
    "",
    "“Te Deum” (Jordi Savall)",
    "„Te Deum” (Jordi Savall)"
+  ],
+  [
+   "2027-03-19",
+   "20:30",
+   "« Brida », Ester Guntín (danse)",
+   "bc_mercatflors",
+   "20 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Brida”, Ester Guntín (dance)",
+   "„Brida”, Ester Guntín (dans)"
   ],
   [
    "2027-03-19",
@@ -4759,20 +5291,6 @@
   [
    "2027-03-19",
    "",
-   "« Brida », Ester Guntín (danse)",
-   "bc_mercatflors",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "“Brida”, Ester Guntín (dance)",
-   "„Brida”, Ester Guntín (dans)"
-  ],
-  [
-   "2027-03-19",
-   "",
    "« Delay the Sadness », Sharon Eyal (danse)",
    "bc_tnc",
    "",
@@ -4783,6 +5301,34 @@
    "",
    "“Delay the Sadness”, Sharon Eyal (dance)",
    "„Delay the Sadness”, Sharon Eyal (dans)"
+  ],
+  [
+   "2027-03-20",
+   "17:00",
+   "Javus Quartett (musique de chambre, L'Auditori, Sala 4)",
+   "bc_auditori",
+   "10 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Javus Quartett (chamber music, L'Auditori, Sala 4)",
+   "Javus Quartett (kamermuziek, L'Auditori, Sala 4)"
+  ],
+  [
+   "2027-03-20",
+   "20:30",
+   "« Brida », Ester Guntín (danse)",
+   "bc_mercatflors",
+   "20 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Brida”, Ester Guntín (dance)",
+   "„Brida”, Ester Guntín (dans)"
   ],
   [
    "2027-03-20",
@@ -4811,20 +5357,6 @@
    "",
    "Alcalá Norte (concert)",
    "Alcalá Norte (concert)"
-  ],
-  [
-   "2027-03-20",
-   "",
-   "« Brida », Ester Guntín (danse)",
-   "bc_mercatflors",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "“Brida”, Ester Guntín (dance)",
-   "„Brida”, Ester Guntín (dans)"
   ],
   [
    "2027-03-20",
@@ -4871,6 +5403,20 @@
   [
    "2027-03-21",
    "18:00",
+   "« Brida », Ester Guntín (danse)",
+   "bc_mercatflors",
+   "20 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Brida”, Ester Guntín (dance)",
+   "„Brida”, Ester Guntín (dans)"
+  ],
+  [
+   "2027-03-21",
+   "18:00",
    "« La fanciulla del West » de Puccini (opéra)",
    "bc_liceu",
    "dès 15 €",
@@ -4881,20 +5427,6 @@
    "",
    "“La fanciulla del West” by Puccini (opera)",
    "„La fanciulla del West” van Puccini (opera)"
-  ],
-  [
-   "2027-03-21",
-   "",
-   "« Brida », Ester Guntín (danse)",
-   "bc_mercatflors",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "“Brida”, Ester Guntín (dance)",
-   "„Brida”, Ester Guntín (dans)"
   ],
   [
    "2027-03-21",
@@ -4979,6 +5511,20 @@
    "2027-04-18",
    "“Gènesi”, Oriol Bellvitge (theatre, Espai Lliure)",
    "„Gènesi”, Oriol Bellvitge (theater, Espai Lliure)"
+  ],
+  [
+   "2027-04-01",
+   "19:00",
+   "« Aires llatins » (concert, L'Auditori, Sala 4)",
+   "bc_auditori",
+   "10 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Aires llatins” (concert, L'Auditori, Sala 4)",
+   "„Aires llatins” (concert, L'Auditori, Sala 4)"
   ],
   [
    "2027-04-01",
@@ -5179,6 +5725,20 @@
   [
    "2027-04-04",
    "",
+   "« Canta por mí » (spectacle musical)",
+   "bc_teatreneu",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-05-09",
+   "“Canta por mí” (musical show)",
+   "„Canta por mí” (muziekvoorstelling)"
+  ],
+  [
+   "2027-04-04",
+   "",
    "« PUFF », Alice Ripoll (danse)",
    "bc_mercatflors",
    "",
@@ -5189,6 +5749,48 @@
    "",
    "“PUFF”, Alice Ripoll (dance)",
    "„PUFF”, Alice Ripoll (dans)"
+  ],
+  [
+   "2027-04-04",
+   "",
+   "« Tarda de musicals » (concert de comédies musicales)",
+   "bc_auditori",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Tarda de musicals” (musicals concert)",
+   "„Tarda de musicals” (musicalconcert)"
+  ],
+  [
+   "2027-04-05",
+   "",
+   "« L'Empereur » de Beethoven (concert)",
+   "bc_auditori",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Beethoven's “Emperor” (concert)",
+   "„Keizersconcert” van Beethoven (concert)"
+  ],
+  [
+   "2027-04-07",
+   "",
+   "Erika Baikoff & Trio (concert, L'Auditori, Sala 4)",
+   "bc_auditori",
+   "15 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Erika Baikoff & Trio (concert, L'Auditori, Sala 4)",
+   "Erika Baikoff & Trio (concert, L'Auditori, Sala 4)"
   ],
   [
    "2027-04-08",
@@ -5291,6 +5893,20 @@
   [
    "2027-04-10",
    "",
+   "« Tristan et Isolde » (concert)",
+   "bc_auditori",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Tristan and Isolde” (concert)",
+   "„Tristan en Isolde” (concert)"
+  ],
+  [
+   "2027-04-10",
+   "",
    "« Un traç, un braç, un croquis i fer la croqueta » (atelier en famille)",
    "bc_picasso",
    "",
@@ -5301,6 +5917,20 @@
    "",
    "“Un traç, un braç, un croquis i fer la croqueta” (family workshop)",
    "„Un traç, un braç, un croquis i fer la croqueta” (familieworkshop)"
+  ],
+  [
+   "2027-04-11",
+   "10:30",
+   "Matinée musicale pour les femmes enceintes (en catalan, L'Auditori, Sala 4)",
+   "bc_auditori",
+   "15 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Musical morning for pregnant women (in Catalan, L'Auditori, Sala 4)",
+   "Muzikale ochtend voor zwangere vrouwen (in het Catalaans, L'Auditori, Sala 4)"
   ],
   [
    "2027-04-11",
@@ -5402,6 +6032,20 @@
   ],
   [
    "2027-04-15",
+   "19:00",
+   "Octuor de violoncelles (concert, L'Auditori, Sala 4)",
+   "bc_auditori",
+   "10 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Cello octet (concert, L'Auditori, Sala 4)",
+   "Celloctet (concert, L'Auditori, Sala 4)"
+  ],
+  [
+   "2027-04-15",
    "19:30",
    "« L'Ange exterminateur » de Thomas Adès (opéra)",
    "bc_liceu",
@@ -5413,6 +6057,20 @@
    "",
    "“The Exterminating Angel” by Thomas Adès (opera)",
    "„The Exterminating Angel” van Thomas Adès (opera)"
+  ],
+  [
+   "2027-04-15",
+   "",
+   "Noctes Cor de Cambra (chœur)",
+   "bc_auditori",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Noctes Cor de Cambra (choir)",
+   "Noctes Cor de Cambra (koor)"
   ],
   [
    "2027-04-15",
@@ -5513,6 +6171,34 @@
    "„Hatched Ensemble”, Mamela Nyamza (dans)"
   ],
   [
+   "2027-04-16",
+   "",
+   "« La rosa als llavis » (concert)",
+   "bc_auditori",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-04-18",
+   "“La rosa als llavis” (concert)",
+   "„La rosa als llavis” (concert)"
+  ],
+  [
+   "2027-04-17",
+   "10:30",
+   "Atelier musical pour les bébés (10 h 30 et 12 h, L'Auditori, Sala 4)",
+   "bc_auditori",
+   "9 €",
+   0,
+   1,
+   "atel",
+   0,
+   "",
+   "Music workshop for babies (10.30 am and 12 pm, L'Auditori, Sala 4)",
+   "Muziekatelier voor baby's (10.30 en 12 uur, L'Auditori, Sala 4)"
+  ],
+  [
    "2027-04-17",
    "19:00",
    "« Il trionfo del tempo e del disinganno » de Händel (opéra en version de concert)",
@@ -5598,6 +6284,20 @@
   ],
   [
    "2027-04-18",
+   "10:30",
+   "Atelier musical pour les bébés (10 h 30 et 12 h, L'Auditori, Sala 4)",
+   "bc_auditori",
+   "9 €",
+   0,
+   1,
+   "atel",
+   0,
+   "",
+   "Music workshop for babies (10.30 am and 12 pm, L'Auditori, Sala 4)",
+   "Muziekatelier voor baby's (10.30 en 12 uur, L'Auditori, Sala 4)"
+  ],
+  [
+   "2027-04-18",
    "17:00",
    "« L'Ange exterminateur » de Thomas Adès (opéra)",
    "bc_liceu",
@@ -5651,6 +6351,20 @@
    "",
    "“Hatched Ensemble”, Mamela Nyamza (dance)",
    "„Hatched Ensemble”, Mamela Nyamza (dans)"
+  ],
+  [
+   "2027-04-18",
+   "",
+   "« La banda espectacular » (concert en famille)",
+   "bc_auditori",
+   "",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "“La banda espectacular” (family concert)",
+   "„La banda espectacular” (familieconcert)"
   ],
   [
    "2027-04-19",
@@ -6817,6 +7531,20 @@
   [
    "2027-05-23",
    "",
+   "Rachmaninov : concerto pour piano (concert de clôture)",
+   "bc_auditori",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Rachmaninoff: piano concerto (closing concert)",
+   "Rachmaninov: pianoconcert (slotconcert)"
+  ],
+  [
+   "2027-05-23",
+   "",
    "Ricardo Arjona (concert)",
    "bc_psj",
    "",
@@ -6855,6 +7583,20 @@
    "",
    "“Cançó d'amor i de guerra” by Martínez Valls (opera in concert)",
    "„Cançó d'amor i de guerra” van Martínez Valls (opera in concertversie)"
+  ],
+  [
+   "2027-05-26",
+   "",
+   "La Cinquième de Tchaïkovski (concert)",
+   "bc_auditori",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Tchaikovsky's Fifth (concert)",
+   "De Vijfde van Tsjaikovski (concert)"
   ],
   [
    "2027-05-27",
