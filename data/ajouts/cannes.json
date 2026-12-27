@@ -2824,5 +2824,24 @@
   "prix": "de 10 à 55 €",
   "enfants": true,
   "source": "palaisdesfestivals.com (brochure 2026-2027), cotedazurfrance.fr"
+ },
+ {
+  "d": "2027-02-26",
+  "h": "",
+  "t": "Festival International des Jeux (40e édition)",
+  "en": "International Games Festival (40th edition)",
+  "nl": "Internationaal Spellenfestival (40e editie)",
+  "de": "Internationales Spielefestival (40. Ausgabe)",
+  "es": "Festival Internacional de los Juegos (40.ª edición)",
+  "lieu": "Palais des Festivals et des Congrès, 1 boulevard de la Croisette",
+  "commune": "Cannes",
+  "key": "cannes",
+  "lat": 43.551407,
+  "lng": 7.017984,
+  "type": "fete",
+  "prix": "voir site",
+  "enfants": true,
+  "fin": "2027-02-28",
+  "source": "palaisdesfestivals.com"
  }
 ]

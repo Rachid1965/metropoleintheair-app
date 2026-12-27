@@ -13022,8 +13022,8 @@
    "nom": "Manoir de Bagatelle",
    "quartier": "ouest",
    "point": [
-    48.874,
-    2.244
+    48.871738,
+    2.247252
    ],
    "vu": "2026-12-27",
    "osm": [
@@ -13035,9 +13035,13 @@
    ],
    "ecart_m": 346,
    "score": 0.5,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
-   "sig": "Manoir de Bagatelle|48.87400|2.24400"
+   "etat": "corrigé",
+   "raison": "vérifié à la main (2026-12-27) : route de Sèvres à Neuilly, Paris 16e (paris.fr, parisjetaime.com) ; point OSM du château de Bagatelle",
+   "sig": "Manoir de Bagatelle|48.87174|2.24725",
+   "ancien": [
+    48.874,
+    2.244
+   ]
   },
   "p_nv_wagram": {
    "nom": "Pavillon Wagram",
@@ -21145,8 +21149,8 @@
    ],
    "ecart_m": 21070,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "écart de plus de 3 km",
+   "etat": "ok",
+   "raison": "vérifié à la main (2026-12-27) : 9 quai du Lazaret, 13002 Marseille (marseille-tourisme.com, point 43.306541, 5.365767, à ≈ 110 m)",
    "sig": "Les Terrasses du Port|43.30694|5.36449"
   },
   "ma_frac": {
