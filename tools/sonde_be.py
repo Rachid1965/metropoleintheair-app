@@ -33,6 +33,24 @@ def probe(u, show=1500):
         print('   LD:', re.sub(r'\s+', ' ', b)[:900])
     if 'json' in ct or not ld:
         print('   TXT:', re.sub(r'\s+', ' ', t)[:show])
+def robots(base):
+    print('\n### ROBOTS', base)
+    try:
+        s, ct, t = get(base + '/robots.txt', 20000); print(t[:1500])
+    except Exception as e:  # noqa
+        print('  ', e)
+def links(u, pat):
+    print('\n### LIENS', u, pat)
+    if not allowed(u):
+        print('  INTERDIT'); return
+    try:
+        s, ct, t = get(u)
+    except Exception as e:  # noqa
+        print('  ERREUR', e); return
+    print('  ', sorted(set(re.findall(pat, t)))[:40])
 U = sys.argv[1:] or open('tools/sonde_be.txt').read().split()
 for u in U:
-    probe(u)
+    if u.startswith('R:'): robots(u[2:])
+    elif u.startswith('L:'):
+        a, p = u[2:].split('|', 1); links(a, p)
+    else: probe(u)

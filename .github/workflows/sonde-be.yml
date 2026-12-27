@@ -3,7 +3,7 @@ on:
   workflow_dispatch: {}
   push:
     branches: [main]
-    paths: ['tools/sonde_be.txt']
+    paths: ['tools/sonde_be.txt', 'tools/sonde_be.py']
 jobs:
   s:
     runs-on: ubuntu-latest
