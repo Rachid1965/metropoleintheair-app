@@ -318,6 +318,16 @@ METROS = {
                   'bastide': (44.8435, -0.5560), 'victoire': (44.8310, -0.5730), 'saintjean': (44.8255, -0.5560), 'lac': (44.8880, -0.5700),
                   'merignac': (44.8330, -0.6450)},
     },
+    # Édition Marseille (27/12/2026, cachée jusqu'à l'accord de Christophe) : quartiers de Marseille et grandes communes
+    # de la Métropole Aix-Marseille-Provence ; zones = clés C de data/guide/marseille.json
+    'marseille': {
+        'geo': '43.36,5.37,40km', 'bbox': '43.10,4.95,43.60,5.70', 'maxd': 6000,
+        'zones': {'vieuxport': (43.2951, 5.3750), 'panier': (43.2990, 5.3685), 'joliette': (43.3040, 5.3655), 'bellemai': (43.3115, 5.3905),
+                  'longchamp': (43.3060, 5.3990), 'coursjulien': (43.2935, 5.3840), 'castellane': (43.2700, 5.3960), 'plages': (43.2580, 5.3790),
+                  'corniche': (43.2850, 5.3600), 'nord': (43.3600, 5.3300), 'est': (43.3000, 5.4600),
+                  'aix': (43.5297, 5.4474), 'aubagne': (43.2927, 5.5708), 'laciotat': (43.1748, 5.6047), 'cassis': (43.2148, 5.5385),
+                  'martigues': (43.4048, 5.0480)},
+    },
 }
 
 SAMPLE = os.environ.get('SAMPLE') == '1'

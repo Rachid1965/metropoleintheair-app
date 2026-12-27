@@ -2492,5 +2492,76 @@
     ]
    ]
   }
+ },
+ "marseille": {
+  "mois": "2026-12",
+  "C": {
+   "panier": [
+    [
+     "InterContinental Marseille – Hôtel-Dieu",
+     "1 place Daviel",
+     "L'ancien Hôtel-Dieu du XVIIIe siècle au-dessus du Vieux-Port, avec spa et piscines. Cité par le Guide Michelin.",
+     "The 18th-century former Hôtel-Dieu above the Old Port, with spa and pools. Featured by the Michelin Guide.",
+     "Het voormalige Hôtel-Dieu uit de 18e eeuw boven de Oude Haven, met spa en zwembaden. Vermeld door de Michelingids.",
+     "Das ehemalige Hôtel-Dieu aus dem 18. Jahrhundert über dem Alten Hafen, mit Spa und Pools. Vom Guide Michelin erwähnt.",
+     "El antiguo Hôtel-Dieu del siglo XVIII sobre el Puerto Viejo, con spa y piscinas. Citado por la Guía Michelin.",
+     43.29783,
+     5.36935,
+     ""
+    ]
+   ],
+   "coursjulien": [
+    [
+     "Mama Shelter Marseille",
+     "64 rue de la Loubière",
+     "Hôtel joyeux et coloré près du cours Julien, avec restaurant et bar. Cité par le Guide Michelin.",
+     "Cheerful, colourful hotel near the Cours Julien, with restaurant and bar. Featured by the Michelin Guide.",
+     "Vrolijk, kleurrijk hotel vlak bij de Cours Julien, met restaurant en bar. Vermeld door de Michelingids.",
+     "Fröhliches, farbenfrohes Hotel nahe dem Cours Julien, mit Restaurant und Bar. Vom Guide Michelin erwähnt.",
+     "Hotel alegre y colorido cerca del Cours Julien, con restaurante y bar. Citado por la Guía Michelin.",
+     43.29052,
+     5.38899,
+     ""
+    ]
+   ],
+   "corniche": [
+    [
+     "Le Petit Nice – Passedat",
+     "17 rue des Braves (Corniche Kennedy)",
+     "Villa les pieds dans l'eau sur la Corniche, avec la table de Gérald Passedat. Une Clef Michelin.",
+     "Waterfront villa on the Corniche, home to Gérald Passedat's restaurant. One Michelin Key.",
+     "Villa aan het water op de Corniche, met het restaurant van Gérald Passedat. Eén Michelin-sleutel.",
+     "Villa direkt am Wasser an der Corniche, mit dem Restaurant von Gérald Passedat. Ein Michelin-Schlüssel.",
+     "Villa junto al agua en la Corniche, con la mesa de Gérald Passedat. Una Llave Michelin.",
+     43.28026,
+     5.3519,
+     ""
+    ],
+    [
+     "Sofitel Marseille Vieux-Port",
+     "36 boulevard Charles-Livon",
+     "Grand hôtel au-dessus de l'entrée du Vieux-Port, à côté du Pharo. Sélection du Guide Michelin.",
+     "Large hotel above the entrance to the Old Port, next to the Pharo. Michelin Guide selection.",
+     "Groot hotel boven de ingang van de Oude Haven, naast het Pharo. Selectie van de Michelingids.",
+     "Großes Hotel über der Einfahrt zum Alten Hafen, neben dem Pharo. Empfehlung des Guide Michelin.",
+     "Gran hotel sobre la entrada del Puerto Viejo, junto al Pharo. Selección de la Guía Michelin.",
+     43.29235,
+     5.36107,
+     ""
+    ],
+    [
+     "nhow Marseille",
+     "200 Corniche Kennedy",
+     "Hôtel design face à la mer sur la Corniche, cité par le Guide Michelin.",
+     "Design hotel facing the sea on the Corniche, featured by the Michelin Guide.",
+     "Designhotel met zicht op zee aan de Corniche, vermeld door de Michelingids.",
+     "Designhotel mit Meerblick an der Corniche, vom Guide Michelin erwähnt.",
+     "Hotel de diseño frente al mar en la Corniche, citado por la Guía Michelin.",
+     null,
+     null,
+     ""
+    ]
+   ]
+  }
  }
 }
