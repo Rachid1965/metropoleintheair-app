@@ -22735,8 +22735,8 @@
    "nom": "Palais Nikaïa",
    "quartier": "saintisidore",
    "point": [
-    43.678703,
-    7.199914
+    43.678943,
+    7.20009
    ],
    "vu": "2026-12-27",
    "osm": [
@@ -22746,10 +22746,10 @@
     "photon",
     "Nice"
    ],
-   "ecart_m": 77,
+   "ecart_m": 101,
    "score": 1.0,
    "etat": "ok",
-   "sig": "Palais Nikaïa|43.67870|7.19991"
+   "sig": "Palais Nikaïa|43.67894|7.20009"
   },
   "ni_tnncuisine": {
    "nom": "Théâtre national de Nice – salle de La Cuisine",
@@ -22871,6 +22871,452 @@
    "score": 0.67,
    "etat": "ok",
    "sig": "Chapelle du Rosaire (Matisse)|43.72751|7.11286"
+  },
+  "ni_linoventura": {
+   "nom": "Théâtre Lino Ventura",
+   "quartier": "est",
+   "point": [
+    43.739135,
+    7.308038
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Théâtre Lino Ventura",
+    43.738991,
+    7.308172,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 19,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre Lino Ventura|43.73913|7.30804"
+  },
+  "ni_stockfish": {
+   "nom": "Stockfish (salle de concert)",
+   "quartier": "est",
+   "point": [
+    43.71034,
+    7.28522
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Stockfish",
+    43.710604,
+    7.285433,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 34,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Stockfish (salle de concert)|43.71034|7.28522"
+  },
+  "ni_cite": {
+   "nom": "Théâtre de la Cité",
+   "quartier": "centre",
+   "point": [
+    43.701851,
+    7.263917
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Théâtre de la Cité",
+    43.701866,
+    7.263837,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 7,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre de la Cité|43.70185|7.26392"
+  },
+  "ni_alphabet": {
+   "nom": "Théâtre de l'Alphabet",
+   "quartier": "centre",
+   "point": [
+    43.70207,
+    7.274532
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Théâtre de l'Alphabet",
+    43.70207,
+    7.274532,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre de l'Alphabet|43.70207|7.27453"
+  },
+  "ni_impertinent": {
+   "nom": "Théâtre L'Impertinent",
+   "quartier": "centre",
+   "point": [
+    43.701227,
+    7.274938
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Théâtre L'Impertinent",
+    43.701227,
+    7.274938,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre L'Impertinent|43.70123|7.27494"
+  },
+  "ni_libe": {
+   "nom": "Théâtre de la Libé",
+   "quartier": "liberation",
+   "point": [
+    43.707344,
+    7.263273
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Théâtre de la Libé",
+    43.707344,
+    7.263273,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre de la Libé|43.70734|7.26327"
+  },
+  "ni_bouffscene": {
+   "nom": "Café-théâtre Bouff'Scène",
+   "quartier": "port",
+   "point": [
+    43.706041,
+    7.282807
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Bouff'scene, Rue Caissotti, Nice",
+   "sig": "Café-théâtre Bouff'Scène|43.70604|7.28281"
+  },
+  "ni_palaisexpos": {
+   "nom": "Palais des Expositions",
+   "quartier": "port",
+   "point": [
+    43.70756,
+    7.28239
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Palais des Expositions",
+    43.707448,
+    7.282157,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 22,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Palais des Expositions|43.70756|7.28239"
+  },
+  "ni_oceanice": {
+   "nom": "OcéaNice – Centre de congrès",
+   "quartier": "port",
+   "point": [
+    43.69333,
+    7.28332
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Centre des congrès OcéaNice",
+    43.693616,
+    7.283175,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 34,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "OcéaNice – Centre de congrès|43.69333|7.28332"
+  },
+  "ni_terraamata": {
+   "nom": "Musée de paléontologie humaine de Terra Amata",
+   "quartier": "port",
+   "point": [
+    43.700172,
+    7.288081
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Terra Amata, Corniche André de Joly, Nice",
+   "sig": "Musée de paléontologie humaine de Terra Amata|43.70017|7.28808"
+  },
+  "ni_nucera": {
+   "nom": "Bibliothèque Louis-Nucéra",
+   "quartier": "centre",
+   "point": [
+    43.702196,
+    7.279026
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Bibliothèque Louis Nucéra",
+    43.702196,
+    7.279026,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Bibliothèque Louis-Nucéra|43.70220|7.27903"
+  },
+  "ni_ponchettes": {
+   "nom": "Galerie des Ponchettes",
+   "quartier": "vieuxnice",
+   "point": [
+    43.695364,
+    7.273769
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Galerie des Ponchettes",
+    43.695364,
+    7.273769,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Galerie des Ponchettes|43.69536|7.27377"
+  },
+  "ni_cum": {
+   "nom": "Centre universitaire méditerranéen (CUM)",
+   "quartier": "promenade",
+   "point": [
+    43.69292,
+    7.25182
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Centre Universitaire Méditerranéen",
+    43.693181,
+    7.251712,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 30,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Centre universitaire méditerranéen (CUM)|43.69292|7.25182"
+  },
+  "ni_cathrusse": {
+   "nom": "Cathédrale orthodoxe russe Saint-Nicolas",
+   "quartier": "ouest",
+   "point": [
+    43.703825,
+    7.253886
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Cathédrale orthodoxe russe de Saint-Nicolas",
+    43.703825,
+    7.253886,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Cathédrale orthodoxe russe Saint-Nicolas|43.70383|7.25389"
+  },
+  "ni_valrose": {
+   "nom": "Parc Valrose",
+   "quartier": "cimiez",
+   "point": [
+    43.718064,
+    7.26805
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Parc Valrose - Montebello",
+    43.718064,
+    7.26805,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 0,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Parc Valrose|43.71806|7.26805"
+  },
+  "ni_arenes": {
+   "nom": "Arènes et jardins de Cimiez",
+   "quartier": "cimiez",
+   "point": [
+    43.719958,
+    7.275289
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Jardin des Arènes de Cimiez",
+    43.719962,
+    7.277068,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 143,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Arènes et jardins de Cimiez|43.71996|7.27529"
+  },
+  "ni_conservatoire": {
+   "nom": "Conservatoire à rayonnement régional Pierre-Cochereau",
+   "quartier": "cimiez",
+   "point": [
+    43.72561,
+    7.272415
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Conservatoire national à Rayonnement régional Pierre Cochereau",
+    43.72561,
+    7.272415,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 0,
+   "score": 0.83,
+   "etat": "ok",
+   "sig": "Conservatoire à rayonnement régional Pierre-Cochereau|43.72561|7.27241"
+  },
+  "ni_ehrmann": {
+   "nom": "Stade Charles-Ehrmann",
+   "quartier": "saintisidore",
+   "point": [
+    43.67901,
+    7.197138
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Stade Charles-Ehrmann",
+    43.67901,
+    7.197138,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Stade Charles-Ehrmann|43.67901|7.19714"
+  },
+  "ni_museesport": {
+   "nom": "Musée national du Sport",
+   "quartier": "saintisidore",
+   "point": [
+    43.706263,
+    7.192379
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Musée National du Sport",
+    43.706263,
+    7.192379,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Musée national du Sport|43.70626|7.19238"
+  },
+  "ni_renoir": {
+   "nom": "Musée Renoir (Cagnes-sur-Mer)",
+   "quartier": "cagnes",
+   "point": [
+    43.66766,
+    7.156942
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Musée Renoir",
+    43.66766,
+    7.156942,
+    "photon",
+    "Cagnes-sur-Mer"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Musée Renoir (Cagnes-sur-Mer)|43.66766|7.15694"
+  },
+  "ni_kerylos": {
+   "nom": "Villa Kérylos (Beaulieu-sur-Mer)",
+   "quartier": "villefranche",
+   "point": [
+    43.703306,
+    7.333807
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Villa Kérylos",
+    43.703306,
+    7.333807,
+    "photon",
+    "Beaulieu-sur-Mer"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Villa Kérylos (Beaulieu-sur-Mer)|43.70331|7.33381"
+  },
+  "ni_portsante": {
+   "nom": "Port de la Santé (Villefranche-sur-Mer)",
+   "quartier": "villefranche",
+   "point": [
+    43.70337,
+    7.31219
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Port de la Santé",
+    43.70294,
+    7.312381,
+    "photon",
+    "Villefranche-sur-Mer"
+   ],
+   "ecart_m": 50,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Port de la Santé (Villefranche-sur-Mer)|43.70337|7.31219"
+  },
+  "ni_maeght": {
+   "nom": "Fondation Maeght (Saint-Paul-de-Vence)",
+   "quartier": "vence",
+   "point": [
+    43.70093,
+    7.11484
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Fondation Maeght",
+    43.700868,
+    7.114904,
+    "photon",
+    "Saint-Paul-de-Vence"
+   ],
+   "ecart_m": 9,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Fondation Maeght (Saint-Paul-de-Vence)|43.70093|7.11484"
   }
  },
  "barcelone": {
