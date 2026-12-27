@@ -23,6 +23,9 @@ SOURCES = {
 SOURCES['nice'] = {'ckan': 'https://opendata.nicecotedazur.org/data/api/3/action/package_show?id=liste-des-evenements-publics-recenses-par-l-office-du-tourisme-metropolitain-nice-cote-d-azur',
                    'url': 'https://www.data.gouv.fr/api/1/datasets/r/4d57cbed-521f-44be-a2e4-da313cddd089',
                    'label': "Office de Tourisme Métropolitain Nice Côte d'Azur (open data, Licence Ouverte)"}  # 27/12/2026, format Apidae
+SOURCES['madrid'] = {'urls': ['https://datos.madrid.es/egob/catalogo/206974-0-agenda-eventos-culturales-100.json',
+                                'https://datos.madrid.es/egob/catalogo/300107-0-agenda-actividades-eventos.json'],
+                       'label': 'Ayuntamiento de Madrid – datos.madrid.es (agenda open data, réutilisation avec mention de la source)'}  # 27/12/2026, édition cachée
 SOURCES['nantesv'] = SOURCES['nantes']
 SOURCES['bordeauxv'] = SOURCES['bordeaux']  # appli BordeauxInTheAir (23/12/2026)  # appli NantesInTheAir (22/12/2026)
 SKIP = re.compile(r'\bmesses?\b|pri[eè]re|\bcours de\b|cours hebdo|permanence|r[ée]union d.information|conseil (municipal|m[ée]tropolitain)|'
@@ -176,6 +179,8 @@ def rows(slug, m, events, places, seen_t, stats, today, horizon, zone_of, norm, 
                  'Bordeaux Métropole' + (' – ' + _s(r['originagenda_title']) if r.get('originagenda_title') else ''))
     elif slug == 'nice':
         _nice(src, m, events, places, seen_t, stats, today, horizon, zone_of, norm)
+    elif slug == 'madrid':
+        _madrid(src, m, events, places, seen_t, stats, today, horizon, zone_of, norm)
     stats['odm_rendez_vous'] = len(events) - n0
     return src['label']
 
@@ -235,3 +240,65 @@ def _nice(src, m, events, places, seen_t, stats, today, horizon, zone_of, norm):
         for r in events[n0:]:
             if en and en != title:
                 r[10] = en
+
+
+# ---------- Madrid (27/12/2026) : agendas JSON-LD de datos.madrid.es (« @graph ») ----------
+SKIP_ES = re.compile(r'\bmisas?\b|\bcursos?\b|inscripci[oó]n|\breuni[oó]n|asamblea|\bpleno\b|tutor[ií]a|\bempleo\b|'
+                     r'oposici[oó]n|tr[aá]mite|vacunaci|donaci[oó]n de sangre|webinar|en l[ií]nea|online', re.I)
+TIPO_ES = [('expo', r'Exposicion'), ('cine', r'Cine|Audiovisual'), ('sport', r'Deporte|Carreras'),
+           ('fete', r'Fiesta|Feria|Festival|Carnaval|Navidad|Mercad|Verano'), ('atel', r'Conferencia|Curso|Taller|Visita|Itinerario|Excursion|Lectura|Recitales|Coloquio'),
+           ('spec', r'Teatro|Musica|Concierto|Danza|Baile|Circo|Cuentacuentos|Titeres|Opera|Zarzuela|Flamenco|Humor')]
+
+
+def _tipo_es(t, title):
+    for k, rx in TIPO_ES:
+        if re.search(rx, t or '', re.I):
+            return k
+    return _kind('', title)
+
+
+def _madrid(src, m, events, places, seen_t, stats, today, horizon, zone_of, norm):
+    vus, n = set(), 0
+    for url in src['urls']:
+        try:
+            data = _get(url)
+        except Exception as e:  # noqa: BLE001
+            print('  Madrid', url, e); continue
+        objs = data.get('@graph', []) if isinstance(data, dict) else []
+        n += len(objs)
+        for o in objs:
+            uid = str(o.get('id') or o.get('uid') or o.get('@id'))
+            if uid in vus:
+                continue
+            vus.add(uid)
+            title = re.sub(r'\s+', ' ', str(o.get('title') or '')).strip()
+            loc = o.get('location') or {}
+            if not title or SKIP_ES.search(title) or loc.get('latitude') is None:
+                continue
+            try:
+                b = dt.datetime.strptime(str(o['dtstart'])[:16], '%Y-%m-%d %H:%M')
+                e = dt.datetime.strptime(str(o.get('dtend') or o['dtstart'])[:16], '%Y-%m-%d %H:%M')
+            except (KeyError, ValueError):
+                continue
+            if e.date() < today or b.date() > horizon:
+                continue
+            hm = str(o.get('time') or '').strip()[:5]
+            hm = hm if re.match(r'\d\d:\d\d$', hm) and hm not in ('00:00', '23:59') else ''
+            span = (e.date() - b.date()).days
+            if span == 0:
+                out = [(b.date().isoformat(), hm, '')]
+            elif span > 10 or o.get('recurrence'):
+                out = [(max(b.date(), today).isoformat(), '', e.date().isoformat())]
+            else:
+                out = [((b.date() + dt.timedelta(i)).isoformat(), hm, '') for i in range(span + 1) if b.date() + dt.timedelta(i) >= today]
+            free = 1 if str(o.get('free')) in ('1', 'True', 'true') else 0
+            pr = str(o.get('price') or '')
+            price, fr = _price(free, pr.replace('euros', '€').replace('euro', '€'))
+            aud = str(o.get('audience') or '')
+            fam = 1 if re.search(r'Ni[nñ]os|Familia|Infantil', aud + ' ' + title, re.I) else 0
+            ty = _tipo_es(str(o.get('@type') or ''), title)
+            org = ((o.get('organization') or {}).get('organization-name') or '').strip()
+            _add(events, places, seen_t, stats, m, zone_of, norm, title, float(loc['latitude']), float(loc['longitude']),
+                 str(o.get('event-location') or org or 'Madrid'), 'Madrid', out, price, fr, fam, ty,
+                 'Ayuntamiento de Madrid' + (' – ' + org if org else ''))
+    stats['odm_fiches'] = n

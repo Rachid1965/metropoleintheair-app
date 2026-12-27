@@ -337,6 +337,15 @@ METROS = {
                   'cagnes': (43.6636, 7.1489), 'villefranche': (43.7040, 7.3115), 'vence': (43.7225, 7.1119), 'est': (43.7180, 7.2950),
                   'menton': (43.7765, 7.5040), 'antibes': (43.5808, 7.1239)},
     },
+    # Édition Madrid (27/12/2026, accord de Christophe : « branche toutes les sources automatiques ») : cachée jusqu'à son accord.
+    # Pas de DATAtourisme ni d'OpenAgenda en Espagne (nodt) : seulement l'agenda open data de la Ville (live_odm.py, datos.madrid.es).
+    # zones = clés C de data/guide/madrid.json
+    'madrid': {
+        'nodt': True, 'geo': '40.42,-3.70,15km', 'bbox': '40.31,-3.84,40.52,-3.55', 'maxd': 6000,
+        'zones': {'centro': (40.4168, -3.7065), 'malasana': (40.4255, -3.7035), 'letras': (40.4150, -3.6985), 'prado': (40.4150, -3.6900),
+                  'salamanca': (40.4290, -3.6790), 'chamberi': (40.4360, -3.6990), 'chamartin': (40.4500, -3.6820), 'lavapies': (40.4080, -3.6990),
+                  'arganzuela': (40.3930, -3.6950), 'moncloa': (40.4250, -3.7150), 'sanblas': (40.4350, -3.6010), 'villaverde': (40.3290, -3.7120)},
+    },
 }
 
 SAMPLE = os.environ.get('SAMPLE') == '1'
@@ -758,7 +767,7 @@ def stations(m, slug):
 def build(slug, m, key):
     today = dt.date.today()
     horizon = dt.date(today.year + 1, 12, 31)
-    raw = all_objects(m, key)
+    raw = [] if m.get('nodt') else all_objects(m, key)  # nodt : villes hors de France (pas de DATAtourisme)
     if SAMPLE:
         json.dump(raw[:3], open(os.path.join(OUT, '_sample_%s.json' % slug), 'w'), ensure_ascii=False, indent=1)
         for o in raw[:3]:
@@ -834,7 +843,7 @@ def build(slug, m, key):
         if rows:
             places[pk] = pv
     seen_t = {(k[0], k[1]) for k in seen}
-    src = 'DATAtourisme (Licence Ouverte Etalab 2.0)'
+    src = '' if m.get('nodt') else 'DATAtourisme (Licence Ouverte Etalab 2.0)'
     if slug in ('paris', 'parisv'):  # 19/12/2026 : agenda « Que faire à Paris ? » de la Ville de Paris (open data, ODbL)
         try:
             import live_qfap
@@ -843,12 +852,13 @@ def build(slug, m, key):
             src += ' ; Que faire à Paris ? – Ville de Paris (ODbL : ce fichier est diffusé sous Open Database License)'
         except Exception as e:  # noqa: BLE001
             print('  Que faire à Paris ÉCHEC', e)
-    oa_rows(slug, m, events, places, seen_t, stats, today, horizon)
+    if not m.get('nodt'):
+        oa_rows(slug, m, events, places, seen_t, stats, today, horizon)
     try:  # 19/12/2026 : agendas open data des métropoles (Nantes, Bordeaux), après OpenAgenda, sans doublon de titre
         import live_odm
         if slug in live_odm.SOURCES:
             from zoneinfo import ZoneInfo
-            src += ' ; ' + live_odm.rows(slug, m, events, places, seen_t, stats, today, horizon, zone_of, norm, ZoneInfo('Europe/Paris'))
+            src += (' ; ' if src else '') + live_odm.rows(slug, m, events, places, seen_t, stats, today, horizon, zone_of, norm, ZoneInfo('Europe/Paris'))
     except Exception as e:  # noqa: BLE001
         print('  agenda open data ÉCHEC', e)
     n0 = len(events)
