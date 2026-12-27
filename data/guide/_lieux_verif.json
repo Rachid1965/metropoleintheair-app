@@ -23458,6 +23458,98 @@
    "score": 0.5,
    "etat": "ok",
    "sig": "Musée de Vence – Fondation Émile-Hugues|43.72289|7.11249"
+  },
+  "ni_dixhuit": {
+   "nom": "Le Dix-Huit (salle de concert)",
+   "quartier": "centre",
+   "point": [
+    43.703716,
+    7.275641
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "18 Boulevard Carabacel, Nice",
+   "sig": "Le Dix-Huit (salle de concert)|43.70372|7.27564"
+  },
+  "ni_magnan": {
+   "nom": "Espace Magnan",
+   "quartier": "ouest",
+   "point": [
+    43.692738,
+    7.245795
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Espace Magnan",
+    43.692626,
+    7.245536,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 24,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Espace Magnan|43.69274|7.24580"
+  },
+  "ni_providence": {
+   "nom": "Centre culturel La Providence",
+   "quartier": "vieuxnice",
+   "point": [
+    43.699328,
+    7.279225
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "8 bis Rue Saint-Augustin, Nice",
+   "sig": "Centre culturel La Providence|43.69933|7.27923"
+  },
+  "ni_eauvive": {
+   "nom": "Théâtre de l'Eau Vive",
+   "quartier": "centre",
+   "point": [
+    43.703434,
+    7.276507
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Théâtre L'eau vive, 10 Boulevard Carabacel, Nice",
+   "sig": "Théâtre de l'Eau Vive|43.70343|7.27651"
+  },
+  "ni_lympia": {
+   "nom": "Espace culturel départemental Lympia",
+   "quartier": "port",
+   "point": [
+    43.695022,
+    7.286589
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Montée du Commandant Octobon, Nice",
+   "sig": "Espace culturel départemental Lympia|43.69502|7.28659"
+  },
+  "ni_lazaret": {
+   "nom": "Grotte préhistorique du Lazaret",
+   "quartier": "port",
+   "point": [
+    43.691027,
+    7.293719
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Grotte préhistorique du Lazaret",
+    43.690727,
+    7.294806,
+    "photon",
+    "Nice"
+   ],
+   "ecart_m": 94,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Grotte préhistorique du Lazaret|43.69103|7.29372"
   }
  },
  "barcelone": {
