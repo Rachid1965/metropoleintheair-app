@@ -30,7 +30,7 @@ def probe(u, show=1500):
     ics = sorted(set(re.findall(r'href="([^"]+(?:\.ics|ical|webcal|/feed|rss)[^"]*)"', t, re.I)))[:8]
     print('   JSON-LD blocs', len(ld), 'Event', ev, 'ical/rss', ics)
     for b in ld[:2]:
-        print('   LD:', re.sub(r'\s+', ' ', b)[:900])
+        print("   LD:", re.sub(r"\s+", " ", b)[:2500])
     if 'json' in ct or not ld:
         print('   TXT:', re.sub(r'\s+', ' ', t)[:show])
 def robots(base):
