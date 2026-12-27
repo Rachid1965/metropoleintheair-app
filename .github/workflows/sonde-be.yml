@@ -1,0 +1,12 @@
+name: Sonde Gand et Anvers (ponctuelle)
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ['tools/sonde_be.txt']
+jobs:
+  s:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/sonde_be.py
