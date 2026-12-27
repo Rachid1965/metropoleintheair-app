@@ -243,9 +243,291 @@
    "hospitalet",
    41.356866,
    2.125859
+  ],
+  "bc_lliuregr": [
+   "Teatre Lliure – Lliure de Gràcia",
+   "gracia",
+   41.402761,
+   2.156031
+  ],
+  "bc_cat": [
+   "Centre Artesà Tradicionàrius (CAT)",
+   "gracia",
+   41.402556,
+   2.154436
+  ],
+  "bc_teatreneu": [
+   "Teatreneu",
+   "gracia",
+   41.40324,
+   2.158559
+  ],
+  "bc_verdi": [
+   "Cinemes Verdi",
+   "gracia",
+   41.404015,
+   2.156881
+  ],
+  "bc_vicens": [
+   "Casa Vicens",
+   "gracia",
+   41.403506,
+   2.150625
+  ],
+  "bc_guell": [
+   "Park Güell",
+   "gracia",
+   41.413395,
+   2.153049
+  ],
+  "bc_llibertat": [
+   "Mercat de la Llibertat",
+   "gracia",
+   41.399862,
+   2.153485
+  ],
+  "bc_plvila": [
+   "Plaça de la Vila de Gràcia",
+   "gracia",
+   41.400224,
+   2.157576
+  ],
+  "bc_plsol": [
+   "Plaça del Sol",
+   "gracia",
+   41.401625,
+   2.156711
+  ],
+  "bc_lliuremj": [
+   "Teatre Lliure de Montjuïc (Sala Fabià Puigserver, Espai Lliure)",
+   "montjuic",
+   41.370633,
+   2.157163
+  ],
+  "bc_salaapolo": [
+   "Sala Apolo",
+   "montjuic",
+   41.374391,
+   2.169561
+  ],
+  "bc_victoria": [
+   "Teatre Victòria",
+   "montjuic",
+   41.37481,
+   2.169262
+  ],
+  "bc_estadi": [
+   "Estadi Olímpic Lluís Companys",
+   "montjuic",
+   41.36472,
+   2.155645
+  ],
+  "bc_par62": [
+   "Paral·lel 62",
+   "montjuic",
+   41.375171,
+   2.169584
+  ],
+  "bc_condal": [
+   "Teatre Condal",
+   "montjuic",
+   41.374789,
+   2.164752
+  ],
+  "bc_poble": [
+   "Poble Espanyol",
+   "montjuic",
+   41.369553,
+   2.146762
+  ],
+  "bc_grec": [
+   "Teatre Grec",
+   "montjuic",
+   41.369508,
+   2.159655
+  ],
+  "bc_tapies": [
+   "Museu Tàpies (Fundació Antoni Tàpies)",
+   "eixample",
+   41.391554,
+   2.163775
+  ],
+  "bc_coliseum": [
+   "Teatre Coliseum",
+   "eixample",
+   41.388316,
+   2.165992
+  ],
+  "bc_sagrada": [
+   "Basílica de la Sagrada Família",
+   "eixample",
+   41.403505,
+   2.174428
+  ],
+  "bc_batllo": [
+   "Casa Batlló",
+   "eixample",
+   41.391545,
+   2.164696
+  ],
+  "bc_pedrera": [
+   "Casa Milà – La Pedrera",
+   "eixample",
+   41.3954,
+   2.161762
+  ],
+  "bc_palaurobert": [
+   "Palau Robert",
+   "eixample",
+   41.396075,
+   2.159364
+  ],
+  "bc_goya": [
+   "Teatre Goya",
+   "ciutatvella",
+   41.384087,
+   2.164267
+  ],
+  "bc_borras": [
+   "Teatre Borràs",
+   "ciutatvella",
+   41.388848,
+   2.17359
+  ],
+  "bc_maritim": [
+   "Museu Marítim de Barcelona",
+   "ciutatvella",
+   41.3755,
+   2.176427
+  ],
+  "bc_palauguell": [
+   "Palau Güell",
+   "ciutatvella",
+   41.378825,
+   2.174234
+  ],
+  "bc_filmoteca": [
+   "Filmoteca de Catalunya",
+   "ciutatvella",
+   41.378513,
+   2.170966
+  ],
+  "bc_jamboree": [
+   "Jamboree",
+   "ciutatvella",
+   41.379713,
+   2.175193
+  ],
+  "bc_mhc": [
+   "Museu d'Història de Catalunya",
+   "ciutatvella",
+   41.380817,
+   2.185869
+  ],
+  "bc_raval": [
+   "Teatre del Raval",
+   "ciutatvella",
+   41.379322,
+   2.165002
+  ],
+  "bc_moco": [
+   "Moco Museum Barcelona",
+   "ciutatvella",
+   41.384727,
+   2.181564
+  ],
+  "bc_platja": [
+   "Platja de la Barceloneta",
+   "ciutatvella",
+   41.379328,
+   2.192971
+  ],
+  "bc_beckett": [
+   "Sala Beckett – Obrador Internacional de Dramatúrgia",
+   "poblenou",
+   41.404734,
+   2.199453
+  ],
+  "bc_alianca": [
+   "L'Aliança del Poblenou",
+   "poblenou",
+   41.399857,
+   2.203357
+  ],
+  "bc_cosmocaixa": [
+   "CosmoCaixa",
+   "sarria",
+   41.412453,
+   2.131665
+  ],
+  "bc_tibidabo": [
+   "Parc d'Atraccions Tibidabo",
+   "sarria",
+   41.423153,
+   2.119944
+  ],
+  "bc_laberint": [
+   "Parc del Laberint d'Horta",
+   "horta",
+   41.440006,
+   2.14545
+  ],
+  "bc_rovira": [
+   "Turó de la Rovira (Búnquers del Carmel)",
+   "horta",
+   41.419262,
+   2.161542
+  ],
+  "bc_palaublaugrana": [
+   "Palau Blaugrana",
+   "lescorts",
+   41.380032,
+   2.120089
   ]
  },
  "E": [
+  [
+   "2026-12-27",
+   "",
+   "Doctor Prats (concert de Noël en famille)",
+   "bc_salaapolo",
+   "",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "Doctor Prats (family Christmas concert)",
+   "Doctor Prats (familiekerstconcert)"
+  ],
+  [
+   "2026-12-27",
+   "",
+   "El Mago Pop : « Nada es imposible » (magie)",
+   "bc_victoria",
+   "dès 38,89 €",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-03-07",
+   "El Mago Pop : « Nada es imposible » (magic show)",
+   "El Mago Pop : « Nada es imposible » (goochelshow)"
+  ],
+  [
+   "2026-12-27",
+   "",
+   "« A cada pas (Oh, els dies perfectes!) », Pepa Plana et Roger Julià (spectacle)",
+   "bc_beckett",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-01-10",
+   "“A cada pas (Oh, els dies perfectes!)”, Pepa Plana et Roger Julià (show)",
+   "„A cada pas (Oh, els dies perfectes!)”, Pepa Plana et Roger Julià (voorstelling)"
+  ],
   [
    "2026-12-27",
    "",
@@ -259,6 +541,20 @@
    "2027-01-23",
    "“Busco pis!” (comedy)",
    "„Busco pis!” (humor)"
+  ],
+  [
+   "2026-12-27",
+   "",
+   "« El forat blanc », Sergi Belbel et Òscar Roig (spectacle musical)",
+   "bc_beckett",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-01-17",
+   "“El forat blanc”, Sergi Belbel et Òscar Roig (musical show)",
+   "„El forat blanc”, Sergi Belbel et Òscar Roig (muziekvoorstelling)"
   ],
   [
    "2026-12-27",
@@ -403,6 +699,20 @@
   [
    "2026-12-28",
    "",
+   "Love of Lesbian (concert)",
+   "bc_salaapolo",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Love of Lesbian (concert)",
+   "Love of Lesbian (concert)"
+  ],
+  [
+   "2026-12-28",
+   "",
    "Soulful Christmas (concert)",
    "bc_poliorama",
    "",
@@ -427,6 +737,20 @@
    "",
    "End-of-year concert: Peyu and Arnau Tordera",
    "Eindejaarsconcert: Peyu en Arnau Tordera"
+  ],
+  [
+   "2026-12-29",
+   "",
+   "Love of Lesbian (concert)",
+   "bc_salaapolo",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Love of Lesbian (concert)",
+   "Love of Lesbian (concert)"
   ],
   [
    "2026-12-29",
@@ -483,6 +807,20 @@
    "",
    "End-of-year concert: Peyu and Arnau Tordera",
    "Eindejaarsconcert: Peyu en Arnau Tordera"
+  ],
+  [
+   "2026-12-30",
+   "",
+   "Love of Lesbian (concert)",
+   "bc_salaapolo",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Love of Lesbian (concert)",
+   "Love of Lesbian (concert)"
   ],
   [
    "2026-12-30",
@@ -553,6 +891,34 @@
    "",
    "“Nallar” (family show)",
    "„Nallar” (familievoorstelling)"
+  ],
+  [
+   "2027-01-02",
+   "",
+   "« Picasso a través dels sentits! » (atelier en famille)",
+   "bc_picasso",
+   "",
+   0,
+   1,
+   "atel",
+   0,
+   "",
+   "“Picasso a través dels sentits!” (family workshop)",
+   "„Picasso a través dels sentits!” (familieworkshop)"
+  ],
+  [
+   "2027-01-03",
+   "10:00",
+   "Entrée gratuite au Museu Picasso (1er dimanche du mois, sur réservation)",
+   "bc_picasso",
+   "gratuit",
+   1,
+   1,
+   "expo",
+   0,
+   "",
+   "Free admission to the Museu Picasso (first Sunday of the month, booking required)",
+   "Gratis toegang tot het Museu Picasso (eerste zondag van de maand, reserveren verplicht)"
   ],
   [
    "2027-01-03",
@@ -740,7 +1106,7 @@
    "2027-01-07",
    "",
    "Barry B (concert)",
-   "bc_psj",
+   "bc_sjclub",
    "",
    0,
    0,
@@ -766,9 +1132,23 @@
   ],
   [
    "2027-01-08",
+   "21:00",
+   "Los Enemigos (concert, Festival Mil·lenni)",
+   "bc_salaapolo",
+   "dès 30 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Los Enemigos (concert, Festival Mil·lenni)",
+   "Los Enemigos (concert, Festival Mil·lenni)"
+  ],
+  [
+   "2027-01-08",
    "",
    "Barry B (concert)",
-   "bc_psj",
+   "bc_sjclub",
    "",
    0,
    0,
@@ -793,6 +1173,34 @@
    "Derivas (concert)"
   ],
   [
+   "2027-01-08",
+   "",
+   "The Complete Stone Roses (concert)",
+   "bc_salaapolo",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "The Complete Stone Roses (concert)",
+   "The Complete Stone Roses (concert)"
+  ],
+  [
+   "2027-01-08",
+   "",
+   "« Dimanche » (théâtre)",
+   "bc_lliuremj",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-01-17",
+   "“Dimanche” (theatre)",
+   "„Dimanche” (theater)"
+  ],
+  [
    "2027-01-09",
    "18:00",
    "« La bohème » de Puccini (opéra)",
@@ -808,9 +1216,23 @@
   ],
   [
    "2027-01-09",
+   "20:30",
+   "Hakuna (concert)",
+   "bc_psj",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Hakuna (concert)",
+   "Hakuna (concert)"
+  ],
+  [
+   "2027-01-09",
    "",
    "Carlos Ares (concert)",
-   "bc_psj",
+   "bc_sjclub",
    "",
    0,
    0,
@@ -837,16 +1259,16 @@
   [
    "2027-01-09",
    "",
-   "Hakuna (concert)",
-   "bc_psj",
+   "El Sebas de la Calle (concert)",
+   "bc_salaapolo",
    "",
    0,
    0,
    "spec",
    0,
    "",
-   "Hakuna (concert)",
-   "Hakuna (concert)"
+   "El Sebas de la Calle (concert)",
+   "El Sebas de la Calle (concert)"
   ],
   [
    "2027-01-09",
@@ -875,6 +1297,20 @@
    "",
    "Vandenberg (concert)",
    "Vandenberg (concert)"
+  ],
+  [
+   "2027-01-09",
+   "",
+   "« Geometries per habitar » (atelier en famille)",
+   "bc_picasso",
+   "",
+   0,
+   1,
+   "atel",
+   0,
+   "",
+   "“Geometries per habitar” (family workshop)",
+   "„Geometries per habitar” (familieworkshop)"
   ],
   [
    "2027-01-09",
@@ -975,6 +1411,20 @@
    "„La bohème” van Puccini (opera)"
   ],
   [
+   "2027-01-12",
+   "",
+   "Simply The Best (concert)",
+   "bc_salaapolo",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Simply The Best (concert)",
+   "Simply The Best (concert)"
+  ],
+  [
    "2027-01-13",
    "19:30",
    "« La bohème » de Puccini (opéra)",
@@ -1017,6 +1467,20 @@
    "Jove Capella Reial de Catalunya (klassiek concert)"
   ],
   [
+   "2027-01-13",
+   "",
+   "Martin Kohlstedt (concert)",
+   "bc_salaapolo",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Martin Kohlstedt (concert)",
+   "Martin Kohlstedt (concert)"
+  ],
+  [
    "2027-01-14",
    "19:30",
    "« La bohème » de Puccini (opéra)",
@@ -1047,6 +1511,20 @@
   [
    "2027-01-14",
    "",
+   "« Os polar » (théâtre, Espai Lliure)",
+   "bc_lliuremj",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-01-31",
+   "“Os polar” (theatre, Espai Lliure)",
+   "„Os polar” (theater, Espai Lliure)"
+  ],
+  [
+   "2027-01-14",
+   "",
    "« Roig i violeta », Daniela Feixas et Magda Puyo (théâtre)",
    "bc_tnc",
    "",
@@ -1057,6 +1535,20 @@
    "2027-02-14",
    "“Roig i violeta”, Daniela Feixas and Magda Puyo (theatre)",
    "„Roig i violeta”, Daniela Feixas en Magda Puyo (theater)"
+  ],
+  [
+   "2027-01-15",
+   "",
+   "40e Festival Folk Internacional Tradicionàrius (musique folk)",
+   "bc_cat",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-03-19",
+   "40e Festival Folk Internacional Tradicionàrius (folk music)",
+   "40e Festival Folk Internacional Tradicionàrius (folkmuziek)"
   ],
   [
    "2027-01-15",
@@ -1172,6 +1664,34 @@
   ],
   [
    "2027-01-16",
+   "19:30",
+   "Anna Andreu (concert)",
+   "bc_salaapolo",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Anna Andreu (concert)",
+   "Anna Andreu (concert)"
+  ],
+  [
+   "2027-01-16",
+   "21:00",
+   "Viva Suecia (concert)",
+   "bc_psj",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Viva Suecia (concert)",
+   "Viva Suecia (concert)"
+  ],
+  [
+   "2027-01-16",
    "",
    "Devotional Mode (concert)",
    "bc_razzmatazz",
@@ -1229,16 +1749,16 @@
   [
    "2027-01-16",
    "",
-   "Viva Suecia (concert)",
-   "bc_psj",
+   "« Imaginant identitats » (atelier en famille)",
+   "bc_picasso",
    "",
    0,
-   0,
-   "spec",
+   1,
+   "atel",
    0,
    "",
-   "Viva Suecia (concert)",
-   "Viva Suecia (concert)"
+   "“Imaginant identitats” (family workshop)",
+   "„Imaginant identitats” (familieworkshop)"
   ],
   [
    "2027-01-16",
@@ -1368,6 +1888,20 @@
   ],
   [
    "2027-01-20",
+   "19:00",
+   "« Lexikon », El Conde de Torrefiel (théâtre, en espagnol)",
+   "bc_lliuregr",
+   "dès 14 €",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-01-31",
+   "“Lexikon”, El Conde de Torrefiel (theatre, in Spanish)",
+   "„Lexikon”, El Conde de Torrefiel (theater, in het Spaans)"
+  ],
+  [
+   "2027-01-20",
    "",
    "Giant Rooks (concert)",
    "bc_razzmatazz",
@@ -1379,6 +1913,20 @@
    "",
    "Giant Rooks (concert)",
    "Giant Rooks (concert)"
+  ],
+  [
+   "2027-01-20",
+   "",
+   "« Les distàncies », Mercè Sarrias (théâtre)",
+   "bc_beckett",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-02-14",
+   "“Les distàncies”, Mercè Sarrias (theatre)",
+   "„Les distàncies”, Mercè Sarrias (theater)"
   ],
   [
    "2027-01-21",
@@ -1407,6 +1955,34 @@
    "",
    "Hard GZ (concert)",
    "Hard GZ (concert)"
+  ],
+  [
+   "2027-01-22",
+   "19:00",
+   "Mujeres (concert)",
+   "bc_salaapolo",
+   "dès 20 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Mujeres (concert)",
+   "Mujeres (concert)"
+  ],
+  [
+   "2027-01-22",
+   "20:00",
+   "Tini (concert)",
+   "bc_psj",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Tini (concert)",
+   "Tini (concert)"
   ],
   [
    "2027-01-22",
@@ -1453,20 +2029,6 @@
   [
    "2027-01-22",
    "",
-   "Tini (concert)",
-   "bc_psj",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "Tini (concert)",
-   "Tini (concert)"
-  ],
-  [
-   "2027-01-22",
-   "",
    "« La Protagonista », Lorena Nogal (danse)",
    "bc_mercatflors",
    "",
@@ -1508,6 +2070,20 @@
   ],
   [
    "2027-01-23",
+   "20:00",
+   "Tini (concert)",
+   "bc_psj",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Tini (concert)",
+   "Tini (concert)"
+  ],
+  [
+   "2027-01-23",
    "",
    "Amor Líquido (concert)",
    "bc_razzmatazz",
@@ -1524,7 +2100,7 @@
    "2027-01-23",
    "",
    "Bullet For My Valentine + Pendulum (concert)",
-   "bc_psj",
+   "bc_sjclub",
    "",
    0,
    0,
@@ -1565,16 +2141,16 @@
   [
    "2027-01-23",
    "",
-   "Tini (concert)",
-   "bc_psj",
-   "",
+   "U.D.O. (concert)",
+   "bc_salaapolo",
+   "dès 35 €",
    0,
    0,
    "spec",
    0,
    "",
-   "Tini (concert)",
-   "Tini (concert)"
+   "U.D.O. (concert)",
+   "U.D.O. (concert)"
   ],
   [
    "2027-01-23",
@@ -1619,6 +2195,20 @@
    "„Die Walküre” van Wagner (OBC, Ludovic Morlot, Kathleen O'Mara)"
   ],
   [
+   "2027-01-23",
+   "",
+   "« Una forma prestada » (atelier en famille)",
+   "bc_picasso",
+   "",
+   0,
+   1,
+   "atel",
+   0,
+   "",
+   "“Una forma prestada” (family workshop)",
+   "„Una forma prestada” (familieworkshop)"
+  ],
+  [
    "2027-01-24",
    "18:00",
    "Concours international de chant Tenor Viñas : concert final",
@@ -1631,6 +2221,20 @@
    "",
    "Tenor Viñas International Singing Contest: final concert",
    "Internationale zangwedstrijd Tenor Viñas: slotconcert"
+  ],
+  [
+   "2027-01-24",
+   "20:00",
+   "Tini (concert)",
+   "bc_psj",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Tini (concert)",
+   "Tini (concert)"
   ],
   [
    "2027-01-24",
@@ -1659,20 +2263,6 @@
    "",
    "Jalezz (concert)",
    "Jalezz (concert)"
-  ],
-  [
-   "2027-01-24",
-   "",
-   "Tini (concert)",
-   "bc_psj",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "Tini (concert)",
-   "Tini (concert)"
   ],
   [
    "2027-01-24",
@@ -1745,6 +2335,20 @@
    "Khatia Buniatishvili (pianorecital)"
   ],
   [
+   "2027-01-26",
+   "",
+   "Remei de Ca la Fresca et Maria Callís (spectacle)",
+   "bc_beckett",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Remei de Ca la Fresca et Maria Callís (show)",
+   "Remei de Ca la Fresca et Maria Callís (voorstelling)"
+  ],
+  [
    "2027-01-27",
    "21:00",
    "FC Barcelone – Como 1907 (Ligue des champions)",
@@ -1804,7 +2408,7 @@
    "2027-01-29",
    "",
    "Kase.O (concert)",
-   "bc_psj",
+   "bc_sjclub",
    "",
    0,
    0,
@@ -1914,6 +2518,20 @@
   ],
   [
    "2027-01-30",
+   "21:00",
+   "Sergio Dalma (concert)",
+   "bc_psj",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Sergio Dalma (concert)",
+   "Sergio Dalma (concert)"
+  ],
+  [
+   "2027-01-30",
    "",
    "Estados de ánimo (concert)",
    "bc_razzmatazz",
@@ -1944,7 +2562,7 @@
    "2027-01-30",
    "",
    "Kase.O (concert)",
-   "bc_psj",
+   "bc_sjclub",
    "",
    0,
    0,
@@ -1953,20 +2571,6 @@
    "",
    "Kase.O (concert)",
    "Kase.O (concert)"
-  ],
-  [
-   "2027-01-30",
-   "",
-   "Sergio Dalma (concert)",
-   "bc_psj",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "Sergio Dalma (concert)",
-   "Sergio Dalma (concert)"
   ],
   [
    "2027-01-30",
@@ -2011,6 +2615,20 @@
    "„Romeo en Julia” (Jaime Martín, Frank Peter Zimmermann)"
   ],
   [
+   "2027-01-30",
+   "",
+   "« Un traç, un braç, un croquis i fer la croqueta » (atelier en famille)",
+   "bc_picasso",
+   "",
+   0,
+   1,
+   "atel",
+   0,
+   "",
+   "“Un traç, un braç, un croquis i fer la croqueta” (family workshop)",
+   "„Un traç, un braç, un croquis i fer la croqueta” (familieworkshop)"
+  ],
+  [
    "2027-01-31",
    "18:00",
    "« Al cor del Liceu » (spectacle familial)",
@@ -2026,6 +2644,20 @@
   ],
   [
    "2027-01-31",
+   "20:00",
+   "aespa (concert)",
+   "bc_psj",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "aespa (concert)",
+   "aespa (concert)"
+  ],
+  [
+   "2027-01-31",
    "",
    "FC Barcelone – Valencia CF (Liga)",
    "bc_campnou",
@@ -2037,20 +2669,6 @@
    "",
    "FC Barcelona – Valencia CF (LaLiga)",
    "FC Barcelona – Valencia CF (La Liga)"
-  ],
-  [
-   "2027-01-31",
-   "",
-   "aespa (concert)",
-   "bc_psj",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "aespa (concert)",
-   "aespa (concert)"
   ],
   [
    "2027-01-31",
@@ -2081,6 +2699,20 @@
    "„Romeo en Julia” (Jaime Martín, Frank Peter Zimmermann)"
   ],
   [
+   "2027-02-03",
+   "",
+   "« El castell », Ferran Dordal (théâtre)",
+   "bc_beckett",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-03-14",
+   "“El castell”, Ferran Dordal (theatre)",
+   "„El castell”, Ferran Dordal (theater)"
+  ],
+  [
    "2027-02-04",
    "",
    "Depresión Sonora (concert)",
@@ -2095,10 +2727,24 @@
    "Depresión Sonora (concert)"
   ],
   [
+   "2027-02-04",
+   "",
+   "« Nuvolosa » (théâtre, Espai Lliure)",
+   "bc_lliuremj",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-02-14",
+   "“Nuvolosa” (theatre, Espai Lliure)",
+   "„Nuvolosa” (theater, Espai Lliure)"
+  ],
+  [
    "2027-02-05",
    "",
    "D.Valentino (concert)",
-   "bc_psj",
+   "bc_sjclub",
    "",
    0,
    0,
@@ -2125,6 +2771,20 @@
   [
    "2027-02-06",
    "",
+   "MONO (concert)",
+   "bc_salaapolo",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "MONO (concert)",
+   "MONO (concert)"
+  ],
+  [
+   "2027-02-06",
+   "",
    "Niña Polaca (concert)",
    "bc_razzmatazz",
    "",
@@ -2139,6 +2799,20 @@
   [
    "2027-02-06",
    "",
+   "« Geometries per habitar » (atelier en famille)",
+   "bc_picasso",
+   "",
+   0,
+   1,
+   "atel",
+   0,
+   "",
+   "“Geometries per habitar” (family workshop)",
+   "„Geometries per habitar” (familieworkshop)"
+  ],
+  [
+   "2027-02-06",
+   "",
    "« Im Mohnfeld », Tanzmainz et Paloma Muñoz (danse)",
    "bc_mercatflors",
    "",
@@ -2149,6 +2823,20 @@
    "",
    "“Im Mohnfeld”, Tanzmainz and Paloma Muñoz (dance)",
    "„Im Mohnfeld”, Tanzmainz en Paloma Muñoz (dans)"
+  ],
+  [
+   "2027-02-07",
+   "10:00",
+   "Entrée gratuite au Museu Picasso (1er dimanche du mois, sur réservation)",
+   "bc_picasso",
+   "gratuit",
+   1,
+   1,
+   "expo",
+   0,
+   "",
+   "Free admission to the Museu Picasso (first Sunday of the month, booking required)",
+   "Gratis toegang tot het Museu Picasso (eerste zondag van de maand, reserveren verplicht)"
   ],
   [
    "2027-02-07",
@@ -2209,6 +2897,20 @@
   [
    "2027-02-09",
    "",
+   "Amorphis (concert)",
+   "bc_salaapolo",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Amorphis (concert)",
+   "Amorphis (concert)"
+  ],
+  [
+   "2027-02-09",
+   "",
    "« El Lazarillo de Tormes (El Brujo) » (théâtre)",
    "bc_apolo",
    "",
@@ -2237,6 +2939,20 @@
   [
    "2027-02-11",
    "",
+   "nimino (concert)",
+   "bc_salaapolo",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "nimino (concert)",
+   "nimino (concert)"
+  ],
+  [
+   "2027-02-11",
+   "",
    "« Momenta », Sydney Dance Company (danse)",
    "bc_mercatflors",
    "",
@@ -2247,6 +2963,48 @@
    "",
    "“Momenta”, Sydney Dance Company (dance)",
    "„Momenta”, Sydney Dance Company (dans)"
+  ],
+  [
+   "2027-02-11",
+   "",
+   "« Un drama romàntic », Lucía Carballal (théâtre)",
+   "bc_lliuremj",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-03-07",
+   "“Un drama romàntic”, Lucía Carballal (theatre)",
+   "„Un drama romàntic”, Lucía Carballal (theater)"
+  ],
+  [
+   "2027-02-12",
+   "10:00",
+   "Portes ouvertes au Museu Picasso (sur réservation)",
+   "bc_picasso",
+   "gratuit",
+   1,
+   1,
+   "expo",
+   0,
+   "",
+   "Open day at the Museu Picasso (booking required)",
+   "Opendeurdag in het Museu Picasso (reserveren verplicht)"
+  ],
+  [
+   "2027-02-12",
+   "",
+   "Carlos Sadness (concert)",
+   "bc_salaapolo",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Carlos Sadness (concert)",
+   "Carlos Sadness (concert)"
   ],
   [
    "2027-02-12",
@@ -2266,7 +3024,7 @@
    "2027-02-12",
    "",
    "Siloé (concert)",
-   "bc_psj",
+   "bc_sjclub",
    "",
    0,
    0,
@@ -2350,7 +3108,7 @@
    "2027-02-13",
    "",
    "Siloé (concert)",
-   "bc_psj",
+   "bc_sjclub",
    "",
    0,
    0,
@@ -2387,6 +3145,20 @@
    "",
    "“Smack! Waack, Punch!”, Núria Guiu and Aina Lanas (dance)",
    "„Smack! Waack, Punch!”, Núria Guiu en Aina Lanas (dans)"
+  ],
+  [
+   "2027-02-13",
+   "",
+   "« Un traç, un braç, un croquis i fer la croqueta » (atelier en famille)",
+   "bc_picasso",
+   "",
+   0,
+   1,
+   "atel",
+   0,
+   "",
+   "“Un traç, un braç, un croquis i fer la croqueta” (family workshop)",
+   "„Un traç, un braç, un croquis i fer la croqueta” (familieworkshop)"
   ],
   [
    "2027-02-14",
@@ -2445,6 +3217,62 @@
    "„Das Rheingold” van Wagner (opera)"
   ],
   [
+   "2027-02-16",
+   "",
+   "Chat Pile (concert)",
+   "bc_salaapolo",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Chat Pile (concert)",
+   "Chat Pile (concert)"
+  ],
+  [
+   "2027-02-16",
+   "",
+   "Jacob Banks (concert)",
+   "bc_salaapolo",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Jacob Banks (concert)",
+   "Jacob Banks (concert)"
+  ],
+  [
+   "2027-02-18",
+   "19:00",
+   "Disney On Ice : « Un voyage magique »",
+   "bc_psj",
+   "",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "Disney On Ice: “A magical journey”",
+   "Disney On Ice: „Een magische reis”"
+  ],
+  [
+   "2027-02-18",
+   "19:00",
+   "« Relíquia », Pol Guasch et Pablo Messiez (théâtre)",
+   "bc_lliuregr",
+   "dès 14 €",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-03-14",
+   "“Relíquia”, Pol Guasch et Pablo Messiez (theatre)",
+   "„Relíquia”, Pol Guasch et Pablo Messiez (theater)"
+  ],
+  [
    "2027-02-18",
    "19:30",
    "« Das Rheingold » de Wagner (opéra)",
@@ -2457,20 +3285,6 @@
    "",
    "“Das Rheingold” by Wagner (opera)",
    "„Das Rheingold” van Wagner (opera)"
-  ],
-  [
-   "2027-02-18",
-   "",
-   "Disney On Ice : « Un voyage magique »",
-   "bc_psj",
-   "",
-   0,
-   1,
-   "spec",
-   0,
-   "",
-   "Disney On Ice: “A magical journey”",
-   "Disney On Ice: „Een magische reis”"
   ],
   [
    "2027-02-18",
@@ -2489,6 +3303,20 @@
   [
    "2027-02-18",
    "",
+   "Puño Dragón (concert)",
+   "bc_salaapolo",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Puño Dragón (concert)",
+   "Puño Dragón (concert)"
+  ],
+  [
+   "2027-02-18",
+   "",
    "« La consagració de la primavera », Roger Bernat (danse)",
    "bc_mercatflors",
    "",
@@ -2499,6 +3327,20 @@
    "",
    "“La consagració de la primavera”, Roger Bernat (dance)",
    "„La consagració de la primavera”, Roger Bernat (dans)"
+  ],
+  [
+   "2027-02-19",
+   "19:00",
+   "Disney On Ice : « Un voyage magique »",
+   "bc_psj",
+   "",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "Disney On Ice: “A magical journey”",
+   "Disney On Ice: „Een magische reis”"
   ],
   [
    "2027-02-19",
@@ -2531,22 +3373,8 @@
   [
    "2027-02-19",
    "",
-   "Disney On Ice : « Un voyage magique »",
-   "bc_psj",
-   "",
-   0,
-   1,
-   "spec",
-   0,
-   "",
-   "Disney On Ice: “A magical journey”",
-   "Disney On Ice: „Een magische reis”"
-  ],
-  [
-   "2027-02-19",
-   "",
    "Javi Medina (concert)",
-   "bc_psj",
+   "bc_sjclub",
    "",
    0,
    0,
@@ -2614,6 +3442,20 @@
   ],
   [
    "2027-02-20",
+   "12:00",
+   "Disney On Ice : « Un voyage magique »",
+   "bc_psj",
+   "",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "Disney On Ice: “A magical journey”",
+   "Disney On Ice: „Een magische reis”"
+  ],
+  [
+   "2027-02-20",
    "18:00",
    "« La cuina de Rossini » (spectacle familial)",
    "bc_liceu",
@@ -2629,20 +3471,6 @@
   [
    "2027-02-20",
    "",
-   "Disney On Ice : « Un voyage magique »",
-   "bc_psj",
-   "",
-   0,
-   1,
-   "spec",
-   0,
-   "",
-   "Disney On Ice: “A magical journey”",
-   "Disney On Ice: „Een magische reis”"
-  ],
-  [
-   "2027-02-20",
-   "",
    "La Neuvième de Mahler (Vassili Petrenko)",
    "bc_auditori",
    "",
@@ -2653,6 +3481,34 @@
    "",
    "Mahler's Ninth (Vasily Petrenko)",
    "De Negende van Mahler (Vasili Petrenko)"
+  ],
+  [
+   "2027-02-20",
+   "",
+   "Malifeta (concert)",
+   "bc_salaapolo",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Malifeta (concert)",
+   "Malifeta (concert)"
+  ],
+  [
+   "2027-02-20",
+   "",
+   "« Imaginant identitats » (atelier en famille)",
+   "bc_picasso",
+   "",
+   0,
+   1,
+   "atel",
+   0,
+   "",
+   "“Imaginant identitats” (family workshop)",
+   "„Imaginant identitats” (familieworkshop)"
   ],
   [
    "2027-02-20",
@@ -2712,6 +3568,20 @@
   ],
   [
    "2027-02-21",
+   "12:00",
+   "Disney On Ice : « Un voyage magique »",
+   "bc_psj",
+   "",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "Disney On Ice: “A magical journey”",
+   "Disney On Ice: „Een magische reis”"
+  ],
+  [
+   "2027-02-21",
    "18:00",
    "« Das Rheingold » de Wagner (opéra)",
    "bc_liceu",
@@ -2723,20 +3593,6 @@
    "",
    "“Das Rheingold” by Wagner (opera)",
    "„Das Rheingold” van Wagner (opera)"
-  ],
-  [
-   "2027-02-21",
-   "",
-   "Disney On Ice : « Un voyage magique »",
-   "bc_psj",
-   "",
-   0,
-   1,
-   "spec",
-   0,
-   "",
-   "Disney On Ice: “A magical journey”",
-   "Disney On Ice: „Een magische reis”"
   ],
   [
    "2027-02-21",
@@ -2837,10 +3693,24 @@
    "„450 Volts”, Marta Gil Polo (theater)"
   ],
   [
+   "2027-02-24",
+   "",
+   "« Urinaris àngels », Col·lectiu Pedant a Missa i Repicant (comédie musicale)",
+   "bc_beckett",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-03-21",
+   "“Urinaris àngels”, Col·lectiu Pedant a Missa i Repicant (musical)",
+   "„Urinaris àngels”, Col·lectiu Pedant a Missa i Repicant (musical)"
+  ],
+  [
    "2027-02-25",
    "",
    "Dominguinho (concert)",
-   "bc_psj",
+   "bc_sjclub",
    "",
    0,
    0,
@@ -2849,6 +3719,20 @@
    "",
    "Dominguinho (concert)",
    "Dominguinho (concert)"
+  ],
+  [
+   "2027-02-25",
+   "",
+   "Los Negativos (concert)",
+   "bc_salaapolo",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Los Negativos (concert)",
+   "Los Negativos (concert)"
   ],
   [
    "2027-02-25",
@@ -2865,8 +3749,22 @@
    "„EVERAFTER”, laSADCUM (dans)"
   ],
   [
-   "2027-02-26",
+   "2027-02-25",
    "",
+   "« Grans bardisses », Llàtzer Garcia (théâtre, Espai Lliure)",
+   "bc_lliuremj",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-03-21",
+   "“Grans bardisses”, Llàtzer Garcia (theatre, Espai Lliure)",
+   "„Grans bardisses”, Llàtzer Garcia (theater, Espai Lliure)"
+  ],
+  [
+   "2027-02-26",
+   "20:30",
    "El Barrio (concert)",
    "bc_psj",
    "",
@@ -2877,6 +3775,20 @@
    "",
    "El Barrio (concert)",
    "El Barrio (concert)"
+  ],
+  [
+   "2027-02-26",
+   "",
+   "Sergio Del Boccio (concert)",
+   "bc_salaapolo",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Sergio Del Boccio (concert)",
+   "Sergio Del Boccio (concert)"
   ],
   [
    "2027-02-26",
@@ -2938,7 +3850,7 @@
    "2027-02-27",
    "",
    "Pignoise (concert)",
-   "bc_psj",
+   "bc_sjclub",
    "",
    0,
    0,
@@ -2965,6 +3877,20 @@
   [
    "2027-02-27",
    "",
+   "Tremendo & Griffi (concert)",
+   "bc_salaapolo",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Tremendo & Griffi (concert)",
+   "Tremendo & Griffi (concert)"
+  ],
+  [
+   "2027-02-27",
+   "",
    "« EVERAFTER », laSADCUM (danse)",
    "bc_mercatflors",
    "",
@@ -2975,6 +3901,20 @@
    "",
    "“EVERAFTER”, laSADCUM (dance)",
    "„EVERAFTER”, laSADCUM (dans)"
+  ],
+  [
+   "2027-02-27",
+   "",
+   "« Geometries per habitar » (atelier en famille)",
+   "bc_picasso",
+   "",
+   0,
+   1,
+   "atel",
+   0,
+   "",
+   "“Geometries per habitar” (family workshop)",
+   "„Geometries per habitar” (familieworkshop)"
   ],
   [
    "2027-02-28",
@@ -3106,7 +4046,7 @@
    "2027-03-04",
    "",
    "Wisin (concert)",
-   "bc_psj",
+   "bc_sjclub",
    "",
    0,
    0,
@@ -3132,7 +4072,7 @@
   ],
   [
    "2027-03-05",
-   "",
+   "19:00",
    "La Pantera (concert)",
    "bc_psj",
    "",
@@ -3148,7 +4088,7 @@
    "2027-03-06",
    "",
    "Metrika (concert)",
-   "bc_psj",
+   "bc_sjclub",
    "",
    0,
    0,
@@ -3157,6 +4097,20 @@
    "",
    "Metrika (concert)",
    "Metrika (concert)"
+  ],
+  [
+   "2027-03-06",
+   "",
+   "Xarim Aresté (concert)",
+   "bc_salaapolo",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Xarim Aresté (concert)",
+   "Xarim Aresté (concert)"
   ],
   [
    "2027-03-06",
@@ -3171,6 +4125,34 @@
    "",
    "“Bandàstic” (family show)",
    "„Bandàstic” (familievoorstelling)"
+  ],
+  [
+   "2027-03-06",
+   "",
+   "« Un traç, un braç, un croquis i fer la croqueta » (atelier en famille)",
+   "bc_picasso",
+   "",
+   0,
+   1,
+   "atel",
+   0,
+   "",
+   "“Un traç, un braç, un croquis i fer la croqueta” (family workshop)",
+   "„Un traç, un braç, un croquis i fer la croqueta” (familieworkshop)"
+  ],
+  [
+   "2027-03-07",
+   "10:00",
+   "Entrée gratuite au Museu Picasso (1er dimanche du mois, sur réservation)",
+   "bc_picasso",
+   "gratuit",
+   1,
+   1,
+   "expo",
+   0,
+   "",
+   "Free admission to the Museu Picasso (first Sunday of the month, booking required)",
+   "Gratis toegang tot het Museu Picasso (eerste zondag van de maand, reserveren verplicht)"
   ],
   [
    "2027-03-07",
@@ -3260,7 +4242,7 @@
    "2027-03-10",
    "",
    "The Warning (concert)",
-   "bc_psj",
+   "bc_sjclub",
    "",
    0,
    0,
@@ -3288,7 +4270,7 @@
    "2027-03-11",
    "",
    "Lucho RK (concert)",
-   "bc_psj",
+   "bc_sjclub",
    "",
    0,
    0,
@@ -3343,6 +4325,20 @@
   [
    "2027-03-12",
    "",
+   "Dollar Selmouni (concert)",
+   "bc_salaapolo",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Dollar Selmouni (concert)",
+   "Dollar Selmouni (concert)"
+  ],
+  [
+   "2027-03-12",
+   "",
    "La Première de Brahms (OBC, Ludovic Morlot)",
    "bc_auditori",
    "",
@@ -3358,7 +4354,7 @@
    "2027-03-12",
    "",
    "Lucho RK (concert)",
-   "bc_psj",
+   "bc_sjclub",
    "",
    0,
    0,
@@ -3414,7 +4410,7 @@
    "2027-03-13",
    "",
    "Lucho RK (concert)",
-   "bc_psj",
+   "bc_sjclub",
    "",
    0,
    0,
@@ -3442,7 +4438,7 @@
    "2027-03-13",
    "",
    "Svetlana (concert)",
-   "bc_psj",
+   "bc_sjclub",
    "",
    0,
    0,
@@ -3511,6 +4507,20 @@
   [
    "2027-03-14",
    "",
+   "Elisa (concert)",
+   "bc_salaapolo",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Elisa (concert)",
+   "Elisa (concert)"
+  ],
+  [
+   "2027-03-14",
+   "",
    "FC Barcelone – Deportivo de La Coruña (Liga)",
    "bc_campnou",
    "",
@@ -3526,7 +4536,7 @@
    "2027-03-14",
    "",
    "Lucho RK (concert)",
-   "bc_psj",
+   "bc_sjclub",
    "",
    0,
    0,
@@ -3579,6 +4589,20 @@
    "Kaleo (concert)"
   ],
   [
+   "2027-03-16",
+   "",
+   "Squeeze (concert)",
+   "bc_salaapolo",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Squeeze (concert)",
+   "Squeeze (concert)"
+  ],
+  [
    "2027-03-17",
    "19:30",
    "Une soirée avec Anna Netrebko (concert lyrique)",
@@ -3605,6 +4629,20 @@
    "2027-04-04",
    "“Asesinato en el Orient Express” (theatre)",
    "„Asesinato en el Orient Express” (theater)"
+  ],
+  [
+   "2027-03-17",
+   "",
+   "« Israel & Mohamed », Mohamed El Khatib et Israel Galván (spectacle)",
+   "bc_lliuremj",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-03-21",
+   "“Israel & Mohamed”, Mohamed El Khatib et Israel Galván (show)",
+   "„Israel & Mohamed”, Mohamed El Khatib et Israel Galván (voorstelling)"
   ],
   [
    "2027-03-18",
@@ -3650,17 +4688,17 @@
   ],
   [
    "2027-03-19",
-   "",
-   "Dani Martín, tournée « 25 P*t*s Años » (plusieurs dates)",
+   "21:00",
+   "Dani Martín, tournée « 25 P*t*s Años » (concert)",
    "bc_psj",
    "",
    0,
    0,
    "spec",
    0,
-   "2027-05-22",
-   "Dani Martín, “25 P*t*s Años” tour (several dates)",
-   "Dani Martín, tour „25 P*t*s Años” (meerdere data)"
+   "",
+   "Dani Martín, “25 P*t*s Años” tour (concert)",
+   "Dani Martín, tournee „25 P*t*s Años” (concert)"
   ],
   [
    "2027-03-19",
@@ -3679,8 +4717,22 @@
   [
    "2027-03-19",
    "",
+   "IQ (concert)",
+   "bc_salaapolo",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "IQ (concert)",
+   "IQ (concert)"
+  ],
+  [
+   "2027-03-19",
+   "",
    "La Casa Azul (concert)",
-   "bc_psj",
+   "bc_sjclub",
    "",
    0,
    0,
@@ -3734,9 +4786,23 @@
   ],
   [
    "2027-03-20",
+   "21:00",
+   "Dani Martín, tournée « 25 P*t*s Años » (concert)",
+   "bc_psj",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Dani Martín, “25 P*t*s Años” tour (concert)",
+   "Dani Martín, tournee „25 P*t*s Años” (concert)"
+  ],
+  [
+   "2027-03-20",
    "",
    "Alcalá Norte (concert)",
-   "bc_psj",
+   "bc_sjclub",
    "",
    0,
    0,
@@ -3787,6 +4853,20 @@
    "",
    "“El nostre refugi galàctic”, AzkonaToloza (family show)",
    "„El nostre refugi galàctic”, AzkonaToloza (familievoorstelling)"
+  ],
+  [
+   "2027-03-20",
+   "",
+   "« Una forma prestada » (atelier en famille)",
+   "bc_picasso",
+   "",
+   0,
+   1,
+   "atel",
+   0,
+   "",
+   "“Una forma prestada” (family workshop)",
+   "„Una forma prestada” (familieworkshop)"
   ],
   [
    "2027-03-21",
@@ -3873,6 +4953,62 @@
    "„La fanciulla del West” van Puccini (opera)"
   ],
   [
+   "2027-03-30",
+   "",
+   "Magic (concert)",
+   "bc_salaapolo",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Magic (concert)",
+   "Magic (concert)"
+  ],
+  [
+   "2027-03-31",
+   "",
+   "« Gènesi », Oriol Bellvitge (théâtre, Espai Lliure)",
+   "bc_lliuremj",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-04-18",
+   "“Gènesi”, Oriol Bellvitge (theatre, Espai Lliure)",
+   "„Gènesi”, Oriol Bellvitge (theater, Espai Lliure)"
+  ],
+  [
+   "2027-04-01",
+   "",
+   "« La mà i els temps », Mal Pelo (spectacle)",
+   "bc_lliuregr",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-04-11",
+   "“La mà i els temps”, Mal Pelo (show)",
+   "„La mà i els temps”, Mal Pelo (voorstelling)"
+  ],
+  [
+   "2027-04-01",
+   "",
+   "« Verbagàlia », de Víctor Català (théâtre)",
+   "bc_beckett",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-04-18",
+   "“Verbagàlia”, de Víctor Català (theatre)",
+   "„Verbagàlia”, de Víctor Català (theater)"
+  ],
+  [
    "2027-04-02",
    "",
    "Celtas Cortos (concert)",
@@ -3917,6 +5053,20 @@
   [
    "2027-04-03",
    "",
+   "Oye Sebas (concert)",
+   "bc_cat",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Oye Sebas (concert)",
+   "Oye Sebas (concert)"
+  ],
+  [
+   "2027-04-03",
+   "",
    "Symphonie « Italienne » (OBC, Ludovic Morlot, Luis Cabrera)",
    "bc_auditori",
    "",
@@ -3941,6 +5091,34 @@
    "",
    "“PUFF”, Alice Ripoll (dance)",
    "„PUFF”, Alice Ripoll (dans)"
+  ],
+  [
+   "2027-04-03",
+   "",
+   "« Una forma prestada » (atelier en famille)",
+   "bc_picasso",
+   "",
+   0,
+   1,
+   "atel",
+   0,
+   "",
+   "“Una forma prestada” (family workshop)",
+   "„Una forma prestada” (familieworkshop)"
+  ],
+  [
+   "2027-04-04",
+   "10:00",
+   "Entrée gratuite au Museu Picasso (1er dimanche du mois, sur réservation)",
+   "bc_picasso",
+   "gratuit",
+   1,
+   1,
+   "expo",
+   0,
+   "",
+   "Free admission to the Museu Picasso (first Sunday of the month, booking required)",
+   "Gratis toegang tot het Museu Picasso (eerste zondag van de maand, reserveren verplicht)"
   ],
   [
    "2027-04-04",
@@ -4055,6 +5233,20 @@
    "Wagner en Strauss (Pietari Inkinen, Saskia Giorgini)"
   ],
   [
+   "2027-04-09",
+   "",
+   "« Macbeth muet », La Fille du Laitier (théâtre, Espai Lliure)",
+   "bc_lliuremj",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-04-10",
+   "“Macbeth muet”, La Fille du Laitier (theatre, Espai Lliure)",
+   "„Macbeth muet”, La Fille du Laitier (theater, Espai Lliure)"
+  ],
+  [
    "2027-04-10",
    "11:00",
    "« La barcarola » (spectacle familial)",
@@ -4071,6 +5263,20 @@
   [
    "2027-04-10",
    "",
+   "Edu Esteve (concert)",
+   "bc_salaapolo",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Edu Esteve (concert)",
+   "Edu Esteve (concert)"
+  ],
+  [
+   "2027-04-10",
+   "",
    "Wagner et Strauss (Pietari Inkinen, Saskia Giorgini)",
    "bc_auditori",
    "",
@@ -4081,6 +5287,20 @@
    "",
    "Wagner and Strauss (Pietari Inkinen, Saskia Giorgini)",
    "Wagner en Strauss (Pietari Inkinen, Saskia Giorgini)"
+  ],
+  [
+   "2027-04-10",
+   "",
+   "« Un traç, un braç, un croquis i fer la croqueta » (atelier en famille)",
+   "bc_picasso",
+   "",
+   0,
+   1,
+   "atel",
+   0,
+   "",
+   "“Un traç, un braç, un croquis i fer la croqueta” (family workshop)",
+   "„Un traç, un braç, un croquis i fer la croqueta” (familieworkshop)"
   ],
   [
    "2027-04-11",
@@ -4155,6 +5375,20 @@
   [
    "2027-04-14",
    "",
+   "« Un home bo », Victoria Szpunberg (théâtre)",
+   "bc_beckett",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-05-30",
+   "“Un home bo”, Victoria Szpunberg (theatre)",
+   "„Un home bo”, Victoria Szpunberg (theater)"
+  ],
+  [
+   "2027-04-14",
+   "",
    "« [The Frame] », Eléctrico 28 (théâtre)",
    "bc_tnc",
    "",
@@ -4179,6 +5413,20 @@
    "",
    "“The Exterminating Angel” by Thomas Adès (opera)",
    "„The Exterminating Angel” van Thomas Adès (opera)"
+  ],
+  [
+   "2027-04-15",
+   "",
+   "« Enric IV » de Shakespeare (théâtre)",
+   "bc_lliuremj",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-05-16",
+   "“Enric IV” de Shakespeare (theatre)",
+   "„Enric IV” de Shakespeare (theater)"
   ],
   [
    "2027-04-15",
@@ -4210,7 +5458,7 @@
   ],
   [
    "2027-04-16",
-   "",
+   "21:00",
    "Cano (concert)",
    "bc_psj",
    "",
@@ -4221,6 +5469,20 @@
    "",
    "Cano (concert)",
    "Cano (concert)"
+  ],
+  [
+   "2027-04-16",
+   "",
+   "Ivan Herzog (concert)",
+   "bc_salaapolo",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Ivan Herzog (concert)",
+   "Ivan Herzog (concert)"
   ],
   [
    "2027-04-16",
@@ -4267,6 +5529,20 @@
   [
    "2027-04-17",
    "",
+   "Los Punsetes (concert)",
+   "bc_salaapolo",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Los Punsetes (concert)",
+   "Los Punsetes (concert)"
+  ],
+  [
+   "2027-04-17",
+   "",
    "Rulo y la Contrabanda (concert)",
    "bc_razzmatazz",
    "",
@@ -4305,6 +5581,20 @@
    "",
    "“Hatched Ensemble”, Mamela Nyamza (dance)",
    "„Hatched Ensemble”, Mamela Nyamza (dans)"
+  ],
+  [
+   "2027-04-17",
+   "",
+   "« Una forma prestada » (atelier en famille)",
+   "bc_picasso",
+   "",
+   0,
+   1,
+   "atel",
+   0,
+   "",
+   "“Una forma prestada” (family workshop)",
+   "„Una forma prestada” (familieworkshop)"
   ],
   [
    "2027-04-18",
@@ -4380,7 +5670,7 @@
    "2027-04-20",
    "",
    "Meute (concert)",
-   "bc_psj",
+   "bc_sjclub",
    "",
    0,
    0,
@@ -4419,6 +5709,20 @@
    "„The Exterminating Angel” van Thomas Adès (opera)"
   ],
   [
+   "2027-04-21",
+   "",
+   "« Un huracà avança alegrement », Susanna Barranco (théâtre, Espai Lliure)",
+   "bc_lliuremj",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-05-02",
+   "“Un huracà avança alegrement”, Susanna Barranco (theatre, Espai Lliure)",
+   "„Un huracà avança alegrement”, Susanna Barranco (theater, Espai Lliure)"
+  ],
+  [
    "2027-04-22",
    "19:30",
    "« L'Ange exterminateur » de Thomas Adès (opéra)",
@@ -4449,8 +5753,22 @@
   [
    "2027-04-23",
    "",
+   "Lola Tuduri (concert)",
+   "bc_salaapolo",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Lola Tuduri (concert)",
+   "Lola Tuduri (concert)"
+  ],
+  [
+   "2027-04-23",
+   "",
    "SFDK (concert)",
-   "bc_psj",
+   "bc_sjclub",
    "",
    0,
    0,
@@ -4478,7 +5796,7 @@
    "2027-04-24",
    "",
    "Walls (concert)",
-   "bc_psj",
+   "bc_sjclub",
    "",
    0,
    0,
@@ -4545,6 +5863,20 @@
    "„This resting, patience”, Ewa Dziarnowska (dans)"
   ],
   [
+   "2027-04-26",
+   "",
+   "DUO Jatekok – Rammstein on the Beach (concert)",
+   "bc_salaapolo",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "DUO Jatekok – Rammstein on the Beach (concert)",
+   "DUO Jatekok – Rammstein on the Beach (concert)"
+  ],
+  [
    "2027-04-27",
    "19:30",
    "« Schiava e Regina » de Lluïsa Casagemas (opéra en version de concert)",
@@ -4576,7 +5908,7 @@
    "2027-04-28",
    "",
    "Angèle (concert)",
-   "bc_psj",
+   "bc_sjclub",
    "",
    0,
    0,
@@ -4585,6 +5917,34 @@
    "",
    "Angèle (concert)",
    "Angèle (concert)"
+  ],
+  [
+   "2027-04-28",
+   "",
+   "« Mantener fuera del alcance de los niños », María Velasco (théâtre)",
+   "bc_beckett",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-05-09",
+   "“Mantener fuera del alcance de los niños”, María Velasco (theatre)",
+   "„Mantener fuera del alcance de los niños”, María Velasco (theater)"
+  ],
+  [
+   "2027-04-28",
+   "",
+   "« Rocco i els seus germans », Mercè Vila Godoy (théâtre)",
+   "bc_lliuregr",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-05-23",
+   "“Rocco i els seus germans”, Mercè Vila Godoy (theatre)",
+   "„Rocco i els seus germans”, Mercè Vila Godoy (theater)"
   ],
   [
    "2027-04-29",
@@ -4603,6 +5963,20 @@
   [
    "2027-04-29",
    "",
+   "Underoath (concert)",
+   "bc_salaapolo",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Underoath (concert)",
+   "Underoath (concert)"
+  ],
+  [
+   "2027-04-29",
+   "",
    "« La Mare Coratge i els seus fills », Josep Maria Mestres (théâtre)",
    "bc_tnc",
    "",
@@ -4613,6 +5987,20 @@
    "2027-06-06",
    "“La Mare Coratge i els seus fills”, Josep Maria Mestres (theatre)",
    "„La Mare Coratge i els seus fills”, Josep Maria Mestres (theater)"
+  ],
+  [
+   "2027-04-30",
+   "",
+   "Damien Jurado & Alela Diane (concert)",
+   "bc_salaapolo",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Damien Jurado & Alela Diane (concert)",
+   "Damien Jurado & Alela Diane (concert)"
   ],
   [
    "2027-04-30",
@@ -4632,7 +6020,7 @@
    "2027-04-30",
    "",
    "YSY A (concert)",
-   "bc_psj",
+   "bc_sjclub",
    "",
    0,
    0,
@@ -4700,6 +6088,20 @@
   ],
   [
    "2027-05-02",
+   "10:00",
+   "Entrée gratuite au Museu Picasso (1er dimanche du mois, sur réservation)",
+   "bc_picasso",
+   "gratuit",
+   1,
+   1,
+   "expo",
+   0,
+   "",
+   "Free admission to the Museu Picasso (first Sunday of the month, booking required)",
+   "Gratis toegang tot het Museu Picasso (eerste zondag van de maand, reserveren verplicht)"
+  ],
+  [
+   "2027-05-02",
    "",
    "FC Barcelone – CA Osasuna (Liga)",
    "bc_campnou",
@@ -4725,6 +6127,20 @@
    "",
    "Nadine Sierra (recital)",
    "Nadine Sierra (recital)"
+  ],
+  [
+   "2027-05-07",
+   "",
+   "Rodrigo y Gabriela (concert)",
+   "bc_salaapolo",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Rodrigo y Gabriela (concert)",
+   "Rodrigo y Gabriela (concert)"
   ],
   [
    "2027-05-07",
@@ -4797,6 +6213,20 @@
    "„Tremenda (Petite Lorena)” (humor)"
   ],
   [
+   "2027-05-08",
+   "",
+   "« Un traç, un braç, un croquis i fer la croqueta » (atelier en famille)",
+   "bc_picasso",
+   "",
+   0,
+   1,
+   "atel",
+   0,
+   "",
+   "“Un traç, un braç, un croquis i fer la croqueta” (family workshop)",
+   "„Un traç, un braç, un croquis i fer la croqueta” (familieworkshop)"
+  ],
+  [
    "2027-05-09",
    "",
    "La Neuvième de Beethoven (Sociedad Coral de Bilbao)",
@@ -4837,6 +6267,20 @@
    "",
    "“Tremenda (Petite Lorena)” (comedy)",
    "„Tremenda (Petite Lorena)” (humor)"
+  ],
+  [
+   "2027-05-10",
+   "",
+   "The White Buffalo (concert)",
+   "bc_salaapolo",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "The White Buffalo (concert)",
+   "The White Buffalo (concert)"
   ],
   [
    "2027-05-11",
@@ -4881,6 +6325,20 @@
    "Bruce Liu (pianorecital)"
   ],
   [
+   "2027-05-12",
+   "",
+   "Trentemøller (concert)",
+   "bc_salaapolo",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Trentemøller (concert)",
+   "Trentemøller (concert)"
+  ],
+  [
    "2027-05-13",
    "19:30",
    "« Assembly Hall » de Crystal Pite (danse)",
@@ -4893,6 +6351,34 @@
    "",
    "“Assembly Hall” by Crystal Pite (dance)",
    "„Assembly Hall” van Crystal Pite (dans)"
+  ],
+  [
+   "2027-05-13",
+   "",
+   "SVSTO (concert)",
+   "bc_salaapolo",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "SVSTO (concert)",
+   "SVSTO (concert)"
+  ],
+  [
+   "2027-05-13",
+   "",
+   "U2 (concert)",
+   "bc_estadi",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "U2 (concert)",
+   "U2 (concert)"
   ],
   [
    "2027-05-13",
@@ -5009,6 +6495,20 @@
   [
    "2027-05-15",
    "",
+   "U2 (concert)",
+   "bc_estadi",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "U2 (concert)",
+   "U2 (concert)"
+  ],
+  [
+   "2027-05-15",
+   "",
    "« Ainsi parlait Zarathoustra » de Strauss (Christian Blex, Mariona Camats)",
    "bc_auditori",
    "",
@@ -5105,6 +6605,34 @@
    "„a.travessa.da”, Piny (dans)"
   ],
   [
+   "2027-05-17",
+   "10:00",
+   "Portes ouvertes au Museu Picasso (sur réservation)",
+   "bc_picasso",
+   "gratuit",
+   1,
+   1,
+   "expo",
+   0,
+   "",
+   "Open day at the Museu Picasso (booking required)",
+   "Opendeurdag in het Museu Picasso (reserveren verplicht)"
+  ],
+  [
+   "2027-05-17",
+   "",
+   "U2 (concert)",
+   "bc_estadi",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "U2 (concert)",
+   "U2 (concert)"
+  ],
+  [
    "2027-05-18",
    "19:30",
    "« Assembly Hall » de Crystal Pite (danse)",
@@ -5175,6 +6703,20 @@
    "Sabine Devieilhe (recital)"
   ],
   [
+   "2027-05-20",
+   "",
+   "« Una obra d'un llop », Hansol Jung (théâtre, Espai Lliure)",
+   "bc_lliuremj",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-06-13",
+   "“Una obra d'un llop”, Hansol Jung (theatre, Espai Lliure)",
+   "„Una obra d'un llop”, Hansol Jung (theater, Espai Lliure)"
+  ],
+  [
    "2027-05-21",
    "",
    "Pablo López (concert)",
@@ -5219,6 +6761,20 @@
   [
    "2027-05-22",
    "",
+   "Dani Martín, tournée « 25 P*t*s Años » (concert)",
+   "bc_psj",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Dani Martín, “25 P*t*s Años” tour (concert)",
+   "Dani Martín, tournee „25 P*t*s Años” (concert)"
+  ],
+  [
+   "2027-05-22",
+   "",
    "« Quatre derniers lieder » de Strauss (David Afkham, Ruzan Mantashyan)",
    "bc_auditori",
    "",
@@ -5229,6 +6785,20 @@
    "",
    "Strauss's “Four Last Songs” (David Afkham, Ruzan Mantashyan)",
    "„Vier letzte Lieder” van Strauss (David Afkham, Ruzan Mantashyan)"
+  ],
+  [
+   "2027-05-22",
+   "",
+   "« Una forma prestada » (atelier en famille)",
+   "bc_picasso",
+   "",
+   0,
+   1,
+   "atel",
+   0,
+   "",
+   "“Una forma prestada” (family workshop)",
+   "„Una forma prestada” (familieworkshop)"
   ],
   [
    "2027-05-23",
@@ -5414,6 +6984,20 @@
   ],
   [
    "2027-06-03",
+   "20:00",
+   "Karol G, « Viajando por el Mundo Tropitour » (concert)",
+   "bc_estadi",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Karol G, « Viajando por el Mundo Tropitour » (concert)",
+   "Karol G, « Viajando por el Mundo Tropitour » (concert)"
+  ],
+  [
+   "2027-06-03",
    "",
    "Primavera Sound 2027 (Doechii, Phoebe Bridgers, Massive Attack, Fontaines D.C.…)",
    "bc_forum",
@@ -5425,6 +7009,20 @@
    "",
    "Primavera Sound 2027 (Doechii, Phoebe Bridgers, Massive Attack, Fontaines D.C.…)",
    "Primavera Sound 2027 (Doechii, Phoebe Bridgers, Massive Attack, Fontaines D.C.…)"
+  ],
+  [
+   "2027-06-03",
+   "",
+   "« Lacrima », Caroline Guiela Nguyen (théâtre)",
+   "bc_lliuremj",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-06-05",
+   "“Lacrima”, Caroline Guiela Nguyen (theatre)",
+   "„Lacrima”, Caroline Guiela Nguyen (theater)"
   ],
   [
    "2027-06-03",
@@ -5442,6 +7040,20 @@
   ],
   [
    "2027-06-04",
+   "19:00",
+   "« Happy end », Nico Jongen (théâtre en langue des signes catalane)",
+   "bc_lliuregr",
+   "dès 8 €",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-06-06",
+   "“Happy end”, Nico Jongen (theatre in Catalan Sign Language)",
+   "„Happy end”, Nico Jongen (theater in Catalaanse gebarentaal)"
+  ],
+  [
+   "2027-06-04",
    "19:30",
    "« La rosa dels set pètals » (opéra)",
    "bc_liceu",
@@ -5453,6 +7065,20 @@
    "",
    "“La rosa dels set pètals” (opera)",
    "„La rosa dels set pètals” (opera)"
+  ],
+  [
+   "2027-06-04",
+   "20:00",
+   "Karol G, « Viajando por el Mundo Tropitour » (concert)",
+   "bc_estadi",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Karol G, « Viajando por el Mundo Tropitour » (concert)",
+   "Karol G, « Viajando por el Mundo Tropitour » (concert)"
   ],
   [
    "2027-06-04",
@@ -5509,6 +7135,20 @@
    "",
    "Primavera Sound 2027 (Doechii, Phoebe Bridgers, Massive Attack, Fontaines D.C.…)",
    "Primavera Sound 2027 (Doechii, Phoebe Bridgers, Massive Attack, Fontaines D.C.…)"
+  ],
+  [
+   "2027-06-06",
+   "10:00",
+   "Entrée gratuite au Museu Picasso (1er dimanche du mois, sur réservation)",
+   "bc_picasso",
+   "gratuit",
+   1,
+   1,
+   "expo",
+   0,
+   "",
+   "Free admission to the Museu Picasso (first Sunday of the month, booking required)",
+   "Gratis toegang tot het Museu Picasso (eerste zondag van de maand, reserveren verplicht)"
   ],
   [
    "2027-06-06",
@@ -5579,6 +7219,20 @@
    "",
    "David Bisbal (concert)",
    "David Bisbal (concert)"
+  ],
+  [
+   "2027-06-11",
+   "",
+   "« Dub » (danse)",
+   "bc_lliuremj",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-06-12",
+   "“Dub” (dance)",
+   "„Dub” (dans)"
   ],
   [
    "2027-06-12",
@@ -5681,6 +7335,20 @@
   [
    "2027-06-18",
    "",
+   "Estopa (concert)",
+   "bc_estadi",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-06-20",
+   "Estopa (concert)",
+   "Estopa (concert)"
+  ],
+  [
+   "2027-06-18",
+   "",
    "Sónar 2027 (Sónar de nuit à la Fira Gran Via ; Sónar de jour en front de mer)",
    "bc_firagranvia",
    "",
@@ -5733,6 +7401,20 @@
    "",
    "“War Requiem” by Britten (classical concert)",
    "„War Requiem” van Britten (klassiek concert)"
+  ],
+  [
+   "2027-06-25",
+   "",
+   "Iron & Wine (concert)",
+   "bc_salaapolo",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Iron & Wine (concert)",
+   "Iron & Wine (concert)"
   ],
   [
    "2027-06-25",
@@ -5833,6 +7515,20 @@
    "„Òh!pera”: micro-opera's"
   ],
   [
+   "2027-07-10",
+   "",
+   "Oasis Live '27 (concert)",
+   "bc_estadi",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Oasis Live '27 (concert)",
+   "Oasis Live '27 (concert)"
+  ],
+  [
    "2027-07-11",
    "18:00",
    "Une soirée avec Asmik Grigorian (récital)",
@@ -5845,6 +7541,20 @@
    "",
    "An evening with Asmik Grigorian (recital)",
    "Een avond met Asmik Grigorian (recital)"
+  ],
+  [
+   "2027-07-11",
+   "",
+   "Oasis Live '27 (concert)",
+   "bc_estadi",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Oasis Live '27 (concert)",
+   "Oasis Live '27 (concert)"
   ],
   [
    "2027-07-12",
@@ -6155,6 +7865,20 @@
    "Pablo Alborán (concert)"
   ],
   [
+   "2027-10-13",
+   "",
+   "The Kolors (concert)",
+   "bc_salaapolo",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "The Kolors (concert)",
+   "The Kolors (concert)"
+  ],
+  [
    "2027-10-24",
    "",
    "Jean-Michel Jarre (concert)",
@@ -6255,6 +7979,17 @@
    "expo",
    0,
    ""
+  ],
+  [
+   "La collection du Museu Picasso, dans les palais médiévaux de la rue Montcada, et l'exposition « Picasso i l'arquitectura » (jusqu'au 7 mars).",
+   "bc_picasso",
+   "mar.-dim. 10 h – 19 h ; fermé le lundi et le 1er janvier ; 5 janvier 10 h – 17 h",
+   "15 € (14 € en ligne, tarifs 2026) · gratuit le jeudi 16 h – 19 h et le 1er dimanche du mois, sur réservation",
+   0,
+   1,
+   "expo",
+   0,
+   ""
   ]
  ],
  "X": [
@@ -6350,11 +8085,11 @@
    "2027-03-14"
   ],
   [
-   "« Picasso architecte » au Museu Picasso.",
+   "« Picasso i l'arquitectura » au Museu Picasso, pour Barcelone capitale mondiale de l'architecture 2026.",
    "bc_picasso",
-   "jusqu'au 8 mars 2027",
+   "jusqu'au 7 mars 2027",
    0,
-   "2027-03-08"
+   "2027-03-07"
   ],
   [
    "Javier Mariscal au Salon des Miroirs du Liceu.",
@@ -6390,6 +8125,20 @@
    "du 26 juin au 25 juillet 2027",
    0,
    "2027-07-25"
+  ],
+  [
+   "« Penny Siopis. Tinta, sang i història » au Museu Tàpies (réouverture après travaux).",
+   "bc_tapies",
+   "du 18 février au 20 juin 2027",
+   0,
+   "2027-06-20"
+  ],
+  [
+   "« Tàpies, Portabella. Política de l'amistat » au Museu Tàpies.",
+   "bc_tapies",
+   "du 25 février au 23 mai 2027",
+   0,
+   "2027-05-23"
   ]
  ],
  "R": {
@@ -6499,6 +8248,36 @@
     "La cuisine des jumeaux Torres, trois étoiles au Guide Michelin.",
     41.386502,
     2.140116
+   ],
+   [
+    "BaLó",
+    "Carrer de Déu i Mata, 141",
+    "Cuisine moderne. Bib Gourmand du Guide Michelin.",
+    41.39054,
+    2.139109
+   ]
+  ],
+  "gracia": [
+   [
+    "Berbena",
+    "Carrer de Minerva, 6",
+    "Cuisine créative près de la Diagonal. Bib Gourmand du Guide Michelin.",
+    41.396516,
+    2.156542
+   ],
+   [
+    "Oníric",
+    "Carrer de la Rabassa, 37",
+    "Cuisine fusion. Bib Gourmand du Guide Michelin.",
+    41.407905,
+    2.157651
+   ],
+   [
+    "Saó",
+    "Carrer de Cesare Cantù, 2",
+    "Cuisine créative dans le haut de Gràcia, à Vallcarca. Bib Gourmand du Guide Michelin.",
+    41.416919,
+    2.139832
    ]
   ]
  },
@@ -6542,6 +8321,14 @@
    "du 17 au 19/06/2027",
    0,
    "2027-06-19"
+  ],
+  [
+   "montjuic",
+   "Les grands concerts de l'Estadi Olímpic",
+   "U2 (13, 15 et 17 mai), Karol G (3 et 4 juin), Estopa (juin) et Oasis (10 et 11 juillet) au stade olympique de Montjuïc.",
+   "du 13/05 au 11/07/2027",
+   0,
+   "2027-07-11"
   ]
  ],
  "LA": [
@@ -6561,7 +8348,7 @@
   "Édition en français · aussi en English et Nederlands"
  ],
  "lead": "Une première sélection de rendez-vous publics à Barcelone : saison du Liceu, du Palau de la Música et de L'Auditori, concerts du Palau Sant Jordi et de Razzmatazz, théâtre, danse, grands musées, matchs du Barça, Cavalcade des Rois et festivals de l'été. La sélection s'étoffe chaque jour.",
- "src": "Dates, heures et tarifs relevés le 27/12/2026 auprès de la Ville de Barcelone (guia.barcelona.cat, agenda de Noël, museusbarcelona), du Gran Teatre del Liceu (brochure de saison), du Palau de la Música Catalana, du FC Barcelona (calendrier officiel), du Sónar, du Marathon de Barcelone et du Guide Michelin ; Primavera Sound et CCCB d'après la presse (Catalan News, Ara). Coordonnées : agenda de la Ville et OpenStreetMap. Vérifiez avant de vous déplacer.",
+ "src": "Dates, heures et tarifs relevés le 27/12/2026 auprès de la Ville de Barcelone (guia.barcelona.cat, agenda de Noël, museusbarcelona), du Gran Teatre del Liceu (brochure de saison), du Palau de la Música Catalana, du FC Barcelona (calendrier officiel), du Sónar, du Marathon de Barcelone et du Guide Michelin ; du Teatre Lliure, de la Sala Apolo, de la Sala Beckett, du Teatre Victòria, du Museu Picasso, du Museu Tàpies et de l'Estadi Olímpic (estadiolimpic.barcelona) ; Primavera Sound et CCCB d'après la presse (Catalan News, Ara). Coordonnées : agenda de la Ville et OpenStreetMap. Vérifiez avant de vous déplacer.",
  "note": "Édition de Barcelone en préparation, visible seulement avec le lien d'aperçu.",
  "dt": false,
  "meta": {
