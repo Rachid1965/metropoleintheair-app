@@ -1,0 +1,8 @@
+name: Échantillon open data Barcelone et Madrid (ponctuel)
+on: { workflow_dispatch: {} }
+jobs:
+  e:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/echantillon_espagne.py
