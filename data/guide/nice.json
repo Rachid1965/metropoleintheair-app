@@ -59,7 +59,17 @@
    "Nice est – Saint-Roch, Pasteur, Ariane",
    43.718,
    7.295
-  ],"menton":["Menton",43.7765,7.504],"antibes":["Antibes – Juan-les-Pins",43.5808,7.1239]
+  ],
+  "menton": [
+   "Menton",
+   43.7765,
+   7.504
+  ],
+  "antibes": [
+   "Antibes – Juan-les-Pins",
+   43.5808,
+   7.1239
+  ]
  },
  "P": {
   "ni_opera": [
@@ -499,6 +509,30 @@
    "port",
    43.691027,
    7.293719
+  ],
+  "ni_semeuse": [
+   "Théâtre de la Semeuse",
+   "vieuxnice",
+   43.69654,
+   7.277873
+  ],
+  "ni_bocal": [
+   "Théâtre du Bocal",
+   "liberation",
+   43.709162,
+   7.25909
+  ],
+  "ni_negresco": [
+   "Hôtel Le Negresco (salon royal)",
+   "promenade",
+   43.694312,
+   7.258057
+  ],
+  "ni_sablettes": [
+   "Plage des Sablettes (Menton)",
+   "menton",
+   43.778428,
+   7.508118
   ]
  },
  "E": [
@@ -574,8 +608,8 @@
   ],
   [
    "2027-01-01",
-   "",
-   "Représentation gratuite du 1er janvier à l'Opéra (heure sur le site de l'Opéra)",
+   "15:00",
+   "« Surprise du Jour de l'An » : spectacle gratuit de l'Opéra (places le jour même, dans la limite des places)",
    "ni_opera",
    "gratuit",
    1,
@@ -583,8 +617,8 @@
    "spec",
    0,
    "",
-   "Free New Year's Day performance at the Opera (time on the Opera's website)",
-   "Gratis voorstelling op 1 januari in de Opera (uur op de website van de Opera)"
+   "“New Year's Day Surprise”: free show at the Opera (seats on the day, while they last)",
+   "„Nieuwjaarsverrassing”: gratis voorstelling in de Opera (plaatsen op de dag zelf, zolang de voorraad strekt)"
   ],
   [
    "2027-01-02",
@@ -613,6 +647,48 @@
    "",
    "“Le Sceptre des Éléments” (show)",
    "„Le Sceptre des Éléments” (voorstelling)"
+  ],
+  [
+   "2027-01-03",
+   "11:00",
+   "Bain du Nouvel An à Menton, avec la fanfare Newscat (inscription sur place dès 9 h)",
+   "ni_sablettes",
+   "gratuit",
+   1,
+   1,
+   "fete",
+   0,
+   "",
+   "New Year swim in Menton, with the Newscat brass band (sign up on site from 9 am)",
+   "Nieuwjaarsduik in Menton, met de fanfare Newscat (inschrijven ter plaatse vanaf 9 uur)"
+  ],
+  [
+   "2027-01-03",
+   "14:30",
+   "Escape game « Sorciers » à l'Opéra",
+   "ni_opera",
+   "",
+   0,
+   1,
+   "atel",
+   0,
+   "",
+   "“Sorciers” escape game at the Opera",
+   "Escape game „Sorciers” in de Opera"
+  ],
+  [
+   "2027-01-03",
+   "17:00",
+   "Escape game « Sorciers » à l'Opéra",
+   "ni_opera",
+   "",
+   0,
+   1,
+   "atel",
+   0,
+   "",
+   "“Sorciers” escape game at the Opera",
+   "Escape game „Sorciers” in de Opera"
   ],
   [
    "2027-01-03",
@@ -977,6 +1053,20 @@
    "",
    "“Les résistantes” (participatory theatre, debates and songs)",
    "„Les résistantes” (participatief theater, debatten en liederen)"
+  ],
+  [
+   "2027-01-16",
+   "15:00",
+   "Conférence « Offenbach ou l'Empereur de l'opéra-bouffe » (Foyer de l'Opéra)",
+   "ni_opera",
+   "gratuit",
+   1,
+   0,
+   "atel",
+   0,
+   "",
+   "Talk: “Offenbach, Emperor of opéra-bouffe” (Opera foyer)",
+   "Lezing „Offenbach, keizer van de opéra-bouffe” (foyer van de Opera)"
   ],
   [
    "2027-01-16",
@@ -1610,6 +1700,20 @@
   ],
   [
    "2027-01-30",
+   "10:30",
+   "« Créer des effets d'ombre et de lumière », atelier pour enfants (Mon week-end aux musées, sur réservation)",
+   "ni_chagall",
+   "entrée du musée",
+   0,
+   1,
+   "atel",
+   0,
+   "",
+   "“Creating effects of light and shadow”, children's workshop (My weekend at the museums, booking required)",
+   "„Effecten van licht en schaduw maken”, workshop voor kinderen (Mijn weekend in de musea, reserveren)"
+  ],
+  [
+   "2027-01-30",
    "13:30",
    "Visite guidée « Mortimer et le Japon de papier » (dès 10 ans, sur réservation)",
    "ni_asiatiques",
@@ -1663,6 +1767,20 @@
    "",
    "“Fragments d'Arman II” at MAMAC: choreographic performance in the galleries (booking required)",
    "„Fragments d'Arman II” in het MAMAC: choreografische performance in de zalen (reserveren verplicht)"
+  ],
+  [
+   "2027-01-30",
+   "15:00",
+   "« Créer des effets d'ombre et de lumière », atelier pour enfants (Mon week-end aux musées, sur réservation)",
+   "ni_chagall",
+   "entrée du musée",
+   0,
+   1,
+   "atel",
+   0,
+   "",
+   "“Creating effects of light and shadow”, children's workshop (My weekend at the museums, booking required)",
+   "„Effecten van licht en schaduw maken”, workshop voor kinderen (Mijn weekend in de musea, reserveren)"
   ],
   [
    "2027-01-30",
@@ -1792,6 +1910,20 @@
   ],
   [
    "2027-01-31",
+   "10:30",
+   "« Créer des effets d'ombre et de lumière », atelier pour enfants (Mon week-end aux musées, sur réservation)",
+   "ni_chagall",
+   "entrée du musée",
+   0,
+   1,
+   "atel",
+   0,
+   "",
+   "“Creating effects of light and shadow”, children's workshop (My weekend at the museums, booking required)",
+   "„Effecten van licht en schaduw maken”, workshop voor kinderen (Mijn weekend in de musea, reserveren)"
+  ],
+  [
+   "2027-01-31",
    "13:30",
    "Visite guidée « Mortimer et le Japon de papier » (dès 10 ans, sur réservation)",
    "ni_asiatiques",
@@ -1831,6 +1963,20 @@
    "",
    "Wagner's “Tristan und Isolde” (opera, new production)",
    "„Tristan und Isolde” van Wagner (opera, nieuwe productie)"
+  ],
+  [
+   "2027-01-31",
+   "15:00",
+   "« Créer des effets d'ombre et de lumière », atelier pour enfants (Mon week-end aux musées, sur réservation)",
+   "ni_chagall",
+   "entrée du musée",
+   0,
+   1,
+   "atel",
+   0,
+   "",
+   "“Creating effects of light and shadow”, children's workshop (My weekend at the museums, booking required)",
+   "„Effecten van licht en schaduw maken”, workshop voor kinderen (Mijn weekend in de musea, reserveren)"
   ],
   [
    "2027-01-31",
@@ -2002,10 +2148,24 @@
   ],
   [
    "2027-02-05",
+   "20:00",
+   "« Place » (théâtre, graphisme et humour)",
+   "ni_semeuse",
+   "dès 12 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Place” (theatre, graphics and humour)",
+   "„Place” (theater, grafiek en humor)"
+  ],
+  [
+   "2027-02-05",
    "20:30",
    "Kemmler (concert de rap)",
    "ni_linoventura",
-   "",
+   "25,99 €",
    0,
    0,
    "spec",
@@ -2013,6 +2173,20 @@
    "",
    "Kemmler (rap concert)",
    "Kemmler (rapconcert)"
+  ],
+  [
+   "2027-02-05",
+   "20:30",
+   "Amy London (humour)",
+   "ni_dixhuit",
+   "24 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Amy London (comedy)",
+   "Amy London (humor)"
   ],
   [
    "2027-02-05",
@@ -2058,6 +2232,20 @@
   ],
   [
    "2027-02-06",
+   "14:30",
+   "« Un jour, un chœur » : atelier de chant collectif avec Bassey Ebong",
+   "ni_providence",
+   "dès 10 €",
+   0,
+   0,
+   "atel",
+   0,
+   "",
+   "“Un jour, un chœur”: group singing workshop with Bassey Ebong",
+   "„Un jour, un chœur”: samenzangworkshop met Bassey Ebong"
+  ],
+  [
+   "2027-02-06",
    "15:00",
    "« Scaramuccia » (théâtre, TNN)",
    "ni_tnncuisine",
@@ -2069,6 +2257,20 @@
    "",
    "“Scaramuccia” (theatre, TNN)",
    "„Scaramuccia” (theater, TNN)"
+  ],
+  [
+   "2027-02-06",
+   "15:00",
+   "Conférence « Les trois ténors » (Foyer de l'Opéra)",
+   "ni_opera",
+   "gratuit",
+   1,
+   0,
+   "atel",
+   0,
+   "",
+   "Talk: “The Three Tenors” (Opera foyer)",
+   "Lezing „De drie tenoren” (foyer van de Opera)"
   ],
   [
    "2027-02-06",
@@ -2100,6 +2302,34 @@
   ],
   [
    "2027-02-06",
+   "20:00",
+   "« Place » (théâtre, graphisme et humour)",
+   "ni_semeuse",
+   "dès 12 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Place” (theatre, graphics and humour)",
+   "„Place” (theater, grafiek en humor)"
+  ],
+  [
+   "2027-02-06",
+   "20:00",
+   "« L'urgence de vivre » (danse)",
+   "ni_eauvive",
+   "14,50 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“L'urgence de vivre” (dance)",
+   "„L'urgence de vivre” (dans)"
+  ],
+  [
+   "2027-02-06",
    "20:30",
    "Julien Santini (humour)",
    "ni_linoventura",
@@ -2115,16 +2345,30 @@
   [
    "2027-02-06",
    "20:30",
-   "Léandre, « Sablier » (spectacle)",
+   "Léandre, « Privilégié » (humour)",
    "ni_cite",
-   "",
+   "dès 20,90 €",
    0,
    0,
    "spec",
    0,
    "",
-   "Léandre, “Sablier” (show)",
-   "Léandre, „Sablier” (voorstelling)"
+   "Léandre, “Privilégié” (comedy)",
+   "Léandre, „Privilégié” (humor)"
+  ],
+  [
+   "2027-02-06",
+   "20:30",
+   "Laurent Garbarino, « Confidences gênantes » (humour)",
+   "ni_dixhuit",
+   "20 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Laurent Garbarino, “Confidences gênantes” (comedy)",
+   "Laurent Garbarino, „Confidences gênantes” (humor)"
   ],
   [
    "2027-02-06",
@@ -2197,6 +2441,20 @@
    "Luc Langevin (magie)"
   ],
   [
+   "2027-02-07",
+   "17:00",
+   "« L'urgence de vivre » (danse)",
+   "ni_eauvive",
+   "14,50 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“L'urgence de vivre” (dance)",
+   "„L'urgence de vivre” (dans)"
+  ],
+  [
    "2027-02-09",
    "",
    "« Sono io ? » (théâtre, TNN)",
@@ -2223,6 +2481,20 @@
    "",
    "“Dîner sur scène”: dinner show with the Opera's artists",
    "„Dîner sur scène”: dinershow met de artiesten van de Opera"
+  ],
+  [
+   "2027-02-11",
+   "19:00",
+   "« Dîner sur scène » avec les artistes de l'Opéra (dîner-spectacle)",
+   "ni_opera",
+   "dès 175 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Dinner on stage” with the Opera's artists (dinner show)",
+   "„Diner op het podium” met de artiesten van de Opera (dinershow)"
   ],
   [
    "2027-02-11",
@@ -2307,6 +2579,20 @@
    "",
    "Keen'V, “À nos 20 ans” (concert)",
    "Keen'V, „À nos 20 ans” (concert)"
+  ],
+  [
+   "2027-02-16",
+   "18:00",
+   "Conférence « Tristan et Isolde : une poétique et une philosophie du désir » (Foyer de l'Opéra)",
+   "ni_opera",
+   "gratuit",
+   1,
+   0,
+   "atel",
+   0,
+   "",
+   "Talk: “Tristan and Isolde: a poetics and philosophy of desire” (Opera foyer)",
+   "Lezing „Tristan en Isolde: poëtica en filosofie van het verlangen” (foyer van de Opera)"
   ],
   [
    "2027-02-16",
@@ -2561,6 +2847,48 @@
    "Carnaval van Nice: Corso d'Aqui (Niçoise folkloregroepen)"
   ],
   [
+   "2027-02-21",
+   "14:30",
+   "Escape game « Sorciers » à l'Opéra",
+   "ni_opera",
+   "",
+   0,
+   1,
+   "atel",
+   0,
+   "",
+   "“Sorciers” escape game at the Opera",
+   "Escape game „Sorciers” in de Opera"
+  ],
+  [
+   "2027-02-21",
+   "17:00",
+   "Escape game « Sorciers » à l'Opéra",
+   "ni_opera",
+   "",
+   0,
+   1,
+   "atel",
+   0,
+   "",
+   "“Sorciers” escape game at the Opera",
+   "Escape game „Sorciers” in de Opera"
+  ],
+  [
+   "2027-02-21",
+   "17:00",
+   "« Huis clos » de Sartre (théâtre, Cie Ni d'Ève ni d'Adam)",
+   "ni_bocal",
+   "dès 12 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Sartre's “No Exit” (theatre, in French)",
+   "„Huis clos” van Sartre (theater, in het Frans)"
+  ],
+  [
    "2027-02-23",
    "20:30",
    "Carnaval de Nice : corso carnavalesque illuminé",
@@ -2587,6 +2915,20 @@
    "",
    "Nice Carnival: Battle of Flowers",
    "Carnaval van Nice: bloemenslag"
+  ],
+  [
+   "2027-02-24",
+   "20:30",
+   "Alexis Loizon (humour)",
+   "ni_dixhuit",
+   "18 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Alexis Loizon (comedy)",
+   "Alexis Loizon (humor)"
   ],
   [
    "2027-02-26",
@@ -2643,6 +2985,20 @@
    "",
    "Holiday on Ice, “Cinema of Dreams” (ice show)",
    "Holiday on Ice, „Cinema of Dreams” (ijsshow)"
+  ],
+  [
+   "2027-02-27",
+   "15:00",
+   "Conférence « Les trois visages de Manon » (Foyer de l'Opéra)",
+   "ni_opera",
+   "gratuit",
+   1,
+   0,
+   "atel",
+   0,
+   "",
+   "Talk: “The three faces of Manon” (Opera foyer)",
+   "Lezing „De drie gezichten van Manon” (foyer van de Opera)"
   ],
   [
    "2027-02-27",
@@ -4353,6 +4709,20 @@
    "OGC Nice – Angers (Ligue 1; dag en uur vastgelegd door de competitie)"
   ],
   [
+   "2027-04-24",
+   "",
+   "Grand Bal viennois de la Côte d'Azur (dîner et bal, au Negresco)",
+   "ni_negresco",
+   "dès 380 €",
+   0,
+   0,
+   "fete",
+   0,
+   "",
+   "Grand Viennese Ball of the Côte d'Azur (dinner and ball, at the Negresco)",
+   "Grand Weens Bal van de Côte d'Azur (diner en bal, in het Negresco)"
+  ],
+  [
    "2027-04-25",
    "14:00",
    "Festival Hip-Hop #2",
@@ -4983,6 +5353,20 @@
    "Cœur de pirate (concert)"
   ],
   [
+   "2027-09-12",
+   "",
+   "Ironman France Nice et Ironman 70.3 (triathlon ; départ et arrivée sur la Promenade des Anglais)",
+   "ni_promenade",
+   "",
+   0,
+   0,
+   "sport",
+   0,
+   "",
+   "IRONMAN France Nice and IRONMAN 70.3 (triathlon; start and finish on the Promenade des Anglais)",
+   "IRONMAN France Nice en IRONMAN 70.3 (triatlon; start en finish op de Promenade des Anglais)"
+  ],
+  [
    "2027-09-24",
    "20:30",
    "« Génération Céline » (concert)",
@@ -5068,7 +5452,7 @@
   ],
   [
    "2027-10-25",
-   "",
+   "20:00",
    "Mosimann, « Dream Tour » (concert électro)",
    "ni_nikaia",
    "dès 45 €",
@@ -5183,7 +5567,7 @@
   [
    "Le Village de Noël : plus de 60 chalets d'artisans et de gourmandises entre la place Masséna et le jardin Albert-Ier, avec les illuminations de la Ville.",
    "ni_albert",
-   "jusqu'au 3/01 · lun.-mer. 12 h – 21 h, jeu.-ven. 12 h – 23 h, sam. 11 h – 23 h, dim. 11 h – 21 h ; le 31/12 jusqu'à 19 h",
+   "jusqu'au 3/01 · lun.-mer. 12 h – 21 h, jeu.-ven. 12 h – 23 h, sam. 11 h – 23 h, dim. 11 h – 21 h ; le 31/12 de 12 h à 19 h, le 1/01 de 12 h à 23 h",
    "entrée libre",
    1,
    1,
@@ -5223,6 +5607,17 @@
    "sport",
    0,
    "2027-03-14"
+  ],
+  [
+   "« Le Miroir des Glaces » : la patinoire de Noël de 300 m² (glace synthétique), avec un jardin de glace pour les plus petits et une luge, sur l'espace Jacques-Médecin près de la place Masséna.",
+   "ni_massena",
+   "jusqu'au 3/01 · dim.-mer. 11 h – 22 h, jeu.-sam. 11 h – 23 h ; le 31/12 11 h – 19 h, le 1/01 11 h – 23 h · patins compris",
+   "8 € (3-12 ans 6 €, famille 24 €)",
+   0,
+   1,
+   "fete",
+   0,
+   "2027-01-03"
   ]
  ],
  "X": [
@@ -5295,6 +5690,13 @@
    "jusqu'au 11 avril 2027 · gratuit · du mercredi au dimanche 10 h – 17 h",
    1,
    "2027-04-11"
+  ],
+  [
+   "« Sabine Weiss. Une vie de photographe » au musée de la Photographie Charles-Nègre.",
+   "ni_photo",
+   "jusqu'au 31 janvier 2027",
+   0,
+   "2027-01-31"
   ]
  ],
  "R": {
@@ -5431,7 +5833,7 @@
    "centre",
    "Le Carnaval de Nice « Vive l'Amour »",
    "Corsos illuminés sur la place Masséna, batailles de fleurs sur la Promenade des Anglais, corso d'Aqui des troupes niçoises et grande clôture le 27 février.",
-   "du 9 au 28/02/2027 · tarifs des tribunes à venir",
+   "du 9 au 28/02/2027 · promenoirs des corsos et batailles de fleurs gratuits sur réservation, tribunes payantes · Lou Queernaval le 26/02, clôture et feu d'artifice le 27/02 à 20 h 30",
    0,
    "2027-02-28"
   ],
@@ -5450,6 +5852,22 @@
    "vendredi 8/10/2027 à 20 h",
    0,
    "2027-10-08"
+  ],
+  [
+   "menton",
+   "La 93e Fête du Citron® à Menton : « Douce France »",
+   "Motifs géants d'agrumes aux jardins Biovès, corsos des fruits d'or les dimanches 14, 21 et 28/02 (14 h 30 – 16 h, promenade du Soleil), corsos nocturnes les jeudis 18 et 25/02 (21 h, feu d'artifice à 22 h 30) et Jardins de Lumière les 16, 19, 23 et 26/02.",
+   "du 13 au 28/02/2027 · corsos : tribune 30 €, promenoir 16 € (6-12 ans 15 € et 8 €), sur réservation",
+   0,
+   "2027-02-28"
+  ],
+  [
+   "centre",
+   "Mon week-end aux musées",
+   "71 animations et ateliers gratuits dans 47 musées et monuments des Alpes-Maritimes et de Monaco : visite à la torche du Lazaret, Silent Party au Lympia, ateliers au musée Chagall, performance au MAMAC…",
+   "samedi 30 et dimanche 31/01/2027 · animations gratuites, souvent sur réservation (entrée du musée en plus si payante)",
+   0,
+   "2027-01-31"
   ]
  ],
  "LA": [
