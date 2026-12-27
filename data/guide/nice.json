@@ -463,6 +463,42 @@
    "vence",
    43.72289,
    7.112494
+  ],
+  "ni_dixhuit": [
+   "Le Dix-Huit (salle de concert)",
+   "centre",
+   43.703716,
+   7.275641
+  ],
+  "ni_magnan": [
+   "Espace Magnan",
+   "ouest",
+   43.692738,
+   7.245795
+  ],
+  "ni_providence": [
+   "Centre culturel La Providence",
+   "vieuxnice",
+   43.699328,
+   7.279225
+  ],
+  "ni_eauvive": [
+   "Théâtre de l'Eau Vive",
+   "centre",
+   43.703434,
+   7.276507
+  ],
+  "ni_lympia": [
+   "Espace culturel départemental Lympia",
+   "port",
+   43.695022,
+   7.286589
+  ],
+  "ni_lazaret": [
+   "Grotte préhistorique du Lazaret",
+   "port",
+   43.691027,
+   7.293719
   ]
  },
  "E": [
@@ -639,7 +675,7 @@
    "20:00",
    "Ana Godefroy (humour)",
    "ni_linoventura",
-   "",
+   "32,49 €",
    0,
    0,
    "spec",
@@ -1185,7 +1221,7 @@
    "20:30",
    "Sofia Belabbes, « Ketchup Mayo » (humour)",
    "ni_linoventura",
-   "",
+   "35 €",
    0,
    0,
    "spec",
@@ -1546,6 +1582,48 @@
   ],
   [
    "2027-01-30",
+   "10:00",
+   "« Sabine Weiss en musique », visite musicale (adultes et enfants)",
+   "ni_photo",
+   "",
+   0,
+   1,
+   "atel",
+   0,
+   "",
+   "“Sabine Weiss en musique”, musical tour (adults and children)",
+   "„Sabine Weiss en musique”, muzikale rondleiding (volwassenen en kinderen)"
+  ],
+  [
+   "2027-01-30",
+   "10:00",
+   "« Silent Party : Résonnances », création sonore à écouter au casque (dès 8 ans)",
+   "ni_lympia",
+   "gratuit",
+   1,
+   1,
+   "atel",
+   0,
+   "",
+   "“Silent Party: Résonnances”, sound piece to hear on headphones (age 8+)",
+   "„Silent Party: Résonnances”, geluidswerk met koptelefoon (vanaf 8 jaar)"
+  ],
+  [
+   "2027-01-30",
+   "13:30",
+   "Visite guidée « Mortimer et le Japon de papier » (dès 10 ans, sur réservation)",
+   "ni_asiatiques",
+   "gratuit",
+   1,
+   1,
+   "atel",
+   0,
+   "",
+   "Guided tour “Mortimer et le Japon de papier” (age 10+, booking required)",
+   "Rondleiding „Mortimer et le Japon de papier” (vanaf 10 jaar, reserveren)"
+  ],
+  [
+   "2027-01-30",
    "14:00",
    "« Fragments d'Arman II » au MAMAC : performance chorégraphique dans les salles (sur réservation)",
    "ni_mamac",
@@ -1560,6 +1638,20 @@
   ],
   [
    "2027-01-30",
+   "14:30",
+   "Pièce sonore « Ricochets vers le dehors » (dès 7 ans, sur inscription)",
+   "ni_villaarson",
+   "gratuit",
+   1,
+   1,
+   "atel",
+   0,
+   "",
+   "Sound piece “Ricochets vers le dehors” (age 7+, registration required)",
+   "Geluidswerk „Ricochets vers le dehors” (vanaf 7 jaar, inschrijven)"
+  ],
+  [
+   "2027-01-30",
    "14:45",
    "« Fragments d'Arman II » au MAMAC : performance chorégraphique dans les salles (sur réservation)",
    "ni_mamac",
@@ -1571,6 +1663,20 @@
    "",
    "“Fragments d'Arman II” at MAMAC: choreographic performance in the galleries (booking required)",
    "„Fragments d'Arman II” in het MAMAC: choreografische performance in de zalen (reserveren verplicht)"
+  ],
+  [
+   "2027-01-30",
+   "16:30",
+   "Visite guidée à la torche de la grotte préhistorique du Lazaret",
+   "ni_lazaret",
+   "gratuit",
+   1,
+   1,
+   "atel",
+   0,
+   "",
+   "Torchlight guided tour of the Lazaret prehistoric cave",
+   "Rondleiding bij fakkellicht in de prehistorische grot van Lazaret"
   ],
   [
    "2027-01-30",
@@ -1599,6 +1705,20 @@
    "",
    "“60 minutes of Wagner” (concert: Mahler, Wagner)",
    "„60 minuten Wagner” (concert: Mahler, Wagner)"
+  ],
+  [
+   "2027-01-30",
+   "20:00",
+   "« Le reste n'a plus d'importance » (théâtre)",
+   "ni_impertinent",
+   "dès 14,50 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Le reste n'a plus d'importance” (theatre)",
+   "„Le reste n'a plus d'importance” (theater)"
   ],
   [
    "2027-01-30",
@@ -1643,6 +1763,62 @@
    "Jean-Benoît Diallo, „Libre Arbitre” (humor)"
   ],
   [
+   "2027-01-30",
+   "20:30",
+   "Power Edge, hommage à AC/DC (concert)",
+   "ni_dixhuit",
+   "24 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Power Edge, AC/DC tribute (concert)",
+   "Power Edge, eerbetoon aan AC/DC (concert)"
+  ],
+  [
+   "2027-01-31",
+   "10:00",
+   "« Silent Party : Résonnances », création sonore à écouter au casque (dès 8 ans)",
+   "ni_lympia",
+   "gratuit",
+   1,
+   1,
+   "atel",
+   0,
+   "",
+   "“Silent Party: Résonnances”, sound piece to hear on headphones (age 8+)",
+   "„Silent Party: Résonnances”, geluidswerk met koptelefoon (vanaf 8 jaar)"
+  ],
+  [
+   "2027-01-31",
+   "13:30",
+   "Visite guidée « Mortimer et le Japon de papier » (dès 10 ans, sur réservation)",
+   "ni_asiatiques",
+   "gratuit",
+   1,
+   1,
+   "atel",
+   0,
+   "",
+   "Guided tour “Mortimer et le Japon de papier” (age 10+, booking required)",
+   "Rondleiding „Mortimer et le Japon de papier” (vanaf 10 jaar, reserveren)"
+  ],
+  [
+   "2027-01-31",
+   "14:00",
+   "Visite-jeu en famille de l'exposition « Un été 2024 », sur réservation",
+   "ni_museesport",
+   "",
+   0,
+   1,
+   "atel",
+   0,
+   "",
+   "Family game tour of the exhibition “Un été 2024”, booking required",
+   "Spelrondleiding voor gezinnen door de tentoonstelling „Un été 2024”, reserveren"
+  ],
+  [
    "2027-01-31",
    "14:30",
    "« Tristan et Isolde » de Wagner (opéra, nouvelle production)",
@@ -1658,6 +1834,34 @@
   ],
   [
    "2027-01-31",
+   "16:30",
+   "Visite guidée à la torche de la grotte préhistorique du Lazaret",
+   "ni_lazaret",
+   "gratuit",
+   1,
+   1,
+   "atel",
+   0,
+   "",
+   "Torchlight guided tour of the Lazaret prehistoric cave",
+   "Rondleiding bij fakkellicht in de prehistorische grot van Lazaret"
+  ],
+  [
+   "2027-01-31",
+   "17:00",
+   "« La femme de ma vie » (théâtre)",
+   "ni_eauvive",
+   "dès 14,50 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“La femme de ma vie” (theatre)",
+   "„La femme de ma vie” (theater)"
+  ],
+  [
+   "2027-01-31",
    "18:00",
    "So Floyd, hommage à Pink Floyd (concert)",
    "ni_nikaia",
@@ -1669,6 +1873,20 @@
    "",
    "So Floyd, Pink Floyd tribute (concert)",
    "So Floyd, eerbetoon aan Pink Floyd (concert)"
+  ],
+  [
+   "2027-01-31",
+   "18:00",
+   "« Le reste n'a plus d'importance » (théâtre)",
+   "ni_impertinent",
+   "dès 14,50 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Le reste n'a plus d'importance” (theatre)",
+   "„Le reste n'a plus d'importance” (theater)"
   ],
   [
    "2027-02-02",
@@ -1993,6 +2211,20 @@
    "„Sono io ?” (theater, TNN)"
   ],
   [
+   "2027-02-10",
+   "19:00",
+   "« Dîner sur scène » avec les artistes de l'Opéra (dîner-spectacle)",
+   "ni_opera",
+   "dès 175 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Dîner sur scène”: dinner show with the Opera's artists",
+   "„Dîner sur scène”: dinershow met de artiesten van de Opera"
+  ],
+  [
    "2027-02-11",
    "20:00",
    "« Hautes perchées » (théâtre, TNN)",
@@ -2221,7 +2453,7 @@
    "20:00",
    "Véronic DiCaire (spectacle)",
    "ni_nikaia",
-   "",
+   "dès 50 €",
    0,
    0,
    "spec",
@@ -2229,6 +2461,20 @@
    "",
    "Véronic DiCaire (show)",
    "Véronic DiCaire (voorstelling)"
+  ],
+  [
+   "2027-02-20",
+   "20:00",
+   "« Le reste n'a plus d'importance » (théâtre)",
+   "ni_impertinent",
+   "dès 14,50 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Le reste n'a plus d'importance” (theatre)",
+   "„Le reste n'a plus d'importance” (theater)"
   ],
   [
    "2027-02-20",
@@ -2243,6 +2489,20 @@
    "",
    "Nice Carnival: illuminated carnival parade",
    "Carnaval van Nice: verlichte carnavalsstoet"
+  ],
+  [
+   "2027-02-20",
+   "20:30",
+   "PE Jennar, « Ça ne s'est pas passé comme prévu » (humour)",
+   "ni_cite",
+   "dès 18,90 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "PE Jennar, “Ça ne s'est pas passé comme prévu” (comedy)",
+   "PE Jennar, „Ça ne s'est pas passé comme prévu” (humor)"
   ],
   [
    "2027-02-20",
@@ -2271,20 +2531,6 @@
    "",
    "OGC Nice v Auxerre (Ligue 1; day and time set by the league)",
    "OGC Nice – Auxerre (Ligue 1; dag en uur vastgelegd door de competitie)"
-  ],
-  [
-   "2027-02-20",
-   "20:30",
-   "PE Jennar, « Ça ne s'est pas passé comme prévu » (humour)",
-   "ni_cite",
-   "dès 18,90 €",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "PE Jennar, “Ça ne s'est pas passé comme prévu” (comedy)",
-   "PE Jennar, „Ça ne s'est pas passé comme prévu” (humor)"
   ],
   [
    "2027-02-21",
@@ -2347,7 +2593,7 @@
    "20:00",
    "Holiday on Ice, « Cinema of Dreams » (spectacle sur glace)",
    "ni_nikaia",
-   "",
+   "dès 39 €",
    0,
    1,
    "spec",
@@ -2389,7 +2635,7 @@
    "15:00",
    "Holiday on Ice, « Cinema of Dreams » (spectacle sur glace)",
    "ni_nikaia",
-   "",
+   "dès 39 €",
    0,
    1,
    "spec",
@@ -2403,7 +2649,7 @@
    "19:00",
    "Holiday on Ice, « Cinema of Dreams » (spectacle sur glace)",
    "ni_nikaia",
-   "",
+   "dès 39 €",
    0,
    1,
    "spec",
@@ -2445,7 +2691,7 @@
    "13:00",
    "Holiday on Ice, « Cinema of Dreams » (spectacle sur glace)",
    "ni_nikaia",
-   "",
+   "dès 39 €",
    0,
    1,
    "spec",
@@ -2459,7 +2705,7 @@
    "16:30",
    "Holiday on Ice, « Cinema of Dreams » (spectacle sur glace)",
    "ni_nikaia",
-   "",
+   "dès 39 €",
    0,
    1,
    "spec",
@@ -2554,7 +2800,7 @@
   ],
   [
    "2027-03-07",
-   "",
+   "20:00",
    "The Australian Pink Floyd Show, « Echoes of '77 » (concert)",
    "ni_nikaia",
    "",
@@ -3156,20 +3402,6 @@
   ],
   [
    "2027-03-25",
-   "",
-   "Mehdi Djaadi, « Couleur Framboise » (théâtre)",
-   "ni_gag",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "Mehdi Djaadi, “Couleur Framboise” (theatre)",
-   "Mehdi Djaadi, „Couleur Framboise” (theater)"
-  ],
-  [
-   "2027-03-25",
    "20:30",
    "Elena Nagapetyan, nouveau spectacle (humour)",
    "ni_cite",
@@ -3181,6 +3413,20 @@
    "",
    "Elena Nagapetyan, new show (comedy)",
    "Elena Nagapetyan, nieuwe voorstelling (humor)"
+  ],
+  [
+   "2027-03-25",
+   "",
+   "Mehdi Djaadi, « Couleur Framboise » (théâtre)",
+   "ni_gag",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Mehdi Djaadi, “Couleur Framboise” (theatre)",
+   "Mehdi Djaadi, „Couleur Framboise” (theater)"
   ],
   [
    "2027-03-26",
@@ -3227,6 +3473,20 @@
   [
    "2027-03-26",
    "20:30",
+   "Elena Nagapetyan, nouveau spectacle (humour)",
+   "ni_cite",
+   "dès 23 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Elena Nagapetyan, new show (comedy)",
+   "Elena Nagapetyan, nieuwe voorstelling (humor)"
+  ],
+  [
+   "2027-03-26",
+   "20:30",
    "Rabih Abou-Khalil (concert)",
    "ni_linoventura",
    "",
@@ -3253,20 +3513,6 @@
    "„Parlons Cinéma” (voorstelling)"
   ],
   [
-   "2027-03-26",
-   "20:30",
-   "Elena Nagapetyan, nouveau spectacle (humour)",
-   "ni_cite",
-   "dès 23 €",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "Elena Nagapetyan, new show (comedy)",
-   "Elena Nagapetyan, nieuwe voorstelling (humor)"
-  ],
-  [
    "2027-03-27",
    "20:00",
    "« Loin » de Sidi Larbi Cherkaoui et création de Fernando Melo (danse)",
@@ -3279,6 +3525,20 @@
    "",
    "Sidi Larbi Cherkaoui's “Loin” and a new work by Fernando Melo (dance)",
    "„Loin” van Sidi Larbi Cherkaoui en een creatie van Fernando Melo (dans)"
+  ],
+  [
+   "2027-03-27",
+   "20:30",
+   "Elena Nagapetyan, nouveau spectacle (humour)",
+   "ni_cite",
+   "dès 23 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Elena Nagapetyan, new show (comedy)",
+   "Elena Nagapetyan, nieuwe voorstelling (humor)"
   ],
   [
    "2027-03-27",
@@ -3307,20 +3567,6 @@
    "",
    "“Célimène et le Cardinal” (theatre)",
    "„Célimène et le Cardinal” (theater)"
-  ],
-  [
-   "2027-03-27",
-   "20:30",
-   "Elena Nagapetyan, nouveau spectacle (humour)",
-   "ni_cite",
-   "dès 23 €",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "Elena Nagapetyan, new show (comedy)",
-   "Elena Nagapetyan, nieuwe voorstelling (humor)"
   ],
   [
    "2027-03-28",
@@ -3493,6 +3739,20 @@
   [
    "2027-04-03",
    "20:00",
+   "Michèle Laroque et Kad Merad, « L'Âge bête » (comédie)",
+   "ni_nikaia",
+   "dès 53 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Michèle Laroque & Kad Merad, “L'Âge bête” (comedy)",
+   "Michèle Laroque & Kad Merad, „L'Âge bête” (komedie)"
+  ],
+  [
+   "2027-04-03",
+   "20:00",
    "« Loin » de Sidi Larbi Cherkaoui et création de Fernando Melo (danse)",
    "ni_opera",
    "dès 6 €",
@@ -3545,20 +3805,6 @@
    "",
    "Coco Makmak, “Big Time” (show)",
    "Coco Makmak, „Big Time” (voorstelling)"
-  ],
-  [
-   "2027-04-03",
-   "20:00",
-   "Michèle Laroque et Kad Merad, « L'Âge bête » (comédie)",
-   "ni_nikaia",
-   "dès 53 €",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "Michèle Laroque & Kad Merad, “L'Âge bête” (comedy)",
-   "Michèle Laroque & Kad Merad, „L'Âge bête” (komedie)"
   ],
   [
    "2027-04-03",
@@ -3843,6 +4089,20 @@
   [
    "2027-04-15",
    "20:00",
+   "« Après la pluie » (théâtre)",
+   "ni_eauvive",
+   "dès 14,50 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Après la pluie” (theatre)",
+   "„Après la pluie” (theater)"
+  ],
+  [
+   "2027-04-15",
+   "20:00",
    "« Electro Symphony – Orchestra Dance Party » (concert)",
    "ni_nikaia",
    "dès 29,90 €",
@@ -3853,6 +4113,34 @@
    "",
    "“Electro Symphony – Orchestra Dance Party” (concert)",
    "„Electro Symphony – Orchestra Dance Party” (concert)"
+  ],
+  [
+   "2027-04-16",
+   "14:15",
+   "« Souvenirs d'enfance » (théâtre)",
+   "ni_magnan",
+   "dès 12 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Souvenirs d'enfance” (theatre)",
+   "„Souvenirs d'enfance” (theater)"
+  ],
+  [
+   "2027-04-16",
+   "20:00",
+   "« Après la pluie » (théâtre)",
+   "ni_eauvive",
+   "dès 14,50 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Après la pluie” (theatre)",
+   "„Après la pluie” (theater)"
   ],
   [
    "2027-04-16",
@@ -3870,10 +4158,52 @@
   ],
   [
    "2027-04-17",
+   "14:30",
+   "« Petite Plume » (spectacle)",
+   "ni_gag",
+   "8 €",
+   0,
+   0,
+   "spec",
+   0,
    "",
+   "“Petite Plume” (show)",
+   "„Petite Plume” (voorstelling)"
+  ],
+  [
+   "2027-04-17",
+   "19:30",
+   "« Souvenirs d'enfance » (théâtre)",
+   "ni_magnan",
+   "dès 12 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Souvenirs d'enfance” (theatre)",
+   "„Souvenirs d'enfance” (theater)"
+  ],
+  [
+   "2027-04-17",
+   "20:00",
+   "« Après la pluie » (théâtre)",
+   "ni_eauvive",
+   "dès 14,50 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Après la pluie” (theatre)",
+   "„Après la pluie” (theater)"
+  ],
+  [
+   "2027-04-17",
+   "21:00",
    "« Format inédit » (improvisation)",
    "ni_bouffscene",
-   "",
+   "dès 12,95 €",
    0,
    0,
    "spec",
@@ -3895,20 +4225,6 @@
    "",
    "Marguerite Duras's “L'amante anglaise” (theatre, TNN)",
    "„L'amante anglaise” van Marguerite Duras (theater, TNN)"
-  ],
-  [
-   "2027-04-17",
-   "",
-   "« Petite Plume » (spectacle)",
-   "ni_gag",
-   "",
-   0,
-   0,
-   "spec",
-   0,
-   "",
-   "“Petite Plume” (show)",
-   "„Petite Plume” (voorstelling)"
   ],
   [
    "2027-04-20",
@@ -3939,6 +4255,20 @@
    "Tayc (concert)"
   ],
   [
+   "2027-04-22",
+   "20:30",
+   "Dany Boon, « Clown n'est pas un métier » (humour)",
+   "ni_nikaia",
+   "dès 30 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Dany Boon, “Clown n'est pas un métier” (comedy)",
+   "Dany Boon, „Clown n'est pas un métier” (humor)"
+  ],
+  [
    "2027-04-23",
    "19:00",
    "Renan Luce (concert)",
@@ -3951,6 +4281,20 @@
    "",
    "Renan Luce (concert)",
    "Renan Luce (concert)"
+  ],
+  [
+   "2027-04-24",
+   "14:30",
+   "« On vous raconte des histoires ! » (contes burlesques, pour petits et grands)",
+   "ni_gag",
+   "8 €",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "“On vous raconte des histoires !” (burlesque tales for young and old)",
+   "„On vous raconte des histoires !” (burleske verhalen voor jong en oud)"
   ],
   [
    "2027-04-24",
@@ -4023,6 +4367,20 @@
    "Hiphopfestival #2"
   ],
   [
+   "2027-04-25",
+   "18:00",
+   "« Traversées », voyage musical pour quatre violoncelles (concert)",
+   "ni_providence",
+   "dès 15 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Traversées”, a musical journey for four cellos (concert)",
+   "„Traversées”, muzikale reis voor vier cello's (concert)"
+  ],
+  [
    "2027-04-29",
    "20:30",
    "Rodrigue (humour)",
@@ -4063,6 +4421,20 @@
    "",
    "Nik West (concert)",
    "Nik West (concert)"
+  ],
+  [
+   "2027-04-30",
+   "19:30",
+   "« Slovo » (théâtre)",
+   "ni_magnan",
+   "dès 12 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Slovo” (theatre)",
+   "„Slovo” (theater)"
   ],
   [
    "2027-04-30",
@@ -4681,6 +5053,34 @@
    "„Mania – The Abba Tribute” (concert)"
   ],
   [
+   "2027-10-23",
+   "20:30",
+   "Tania Dutel, « Brouillage » (humour)",
+   "ni_cite",
+   "dès 26,90 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Tania Dutel, “Brouillage” (comedy)",
+   "Tania Dutel, „Brouillage” (humor)"
+  ],
+  [
+   "2027-10-25",
+   "",
+   "Mosimann, « Dream Tour » (concert électro)",
+   "ni_nikaia",
+   "dès 45 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Mosimann, “Dream Tour” (electronic music concert)",
+   "Mosimann, „Dream Tour” (elektronische muziek)"
+  ],
+  [
    "2027-11-05",
    "20:00",
    "Jok'Air (concert)",
@@ -4707,6 +5107,20 @@
    "",
    "Jenifer, “DJ Tour” (concert)",
    "Jenifer, „DJ Tour” (concert)"
+  ],
+  [
+   "2027-11-12",
+   "20:00",
+   "Patrick Fiori, tournée 2027 (concert)",
+   "ni_nikaia",
+   "dès 45 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Patrick Fiori, 2027 tour (concert)",
+   "Patrick Fiori, tournee 2027 (concert)"
   ],
   [
    "2027-11-18",
@@ -4874,6 +5288,13 @@
    "jusqu'au 28 février 2027 · 11 h – 18 h, fermé le mardi · 10 € (réduit 8 €)",
    0,
    "2027-02-28"
+  ],
+  [
+   "« Le ciel est toujours ouvert » : photographies d'Alexandre Dufaye et textes de Ryoko Sekiguchi à l'Espace culturel départemental Lympia.",
+   "ni_lympia",
+   "jusqu'au 11 avril 2027 · gratuit · du mercredi au dimanche 10 h – 17 h",
+   1,
+   "2027-04-11"
   ]
  ],
  "R": {
