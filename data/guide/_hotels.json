@@ -2771,5 +2771,142 @@
     ]
    ]
   }
+ },
+ "madrid": {
+  "mois": "2026-12",
+  "C": {
+   "centro": [
+    [
+     "Four Seasons Hotel Madrid",
+     "Calle de Sevilla, 3",
+     "Près de la Puerta del Sol. Deux Clefs Michelin.",
+     "Near the Puerta del Sol. Two Michelin Keys.",
+     "Vlak bij de Puerta del Sol. Twee Michelin-sleutels.",
+     "Nahe der Puerta del Sol. Zwei Michelin-Schlüssel.",
+     "Cerca de la Puerta del Sol. Dos Llaves Michelin.",
+     40.417272,
+     -3.700392,
+     ""
+    ]
+   ],
+   "malasana": [
+    [
+     "URSO Hotel & Spa",
+     "Travesía de la Florida",
+     "Dans le quartier de Justicia. Une Clef Michelin.",
+     "In the Justicia district. One Michelin Key.",
+     "In de wijk Justicia. Eén Michelin-sleutel.",
+     "Im Viertel Justicia. Ein Michelin-Schlüssel.",
+     "En el barrio de Justicia. Una Llave Michelin.",
+     40.427015,
+     -3.698051,
+     ""
+    ],
+    [
+     "BRACH Madrid",
+     "Calle de la Reina",
+     "Dans le quartier de Chueca. Une Clef Michelin.",
+     "In the Chueca district. One Michelin Key.",
+     "In de wijk Chueca. Eén Michelin-sleutel.",
+     "Im Viertel Chueca. Ein Michelin-Schlüssel.",
+     "En el barrio de Chueca. Una Llave Michelin.",
+     40.420111,
+     -3.700115,
+     ""
+    ]
+   ],
+   "letras": [
+    [
+     "Gran Hotel Inglés",
+     "Calle de Echegaray, 8",
+     "Au cœur du quartier des Lettres. Une Clef Michelin.",
+     "In the heart of the Barrio de las Letras. One Michelin Key.",
+     "In het hart van de Barrio de las Letras. Eén Michelin-sleutel.",
+     "Im Herzen des Barrio de las Letras. Ein Michelin-Schlüssel.",
+     "En el corazón del Barrio de las Letras. Una Llave Michelin.",
+     40.415942,
+     -3.699808,
+     ""
+    ],
+    [
+     "The Palace, a Luxury Collection Hotel",
+     "Plaza de las Cortes, 7",
+     "Grand hôtel historique sur la plaza de las Cortes. Une Clef Michelin.",
+     "Historic grand hotel on Plaza de las Cortes. One Michelin Key.",
+     "Historisch grand hotel aan de Plaza de las Cortes. Eén Michelin-sleutel.",
+     "Historisches Grandhotel an der Plaza de las Cortes. Ein Michelin-Schlüssel.",
+     "Gran hotel histórico en la plaza de las Cortes. Una Llave Michelin.",
+     40.415454,
+     -3.695802,
+     ""
+    ]
+   ],
+   "prado": [
+    [
+     "Mandarin Oriental Ritz, Madrid",
+     "Plaza de la Lealtad, 5",
+     "Palace historique près du Prado. Trois Clefs Michelin.",
+     "Historic palace hotel near the Prado. Three Michelin Keys.",
+     "Historisch paleishotel vlak bij het Prado. Drie Michelin-sleutels.",
+     "Historisches Palasthotel nahe dem Prado. Drei Michelin-Schlüssel.",
+     "Hotel palacio histórico junto al Prado. Tres Llaves Michelin.",
+     40.41555,
+     -3.692725,
+     ""
+    ]
+   ],
+   "salamanca": [
+    [
+     "Rosewood Villa Magna",
+     "Paseo de la Castellana, 22",
+     "Sur la Castellana. Deux Clefs Michelin.",
+     "On the Castellana. Two Michelin Keys.",
+     "Aan de Castellana. Twee Michelin-sleutels.",
+     "An der Castellana. Zwei Michelin-Schlüssel.",
+     "En la Castellana. Dos Llaves Michelin.",
+     40.429937,
+     -3.688165,
+     ""
+    ],
+    [
+     "Heritage Madrid",
+     "Calle de Diego de León, 43",
+     "Dans un immeuble protégé du début du XXe siècle. Une Clef Michelin.",
+     "In a listed early-20th-century building. One Michelin Key.",
+     "In een beschermd gebouw van begin 20e eeuw. Eén Michelin-sleutel.",
+     "In einem denkmalgeschützten Gebäude vom Anfang des 20. Jahrhunderts. Ein Michelin-Schlüssel.",
+     "En un edificio protegido de principios del siglo XX. Una Llave Michelin.",
+     40.434896,
+     -3.679038,
+     ""
+    ],
+    [
+     "Único Madrid",
+     "Calle de Claudio Coello, 67",
+     "Dans le quartier de Salamanca. Une Clef Michelin.",
+     "In the Salamanca district. One Michelin Key.",
+     "In de wijk Salamanca. Eén Michelin-sleutel.",
+     "Im Viertel Salamanca. Ein Michelin-Schlüssel.",
+     "En el barrio de Salamanca. Una Llave Michelin.",
+     40.428559,
+     -3.686205,
+     ""
+    ]
+   ],
+   "chamberi": [
+    [
+     "Santo Mauro, a Luxury Collection Hotel",
+     "Calle de Zurbano, 36",
+     "Dans un palais d'Almagro. Une Clef Michelin.",
+     "In a palace in Almagro. One Michelin Key.",
+     "In een paleis in Almagro. Eén Michelin-sleutel.",
+     "In einem Palast in Almagro. Ein Michelin-Schlüssel.",
+     "En un palacio de Almagro. Una Llave Michelin.",
+     40.431047,
+     -3.693052,
+     ""
+    ]
+   ]
+  }
  }
 }
