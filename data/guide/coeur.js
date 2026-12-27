@@ -47,6 +47,8 @@ var J=null;
 (function(){var s=document.createElement('script');s.src=B+'data/guide/compact.js'+NT;s.async=true;document.head.appendChild(s)})();
 /* accueil du site et de l'appli : 5 drapeaux sur une ligne, « Choisissez votre ville » dès l'ouverture (accueil_haut.js, 25/12/2026) */
 (function(){var s=document.createElement('script');s.src=B+'data/guide/accueil_haut.js'+NT;s.async=true;document.head.appendChild(s)})();
+/* bas de page allégé : sources et mentions dans une fenêtre (pied_popup.js, 27/12/2026) */
+(function(){var s=document.createElement('script');s.src=B+'data/guide/pied_popup.js'+NT;s.async=true;document.head.appendChild(s)})();
 /* « Mentions légales » dans la langue affichée (langue_liens.js, 22/12/2026) */
 (function(){var s=document.createElement('script');s.src=B+'data/guide/langue_liens.js'+NT;s.async=true;document.head.appendChild(s)})();
 /* mention de droits en bas de page (droits.js, 22/12/2026) */
