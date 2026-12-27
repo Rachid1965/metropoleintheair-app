@@ -670,6 +670,7 @@ def oa_rows(slug, m, events, places, seen_t, stats, today, horizon):
             continue
         city = zone_of(m, ev['lat'], ev['lon'], ev['city'])
         if not city:
+            stats['oa_hors_zone'] = stats.get('oa_hors_zone', 0) + 1  # 27/12/2026 : écartées car hors de la zone de l'édition
             continue
         nt, npl = norm(title), norm(ev['place'])
         if nt and npl and (nt == npl or (len(nt) > 3 and nt in npl) or re.search(r'exposition permanente|collections? permanentes?', title, re.I)):

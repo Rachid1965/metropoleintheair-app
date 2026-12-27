@@ -83,7 +83,8 @@ PICK = {
              'les-invites', 'fete-du-livre-jeunesse-de-villeurbanne', 'vivez-ete', 'shotgun', 'jep-2026-auvergne-rhone-alpes',
              'jnarchi-2026-auvergne-rhone-alpes', 'festival-les-guitares', 'festival-des-tetes-de-bois', 'leo-lagrange-villeurbanne'],
 }
-PICK['lyonv'] = PICK['lyon']  # appli LyonInTheAir : mêmes agendas choisis que l'édition Lyon du guide
+PICK['lyonv'] = PICK['lyon']
+PICK['nice'] = PICK.get('nice', []) + ['agendatrad']  # 27/12/2026 (Christophe) : musiques et danses traditionnelles, rendez-vous à Nice ; l'agenda « Ville de Nice » d'OpenAgenda est un agenda de test vide  # appli LyonInTheAir : mêmes agendas choisis que l'édition Lyon du guide
 OWN = 'metropoleintheair-evenements'
 
 
