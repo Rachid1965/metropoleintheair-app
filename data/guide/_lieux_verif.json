@@ -27094,8 +27094,8 @@
     3.722886
    ],
    "vu": "2026-12-27",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (27/12/2026, 20 h 13) : Cataloniëstraat, Korenmarkt ; le point tombe sur le bâtiment même dans OpenStreetMap (iglesia de san nicolas, Cataloniëstraat, Gand)",
    "au_point": "iglesia de san nicolas, Cataloniëstraat, Gand",
    "sig": "Église Saint-Nicolas (Sint-Niklaaskerk)|51.05398|3.72289"
   },
@@ -27799,8 +27799,8 @@
     3.722534
    ],
    "vu": "2026-12-27",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (27/12/2026, 20 h 13) : Plantentuin UGent, K.L. Ledeganckstraat 35 ; le point tombe sur le bâtiment même dans OpenStreetMap (Plantentuin UGent, Gand)",
    "au_point": "Plantentuin UGent, Gand",
    "sig": "Jardin botanique de l'université (Plantentuin)|51.03536|3.72253"
   },
@@ -28104,8 +28104,8 @@
     3.720769
    ],
    "vu": "2026-12-27",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (27/12/2026, 20 h 13) : Citadelpark, Eugène Felixdreef ; le point tombe sur le bâtiment même dans OpenStreetMap (Kuipke, Eugène Felixdreef, Gand)",
    "au_point": "Kuipke, Eugène Felixdreef, Gand",
    "sig": "Vélodrome 't Kuipke|51.03875|3.72077"
   },
@@ -28305,8 +28305,8 @@
     4.401378
    ],
    "vu": "2026-12-27",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (27/12/2026, 20 h 13) : Sint-Paulusstraat 22 / Veemarkt (kerknet.be, paroisse Sint-Paulus) ; le point tombe sur le bâtiment même dans OpenStreetMap (Sint-Pauluskerk, 22 Sint-Paulusstraat, Anvers)",
    "au_point": "Sint-Pauluskerk, 22 Sint-Paulusstraat, Anvers",
    "sig": "Église Saint-Paul (Sint-Pauluskerk)|51.22394|4.40138"
   },
@@ -28418,8 +28418,8 @@
     4.410493
    ],
    "vu": "2026-12-27",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (27/12/2026, 20 h 13) : Lange Nieuwstraat 73 / Sint-Jacobsstraat 9 ; le point tombe sur le bâtiment même dans OpenStreetMap (Sint-Jacobskerk, 9 Sint-Jacobstraat, Anvers)",
    "au_point": "Sint-Jacobskerk, 9 Sint-Jacobstraat, Anvers",
    "sig": "Église Saint-Jacques (Sint-Jacobskerk)|51.22010|4.41049"
   },
@@ -28764,8 +28764,8 @@
     4.407354
    ],
    "vu": "2026-12-27",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (27/12/2026, 20 h 13) : Zaha Hadidplein 1 (portofantwerpbruges.com, Port House) ; le point tombe sur le bâtiment même dans OpenStreetMap (Havenhuis, Mexicostraat, Anvers)",
    "au_point": "Havenhuis, Mexicostraat, Anvers",
    "sig": "Maison du Port (Havenhuis, Zaha Hadid)|51.24059|4.40735"
   },
@@ -28903,8 +28903,8 @@
     4.387679
    ],
    "vu": "2026-12-27",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (27/12/2026, 20 h 13) : Bolivarplaats 20 ; le point tombe sur le bâtiment même dans OpenStreetMap (Justitiepaleis, Bolivarplaats, Anvers)",
    "au_point": "Justitiepaleis, Bolivarplaats, Anvers",
    "sig": "Palais de justice (Justitiepaleis)|51.20467|4.38768"
   },
@@ -28916,8 +28916,8 @@
     4.421585
    ],
    "vu": "2026-12-27",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (27/12/2026, 20 h 13) : Koningin Astridplein 27 (gare SNCB) ; le point tombe sur le bâtiment même dans OpenStreetMap (Antwerpen-Centraal, 27 Koningin Astridplein, Anvers)",
    "au_point": "Antwerpen-Centraal, 27 Koningin Astridplein, Anvers",
    "sig": "Gare d'Anvers-Central|51.21674|4.42159"
   },
@@ -29307,8 +29307,8 @@
     4.432335
    ],
    "vu": "2026-12-27",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (27/12/2026, 20 h 13) : gare d'Anvers-Berchem, Binnensingel ; le point tombe sur le bâtiment même dans OpenStreetMap (Anvers-Berchem, Binnensingel, Anvers)",
    "au_point": "Anvers-Berchem, Binnensingel, Anvers",
    "sig": "Gare d'Anvers-Berchem|51.19970|4.43234"
   },
