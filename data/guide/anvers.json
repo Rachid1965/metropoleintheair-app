@@ -136,6 +136,12 @@
    51.222048,
    4.397228
   ],
+  "an_scheldekaaien": [
+   "Quais de l'Escaut – Sint-Michielskaai",
+   "zuid",
+   51.214447,
+   4.392227
+  ],
   "an_momu": [
    "MoMu – musée de la Mode",
    "centre",
@@ -479,16 +485,16 @@
   [
    "2026-12-31",
    "",
-   "Feu d'artifice du Nouvel An (Winter in Antwerpen)",
-   "an_antwerpen",
+   "Feu d'artifice du Nouvel An sur l'Escaut, à minuit, tiré d'un ponton (public sur les quais Cockerill, Sint-Michiels et De Gerlache ; trams festifs De Lijn dès 22 h)",
+   "an_scheldekaaien",
    "gratuit",
    1,
    1,
    "fete",
    0,
    "",
-   "New Year's fireworks (Winter in Antwerpen)",
-   "Nieuwjaarsvuurwerk (Winter in Antwerpen)"
+   "New Year's fireworks over the Scheldt at midnight, launched from a pontoon (public on the Cockerill, Sint-Michiels and De Gerlache quays; De Lijn party trams from 10 pm)",
+   "Nieuwjaarsvuurwerk boven de Schelde om middernacht, vanaf een ponton (publiek op de Cockerillkaai, Sint-Michielskaai en De Gerlachekaai; feesttrams van De Lijn vanaf 22 uur)"
   ],
   [
    "2027-01-03",
