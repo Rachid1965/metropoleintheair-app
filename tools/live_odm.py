@@ -185,6 +185,13 @@ def rows(slug, m, events, places, seen_t, stats, today, horizon, zone_of, norm, 
         _catalunya(src, m, events, places, seen_t, stats, today, horizon, zone_of, norm)
     elif slug == 'madrid':
         _madrid(src, m, events, places, seen_t, stats, today, horizon, zone_of, norm)
+    elif slug in ('gand', 'anvers'):
+        if slug == 'gand':
+            try:
+                _gent(m, events, places, seen_t, stats, today, horizon, zone_of, norm)
+            except Exception as e:  # noqa: BLE001
+                print('  Visit Gent ÉCHEC', e)
+        _salles(slug, m, events, places, seen_t, stats, today, horizon, zone_of, norm, tz)
     stats['odm_rendez_vous'] = len(events) - n0
     return src['label']
 
@@ -357,3 +364,312 @@ def _catalunya(src, m, events, places, seen_t, stats, today, horizon, zone_of, n
         mun = str(o.get('comarca_i_municipi') or '').rsplit('/', 1)[-1]
         _add(events, places, seen_t, stats, m, zone_of, norm, title, lat, lon, str(o.get('espai') or o.get('adre_a') or MUN_CA.get(mun, 'Barcelona')),
              MUN_CA.get(mun, 'Barcelona'), out, price, fr, fam, ty, 'Generalitat de Catalunya – Agenda cultural')
+
+
+# ---------- Gand et Anvers (27/12/2026) : sources gratuites en attendant la clé UiTdatabank ----------
+# Gand : événements de Visit Gent publiés en Linked Open Data par la Ville (point SPARQL https://stad.gent/sparql,
+#        graphe http://stad.gent/tourism/events/). Le jeu Opendatasoft « toeristische-evenementen-visit-gent » de
+#        data.stad.gent n'est pas lu : son robots.txt interdit /api/ aux robots.
+# Salles : balisage schema.org Event (JSON-LD) des fiches publiées par les salles, ou fichier iCal de chaque concert ;
+#          robots.txt lu avant chaque site ; une fiche n'est relue qu'après 3 jours (cache data/live/_salles_cache.json).
+SOURCES['gand'] = {'label': 'Visit Gent – Ville de Gand (Linked Open Data, stad.gent/sparql) ; agenda de la Handelsbeurs (Ha Concerts, iCal)'}
+SOURCES['anvers'] = {'label': 'Agendas publiés par les salles (schema.org Event) : deSingel, De Roma, Trix, Arenberg'}
+SKIP_NL = re.compile(r'\bcursus\b|\bworkshop\b|\bles(sen)?reeks\b|inschrijving|vergadering|\bwebinar\b|online|livestream|'
+                     r'repetitie|oefenruimte|\bstage\b|\bkamp\b|\bmis\b|eucharistie|rondleiding voor groepen|scholen(voorstelling)?\b', re.I)
+UA_BE = 'MetropoleInTheAir/1.0 (contact@metropoleintheair.com)'
+_RB = {}
+
+
+def _robots_ok(url):
+    import urllib.robotparser
+    p = urllib.parse.urlparse(url); base = p.scheme + '://' + p.netloc
+    if base not in _RB:
+        rp = urllib.robotparser.RobotFileParser()
+        try:
+            t = urllib.request.urlopen(urllib.request.Request(base + '/robots.txt', headers={'User-Agent': UA_BE}), timeout=30).read().decode('utf-8', 'replace')
+            rp.parse(t.splitlines())
+        except urllib.error.HTTPError as e:
+            rp.parse([] if e.code == 404 else ['User-agent: *', 'Disallow: /'])
+        except Exception:  # noqa: BLE001
+            rp.parse(['User-agent: *', 'Disallow: /'])
+        _RB[base] = rp
+    return _RB[base].can_fetch(UA_BE, url) and _RB[base].can_fetch('*', url)
+
+
+def _html(url):
+    if not _robots_ok(url):
+        raise RuntimeError('robots.txt interdit ' + url)
+    time.sleep(0.7)
+    r = urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': UA_BE, 'Accept': 'text/html,text/calendar,*/*'}), timeout=60)
+    return r.read(1500000).decode('utf-8', 'replace')
+
+
+def _sparql(q):
+    u = 'https://stad.gent/sparql?format=json&query=' + urllib.parse.quote(q)
+    for i in range(3):
+        try:
+            r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': UA_BE, 'Accept': 'application/sparql-results+json'}), timeout=180)
+            return json.load(r)['results']['bindings']
+        except Exception as e:  # noqa: BLE001
+            print('  SPARQL essai', i + 1, e); time.sleep(10 * (i + 1))
+    raise RuntimeError('stad.gent/sparql injoignable')
+
+
+def _guide_E(slug):
+    """Rendez-vous déjà saisis à la main dans le guide : (date, lat, lon, heure) pour écarter les doublons."""
+    import os
+    try:
+        g = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data', 'guide', slug + '.json'), encoding='utf-8'))
+    except Exception:  # noqa: BLE001
+        return []
+    out = []
+    for e in g.get('E', []):
+        p = g['P'].get(e[3])
+        if p and isinstance(p[2], (int, float)):
+            out.append((e[0], p[2], p[3], e[1], e[9] if len(e) > 9 else ''))
+    return out
+
+
+def _deja_E(gE, d, lat, lon, hm):
+    import math
+    for d0, la, lo, h0, end in gE:
+        if d0 == d or (end and d0 <= d <= end):
+            dd = math.hypot((la - lat) * 111000, (lo - lon) * 70000)
+            if dd < 200 and (not hm or not h0 or hm == h0):
+                return True
+    return False
+
+
+def _add_be(events, places, seen_t, stats, m, zone_of, norm, gE, title, lat, lon, pname, out, price, free, fam, ty, who, en='', nl=''):
+    keep = []
+    for d, hm, end in out:
+        if _deja_E(gE, d, lat, lon, hm):
+            stats['deja_dans_guide'] = stats.get('deja_dans_guide', 0) + 1
+        else:
+            keep.append((d, hm, end))
+    if not keep:
+        return
+    n0 = len(events)
+    _add(events, places, seen_t, stats, m, zone_of, norm, title, lat, lon, pname, '', keep, price, free, fam, ty, who)
+    for r in events[n0:]:
+        r[10], r[11] = en or '', nl or ''
+
+
+def _gent(m, events, places, seen_t, stats, today, horizon, zone_of, norm):
+    G = '<http://stad.gent/tourism/events/>'
+    P = 'PREFIX s: <http://schema.org/> PREFIX i: <http://import.stad.gent/> '
+    base = _sparql(P + 'SELECT ?e ?sd ?ed ?url WHERE { GRAPH %s { ?e a s:Event ; s:startDate ?sd ; s:endDate ?ed . '
+                   'OPTIONAL { ?e s:url ?url } FILTER(STR(?ed) >= "%s" && STR(?sd) <= "%s") } }' % (G, today.isoformat(), horizon.isoformat()))
+    stats['odm_fiches'] = len(base)
+    ev = {}
+    for b in base:
+        ev[b['e']['value']] = {'sd': b['sd']['value'][:10], 'ed': b['ed']['value'][:10], 'url': b.get('url', {}).get('value', ''),
+                               'name': {}, 'geo': None, 'pn': '', 'oh': [], 'price': [], 'kw': ''}
+    if not ev:
+        return
+    flt = 'FILTER(STR(?ed) >= "%s" && STR(?sd) <= "%s")' % (today.isoformat(), horizon.isoformat())
+    sel = '?e a s:Event ; s:startDate ?sd ; s:endDate ?ed . ' + flt
+    for b in _sparql(P + 'SELECT ?e ?n (LANG(?n) AS ?l) WHERE { GRAPH %s { %s ?e s:name ?n } }' % (G, sel)):
+        x = ev.get(b['e']['value'])
+        if x is not None:
+            x['name'][b['l']['value'] or 'nl'] = b['n']['value'].strip()
+    for b in _sparql(P + 'SELECT ?e ?w ?pn WHERE { GRAPH %s { %s ?e (s:location|s:contactPoint) ?x . ?x s:geometry ?g . ?g ?gp ?w . '
+                         'FILTER(isLiteral(?w) && CONTAINS(STR(?w), "POINT")) OPTIONAL { ?x s:name ?pn } } }' % (G, sel)):
+        x = ev.get(b['e']['value'])
+        mm = re.search(r'POINT\s*\(\s*([-\d.]+)\s+([-\d.]+)', b['w']['value'])
+        if x is not None and mm and x['geo'] is None:
+            lon, lat = float(mm.group(1)), float(mm.group(2))
+            if abs(lat) < abs(lon):  # ordre inversé
+                lat, lon = lon, lat
+            x['geo'] = (lat, lon); x['pn'] = b.get('pn', {}).get('value', '')
+    for b in _sparql(P + 'SELECT ?e ?op ?vf ?vt WHERE { GRAPH %s { %s ?e s:openingHoursSpecification ?o . ?o s:opens ?op . '
+                         'OPTIONAL { ?o s:validFrom ?vf } OPTIONAL { ?o s:validThrough ?vt } } }' % (G, sel)):
+        x = ev.get(b['e']['value'])
+        if x is not None:
+            x['oh'].append((b.get('vf', {}).get('value', '')[:10], b.get('vt', {}).get('value', '')[:10], b['op']['value'][:5]))
+    for b in _sparql(P + 'SELECT ?e ?p WHERE { GRAPH %s { %s ?e s:offers ?of . ?of i:price ?p } }' % (G, sel)):
+        x = ev.get(b['e']['value'])
+        if x is not None:
+            x['price'].append(b['p']['value'])
+    for b in _sparql(P + 'SELECT ?e ?k WHERE { GRAPH %s { %s ?e (s:keywords|<http://purl.org/dc/terms/subject>) ?c . ?c s:name ?k . FILTER(LANG(?k) = "nl" || LANG(?k) = "") } }' % (G, sel)):
+        x = ev.get(b['e']['value'])
+        if x is not None:
+            x['kw'] += ' ' + b['k']['value']
+    stats['gent_sans_lieu'] = 0
+    gE = _guide_E('gand')
+    for x in ev.values():
+        title = x['name'].get('fr') or x['name'].get('nl') or x['name'].get('en') or ''
+        nlt = x['name'].get('nl', '')
+        if not title or SKIP_NL.search(nlt + ' ' + title) or SKIP.search(title):
+            continue
+        if not x['geo']:
+            stats['gent_sans_lieu'] += 1
+            continue
+        try:
+            b, e = dt.date.fromisoformat(x['sd']), dt.date.fromisoformat(x['ed'])
+        except ValueError:
+            continue
+        hrs = {}
+        for vf, vt, op in x['oh']:
+            if vf and vf == vt and re.match(r'\d\d:\d\d$', op) and op not in ('00:00', '23:59'):
+                hrs[vf] = op
+        span = (e - b).days
+        if span == 0:
+            out = [(b.isoformat(), hrs.get(b.isoformat(), ''), '')]
+        elif span > 10:
+            out = [(max(b, today).isoformat(), '', e.isoformat())]
+        else:
+            out = [((b + dt.timedelta(i)).isoformat(), hrs.get((b + dt.timedelta(i)).isoformat(), ''), '') for i in range(span + 1) if b + dt.timedelta(i) >= today]
+        vals = []
+        for p in x['price']:
+            try:
+                vals.append(float(str(p).replace(',', '.')))
+            except ValueError:
+                pass
+        if vals and max(vals) == 0:
+            price, free = 'gratuit', 1
+        elif vals:
+            v = min(v for v in vals if v > 0) if any(v > 0 for v in vals) else 0
+            s = ('%d €' % v) if v == int(v) else ('%.2f €' % v).replace('.', ',')
+            price, free = (('dès ' + s) if len(set(vals)) > 1 else s), 0
+        else:
+            price, free = '', 0
+        kw = x['kw']
+        ty = 'expo' if re.search(r'tentoonstelling|expo', kw, re.I) else 'fete' if re.search(r'feest|festival|markt|kerst', kw + ' ' + nlt, re.I) else \
+            'sport' if re.search(r'sport', kw, re.I) else 'spec' if re.search(r'concert|muziek|theater|dans|podium|opera|comedy', kw, re.I) else _kind(kw, title)
+        fam = 1 if re.search(r'kinder|famil|gezin', kw + ' ' + nlt, re.I) else 0
+        _add_be(events, places, seen_t, stats, m, zone_of, norm, gE, title, x['geo'][0], x['geo'][1], x['pn'] or 'Gent', out, price, free, fam, ty,
+                'Visit Gent', x['name'].get('en', ''), nlt)
+
+
+def _ld_events(html_txt):
+    out = []
+    for b in re.findall(r'<script[^>]+application/ld\+json[^>]*>(.*?)</script>', html_txt, re.S):
+        try:
+            j = json.loads(b.strip())
+        except ValueError:
+            try:
+                j = json.loads(re.sub(r'[\x00-\x1f]', ' ', b.strip()))
+            except ValueError:
+                continue
+        for o in (j if isinstance(j, list) else j.get('@graph', [j]) if isinstance(j, dict) else []):
+            if isinstance(o, dict) and str(o.get('@type', '')).endswith('Event'):
+                out.append(o)
+    return out
+
+
+def _dt_be(s, tz):
+    s = str(s or '')
+    mm = re.match(r'(\d{4}-\d\d-\d\d)\D{0,4}(\d\d:\d\d)?', s)
+    if not mm:
+        return None, ''
+    if s.endswith('Z') and mm.group(2):
+        t = dt.datetime.fromisoformat(s[:19]).replace(tzinfo=dt.timezone.utc).astimezone(tz)
+        return t.date(), t.strftime('%H:%M')
+    return dt.date.fromisoformat(mm.group(1)), (mm.group(2) or '')
+
+
+SALLES = {
+    'anvers': [
+        {'nom': 'deSingel', 'pk': 'an_desingel', 'liste': ['https://www.desingel.be/nl/programma/events'],
+         'lien': r'href="((?:https://desingel\.be)?/nl/programma/(?:muziek|dans|theater|architectuur|festival|familie|think-talk-do)/[^"#?]+)"', 'base': 'https://desingel.be'},
+        {'nom': 'De Roma', 'pk': 'an_roma', 'liste': ['https://www.deroma.be/nl/agenda'] + ['https://www.deroma.be/nl/agenda?type%%5B0%%5D=event&page=%d' % i for i in range(1, 10)],
+         'lien': r'href="(/nl/event/[^"#?]+)"', 'base': 'https://www.deroma.be'},
+        {'nom': 'Trix', 'pk': 'an_trix', 'liste': ['https://www.trixonline.be/nl/programma'] + ['https://www.trixonline.be/nl/programma?page=%d' % i for i in range(2, 6)],
+         'lien': r'href="((?:https://www\.trixonline\.be)?/nl/event/[^"#?]+)"', 'base': 'https://www.trixonline.be'},
+        {'nom': 'Arenberg', 'pk': 'an_arenberg', 'liste': ['https://www.arenberg.be/nl/programma'] + ['https://www.arenberg.be/nl/programma?page=%d' % i for i in range(1, 11)],
+         'lien': r'href="(/nl/programma/[^"#?/]+/[A-Za-z0-9]+)"', 'base': 'https://www.arenberg.be'},
+    ],
+    'gand': [
+        {'nom': 'Handelsbeurs (Ha Concerts)', 'pk': 'ga_handelsbeurs', 'liste': ['https://www.haconcerts.be/nl/concertagenda'],
+         'lien': r'href="(https://www\.haconcerts\.be/nl/concertagenda/concerten/[^"#?]+)"', 'base': '', 'ics': True},
+    ],
+}
+
+
+def _salles(slug, m, events, places, seen_t, stats, today, horizon, zone_of, norm, tz):
+    import os
+    cpath = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data', 'live', '_salles_cache.json')
+    try:
+        cache = json.load(open(cpath, encoding='utf-8'))
+    except Exception:  # noqa: BLE001
+        cache = {}
+    g = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data', 'guide', slug + '.json'), encoding='utf-8'))
+    gE = _guide_E(slug)
+    now = time.time()
+    for s in SALLES.get(slug, []):
+        p = g['P'][s['pk']]
+        liens = []
+        for u in s['liste']:
+            try:
+                h = _html(u)
+            except Exception as e:  # noqa: BLE001
+                print('  salle', s['nom'], u, e); break
+            new = [(s['base'] + l if l.startswith('/') else l) for l in re.findall(s['lien'], h)]
+            new = [l for l in dict.fromkeys(new) if l not in liens]
+            if not new:
+                break
+            liens += new
+        n_salle = 0
+        for u in liens[:150]:
+            c = cache.get(u)
+            if not c or now - c.get('t', 0) > 3 * 86400:
+                try:
+                    h = _html(u)
+                    if s.get('ics'):
+                        mm = re.search(r'(?:webcal|https?)://[^"\']+data\.ics\?concertid=\d+', h)
+                        rows = []
+                        if mm:
+                            ics = _html('https://' + mm.group(0).split('://', 1)[1])
+                            st = re.search(r'DTSTART:(\d{8}T\d{6}Z?)', ics); su = re.search(r'SUMMARY:(.*)', ics)
+                            if st and su:
+                                z = st.group(1)
+                                iso = '%s-%s-%sT%s:%s:%s%s' % (z[0:4], z[4:6], z[6:8], z[9:11], z[11:13], z[13:15], 'Z' if z.endswith('Z') else '')
+                                rows.append({'name': re.sub(r'^Handelsbeurs\s+', '', su.group(1)).replace('\\,', ',').strip(), 'startDate': iso})
+                    else:
+                        rows = [{'name': o.get('name'), 'startDate': o.get('startDate'), 'status': o.get('eventStatus', ''),
+                                 'mode': o.get('eventAttendanceMode', ''), 'offers': o.get('offers'), 'loc': (o.get('location') or {}).get('name', '') if isinstance(o.get('location'), dict) else ''}
+                                for o in _ld_events(h)]
+                    c = {'t': now, 'rows': rows}
+                except Exception as e:  # noqa: BLE001
+                    print('  fiche', u, e)
+                    c = c or {'t': now, 'rows': []}
+                cache[u] = c
+            groupes = {}
+            for o in c['rows']:
+                title = _txt(str(o.get('name') or '')).strip()
+                if not title or SKIP_NL.search(title) or re.search(r'Cancel|Postpon|Rescheduled', str(o.get('status', ''))) or re.search(r'Online', str(o.get('mode', ''))):
+                    continue
+                if re.search(r'^\s*(geannuleerd|uitgesteld|afgelast)', title, re.I):
+                    continue
+                d, hm = _dt_be(o.get('startDate'), tz)
+                if not d or d < today or d > horizon:
+                    continue
+                price, free = '', 0
+                of = o.get('offers')
+                of = of if isinstance(of, list) else [of] if isinstance(of, dict) else []
+                vals = []
+                for x in of:
+                    try:
+                        vals.append(float(str(x.get('price', '')).replace(',', '.')))
+                    except (ValueError, AttributeError):
+                        pass
+                if vals:
+                    v = min(vals)
+                    if v == 0 and max(vals) == 0:
+                        price, free = 'gratuit', 1
+                    elif v > 0:
+                        s2 = ('%d €' % v) if v == int(v) else ('%.2f €' % v).replace('.', ',')
+                        price = ('dès ' + s2) if len(set(vals)) > 1 else s2
+                gr = groupes.setdefault(title, {'out': [], 'price': price, 'free': free})
+                gr['out'].append((d.isoformat(), '' if hm in ('00:00',) else hm, ''))
+            for title, gr in groupes.items():
+                fam = 1 if re.search(r'famil|kinder|\b\d\+', title, re.I) else 0
+                n0 = len(events)
+                _add_be(events, places, seen_t, stats, m, zone_of, norm, gE, title, p[2], p[3], p[0], sorted(set(gr['out']))[:40],
+                        gr['price'], gr['free'], fam, 'spec', s['nom'], '', title)
+                n_salle += len(events) - n0
+        stats['salle_' + s['pk']] = n_salle
+        print('  salle', s['nom'], len(liens), 'fiches,', n_salle, 'rendez-vous')
+    cache = {k: v for k, v in cache.items() if now - v.get('t', 0) < 30 * 86400}
+    json.dump(cache, open(cpath, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))

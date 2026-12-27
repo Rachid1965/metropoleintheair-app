@@ -353,6 +353,16 @@ METROS = {
                   'salamanca': (40.4290, -3.6790), 'chamberi': (40.4360, -3.6990), 'chamartin': (40.4500, -3.6820), 'lavapies': (40.4080, -3.6990),
                   'arganzuela': (40.3930, -3.6950), 'moncloa': (40.4250, -3.7150), 'sanblas': (40.4350, -3.6010), 'villaverde': (40.3290, -3.7120)},
     },
+    # Éditions Gand et Anvers (27/12/2026, demande de Christophe) : cachées ; sources gratuites en attendant la clé UiTdatabank (live_odm.py :
+    # Visit Gent en Linked Open Data + agendas schema.org des salles). nodt : ni DATAtourisme ni OpenAgenda. zones = clés C.
+    'gand': {
+        'nodt': True, 'geo': '51.05,3.72,8km', 'bbox': '51.00,3.65,51.09,3.80', 'maxd': 5000,
+        'zones': {'centre': (51.054, 3.7225), 'patershol': (51.0575, 3.724), 'kouter': (51.0485, 3.726), 'stpieters': (51.041, 3.72), 'citadel': (51.038, 3.7215), 'bijloke': (51.044, 3.7175), 'dampoort': (51.063, 3.733), 'ledeberg': (51.035, 3.748), 'stade': (51.03, 3.705)},
+    },
+    'anvers': {
+        'nodt': True, 'geo': '51.21,4.41,10km', 'bbox': '51.08,4.33,51.26,4.50', 'maxd': 5000,
+        'zones': {'centre': (51.2205, 4.4015), 'meir': (51.2155, 4.408), 'eilandje': (51.2305, 4.406), 'zuid': (51.2075, 4.391), 'centraal': (51.2168, 4.419), 'zurenborg': (51.209, 4.435), 'deurne': (51.224, 4.455), 'berchem': (51.196, 4.407), 'nord': (51.229, 4.42), 'boom': (51.0898, 4.3843)},
+    },
 }
 
 SAMPLE = os.environ.get('SAMPLE') == '1'
@@ -908,7 +918,12 @@ def build(slug, m, key):
 
 def main():
     key = os.environ.get('DATATOURISME_KEY', '').strip()
-    if not key:
+    only = [x for x in os.environ.get('ONLY', '').split(',') if x]  # essai : seulement ces zones (sans DATAtourisme)
+    if only:
+        for slug in list(METROS):
+            if slug not in only:
+                METROS.pop(slug)
+    if not key and not (only and all(METROS[k].get('nodt') for k in METROS)):
         print('DATATOURISME_KEY absente : rien à faire.')
         return 0
     os.makedirs(OUT, exist_ok=True)
