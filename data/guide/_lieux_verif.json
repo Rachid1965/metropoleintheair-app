@@ -25657,6 +25657,976 @@
    "score": 0.67,
    "etat": "ok",
    "sig": "Iberdrola Music (Villaverde)|40.32909|-3.71243"
+  },
+  "md_teatroespanol": {
+   "nom": "Teatro Español",
+   "quartier": "letras",
+   "point": [
+    40.41483,
+    -3.70016
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Teatro Español",
+    40.414865,
+    -3.700152,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 4,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Teatro Español|40.41483|-3.70016"
+  },
+  "md_naves": {
+   "nom": "Naves del Español en Matadero (Nave 10)",
+   "quartier": "arganzuela",
+   "point": [
+    40.39246,
+    -3.69721
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Naves Matadero",
+    40.391531,
+    -3.697353,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 104,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Naves del Español en Matadero (Nave 10)|40.39246|-3.69721"
+  },
+  "md_fernangomez": {
+   "nom": "Fernán Gómez Centro Cultural de la Villa",
+   "quartier": "salamanca",
+   "point": [
+    40.42497,
+    -3.68995
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Centro Cultural de la Villa de Madrid",
+    40.425254,
+    -3.689704,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 38,
+   "score": 0.6,
+   "etat": "ok",
+   "sig": "Fernán Gómez Centro Cultural de la Villa|40.42497|-3.68995"
+  },
+  "md_cineteca": {
+   "nom": "Cineteca Madrid (Matadero)",
+   "quartier": "arganzuela",
+   "point": [
+    40.39131,
+    -3.6958
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Cineteca",
+    40.391538,
+    -3.696417,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 58,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Cineteca Madrid (Matadero)|40.39131|-3.69580"
+  },
+  "md_titeres": {
+   "nom": "Teatro de Títeres de El Retiro",
+   "quartier": "prado",
+   "point": [
+    40.41878,
+    -3.68665
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Teatro de Títeres de El Retiro",
+    40.41872,
+    -3.686696,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 8,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Teatro de Títeres de El Retiro|40.41878|-3.68665"
+  },
+  "md_casavacas": {
+   "nom": "Centro Cultural Casa de Vacas (Retiro)",
+   "quartier": "prado",
+   "point": [
+    40.41907,
+    -3.68405
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Centro Cultural Casa de Vacas",
+    40.419211,
+    -3.684099,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 16,
+   "score": 0.8,
+   "etat": "ok",
+   "sig": "Centro Cultural Casa de Vacas (Retiro)|40.41907|-3.68405"
+  },
+  "md_planetario": {
+   "nom": "Planetario de Madrid",
+   "quartier": "arganzuela",
+   "point": [
+    40.39228,
+    -3.68496
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Planetario de Madrid",
+    40.392647,
+    -3.685306,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 50,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Planetario de Madrid|40.39228|-3.68496"
+  },
+  "md_florida": {
+   "nom": "Ermita de San Antonio de la Florida (fresques de Goya)",
+   "quartier": "moncloa",
+   "point": [
+    40.42526,
+    -3.72573
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Ermita de San Antonio de la Florida",
+    40.425736,
+    -3.72593,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 56,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Ermita de San Antonio de la Florida (fresques de Goya)|40.42526|-3.72573"
+  },
+  "md_capricho": {
+   "nom": "Parque El Capricho – Palacio del Capricho",
+   "quartier": "sanblas",
+   "point": [
+    40.45679,
+    -3.5951
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Av. Logroño - Parque El Capricho",
+    40.458717,
+    -3.597917,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 321,
+   "score": 0.6,
+   "etat": "à vérifier",
+   "raison": "nom approchant seulement",
+   "sig": "Parque El Capricho – Palacio del Capricho|40.45679|-3.59510"
+  },
+  "md_quintamolinos": {
+   "nom": "Quinta de los Molinos",
+   "quartier": "sanblas",
+   "point": [
+    40.44774,
+    -3.62929
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Quinta de los molinos",
+    40.446371,
+    -3.629532,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 154,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Quinta de los Molinos|40.44774|-3.62929"
+  },
+  "md_parqueoeste": {
+   "nom": "Parque del Oeste",
+   "quartier": "moncloa",
+   "point": [
+    40.4318,
+    -3.72816
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Parque del Oeste",
+    40.433017,
+    -3.726999,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 167,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Parque del Oeste|40.43180|-3.72816"
+  },
+  "md_casacampo": {
+   "nom": "Casa de Campo (centre d'information et d'éducation à l'environnement)",
+   "quartier": "moncloa",
+   "point": [
+    40.4179,
+    -3.73094
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Casa de Campo",
+    40.425683,
+    -3.752432,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 2015,
+   "score": 1.0,
+   "etat": "à vérifier",
+   "raison": "plusieurs lieux possibles",
+   "sig": "Casa de Campo (centre d'information et d'éducation à l'environnement)|40.41790|-3.73094"
+  },
+  "md_imprenta": {
+   "nom": "Imprenta Municipal – Artes del Libro",
+   "quartier": "centro",
+   "point": [
+    40.4139,
+    -3.70547
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Museo de la Imprenta Municipal - Artes del Libro",
+    40.413654,
+    -3.705532,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 28,
+   "score": 0.83,
+   "etat": "ok",
+   "sig": "Imprenta Municipal – Artes del Libro|40.41390|-3.70547"
+  },
+  "md_cclavapies": {
+   "nom": "Centro Cultural Lavapiés",
+   "quartier": "lavapies",
+   "point": [
+    40.40968,
+    -3.70156
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "46 Calle del Olivar, Madrid",
+   "sig": "Centro Cultural Lavapiés|40.40968|-3.70156"
+  },
+  "md_tiernogalvan": {
+   "nom": "Parque Enrique Tierno Galván",
+   "quartier": "arganzuela",
+   "point": [
+    40.3921,
+    -3.68162
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Parque de Enrique Tierno Galván",
+    40.389898,
+    -3.682853,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 266,
+   "score": 1.0,
+   "etat": "à vérifier",
+   "raison": "plusieurs lieux possibles",
+   "sig": "Parque Enrique Tierno Galván|40.39210|-3.68162"
+  },
+  "md_salmeron": {
+   "nom": "Centro Cultural Nicolás Salmerón (Chamartín)",
+   "quartier": "chamartin",
+   "point": [
+    40.44834,
+    -3.6762
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Centro Cultural Nicolás Salmerón",
+    40.448382,
+    -3.676455,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 22,
+   "score": 0.8,
+   "etat": "ok",
+   "sig": "Centro Cultural Nicolás Salmerón (Chamartín)|40.44834|-3.67620"
+  },
+  "md_casareloj": {
+   "nom": "Centro Cultural Casa del Reloj (Arganzuela)",
+   "quartier": "arganzuela",
+   "point": [
+    40.39467,
+    -3.7004
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Centro Cultural Casa del Reloj",
+    40.394435,
+    -3.700345,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 27,
+   "score": 0.83,
+   "etat": "ok",
+   "sig": "Centro Cultural Casa del Reloj (Arganzuela)|40.39467|-3.70040"
+  },
+  "md_vistalegre": {
+   "nom": "Palacio Vistalegre (Carabanchel)",
+   "quartier": "arganzuela",
+   "point": [
+    40.386263,
+    -3.739075
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Palacio de Vistalegre",
+    40.386263,
+    -3.739075,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Palacio Vistalegre (Carabanchel)|40.38626|-3.73908"
+  },
+  "md_riviera": {
+   "nom": "La Riviera (salle de concert)",
+   "quartier": "moncloa",
+   "point": [
+    40.412955,
+    -3.722134
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "La Riviera",
+    40.412955,
+    -3.722134,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "La Riviera (salle de concert)|40.41295|-3.72213"
+  },
+  "md_vallecas": {
+   "nom": "Estadio de Vallecas (Rayo Vallecano)",
+   "quartier": "arganzuela",
+   "point": [
+    40.391757,
+    -3.658737
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Tienda Rayo Vallecano",
+    40.392549,
+    -3.658627,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 89,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Estadio de Vallecas (Rayo Vallecano)|40.39176|-3.65874"
+  },
+  "md_mariaguerrero": {
+   "nom": "Teatro María Guerrero (Centro Dramático Nacional)",
+   "quartier": "malasana",
+   "point": [
+    40.422865,
+    -3.692843
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Teatro María Guerrero",
+    40.422865,
+    -3.692843,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Teatro María Guerrero (Centro Dramático Nacional)|40.42287|-3.69284"
+  },
+  "md_valleinclan": {
+   "nom": "Teatro Valle-Inclán (Centro Dramático Nacional)",
+   "quartier": "lavapies",
+   "point": [
+    40.408047,
+    -3.700322
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Teatro Valle-Inclán",
+    40.408047,
+    -3.700322,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Teatro Valle-Inclán (Centro Dramático Nacional)|40.40805|-3.70032"
+  },
+  "md_lopedevega": {
+   "nom": "Teatro Lope de Vega (Gran Vía)",
+   "quartier": "centro",
+   "point": [
+    40.421777,
+    -3.70869
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Teatro Lope de Vega",
+    40.421777,
+    -3.70869,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 0.6,
+   "etat": "ok",
+   "sig": "Teatro Lope de Vega (Gran Vía)|40.42178|-3.70869"
+  },
+  "md_granvia": {
+   "nom": "Teatro EDP Gran Vía",
+   "quartier": "centro",
+   "point": [
+    40.42234,
+    -3.708848
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Teatro Gran Vía",
+    40.42234,
+    -3.708848,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 0.75,
+   "etat": "ok",
+   "sig": "Teatro EDP Gran Vía|40.42234|-3.70885"
+  },
+  "md_coliseum": {
+   "nom": "Teatro Coliseum (Gran Vía)",
+   "quartier": "moncloa",
+   "point": [
+    40.423276,
+    -3.710327
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Teatro Coliseum",
+    40.423276,
+    -3.710327,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Teatro Coliseum (Gran Vía)|40.42328|-3.71033"
+  },
+  "md_rialto": {
+   "nom": "Teatro Rialto (Gran Vía)",
+   "quartier": "centro",
+   "point": [
+    40.421301,
+    -3.707239
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Teatro Rialto",
+    40.421301,
+    -3.707239,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Teatro Rialto (Gran Vía)|40.42130|-3.70724"
+  },
+  "md_calderon": {
+   "nom": "Teatro Calderón",
+   "quartier": "centro",
+   "point": [
+    40.413897,
+    -3.7034
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Teatro Calderón",
+    40.413897,
+    -3.7034,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Teatro Calderón|40.41390|-3.70340"
+  },
+  "md_apolo": {
+   "nom": "Teatro Nuevo Apolo (Tirso de Molina)",
+   "quartier": "lavapies",
+   "point": [
+    40.412118,
+    -3.703293
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Teatro Nuevo Apolo",
+    40.412118,
+    -3.703293,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 0.6,
+   "etat": "ok",
+   "sig": "Teatro Nuevo Apolo (Tirso de Molina)|40.41212|-3.70329"
+  },
+  "md_alcala": {
+   "nom": "Nuevo Teatro Alcalá",
+   "quartier": "salamanca",
+   "point": [
+    40.423275,
+    -3.67819
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Nuevo Teatro Alcalá",
+    40.423275,
+    -3.67819,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Nuevo Teatro Alcalá|40.42327|-3.67819"
+  },
+  "md_joyeslava": {
+   "nom": "Joy Eslava",
+   "quartier": "centro",
+   "point": [
+    40.41714,
+    -3.706477
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Joy Eslava",
+    40.41714,
+    -3.706477,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Joy Eslava|40.41714|-3.70648"
+  },
+  "md_barcelo": {
+   "nom": "Teatro Barceló",
+   "quartier": "malasana",
+   "point": [
+    40.42702,
+    -3.699712
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Teatro Barceló",
+    40.42702,
+    -3.699712,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Teatro Barceló|40.42702|-3.69971"
+  },
+  "md_clamores": {
+   "nom": "Sala Clamores",
+   "quartier": "chamberi",
+   "point": [
+    40.43111,
+    -3.700994
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Sala Clamores",
+    40.43111,
+    -3.700994,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Sala Clamores|40.43111|-3.70099"
+  },
+  "md_galileo": {
+   "nom": "Sala Galileo Galilei",
+   "quartier": "chamberi",
+   "point": [
+    40.43846,
+    -3.709839
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Sala Galileo Galilei",
+    40.43846,
+    -3.709839,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Sala Galileo Galilei|40.43846|-3.70984"
+  },
+  "md_elsol": {
+   "nom": "Sala El Sol",
+   "quartier": "centro",
+   "point": [
+    40.418979,
+    -3.701625
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Sala El Sol",
+    40.418979,
+    -3.701625,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Sala El Sol|40.41898|-3.70162"
+  },
+  "md_sorolla": {
+   "nom": "Museo Sorolla",
+   "quartier": "chamberi",
+   "point": [
+    40.435393,
+    -3.692512
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Museo Sorolla",
+    40.435393,
+    -3.692512,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Museo Sorolla|40.43539|-3.69251"
+  },
+  "md_lazaro": {
+   "nom": "Museo Lázaro Galdiano",
+   "quartier": "salamanca",
+   "point": [
+    40.436964,
+    -3.685764
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Museo Lázaro Galdiano",
+    40.436964,
+    -3.685764,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Museo Lázaro Galdiano|40.43696|-3.68576"
+  },
+  "md_arqueologico": {
+   "nom": "Museo Arqueológico Nacional",
+   "quartier": "salamanca",
+   "point": [
+    40.423429,
+    -3.688889
+   ],
+   "vu": "2026-12-27",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Musée archéologique national, 13 Calle de Serrano, Madrid",
+   "sig": "Museo Arqueológico Nacional|40.42343|-3.68889"
+  },
+  "md_romanticismo": {
+   "nom": "Museo del Romanticismo",
+   "quartier": "malasana",
+   "point": [
+    40.426022,
+    -3.698939
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Museo del Romanticismo",
+    40.426022,
+    -3.698939,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Museo del Romanticismo|40.42602|-3.69894"
+  },
+  "md_cerralbo": {
+   "nom": "Museo Cerralbo",
+   "quartier": "moncloa",
+   "point": [
+    40.423712,
+    -3.714515
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Museo Cerralbo",
+    40.423712,
+    -3.714515,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Museo Cerralbo|40.42371|-3.71452"
+  },
+  "md_sanfernando": {
+   "nom": "Real Academia de Bellas Artes de San Fernando",
+   "quartier": "centro",
+   "point": [
+    40.417834,
+    -3.700702
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Real Academia de Bellas Artes de San Fernando",
+    40.417834,
+    -3.700702,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Real Academia de Bellas Artes de San Fernando|40.41783|-3.70070"
+  },
+  "md_mapfre": {
+   "nom": "Fundación MAPFRE – Sala Recoletos",
+   "quartier": "prado",
+   "point": [
+    40.422733,
+    -3.692271
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Fundación Mapfre - Sala de exposiciones Recoletos",
+    40.422733,
+    -3.692271,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 0.8,
+   "etat": "ok",
+   "sig": "Fundación MAPFRE – Sala Recoletos|40.42273|-3.69227"
+  },
+  "md_juanmarch": {
+   "nom": "Fundación Juan March",
+   "quartier": "salamanca",
+   "point": [
+    40.431274,
+    -3.681445
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Fundación Juan March",
+    40.431274,
+    -3.681445,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Fundación Juan March|40.43127|-3.68145"
+  },
+  "md_circulo": {
+   "nom": "Círculo de Bellas Artes",
+   "quartier": "letras",
+   "point": [
+    40.418986,
+    -3.696087
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Círculo de Bellas Artes",
+    40.418986,
+    -3.696087,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Círculo de Bellas Artes|40.41899|-3.69609"
+  },
+  "md_debod": {
+   "nom": "Templo de Debod",
+   "quartier": "moncloa",
+   "point": [
+    40.424069,
+    -3.717613
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Templo de Debod",
+    40.424069,
+    -3.717613,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Templo de Debod|40.42407|-3.71761"
+  },
+  "md_botanico": {
+   "nom": "Real Jardín Botánico",
+   "quartier": "prado",
+   "point": [
+    40.412366,
+    -3.692145
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Real Jardín Botánico Alfonso XIII",
+    40.447234,
+    -3.725606,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 4801,
+   "score": 0.6,
+   "etat": "à vérifier",
+   "raison": "écart de plus de 3 km",
+   "sig": "Real Jardín Botánico|40.41237|-3.69215"
+  },
+  "md_cienciasnat": {
+   "nom": "Museo Nacional de Ciencias Naturales",
+   "quartier": "chamberi",
+   "point": [
+    40.440013,
+    -3.689668
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Museo Nacional de Ciencias Naturales",
+    40.440013,
+    -3.689668,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Museo Nacional de Ciencias Naturales|40.44001|-3.68967"
+  },
+  "md_america": {
+   "nom": "Museo de América",
+   "quartier": "moncloa",
+   "point": [
+    40.438287,
+    -3.721583
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Museo de América",
+    40.438287,
+    -3.721583,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Museo de América|40.43829|-3.72158"
+  },
+  "md_traje": {
+   "nom": "Museo del Traje",
+   "quartier": "moncloa",
+   "point": [
+    40.440125,
+    -3.728838
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Museo del Traje",
+    40.440125,
+    -3.728838,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Museo del Traje|40.44013|-3.72884"
+  },
+  "md_faro": {
+   "nom": "Faro de Moncloa (belvédère)",
+   "quartier": "moncloa",
+   "point": [
+    40.437298,
+    -3.721676
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Faro de Moncloa",
+    40.437298,
+    -3.721676,
+    "photon",
+    "Madrid"
+   ],
+   "ecart_m": 0,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Faro de Moncloa (belvédère)|40.43730|-3.72168"
   }
  },
  "gand": {
