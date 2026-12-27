@@ -2717,6 +2717,128 @@
      -0.6446616
     ]
    ]
+  },
+  "suivante": {
+   "du": "2026-12-28",
+   "au": "2027-01-03",
+   "C": {
+    "centre": [
+     [
+      "Madame B",
+      "115 rue Georges-Bonnac",
+      "Brasserie chic d’hôtel : blanquette, chou farci et desserts de pâtissier. Bib Gourmand du Guide Michelin. Fermé dimanche et lundi.",
+      "Smart hotel brasserie: veal blanquette, stuffed cabbage and pastry-chef desserts. Michelin Guide Bib Gourmand. Closed Sunday and Monday.",
+      "Chique hotelbrasserie: kalfsblanquette, gevulde kool en desserts van de patissier. Bib Gourmand van de Michelingids. Gesloten op zondag en maandag.",
+      "Schicke Hotelbrasserie: Kalbsblanquette, gefüllter Kohl und Patisserie-Desserts. Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen.",
+      "Brasserie elegante de hotel: blanquette de ternera, col rellena y postres de pastelería. Bib Gourmand de la Guía Michelin. Cierra domingo y lunes.",
+      null,
+      null
+     ],
+     [
+      "Epicentre",
+      "15 rue des Piliers-de-Tutelle",
+      "Cuisine ouverte près du Grand-Théâtre : formule bistronomique le midi, menu plus ambitieux le soir. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+      "Open kitchen near the Grand-Théâtre: bistro-style lunch, a more ambitious dinner menu. Michelin Guide selection. Closed Sunday and Monday.",
+      "Open keuken bij het Grand-Théâtre: bistrolunch, ’s avonds een ambitieuzer menu. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+      "Offene Küche nahe dem Grand-Théâtre: Bistro-Mittagsmenü, abends anspruchsvoller. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+      "Cocina abierta junto al Grand-Théâtre: menú de bistró a mediodía, más ambicioso por la noche. Selección de la Guía Michelin. Cierra domingo y lunes.",
+      44.8413379,
+      -0.5736719
+     ],
+     [
+      "Influences",
+      "36 rue Saint-Sernin",
+      "Table du soir près de la place Gambetta, produits du Sud-Ouest : magret, aubergine laquée. Sélection du Guide Michelin. Fermé mardi et mercredi.",
+      "Evening restaurant near Place Gambetta, south-west produce: duck breast, glazed aubergine. Michelin Guide selection. Closed Tuesday and Wednesday.",
+      "Avondrestaurant bij de place Gambetta, producten uit het zuidwesten: eendenborst, gelakte aubergine. Selectie van de Michelingids. Gesloten op dinsdag en woensdag.",
+      "Abendrestaurant nahe der Place Gambetta, Produkte aus dem Südwesten: Entenbrust, glasierte Aubergine. Auswahl des Guide Michelin. Dienstag und Mittwoch geschlossen.",
+      "Restaurante de noche junto a la plaza Gambetta, productos del suroeste: magret, berenjena lacada. Selección de la Guía Michelin. Cierra martes y miércoles.",
+      null,
+      null
+     ],
+     [
+      "Ishikawa",
+      "22 rue du Hâ",
+      "Cuisine japonaise traditionnelle dans une salle sobre : tonkatsu, tataki de thon, menu dégustation le soir. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+      "Traditional Japanese cooking in a minimalist room: tonkatsu, tuna tataki, tasting menu in the evening. Michelin Guide selection. Closed Sunday and Monday.",
+      "Traditionele Japanse keuken in een sobere zaal: tonkatsu, tonijntataki, ’s avonds een proefmenu. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+      "Traditionelle japanische Küche in schlichtem Raum: Tonkatsu, Thunfisch-Tataki, abends Degustationsmenü. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+      "Cocina japonesa tradicional en una sala sobria: tonkatsu, tataki de atún, menú degustación por la noche. Selección de la Guía Michelin. Cierra domingo y lunes.",
+      44.836137,
+      -0.5767159
+     ]
+    ],
+    "saintpierre": [
+     [
+      "Bistrot Cul Sec",
+      "8 place du Palais",
+      "Petit bistrot d’un couple chef et sommelière : carte courte qui change souvent, belle cave. Sélection du Guide Michelin.",
+      "Small bistro run by a chef and sommelier couple: short, often-changing menu and a fine cellar. Michelin Guide selection.",
+      "Kleine bistro van een koppel chef en sommelier: korte, vaak wisselende kaart en een mooie wijnkelder. Selectie van de Michelingids.",
+      "Kleines Bistro eines Koch- und Sommelier-Paares: kurze, oft wechselnde Karte, schöner Weinkeller. Auswahl des Guide Michelin.",
+      "Pequeño bistró de una pareja de cocinero y sumiller: carta corta que cambia a menudo y buena bodega. Selección de la Guía Michelin.",
+      44.838216,
+      -0.569501
+     ],
+     [
+      "OST",
+      "8 rue Ausone",
+      "Adresse conviviale du soir, plats généreux à partager, comme les gnocchis aux oursins. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+      "Friendly evening spot with generous sharing plates, such as gnocchi with sea urchin. Michelin Guide selection. Closed Sunday and Monday.",
+      "Gezellig avondadres met royale deelgerechten, zoals gnocchi met zee-egel. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+      "Geselliges Abendlokal mit großzügigen Tellern zum Teilen, etwa Gnocchi mit Seeigel. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+      "Local acogedor de noche con platos generosos para compartir, como ñoquis con erizo. Selección de la Guía Michelin. Cierra domingo y lunes.",
+      44.8385255,
+      -0.5685369
+     ],
+     [
+      "Le Classique",
+      "3 rue du Pas-Saint-Georges",
+      "Brasserie élégante de Philippe Etchebest, service au guéridon : pâté en croûte, canard à l’orange. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+      "Philippe Etchebest’s elegant brasserie with tableside service: pâté en croûte, duck à l’orange. Michelin Guide selection. Closed Sunday and Monday.",
+      "Elegante brasserie van Philippe Etchebest met bediening aan tafel: pâté en croûte, eend met sinaasappel. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+      "Elegante Brasserie von Philippe Etchebest mit Service am Tisch: Pastete im Teigmantel, Ente à l’orange. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+      "Brasserie elegante de Philippe Etchebest con servicio en mesa: pâté en croûte, pato a la naranja. Selección de la Guía Michelin. Cierra domingo y lunes.",
+      44.8401617,
+      -0.5720096
+     ],
+     [
+      "Vivants",
+      "13 rue des Bahutiers",
+      "Version décontractée de Ressources : menu à l’aveugle en plusieurs services, vins nature. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+      "Relaxed sibling of Ressources: blind multi-course menu and natural wines. Michelin Guide selection. Closed Sunday and Monday.",
+      "Ontspannen zusje van Ressources: blind menu in meerdere gangen en natuurwijnen. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+      "Lockerer Ableger des Ressources: Blindmenü in mehreren Gängen, Naturweine. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+      "Versión informal de Ressources: menú a ciegas de varios pasos y vinos naturales. Selección de la Guía Michelin. Cierra domingo y lunes.",
+      44.839373,
+      -0.570645
+     ]
+    ],
+    "chartrons": [
+     [
+      "Maison Nouvelle",
+      "11 rue Rode",
+      "Grande table de Philippe Etchebest aux Chartrons, cuisine raffinée de saison. Deux étoiles au Guide Michelin. Fermé dimanche et lundi.",
+      "Philippe Etchebest’s fine-dining table in Chartrons, refined seasonal cooking. Two stars in the Michelin Guide. Closed Sunday and Monday.",
+      "Gastronomisch restaurant van Philippe Etchebest in Chartrons, verfijnde seizoenskeuken. Twee sterren in de Michelingids. Gesloten op zondag en maandag.",
+      "Gourmetrestaurant von Philippe Etchebest in Chartrons, feine saisonale Küche. Zwei Sterne im Guide Michelin. Sonntag und Montag geschlossen.",
+      "Mesa gastronómica de Philippe Etchebest en Chartrons, cocina refinada de temporada. Dos estrellas en la Guía Michelin. Cierra domingo y lunes.",
+      null,
+      null
+     ],
+     [
+      "Morimoto",
+      "81 cours du Médoc",
+      "Rencontre du Japon et de la France par le chef Masaharu Morimoto, ouvert tous les jours. Recommandé par Gault&Millau.",
+      "Japan meets France in chef Masaharu Morimoto’s kitchen, open every day. Recommended by Gault&Millau.",
+      "Japan ontmoet Frankrijk in de keuken van chef Masaharu Morimoto, elke dag open. Aanbevolen door Gault&Millau.",
+      "Japan trifft Frankreich in der Küche von Masaharu Morimoto, täglich geöffnet. Empfohlen von Gault&Millau.",
+      "Japón y Francia se encuentran en la cocina del chef Masaharu Morimoto, abierto todos los días. Recomendado por Gault&Millau.",
+      null,
+      null
+     ]
+    ]
+   }
   }
  },
  "nantes": {
