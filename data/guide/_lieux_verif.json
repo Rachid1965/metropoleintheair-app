@@ -20663,6 +20663,46 @@
    "raison": "vérifié à la main (2026-12-25) : 4 Pennsylvania Plaza, sous Madison Square Garden (Wikipédia, point 40.75063, -73.99374, à environ 30 m)",
    "au_point": "Starbucks, West 33rd Street, New York",
    "sig": "Infosys Theater at Madison Square Garden|40.75050|-73.99340"
+  },
+  "ny_armory": {
+   "nom": "Park Avenue Armory",
+   "quartier": "ues",
+   "point": [
+    40.7675,
+    -73.9661
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Park Avenue Armory",
+    40.767233,
+    -73.965504,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 58,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Park Avenue Armory|40.76750|-73.96610"
+  },
+  "ny_stann": {
+   "nom": "St. Ann’s Warehouse",
+   "quartier": "dumbo",
+   "point": [
+    40.7031,
+    -73.9925
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "St. Ann's Warehouse",
+    40.703643,
+    -73.992813,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 66,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "St. Ann’s Warehouse|40.70310|-73.99250"
   }
  },
  "emblemes": {},
