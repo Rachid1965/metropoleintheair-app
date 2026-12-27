@@ -14,7 +14,7 @@ def releve(CLE):
     while True:
         pg = get('/paths', limit=200, after=after)
         for x in pg.get('paths', []):
-            if CLE in (x.get('path') or ''): ids.append(x['id'])
+            if CLE in (x.get('path') or '') and not (x.get('path') or '').startswith('nous:'): ids.append(x['id'])
         if not pg.get('more') or not pg.get('paths'): break
         after = pg['paths'][-1]['id']
     print(len(ids), 'chemins', CLE)

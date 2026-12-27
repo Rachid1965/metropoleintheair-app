@@ -21,6 +21,9 @@ try{if((window.Capacitor&&Capacitor.isNativePlatform&&Capacitor.isNativePlatform
 var e='';if(k==='metropole'){var q=new URLSearchParams(location.search);e='/'+(/accueil/.test(location.pathname)?'accueil':((q.get('m')||(q.has('c')?'lille':'guide')).replace(/[^a-z0-9-]/gi,'').slice(0,30)||'guide'))}
 window.goatcounter={path:function(){return '/'+k+e+'/'+m},title:k+(m==='appli'?' : appli installée':' : navigateur')};
 addEventListener('appinstalled',function(){try{window.goatcounter.count({path:'installation-'+k,title:k+' : installation',event:true})}catch(e){}})})();</script>
+<script>/* Nos appareils (repère posé sur app.metropoleintheair.com/nos-appareils/) : la visite est comptée normalement, plus une ligne « nous: », pour lire les statistiques avec et sans nous. Sans effet chez les visiteurs. */
+(function(){try{if(!/(^|; )ita_nous=1/.test(document.cookie))return;document.cookie='ita_nous=1;domain=.metropoleintheair.com;path=/;max-age=34560000;SameSite=Lax;Secure';
+var b=navigator.sendBeacon.bind(navigator);navigator.sendBeacon=function(u,d){try{if(String(u).indexOf('https://stats.metropoleintheair.com/count?')===0){var x=new URL(u),p=x.searchParams;p.set('p','nous:'+p.get('p'));p.set('t','Nos appareils : '+(p.get('t')||''));p.set('e','true');b(x.href)}}catch(e){}return d===undefined?b(u):b(u,d)}}catch(e){}})();</script>
 <script data-goatcounter="https://stats.metropoleintheair.com/count" async src="https://stats.metropoleintheair.com/count.js"></script>
 <style>
 :root{--navy:#16414d;--navy2:#2c7e9a;--gold:#ffda6f;--gold2:#009bbd;--cream:#f2f8fa;--ink:#0e2a32;--muted:#4d6a73;--card:#fff;--line:#d6e5eb}

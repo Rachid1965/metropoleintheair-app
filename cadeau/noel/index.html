@@ -176,6 +176,9 @@ size();frame();
 if(location.hash==='#auto'){window.__auto=1;setTimeout(open,1500)}
 }
 </script>
-<script>window.goatcounter={path:()=>'/noel/cadeau',title:'Carte Noël : page vue'}</script><script data-goatcounter="https://stats.metropoleintheair.com/count" async src="https://stats.metropoleintheair.com/count.js"></script>
+<script>window.goatcounter={path:()=>'/noel/cadeau',title:'Carte Noël : page vue'}</script><script>/* Nos appareils (repère posé sur app.metropoleintheair.com/nos-appareils/) : la visite est comptée normalement, plus une ligne « nous: », pour lire les statistiques avec et sans nous. Sans effet chez les visiteurs. */
+(function(){try{if(!/(^|; )ita_nous=1/.test(document.cookie))return;document.cookie='ita_nous=1;domain=.metropoleintheair.com;path=/;max-age=34560000;SameSite=Lax;Secure';
+var b=navigator.sendBeacon.bind(navigator);navigator.sendBeacon=function(u,d){try{if(String(u).indexOf('https://stats.metropoleintheair.com/count?')===0){var x=new URL(u),p=x.searchParams;p.set('p','nous:'+p.get('p'));p.set('t','Nos appareils : '+(p.get('t')||''));p.set('e','true');b(x.href)}}catch(e){}return d===undefined?b(u):b(u,d)}}catch(e){}})();</script>
+<script data-goatcounter="https://stats.metropoleintheair.com/count" async src="https://stats.metropoleintheair.com/count.js"></script>
 </body>
 </html>
