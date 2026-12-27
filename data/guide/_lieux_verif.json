@@ -9672,6 +9672,46 @@
    "score": 1.0,
    "etat": "ok",
    "sig": "Théâtre à l'Ouest|45.76826|4.97980"
+  },
+  "renaissance": {
+   "nom": "Théâtre de la Renaissance",
+   "quartier": "confluence",
+   "point": [
+    45.716432,
+    4.810701
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Théâtre la Renaissance",
+    45.716491,
+    4.810782,
+    "photon",
+    "Oullins-Pierre-Bénite"
+   ],
+   "ecart_m": 9,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre de la Renaissance|45.71643|4.81070"
+  },
+  "basilique": {
+   "nom": "Basilique Notre-Dame de Fourvière",
+   "quartier": "vieux",
+   "point": [
+    45.761915,
+    4.822541
+   ],
+   "vu": "2026-12-27",
+   "osm": [
+    "Basilique Notre-Dame de Fourvière",
+    45.762284,
+    4.822588,
+    "photon",
+    "Lyon"
+   ],
+   "ecart_m": 41,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Basilique Notre-Dame de Fourvière|45.76192|4.82254"
   }
  },
  "montpellier": {
@@ -22459,20 +22499,15 @@
    "vu": "2026-12-27",
    "osm": [
     "Port Lympia",
-    43.698296,
-    7.284453,
+    43.698325,
+    7.284479,
     "photon",
     "Nice"
    ],
-   "ecart_m": 460,
+   "ecart_m": 63,
    "score": 1.0,
-   "etat": "corrigé",
-   "raison": "vérifié à la main (2026-12-27) : Port de Nice (Port Lympia), 06300 Nice (point d'itinéraire de explorenicecotedazur.com, office de tourisme ; OSM à 70 m)",
-   "sig": "Port Lympia|43.69818|7.28523",
-   "ancien": [
-    43.694158,
-    7.284552
-   ]
+   "etat": "ok",
+   "sig": "Port Lympia|43.69817|7.28523"
   },
   "ni_promenade": {
    "nom": "Promenade des Anglais (quai des États-Unis)",
