@@ -337,6 +337,13 @@ METROS = {
                   'cagnes': (43.6636, 7.1489), 'villefranche': (43.7040, 7.3115), 'vence': (43.7225, 7.1119), 'est': (43.7180, 7.2950),
                   'menton': (43.7765, 7.5040), 'antibes': (43.5808, 7.1239)},
     },
+    # Édition Barcelone (27/12/2026, accord de Christophe) : cachée ; agenda culturel open data de la Generalitat (live_odm.py) ; zones = clés C
+    'barcelone': {
+        'nodt': True, 'geo': '41.39,2.16,12km', 'bbox': '41.32,2.05,41.47,2.23', 'maxd': 4000,
+        'zones': {'ciutatvella': (41.3826, 2.1769), 'eixample': (41.3950, 2.1720), 'esquerra': (41.3850, 2.1550), 'gracia': (41.4036, 2.1567),
+                  'montjuic': (41.3700, 2.1560), 'poblenou': (41.4030, 2.1990), 'lescorts': (41.3809, 2.1228), 'sarria': (41.4010, 2.1380),
+                  'horta': (41.4230, 2.1560), 'hospitalet': (41.3569, 2.1259)},
+    },
     # Édition Madrid (27/12/2026, accord de Christophe : « branche toutes les sources automatiques ») : cachée jusqu'à son accord.
     # Pas de DATAtourisme ni d'OpenAgenda en Espagne (nodt) : seulement l'agenda open data de la Ville (live_odm.py, datos.madrid.es).
     # zones = clés C de data/guide/madrid.json

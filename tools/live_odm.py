@@ -26,6 +26,8 @@ SOURCES['nice'] = {'ckan': 'https://opendata.nicecotedazur.org/data/api/3/action
 SOURCES['madrid'] = {'urls': ['https://datos.madrid.es/egob/catalogo/206974-0-agenda-eventos-culturales-100.json',
                                 'https://datos.madrid.es/egob/catalogo/300107-0-agenda-actividades-eventos.json'],
                        'label': 'Ayuntamiento de Madrid – datos.madrid.es (agenda open data, réutilisation avec mention de la source)'}  # 27/12/2026, édition cachée
+SOURCES['barcelone'] = {'url': 'https://analisi.transparenciacatalunya.cat/resource/rhpv-yr4f.json',
+                          'label': "Generalitat de Catalunya – Agenda cultural (dades obertes, analisi.transparenciacatalunya.cat)"}  # 27/12/2026, édition cachée ; Open Data BCN refuse les robots GitHub (403)
 SOURCES['nantesv'] = SOURCES['nantes']
 SOURCES['bordeauxv'] = SOURCES['bordeaux']  # appli BordeauxInTheAir (23/12/2026)  # appli NantesInTheAir (22/12/2026)
 SKIP = re.compile(r'\bmesses?\b|pri[eè]re|\bcours de\b|cours hebdo|permanence|r[ée]union d.information|conseil (municipal|m[ée]tropolitain)|'
@@ -179,6 +181,8 @@ def rows(slug, m, events, places, seen_t, stats, today, horizon, zone_of, norm, 
                  'Bordeaux Métropole' + (' – ' + _s(r['originagenda_title']) if r.get('originagenda_title') else ''))
     elif slug == 'nice':
         _nice(src, m, events, places, seen_t, stats, today, horizon, zone_of, norm)
+    elif slug == 'barcelone':
+        _catalunya(src, m, events, places, seen_t, stats, today, horizon, zone_of, norm)
     elif slug == 'madrid':
         _madrid(src, m, events, places, seen_t, stats, today, horizon, zone_of, norm)
     stats['odm_rendez_vous'] = len(events) - n0
@@ -302,3 +306,54 @@ def _madrid(src, m, events, places, seen_t, stats, today, horizon, zone_of, norm
                  str(o.get('event-location') or org or 'Madrid'), 'Madrid', out, price, fr, fam, ty,
                  'Ayuntamiento de Madrid' + (' – ' + org if org else ''))
     stats['odm_fiches'] = n
+
+
+# ---------- Barcelone (27/12/2026) : Agenda cultural de la Generalitat de Catalunya (Socrata, jeu rhpv-yr4f) ----------
+CAT_KIND = [('expo', r'exposicions'), ('cine', r'cinema|audiovisual'), ('sport', r'esport'),
+            ('fete', r'festes|festivals|fires|mercats|tradicional|nadal|carnaval'), ('atel', r'conferencies|cursos|tallers|visites|rutes|literatura|divulgacio'),
+            ('spec', r'concerts|musica|teatre|dansa|circ|espectacles|opera|humor')]
+SKIP_CA = re.compile(r'\bmissa\b|\bcurs\b|inscripci|\breuni[oó]|assemblea|\bple\b|en l[ií]nia|online|webinar', re.I)
+MUN_CA = {'barcelona': 'Barcelona', 'l-hospitalet-de-llobregat': "L'Hospitalet de Llobregat"}
+
+
+def _hora_ca(h):
+    t = re.findall(r'\b(?:a les|a la)\s+(\d{1,2})(?:[.:,h](\d{2}))?\s*h', h or '', re.I)
+    if len(t) != 1 or re.search(r'\bde\s+\d{1,2}.*\ba\s+\d{1,2}', h or '', re.I):
+        return ''
+    hh, mm = int(t[0][0]), int(t[0][1] or 0)
+    return '%02d:%02d' % (hh, mm) if 0 <= hh < 24 and 0 <= mm < 60 else ''
+
+
+def _catalunya(src, m, events, places, seen_t, stats, today, horizon, zone_of, norm):
+    w = ("data_fi >= '%sT00:00:00' AND data_inici <= '%sT23:59:59' AND (%s)" %
+         (today.isoformat(), horizon.isoformat(), ' OR '.join("comarca_i_municipi like '%%/%s'" % k for k in MUN_CA)))
+    data = _get(src['url'] + '?' + urllib.parse.urlencode({'$where': w, '$limit': 50000, '$order': 'data_inici'}))
+    stats['odm_fiches'] = len(data)
+    for o in data:
+        title = re.sub(r'\s+', ' ', str(o.get('denominaci') or '')).strip()
+        if not title or SKIP_CA.search(title) or not o.get('latitud') or str(o.get('modalitat') or '').lower().startswith('virtual'):
+            continue
+        try:
+            lat, lon = float(o['latitud']), float(o['longitud'])
+            b = dt.date.fromisoformat(str(o['data_inici'])[:10])
+            e = dt.date.fromisoformat(str(o.get('data_fi') or o['data_inici'])[:10])
+        except (KeyError, ValueError):
+            continue
+        if e < today or b > horizon:
+            continue
+        hm = _hora_ca(o.get('horari'))
+        span = (e - b).days
+        if span == 0:
+            out = [(b.isoformat(), hm, '')]
+        elif span > 10 or str(o.get('permanent')).lower() in ('sí', 'si'):
+            out = [(max(b, today).isoformat(), '', e.isoformat())]
+        else:
+            out = [((b + dt.timedelta(i)).isoformat(), hm, '') for i in range(span + 1) if b + dt.timedelta(i) >= today]
+        free = 1 if str(o.get('gratuita') or '').lower() in ('sí', 'si') else 0
+        price, fr = _price(free, _txt(str(o.get('entrades') or '')))
+        cats = str(o.get('tags_categor_es') or '') + ' ' + str(o.get('tags_mbits') or '')
+        ty = next((k for k, rx in CAT_KIND if re.search(rx, cats, re.I)), _kind('', title))
+        fam = 1 if re.search(r'infantil|familia', cats + ' ' + title, re.I) else 0
+        mun = str(o.get('comarca_i_municipi') or '').rsplit('/', 1)[-1]
+        _add(events, places, seen_t, stats, m, zone_of, norm, title, lat, lon, str(o.get('espai') or o.get('adre_a') or MUN_CA.get(mun, 'Barcelona')),
+             MUN_CA.get(mun, 'Barcelona'), out, price, fr, fam, ty, 'Generalitat de Catalunya – Agenda cultural')
