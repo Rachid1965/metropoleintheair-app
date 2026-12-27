@@ -20,6 +20,9 @@ SOURCES = {
     'bordeaux': {'url': 'https://opendata.bordeaux-metropole.fr/api/explore/v2.1/catalog/datasets/met_agenda/exports/json',
                  'label': 'Bordeaux Métropole (agenda open data, Licence Ouverte)'},
 }
+SOURCES['nice'] = {'ckan': 'https://opendata.nicecotedazur.org/data/api/3/action/package_show?id=liste-des-evenements-publics-recenses-par-l-office-du-tourisme-metropolitain-nice-cote-d-azur',
+                   'url': 'https://www.data.gouv.fr/api/1/datasets/r/4d57cbed-521f-44be-a2e4-da313cddd089',
+                   'label': "Office de Tourisme Métropolitain Nice Côte d'Azur (open data, Licence Ouverte)"}  # 27/12/2026, format Apidae
 SOURCES['nantesv'] = SOURCES['nantes']
 SOURCES['bordeauxv'] = SOURCES['bordeaux']  # appli BordeauxInTheAir (23/12/2026)  # appli NantesInTheAir (22/12/2026)
 SKIP = re.compile(r'\bmesses?\b|pri[eè]re|\bcours de\b|cours hebdo|permanence|r[ée]union d.information|conseil (municipal|m[ée]tropolitain)|'
@@ -171,5 +174,64 @@ def rows(slug, m, events, places, seen_t, stats, today, horizon, zone_of, norm, 
             _add(events, places, seen_t, stats, m, zone_of, norm, title, float(ll['lat']), float(ll['lon']),
                  r.get('location_name') or '', r.get('location_city') or 'Bordeaux', out, price, fr, fam, _kind(kw, title),
                  'Bordeaux Métropole' + (' – ' + _s(r['originagenda_title']) if r.get('originagenda_title') else ''))
+    elif slug == 'nice':
+        _nice(src, m, events, places, seen_t, stats, today, horizon, zone_of, norm)
     stats['odm_rendez_vous'] = len(events) - n0
     return src['label']
+
+
+def _lib(o, lang='Fr'):
+    return ((o or {}).get('libelle' + lang) or '').strip()
+
+
+def _nice(src, m, events, places, seen_t, stats, today, horizon, zone_of, norm):
+    """Export Apidae de l'Office de Tourisme Métropolitain Nice Côte d'Azur (objetsTouristiques)."""
+    url = src['url']
+    try:  # l'adresse du fichier change à chaque export : on la lit dans le catalogue CKAN
+        res = _get(src['ckan'])['result']['resources']
+        url = next((r['url'] for r in res if r.get('url') and str(r.get('format', '')).upper() == 'JSON'), url)
+    except Exception as e:  # noqa: BLE001
+        print('  Nice CKAN', e)
+    data = _get(url)
+    objs = data.get('objetsTouristiques', []) if isinstance(data, dict) else data
+    stats['odm_fiches'] = len(objs)
+    for o in objs:
+        if o.get('state') not in (None, 'PUBLISHED'):
+            continue
+        title = _lib(o.get('nom'))
+        loc = o.get('localisation') or {}
+        g = ((loc.get('geolocalisation') or {}).get('geoJson') or {}).get('coordinates')
+        if not title or SKIP.search(title) or not g:
+            continue
+        ad = loc.get('adresse') or {}
+        city = _lib(ad.get('commune'), '') or (ad.get('commune') or {}).get('nom') or 'Nice'
+        out = []
+        for p in (o.get('ouverture') or {}).get('periodesOuvertures') or []:
+            try:
+                b = dt.date.fromisoformat(p['dateDebut']); e = dt.date.fromisoformat(p.get('dateFin') or p['dateDebut'])
+            except (KeyError, ValueError, TypeError):
+                continue
+            if e < today or b > horizon:
+                continue
+            if b == e:
+                hm = (p.get('horaireOuverture') or '')[:5]
+                out.append((b.isoformat(), '' if hm in ('', '00:00', '23:59') else hm, ''))
+            else:
+                out.append((max(b, today).isoformat(), '', e.isoformat()))
+        if not out:
+            continue
+        out = sorted(set(out))[:40]
+        tar = o.get('descriptionTarif') or {}
+        free = bool(tar.get('gratuit')) or tar.get('indicationTarif') == 'GRATUIT'
+        price, fr = _price(free, _lib(tar.get('tarifsEnClair')))
+        fm = o.get('informationsFeteEtManifestation') or {}
+        tags = ' '.join(_lib(x) for x in (fm.get('categories') or []) + (fm.get('themes') or []) + (fm.get('typesManifestation') or []))
+        promo = ' '.join(_lib(x) for x in ((o.get('presentation') or {}).get('typologiesPromoSitra') or []))
+        fam = 1 if re.search(r'enfant|famil|jeune public', tags + ' ' + promo + ' ' + title, re.I) else 0
+        n0 = len(events)
+        _add(events, places, seen_t, stats, m, zone_of, norm, title, float(g[1]), float(g[0]),
+             ad.get('nomDuLieu') or '', city, out, price, fr, fam, _kind(tags, title), "Office de Tourisme Nice Côte d'Azur")
+        en = _lib(o.get('nom'), 'En')
+        for r in events[n0:]:
+            if en and en != title:
+                r[10] = en
