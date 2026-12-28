@@ -10439,6 +10439,26 @@
    "raison": "vérifié à la main (2026-12-21) : 12 rue Anatole-France, Montpellier (point GPS publié par Spectable, Shotgun et Songkick, à moins de 10 m)",
    "au_point": "12 Rue Anatole France, Montpellier",
    "sig": "L'Antirouille|43.60535|3.87593"
+  },
+  "mp_vignette": {
+   "nom": "Théâtre La Vignette",
+   "quartier": "montpellier",
+   "point": [
+    43.632431,
+    3.871482
+   ],
+   "vu": "2026-12-28",
+   "osm": [
+    "Théâtre de la Vignette",
+    43.632431,
+    3.871482,
+    "photon",
+    "Montpellier"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre La Vignette|43.63243|3.87148"
   }
  },
  "nantes": {
@@ -11264,6 +11284,26 @@
    "raison": "vérifié à la main (22/12/2026) : 1 place Océane, 44800 Saint-Herblain (acceslibre.beta.gouv.fr, point 47.223961, -1.629054)",
    "au_point": "Onyx, 1 Rue James Cook, Saint-Herblain",
    "sig": "Théâtre ONYX|47.22396|-1.62905"
+  },
+  "n_fleuriaye": {
+   "nom": "Théâtre de la Fleuriaye",
+   "quartier": "beaujoire",
+   "point": [
+    47.300393,
+    -1.500515
+   ],
+   "vu": "2026-12-28",
+   "osm": [
+    "Centre de Congrès de la Fleuriaye",
+    47.299934,
+    -1.501278,
+    "photon",
+    "Carquefou"
+   ],
+   "ecart_m": 77,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Théâtre de la Fleuriaye|47.30039|-1.50052"
   }
  },
  "paris": {
