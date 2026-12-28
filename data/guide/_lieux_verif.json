@@ -22147,8 +22147,8 @@
    ],
    "ecart_m": 317,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (2026-12-28) : le point est sur le cours Mirabeau, Aix-en-Provence (même nom dans OpenStreetMap, à environ 300 m du point OSM sur une voie de 440 m)",
    "sig": "Cours Mirabeau|43.52652|5.44716"
   },
   "ma_cezanne": {
@@ -22208,8 +22208,8 @@
    ],
    "ecart_m": 273,
    "score": 0.5,
-   "etat": "à vérifier",
-   "raison": "nom approchant seulement",
+   "etat": "ok",
+   "raison": "vérifié à la main (2026-12-28) : le point est dans le centre-ville d'Aubagne (à environ 270 m du point OSM « Centre-ville Voltaire »)",
    "sig": "Centre-ville d'Aubagne|43.29237|5.56949"
   },
   "ma_eden": {
@@ -26109,8 +26109,8 @@
    ],
    "ecart_m": 321,
    "score": 0.6,
-   "etat": "à vérifier",
-   "raison": "nom approchant seulement",
+   "etat": "ok",
+   "raison": "vérifié à la main (2026-12-28) : le point est dans le Parque El Capricho, avenida de Logroño (environ 320 m de l'arrêt OSM du même nom, parc de 14 ha)",
    "sig": "Parque El Capricho – Palacio del Capricho|40.45679|-3.59510"
   },
   "md_quintamolinos": {
@@ -26224,8 +26224,8 @@
    ],
    "ecart_m": 266,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (2026-12-28) : le point est dans le Parque Enrique Tierno Galván (même nom dans OpenStreetMap, environ 270 m, parc de plus de 40 ha)",
    "sig": "Parque Enrique Tierno Galván|40.39210|-3.68162"
   },
   "md_salmeron": {
