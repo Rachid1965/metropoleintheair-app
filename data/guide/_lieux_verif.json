@@ -17628,6 +17628,26 @@
    "score": 1.0,
    "etat": "ok",
    "sig": "Théâtre Jules Julien|43.57412|1.45331"
+  },
+  "t_aria": {
+   "nom": "L'Aria",
+   "quartier": "blagnac",
+   "point": [
+    43.648428,
+    1.320436
+   ],
+   "vu": "2026-12-28",
+   "osm": [
+    "L'Aria",
+    43.648399,
+    1.32039,
+    "photon",
+    "Cornebarrieu"
+   ],
+   "ecart_m": 5,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "L'Aria|43.64843|1.32044"
   }
  },
  "newyork": {
