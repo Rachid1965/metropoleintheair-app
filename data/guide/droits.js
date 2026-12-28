@@ -7,6 +7,8 @@ function lg(){var q=null;try{q=new URLSearchParams(location.search).get('lang')|
 function go(n){
  /* site Squarespace : le bandeau .ita-foot peut arriver après nous */
  if(document.getElementById('siteWrapper')&&!document.querySelector('.ita-foot')&&(n|0)<20)return void setTimeout(function(){go((n|0)+1)},250);
+ /* 28/12/2026, Christophe : le lien « Recevoir le guide » du bas du site n'a plus lieu d'être */
+ document.querySelectorAll('.ita-foot nav a[href^="/abonnement"]').forEach(function(x){x.remove()});
  if(window.top!==window.self||document.getElementById('droits'))return;
  var l=lg(),t=T[l],g=document.querySelector('.ita-foot .w')||document.querySelector('footer.ft .w'),p=document.createElement(g?'p':'div');
  p.id='droits';
