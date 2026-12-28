@@ -20959,8 +20959,8 @@
     5.37959
    ],
    "vu": "2026-12-28",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (28/12/2026) : 59 rue de Rome, 13001 Marseille (marseille-tourisme.com) ; le point de l'office est à environ 450 m, mais OpenStreetMap place le n° 59 au point actuel, gardé",
    "au_point": "59 Rue de Rome, Marseille",
    "sig": "Marseille Comedy Club|43.29343|5.37959"
   },
@@ -23199,14 +23199,18 @@
    "nom": "Musée de paléontologie humaine de Terra Amata",
    "quartier": "port",
    "point": [
-    43.700172,
-    7.288081
+    43.697601,
+    7.28904
    ],
    "vu": "2026-12-28",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "corrigé",
+   "raison": "vérifié à la main (28/12/2026) : 25 boulevard Carnot, 06300 Nice (cotedazurfrance.fr, point GPS de la fiche)",
    "au_point": "Terra Amata, Corniche André de Joly, Nice",
-   "sig": "Musée de paléontologie humaine de Terra Amata|43.70017|7.28808"
+   "sig": "Musée de paléontologie humaine de Terra Amata|43.69760|7.28904",
+   "ancien": [
+    43.700172,
+    7.288081
+   ]
   },
   "ni_nucera": {
    "nom": "Bibliothèque Louis-Nucéra",
@@ -23676,8 +23680,8 @@
     7.286589
    ],
    "vu": "2026-12-28",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (28/12/2026) : 2 quai Entrecasteaux, 06300 Nice (cotedazurfrance.fr, point à environ 75 m)",
    "au_point": "Montée du Commandant Octobon, Nice",
    "sig": "Espace culturel départemental Lympia|43.69502|7.28659"
   },
@@ -29255,8 +29259,8 @@
     4.471772
    ],
    "vu": "2026-12-28",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (28/12/2026) : Oude Bosuilbaan 54A, 2100 Deurne (Wikipédia, point à environ 35 m)",
    "au_point": "Bosuilstadion, 54A Oude Bosuilbaan, Anvers",
    "sig": "Stade du Bosuil (Royal Antwerp FC)|51.23257|4.47177"
   },
