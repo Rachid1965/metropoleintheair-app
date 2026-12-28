@@ -3347,7 +3347,7 @@
     50.66681,
     3.10682
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "35 Rue de l'Herrengrie, Marcq-en-Barœul",
@@ -4252,7 +4252,7 @@
     50.619,
     3.068
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "38 Rue Fénelon, Lille",
@@ -4322,7 +4322,7 @@
     50.72,
     3.15
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "1 2 3 soleil, Rue d'Austerlitz, Tourcoing",
@@ -15645,12 +15645,11 @@
     48.614,
     7.756
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "8 Rue de la Marne, Bischheim",
-   "sig": "Place centrale du Marais, Schiltigheim|48.61400|7.75600",
-   "note": "27/12/2026 (12 h 13) : adresse officielle non trouvée depuis le cloud (fiche info-lux illisible) ; le point actuel tombe à Bischheim (8 rue de la Marne), à revoir."
+   "sig": "Place centrale du Marais, Schiltigheim|48.61400|7.75600"
   },
   "s_quaiscene": {
    "nom": "Quai de Scène",
@@ -17280,7 +17279,7 @@
     43.621,
     1.48
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Allée Suzanne Deilhes-Sorano, Toulouse",
@@ -20912,7 +20911,7 @@
     43.29343,
     5.37959
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "59 Rue de Rome, Marseille",
@@ -21045,7 +21044,7 @@
     43.29763,
     5.36144
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Promenade Robert Laffont, Marseille",
@@ -21313,7 +21312,7 @@
     43.3115,
     5.3905
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "19 Rue François Simon, Marseille",
@@ -21512,7 +21511,7 @@
     43.27,
     5.396
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "CEPAC Vélodrome, 3 Boulevard Michelet, Marseille",
@@ -21645,7 +21644,7 @@
     43.23358,
     5.37255
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "osm": [
     "Dae du Parc Pastré",
     43.239962,
@@ -21766,7 +21765,7 @@
     43.31943,
     5.40765
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "osm": [
     "Le Moulin de Mai",
     43.311122,
@@ -22031,7 +22030,7 @@
     43.52652,
     5.44716
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "osm": [
     "Cours Mirabeau",
     43.526962,
@@ -22092,7 +22091,7 @@
     43.29237,
     5.56949
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "osm": [
     "Centre-ville Voltaire",
     43.29474,
@@ -22581,7 +22580,7 @@
     43.694966,
     7.276602
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "osm": [
     "Promenade des Anglais",
     43.694245,
@@ -23103,7 +23102,7 @@
     43.706041,
     7.282807
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Bouff'scene, Rue Caissotti, Nice",
@@ -23156,7 +23155,7 @@
     43.700172,
     7.288081
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Terra Amata, Corniche André de Joly, Nice",
@@ -23509,7 +23508,7 @@
     43.685243,
     7.210603
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "osm": [
     "Nice-Ville",
     43.704754,
@@ -23570,7 +23569,7 @@
     43.703716,
     7.275641
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "18 Boulevard Carabacel, Nice",
@@ -23603,7 +23602,7 @@
     43.699328,
     7.279225
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "8 bis Rue Saint-Augustin, Nice",
@@ -23616,7 +23615,7 @@
     43.703434,
     7.276507
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Théâtre L'eau vive, 10 Boulevard Carabacel, Nice",
@@ -23629,7 +23628,7 @@
     43.695022,
     7.286589
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Montée du Commandant Octobon, Nice",
@@ -23662,7 +23661,7 @@
     43.69654,
     7.277873
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "15 Montée Auguste Charles Kerl, Nice",
@@ -23675,7 +23674,7 @@
     43.709162,
     7.25909
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "6 Rue Prince Maurice, Nice",
@@ -23688,7 +23687,7 @@
     43.694312,
     7.258057
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Promenade des Anglais, Nice",
@@ -24043,7 +24042,7 @@
     41.383078,
     2.16057
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "osm": [
     "Gran Via de les Corts Catalanes",
     41.384956,
@@ -24357,7 +24356,7 @@
     41.402761,
     2.156031
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "osm": [
     "Teatre Lliure",
     41.370633,
@@ -24418,7 +24417,7 @@
     41.404015,
     2.156881
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "osm": [
     "Cinemes Montcada",
     41.494827,
@@ -25341,7 +25340,7 @@
     40.417825,
     -3.715113
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "osm": [
     "Palacio Real de El Pardo",
     40.521295,
@@ -25695,7 +25694,7 @@
     40.453044,
     -3.688197
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Bernabéu, Acceso Parking, Madrid",
@@ -25988,7 +25987,7 @@
     40.45679,
     -3.5951
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "osm": [
     "Av. Logroño - Parque El Capricho",
     40.458717,
@@ -26049,7 +26048,7 @@
     40.4179,
     -3.73094
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "osm": [
     "Casa de Campo",
     40.425683,
@@ -26090,7 +26089,7 @@
     40.40968,
     -3.70156
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "46 Calle del Olivar, Madrid",
@@ -26103,7 +26102,7 @@
     40.3921,
     -3.68162
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "osm": [
     "Parque de Enrique Tierno Galván",
     40.389898,
@@ -26544,7 +26543,7 @@
     40.423429,
     -3.688889
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Musée archéologique national, 13 Calle de Serrano, Madrid",
@@ -26697,7 +26696,7 @@
     40.412366,
     -3.692145
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "osm": [
     "Real Jardín Botánico Alfonso XIII",
     40.447234,
@@ -26878,7 +26877,7 @@
     40.42692,
     -3.707737
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Siroco, 3 Calle de San Dimas, Madrid",
@@ -27864,7 +27863,7 @@
     51.04396,
     3.719935
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Bijlokekaai, Gand",
@@ -27977,7 +27976,7 @@
     51.030861,
     3.757107
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Het Arsenaal, Gand",
@@ -28136,7 +28135,7 @@
     51.067459,
     3.73419
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Handelsdok, Gand",
@@ -28189,7 +28188,7 @@
     51.0543,
     3.725
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Botermarkt, Gand",
@@ -28450,7 +28449,7 @@
     51.222048,
     4.397228
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Steenplein, Anvers",
@@ -28583,7 +28582,7 @@
     51.219683,
     4.39214
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Sint-Annatunnel, Anvers",
@@ -28636,12 +28635,11 @@
     51.217849,
     4.408675
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Paleis op de Meir, 50 Meir, Anvers",
-   "sig": "Palais sur le Meir (Paleis op de Meir)|51.21785|4.40867",
-   "note": "2026-12-27 : adresse officielle non trouvée (Meir 50 citée partout, mais sur aucune page officielle) ; point inchangé"
+   "sig": "Palais sur le Meir (Paleis op de Meir)|51.21785|4.40867"
   },
   "an_stadsfeestzaal": {
    "nom": "Stadsfeestzaal",
@@ -28710,7 +28708,7 @@
     51.214621,
     4.410025
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Theaterplein, Anvers",
@@ -28948,7 +28946,7 @@
     51.21644,
     4.42342
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "osm": [
     "Maxi Zoo",
     51.228315,
@@ -29209,7 +29207,7 @@
     51.23257,
     4.471772
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Bosuilstadion, 54A Oude Bosuilbaan, Anvers",
@@ -29222,7 +29220,7 @@
     51.215398,
     4.470192
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Rivierenhof, Anvers",
@@ -29235,12 +29233,11 @@
     51.214891,
     4.462137
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Sterckshof, 160 Hooftvunderlei, Anvers",
-   "sig": "Château Sterckshof|51.21489|4.46214",
-   "note": "2026-12-27 : adresse officielle non trouvée ; château vendu en 2025 selon la presse (projet de musée) : vérifier qu'il est encore ouvert au public ; point inchangé"
+   "sig": "Château Sterckshof|51.21489|4.46214"
   },
   "an_boekenberg": {
    "nom": "Parc Boekenberg",
@@ -29249,7 +29246,7 @@
     51.19795,
     4.462879
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Boekenbergpark, Anvers",
@@ -29399,7 +29396,7 @@
     51.235246,
     4.39411
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "osm": [
     "Sint-Anna-Linkeroever",
     51.223661,
@@ -29440,7 +29437,7 @@
     51.089778,
     4.384297
    ],
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "osm": [
     "Boom De Schorre",
     51.089686,
