@@ -20728,6 +20728,26 @@
    "score": 1.0,
    "etat": "ok",
    "sig": "St. Ann’s Warehouse|40.70310|-73.99250"
+  },
+  "ny_sohoplay": {
+   "nom": "SoHo Playhouse",
+   "quartier": "soho",
+   "point": [
+    40.72645,
+    -74.00438
+   ],
+   "vu": "2026-12-28",
+   "osm": [
+    "SoHo Playhouse",
+    40.726451,
+    -74.004376,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "SoHo Playhouse|40.72645|-74.00438"
   }
  },
  "emblemes": {},
