@@ -14411,6 +14411,26 @@
    "score": 0.5,
    "etat": "ok",
    "sig": "Théâtre de la Ville – Abbesses|48.88482|2.33739"
+  },
+  "p_parc_des_princes": {
+   "nom": "Parc des Princes",
+   "quartier": "ouest",
+   "point": [
+    48.84229,
+    2.25444
+   ],
+   "vu": "2026-12-28",
+   "osm": [
+    "Parc des Princes",
+    48.841363,
+    2.253069,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 144,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Parc des Princes|48.84229|2.25444"
   }
  },
  "strasbourg": {
