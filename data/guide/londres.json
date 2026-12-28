@@ -2077,7 +2077,11 @@
 ["2027-03-19", "20:00", "Rhapsody in Blue aux chandelles", "p_actors_church", "voir site", 0, 0, "spec", 0, "", "Rhapsody in Blue by Candlelight", "Rhapsody in Blue bij kaarslicht"],
 ["2027-03-20", "18:00", "Musiques de films aux chandelles", "p_actors_church", "voir site", 0, 0, "spec", 0, "", "Music from the Movies by Candlelight", "Filmmuziek bij kaarslicht"],
 ["2027-03-20", "20:00", "Sonate au clair de lune aux chandelles", "p_actors_church", "voir site", 0, 0, "spec", 0, "", "Moonlight Sonata by Candlelight", "Maanlichtsonate bij kaarslicht"],
-["2027-01-02", "14:00", "Kaytranada et Sam Gellaitry : dernier concert des Drumsheds", "p_drumsheds", "voir site", 0, 0, "spec", 0, "", "Kaytranada & Sam Gellaitry: final Drumsheds show", "Kaytranada & Sam Gellaitry: laatste concert in Drumsheds"]
+["2027-01-02", "14:00", "Kaytranada et Sam Gellaitry : dernier concert des Drumsheds", "p_drumsheds", "voir site", 0, 0, "spec", 0, "", "Kaytranada & Sam Gellaitry: final Drumsheds show", "Kaytranada & Sam Gellaitry: laatste concert in Drumsheds"],
+["2027-01-20","18:30","Concert : « Sibelius' First + After Dark » (Symphonie n° 1 de Sibelius)","p_southbank_centre","dès 21 £",0,0,"spec",0,"","Concert: Sibelius' First + After Dark","Concert: Sibelius' First + After Dark (Symfonie nr. 1 van Sibelius)"],
+["2027-01-20","20:30","Concert : After Dark – Martin & Matilda Fröst (Queen Elizabeth Hall)","p_southbank_centre","dès 18 £",0,0,"spec",0,"","Concert: After Dark – Martin & Matilda Fröst (Queen Elizabeth Hall)","Concert: After Dark – Martin & Matilda Fröst (Queen Elizabeth Hall)"],
+["2027-01-22","12:30","Concert de midi BBC Radio 3 : Kaleidoscope Chamber Collective","p_lso_st_luke_s","17,50 £",0,0,"spec",0,"","BBC Radio 3 Lunchtime Concert: Kaleidoscope Chamber Collective","BBC Radio 3-lunchconcert: Kaleidoscope Chamber Collective"],
+["2027-02-12","18:00","Concert BBC Radio 3 « Rush Hour » : Julius Asal","p_lso_st_luke_s","17,50 £",0,0,"spec",0,"","BBC Radio 3 Rush Hour Concert: Julius Asal","BBC Radio 3 Rush Hour-concert: Julius Asal"]
 ],
 "K":[
 ["Hyde Park Winter Wonderland : la grande fête foraine de Noël de Londres, avec grande roue, patinoire en plein air, cirque, spectacles et marché de Noël.","p_hyde_park","jusqu'au 3/01 · en général 10 h – 22 h (dernière entrée 21 h 30) · fermé le 25/12","entrée 1 à 8,25 £, attractions en supplément",0,1,"fete",0,"2027-01-03"],

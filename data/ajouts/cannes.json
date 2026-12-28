@@ -522,6 +522,25 @@
   "source": "anthea-antibes.fr (programme 2026-2027)"
  },
  {
+  "d": "2027-01-21",
+  "h": "",
+  "t": "Festival littéraire de Cannes (rencontres gratuites dans plusieurs lieux de la ville)",
+  "en": "Cannes Literary Festival (free talks at several venues around town)",
+  "nl": "Literair festival van Cannes (gratis ontmoetingen op verschillende plekken in de stad)",
+  "de": "Literaturfestival Cannes (kostenlose Begegnungen an mehreren Orten der Stadt)",
+  "es": "Festival literario de Cannes (encuentros gratuitos en varios lugares de la ciudad)",
+  "lieu": "Divers lieux : hôtels de la Croisette, La Malmaison, Espace Miramar, médiathèque Noailles, théâtre de la Licorne",
+  "commune": "Cannes",
+  "key": "cannes",
+  "lat": 43.551726,
+  "lng": 7.014465,
+  "type": "fete",
+  "prix": "gratuit",
+  "enfants": false,
+  "fin": "2027-01-24",
+  "source": "cotedazurfrance.fr (Office de tourisme de Cannes)"
+ },
+ {
   "d": "2027-01-23",
   "h": "17:00",
   "t": "Je suis trop vert – David Lescot (dès 8 ans)",
@@ -1311,6 +1330,25 @@
   "type": "spec",
   "prix": "",
   "enfants": false,
+  "source": "palaisdesfestivals.com"
+ },
+ {
+  "d": "2027-02-26",
+  "h": "",
+  "t": "Festival International des Jeux (40e édition)",
+  "en": "International Games Festival (40th edition)",
+  "nl": "Internationaal Spellenfestival (40e editie)",
+  "de": "Internationales Spielefestival (40. Ausgabe)",
+  "es": "Festival Internacional de los Juegos (40.ª edición)",
+  "lieu": "Palais des Festivals et des Congrès, 1 boulevard de la Croisette",
+  "commune": "Cannes",
+  "key": "cannes",
+  "lat": 43.551407,
+  "lng": 7.017984,
+  "type": "fete",
+  "prix": "voir site",
+  "enfants": true,
+  "fin": "2027-02-28",
   "source": "palaisdesfestivals.com"
  },
  {
@@ -2824,24 +2862,5 @@
   "prix": "de 10 à 55 €",
   "enfants": true,
   "source": "palaisdesfestivals.com (brochure 2026-2027), cotedazurfrance.fr"
- },
- {
-  "d": "2027-02-26",
-  "h": "",
-  "t": "Festival International des Jeux (40e édition)",
-  "en": "International Games Festival (40th edition)",
-  "nl": "Internationaal Spellenfestival (40e editie)",
-  "de": "Internationales Spielefestival (40. Ausgabe)",
-  "es": "Festival Internacional de los Juegos (40.ª edición)",
-  "lieu": "Palais des Festivals et des Congrès, 1 boulevard de la Croisette",
-  "commune": "Cannes",
-  "key": "cannes",
-  "lat": 43.551407,
-  "lng": 7.017984,
-  "type": "fete",
-  "prix": "voir site",
-  "enfants": true,
-  "fin": "2027-02-28",
-  "source": "palaisdesfestivals.com"
  }
 ]

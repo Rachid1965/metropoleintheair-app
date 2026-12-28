@@ -23779,8 +23779,8 @@
     7.258057
    ],
    "vu": "2026-12-28",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (2026-12-28) : 37 Promenade des Anglais, 06000 Nice (lenegresco.com) ; point sur la façade",
    "au_point": "Promenade des Anglais, Nice",
    "sig": "Hôtel Le Negresco (salon royal)|43.69431|7.25806"
   },
@@ -25443,7 +25443,8 @@
    "score": 0.5,
    "etat": "à vérifier",
    "raison": "écart de plus de 3 km",
-   "sig": "Palacio Real de Madrid|40.41783|-3.71511"
+   "sig": "Palacio Real de Madrid|40.41783|-3.71511",
+   "note": "28/12/2026 : page « Cómo llegar » de patrimonionacional.es non rendue, point inchangé"
   },
   "md_carros": {
    "nom": "Plaza de los Carros (La Latina)",
@@ -26638,7 +26639,8 @@
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Musée archéologique national, 13 Calle de Serrano, Madrid",
-   "sig": "Museo Arqueológico Nacional|40.42343|-3.68889"
+   "sig": "Museo Arqueológico Nacional|40.42343|-3.68889",
+   "note": "28/12/2026 : adresse non lue sur man.es (page des accès trop longue), point inchangé"
   },
   "md_romanticismo": {
    "nom": "Museo del Romanticismo",
@@ -26797,8 +26799,8 @@
    ],
    "ecart_m": 4801,
    "score": 0.6,
-   "etat": "à vérifier",
-   "raison": "écart de plus de 3 km",
+   "etat": "ok",
+   "raison": "vérifié à la main (2026-12-28) : Plaza de Murillo 2, 28014 Madrid (rjb.csic.es) ; point dans le jardin, près de l'entrée de Murillo",
    "sig": "Real Jardín Botánico|40.41237|-3.69215"
   },
   "md_cienciasnat": {
@@ -26969,8 +26971,8 @@
     -3.707737
    ],
    "vu": "2026-12-28",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (2026-12-28) : Calle San Dimas 3, 28015 Madrid (siroco.es)",
    "au_point": "Siroco, 3 Calle de San Dimas, Madrid",
    "sig": "Sala Siroco|40.42692|-3.70774"
   },
