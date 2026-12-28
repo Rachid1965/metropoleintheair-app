@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Compte les rendez-vous à venir de chaque métropole → data/guide/_compteurs.json, lu par data/guide/compteur.js.
 Mêmes règles de dédoublonnage que le guide (fonction merge du bloc LIVE de _guide_script.js).
-Lancé par tools/guide_build.py et par l'action « Rendez-vous automatiques ». Un rendez-vous = une date ; un événement long = 1."""
+Lancé par tools/guide_build.py et par l'action « Rendez-vous automatiques ». Un rendez-vous = une date ; un événement long = 1.
+Les soirées de « La nuit » (nuit-<ville>.js) sont comptées aussi depuis le 29/12/2026, sans doublon avec l'agenda."""
 import datetime, json, math, pathlib, re, unicodedata
 from zoneinfo import ZoneInfo
 R = pathlib.Path(__file__).resolve().parent.parent / 'data'
@@ -63,6 +64,18 @@ def compter(m, jour):
             if any(sim(x, t) and (proche(q) or r[7] != 'cine' and r[1] and h == r[1] and meme(x, t)) for x, q, h in by.get(r[0], [])): continue
             if fin and any(sim(x, t) for x in longs): continue
             E.append((r[0], fin, t)); by.setdefault(r[0], []).append((t, k, r[1]))
+    # « La nuit » (data/guide/nuit-<m>.js, 29/12/2026) : soirées comptées aussi, sauf doublon avec l'agenda (même date, titre proche)
+    nf = R / 'guide' / ('nuit-' + m + '.js')
+    if nf.exists():
+        mt = re.search(r'=\s*(\[.*\])\s*;?\s*$', nf.read_text(encoding='utf-8'), re.S)
+        try: N = json.loads(mt.group(1)) if mt else []
+        except Exception: N = []
+        for r in N:
+            dd = str(r.get('d', ''))
+            if len(dd) != 10: continue
+            t = prep(re.sub(r'^\s*R[ée]veillon\s*:\s*', '', str(r.get('t', ''))))
+            if any(sim(x, t) for x, q, h in by.get(dd, [])): continue
+            E.append((dd, '', t)); by.setdefault(dd, []).append((t, None, r.get('h', '')))
     return sum((e[1] or e[0]) >= jour for e in E)
 
 def main():
