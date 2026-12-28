@@ -1,0 +1,30 @@
+{
+ "name": "WeppesInTheAir – 10 villages des Weppes (démo)",
+ "short_name": "WeppesInTheAir",
+ "description": "Les sorties de 10 villages des Weppes",
+ "lang": "fr",
+ "start_url": "./?source=app",
+ "scope": "./",
+ "id": "/weppes-rurales/",
+ "display": "standalone",
+ "background_color": "#a3121f",
+ "theme_color": "#a3121f",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
