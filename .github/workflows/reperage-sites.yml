@@ -1,10 +1,14 @@
 name: Repérage des sites des mairies de la MEL
 # Lecture seule : qui fabrique les sites des 95 mairies, outil, flux RSS/iCal, OpenAgenda. Résultat dans le journal de l'action (lignes « SITE »).
-on: { workflow_dispatch: {} }
+on:
+  workflow_dispatch:
+    inputs:
+      script: { description: "Script à lancer", required: false, default: "reperage_sites.py" }
 permissions: { contents: read }
 jobs:
   reperer:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 tools/reperage_sites.py
+      - env: { S: "${{ github.event.inputs.script }}" }
+        run: case "$S" in reperage_sites2.py) python3 tools/reperage_sites2.py;; *) python3 tools/reperage_sites.py;; esac
