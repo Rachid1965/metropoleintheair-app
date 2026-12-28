@@ -65,10 +65,10 @@ function draw(){var A=window.itaL;if(!A)return;L=TX[A.LANG]?A.LANG:'fr';t=TX[L];
  if(fv)[].forEach.call(fv.options,function(o){if(!o.value)return;if(!o.dataset.b)o.dataset.b=o.textContent;var w=o.dataset.b+(N[o.value]?' ('+F(N[o.value])+')':'');if(o.textContent!==w)o.textContent=w});
  vide()}
 window.itaLdraw=draw;
-/* rendez-vous vérifiés à la main (applis Annœullin et Roubaix), ajoutés au flux automatique */
+/* rendez-vous vérifiés à la main de toute la MEL (InTheAirLille + applis de commune), regroupés dans data/ajouts/_mel.json par tools/ajouts_mel.py */
 window.itaAJ=function(j){var C=window.ITA_G.C,TR=window.ITA_G.TRAD,key={};function nz(s){return String(s||'').toLowerCase().replace(/œ/g,'oe').normalize('NFD').replace(/[^a-z0-9]/g,'')}
  for(var k in C)key[nz(C[k][0])]=k;
- return Promise.all(['annoeullin','roubaix','mel'].map(function(a){return fetch('/data/ajouts/'+a+'.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():[]}).catch(function(){return []})})).then(function(R){
+ return Promise.all(['_mel'].map(function(a){return fetch('/data/ajouts/'+a+'.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():[]}).catch(function(){return []})})).then(function(R){
   var JR={dimanche:0,lundi:1,mardi:2,mercredi:3,jeudi:4,vendredi:5,samedi:6},t0=new Date();t0.setHours(0,0,0,0);function iso(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
   /* rendez-vous récurrents ("rec":"mardi") : une ligne par jour sur 9 semaines glissantes */
   var X=[];[].concat.apply([],R).forEach(function(x){if(!x||!x.rec){X.push(x);return}var js=[].concat(x.rec).map(function(v){return JR[String(v).toLowerCase()]}),st=new Date(x.d+'T00:00:00'),lim=new Date(t0);lim.setDate(lim.getDate()+63);var fin=x.fin?new Date(x.fin+'T00:00:00'):lim;for(var d=new Date(st>t0?st:t0);d<=lim&&d<=fin;d.setDate(d.getDate()+1))if(js.indexOf(d.getDay())>=0){var y={};for(var q in x)y[q]=x[q];y.d=iso(d);y.fin='';y.rec=null;X.push(y)}});

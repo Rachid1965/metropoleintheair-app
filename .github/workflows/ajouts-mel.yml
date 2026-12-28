@@ -1,0 +1,26 @@
+name: Regrouper les rendez-vous de la MEL
+# Refait data/ajouts/_mel.json (toutes les listes faites à la main des communes de la MEL + InTheAirLille)
+# dès qu'une liste change, et toutes les heures par sécurité.
+on:
+  push:
+    branches: [main]
+    paths: ['data/ajouts/**', '!data/ajouts/_mel.json', 'tools/ajouts_mel.py', 'tools/communes_mel.json']
+  schedule:
+    - cron: '41 * * * *'
+  workflow_dispatch:
+concurrency: { group: ajouts-mel, cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  regrouper:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Regrouper
+        run: python3 tools/ajouts_mel.py
+      - name: Enregistrer
+        run: |
+          git config user.name "MetropoleInTheAir"; git config user.email "contact@metropoleintheair.com"
+          git add data/ajouts/_mel.json
+          git diff --cached --quiet && echo "Rien de nouveau" && exit 0
+          git commit -m "Rendez-vous de la MEL regroupés $(date -u +%F' '%H:%M)"
+          git pull --rebase -X theirs -q && git push
