@@ -322,7 +322,7 @@ const DECS={mel:['commune','pres','mel'],synd:['commune','synd','pres','mel'],le
 let DEC=store.get('decoupage','mel');if(!DECS[DEC])DEC='mel';
 let SCOPE=store.get('zone','pres');if(!DECS[DEC].includes(SCOPE))SCOPE=DECS[DEC][1];
 const LIB=/m[ée]diath[eè]que|biblioth[eè]que|ludoth[eè]que/i;
-function inZone(e){if(HOMEK(e.key))return true;if(SCOPE==='commune')return false;if(SCOPE==='mel')return true;if(SCOPE==='lect')return LIB.test((e.place||'')+' '+(e.addr||''));return ZONES[SCOPE].has(ZNZ(e.com))}
+function inZone(e){if(SCOPE==='synd')return ZONES.synd.has(ZNZ(e.com));if(HOMEK(e.key))return true;if(SCOPE==='commune')return false;if(SCOPE==='mel')return true;if(SCOPE==='lect')return LIB.test((e.place||'')+' '+(e.addr||''));return ZONES[SCOPE].has(ZNZ(e.com))}
 function inZoneCom(n){const z=ZNZ(n);if(!z)return false;if(CFG.villages.map(ZNZ).includes(z))return true;if(SCOPE==='commune')return false;if(SCOPE==='mel')return true;return ZONES[SCOPE==='lect'?'pres':SCOPE].has(z)}
 /* Sport et loisirs, Services utiles : même zone (window.itaOK, lu par sport.js et maville.js) */
 window.itaOK=k=>{if(k==='__test__')return SCOPE==='mel';const n=(typeof COMM!=='undefined'&&COMM[k])||k;return HOMEK(k)||inZoneCom(n)};

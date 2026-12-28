@@ -155,6 +155,9 @@ for a in ["fr:['rendez-vous dans les 60 prochains jours'","en:['events in the ne
 # --- Rendez-vous automatiques à masquer (jours de fermeture du musée de Fromelles : arrêté MEL, fermeture annuelle)
 rep("st:null})});\n", "st:null})});\n if(CFG.masquer)EVS=EVS.filter(e=>!CFG.masquer.some(x=>e.t===x.t&&(!x.du||e.d>=x.du)&&(!x.au||e.d<=x.au)));\n")
 
+# --- Le filtre « Ancienne CC de Weppes » ne garde que ses 5 communes (pas les 10 villages en plus)
+rep("function inZone(e){if(HOMEK(e.key))return true;", "function inZone(e){if(SCOPE==='synd')return ZONES.synd.has(ZNZ(e.com));if(HOMEK(e.key))return true;")
+
 # Restes acceptés : la liste COMM des communes de la MEL (clé « annoeullin ») et la proposition d'événement (rubrique retirée)
 left = [m.start() for m in re.finditer(r"Ann(œ|oe)ullin|annoeullin", s)]
 for p in left:
