@@ -1,81 +1,63 @@
 {
  "source": "guide londres",
  "manger": {
-  "du": "2026-12-21",
-  "au": "2026-12-27",
+  "du": "2026-12-28",
+  "au": "2027-01-03",
   "Z": [
    [
     "West End, Soho, Covent Garden",
     [
      {
-      "n": "Kiln",
-      "a": "58 Brewer Street, London",
+      "n": "Berenjak",
+      "a": "27 Romilly Street, London",
       "d": {
-       "fr": "Cuisine thaïe au feu de bois, à savourer au comptoir face aux cuisiniers. Sans réservation. Bib Gourmand du Guide Michelin.",
-       "en": "Thai cooking over fire, best enjoyed at the counter facing the chefs. No bookings. Michelin Guide Bib Gourmand.",
-       "nl": "Thais op houtvuur, het leukst aan de toog tegenover de koks. Reserveren kan niet. Bib Gourmand in de Michelingids.",
-       "de": "Thailändische Küche vom Feuer, am schönsten am Tresen vor den Köchen. Keine Reservierung. Bib Gourmand im Guide Michelin.",
-       "es": "Cocina tailandesa al fuego, ideal en la barra frente a los cocineros. Sin reservas. Bib Gourmand de la Guía Michelin."
+       "fr": "Maison de kebabs persane : comptoir face au four et au grill, aubergine cuite au charbon. Bib Gourmand du Guide Michelin. Fermé le dimanche.",
+       "en": "Persian kebab house: counter seats by the tandoor and grill, coal-cooked aubergine. Michelin Guide Bib Gourmand. Closed on Sunday.",
+       "nl": "Perzisch kebabhuis: toog bij de tandoor en de grill, aubergine op houtskool. Bib Gourmand in de Michelingids. Gesloten op zondag.",
+       "de": "Persisches Kebabhaus: Tresenplätze am Tandoor und Grill, Aubergine über Holzkohle. Bib Gourmand im Guide Michelin. Sonntags geschlossen.",
+       "es": "Casa de kebabs persa: barra frente al horno y la parrilla, berenjena a la brasa. Bib Gourmand de la Guía Michelin. Cierra el domingo."
       },
-      "lat": 51.5113695,
-      "lon": -0.1360059
+      "lat": 51.513031,
+      "lon": -0.1307286
      },
      {
-      "n": "Imad’s Syrian Kitchen",
-      "a": "2.14-2.16 Kingly Court, Carnaby Street, London",
+      "n": "Bancone",
+      "a": "39 William IV Street, London",
       "d": {
-       "fr": "Cuisine syrienne généreuse à partager : houmous, falafels et agneau fondant, au dernier étage de Kingly Court. Bib Gourmand du Guide Michelin.",
-       "en": "Generous Syrian sharing food: hummus, falafel and tender lamb, at the top of Kingly Court. Michelin Guide Bib Gourmand.",
-       "nl": "Gulle Syrische deelgerechten: hummus, falafel en mals lamsvlees, boven in Kingly Court. Bib Gourmand in de Michelingids.",
-       "de": "Großzügige syrische Gerichte zum Teilen: Hummus, Falafel und zartes Lamm, ganz oben im Kingly Court. Bib Gourmand im Guide Michelin.",
-       "es": "Generosa cocina siria para compartir: hummus, falafel y cordero tierno, en lo alto de Kingly Court. Bib Gourmand de la Guía Michelin."
+       "fr": "Pâtes fraîches italiennes près de Trafalgar Square, cuisine ouverte. Bib Gourmand du Guide Michelin. Ouvert tous les jours.",
+       "en": "Fresh Italian pasta near Trafalgar Square, with an open kitchen. Michelin Guide Bib Gourmand. Open every day.",
+       "nl": "Verse Italiaanse pasta vlak bij Trafalgar Square, open keuken. Bib Gourmand in de Michelingids. Elke dag open.",
+       "de": "Frische italienische Pasta nahe Trafalgar Square, offene Küche. Bib Gourmand im Guide Michelin. Täglich geöffnet.",
+       "es": "Pasta fresca italiana cerca de Trafalgar Square, con cocina abierta. Bib Gourmand de la Guía Michelin. Abierto todos los días."
       },
-      "lat": 51.5125388,
-      "lon": -0.1387052
-     }
-    ]
-   ],
-   [
-    "Westminster, South Bank",
-    [
-     {
-      "n": "Anchor & Hope",
-      "a": "36 The Cut, London",
-      "d": {
-       "fr": "Pub animé près du théâtre Young Vic, avec une cuisine britannique rustique et copieuse. Sélection du Guide Michelin.",
-       "en": "Lively pub near the Young Vic theatre, serving rustic, hearty British cooking. Michelin Guide selection.",
-       "nl": "Levendige pub vlak bij het Young Vic-theater, met rustieke, stevige Britse keuken. Selectie van de Michelingids.",
-       "de": "Lebhafter Pub beim Young Vic Theatre mit rustikaler, herzhafter britischer Küche. Auswahl des Guide Michelin.",
-       "es": "Pub animado junto al teatro Young Vic, con cocina británica rústica y abundante. Selección de la Guía Michelin."
-      },
-      "lat": 51.5034152,
-      "lon": -0.1066414
+      "lat": 51.5095405,
+      "lon": -0.1264864
      },
      {
-      "n": "Lasdun",
-      "a": "National Theatre, Upper Ground, London",
+      "n": "The Barbary",
+      "a": "16 Neal’s Yard, London",
       "d": {
-       "fr": "Brasserie du National Theatre, dans un décor de béton brut : cuisine britannique de saison et tourtes à partager. Sélection du Guide Michelin. Fermé dimanche.",
-       "en": "The National Theatre’s brasserie, amid raw concrete: seasonal British cooking and pies to share. Michelin Guide selection. Closed Sunday.",
-       "nl": "Brasserie van het National Theatre, tussen ruw beton: Britse seizoenskeuken en pasteien om te delen. Selectie van de Michelingids. Gesloten op zondag.",
-       "de": "Brasserie des National Theatre inmitten von Sichtbeton: saisonale britische Küche und Pies zum Teilen. Auswahl des Guide Michelin. Sonntag geschlossen.",
-       "es": "Brasserie del National Theatre, entre hormigón visto: cocina británica de temporada y pasteles salados para compartir. Selección de la Guía Michelin. Cerrado el domingo."
+       "fr": "Petit comptoir d’Afrique du Nord et de Méditerranée, cuissons au grill et au tandoor. Bib Gourmand du Guide Michelin. Ouvert tous les jours.",
+       "en": "Small North African and Mediterranean counter, cooking over the grill and in the tandoor. Michelin Guide Bib Gourmand. Open every day.",
+       "nl": "Kleine Noord-Afrikaanse en mediterrane toog, bereid op de grill en in de tandoor. Bib Gourmand in de Michelingids. Elke dag open.",
+       "de": "Kleiner nordafrikanisch-mediterraner Tresen, Gerichte vom Grill und aus dem Tandoor. Bib Gourmand im Guide Michelin. Täglich geöffnet.",
+       "es": "Pequeña barra norteafricana y mediterránea, cocina a la parrilla y en tandoor. Bib Gourmand de la Guía Michelin. Abierto todos los días."
       },
-      "lat": 51.50687,
-      "lon": -0.11409
+      "lat": 51.51455,
+      "lon": -0.12632
      },
      {
-      "n": "The Cinnamon Club",
-      "a": "30-32 Great Smith Street, London",
+      "n": "Donia",
+      "a": "Kingly Court, Carnaby Street, London",
       "d": {
-       "fr": "Cuisine indienne contemporaine parmi les livres de l’ancienne bibliothèque de Westminster. Une table chic.",
-       "en": "Contemporary Indian cooking among the books of the old Westminster library. A smart address.",
-       "nl": "Hedendaagse Indiase keuken tussen de boeken van de oude bibliotheek van Westminster. Een chique adres.",
-       "de": "Moderne indische Küche zwischen den Büchern der alten Bibliothek von Westminster. Eine schicke Adresse.",
-       "es": "Cocina india contemporánea entre los libros de la antigua biblioteca de Westminster. Un lugar elegante."
+       "fr": "Cuisine philippine au dernier étage de Kingly Court, à Soho : adobo, poulet inasal. Bib Gourmand du Guide Michelin. Fermé le lundi.",
+       "en": "Filipino cooking on the top floor of Kingly Court in Soho: adobo, chicken inasal. Michelin Guide Bib Gourmand. Closed on Monday.",
+       "nl": "Filipijnse keuken op de bovenste verdieping van Kingly Court in Soho: adobo, kip inasal. Bib Gourmand in de Michelingids. Gesloten op maandag.",
+       "de": "Philippinische Küche im obersten Stock von Kingly Court in Soho: Adobo, Hähnchen Inasal. Bib Gourmand im Guide Michelin. Montags geschlossen.",
+       "es": "Cocina filipina en la última planta de Kingly Court, en Soho: adobo, pollo inasal. Bib Gourmand de la Guía Michelin. Cierra el lunes."
       },
-      "lat": null,
-      "lon": null
+      "lat": 51.5127563,
+      "lon": -0.1387825
      }
     ]
    ],
@@ -83,43 +65,30 @@
     "City, Shoreditch",
     [
      {
-      "n": "St. JOHN Bread and Wine",
-      "a": "94-96 Commercial Street, London",
+      "n": "Singburi",
+      "a": "185-186 Shoreditch High Street, London",
       "d": {
-       "fr": "Cuisine britannique de saison à partager, abats compris, et madeleines cuites à la commande. Bib Gourmand du Guide Michelin.",
-       "en": "Seasonal British sharing plates, nose-to-tail cuts included, and madeleines baked to order. Michelin Guide Bib Gourmand.",
-       "nl": "Britse seizoensgerechten om te delen, ook met orgaanvlees, en versgebakken madeleines. Bib Gourmand in de Michelingids.",
-       "de": "Saisonale britische Teller zum Teilen, auch mit Innereien, dazu frisch gebackene Madeleines. Bib Gourmand im Guide Michelin.",
-       "es": "Platos británicos de temporada para compartir, casquería incluida, y magdalenas francesas recién horneadas. Bib Gourmand de la Guía Michelin."
+       "fr": "Assiettes thaïes à partager à Shoreditch, dans la cour de Montacute Yards. Bib Gourmand du Guide Michelin. Fermé le lundi.",
+       "en": "Thai sharing plates in Shoreditch, in the Montacute Yards courtyard. Michelin Guide Bib Gourmand. Closed on Monday.",
+       "nl": "Thaise gerechten om te delen in Shoreditch, op de binnenplaats van Montacute Yards. Bib Gourmand in de Michelingids. Gesloten op maandag.",
+       "de": "Thailändische Teller zum Teilen in Shoreditch, im Hof von Montacute Yards. Bib Gourmand im Guide Michelin. Montags geschlossen.",
+       "es": "Platos tailandeses para compartir en Shoreditch, en el patio de Montacute Yards. Bib Gourmand de la Guía Michelin. Cierra el lunes."
       },
-      "lat": 51.5196914,
-      "lon": -0.0743226
+      "lat": 51.5243654,
+      "lon": -0.0783802
      },
      {
-      "n": "Smokestak",
-      "a": "35 Sclater Street, London",
+      "n": "Brutto",
+      "a": "35-37 Greenhill Rents, London",
       "d": {
-       "fr": "Barbecue décontracté près de Brick Lane, connu pour sa poitrine de bœuf fumée toute la nuit. Bib Gourmand du Guide Michelin.",
-       "en": "Laid-back barbecue near Brick Lane, known for beef brisket smoked overnight. Michelin Guide Bib Gourmand.",
-       "nl": "Ongedwongen barbecue vlak bij Brick Lane, bekend om zijn runderborst die een nacht lang wordt gerookt. Bib Gourmand in de Michelingids.",
-       "de": "Lockeres Barbecue nahe der Brick Lane, bekannt für über Nacht geräucherte Rinderbrust. Bib Gourmand im Guide Michelin.",
-       "es": "Barbacoa informal cerca de Brick Lane, conocida por su pecho de ternera ahumado toda la noche. Bib Gourmand de la Guía Michelin."
+       "fr": "Trattoria florentine animée à Clerkenwell, près de Smithfield. Bib Gourmand du Guide Michelin. Fermé le dimanche.",
+       "en": "Lively Florentine-style trattoria in Clerkenwell, near Smithfield. Michelin Guide Bib Gourmand. Closed on Sunday.",
+       "nl": "Levendige Florentijnse trattoria in Clerkenwell, vlak bij Smithfield. Bib Gourmand in de Michelingids. Gesloten op zondag.",
+       "de": "Lebhafte Trattoria nach Florentiner Art in Clerkenwell, nahe Smithfield. Bib Gourmand im Guide Michelin. Sonntags geschlossen.",
+       "es": "Animada trattoria de estilo florentino en Clerkenwell, cerca de Smithfield. Bib Gourmand de la Guía Michelin. Cierra el domingo."
       },
-      "lat": 51.5236675,
-      "lon": -0.072901
-     },
-     {
-      "n": "Gunpowder Spitalfields",
-      "a": "11 White’s Row, London",
-      "d": {
-       "fr": "Petite salle indienne pleine de vie : assiettes à partager inspirées de recettes familiales, à prix doux. Bib Gourmand du Guide Michelin. Fermé dimanche.",
-       "en": "Small, buzzing Indian dining room: sharing plates inspired by family recipes, at gentle prices. Michelin Guide Bib Gourmand. Closed Sunday.",
-       "nl": "Klein, bruisend Indiaas restaurant: deelgerechten naar familierecepten, zacht geprijsd. Bib Gourmand in de Michelingids. Gesloten op zondag.",
-       "de": "Kleines, lebhaftes indisches Lokal: Teller zum Teilen nach Familienrezepten, zu günstigen Preisen. Bib Gourmand im Guide Michelin. Sonntag geschlossen.",
-       "es": "Pequeño y animado comedor indio: platos para compartir inspirados en recetas familiares, a buen precio. Bib Gourmand de la Guía Michelin. Cerrado el domingo."
-      },
-      "lat": 51.5182811,
-      "lon": -0.0747543
+      "lat": 51.5198579,
+      "lon": -0.1024475
      }
     ]
    ],
@@ -127,87 +96,30 @@
     "Southwark, Bankside",
     [
      {
-      "n": "Padella",
-      "a": "6 Southwark Street, London",
+      "n": "AGORA",
+      "a": "4 Bedale Street, London",
       "d": {
-       "fr": "Pâtes fraîches faites chaque matin, à petit prix, au bord de Borough Market. Venez tôt : la file est virtuelle. Bib Gourmand du Guide Michelin.",
-       "en": "Fresh pasta made every morning, at low prices, beside Borough Market. Come early to join the virtual queue. Michelin Guide Bib Gourmand.",
-       "nl": "Verse pasta, elke ochtend gemaakt en goedkoop, naast Borough Market. Kom vroeg voor de virtuele wachtrij. Bib Gourmand in de Michelingids.",
-       "de": "Jeden Morgen frisch gemachte Pasta zu kleinen Preisen, direkt am Borough Market. Früh kommen: Die Warteschlange ist virtuell. Bib Gourmand im Guide Michelin.",
-       "es": "Pasta fresca hecha cada mañana, a buen precio, junto a Borough Market. Ven pronto: la cola es virtual. Bib Gourmand de la Guía Michelin."
+       "fr": "Bar à souvlaki grec au bord de Borough Market : porc rôti lentement, pains gonflés. Bib Gourmand du Guide Michelin. Ouvert tous les jours.",
+       "en": "Greek souvlaki bar by Borough Market: slow-roast pork and puffy flatbreads. Michelin Guide Bib Gourmand. Open every day.",
+       "nl": "Griekse souvlakibar aan Borough Market: langzaam gegaard varkensvlees en luchtige platbroden. Bib Gourmand in de Michelingids. Elke dag open.",
+       "de": "Griechische Souvlaki-Bar am Borough Market: langsam gegartes Schwein, luftige Fladenbrote. Bib Gourmand im Guide Michelin. Täglich geöffnet.",
+       "es": "Bar griego de souvlaki junto a Borough Market: cerdo asado lentamente y panes planos. Bib Gourmand de la Guía Michelin. Abierto todos los días."
       },
-      "lat": 51.505121,
-      "lon": -0.0898596
+      "lat": 51.5053592,
+      "lon": -0.0899108
      },
      {
-      "n": "Kolae",
-      "a": "6 Park Street, London",
+      "n": "Kruk",
+      "a": "213 Blenheim Grove, London",
       "d": {
-       "fr": "Cuisine du sud de la Thaïlande près de Borough Market : currys et petits plats à partager, menu végane possible. Bib Gourmand du Guide Michelin.",
-       "en": "Southern Thai cooking near Borough Market: curries and small plates to share, with a vegan set menu. Michelin Guide Bib Gourmand.",
-       "nl": "Zuid-Thaise keuken vlak bij Borough Market: curry’s en kleine deelgerechten, ook een veganistisch menu. Bib Gourmand in de Michelingids.",
-       "de": "Südthailändische Küche nahe Borough Market: Currys und kleine Teller zum Teilen, auch als veganes Menü. Bib Gourmand im Guide Michelin.",
-       "es": "Cocina del sur de Tailandia cerca de Borough Market: currys y platillos para compartir, con menú vegano. Bib Gourmand de la Guía Michelin."
+       "fr": "Cuisine thaïe sous une arche de chemin de fer à Peckham, chaque plat existe en version végétarienne. Bib Gourmand du Guide Michelin. Fermé lundi et mardi.",
+       "en": "Thai cooking under a railway arch in Peckham; every dish has a vegetarian version. Michelin Guide Bib Gourmand. Closed Monday and Tuesday.",
+       "nl": "Thaise keuken onder een spoorboog in Peckham; elk gerecht bestaat ook vegetarisch. Bib Gourmand in de Michelingids. Gesloten op maandag en dinsdag.",
+       "de": "Thailändische Küche unter einem Bahnbogen in Peckham; jedes Gericht gibt es auch vegetarisch. Bib Gourmand im Guide Michelin. Montag und Dienstag geschlossen.",
+       "es": "Cocina tailandesa bajo un arco ferroviario en Peckham; cada plato tiene versión vegetariana. Bib Gourmand de la Guía Michelin. Cierra lunes y martes."
       },
-      "lat": 51.5054308,
-      "lon": -0.091596
-     },
-     {
-      "n": "Akara",
-      "a": "Arch 208, 18 Stoney Street, London",
-      "d": {
-       "fr": "Saveurs d’Afrique de l’Ouest et du Brésil sous les arches : goûtez l’akara, beignet de haricots garni. Bib Gourmand du Guide Michelin.",
-       "en": "West African and Brazilian flavours under the arches: try the akara, a filled black-eyed pea fritter. Michelin Guide Bib Gourmand.",
-       "nl": "West-Afrikaanse en Braziliaanse smaken onder de spoorbogen: proef de akara, een gevulde bonenbeignet. Bib Gourmand in de Michelingids.",
-       "de": "Westafrikanische und brasilianische Aromen unter den Bahnbögen: Probieren Sie Akara, gefüllte Bohnenkrapfen. Bib Gourmand im Guide Michelin.",
-       "es": "Sabores de África Occidental y Brasil bajo los arcos: prueba el akara, un buñuelo de alubias relleno. Bib Gourmand de la Guía Michelin."
-      },
-      "lat": 51.5067203,
-      "lon": -0.0915221
-     }
-    ]
-   ],
-   [
-    "Kensington, Chelsea, Hyde Park",
-    [
-     {
-      "n": "Josephine Bouchon",
-      "a": "315 Fulham Road, London",
-      "d": {
-       "fr": "Bouchon lyonnais animé à Chelsea : vol-au-vent, grenouilles et plat du jour à prix raisonnable. Bib Gourmand du Guide Michelin.",
-       "en": "Lively Lyon-style bistro in Chelsea: vol-au-vent, frogs’ legs and a good-value dish of the day. Michelin Guide Bib Gourmand.",
-       "nl": "Levendige bouchon uit Lyon in Chelsea: vol-au-vent, kikkerbilletjes en een betaalbare dagschotel. Bib Gourmand in de Michelingids.",
-       "de": "Lebhaftes Lyoner Bistro in Chelsea: Vol-au-vent, Froschschenkel und ein preiswertes Tagesgericht. Bib Gourmand im Guide Michelin.",
-       "es": "Animado bistró lionés en Chelsea: vol-au-vent, ancas de rana y plato del día a buen precio. Bib Gourmand de la Guía Michelin."
-      },
-      "lat": 51.4866083,
-      "lon": -0.1795928
-     },
-     {
-      "n": "The Sea, The Sea",
-      "a": "243 Pavilion Road, London",
-      "d": {
-       "fr": "Poissonnerie et petite salle intime : poissons crus, marinés ou cuisinés, selon l’arrivage du jour. Sélection du Guide Michelin.",
-       "en": "Fishmonger and intimate dining room: raw, cured or cooked fish, changing daily. Michelin Guide selection.",
-       "nl": "Viswinkel met intieme eetzaal: rauwe, gepekelde of bereide vis, elke dag anders. Selectie van de Michelingids.",
-       "de": "Fischgeschäft mit kleinem Gastraum: Fisch roh, gebeizt oder gekocht, täglich wechselnd. Auswahl des Guide Michelin.",
-       "es": "Pescadería con comedor íntimo: pescado crudo, curado o cocinado, distinto cada día. Selección de la Guía Michelin."
-      },
-      "lat": 51.493592,
-      "lon": -0.158729
-     },
-     {
-      "n": "The Chalk Freehouse",
-      "a": "27 Tryon Street, London",
-      "d": {
-       "fr": "Pub gourmand moderne aux accents britanniques ; gardez une place pour le dessert inspiré du Chelsea bun. Sélection du Guide Michelin.",
-       "en": "Modern dining pub with a British accent; save room for the dessert based on a Chelsea bun. Michelin Guide selection.",
-       "nl": "Moderne eetpub met Britse inslag; hou plaats voor het dessert geïnspireerd op de Chelsea bun. Selectie van de Michelingids.",
-       "de": "Moderner Gastropub mit britischer Note; lassen Sie Platz für das Dessert nach Art des Chelsea Bun. Auswahl des Guide Michelin.",
-       "es": "Pub gastronómico moderno de acento británico; deja sitio para el postre inspirado en el Chelsea bun. Selección de la Guía Michelin."
-      },
-      "lat": null,
-      "lon": null
+      "lat": 51.4694266,
+      "lon": -0.0699761
      }
     ]
    ],
@@ -215,30 +127,30 @@
     "Camden, King’s Cross, Bloomsbury",
     [
      {
-      "n": "Honey & Co",
-      "a": "54 Lamb’s Conduit Street, London",
+      "n": "Elsa",
+      "a": "10 Charlotte Street, London",
       "d": {
-       "fr": "Cuisine du Moyen-Orient à Bloomsbury, dans des salles claires : houmous, tajines et assiettes à partager. Sélection du Guide Michelin. Fermé dimanche.",
-       "en": "Middle Eastern cooking in bright Bloomsbury rooms: hummus, tagines and sharing plates. Michelin Guide selection. Closed Sunday.",
-       "nl": "Keuken uit het Midden-Oosten in lichte zalen in Bloomsbury: hummus, tajines en deelgerechten. Selectie van de Michelingids. Gesloten op zondag.",
-       "de": "Nahöstliche Küche in hellen Räumen in Bloomsbury: Hummus, Tajines und Teller zum Teilen. Auswahl des Guide Michelin. Sonntag geschlossen.",
-       "es": "Cocina de Oriente Medio en luminosas salas de Bloomsbury: hummus, tajines y platos para compartir. Selección de la Guía Michelin. Cerrado el domingo."
+       "fr": "Bistrot français aux accents alsaciens à Fitzrovia : terrine, baeckeoffe. Bib Gourmand du Guide Michelin. Fermé dimanche et lundi.",
+       "en": "French bistro with an Alsatian touch in Fitzrovia: terrine, baeckeoffe. Michelin Guide Bib Gourmand. Closed Sunday and Monday.",
+       "nl": "Franse bistro met Elzasser toets in Fitzrovia: terrine, baeckeoffe. Bib Gourmand in de Michelingids. Gesloten op zondag en maandag.",
+       "de": "Französisches Bistro mit elsässischer Note in Fitzrovia: Terrine, Baeckeoffe. Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen.",
+       "es": "Bistró francés de acento alsaciano en Fitzrovia: terrina, baeckeoffe. Bib Gourmand de la Guía Michelin. Cierra domingo y lunes."
       },
-      "lat": 51.5219433,
-      "lon": -0.1184051
+      "lat": 51.518392,
+      "lon": -0.134394
      },
      {
-      "n": "Tamila King’s Cross",
-      "a": "8 Caledonian Road, London",
+      "n": "Plaza Khao Gaeng",
+      "a": "103-105 New Oxford Street, London",
       "d": {
-       "fr": "Adresse indienne décontractée près de la gare : dosas, currys et rotis, avec un bon choix végétarien.",
-       "en": "Relaxed Indian spot near the station: dosas, curries and rotis, with plenty for vegetarians.",
-       "nl": "Ongedwongen Indiaas adres vlak bij het station: dosa’s, curry’s en roti’s, met veel vegetarische keuze.",
-       "de": "Entspanntes indisches Lokal nahe dem Bahnhof: Dosas, Currys und Rotis, mit viel Auswahl für Vegetarier.",
-       "es": "Local indio informal junto a la estación: dosas, currys y rotis, con buena oferta vegetariana."
+       "fr": "Currys du sud de la Thaïlande dans l’Arcade Food Hall, près du British Museum. Bib Gourmand du Guide Michelin. Ouvert tous les jours.",
+       "en": "Southern Thai curries in the Arcade Food Hall, near the British Museum. Michelin Guide Bib Gourmand. Open every day.",
+       "nl": "Zuid-Thaise curry’s in de Arcade Food Hall, vlak bij het British Museum. Bib Gourmand in de Michelingids. Elke dag open.",
+       "de": "Südthailändische Currys in der Arcade Food Hall, nahe dem British Museum. Bib Gourmand im Guide Michelin. Täglich geöffnet.",
+       "es": "Currys del sur de Tailandia en el Arcade Food Hall, cerca del British Museum. Bib Gourmand de la Guía Michelin. Abierto todos los días."
       },
-      "lat": null,
-      "lon": null
+      "lat": 51.516414,
+      "lon": -0.1290631
      }
     ]
    ],
@@ -246,74 +158,43 @@
     "Stratford, Hackney",
     [
      {
-      "n": "Miga",
-      "a": "1 Mare Street, London",
+      "n": "Calong",
+      "a": "35 Stoke Newington Church Street, London",
       "d": {
-       "fr": "Restaurant coréen familial : le père en cuisine ouverte, les enfants en salle, et des plats modernes à partager. Bib Gourmand du Guide Michelin. Fermé lundi.",
-       "en": "Family-run Korean: father in the open kitchen, the younger generation out front, and modern dishes to share. Michelin Guide Bib Gourmand. Closed Monday.",
-       "nl": "Koreaans familierestaurant: vader in de open keuken, de kinderen in de zaal, en moderne deelgerechten. Bib Gourmand in de Michelingids. Gesloten op maandag.",
-       "de": "Koreanischer Familienbetrieb: der Vater in der offenen Küche, die Kinder im Service, moderne Gerichte zum Teilen. Bib Gourmand im Guide Michelin. Montag geschlossen.",
-       "es": "Restaurante coreano familiar: el padre en la cocina abierta, los hijos en la sala y platos modernos para compartir. Bib Gourmand de la Guía Michelin. Cerrado el lunes."
+       "fr": "Bistrot de Stoke Newington mêlant cuisine européenne et saveurs coréennes, poulet frit maison. Bib Gourmand du Guide Michelin. Fermé lundi et mardi.",
+       "en": "Stoke Newington bistro blending European cooking with Korean flavours, house fried chicken. Michelin Guide Bib Gourmand. Closed Monday and Tuesday.",
+       "nl": "Bistro in Stoke Newington dat Europese keuken met Koreaanse smaken mengt, huisgemaakte gefrituurde kip. Bib Gourmand in de Michelingids. Gesloten op maandag en dinsdag.",
+       "de": "Bistro in Stoke Newington: europäische Küche mit koreanischen Aromen, hausgemachtes Backhähnchen. Bib Gourmand im Guide Michelin. Montag und Dienstag geschlossen.",
+       "es": "Bistró de Stoke Newington que mezcla cocina europea y sabores coreanos, pollo frito de la casa. Bib Gourmand de la Guía Michelin. Cierra lunes y martes."
       },
-      "lat": 51.5345354,
-      "lon": -0.0576208
+      "lat": 51.5620668,
+      "lon": -0.0753518
      },
      {
-      "n": "Mambow",
-      "a": "78 Lower Clapton Road, London",
+      "n": "Oren",
+      "a": "89 Shacklewell Lane, London",
       "d": {
-       "fr": "Recettes malaisiennes de famille et vins nature à Clapton, sur une carte qui change souvent. Bib Gourmand du Guide Michelin. Fermé dimanche, lundi et mardi.",
-       "en": "Malaysian family recipes and natural wines in Clapton, on a menu that changes often. Michelin Guide Bib Gourmand. Closed Sunday to Tuesday.",
-       "nl": "Maleisische familierecepten en natuurwijnen in Clapton, met een kaart die vaak wisselt. Bib Gourmand in de Michelingids. Gesloten van zondag tot dinsdag.",
-       "de": "Malaysische Familienrezepte und Naturweine in Clapton, auf einer oft wechselnden Karte. Bib Gourmand im Guide Michelin. Sonntag bis Dienstag geschlossen.",
-       "es": "Recetas familiares malasias y vinos naturales en Clapton, con una carta que cambia a menudo. Bib Gourmand de la Guía Michelin. Cerrado de domingo a martes."
+       "fr": "Assiettes méditerranéennes et orientales cuites au charbon à Dalston, pain cuit sur la pierre. Bib Gourmand du Guide Michelin. Fermé le lundi.",
+       "en": "Mediterranean and Middle Eastern plates cooked over charcoal in Dalston, stone-baked bread. Michelin Guide Bib Gourmand. Closed on Monday.",
+       "nl": "Mediterrane en Midden-Oosterse gerechten op houtskool in Dalston, brood van de steen. Bib Gourmand in de Michelingids. Gesloten op maandag.",
+       "de": "Mediterrane und nahöstliche Gerichte über Holzkohle in Dalston, Brot vom Stein. Bib Gourmand im Guide Michelin. Montags geschlossen.",
+       "es": "Platos mediterráneos y de Oriente Medio a la brasa en Dalston, pan cocido en piedra. Bib Gourmand de la Guía Michelin. Cierra el lunes."
       },
-      "lat": 51.5528237,
-      "lon": -0.0527759
+      "lat": 51.5528693,
+      "lon": -0.0702987
      },
      {
-      "n": "Cafe Cecilia",
-      "a": "Canal Place, 32 Andrews Road, London",
+      "n": "Cadet",
+      "a": "57 Newington Green, London",
       "d": {
-       "fr": "Salle lumineuse et cuisine de saison sans chichis ; le pain à la Guinness est la signature. Sélection du Guide Michelin. Fermé lundi et mardi.",
-       "en": "Bright dining room and unfussy seasonal cooking; Guinness bread is the signature. Michelin Guide selection. Closed Monday and Tuesday.",
-       "nl": "Lichte zaal en seizoenskeuken zonder poespas; het Guinnessbrood is de specialiteit. Selectie van de Michelingids. Gesloten op maandag en dinsdag.",
-       "de": "Heller Gastraum und schnörkellose Saisonküche; das Guinness-Brot ist das Markenzeichen. Auswahl des Guide Michelin. Montag und Dienstag geschlossen.",
-       "es": "Sala luminosa y cocina de temporada sin florituras; el pan de Guinness es la especialidad. Selección de la Guía Michelin. Cerrado lunes y martes."
+       "fr": "Petit bar à vins et charcuterie à Newington Green, ardoise plus fournie du jeudi au dimanche. Bib Gourmand du Guide Michelin. Fermé le lundi.",
+       "en": "Small wine bar and charcuterie on Newington Green, with a fuller blackboard Thursday to Sunday. Michelin Guide Bib Gourmand. Closed on Monday.",
+       "nl": "Kleine wijnbar met charcuterie aan Newington Green, uitgebreider krijtbord van donderdag tot zondag. Bib Gourmand in de Michelingids. Gesloten op maandag.",
+       "de": "Kleine Weinbar mit Charcuterie am Newington Green, größere Tafel von Donnerstag bis Sonntag. Bib Gourmand im Guide Michelin. Montags geschlossen.",
+       "es": "Pequeño bar de vinos y embutidos en Newington Green, pizarra más amplia de jueves a domingo. Bib Gourmand de la Guía Michelin. Cierra el lunes."
       },
-      "lat": 51.5343681,
-      "lon": -0.0597475
-     }
-    ]
-   ],
-   [
-    "Greenwich, Docklands",
-    [
-     {
-      "n": "Kinkao",
-      "a": "8-42 St Davids Square, Westferry Road, London",
-      "d": {
-       "fr": "Table thaïe au bord de la Tamise, sur l’Isle of Dogs : ambiance détendue et prix doux.",
-       "en": "Riverside Thai on the Isle of Dogs, with a relaxed mood and gentle prices.",
-       "nl": "Thais restaurant aan de Theems op het Isle of Dogs, met een ontspannen sfeer en zachte prijzen.",
-       "de": "Thai-Restaurant an der Themse auf der Isle of Dogs, entspannt und preiswert.",
-       "es": "Tailandés a orillas del Támesis, en la Isle of Dogs, con ambiente relajado y buenos precios."
-      },
-      "lat": null,
-      "lon": null
-     },
-     {
-      "n": "Amerigo Vespucci",
-      "a": "25 Cabot Square, Mackenzie Walk, London",
-      "d": {
-       "fr": "Italien indépendant de longue date à Canary Wharf : pâtes, viandes et poissons face aux docks.",
-       "en": "Long-standing independent Italian in Canary Wharf: pasta, meat and fish overlooking the docks.",
-       "nl": "Onafhankelijke Italiaan met jarenlange traditie in Canary Wharf: pasta, vlees en vis met zicht op de dokken.",
-       "de": "Alteingesessener, unabhängiger Italiener in Canary Wharf: Pasta, Fleisch und Fisch mit Blick auf die Docks.",
-       "es": "Italiano independiente con larga historia en Canary Wharf: pasta, carne y pescado frente a los muelles."
-      },
-      "lat": null,
-      "lon": null
+      "lat": 51.5512566,
+      "lon": -0.0860171
      }
     ]
    ],
@@ -321,74 +202,30 @@
     "Notting Hill, Kew, Richmond",
     [
      {
-      "n": "Canteen",
-      "a": "310 Portobello Road, London",
+      "n": "Empire Empire",
+      "a": "16 All Saints Road, London",
       "d": {
-       "fr": "Italien simple et savoureux sur Portobello Road, réputé pour ses pâtes maison. Sans réservation. Bib Gourmand du Guide Michelin.",
-       "en": "Simple, flavourful Italian on Portobello Road, known for its homemade pasta. No bookings. Michelin Guide Bib Gourmand.",
-       "nl": "Eenvoudige, smaakvolle Italiaan in Portobello Road, bekend om zijn huisgemaakte pasta. Reserveren kan niet. Bib Gourmand in de Michelingids.",
-       "de": "Schlichter, aromatischer Italiener an der Portobello Road, bekannt für hausgemachte Pasta. Keine Reservierung. Bib Gourmand im Guide Michelin.",
-       "es": "Italiano sencillo y sabroso en Portobello Road, conocido por su pasta casera. Sin reservas. Bib Gourmand de la Guía Michelin."
+       "fr": "Cuisine du Pendjab à Notting Hill dans un décor rétro façon disco : biryani, grillades. Bib Gourmand du Guide Michelin. Ouvert tous les jours.",
+       "en": "Punjabi cooking in Notting Hill with a retro disco feel: biryani, grills. Michelin Guide Bib Gourmand. Open every day.",
+       "nl": "Punjabi keuken in Notting Hill met een retro discosfeer: biryani, grillgerechten. Bib Gourmand in de Michelingids. Elke dag open.",
+       "de": "Punjabi-Küche in Notting Hill im Retro-Disco-Stil: Biryani, Grillgerichte. Bib Gourmand im Guide Michelin. Täglich geöffnet.",
+       "es": "Cocina del Punyab en Notting Hill con aire disco retro: biryani, parrilla. Bib Gourmand de la Guía Michelin. Abierto todos los días."
       },
-      "lat": 51.5210841,
-      "lon": -0.2095293
+      "lat": 51.5180143,
+      "lon": -0.2036855
      },
      {
-      "n": "The Pelican",
-      "a": "45 All Saints Road, London",
+      "n": "The Hero",
+      "a": "55 Shirland Road, London",
       "d": {
-       "fr": "Pub victorien rénové à Notting Hill : cuisine britannique franche, tourtes et viandes. Mieux vaut réserver. Bib Gourmand du Guide Michelin.",
-       "en": "Revamped Victorian pub in Notting Hill: honest British cooking, pies and meats. Best to book. Michelin Guide Bib Gourmand.",
-       "nl": "Gerenoveerde victoriaanse pub in Notting Hill: eerlijke Britse keuken, pasteien en vlees. Reserveren aangeraden. Bib Gourmand in de Michelingids.",
-       "de": "Renovierter viktorianischer Pub in Notting Hill: ehrliche britische Küche, Pies und Fleisch. Reservierung empfohlen. Bib Gourmand im Guide Michelin.",
-       "es": "Pub victoriano renovado en Notting Hill: cocina británica sincera, pasteles salados y carnes. Mejor reservar. Bib Gourmand de la Guía Michelin."
+       "fr": "Pub restauré sur deux étages à Maida Vale, plats de pub traditionnels. Bib Gourmand du Guide Michelin. Ouvert tous les jours.",
+       "en": "Restored two-floor pub in Maida Vale serving traditional pub dishes. Michelin Guide Bib Gourmand. Open every day.",
+       "nl": "Gerestaureerde pub op twee verdiepingen in Maida Vale, traditionele pubgerechten. Bib Gourmand in de Michelingids. Elke dag open.",
+       "de": "Restaurierter Pub auf zwei Etagen in Maida Vale, traditionelle Pub-Gerichte. Bib Gourmand im Guide Michelin. Täglich geöffnet.",
+       "es": "Pub restaurado de dos plantas en Maida Vale, con platos de pub tradicionales. Bib Gourmand de la Guía Michelin. Abierto todos los días."
       },
-      "lat": 51.5188298,
-      "lon": -0.2046482
-     },
-     {
-      "n": "Mignonette",
-      "a": "109 Kew Road, London",
-      "d": {
-       "fr": "Bistrot français de quartier à Richmond, avec pain maison et menu du midi avantageux. Bib Gourmand du Guide Michelin. Fermé lundi.",
-       "en": "Neighbourhood French bistro in Richmond, with homemade bread and a good-value lunch menu. Michelin Guide Bib Gourmand. Closed Monday.",
-       "nl": "Franse buurtbistro in Richmond, met huisgebakken brood en een voordelig lunchmenu. Bib Gourmand in de Michelingids. Gesloten op maandag.",
-       "de": "Französisches Nachbarschaftsbistro in Richmond mit hausgemachtem Brot und günstigem Mittagsmenü. Bib Gourmand im Guide Michelin. Montag geschlossen.",
-       "es": "Bistró francés de barrio en Richmond, con pan casero y menú de mediodía a buen precio. Bib Gourmand de la Guía Michelin. Cerrado el lunes."
-      },
-      "lat": 51.4653019,
-      "lon": -0.2994571
-     }
-    ]
-   ],
-   [
-    "Wembley",
-    [
-     {
-      "n": "Masalchi by Atul Kochhar",
-      "a": "2 Wembley Park Boulevard, London",
-      "d": {
-       "fr": "Street food de toute l’Inde, en petites assiettes à partager, à deux pas du stade.",
-       "en": "Street food from across India, in small plates to share, a short walk from the stadium.",
-       "nl": "Streetfood uit heel India, in kleine deelgerechten, op een boogscheut van het stadion.",
-       "de": "Streetfood aus ganz Indien, als kleine Teller zum Teilen, nur wenige Schritte vom Stadion.",
-       "es": "Comida callejera de toda la India, en platillos para compartir, a un paso del estadio."
-      },
-      "lat": 51.558384,
-      "lon": -0.280369
-     },
-     {
-      "n": "Asher’s Africana",
-      "a": "224 Ealing Road, London",
-      "d": {
-       "fr": "Cantine gujaratie sans façon : thalis, currys réconfortants et rotis. Prévoyez des espèces.",
-       "en": "No-frills Gujarati canteen: thalis, comforting curries and rotis. Bring cash.",
-       "nl": "Eenvoudige Gujarati-kantine: thali’s, hartverwarmende curry’s en roti’s. Neem cash mee.",
-       "de": "Schlichte Gujarati-Kantine: Thalis, wohltuende Currys und Rotis. Bargeld mitbringen.",
-       "es": "Sencilla cantina guyaratí: thalis, currys reconfortantes y rotis. Lleva efectivo."
-      },
-      "lat": 51.543979,
-      "lon": -0.297179
+      "lat": 51.5243387,
+      "lon": -0.188812
      }
     ]
    ]

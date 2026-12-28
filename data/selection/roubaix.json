@@ -1,66 +1,9 @@
 {
  "source": "guide lille",
  "manger": {
-  "du": "2026-12-21",
-  "au": "2026-12-27",
+  "du": "2026-12-28",
+  "au": "2027-01-03",
   "Z": [
-   [
-    "Roubaix",
-    [
-     {
-      "n": "Au Café Jean",
-      "a": "230 boulevard Gambetta, Roubaix",
-      "d": {
-       "fr": "Une institution : cuisine maison, carbonade et welsh.",
-       "en": "A local institution: home cooking, carbonade and welsh.",
-       "nl": "Een begrip: huisgemaakte gerechten, stoofvlees en welsh.",
-       "de": "Eine Institution: Hausmannskost, Carbonade und Welsh.",
-       "es": "Toda una institución: cocina casera, carbonade y welsh."
-      },
-      "lat": 50.6927,
-      "lon": 3.18792
-     },
-     {
-      "n": "La Baraka",
-      "a": "20 rue de Sébastopol, Roubaix",
-      "d": {
-       "fr": "Restaurant coopératif : bio, local, plats végétariens, petits prix.",
-       "en": "Cooperative restaurant: organic, local, vegetarian dishes, low prices.",
-       "nl": "Coöperatief restaurant: bio, lokaal, vegetarische gerechten, kleine prijzen.",
-       "de": "Genossenschaftliches Restaurant: bio, regional, vegetarische Gerichte, kleine Preise.",
-       "es": "Restaurante cooperativo: ecológico, local, platos vegetarianos, buenos precios."
-      },
-      "lat": 50.68932,
-      "lon": 3.17071
-     },
-     {
-      "n": "Tocca a té",
-      "a": "135 rue Édouard-Vaillant, Roubaix",
-      "d": {
-       "fr": "Pizzas blanches et rouges, dans un restaurant d’insertion.",
-       "en": "White and red pizzas, in a restaurant that trains people back into work.",
-       "nl": "Witte en rode pizza’s, in een sociaal restaurant.",
-       "de": "Weiße und rote Pizzen in einem sozialen Restaurant.",
-       "es": "Pizzas blancas y rojas, en un restaurante de inserción laboral."
-      },
-      "lat": 50.673971,
-      "lon": 3.173884
-     },
-     {
-      "n": "La Palmeraie",
-      "a": "29 boulevard du Général-de-Gaulle, Roubaix",
-      "d": {
-       "fr": "Cuisine marocaine : couscous et tajines.",
-       "en": "Moroccan cooking: couscous and tagines.",
-       "nl": "Marokkaanse keuken: couscous en tajines.",
-       "de": "Marokkanische Küche: Couscous und Tajines.",
-       "es": "Cocina marroquí: cuscús y tajines."
-      },
-      "lat": 50.68649,
-      "lon": 3.17411
-     }
-    ]
-   ],
    [
     "Croix",
     [
@@ -68,115 +11,14 @@
       "n": "Arborescence",
       "a": "76 rue de la Gare, Croix",
       "d": {
-       "fr": "Cuisine créative. Une étoile au Guide Michelin. Fermé lundi et mardi.",
-       "en": "Creative cooking. One Michelin star. Closed Monday and Tuesday.",
-       "nl": "Creatieve keuken. Eén Michelinster. Gesloten op maandag en dinsdag.",
-       "de": "Kreative Küche. Ein Michelin-Stern. Montag und Dienstag geschlossen.",
-       "es": "Cocina creativa. Una estrella Michelin. Cerrado lunes y martes."
+       "fr": "Cuisine créative et locale, pour une grande occasion. Une étoile au Guide Michelin. Fermé le lundi et le mardi.",
+       "en": "Creative cooking built on local produce, for a special occasion. One star in the Michelin Guide. Closed on Mondays and Tuesdays.",
+       "nl": "Creatieve keuken met lokale producten, voor een bijzondere gelegenheid. Eén ster in de Michelingids. Gesloten op maandag en dinsdag.",
+       "de": "Kreative Küche mit regionalen Produkten, für besondere Anlässe. Ein Stern im Guide Michelin. Montags und dienstags geschlossen.",
+       "es": "Cocina creativa con producto local, para una ocasión especial. Una estrella en la Guía Michelin. Cierra lunes y martes."
       },
-      "lat": 50.67692,
-      "lon": 3.14182
-     },
-     {
-      "n": "Au 52",
-      "a": "4 rue du Professeur-Perrin, Croix",
-      "d": {
-       "fr": "Pizzas au feu de bois, pâtes et burgers. Fermé le dimanche.",
-       "en": "Wood-fired pizzas, pasta and burgers. Closed Sunday.",
-       "nl": "Pizza’s uit de houtoven, pasta en burgers. Gesloten op zondag.",
-       "de": "Holzofenpizza, Pasta und Burger. Sonntag geschlossen.",
-       "es": "Pizzas al horno de leña, pasta y hamburguesas. Cerrado los domingos."
-      },
-      "lat": 50.67388,
-      "lon": 3.14634
-     }
-    ]
-   ],
-   [
-    "Wattrelos",
-    [
-     {
-      "n": "Le Kabylia",
-      "a": "14 rue Henri-Briffaut, Wattrelos",
-      "d": {
-       "fr": "Couscous, tajines et grillades, une institution depuis 1977. Fermé le mardi.",
-       "en": "Couscous, tagines and grills, a local fixture since 1977. Closed Tuesday.",
-       "nl": "Couscous, tajines en grillgerechten, een begrip sinds 1977. Gesloten op dinsdag.",
-       "de": "Couscous, Tajines und Grillgerichte, eine Institution seit 1977. Dienstag geschlossen.",
-       "es": "Cuscús, tajines y parrilla, toda una institución desde 1977. Cerrado los martes."
-      },
-      "lat": 50.70317,
-      "lon": 3.20861
-     },
-     {
-      "n": "Jim Sushi",
-      "a": "45 rue Jean-Jaurès, Wattrelos",
-      "d": {
-       "fr": "Sushis, cuisine japonaise et thaïlandaise.",
-       "en": "Sushi, Japanese and Thai cooking.",
-       "nl": "Sushi, Japanse en Thaise keuken.",
-       "de": "Sushi, japanische und thailändische Küche.",
-       "es": "Sushi, cocina japonesa y tailandesa."
-      },
-      "lat": 50.702604,
-      "lon": 3.217952
-     }
-    ]
-   ],
-   [
-    "Tourcoing",
-    [
-     {
-      "n": "La Baratte",
-      "a": "395 rue du Clinquet, Tourcoing",
-      "d": {
-       "fr": "Cuisine traditionnelle. Sélection du Guide Michelin. Fermé lundi et mardi.",
-       "en": "Traditional cooking. Michelin Guide selection. Closed Monday and Tuesday.",
-       "nl": "Traditionele keuken. Selectie van de Michelingids. Gesloten op maandag en dinsdag.",
-       "de": "Traditionelle Küche. Auswahl des Guide Michelin. Montag und Dienstag geschlossen.",
-       "es": "Cocina tradicional. Selección de la Guía Michelin. Cerrado lunes y martes."
-      },
-      "lat": 50.7257,
-      "lon": 3.12984
-     },
-     {
-      "n": "Les Oliviers",
-      "a": "189 boulevard Gambetta, Tourcoing",
-      "d": {
-       "fr": "Cuisine du Maghreb, dans une ancienne maison de maître. Fermé le lundi.",
-       "en": "North African cooking in a former town mansion. Closed Monday.",
-       "nl": "Noord-Afrikaanse keuken in een voormalig herenhuis. Gesloten op maandag.",
-       "de": "Nordafrikanische Küche in einem ehemaligen Herrenhaus. Montag geschlossen.",
-       "es": "Cocina magrebí en una antigua casa señorial. Cerrado los lunes."
-      },
-      "lat": 50.71185,
-      "lon": 3.15971
-     },
-     {
-      "n": "Le Studio",
-      "a": "7 rue du Haze, Tourcoing",
-      "d": {
-       "fr": "Cuisine française, carte courte et plats maison.",
-       "en": "French cooking, short menu, home-made dishes.",
-       "nl": "Franse keuken, korte kaart en huisgemaakte gerechten.",
-       "de": "Französische Küche, kleine Karte, hausgemachte Gerichte.",
-       "es": "Cocina francesa, carta corta y platos caseros."
-      },
-      "lat": 50.72356,
-      "lon": 3.15849
-     },
-     {
-      "n": "Au Feu de Cèdres",
-      "a": "17 rue Nationale, Tourcoing",
-      "d": {
-       "fr": "Cuisine libanaise : mezzés et grillades. Fermé le dimanche.",
-       "en": "Lebanese cooking: meze and grills. Closed Sunday.",
-       "nl": "Libanese keuken: mezze en grillgerechten. Gesloten op zondag.",
-       "de": "Libanesische Küche: Mezze und Grillgerichte. Sonntag geschlossen.",
-       "es": "Cocina libanesa: mezze y parrilla. Cerrado los domingos."
-      },
-      "lat": 50.723968,
-      "lon": 3.158817
+      "lat": 50.676915,
+      "lon": 3.141823
      }
     ]
    ],
@@ -184,100 +26,43 @@
     "Villeneuve-d'Ascq",
     [
      {
-      "n": "La Table",
-      "a": "237 boulevard de Tournai, Villeneuve-d'Ascq",
+      "n": "Harmonie",
+      "a": "98 avenue de Flandre, Villeneuve-d'Ascq",
       "d": {
-       "fr": "Cuisine française, face au stade Pierre-Mauroy.",
-       "en": "French cooking, opposite the Pierre-Mauroy stadium.",
-       "nl": "Franse keuken, tegenover het Pierre-Mauroystadion.",
-       "de": "Französische Küche, gegenüber dem Stadion Pierre-Mauroy.",
-       "es": "Cocina francesa, frente al estadio Pierre-Mauroy."
+       "fr": "Table créative et raffinée, idéale pour un repas de fête. Une étoile au Guide Michelin. Fermé le dimanche et le lundi.",
+       "en": "Refined, creative cooking, ideal for a festive meal. One star in the Michelin Guide. Closed on Sundays and Mondays.",
+       "nl": "Verfijnde, creatieve keuken, ideaal voor een feestmaal. Eén ster in de Michelingids. Gesloten op zondag en maandag.",
+       "de": "Raffinierte, kreative Küche, ideal für ein festliches Essen. Ein Stern im Guide Michelin. Sonntags und montags geschlossen.",
+       "es": "Cocina creativa y refinada, ideal para una comida festiva. Una estrella en la Guía Michelin. Cierra domingos y lunes."
       },
-      "lat": 50.61262,
-      "lon": 3.13213
+      "lat": 50.664144,
+      "lon": 3.1458716
      },
      {
-      "n": "L’Instant Présent",
-      "a": "270 rue des Fusillés, Villeneuve-d'Ascq",
+      "n": "Pigments",
+      "a": "Musée LaM, 1 allée du Musée, Villeneuve-d'Ascq",
       "d": {
-       "fr": "Bistrot presque tout végétarien, dans une ferme bio. Fermé le dimanche.",
-       "en": "Almost entirely vegetarian bistro on an organic farm. Closed Sunday.",
-       "nl": "Bijna volledig vegetarische bistro op een bioboerderij. Gesloten op zondag.",
-       "de": "Fast rein vegetarisches Bistro auf einem Biohof. Sonntag geschlossen.",
-       "es": "Bistró casi totalmente vegetariano en una granja ecológica. Cerrado los domingos."
+       "fr": "Le restaurant du musée LaM, où Florent Ladeyn sublime les produits du Nord dans un décor épuré. Sélection du Guide Michelin. Fermé le lundi.",
+       "en": "The LaM museum’s restaurant, where Florent Ladeyn showcases northern French produce in a pared-back setting. Selected in the Michelin Guide. Closed on Mondays.",
+       "nl": "Het restaurant van museum LaM, waar Florent Ladeyn Noord-Franse producten in de kijker zet in een sober kader. Selectie van de Michelingids. Gesloten op maandag.",
+       "de": "Restaurant des Museums LaM, in dem Florent Ladeyn Produkte aus Nordfrankreich in schlichtem Rahmen inszeniert. Auswahl des Guide Michelin. Montags geschlossen.",
+       "es": "El restaurante del museo LaM, donde Florent Ladeyn realza los productos del norte en un espacio sobrio. Selección de la Guía Michelin. Cierra los lunes."
       },
-      "lat": 50.60965,
-      "lon": 3.16426
+      "lat": 50.6374866,
+      "lon": 3.1496713
      },
      {
-      "n": "Estaminet Quanta",
-      "a": "7 chemin du Grand-Marais, Villeneuve-d'Ascq",
+      "n": "Bistrot iodé",
+      "a": "73 avenue de Flandre, Villeneuve-d'Ascq",
       "d": {
-       "fr": "Estaminet associatif et lieu culturel. Fermé lundi et samedi.",
-       "en": "Community-run estaminet and arts venue. Closed Monday and Saturday.",
-       "nl": "Estaminet van een vereniging en cultuurplek. Gesloten op maandag en zaterdag.",
-       "de": "Vereinsgeführtes Estaminet und Kulturort. Montag und Samstag geschlossen.",
-       "es": "Estaminet asociativo y espacio cultural. Cerrado lunes y sábado."
+       "fr": "Poissons et fruits de mer selon la pêche du jour, avec une formule midi abordable. Recommandé par Gault&Millau. Fermé le lundi et le mardi.",
+       "en": "Fish and seafood driven by the day’s catch, with a good-value lunch set menu. Recommended by Gault&Millau. Closed on Mondays and Tuesdays.",
+       "nl": "Vis en zeevruchten volgens de vangst van de dag, met een betaalbare lunchformule. Aanbevolen door Gault&Millau. Gesloten op maandag en dinsdag.",
+       "de": "Fisch und Meeresfrüchte je nach Tagesfang, mittags mit günstigem Menü. Empfohlen von Gault&Millau. Montags und dienstags geschlossen.",
+       "es": "Pescado y marisco según la captura del día, con un menú de mediodía asequible. Recomendado por Gault&Millau. Cierra lunes y martes."
       },
-      "lat": 50.6373,
-      "lon": 3.17351
-     },
-     {
-      "n": "L’Avenir",
-      "a": "1 place de la République, Villeneuve-d'Ascq",
-      "d": {
-       "fr": "Brasserie française à petit prix. Fermé le lundi.",
-       "en": "Affordable French brasserie. Closed Monday.",
-       "nl": "Franse brasserie met kleine prijzen. Gesloten op maandag.",
-       "de": "Günstige französische Brasserie. Montag geschlossen.",
-       "es": "Brasserie francesa a buen precio. Cerrado los lunes."
-      },
-      "lat": 50.62639,
-      "lon": 3.15011
-     }
-    ]
-   ],
-   [
-    "Marcq-en-Barœul",
-    [
-     {
-      "n": "Rēpu",
-      "a": "944 avenue de la République, Marcq-en-Barœul",
-      "d": {
-       "fr": "Bib Gourmand du Guide Michelin. Brasserie moderne. Fermé samedi et dimanche.",
-       "en": "Michelin Bib Gourmand. Modern brasserie. Closed Saturday and Sunday.",
-       "nl": "Bib Gourmand van de Michelingids. Moderne brasserie. Gesloten op zaterdag en zondag.",
-       "de": "Bib Gourmand des Guide Michelin. Moderne Brasserie. Samstag und Sonntag geschlossen.",
-       "es": "Bib Gourmand de la Guía Michelin. Brasserie moderna. Cerrado sábado y domingo."
-      },
-      "lat": 50.66236,
-      "lon": 3.09756
-     },
-     {
-      "n": "La Passerelle",
-      "a": "56 rue Raymond-Derain, Marcq-en-Barœul",
-      "d": {
-       "fr": "Bar à vin et bistrot avec terrasse, près de la Marque.",
-       "en": "Wine bar and bistro with a terrace, near the river Marque.",
-       "nl": "Wijnbar en bistro met terras, vlak bij de Marque.",
-       "de": "Weinbar und Bistro mit Terrasse, nahe der Marque.",
-       "es": "Bar de vinos y bistró con terraza, cerca del río Marque."
-      },
-      "lat": 50.674451,
-      "lon": 3.091028
-     },
-     {
-      "n": "Rozó",
-      "a": "34 rue Raymond-Derain, Marcq-en-Barœul",
-      "d": {
-       "fr": "Cuisine créative, dans une ancienne imprimerie. Deux étoiles au Guide Michelin. Fermé dimanche et lundi.",
-       "en": "Creative cooking in a former printing works. Two Michelin stars. Closed Sunday and Monday.",
-       "nl": "Creatieve keuken in een voormalige drukkerij. Twee Michelinsterren. Gesloten op zondag en maandag.",
-       "de": "Kreative Küche in einer ehemaligen Druckerei. Zwei Michelin-Sterne. Sonntag und Montag geschlossen.",
-       "es": "Cocina creativa en una antigua imprenta. Dos estrellas Michelin. Cerrado domingo y lunes."
-      },
-      "lat": 50.6752,
-      "lon": 3.09095
+      "lat": 50.663657,
+      "lon": 3.143581
      }
     ]
    ]

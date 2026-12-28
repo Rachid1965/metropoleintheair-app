@@ -1,50 +1,50 @@
 {
  "source": "guide bruxelles",
  "manger": {
-  "du": "2026-12-21",
-  "au": "2026-12-27",
+  "du": "2026-12-28",
+  "au": "2027-01-03",
   "Z": [
    [
     "Centre, Grand-Place",
     [
      {
-      "n": "Selecto",
-      "a": "95 rue de Flandre, Bruxelles",
+      "n": "Belga Queen",
+      "a": "rue du Fossé aux Loups 32, Bruxelles",
       "d": {
-       "fr": "Bistrot de cuisine française moderne, avec menu à deux ou trois plats. Bib Gourmand du Guide Michelin. Fermé dimanche et lundi.",
-       "en": "Bistro serving modern French cooking, with a two- or three-course menu. Michelin Guide Bib Gourmand. Closed Sunday and Monday.",
-       "nl": "Bistro met moderne Franse keuken en een menu met twee of drie gangen. Bib Gourmand in de Michelingids. Gesloten op zondag en maandag.",
-       "de": "Bistro mit moderner französischer Küche und Menü in zwei oder drei Gängen. Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen.",
-       "es": "Bistró de cocina francesa moderna, con menú de dos o tres platos. Bib Gourmand de la Guía Michelin. Cierra domingo y lunes."
+       "fr": "Brasserie belge dans une ancienne banque du XVIIIe siècle : bar à fruits de mer, waterzooi, gaufre minute. Sélection du Guide Michelin. Ouvert tous les jours.",
+       "en": "Belgian brasserie in an 18th-century former bank: seafood bar, waterzooi, waffles made to order. Michelin Guide selection. Open every day.",
+       "nl": "Belgische brasserie in een voormalige 18e-eeuwse bank: zeevruchtenbar, waterzooi, verse wafel. Selectie van de Michelingids. Elke dag open.",
+       "de": "Belgische Brasserie in einer ehemaligen Bank aus dem 18. Jahrhundert: Meeresfrüchtebar, Waterzooi, frische Waffel. Auswahl des Guide Michelin. Täglich geöffnet.",
+       "es": "Brasserie belga en un antiguo banco del siglo XVIII: barra de marisco, waterzooi, gofre al momento. Selección de la Guía Michelin. Abierto todos los días."
       },
-      "lat": 50.8527231,
-      "lon": 4.3458751
+      "lat": 50.8503383,
+      "lon": 4.3547524
      },
      {
-      "n": "Strofilia",
-      "a": "11 rue du Marché aux Porcs, Bruxelles",
+      "n": "La Belle Maraîchère",
+      "a": "place Sainte-Catherine 11a, Bruxelles",
       "d": {
-       "fr": "Mezzés grecs à partager et vins de Grèce, près du Marché aux Poissons. Bib Gourmand du Guide Michelin. Fermé dimanche.",
-       "en": "Greek mezze to share and Greek wines, near the old fish market. Michelin Guide Bib Gourmand. Closed Sunday.",
-       "nl": "Griekse mezze om te delen en Griekse wijnen, vlak bij de Vismarkt. Bib Gourmand in de Michelingids. Gesloten op zondag.",
-       "de": "Griechische Meze zum Teilen und griechische Weine, nahe dem alten Fischmarkt. Bib Gourmand im Guide Michelin. Sonntag geschlossen.",
-       "es": "Mezes griegos para compartir y vinos de Grecia, cerca del antiguo mercado de pescado. Bib Gourmand de la Guía Michelin. Cierra el domingo."
+       "fr": "Maison familiale depuis 1973, poissons et classiques franco-belges : croquettes de crevettes, turbot. Sélection du Guide Michelin. Fermé du mardi au jeudi.",
+       "en": "Family-run since 1973, fish and Franco-Belgian classics: shrimp croquettes, turbot. Michelin Guide selection. Closed Tuesday to Thursday.",
+       "nl": "Familiezaak sinds 1973, vis en Frans-Belgische klassiekers: garnaalkroketten, tarbot. Selectie van de Michelingids. Gesloten van dinsdag tot donderdag.",
+       "de": "Familienbetrieb seit 1973, Fisch und französisch-belgische Klassiker: Garnelenkroketten, Steinbutt. Auswahl des Guide Michelin. Dienstag bis Donnerstag geschlossen.",
+       "es": "Casa familiar desde 1973, pescado y clásicos franco-belgas: croquetas de gambas, rodaballo. Selección de la Guía Michelin. Cierra de martes a jueves."
       },
-      "lat": 50.8530943,
-      "lon": 4.3459406
+      "lat": 50.8509244,
+      "lon": 4.347886
      },
      {
-      "n": "Alley Mian",
-      "a": "45 rue de l’Écuyer, Bruxelles",
+      "n": "le Petit bon bon",
+      "a": "rue Royale 103, Bruxelles",
       "d": {
-       "fr": "Nouilles de Lanzhou étirées à la main, près de la Monnaie ; petits prix, sans réservation. Bib Gourmand du Guide Michelin.",
-       "en": "Hand-pulled Lanzhou noodles near La Monnaie; low prices, no bookings. Michelin Guide Bib Gourmand.",
-       "nl": "Handgetrokken noedels uit Lanzhou, vlak bij de Munt; zachte prijzen, zonder reservatie. Bib Gourmand in de Michelingids.",
-       "de": "Handgezogene Lanzhou-Nudeln nahe der Oper La Monnaie; günstig, ohne Reservierung. Bib Gourmand im Guide Michelin.",
-       "es": "Fideos de Lanzhou estirados a mano, cerca de La Monnaie; precios bajos, sin reserva. Bib Gourmand de la Guía Michelin."
+       "fr": "Brasserie chic de l’hôtel Corinthia : croquette de crevettes, vol-au-vent aux ris de veau. Sélection du Guide Michelin. Ouvert tous les jours.",
+       "en": "Smart brasserie in the Corinthia hotel: shrimp croquette, vol-au-vent with sweetbreads. Michelin Guide selection. Open every day.",
+       "nl": "Chique brasserie in het Corinthia-hotel: garnaalkroket, vol-au-vent met kalfszwezerik. Selectie van de Michelingids. Elke dag open.",
+       "de": "Schicke Brasserie im Hotel Corinthia: Garnelenkrokette, Vol-au-vent mit Kalbsbries. Auswahl des Guide Michelin. Täglich geöffnet.",
+       "es": "Brasserie elegante del hotel Corinthia: croqueta de gambas, vol-au-vent de mollejas. Selección de la Guía Michelin. Abierto todos los días."
       },
-      "lat": 50.8489266,
-      "lon": 4.3547243
+      "lat": 50.8512699,
+      "lon": 4.3649345
      }
     ]
    ],
@@ -52,43 +52,30 @@
     "Mont des Arts, Sablon",
     [
      {
-      "n": "Au Vieux Saint Martin",
-      "a": "38 place du Grand Sablon, Bruxelles",
+      "n": "Bozar Restaurant",
+      "a": "rue Baron Horta 3, Bruxelles",
       "d": {
-       "fr": "Brasserie animée sur la place du Sablon : classiques belges, steak tartare et vol-au-vent. Sélection du Guide Michelin.",
-       "en": "Lively brasserie on the Sablon square: Belgian classics, steak tartare and vol-au-vent. Michelin Guide selection.",
-       "nl": "Levendige brasserie op de Grote Zavel: Belgische klassiekers, filet americain en vol-au-vent. Selectie van de Michelingids.",
-       "de": "Lebhafte Brasserie am Sablon-Platz: belgische Klassiker, Tatar und Vol-au-vent. Auswahl des Guide Michelin.",
-       "es": "Animada brasserie en la plaza del Sablon: clásicos belgas, steak tartar y vol-au-vent. Selección de la Guía Michelin."
+       "fr": "Cuisine de Karen Torosyan dans le palais Horta, célèbre pour ses pâtés en croûte. Deux étoiles au Guide Michelin. Fermé dimanche et lundi.",
+       "en": "Karen Torosyan’s cooking in Horta’s palace, famed for its pâté en croûte. Two stars in the Michelin Guide. Closed Sunday and Monday.",
+       "nl": "De keuken van Karen Torosyan in het Hortapaleis, bekend om zijn pâté en croûte. Twee sterren in de Michelingids. Gesloten op zondag en maandag.",
+       "de": "Die Küche von Karen Torosyan im Horta-Palast, bekannt für Pastete im Teigmantel. Zwei Sterne im Guide Michelin. Sonntag und Montag geschlossen.",
+       "es": "La cocina de Karen Torosyan en el palacio de Horta, famosa por su pâté en croûte. Dos estrellas en la Guía Michelin. Cierra domingo y lunes."
       },
-      "lat": 50.8409123,
-      "lon": 4.3544938
+      "lat": 50.8442419,
+      "lon": 4.359821
      },
      {
-      "n": "Lola",
-      "a": "33 place du Grand Sablon, Bruxelles",
+      "n": "Les Petits Oignons",
+      "a": "rue de la Régence 25, Bruxelles",
       "d": {
-       "fr": "Brasserie claire et moderne, installée depuis 1994 : classiques français et cuisine de saison. Sélection du Guide Michelin.",
-       "en": "Bright, modern brasserie, here since 1994: French classics and seasonal cooking. Michelin Guide selection.",
-       "nl": "Lichte, moderne brasserie, hier sinds 1994: Franse klassiekers en seizoenskeuken. Selectie van de Michelingids.",
-       "de": "Helle, moderne Brasserie, seit 1994 am Platz: französische Klassiker und saisonale Küche. Auswahl des Guide Michelin.",
-       "es": "Brasserie luminosa y moderna, abierta desde 1994: clásicos franceses y cocina de temporada. Selección de la Guía Michelin."
+       "fr": "Brasserie cossue avec terrasse en bois, classiques comme la tagliata de bœuf et le pain perdu. Sélection du Guide Michelin. Ouvert tous les jours.",
+       "en": "Plush brasserie with a wooden terrace, classics such as beef tagliata and pain perdu. Michelin Guide selection. Open every day.",
+       "nl": "Weelderige brasserie met houten terras, klassiekers zoals rundertagliata en wentelteefjes. Selectie van de Michelingids. Elke dag open.",
+       "de": "Gediegene Brasserie mit Holzterrasse, Klassiker wie Rindertagliata und Arme Ritter. Auswahl des Guide Michelin. Täglich geöffnet.",
+       "es": "Brasserie señorial con terraza de madera, clásicos como la tagliata de ternera y la torrija. Selección de la Guía Michelin. Abierto todos los días."
       },
-      "lat": 50.8406137,
-      "lon": 4.354837
-     },
-     {
-      "n": "Pois Chiche",
-      "a": "15 place de la Chapelle, Bruxelles",
-      "d": {
-       "fr": "Cuisine libanaise simple et abordable, entre Sablon et Marolles : galettes garnies et plats.",
-       "en": "Simple, affordable Lebanese food between the Sablon and the Marolles: filled flatbreads and main dishes.",
-       "nl": "Eenvoudige, betaalbare Libanese keuken tussen Zavel en Marollen: belegde platbroden en hoofdgerechten.",
-       "de": "Einfache, günstige libanesische Küche zwischen Sablon und Marollen: gefüllte Fladenbrote und Hauptgerichte.",
-       "es": "Cocina libanesa sencilla y asequible, entre el Sablon y las Marolles: panes planos rellenos y platos."
-      },
-      "lat": 50.841001,
-      "lon": 4.351286
+      "lat": 50.8392201,
+      "lon": 4.3551061
      }
     ]
    ],
@@ -96,74 +83,30 @@
     "Canal, Molenbeek",
     [
      {
-      "n": "Barge",
-      "a": "33 boulevard d’Ypres, Bruxelles",
+      "n": "Henri",
+      "a": "rue de Flandre 113, Bruxelles",
       "d": {
-       "fr": "Menu surprise autour des produits de Bruxelles et de sa région, au fil des micro-saisons. Une étoile au Guide Michelin. Fermé dimanche et lundi.",
-       "en": "Surprise menu built on produce from Brussels and its region, following micro-seasons. One Michelin star. Closed Sunday and Monday.",
-       "nl": "Verrassingsmenu met producten uit Brussel en omgeving, op het ritme van microseizoenen. Eén ster in de Michelingids. Gesloten op zondag en maandag.",
-       "de": "Überraschungsmenü mit Produkten aus Brüssel und Umgebung, im Rhythmus der Mikrosaisons. Ein Stern im Guide Michelin. Sonntag und Montag geschlossen.",
-       "es": "Menú sorpresa con productos de Bruselas y su región, al ritmo de las microestaciones. Una estrella en la Guía Michelin. Cierra domingo y lunes."
+       "fr": "Bistrot détendu avec terrasse : moules au pastis, tartare à la thaïe, sole meunière. Sélection du Guide Michelin. Fermé samedi et dimanche.",
+       "en": "Relaxed bistro with a terrace: mussels with pastis, Thai-style tartare, sole meunière. Michelin Guide selection. Closed Saturday and Sunday.",
+       "nl": "Ontspannen bistro met terras: mosselen met pastis, tartaar op Thaise wijze, tong meunière. Selectie van de Michelingids. Gesloten op zaterdag en zondag.",
+       "de": "Entspanntes Bistro mit Terrasse: Muscheln mit Pastis, Tatar nach Thai-Art, Seezunge Müllerin. Auswahl des Guide Michelin. Samstag und Sonntag geschlossen.",
+       "es": "Bistró relajado con terraza: mejillones al pastís, tartar a la tailandesa, lenguado a la meunière. Selección de la Guía Michelin. Cierra sábado y domingo."
       },
-      "lat": 50.8568731,
-      "lon": 4.3469912
+      "lat": 50.852955,
+      "lon": 4.3450659
      },
      {
-      "n": "Kline",
-      "a": "162 rue de Flandre, Bruxelles",
+      "n": "Correspondance",
+      "a": "rue Picard 9, Bruxelles",
       "d": {
-       "fr": "Assiettes à partager, produits locaux et nombreuses options végétariennes, le soir. Bib Gourmand du Guide Michelin. Fermé dimanche et lundi.",
-       "en": "Sharing plates, local produce and plenty of vegetarian options, evenings only. Michelin Guide Bib Gourmand. Closed Sunday and Monday.",
-       "nl": "Gerechten om te delen, lokale producten en veel vegetarische opties, enkel ’s avonds. Bib Gourmand in de Michelingids. Gesloten op zondag en maandag.",
-       "de": "Gerichte zum Teilen, lokale Produkte und viele vegetarische Optionen, nur abends. Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen.",
-       "es": "Platos para compartir, productos locales y muchas opciones vegetarianas, solo por la noche. Bib Gourmand de la Guía Michelin. Cierra domingo y lunes."
+       "fr": "Brasserie de la Gare Maritime à Tour & Taxis, mélange de saveurs belges, péruviennes et asiatiques. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+       "en": "Brasserie in the Gare Maritime at Tour & Taxis, blending Belgian, Peruvian and Asian flavours. Michelin Guide selection. Closed Sunday and Monday.",
+       "nl": "Brasserie in de Gare Maritime op Thurn & Taxis, met Belgische, Peruaanse en Aziatische smaken. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+       "de": "Brasserie in der Gare Maritime bei Tour & Taxis, belgische, peruanische und asiatische Aromen. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+       "es": "Brasserie en la Gare Maritime de Tour & Taxis, con sabores belgas, peruanos y asiáticos. Selección de la Guía Michelin. Cierra domingo y lunes."
       },
-      "lat": 50.8529685,
-      "lon": 4.3435641
-     },
-     {
-      "n": "Koul",
-      "a": "7 quai du Hainaut, Bruxelles",
-      "d": {
-       "fr": "Café au bord du canal, en journée : brunch, petits plats salés et douceurs, avec options végétariennes.",
-       "en": "Daytime café by the canal: brunch, small savoury dishes and sweet treats, with vegetarian options.",
-       "nl": "Café aan het kanaal, overdag open: brunch, kleine hartige gerechten en zoetigheden, met vegetarische opties.",
-       "de": "Tagescafé am Kanal: Brunch, kleine herzhafte Gerichte und Süßes, mit vegetarischen Optionen.",
-       "es": "Café de día junto al canal: brunch, platos salados ligeros y dulces, con opciones vegetarianas."
-      },
-      "lat": 50.852884,
-      "lon": 4.340287
-     }
-    ]
-   ],
-   [
-    "Heysel, Laeken",
-    [
-     {
-      "n": "Brussels Royal Yacht Club",
-      "a": "1 chaussée de Vilvorde, Bruxelles",
-      "d": {
-       "fr": "Bistrot du port de plaisance, avec poissons et fruits de mer. Fermé lundi.",
-       "en": "Bistro at the marina, with fish and seafood. Closed Monday.",
-       "nl": "Bistro aan de jachthaven, met vis en zeevruchten. Gesloten op maandag.",
-       "de": "Bistro am Jachthafen mit Fisch und Meeresfrüchten. Montag geschlossen.",
-       "es": "Bistró del puerto deportivo, con pescados y mariscos. Cierra el lunes."
-      },
-      "lat": 50.881995,
-      "lon": 4.374734
-     },
-     {
-      "n": "Café Palto",
-      "a": "8 place Saint-Lambert, Bruxelles",
-      "d": {
-       "fr": "Café de quartier à petits prix : phở, croque-monsieur et planches apéro. Fermé lundi et mardi.",
-       "en": "Low-cost neighbourhood café: phở, croque-monsieur and sharing boards. Closed Monday and Tuesday.",
-       "nl": "Buurtcafé met zachte prijzen: phở, croque-monsieur en aperitiefplanken. Gesloten op maandag en dinsdag.",
-       "de": "Günstiges Nachbarschaftscafé: Phở, Croque-Monsieur und Aperitifplatten. Montag und Dienstag geschlossen.",
-       "es": "Café de barrio a precios bajos: phở, croque-monsieur y tablas de aperitivo. Cierra lunes y martes."
-      },
-      "lat": 50.890338,
-      "lon": 4.34424
+      "lat": 50.8643839,
+      "lon": 4.3448471
      }
     ]
    ],
@@ -171,87 +114,30 @@
     "Cinquantenaire, Etterbeek",
     [
      {
-      "n": "Le Buone Maniere",
-      "a": "59 avenue de Tervueren, Bruxelles",
+      "n": "Stirwen",
+      "a": "chaussée Saint-Pierre 15, Bruxelles",
       "d": {
-       "fr": "Classiques italiens revisités dans une maison de maître avec terrasse. Sélection du Guide Michelin. Fermé dimanche.",
-       "en": "Updated Italian classics in a townhouse with a terrace. Michelin Guide selection. Closed Sunday.",
-       "nl": "Italiaanse klassiekers in een nieuw jasje, in een herenhuis met terras. Selectie van de Michelingids. Gesloten op zondag.",
-       "de": "Neu interpretierte italienische Klassiker in einem Stadthaus mit Terrasse. Auswahl des Guide Michelin. Sonntag geschlossen.",
-       "es": "Clásicos italianos renovados en una casa señorial con terraza. Selección de la Guía Michelin. Cierra el domingo."
+       "fr": "Salle claire et élégante du quartier européen, cuisine française revisitée et gibier en saison. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+       "en": "Bright, elegant room in the European quarter, revisited French cooking and game in season. Michelin Guide selection. Closed Sunday and Monday.",
+       "nl": "Lichte, elegante zaal in de Europese wijk, herwerkte Franse keuken en wild in het seizoen. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+       "de": "Heller, eleganter Raum im Europaviertel, neu interpretierte französische Küche und Wild in der Saison. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+       "es": "Sala luminosa y elegante en el barrio europeo, cocina francesa revisitada y caza en temporada. Selección de la Guía Michelin. Cierra domingo y lunes."
       },
-      "lat": 50.8382941,
-      "lon": 4.4017884
+      "lat": 50.8361461,
+      "lon": 4.3827388
      },
      {
-      "n": "Origine",
-      "a": "36 rue Général Leman, Bruxelles",
+      "n": "Le Monde est Petit",
+      "a": "rue des Bataves 65, Bruxelles",
       "d": {
-       "fr": "Table de quartier au décor coloré, menu renouvelé chaque mois, végétarien, viande ou poisson. Sélection du Guide Michelin. Fermé du jeudi au dimanche.",
-       "en": "Colourful neighbourhood restaurant with a monthly menu: vegetarian, meat or fish. Michelin Guide selection. Closed Thursday to Sunday.",
-       "nl": "Kleurrijk buurtrestaurant met elke maand een nieuw menu: vegetarisch, vlees of vis. Selectie van de Michelingids. Gesloten van donderdag tot en met zondag.",
-       "de": "Farbenfrohes Nachbarschaftslokal mit monatlich neuem Menü: vegetarisch, Fleisch oder Fisch. Auswahl des Guide Michelin. Donnerstag bis Sonntag geschlossen.",
-       "es": "Restaurante de barrio de decoración colorida, con menú mensual: vegetariano, carne o pescado. Selección de la Guía Michelin. Cierra de jueves a domingo."
+       "fr": "Petite salle entre Montgomery et le parc du Cinquantenaire, menu au fil du marché. Sélection du Guide Michelin. Fermé du samedi au lundi.",
+       "en": "Intimate room between Montgomery and Cinquantenaire Park, menu following the market. Michelin Guide selection. Closed Saturday to Monday.",
+       "nl": "Intiem zaaltje tussen Montgomery en het Jubelpark, menu volgens de markt. Selectie van de Michelingids. Gesloten van zaterdag tot maandag.",
+       "de": "Kleiner Raum zwischen Montgomery und dem Jubelpark, Menü nach Marktangebot. Auswahl des Guide Michelin. Samstag bis Montag geschlossen.",
+       "es": "Sala íntima entre Montgomery y el parque del Cincuentenario, menú según el mercado. Selección de la Guía Michelin. Cierra de sábado a lunes."
       },
-      "lat": 50.8367672,
-      "lon": 4.3833184
-     },
-     {
-      "n": "Hanoi Station",
-      "a": "6 avenue des Celtes, Bruxelles",
-      "d": {
-       "fr": "Cuisine vietnamienne abordable, dont le phở. Fermé lundi.",
-       "en": "Affordable Vietnamese cooking, including phở. Closed Monday.",
-       "nl": "Betaalbare Vietnamese keuken, met onder meer phở. Gesloten op maandag.",
-       "de": "Günstige vietnamesische Küche, unter anderem Phở. Montag geschlossen.",
-       "es": "Cocina vietnamita asequible, con phở entre otros platos. Cierra el lunes."
-      },
-      "lat": 50.838776,
-      "lon": 4.398583
-     }
-    ]
-   ],
-   [
-    "Forest, Uccle, Saint-Gilles",
-    [
-     {
-      "n": "Brugmann",
-      "a": "52 avenue Brugmann, Bruxelles",
-      "d": {
-       "fr": "Brasserie élégante avec art moderne et grande terrasse à l’arrière : plats français aux touches asiatiques. Sélection du Guide Michelin.",
-       "en": "Elegant brasserie with modern art and a large rear terrace: French dishes with Asian touches. Michelin Guide selection.",
-       "nl": "Elegante brasserie met moderne kunst en een groot terras achteraan: Franse gerechten met Aziatische toetsen. Selectie van de Michelingids.",
-       "de": "Elegante Brasserie mit moderner Kunst und großer Terrasse hinter dem Haus: französische Gerichte mit asiatischen Akzenten. Auswahl des Guide Michelin.",
-       "es": "Brasserie elegante con arte moderno y gran terraza trasera: platos franceses con toques asiáticos. Selección de la Guía Michelin."
-      },
-      "lat": 50.8200241,
-      "lon": 4.3521426
-     },
-     {
-      "n": "Mangiavino",
-      "a": "96 avenue Oscar Van Goidtsnoven, Bruxelles",
-      "d": {
-       "fr": "Table italienne du soir : antipasti, charcuteries et pâtes. Fermé lundi et mardi.",
-       "en": "Evening Italian spot: antipasti, cured meats and pasta. Closed Monday and Tuesday.",
-       "nl": "Italiaans adres voor ’s avonds: antipasti, charcuterie en pasta. Gesloten op maandag en dinsdag.",
-       "de": "Italienisches Abendlokal: Antipasti, Wurstwaren und Pasta. Montag und Dienstag geschlossen.",
-       "es": "Italiano para la noche: antipasti, embutidos y pasta. Cierra lunes y martes."
-      },
-      "lat": 50.8159113,
-      "lon": 4.337284
-     },
-     {
-      "n": "L’Altitude",
-      "a": "2 avenue Molière, Bruxelles",
-      "d": {
-       "fr": "Bistrot de quartier aux assiettes à partager, avec brunch le week-end. Fermé lundi et mardi.",
-       "en": "Neighbourhood bistro with sharing plates and a weekend brunch. Closed Monday and Tuesday.",
-       "nl": "Buurtbistro met gerechten om te delen en brunch in het weekend. Gesloten op maandag en dinsdag.",
-       "de": "Nachbarschaftsbistro mit Gerichten zum Teilen und Brunch am Wochenende. Montag und Dienstag geschlossen.",
-       "es": "Bistró de barrio con platos para compartir y brunch de fin de semana. Cierra lunes y martes."
-      },
-      "lat": 50.815546,
-      "lon": 4.339859
+      "lat": 50.8377025,
+      "lon": 4.4041562
      }
     ]
    ]

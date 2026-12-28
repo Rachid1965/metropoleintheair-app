@@ -1,68 +1,24 @@
 {
  "source": "guide lyon",
  "manger": {
-  "du": "2026-12-21",
-  "au": "2026-12-27",
+  "du": "2026-12-28",
+  "au": "2027-01-03",
   "Z": [
    [
     "Presqu'île",
     [
      {
-      "n": "La Meunière",
-      "a": "11 rue Neuve, Lyon",
+      "n": "Le Cochon qui Boit",
+      "a": "23 rue Royale, Lyon",
       "d": {
-       "fr": "Bouchon de 1921 au décor rétro : tablier de sapeur, quenelle aux escargots. Bib Gourmand du Guide Michelin. Fermé dimanche et lundi.",
-       "en": "Retro bouchon dating from 1921, serving breaded tripe and quenelles with snails. Michelin Guide Bib Gourmand. Closed Sunday and Monday.",
-       "nl": "Bouchon uit 1921 met retrodecor: gepaneerde pens en quenelle met slakken. Bib Gourmand in de Michelingids. Gesloten op zondag en maandag.",
-       "de": "Bouchon von 1921 im Retro-Stil: panierte Kutteln und Quenelle mit Schnecken. Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen.",
-       "es": "Bouchon de 1921 con decoración retro: callos empanados y quenelle con caracoles. Bib Gourmand de la Guía Michelin. Cierra domingo y lunes."
+       "fr": "Bistrot convivial des pentes de la Croix-Rousse, produits de la région. Bib Gourmand du Guide Michelin. Fermé dimanche et lundi.",
+       "en": "Friendly bistro at the foot of the Croix-Rousse, with regional produce. Michelin Guide Bib Gourmand. Closed Sunday and Monday.",
+       "nl": "Gezellige bistro aan de voet van de Croix-Rousse, met streekproducten. Bib Gourmand in de Michelingids. Gesloten op zondag en maandag.",
+       "de": "Geselliges Bistro am Fuß der Croix-Rousse, mit regionalen Produkten. Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen.",
+       "es": "Bistró acogedor al pie de la Croix-Rousse, con productos de la región. Bib Gourmand de la Guía Michelin. Cierra domingo y lunes."
       },
-      "lat": 45.7652884,
-      "lon": 4.8352244
-     },
-     {
-      "n": "Le Garet",
-      "a": "7 rue du Garet, Lyon",
-      "d": {
-       "fr": "Bouchon typique : tête de veau, quenelles, andouillettes et ardoise du jour. Sélection du Guide Michelin. Fermé samedi et dimanche.",
-       "en": "Classic bouchon with calf’s head, quenelles, andouillette sausages and a daily blackboard. Michelin Guide selection. Closed Saturday and Sunday.",
-       "nl": "Typische bouchon: kalfskop, quenelles, andouillettes en dagsuggesties op het krijtbord. Selectie van de Michelingids. Gesloten op zaterdag en zondag.",
-       "de": "Typischer Bouchon: Kalbskopf, Quenelles, Andouillettes und Tagesgerichte auf der Tafel. Auswahl des Guide Michelin. Samstag und Sonntag geschlossen.",
-       "es": "Bouchon típico: cabeza de ternera, quenelles, andouillettes y pizarra del día. Selección de la Guía Michelin. Cierra sábado y domingo."
-      },
-      "lat": 45.766956,
-      "lon": 4.836893
-     }
-    ]
-   ],
-   [
-    "Vieux-Lyon",
-    [
-     {
-      "n": "Cinq Mains",
-      "a": "12 rue Monseigneur-Lavarenne, Lyon",
-      "d": {
-       "fr": "Petit bistrot moderne sur deux niveaux : cuisine de saison et vins nature. Bib Gourmand du Guide Michelin. Fermé dimanche et lundi.",
-       "en": "Small modern bistro on two floors, with seasonal cooking and natural wines. Michelin Guide Bib Gourmand. Closed Sunday and Monday.",
-       "nl": "Kleine moderne bistro op twee verdiepingen: seizoenskeuken en natuurwijnen. Bib Gourmand in de Michelingids. Gesloten op zondag en maandag.",
-       "de": "Kleines modernes Bistro auf zwei Etagen: saisonale Küche und Naturweine. Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen.",
-       "es": "Pequeño bistró moderno en dos plantas: cocina de temporada y vinos naturales. Bib Gourmand de la Guía Michelin. Cierra domingo y lunes."
-      },
-      "lat": 45.7589251,
-      "lon": 4.8266981
-     },
-     {
-      "n": "Daniel et Denise Saint-Jean",
-      "a": "36 rue Tramassac, Lyon",
-      "d": {
-       "fr": "Bouchon près de la cathédrale Saint-Jean, connu pour sa quenelle de brochet. Sélection du Guide Michelin. Fermé dimanche et lundi.",
-       "en": "Bouchon near Saint-Jean Cathedral, known for its pike quenelle. Michelin Guide selection. Closed Sunday and Monday.",
-       "nl": "Bouchon vlak bij de kathedraal Saint-Jean, bekend om zijn snoekquenelle. Selectie van de Michelingids. Gesloten op zondag en maandag.",
-       "de": "Bouchon nahe der Kathedrale Saint-Jean, bekannt für Hechtklößchen. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
-       "es": "Bouchon cerca de la catedral de Saint-Jean, conocido por su quenelle de lucio. Selección de la Guía Michelin. Cierra domingo y lunes."
-      },
-      "lat": 45.760315,
-      "lon": 4.8255
+      "lat": 45.7706919,
+      "lon": 4.8373009
      }
     ]
    ],
@@ -70,30 +26,56 @@
     "Part-Dieu",
     [
      {
-      "n": "Danton",
-      "a": "8 rue Danton, Lyon",
+      "n": "La Virée",
+      "a": "21 rue Jean-Larrivé, Lyon",
       "d": {
-       "fr": "Néobistrot convivial à carte courte, aux desserts soignés. Bib Gourmand du Guide Michelin. Fermé samedi et dimanche.",
-       "en": "Friendly neo-bistro with a short menu and carefully made desserts. Michelin Guide Bib Gourmand. Closed Saturday and Sunday.",
-       "nl": "Gezellige neobistro met een korte kaart en verzorgde desserts. Bib Gourmand in de Michelingids. Gesloten op zaterdag en zondag.",
-       "de": "Geselliges Neobistro mit kurzer Karte und sorgfältigen Desserts. Bib Gourmand im Guide Michelin. Samstag und Sonntag geschlossen.",
-       "es": "Neobistró acogedor de carta corta y postres cuidados. Bib Gourmand de la Guía Michelin. Cierra sábado y domingo."
+       "fr": "Néobistrot dans un ancien bouchon au décor rétro, assiettes à partager. Bib Gourmand du Guide Michelin. Fermé dimanche et lundi.",
+       "en": "Modern bistro in a former bouchon with retro décor, plates to share. Michelin Guide Bib Gourmand. Closed Sunday and Monday.",
+       "nl": "Neobistro in een voormalige bouchon met retro-interieur, gerechten om te delen. Bib Gourmand in de Michelingids. Gesloten op zondag en maandag.",
+       "de": "Neo-Bistro in einem ehemaligen Bouchon mit Retro-Dekor, Teller zum Teilen. Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen.",
+       "es": "Neobistró en un antiguo bouchon de decoración retro, platos para compartir. Bib Gourmand de la Guía Michelin. Cierra domingo y lunes."
       },
-      "lat": 45.7560642,
-      "lon": 4.8573024
+      "lat": 45.7574792,
+      "lon": 4.8413674
      },
      {
-      "n": "Agastache",
-      "a": "134 rue Duguesclin, Lyon",
+      "n": "À ma vigne",
+      "a": "23 rue Jean-Larrivé, Lyon",
       "d": {
-       "fr": "Bistrot contemporain à la cuisine de saison inventive. Bib Gourmand du Guide Michelin. Fermé samedi et dimanche.",
-       "en": "Contemporary bistro with inventive seasonal cooking. Michelin Guide Bib Gourmand. Closed Saturday and Sunday.",
-       "nl": "Eigentijdse bistro met een inventieve seizoenskeuken. Bib Gourmand in de Michelingids. Gesloten op zaterdag en zondag.",
-       "de": "Zeitgenössisches Bistro mit einfallsreicher Saisonküche. Bib Gourmand im Guide Michelin. Samstag und Sonntag geschlossen.",
-       "es": "Bistró contemporáneo con cocina de temporada ingeniosa. Bib Gourmand de la Guía Michelin. Cierra sábado y domingo."
+       "fr": "Bouchon lyonnais simple et abordable : steak au beurre, frites maison. Sélection du Guide Michelin. Fermé samedi et dimanche.",
+       "en": "Simple, affordable Lyon bouchon: steak with butter, homemade chips. Michelin Guide selection. Closed Saturday and Sunday.",
+       "nl": "Eenvoudige, betaalbare Lyonese bouchon: steak met boter, huisgemaakte frietjes. Michelin-selectie. Gesloten op zaterdag en zondag.",
+       "de": "Einfacher, günstiger Lyoner Bouchon: Steak mit Butter, hausgemachte Pommes. Auswahl des Guide Michelin. Samstag und Sonntag geschlossen.",
+       "es": "Bouchon lionés sencillo y asequible: filete con mantequilla, patatas fritas caseras. Selección de la Guía Michelin. Cierra sábado y domingo."
       },
-      "lat": 45.766446,
-      "lon": 4.847687
+      "lat": 45.757341,
+      "lon": 4.8412986
+     },
+     {
+      "n": "M Restaurant",
+      "a": "47 avenue Maréchal-Foch, Lyon",
+      "d": {
+       "fr": "Cuisine du marché à prix doux aux Brotteaux, bar et mezzanine. Bib Gourmand du Guide Michelin. Fermé samedi et dimanche.",
+       "en": "Good-value market cooking in Les Brotteaux, with a bar and mezzanine. Michelin Guide Bib Gourmand. Closed Saturday and Sunday.",
+       "nl": "Marktkeuken tegen zachte prijzen in Les Brotteaux, met bar en mezzanine. Bib Gourmand in de Michelingids. Gesloten op zaterdag en zondag.",
+       "de": "Preiswerte Marktküche in Les Brotteaux, mit Bar und Galerie. Bib Gourmand im Guide Michelin. Samstag und Sonntag geschlossen.",
+       "es": "Cocina de mercado a buen precio en Les Brotteaux, con barra y entreplanta. Bib Gourmand de la Guía Michelin. Cierra sábado y domingo."
+      },
+      "lat": 45.7705693,
+      "lon": 4.8437151
+     },
+     {
+      "n": "Le Jean Moulin",
+      "a": "45 rue de Sèze, Lyon",
+      "d": {
+       "fr": "Bistrot organisé autour d’une cave vitrée, cuisine du marché. Bib Gourmand du Guide Michelin. Fermé dimanche et lundi.",
+       "en": "Bistro built around a glass-walled wine cellar, market cooking. Michelin Guide Bib Gourmand. Closed Sunday and Monday.",
+       "nl": "Bistro rond een glazen wijnkelder, marktkeuken. Bib Gourmand in de Michelingids. Gesloten op zondag en maandag.",
+       "de": "Bistro rund um einen verglasten Weinkeller, Marktküche. Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen.",
+       "es": "Bistró en torno a una bodega acristalada, cocina de mercado. Bib Gourmand de la Guía Michelin. Cierra domingo y lunes."
+      },
+      "lat": 45.7683788,
+      "lon": 4.8479404
      }
     ]
    ],
@@ -101,92 +83,43 @@
     "Confluence – Gerland",
     [
      {
-      "n": "Bergamote",
-      "a": "123 rue de Gerland, Lyon",
+      "n": "Siprès",
+      "a": "2 place du Prado, Lyon",
       "d": {
-       "fr": "Bistronomie de saison à Gerland, dans un cadre cosy ; menus surprise le soir. Bib Gourmand du Guide Michelin. Fermé samedi et dimanche.",
-       "en": "Seasonal bistro cooking in a cosy Gerland setting, with surprise menus in the evening. Michelin Guide Bib Gourmand. Closed Saturday and Sunday.",
-       "nl": "Bistronomie met seizoensproducten in een gezellig kader in Gerland; ’s avonds verrassingsmenu’s. Bib Gourmand in de Michelingids. Gesloten op zaterdag en zondag.",
-       "de": "Saisonale Bistroküche in gemütlichem Rahmen in Gerland, abends Überraschungsmenüs. Bib Gourmand im Guide Michelin. Samstag und Sonntag geschlossen.",
-       "es": "Bistronomía de temporada en un local acogedor de Gerland; menús sorpresa por la noche. Bib Gourmand de la Guía Michelin. Cierra sábado y domingo."
+       "fr": "Cuisine du marché près de la Guillotière, pâté en croûte maison. Bib Gourmand du Guide Michelin. Fermé samedi et dimanche.",
+       "en": "Market cooking near La Guillotière, homemade pâté en croûte. Michelin Guide Bib Gourmand. Closed Saturday and Sunday.",
+       "nl": "Marktkeuken vlak bij La Guillotière, huisgemaakte pâté en croûte. Bib Gourmand in de Michelingids. Gesloten op zaterdag en zondag.",
+       "de": "Marktküche nahe La Guillotière, hausgemachte Pastete im Teigmantel. Bib Gourmand im Guide Michelin. Samstag und Sonntag geschlossen.",
+       "es": "Cocina de mercado cerca de La Guillotière, pâté en croûte casero. Bib Gourmand de la Guía Michelin. Cierra sábado y domingo."
       },
-      "lat": 45.7341669,
-      "lon": 4.839592
+      "lat": 45.7492356,
+      "lon": 4.8413213
      },
      {
-      "n": "Accentué",
-      "a": "97 rue de Gerland, Lyon",
+      "n": "Le Kitchen",
+      "a": "34 rue Chevreul, Lyon",
       "d": {
-       "fr": "Cuisine créative aux saveurs d’Inde, d’Asie et d’Afrique, avec petite terrasse. Bib Gourmand du Guide Michelin. Fermé samedi, dimanche et lundi.",
-       "en": "Creative cooking with Indian, Asian and African flavours, plus a small terrace. Michelin Guide Bib Gourmand. Closed Saturday, Sunday and Monday.",
-       "nl": "Creatieve keuken met smaken uit India, Azië en Afrika, met klein terras. Bib Gourmand in de Michelingids. Gesloten op zaterdag, zondag en maandag.",
-       "de": "Kreative Küche mit Aromen aus Indien, Asien und Afrika, dazu eine kleine Terrasse. Bib Gourmand im Guide Michelin. Samstag bis Montag geschlossen.",
-       "es": "Cocina creativa con sabores de la India, Asia y África, y una pequeña terraza. Bib Gourmand de la Guía Michelin. Cierra sábado, domingo y lunes."
+       "fr": "Café-cantine locavore du petit-déjeuner au goûter, pâtisseries maison. Ouvert en journée. Bib Gourmand du Guide Michelin. Fermé mardi et mercredi.",
+       "en": "Locavore café-canteen from breakfast to afternoon tea, homemade pastries. Daytime only. Michelin Guide Bib Gourmand. Closed Tuesday and Wednesday.",
+       "nl": "Locavore café-kantine van ontbijt tot vieruurtje, huisgemaakt gebak. Alleen overdag. Bib Gourmand in de Michelingids. Gesloten op dinsdag en woensdag.",
+       "de": "Lokale Café-Kantine vom Frühstück bis zum Nachmittag, hausgemachtes Gebäck. Nur tagsüber. Bib Gourmand im Guide Michelin. Dienstag und Mittwoch geschlossen.",
+       "es": "Café-cantina de producto local del desayuno a la merienda, repostería casera. Solo de día. Bib Gourmand de la Guía Michelin. Cierra martes y miércoles."
       },
-      "lat": 45.736022,
-      "lon": 4.839743
-     }
-    ]
-   ],
-   [
-    "Monplaisir",
-    [
-     {
-      "n": "Marguerite",
-      "a": "57 avenue des Frères-Lumière, Lyon",
-      "d": {
-       "fr": "Cuisine française classique dans une ancienne demeure de la famille Lumière.",
-       "en": "Classic French cooking in a former Lumière family mansion.",
-       "nl": "Klassieke Franse keuken in een voormalig herenhuis van de familie Lumière.",
-       "de": "Klassische französische Küche in einer ehemaligen Villa der Familie Lumière.",
-       "es": "Cocina francesa clásica en una antigua mansión de la familia Lumière."
-      },
-      "lat": 45.745268,
-      "lon": 4.86594
+      "lat": 45.7485041,
+      "lon": 4.8398381
      },
      {
-      "n": "Monplaisir Côté Cour",
-      "a": "64 avenue des Frères-Lumière, Lyon",
+      "n": "Veronatuti",
+      "a": "122 rue Montesquieu, Lyon",
       "d": {
-       "fr": "Cuisine française, sur l’avenue principale de Monplaisir.",
-       "en": "French cooking on Monplaisir’s main avenue.",
-       "nl": "Franse keuken aan de hoofdlaan van Monplaisir.",
-       "de": "Französische Küche an der Hauptstraße von Monplaisir.",
-       "es": "Cocina francesa en la avenida principal de Monplaisir."
+       "fr": "Trattoria italienne faite maison, carte courte et fraîche. Bib Gourmand du Guide Michelin. Fermé dimanche et lundi.",
+       "en": "Homemade Italian trattoria with a short, fresh menu. Michelin Guide Bib Gourmand. Closed Sunday and Monday.",
+       "nl": "Huisgemaakte Italiaanse trattoria met een korte, verse kaart. Bib Gourmand in de Michelingids. Gesloten op zondag en maandag.",
+       "de": "Hausgemachte italienische Trattoria mit kurzer, frischer Karte. Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen.",
+       "es": "Trattoria italiana casera con una carta corta y fresca. Bib Gourmand de la Guía Michelin. Cierra domingo y lunes."
       },
-      "lat": 45.745325,
-      "lon": 4.865222
-     }
-    ]
-   ],
-   [
-    "Villeurbanne",
-    [
-     {
-      "n": "Café Lobut",
-      "a": "50 cours Tolstoï, Villeurbanne",
-      "d": {
-       "fr": "Bouchon lyonnais à Villeurbanne, pour goûter les classiques hors du centre.",
-       "en": "Lyonnais bouchon in Villeurbanne, for local classics away from the centre.",
-       "nl": "Lyonese bouchon in Villeurbanne, voor lokale klassiekers buiten het centrum.",
-       "de": "Lyoner Bouchon in Villeurbanne für lokale Klassiker abseits des Zentrums.",
-       "es": "Bouchon lionés en Villeurbanne, para probar los clásicos lejos del centro."
-      },
-      "lat": 45.763528,
-      "lon": 4.874195
-     },
-     {
-      "n": "Bruits de couloir",
-      "a": "88 rue Magenta, Villeurbanne",
-      "d": {
-       "fr": "Crêperie, une option simple pour manger breton à Villeurbanne.",
-       "en": "Crêperie: a simple option for Breton-style food in Villeurbanne.",
-       "nl": "Crêperie: een eenvoudig adres om Bretons te eten in Villeurbanne.",
-       "de": "Crêperie: eine unkomplizierte Adresse für bretonische Küche in Villeurbanne.",
-       "es": "Crepería: una opción sencilla para comer al estilo bretón en Villeurbanne."
-      },
-      "lat": 45.764227,
-      "lon": 4.871637
+      "lat": 45.7496876,
+      "lon": 4.8475868
      }
     ]
    ]
