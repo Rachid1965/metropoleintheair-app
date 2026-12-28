@@ -3351,7 +3351,8 @@
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "35 Rue de l'Herrengrie, Marcq-en-Barœul",
-   "sig": "Danse Création|50.66681|3.10682"
+   "sig": "Danse Création|50.66681|3.10682",
+   "note": "28/12/2026 : adresse officielle non trouvée en ligne (guides de la ville de Marcq en PDF non lus), point inchangé"
   },
   "equestre_marcq": {
    "nom": "Centre équestre régional René-Dujardin",
@@ -4249,14 +4250,18 @@
    "nom": "L'Impérial",
    "quartier": "lille",
    "point": [
-    50.619,
-    3.068
+    50.620398,
+    3.065651
    ],
    "vu": "2026-12-28",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "corrigé",
+   "raison": "vérifié à la main (28/12/2026) : 165 rue d'Arras, Lille (fiche Shotgun « NCE Happy New Year » ; point de l'action Géocodage repris dans nuit-lille.js)",
    "au_point": "38 Rue Fénelon, Lille",
-   "sig": "L'Impérial|50.61900|3.06800"
+   "sig": "L'Impérial|50.62040|3.06565",
+   "ancien": [
+    50.619,
+    3.068
+   ]
   },
   "nulille": {
    "nom": "Nū",
@@ -17284,7 +17289,8 @@
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Allée Suzanne Deilhes-Sorano, Toulouse",
-   "sig": "O Club by Charleston|43.62100|1.48000"
+   "sig": "O Club by Charleston|43.62100|1.48000",
+   "note": "28/12/2026 : adresse officielle non trouvée (Xceed et Nightflow sans adresse ; site oclub-toulouse.com non lu), point inchangé"
   },
   "t_downtown": {
    "nom": "Downtown Factory",
