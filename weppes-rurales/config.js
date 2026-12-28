@@ -10,6 +10,8 @@ const CFG={
  near:15,                       // rayon « Pas loin » en km
  data:'https://app.metropoleintheair.com/data/live/mel.json', // agenda des 95 communes de la MEL, mis à jour 3 fois par jour
  ajouts:'_mel',                 // rendez-vous faits à la main de toute la MEL (data/ajouts/_mel.json) ; ceux des 10 villages sont dans ajouts.json
- email:'contact@metropoleintheair.com'
+ email:'contact@metropoleintheair.com',
+ // jours où le Musée de la Bataille de Fromelles est fermé (arrêté MEL 25-A-0367 ; fermeture annuelle du 1/02 au 12/03/2027, citypass MEL) : la fiche automatique « ouvert » est masquée
+ masquer:[{t:'Le Musée de la Bataille de Fromelles',au:'2027-01-03'},{t:'Le Musée de la Bataille de Fromelles',du:'2027-02-01',au:'2027-03-12'}]
 };
 const HOMEK=k=>CFG.keys.includes(k);

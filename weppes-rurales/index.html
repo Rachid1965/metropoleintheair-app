@@ -367,7 +367,7 @@ const CNT=(n,k)=>({idees:{fr:n+' idées',en:n+' ideas',nl:n+' ideeën',de:n+' Id
 // Compteur de rendez-vous (60 prochains jours), en haut de l'accueil et avant le choix des envies
 function cpt(l){const s=new Set(),h=new Set();l.forEach(e=>{const k=e.d+'|'+String(e.t).toLowerCase().replace(/[^a-z0-9à-ÿ]+/g,' ').trim();s.add(k);if(HOMEK(e.key))h.add(k)});
  const F=n=>n.toLocaleString({fr:'fr-FR',en:'en-GB',nl:'nl-BE',de:'de-DE',es:'es-ES'}[L],{useGrouping:'always'}),c=esc(CFG.commune);
- const t={fr:['rendez-vous dans les 60 prochains jours','dont {n} '+esc(CFG.a)],en:['events in the next 60 days','including {n} in '+c],nl:['activiteiten in de komende 60 dagen','waarvan {n} in '+c],de:['Termine in den nächsten 60 Tagen','davon {n} in '+c],es:['eventos en los próximos 60 días','{n} de ellos en '+c]}[L];
+ const t={fr:['rendez-vous dans les 90 prochains jours','dont {n} '+esc(CFG.a)],en:['events in the next 90 days','including {n} in '+c],nl:['activiteiten in de komende 90 dagen','waarvan {n} in '+c],de:['Termine in den nächsten 90 Tagen','davon {n} in '+c],es:['eventos en los próximos 90 días','{n} de ellos en '+c]}[L];
  document.querySelectorAll('.cpt').forEach(x=>{x.innerHTML=s.size?'<b>'+F(s.size)+'</b> '+t[0]+(h.size?'<br><span>'+t[1].replace('{n}',F(h.size))+'</span>':''):''})}
 /* Agenda compact (Christophe, 21/12/2026 : « éviter de faire glisser l'écran ») : les 7 prochains jours en menus déroulants,
    puis un menu par mois avec « Un jour précis » ; dans un jour chargé (plus de 6 rendez-vous) et dans un mois, les rendez-vous sont rangés par type avec leur nombre. */
@@ -395,7 +395,7 @@ function drawZone(up){const b=$('zone');if(!b)return;const x=ZTX[L]||ZTX.fr,d=DT
  b.querySelectorAll('button[data-z]').forEach(e=>e.onclick=()=>{SCOPE=e.dataset.z;go()});
  b.querySelectorAll('button[data-d]').forEach(e=>e.onclick=()=>{DEC=e.dataset.d;SCOPE=DECS[DEC][1];go()})}
 function render(){
- const to14=addDays(today,14),to60=addDays(today,60),to10=addDays(today,10);
+ const to14=addDays(today,14),to60=addDays(today,90),to10=addDays(today,10);
  const up=EVS.filter(e=>active(e,today,to60));
  cpt(up.filter(inZone));drawZone(up);
  const ann=up.filter(e=>HOMEK(e.key)).sort((a,b)=>(a.d+a.h).localeCompare(b.d+b.h));
@@ -468,6 +468,7 @@ async function load(){
  aj=(Array.isArray(aj)?aj:[]).flatMap(a=>{if(!a||!a.rec||!a.d)return[a];const js=[].concat(a.rec).map(x=>JRS[String(x).toLowerCase()]).filter(x=>x!=null);const t0=new Date();t0.setHours(0,0,0,0);const st=new Date(a.d+'T00:00:00');let c=st>t0?st:t0;const lim=new Date(t0);lim.setDate(lim.getDate()+63);const fin=a.fin?new Date(a.fin+'T00:00:00'):lim;const out=[];for(let x=new Date(c);x<=lim&&x<=fin;x.setDate(x.getDate()+1))if(js.includes(x.getDay()))out.push(Object.assign({},a,{d:ISO(x),fin:'',rec:null}));return out});
  const NZ=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g,'').slice(0,24),DEJA=new Set(EVS.map(e=>e.d+'|'+NZ(e.t)));
  aj.forEach(a=>{if(!a||!a.d||!a.t)return;if(DEJA.has(a.d+'|'+NZ(a.t)))return;DEJA.add(a.d+'|'+NZ(a.t));EVS.push({d:a.d,h:a.h||'',t:a.t,en:a.en||'',nl:a.nl||'',de:a.de||'',es:a.es||'',place:a.lieu||'',addr:'',com:a.commune||CFG.commune,key:a.key||CFG.key,lat:a.lat,lng:a.lng,price:a.prix||'',free:/gratuit/i.test(a.prix||''),kids:!!a.enfants,type:a.type||'spec',end:a.fin||'',src:a.source||'Proposé par un organisateur',desc:a.desc||'',dist:typeof a.lat==='number'?km(HOME,[a.lat,a.lng]):0,st:null})});
+ if(CFG.masquer)EVS=EVS.filter(e=>!CFG.masquer.some(x=>e.t===x.t&&(!x.du||e.d>=x.du)&&(!x.au||e.d<=x.au)));
  if(MA){const NZ2=x=>String(x||'').toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g,'').slice(0,24),MS=new Set(MA.masquer||[]),CO=MA.corriger||{},SG=e=>[e.d+'|'+NZ2(e.t),'*|'+NZ2(e.t)];
   EVS=EVS.filter(e=>!SG(e).some(k=>MS.has(k)));
   EVS.forEach(e=>{const k=SG(e),c=CO[k[0]]||CO[k[1]];if(!c)return;['t','en','nl','de','es','h','desc','type'].forEach(x=>{if(c[x])e[x]=c[x]});if(c.d&&!CO[k[1]])e.d=c.d;if(c.lieu){e.place=c.lieu;e.addr=''}if(c.prix){e.price=c.prix;e.free=/gratuit/i.test(c.prix)}if(c.fin)e.end=c.fin;if(typeof c.lat==='number'){e.lat=c.lat;e.lng=c.lng;e.dist=km(HOME,[c.lat,c.lng])}})}

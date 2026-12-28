@@ -148,6 +148,13 @@ resub(r"\{fr:\"Pas encore de rendez-vous annoncé pour les prochaines semaines\.
                             'nl': "Nog geen activiteiten aangekondigd voor de komende weken.", 'de': "Für die kommenden Wochen sind noch keine Termine angekündigt.",
                             'es': "Aún no hay eventos anunciados para las próximas semanas."}, ensure_ascii=False) + "[L]", flags=re.S)
 
+# --- Horizon de 90 jours (les fêtes de village sont annoncées longtemps à l'avance)
+rep("to60=addDays(today,60)", "to60=addDays(today,90)")
+for a in ["fr:['rendez-vous dans les 60 prochains jours'","en:['events in the next 60 days'","nl:['activiteiten in de komende 60 dagen'","de:['Termine in den nächsten 60 Tagen'","es:['eventos en los próximos 60 días'"]:
+    rep(a, a.replace('60','90'))
+# --- Rendez-vous automatiques à masquer (jours de fermeture du musée de Fromelles : arrêté MEL, fermeture annuelle)
+rep("st:null})});\n", "st:null})});\n if(CFG.masquer)EVS=EVS.filter(e=>!CFG.masquer.some(x=>e.t===x.t&&(!x.du||e.d>=x.du)&&(!x.au||e.d<=x.au)));\n")
+
 # Restes acceptés : la liste COMM des communes de la MEL (clé « annoeullin ») et la proposition d'événement (rubrique retirée)
 left = [m.start() for m in re.finditer(r"Ann(œ|oe)ullin|annoeullin", s)]
 for p in left:
