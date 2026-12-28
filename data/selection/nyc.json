@@ -731,11 +731,11 @@
       "n": "Tanoreen",
       "a": "7523 Third Avenue, Brooklyn",
       "d": {
-       "fr": "Cuisine du Moyen-Orient, Bay Ridge. Bib Gourmand du Guide Michelin.",
-       "en": "Middle Eastern cooking, Bay Ridge. Michelin Guide Bib Gourmand.",
-       "nl": "Midden-Oosterse keuken, Bay Ridge. Bib Gourmand in de Michelingids.",
-       "de": "Nahöstliche Küche, Bay Ridge. Bib Gourmand im Guide Michelin.",
-       "es": "Cocina de Oriente Medio, Bay Ridge. Bib Gourmand de la Guía Michelin."
+       "fr": "Cuisine du Moyen-Orient, Bay Ridge.",
+       "en": "Middle Eastern cooking, Bay Ridge.",
+       "nl": "Midden-Oosterse keuken, Bay Ridge.",
+       "de": "Nahöstliche Küche, Bay Ridge.",
+       "es": "Cocina de Oriente Medio, Bay Ridge."
       },
       "lat": 40.630815,
       "lon": -74.027888
@@ -1127,11 +1127,11 @@
       "n": "The Cookery",
       "a": "39 Chestnut Street, Dobbs Ferry, New York",
       "d": {
-       "fr": "Cuisine italienne généreuse, carte qui change souvent. Fermé lundi et mardi. Présent dans le Guide Michelin.",
-       "en": "Generous Italian cooking with a menu that changes often. Closed Monday and Tuesday. Listed in the Michelin Guide.",
-       "nl": "Gulle Italiaanse keuken met een vaak wisselende kaart. Gesloten op maandag en dinsdag. Opgenomen in de Michelingids.",
-       "de": "Großzügige italienische Küche mit häufig wechselnder Karte. Montag und Dienstag geschlossen. Im Guide Michelin vertreten.",
-       "es": "Cocina italiana generosa, con una carta que cambia a menudo. Cierra lunes y martes. Presente en la Guía Michelin."
+       "fr": "Cuisine italienne généreuse, carte qui change souvent. Fermé lundi et mardi. Bib Gourmand du Guide Michelin.",
+       "en": "Generous Italian cooking with a menu that changes often. Closed Monday and Tuesday. Michelin Guide Bib Gourmand.",
+       "nl": "Gulle Italiaanse keuken met een vaak wisselende kaart. Gesloten op maandag en dinsdag. Bib Gourmand in de Michelingids.",
+       "de": "Großzügige italienische Küche mit häufig wechselnder Karte. Montag und Dienstag geschlossen. Bib Gourmand im Guide Michelin.",
+       "es": "Cocina italiana generosa, con una carta que cambia a menudo. Cierra lunes y martes. Bib Gourmand de la Guía Michelin."
       },
       "lat": 41.01416,
       "lon": -73.87659
@@ -1140,11 +1140,11 @@
       "n": "Chutney Masala",
       "a": "76 Main Street, Irvington, New York",
       "d": {
-       "fr": "Cuisine indienne à partager, près de l’Hudson. Présent dans le Guide Michelin.",
-       "en": "Indian dishes to share, near the Hudson. Listed in the Michelin Guide.",
-       "nl": "Indiase gerechten om te delen, bij de Hudson. Opgenomen in de Michelingids.",
-       "de": "Indische Gerichte zum Teilen, nahe dem Hudson. Im Guide Michelin vertreten.",
-       "es": "Platos indios para compartir, cerca del Hudson. Presente en la Guía Michelin."
+       "fr": "Cuisine indienne à partager, près de l’Hudson. Bib Gourmand du Guide Michelin.",
+       "en": "Indian dishes to share, near the Hudson. Michelin Guide Bib Gourmand.",
+       "nl": "Indiase gerechten om te delen, bij de Hudson. Bib Gourmand in de Michelingids.",
+       "de": "Indische Gerichte zum Teilen, nahe dem Hudson. Bib Gourmand im Guide Michelin.",
+       "es": "Platos indios para compartir, cerca del Hudson. Bib Gourmand de la Guía Michelin."
       },
       "lat": 41.039114,
       "lon": -73.868552
