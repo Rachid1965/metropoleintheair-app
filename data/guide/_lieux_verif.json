@@ -4319,14 +4319,18 @@
    "nom": "Matériaux Authentiques",
    "quartier": "tourcoing",
    "point": [
-    50.72,
-    3.15
+    50.711911,
+    3.147001
    ],
    "vu": "2026-12-28",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "corrigé",
+   "raison": "vérifié à la main (28/12/2026) : 13 rue Michel Raillard, 59200 Tourcoing (opalis.eu, fiche du 27/02/2025 ; point de la Base Adresse Nationale par l'action Géocodage)",
    "au_point": "1 2 3 soleil, Rue d'Austerlitz, Tourcoing",
-   "sig": "Matériaux Authentiques|50.72000|3.15000"
+   "sig": "Matériaux Authentiques|50.71191|3.14700",
+   "ancien": [
+    50.72,
+    3.15
+   ]
   },
   "bulle": {
    "nom": "La Bulle Café",
