@@ -21,4 +21,5 @@ for f in g['features']:
     geo=f['geometry'];polys=geo['coordinates'] if geo['type']=='MultiPolygon' else [geo['coordinates']]
     out.append({'n':nom,'p':[[[round(x,5),round(y,5)] for x,y in ring[::2] or ring] for ring in [pl[0] for pl in polys]]})
     print('Q',nom,list(p.keys()))
+import os;os.makedirs('data/geo',exist_ok=True)
 open('data/geo/quartiers-lille.json','w').write(json.dumps({'source':'Ville de Lille, opendata.lillemetropole.fr ('+d+'), Licence Ouverte','q':out},ensure_ascii=False))
