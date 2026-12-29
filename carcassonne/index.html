@@ -136,11 +136,11 @@ header button{flex:none;max-width:68px;line-height:1.15}header .t{white-space:no
 
 <main>
  <div class="ouBox" translate="no"><label for="ou" id="ouL">📍 Où ?</label><select id="ou"></select></div>
+ <details class="sec" id="la-nuit" translate="no"><summary><span class="ic">🌙</span><span class="h" id="nuH">La nuit</span><span class="c" id="nuN"></span></summary><div class="body"><p class="intro" id="nuI"></p><div class="nuF" id="nuF"></div><div id="nu"></div><div id="nuO"></div></div></details>
  <details class="sec" id="chercher" translate="no" open><summary><span class="ic">🔎</span><span class="h" id="qH">Chercher</span><span class="c" id="qN"></span></summary><div class="body"><div class="qbox"><input id="q" type="search" autocomplete="off" enterkeyhint="search"><button type="button" id="qX" aria-label="Effacer">✕</button></div><div class="qhint" id="qHint"></div><div id="qR"></div></div></details>
 
- <details class="sec" id="la-nuit" translate="no"><summary><span class="ic">🌙</span><span class="h" id="nuH">La nuit</span><span class="c" id="nuN"></span></summary><div class="body"><p class="intro" id="nuI"></p><div class="nuF" id="nuF"></div><div id="nu"></div><div id="nuO"></div></div></details>
  <details class="sec" id="pour-vous" open><summary><span class="ic">💛</span><span class="h">Pour vous</span><span class="c" id="pvN"></span></summary><div class="body"><p class="intro">Selon vos envies, à Carcassonne d'abord, puis tout autour.</p><div id="pv"></div></div></details>
- <details class="sec" id="agenda"><summary><span class="ic">📅</span><span class="h">Agenda de Carcassonne, jour par jour</span><span class="c" id="agN"></span></summary><div class="body"><div id="ag"></div></div></details>
+ <details class="sec" id="agenda"><summary><span class="ic">📅</span><span class="h">Agenda de Carcassonne<span class="sub">jour par jour</span></span><span class="c" id="agN"></span></summary><div class="body"><div id="ag"></div></div></details>
  <details class="sec" id="expos"><summary><span class="ic">🖼️</span><span class="h">Expositions en cours</span><span class="c" id="exN"></span></summary><div class="body"><div id="ex"></div></div></details>
  <details class="sec" id="pas-loin"><summary><span class="ic">🚗</span><span class="h">Autour de Carcassonne</span><span class="c" id="plN"></span></summary><div class="body"><p class="intro">Les temps forts des 10 prochains jours aux alentours, du plus proche au plus loin.</p><div id="pl"></div></div></details>
  <details class="sec" id="manger" style="display:none" translate="no"><summary><span class="ic">🍽️</span><span class="h" id="mgH">Où manger</span><span class="c" id="mgN"></span></summary><div class="body"><p class="intro" id="mgI"></p><div id="mg"></div></div></details>
@@ -529,7 +529,7 @@ const R=window.render;window.render=function(){
  try{R.apply(this,arguments)}finally{CFG.commune=oc;CFG.a=oa}
  try{opts();const pl=$('pas-loin');if(pl)pl.style.display=W?'none':'';
   if(W)document.querySelectorAll('.cpt span').forEach(x=>x.remove());
-  const h=document.querySelector('#agenda summary .h');if(h)h.textContent=W?(X[L]||X.fr).ag+NOM():T('Agenda de Carcassonne, jour par jour')}catch(e){}};
+  const h=document.querySelector('#agenda summary .h');if(h){const t=W?(X[L]||X.fr).ag+NOM():T('Agenda de Carcassonne, jour par jour'),i=t.lastIndexOf(', '),e=v=>String(v).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));h.innerHTML=i>0?e(t.slice(0,i))+'<span class="sub">'+e(t.slice(i+2))+'</span>':e(t)}}catch(e){}};
 $('ou').onchange=ev=>{W=ev.target.value;store.set('ou',W);try{window.goatcounter&&window.goatcounter.count({path:'ou-'+CFG.key+'-'+(W||'defaut'),title:'Où ?',event:true})}catch(e){}render();const a=$('agenda');if(W&&a){a.open=true}};
 opts()})();</script>
 <!-- PARTAGE : bouton « Partagez l'appli » sous les langues (20/12/2026, à garder dans toutes les applis) -->
@@ -559,7 +559,7 @@ var haut=true;addEventListener('scroll',function(){var y=scrollY||document.docum
 })();</script>
 <script>/* Base commune InTheAir : petits doigts jaunes animés sur les endroits à toucher (rubriques fermées, boutons « Ma ville », « Mes envies »). */
 (function(){var c=document.createElement('style');c.textContent=
- 'main>details.sec>summary,.mvT button,#btnProf{position:relative}'+
+ 'main>details.sec>summary,.mvT button,#btnProf,.ouBox{position:relative}.ouBox>.itaDp{right:30px;bottom:-7px}'+
  '.itaDp{position:absolute;right:8px;bottom:-5px;z-index:3;pointer-events:none;width:18px;height:18px}'+
  '.itaDp .d{position:absolute;left:0;top:0;font-size:16px;line-height:1;filter:drop-shadow(0 1px 2px rgba(0,0,0,.4));animation:itaTp 1.8s ease-in-out infinite;transform-origin:50% 0}'+
  '.itaDp .r{position:absolute;left:3px;top:-4px;width:11px;height:11px;border-radius:50%;border:2px solid #e9c46a;opacity:0;animation:itaRg 1.8s ease-out infinite}'+
@@ -568,7 +568,7 @@ var haut=true;addEventListener('scroll',function(){var y=scrollY||document.docum
  '@keyframes itaTp{0%,100%{transform:translateY(0) rotate(-12deg)}45%{transform:translateY(-6px) rotate(-12deg)}55%{transform:translateY(-1px) scale(.9) rotate(-12deg)}}'+
  '@keyframes itaRg{0%,50%{opacity:0;transform:scale(.4)}60%{opacity:.9}100%{opacity:0;transform:scale(1.8)}}'+
  '@media(prefers-reduced-motion:reduce){.itaDp .d,.itaDp .r{animation:none}}';document.head.appendChild(c);
-var n=0;function poser(){[].forEach.call(document.querySelectorAll('main>details.sec>summary,.mvT button,#btnProf'),function(e){if(e.querySelector(':scope>.itaDp')||e.offsetParent===null)return;
+var n=0;function poser(){[].forEach.call(document.querySelectorAll('main>details.sec>summary,.mvT button,#btnProf,.ouBox'),function(e){if(e.querySelector(':scope>.itaDp')||e.offsetParent===null)return;
  var d=document.createElement('span');d.className='itaDp';d.setAttribute('aria-hidden','true');var t=(n++%6)*0.3;d.innerHTML='<span class="r" style="animation-delay:'+t+'s"></span><span class="d" style="animation-delay:'+t+'s">👆</span>';e.appendChild(d)})}
 poser();setInterval(poser,1500)})();</script>
 <script>/* LA NUIT (29/12/2026, demande de Christophe : « pour les noctambules ») : soirées, DJ, concerts et spectacles du soir, lus dans data/guide/nuit-carcassonne.js du guide MetropoleInTheAir ; filtres ce soir / demain / ce week-end / tout ; 5 langues. */
@@ -592,10 +592,16 @@ function draw(){const N=window.ITA_NUIT_CARCASSONNE;if(!N)return;const x=X[lg()]
  $('nuF').innerHTML=x.f.map((t,i)=>`<button type="button" data-f="${i}" class="${i===F?'on':''}">${t}</button>`).join('');
  $('nuF').querySelectorAll('button').forEach(b=>b.onclick=()=>{F=+b.dataset.f;draw()});
  if(!L2.length){$('nu').innerHTML=`<div class="empty">${x.v}</div>`;return}
- let h='',cur='';for(const s of L2){if(s.d!==cur){cur=s.d;h+=`<div class="nuD">${esc(jour(s.d))}</div>`}
+ const OP={};document.querySelectorAll('#nu details[data-k]').forEach(d=>OP[d.dataset.k]=d.open);
+ const lim=iso(new Date(now.getFullYear(),now.getMonth(),now.getDate()+7)),grp=F>=2,G=[];
+ for(const s of L2){const k=!grp?'':(s.d<lim?s.d:s.d.slice(0,7));let g=G[G.length-1];if(!g||g.k!==k){g={k,l:[]};G.push(g)}g.l.push(s)}
+ const mois=m=>{const t=new Date(m+'-15T12:00:00').toLocaleDateString({fr:'fr-FR',en:'en-GB',nl:'nl-BE',de:'de-DE',es:'es-ES'}[lg()],{month:'long',year:'numeric'});return '📅 '+t.charAt(0).toUpperCase()+t.slice(1)};
+ let h='';G.forEach((g,gi)=>{const o=OP[g.k]!==undefined?OP[g.k]:gi===0;if(grp)h+=`<details class="day nuG" data-k="${g.k}"${o?' open':''}><summary>${esc(g.k.length===10?jour(g.k):mois(g.k))}<span class="c">${g.l.length}</span></summary><div class="in">`;let cur=grp&&g.k.length===10?g.k:'';
+ for(const s of g.l){if(s.d!==cur){cur=s.d;h+=`<div class="nuD">${esc(jour(s.d))}</div>`}
   const t=(lg()!=='fr'&&s.tr&&s.tr[lg()])||s.t,pr=s.g?x.fr:(s.p||''),map='https://www.google.com/maps/dir/?api=1&destination='+s.la+','+s.lo;
   const fin=s._fin&&s._fin>s.d?' · '+x.ch+new Date(s._fin+'T12:00:00').toLocaleDateString({fr:'fr-FR',en:'en-GB',nl:'nl-BE',de:'de-DE',es:'es-ES'}[lg()],{day:'numeric',month:'long'}):'';
   h+=`<div class="card"><div class="m">${ICO[s.k]||'🌙'} ${esc(s.h.replace(':','h'))}${esc(fin)}${pr?' · '+esc(pr):''}</div><div class="n">${esc(t)}</div><div class="m">📍 ${esc(s.l)}</div><div class="acts"><a href="${map}" target="_blank" rel="noopener">🧭 ${x.go}</a></div></div>`}
+ if(grp)h+='</div></details>'});
  $('nu').innerHTML=h}
 const sc=document.createElement('script');sc.src='https://app.metropoleintheair.com/data/guide/nuit-carcassonne.js?t='+Math.floor(Date.now()/12e4);sc.onload=draw;document.head.appendChild(sc);
 const R=window.render;window.render=function(){R.apply(this,arguments);try{draw()}catch(e){}};
@@ -608,21 +614,22 @@ aj();addEventListener('resize',aj);if(document.fonts&&document.fonts.ready)docum
 const o=new MutationObserver(aj);L.forEach(([q])=>{const e=document.querySelector(q);if(e)o.observe(e,{childList:true,characterData:true,subtree:true})})})();</script>
 <script>/* OÙ SORTIR LE SOIR (29/12/2026, demandes de Christophe) : « Notre sélection » = 7 endroits pour boire un verre, un par jour de la semaine (data/sortir/carcassonne.json, champ selection, revue chaque semaine : 5 meilleurs + 2 qui montent, marqués « On nous en a parlé ») ; discothèques et bars de nuit toujours affichés. Aucune source de notes citée. */
 (function(){const $=id=>document.getElementById(id),esc=t=>String(t||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const X={fr:{h:'Où sortir le soir',b:'Un verre ce soir : notre sélection',i:'Chaque semaine, nous choisissons 7 endroits pour boire un verre, un par jour.',s:'Ce soir',m:'🔥 On nous en a parlé',c:'Pour finir la nuit',go:'Y aller',j:['lundi','mardi','mercredi','jeudi','vendredi','samedi','dimanche']},
-en:{h:'Where to go out',b:'A drink tonight: our pick',i:'Every week we choose 7 places for a drink, one for each day.',s:'Tonight',m:'🔥 People told us about it',c:'To end the night',go:'Get there',j:['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday']},
-nl:{h:'Waar uitgaan',b:'Vanavond iets drinken: onze keuze',i:'Elke week kiezen we 7 plekken om iets te drinken, één per dag.',s:'Vanavond',m:'🔥 Er werd ons over verteld',c:'Om de nacht af te sluiten',go:'Erheen',j:['maandag','dinsdag','woensdag','donderdag','vrijdag','zaterdag','zondag']},
-de:{h:'Wohin am Abend',b:'Heute Abend ein Glas: unsere Auswahl',i:'Jede Woche wählen wir 7 Orte für ein Glas aus, einen pro Tag.',s:'Heute Abend',m:'🔥 Man hat uns davon erzählt',c:'Zum Ausklang der Nacht',go:'Hinkommen',j:['Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag','Sonntag']},
-es:{h:'Dónde salir',b:'Una copa esta noche: nuestra selección',i:'Cada semana elegimos 7 sitios para tomar algo, uno por día.',s:'Esta noche',m:'🔥 Nos han hablado de él',c:'Para terminar la noche',go:'Cómo llegar',j:['lunes','martes','miércoles','jueves','viernes','sábado','domingo']}};
+const X={fr:{h:'Où sortir ce soir ?',o1:'Boire un verre ?',o2:'Commencer la nuit ?',b:'Un verre ce soir : notre sélection',i:'Chaque semaine, nous choisissons 7 endroits pour boire un verre, un par jour.',s:'Ce soir',m:'🔥 On nous en a parlé',c:'Pour finir la nuit',go:'Y aller',j:['lundi','mardi','mercredi','jeudi','vendredi','samedi','dimanche']},
+en:{h:'Where to go out tonight?',o1:'Grab a drink?',o2:'Start the night?',b:'A drink tonight: our pick',i:'Every week we choose 7 places for a drink, one for each day.',s:'Tonight',m:'🔥 People told us about it',c:'To end the night',go:'Get there',j:['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday']},
+nl:{h:'Waar vanavond uitgaan?',o1:'Iets drinken?',o2:'De nacht beginnen?',b:'Vanavond iets drinken: onze keuze',i:'Elke week kiezen we 7 plekken om iets te drinken, één per dag.',s:'Vanavond',m:'🔥 Er werd ons over verteld',c:'Om de nacht af te sluiten',go:'Erheen',j:['maandag','dinsdag','woensdag','donderdag','vrijdag','zaterdag','zondag']},
+de:{h:'Wohin heute Abend?',o1:'Etwas trinken?',o2:'Die Nacht beginnen?',b:'Heute Abend ein Glas: unsere Auswahl',i:'Jede Woche wählen wir 7 Orte für ein Glas aus, einen pro Tag.',s:'Heute Abend',m:'🔥 Man hat uns davon erzählt',c:'Zum Ausklang der Nacht',go:'Hinkommen',j:['Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag','Sonntag']},
+es:{h:'¿Dónde salir esta noche?',o1:'¿Tomar algo?',o2:'¿Empezar la noche?',b:'Una copa esta noche: nuestra selección',i:'Cada semana elegimos 7 sitios para tomar algo, uno por día.',s:'Esta noche',m:'🔥 Nos han hablado de él',c:'Para terminar la noche',go:'Cómo llegar',j:['lunes','martes','miércoles','jueves','viernes','sábado','domingo']}};
 const ICO={club:'🪩',dj:'🎧',pub:'🍺',cave:'🍷',concert:'🎷',bar:'🍸'};let D=null;const lg=()=>X[L]?L:'fr';
 function carte(v,tete,soir){const x=X[lg()],map='https://www.google.com/maps/dir/?api=1&destination='+v.lat+','+v.lng;
  return `<div class="card${soir?' nuSoir':''}">${tete?`<div class="m nuJ">${tete}</div>`:''}<div class="n">${ICO[v.t]||'🍸'} ${esc(v.n)}</div><div class="m">${esc(v.d[lg()]||v.d.fr)}</div><div class="m">📍 ${esc(v.a)}</div><div class="acts"><a href="${map}" target="_blank" rel="noopener">🧭 ${x.go}</a></div></div>`}
 function draw(){if(!D||!$('nuO'))return;const x=X[lg()],B={};D.bars.forEach(b=>B[b.n]=b);const auj=((new Date().getDay()+6)%7)+1;
  const J=((D.selection||{}).jours||[]).filter(e=>B[e.n]).slice().sort((a,b)=>((a.j-auj+7)%7)-((b.j-auj+7)%7));
  const tete=e=>(e.j===auj?'<b>'+x.s+'</b> · ':'')+x.j[e.j-1]+(e.tag==='monte'?' · '+x.m:'');
- $('nuO').innerHTML=`<div class="nuS">🍸 ${x.h}</div><div class="nuD">${x.b}</div><p class="intro">${x.i}</p>${J.map(e=>carte(B[e.n],tete(e),e.j===auj)).join('')}<div class="nuD">${x.c}</div>${D.clubs.map(v=>carte(v)).join('')}`}
+ const OP={};$('nuO').querySelectorAll('details[data-k]').forEach(d=>OP[d.dataset.k]=d.open);const op=k=>OP[k]?' open':'';
+ $('nuO').innerHTML=`<details class="day nuX" data-k="x"${op('x')}><summary>🍸 ${x.h}</summary><div class="in"><details class="day" data-k="v"${op('v')}><summary>🍷 ${x.o1}<span class="c">${J.length}</span></summary><div class="in"><div class="nuD">${x.b}</div><p class="intro">${x.i}</p>${J.map(e=>carte(B[e.n],tete(e),e.j===auj)).join('')}</div></details><details class="day" data-k="c"${op('c')}><summary>🪩 ${x.o2}<span class="c">${D.clubs.length}</span></summary><div class="in">${D.clubs.map(v=>carte(v)).join('')}</div></details></div></details>`}
 fetch('https://app.metropoleintheair.com/data/sortir/carcassonne.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{D=j;draw()}).catch(()=>{});
 const R=window.render;window.render=function(){R.apply(this,arguments);try{draw()}catch(e){}};
 new MutationObserver(()=>{try{draw()}catch(e){}}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});})();</script>
-<style>.nuSoir{border:2px solid var(--navy)}.nuJ{text-transform:none;font-weight:600;color:var(--navy)}.nuJ::first-letter{text-transform:uppercase}.nuS{font:700 17px Gelasio,serif;color:#fff;background:linear-gradient(90deg,#1d1530,#3a2350);border-radius:12px;padding:9px 13px;margin:22px 0 4px}</style>
+<style>#agenda summary .h .sub{display:block;font:500 13px Inter,sans-serif;color:var(--muted);margin-top:1px}details.nuX{margin-top:18px;border:0;background:transparent}details.nuX>summary{font:700 17px Gelasio,serif;color:#fff;background:linear-gradient(90deg,#1d1530,#3a2350);border-radius:12px}details.nuX>summary::after{color:#fff;margin-left:auto}details.nuX>.in{padding:2px 0 0}details.nuG .nuD:first-child{margin-top:6px}.nuSoir{border:2px solid var(--navy)}.nuJ{text-transform:none;font-weight:600;color:var(--navy)}.nuJ::first-letter{text-transform:uppercase}.nuS{font:700 17px Gelasio,serif;color:#fff;background:linear-gradient(90deg,#1d1530,#3a2350);border-radius:12px;padding:9px 13px;margin:22px 0 4px}</style>
 </body>
 </html>
