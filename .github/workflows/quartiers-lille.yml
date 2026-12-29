@@ -1,0 +1,13 @@
+name: Quartiers de Lille
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  q:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/quartiers_lille.py
+      - run: |
+          git config user.name "github-actions" && git config user.email "actions@github.com"
+          git add data/geo/quartiers-lille.json && git commit -m "Quartiers de Lille (découpage officiel, Ville de Lille)" && for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
