@@ -138,8 +138,8 @@ header button{flex:none;max-width:68px;line-height:1.15}header .t{white-space:no
 <main>
  <details class="sec" id="chercher" translate="no" open><summary><span class="ic">🔎</span><span class="h" id="qH">Chercher</span><span class="c" id="qN"></span></summary><div class="body"><span class="qL">🔎 <span id="qL2">Chercher</span></span><div class="qbox"><input id="q" type="search" autocomplete="off" enterkeyhint="search"><button type="button" id="qX" aria-label="Effacer">✕</button></div><div class="qhint" id="qHint"></div><div id="qZ"></div><div id="qR"></div></div></details>
  <div class="ouBox" translate="no"><label for="ou" id="ouL">📍 Où ?</label><select id="ou"></select></div>
- <div class="jn" id="jn" translate="no"><button type="button" class="t jo" data-v="jour"><span class="i">☀️</span><span class="l" id="jnJ">Le jour</span><span class="c" id="jnJc"></span></button><button type="button" class="t nu" data-v="nuit"><span class="i">🌙</span><span class="l" id="jnN">La nuit</span><span class="c" id="jnNc"></span></button></div>
- <details class="sec" id="la-nuit" translate="no"><summary><span class="ic">🌙</span><span class="h" id="nuH">La nuit</span><span class="c" id="nuN"></span></summary><div class="body"><p class="intro" id="nuI"></p><div class="nuF" id="nuF"></div><div id="nu"></div><div id="nuO"></div></div></details>
+ 
+ 
 
  <details class="sec" id="pour-vous" open><summary><span class="ic">💛</span><span class="h">Pour vous</span><span class="c" id="pvN"></span></summary><div class="body"><p class="intro">Selon vos envies, à Carcassonne d'abord, puis tout autour.</p><div id="pv"></div></div></details>
  <details class="sec" id="agenda"><summary><span class="ic">📅</span><span class="h">Agenda de Carcassonne<span class="sub">jour par jour</span></span><span class="c" id="agN"></span></summary><div class="body"><div id="ag"></div></div></details>
@@ -573,87 +573,15 @@ var haut=true;addEventListener('scroll',function(){var y=scrollY||document.docum
 var n=0;function poser(){[].forEach.call(document.querySelectorAll('main>details.sec>summary,.mvT button,#btnProf,.ouBox'),function(e){if(e.querySelector(':scope>.itaDp')||e.offsetParent===null)return;
  var d=document.createElement('span');d.className='itaDp';d.setAttribute('aria-hidden','true');var t=(n++%6)*0.3;d.innerHTML='<span class="r" style="animation-delay:'+t+'s"></span><span class="d" style="animation-delay:'+t+'s">👆</span>';e.appendChild(d)})}
 poser();setInterval(poser,1500)})();</script>
-<script>/* LA NUIT (29/12/2026, demande de Christophe : « pour les noctambules ») : soirées, DJ, concerts et spectacles du soir, lus dans data/guide/nuit-carcassonne.js du guide MetropoleInTheAir ; filtres ce soir / demain / ce week-end / tout ; 5 langues. */
-(function(){const $=id=>document.getElementById(id);
-const X={fr:{h:'La nuit',i:'Pour les noctambules : DJ, concerts, jams, scènes rap et spectacles du soir, à Carcassonne et autour.',f:['Ce soir','Demain','Ce week-end','Tout'],v:'Rien de prévu pour ce choix. Regardez « Tout ».',go:'Y aller',n:['soirée','soirées'],fr:'gratuit',ch:'chaque soir jusqu’au '},
-en:{h:'The night',i:'For night owls: DJs, gigs, jams, rap nights and evening shows in and around Carcassonne.',f:['Tonight','Tomorrow','This weekend','All'],v:'Nothing planned for this choice. Try “All”.',go:'Get there',n:['night out','nights out'],fr:'free',ch:'every evening until '},
-nl:{h:'De nacht',i:'Voor nachtuilen: dj’s, concerten, jams, rapavonden en avondvoorstellingen in en rond Carcassonne.',f:['Vanavond','Morgen','Dit weekend','Alles'],v:'Niets gepland voor deze keuze. Kijk bij „Alles”.',go:'Erheen',n:['avond','avonden'],fr:'gratis',ch:'elke avond tot '},
-de:{h:'Die Nacht',i:'Für Nachtschwärmer: DJs, Konzerte, Jams, Rap-Abende und Abendvorstellungen in und um Carcassonne.',f:['Heute Abend','Morgen','Dieses Wochenende','Alle'],v:'Nichts geplant für diese Auswahl. Schauen Sie unter „Alle“.',go:'Hinkommen',n:['Abend','Abende'],fr:'gratis',ch:'jeden Abend bis '},
-es:{h:'La noche',i:'Para noctámbulos: DJ, conciertos, jams, noches de rap y espectáculos nocturnos en Carcasona y alrededores.',f:['Esta noche','Mañana','Este fin de semana','Todo'],v:'Nada previsto para esta opción. Mire «Todo».',go:'Cómo llegar',n:['salida','salidas'],fr:'gratis',ch:'cada noche hasta el '}};
-const ICO={dj:'🎧',club:'🪩',concert:'🎷',spec:'🎭',fete:'🎉',fam:'✨',cave:'🍷'};
-let F=3;const lg=()=>X[L]?L:'fr',iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
-const esc=t=>String(t||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-function jour(d){const D=new Date(d+'T12:00:00');return D.toLocaleDateString({fr:'fr-FR',en:'en-GB',nl:'nl-BE',de:'de-DE',es:'es-ES'}[lg()],{weekday:'long',day:'numeric',month:'long'})}
-function draw(){const N=window.ITA_NUIT_CARCASSONNE;if(!N)return;const x=X[lg()],now=new Date(),A=iso(now),B=iso(new Date(now.getFullYear(),now.getMonth(),now.getDate()+1)),we=[];
- for(let i=0;i<7;i++){const d=new Date(now.getFullYear(),now.getMonth(),now.getDate()+i);if([5,6,0].includes(d.getDay()))we.push(iso(d));if(d.getDay()===0&&i>0)break}
- const fut=N.filter(s=>s.d>=A),Q=[s=>s.d===A,s=>s.d===B,s=>we.includes(s.d),()=>true];let L2=fut.filter(Q[F]);
- /* même spectacle chaque soir (son et lumière…) : une seule ligne « chaque soir jusqu'au … » quand plusieurs jours sont affichés */
- if(F>=2){const k=s=>s.t+'|'+s.l+'|'+s.h,last={},seen=new Set();L2.forEach(s=>{last[k(s)]=s.d});const cnt={};L2.forEach(s=>{cnt[k(s)]=(cnt[k(s)]||0)+1});
-  L2=L2.filter(s=>{const K=k(s);if(cnt[K]<3)return true;if(seen.has(K))return false;seen.add(K);s._fin=last[K];return true})}
- $('nuH').textContent=x.h;$('nuI').textContent=x.i;$('nuN').textContent=fut.length+' '+x.n[fut.length>1?1:0];
- $('nuF').innerHTML=x.f.map((t,i)=>`<button type="button" data-f="${i}" class="${i===F?'on':''}">${t}</button>`).join('');
- $('nuF').querySelectorAll('button').forEach(b=>b.onclick=()=>{F=+b.dataset.f;draw()});
- if(!L2.length){$('nu').innerHTML=`<div class="empty">${x.v}</div>`;return}
- const OP={};document.querySelectorAll('#nu details[data-k]').forEach(d=>OP[d.dataset.k]=d.open);
- const lim=iso(new Date(now.getFullYear(),now.getMonth(),now.getDate()+7)),grp=F>=2,G=[];
- for(const s of L2){const k=!grp?'':(s.d<lim?s.d:s.d.slice(0,7));let g=G[G.length-1];if(!g||g.k!==k){g={k,l:[]};G.push(g)}g.l.push(s)}
- const mois=m=>{const t=new Date(m+'-15T12:00:00').toLocaleDateString({fr:'fr-FR',en:'en-GB',nl:'nl-BE',de:'de-DE',es:'es-ES'}[lg()],{month:'long',year:'numeric'});return '📅 '+t.charAt(0).toUpperCase()+t.slice(1)};
- let h='';G.forEach((g,gi)=>{const o=OP[g.k]!==undefined?OP[g.k]:gi===0;if(grp)h+=`<details class="day nuG" data-k="${g.k}"${o?' open':''}><summary>${esc(g.k.length===10?jour(g.k):mois(g.k))}<span class="c">${g.l.length}</span></summary><div class="in">`;let cur=grp&&g.k.length===10?g.k:'';
- for(const s of g.l){if(s.d!==cur){cur=s.d;h+=`<div class="nuD">${esc(jour(s.d))}</div>`}
-  const t=(lg()!=='fr'&&s.tr&&s.tr[lg()])||s.t,pr=s.g?x.fr:(s.p||''),map='https://www.google.com/maps/dir/?api=1&destination='+s.la+','+s.lo;
-  const fin=s._fin&&s._fin>s.d?' · '+x.ch+new Date(s._fin+'T12:00:00').toLocaleDateString({fr:'fr-FR',en:'en-GB',nl:'nl-BE',de:'de-DE',es:'es-ES'}[lg()],{day:'numeric',month:'long'}):'';
-  h+=`<div class="card"><div class="m">${ICO[s.k]||'🌙'} ${esc(s.h.replace(':','h'))}${esc(fin)}${pr?' · '+esc(pr):''}</div><div class="n">${esc(t)}</div><div class="m">📍 ${esc(s.l)}</div><div class="acts"><a href="${map}" target="_blank" rel="noopener">🧭 ${x.go}</a></div></div>`}
- if(grp)h+='</div></details>'});
- $('nu').innerHTML=h}
-const sc=document.createElement('script');sc.src='https://app.metropoleintheair.com/data/guide/nuit-carcassonne.js?t='+Math.floor(Date.now()/12e4);sc.onload=draw;document.head.appendChild(sc);
-const R=window.render;window.render=function(){R.apply(this,arguments);try{draw()}catch(e){}};
-new MutationObserver(()=>{try{draw()}catch(e){}}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});})();</script>
+
 <style>.nuF{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 8px}.nuF button{font:600 12.5px Inter,sans-serif;border:1px solid var(--line);background:var(--cream);border-radius:14px;padding:6px 11px;color:var(--ink);cursor:pointer;min-height:32px}.nuF button.on{background:var(--navy);color:#fff;border-color:var(--navy)}.nuD{font:600 13px Inter,sans-serif;color:var(--navy);margin:14px 0 2px}.nuD::first-letter{text-transform:uppercase}#la-nuit>summary{background:linear-gradient(90deg,#1d1530,#3a2350);color:#fff}#la-nuit>summary .h{color:#fff}</style>
-<script>/* une phrase = une ligne, dans les 5 langues : la taille s'ajuste à la largeur */
-(function(){const L=[['header .s',11.5,8.5],['.hero h1 .l1',25,14],['.hero h1 .l2',20,12]];
-function aj(){L.forEach(([q,M,m])=>{const b=document.querySelector(q),t=b&&b.firstElementChild;if(!t)return;b.style.fontSize=M+'px';const w=t.offsetWidth,d=b.clientWidth;if(w>d&&d)b.style.fontSize=Math.max(m,Math.floor(M*d/w*10-1)/10)+'px'})}
-aj();addEventListener('resize',aj);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(aj);
-const o=new MutationObserver(aj);L.forEach(([q])=>{const e=document.querySelector(q);if(e)o.observe(e,{childList:true,characterData:true,subtree:true})})})();</script>
-<script>/* OÙ SORTIR LE SOIR (29/12/2026, demandes de Christophe) : « Notre sélection » = 7 endroits pour boire un verre, un par jour de la semaine (data/sortir/carcassonne.json, champ selection, revue chaque semaine : 5 meilleurs + 2 qui montent, marqués « On nous en a parlé ») ; discothèques et bars de nuit toujours affichés. Aucune source de notes citée. */
-(function(){const $=id=>document.getElementById(id),esc=t=>String(t||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const X={fr:{h:'Où sortir ce soir ?',o1:'Boire un verre ?',o2:'Commencer la nuit ?',b:'Un verre ce soir : notre sélection',i:'Chaque semaine, nous choisissons 7 endroits pour boire un verre, un par jour.',s:'Ce soir',m:'🔥 On nous en a parlé',c:'Pour finir la nuit',go:'Y aller',j:['lundi','mardi','mercredi','jeudi','vendredi','samedi','dimanche']},
-en:{h:'Where to go out tonight?',o1:'Grab a drink?',o2:'Start the night?',b:'A drink tonight: our pick',i:'Every week we choose 7 places for a drink, one for each day.',s:'Tonight',m:'🔥 People told us about it',c:'To end the night',go:'Get there',j:['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday']},
-nl:{h:'Waar vanavond uitgaan?',o1:'Iets drinken?',o2:'De nacht beginnen?',b:'Vanavond iets drinken: onze keuze',i:'Elke week kiezen we 7 plekken om iets te drinken, één per dag.',s:'Vanavond',m:'🔥 Er werd ons over verteld',c:'Om de nacht af te sluiten',go:'Erheen',j:['maandag','dinsdag','woensdag','donderdag','vrijdag','zaterdag','zondag']},
-de:{h:'Wohin heute Abend?',o1:'Etwas trinken?',o2:'Die Nacht beginnen?',b:'Heute Abend ein Glas: unsere Auswahl',i:'Jede Woche wählen wir 7 Orte für ein Glas aus, einen pro Tag.',s:'Heute Abend',m:'🔥 Man hat uns davon erzählt',c:'Zum Ausklang der Nacht',go:'Hinkommen',j:['Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag','Sonntag']},
-es:{h:'¿Dónde salir esta noche?',o1:'¿Tomar algo?',o2:'¿Empezar la noche?',b:'Una copa esta noche: nuestra selección',i:'Cada semana elegimos 7 sitios para tomar algo, uno por día.',s:'Esta noche',m:'🔥 Nos han hablado de él',c:'Para terminar la noche',go:'Cómo llegar',j:['lunes','martes','miércoles','jueves','viernes','sábado','domingo']}};
-const ICO={club:'🪩',dj:'🎧',pub:'🍺',cave:'🍷',concert:'🎷',bar:'🍸'};let D=null;const lg=()=>X[L]?L:'fr';
-function carte(v,tete,soir){const x=X[lg()],map='https://www.google.com/maps/dir/?api=1&destination='+v.lat+','+v.lng;
- return `<div class="card${soir?' nuSoir':''}">${tete?`<div class="m nuJ">${tete}</div>`:''}<div class="n">${ICO[v.t]||'🍸'} ${esc(v.n)}</div><div class="m">${esc(v.d[lg()]||v.d.fr)}</div><div class="m">📍 ${esc(v.a)}</div><div class="acts"><a href="${map}" target="_blank" rel="noopener">🧭 ${x.go}</a></div></div>`}
-function draw(){if(!D||!$('nuO'))return;const x=X[lg()],B={};D.bars.forEach(b=>B[b.n]=b);const auj=((new Date().getDay()+6)%7)+1;
- const J=((D.selection||{}).jours||[]).filter(e=>B[e.n]).slice().sort((a,b)=>((a.j-auj+7)%7)-((b.j-auj+7)%7));
- const tete=e=>(e.j===auj?'<b>'+x.s+'</b> · ':'')+x.j[e.j-1]+(e.tag==='monte'?' · '+x.m:'');
- const OP={};$('nuO').querySelectorAll('details[data-k]').forEach(d=>OP[d.dataset.k]=d.open);const op=k=>OP[k]?' open':'';
- $('nuO').innerHTML=`<details class="day nuX" data-k="x"${op('x')}><summary>🍸 ${x.h}</summary><div class="in"><details class="day" data-k="v"${op('v')}><summary>🍷 ${x.o1}<span class="c">${J.length}</span></summary><div class="in"><div class="nuD">${x.b}</div><p class="intro">${x.i}</p>${J.map(e=>carte(B[e.n],tete(e),e.j===auj)).join('')}</div></details><details class="day" data-k="c"${op('c')}><summary>🪩 ${x.o2}<span class="c">${D.clubs.length}</span></summary><div class="in">${D.clubs.map(v=>carte(v)).join('')}</div></details></div></details>`}
-fetch('https://app.metropoleintheair.com/data/sortir/carcassonne.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{D=j;draw()}).catch(()=>{});
-const R=window.render;window.render=function(){R.apply(this,arguments);try{draw()}catch(e){}};
-new MutationObserver(()=>{try{draw()}catch(e){}}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});})();</script>
+
+
 <style>#agenda summary .h .sub{display:none}#agenda summary .h{white-space:nowrap;overflow:hidden;min-width:0;font-size:16px}#agenda summary{gap:8px}#pas-loin summary .h{white-space:nowrap;overflow:hidden;min-width:0}#pas-loin summary{gap:8px}details.nuX{margin-top:18px;border:0;background:transparent}details.nuX>summary{font:700 17px Gelasio,serif;color:#fff;background:linear-gradient(90deg,#1d1530,#3a2350);border-radius:12px}details.nuX>summary::after{color:#fff;margin-left:auto}details.nuX>.in{padding:2px 0 0}details.nuG .nuD:first-child{margin-top:6px}.nuSoir{border:2px solid var(--navy)}.nuJ{text-transform:none;font-weight:600;color:var(--navy)}.nuJ::first-letter{text-transform:uppercase}.nuS{font:700 17px Gelasio,serif;color:#fff;background:linear-gradient(90deg,#1d1530,#3a2350);border-radius:12px;padding:9px 13px;margin:22px 0 4px}</style>
-<script>/* 29/12/2026 (Christophe) : titre de l'Agenda sur une seule ligne, taille ajustée à la largeur, 5 langues */
-(function(){function fit(){var c=document.getElementById('agN'),m=c&&c.textContent.match(/^\s*(\d+)/);if(m&&c.textContent!==m[1])c.textContent=m[1];['#agenda','#pas-loin'].forEach(function(q){var h=document.querySelector(q+' summary .h');if(!h||!h.clientWidth)return;var f=17;h.style.fontSize=f+'px';while(h.scrollWidth>h.clientWidth&&f>12){f-=.5;h.style.fontSize=f+'px'}})}
-fit();addEventListener('resize',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);['#agenda summary','#pas-loin summary'].forEach(function(q){var s=document.querySelector(q);if(s)new MutationObserver(function(){clearTimeout(fit.t);fit.t=setTimeout(fit,50)}).observe(s,{childList:true,characterData:true,subtree:true})})})();</script>
+
 <style>.jn{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0 12px}.jn .t{display:flex;flex-direction:column;align-items:center;gap:2px;border-radius:16px;padding:14px 8px 12px;border:1px solid #eadcd8;background:#fff;cursor:pointer;font:600 16px Gelasio,serif;color:#5a3a1a;transition:opacity .2s,transform .1s}.jn .t:active{transform:scale(.97)}.jn .t .i{font-size:26px;line-height:1}.jn .t .c{font:500 12px Inter,sans-serif;opacity:.85}.jn .t.jo{background:#fff4d6;border-color:#e9c46a;color:#6b4a00}.jn .t.nu{background:#2a1d40;border-color:#2a1d40;color:#fff}.jn .t[aria-pressed=false]{opacity:.5}.jn .t[aria-pressed=true]{box-shadow:0 0 0 2px #9b2f1f}.jnOff{display:none!important}#chercher{margin:10px 0 6px}#chercher>summary{display:none!important}#chercher>.body{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:8px 10px 8px 12px}#chercher .qL{font:600 16px Gelasio,serif;color:var(--navy);white-space:nowrap}#chercher .qbox{flex:1;min-width:0;margin:0}#chercher #qHint,#chercher #qR,#chercher #qZ{flex-basis:100%}#chercher #qHint:empty,#chercher #qZ:empty{display:none}#qZ{font:500 12.5px Inter,sans-serif;color:var(--muted);margin-top:2px}.ouBox{margin-top:0}body.jnNuit #la-nuit[open]>summary{display:none}body.jnNuit #la-nuit{margin-top:0}</style>
-<script>/* 29/12/2026 (Christophe, essai validé) : deux tuiles « Le jour » / « La nuit » côte à côte ; après 18 h « La nuit » par défaut */
-(function(){var $=function(i){return document.getElementById(i)};
-var X={fr:['Le jour','La nuit','rendez-vous'],en:['Day','Night','events'],nl:['Overdag','De nacht','activiteiten'],de:['Am Tag','Die Nacht','Termine'],es:['De día','La noche','eventos']};
-var JOUR=['pour-vous','agenda','expos','pas-loin','manger','dormir'],NUIT=['la-nuit'];
-var h=new Date().getHours(),V=(h>=18||h<5)?'nuit':'jour';try{var m=sessionStorage.getItem('jn');if(m)V=m}catch(e){}
-function lg(){try{return X[L]?L:'fr'}catch(e){return 'fr'}}
-function maj(ouvre){var x=X[lg()];$('jnJ').textContent=x[0];$('jnN').textContent=x[1];
- var a=($('agN')||{}).textContent||'',n=(a.match(/\d+/)||[''])[0];$('jnJc').textContent=n?n+' '+x[2]:'';$('jnNc').textContent=($('nuN')||{}).textContent||'';
- JOUR.forEach(function(k){var e=$(k);if(e)e.classList.toggle('jnOff',V!=='jour')});NUIT.forEach(function(k){var e=$(k);if(e){e.classList.toggle('jnOff',V!=='nuit');if(ouvre&&V==='nuit'&&!e.open)e.open=true}});
- document.body.classList.toggle('jnNuit',V==='nuit');document.querySelectorAll('#jn .t').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.v===V)})}
-$('jn').addEventListener('click',function(e){var b=e.target.closest('.t');if(!b)return;V=b.dataset.v;try{sessionStorage.setItem('jn',V)}catch(e){}maj(true)});
-maj(true);setInterval(function(){maj(false)},1500);new MutationObserver(function(){maj(false)}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})})();
-(function(){var $=function(i){return document.getElementById(i)};var P={fr:['Ex. : concert, loto…','dans : '],en:['E.g. concert, bingo…','in: '],nl:['Bv. concert, bingo…','in: '],de:['Z. B. Konzert, Bingo…','in: '],es:['Ej.: concierto, bingo…','en: ']};
-function lg(){try{return P[L]?L:'fr'}catch(e){return 'fr'}}
-function maj(){var p=P[lg()],q=$('q'),o=$('ou');if(!q)return;if(q.getAttribute('placeholder')!==p[0])q.setAttribute('placeholder',p[0]);var h=$('qH');if(h&&$('qL2').textContent!==h.textContent)$('qL2').textContent=h.textContent;
- var z=q.value.trim()&&o&&o.selectedIndex>=0?p[1]+o.options[o.selectedIndex].textContent:'';if($('qZ').textContent!==z)$('qZ').textContent=z}
-maj();setInterval(maj,800);document.addEventListener('input',maj);document.addEventListener('change',maj);new MutationObserver(maj).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})})();</script>
+
+<script>window.ITA_MOD={nuit:'carcassonne',v:{fr:'Carcassonne',en:'Carcassonne',nl:'Carcassonne',de:'Carcassonne',es:'Carcassonne'}}</script><script src="https://app.metropoleintheair.com/data/apps/modele-nuit.js?v=7"></script>
 <script src="https://app.metropoleintheair.com/data/apps/amj.js?v=1"></script>
 </body>
 </html>
