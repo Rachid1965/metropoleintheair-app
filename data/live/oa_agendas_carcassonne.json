@@ -1,0 +1,296 @@
+[
+{
+"uid": 2757138,
+"title": "MetropoleInTheAir – Proposez votre événement",
+"slug": "metropoleintheair-evenements",
+"official": false,
+"hits": 99
+},
+{
+"uid": 2408779,
+"title": "SESA-Aude - Société d'études scientifiques de l'Aude",
+"slug": "sesa-aude",
+"official": true,
+"hits": 2
+},
+{
+"uid": 14135729,
+"title": "Catalogue départemental des structures d’accueil et d’hébergement - Aude",
+"slug": "catalogue-departemental-des-structures-daccueil-et-dhebergement-aude",
+"official": true,
+"hits": 2
+},
+{
+"uid": 60518027,
+"title": "Chambre d'agriculture de l'Aude",
+"slug": "chambre-agriculture-aude",
+"official": true,
+"hits": 2
+},
+{
+"uid": 6871901,
+"title": "Aide vacances Enfants – département Aude",
+"slug": "djepva-11-aude",
+"official": true,
+"hits": 1
+},
+{
+"uid": 7829319,
+"title": "Communauté de Communes Minervois, Saint-Ponais, Orb-Jaur",
+"slug": "cdcmso",
+"official": true,
+"hits": 1
+},
+{
+"uid": 9866558,
+"title": "Offre de \"Colos apprenantes\" - Aude",
+"slug": "offre-de-colos-apprenantes-aude",
+"official": true,
+"hits": 1
+},
+{
+"uid": 84026399,
+"title": "Archives départementales de l'Aude Marcel-Rainaud",
+"slug": "archives-departementales-de-laude-marcel-rainaud",
+"official": true,
+"hits": 1
+},
+{
+"uid": 1638296,
+"title": "Lions club Carcassonne Liberté",
+"slug": "brocante-au-domaine-de-rivals-villemoustoussou-11",
+"official": false,
+"hits": 2
+},
+{
+"uid": 8907430,
+"title": "Aude Tourisme",
+"slug": "aude-tourisme",
+"official": false,
+"hits": 2
+},
+{
+"uid": 13315360,
+"title": "Visite de la Banque de France de Carcassonne",
+"slug": "visite-de-la-banque-de-france-de-carcassonne",
+"official": false,
+"hits": 2
+},
+{
+"uid": 27873167,
+"title": "Académie des Arts et des Sciences Carcassonne 11000",
+"slug": "academie-des-arts-et-des-sciences-carcassonne-11000",
+"official": false,
+"hits": 2
+},
+{
+"uid": 40179711,
+"title": "Jeudis en Malepère - AUDE - Carcassonne",
+"slug": "jeudis-en-malepere-aude-carcassonne",
+"official": false,
+"hits": 2
+},
+{
+"uid": 54318211,
+"title": "Festival International du Film Politique de Carcassonne",
+"slug": "festival-international-du-film-politique-de-carcassonne",
+"official": false,
+"hits": 2
+},
+{
+"uid": 57741363,
+"title": "Château et remparts de la cité de Carcassonne",
+"slug": "chateau-et-remparts-de-la-cite-de-carcassonne",
+"official": false,
+"hits": 2
+},
+{
+"uid": 62004652,
+"title": "Amicale Laïque de Carcassonne",
+"slug": "amicale-laique-de-carcassonne",
+"official": false,
+"hits": 2
+},
+{
+"uid": 73852629,
+"title": "Salon La Guerre des Etoiles Episode 4 Carcassonne",
+"slug": "salon-la-guerre-des-etoiles-episode-4-carcassonne",
+"official": false,
+"hits": 2
+},
+{
+"uid": 76465315,
+"title": "Festival International du Film Politique de Carcassonne",
+"slug": "festival-international-film-politique-de-carcassonne",
+"official": false,
+"hits": 2
+},
+{
+"uid": 91691537,
+"title": "Festival International du Film Politique de Carcassonne / 8ᵉ édition",
+"slug": "festival-international-du-film-politique-de-carcassonne-8-edition",
+"official": false,
+"hits": 2
+},
+{
+"uid": 63827,
+"title": "1er loto du Cabardès",
+"slug": "1er-loto-du-cabardes",
+"official": false,
+"hits": 1
+},
+{
+"uid": 924743,
+"title": "La Còla lieu d'art en Minervois",
+"slug": "la-cola-lieu-dart-en-minervois",
+"official": false,
+"hits": 1
+},
+{
+"uid": 4392158,
+"title": "Les Rendez-Vous Effervescents de Limoux",
+"slug": "les-rendez-vous-effervescents-de-limoux_2023",
+"official": false,
+"hits": 1
+},
+{
+"uid": 4740849,
+"title": "DE FERME EN FERME NARBONNE CORBIERES MINERVOIS",
+"slug": "de-ferme-en-ferme-narbonne-corbieres-minervois",
+"official": false,
+"hits": 1
+},
+{
+"uid": 8753581,
+"title": "CDC du Minervois au Caroux",
+"slug": "cdc-du-minervois-au-caroux",
+"official": false,
+"hits": 1
+},
+{
+"uid": 9270643,
+"title": "Commune de Bize-Minervois",
+"slug": "mairie-de-bize-minervois",
+"official": false,
+"hits": 1
+},
+{
+"uid": 9772284,
+"title": "Les Ateliers Sauvages du Haut Minervois",
+"slug": "les-ateliers-sauvages-du-haut-minervois",
+"official": false,
+"hits": 1
+},
+{
+"uid": 26424316,
+"title": "Les Off des Rendez-Vous Effervescents de Limoux",
+"slug": "les-off-des-rendez-vous-effervescents-de-limoux",
+"official": false,
+"hits": 1
+},
+{
+"uid": 28221169,
+"title": "SUR LES PAS DE JEAN-LOUIS POUDOU VIGNERON À LA TOUR BOISÉE ( LAURE-MINERVOIS)",
+"slug": "sur-les-pas-de-jean-louis-poudou-vigneron-a-la-tour-boisee-laure-minervois",
+"official": false,
+"hits": 1
+},
+{
+"uid": 40220895,
+"title": "POUZOLS-MINERVOIS",
+"slug": "pouzols-minervois",
+"official": false,
+"hits": 1
+},
+{
+"uid": 46248509,
+"title": "Les Rendez-vous Effervescents de Limoux",
+"slug": "les-rendez-vous-effervescents-de-limoux",
+"official": false,
+"hits": 1
+},
+{
+"uid": 48906837,
+"title": "Ville de Limoux",
+"slug": "limoux",
+"official": false,
+"hits": 1
+},
+{
+"uid": 53382622,
+"title": "Mairie de Limoux",
+"slug": "mairie-de-limoux",
+"official": false,
+"hits": 1
+},
+{
+"uid": 56598047,
+"title": "Solid'Air la scène solidaire Limoux",
+"slug": "solidair-la-scene-solidaire-limoux",
+"official": false,
+"hits": 1
+},
+{
+"uid": 57046634,
+"title": "Association culturelle en Montagne Noire",
+"slug": "eauviveenmontagnenoire",
+"official": false,
+"hits": 1
+},
+{
+"uid": 62311652,
+"title": "\"En roue libre avec la fanfare du Minervois\"",
+"slug": "en-roue-libre-avec-la-fanfare-du-minervois",
+"official": false,
+"hits": 1
+},
+{
+"uid": 63993009,
+"title": "Programmation culturelle du Minervois au Caroux",
+"slug": "programmation-culturelle-du-minervois-au-caroux",
+"official": false,
+"hits": 1
+},
+{
+"uid": 64642626,
+"title": "La Résidence du Château de Jouarres propose : Minervois : l'art du partage",
+"slug": "la-residence-du-chateau-de-jouarres-propose-minervois-lart-du-partage",
+"official": false,
+"hits": 1
+},
+{
+"uid": 70503348,
+"title": "Salon Carca Vintage Carcassonne  le 28 février 1 et 2 mars  Centre de Congrès le Dome",
+"slug": "salon-carca-vintage-carcassonne-le-28-fevrier-1-et-2-mars-centre-de-congres-le-dome",
+"official": false,
+"hits": 1
+},
+{
+"uid": 87569975,
+"title": "Notre-Dame du Cros Caunes-Minervois",
+"slug": "notre-dame-du-cros-caunes-minervois",
+"official": false,
+"hits": 1
+},
+{
+"uid": 90536790,
+"title": "La Maison des Vins AOC de Limoux",
+"slug": "la-maison-des-vins-aoc-de-limoux",
+"official": false,
+"hits": 1
+},
+{
+"uid": 91456443,
+"title": "JEP2019-ITINÉRAIRE DES TRÉSORS DE CARCASSONNE ET DÉCOUVERTE AU CHŒUR DES MARBRES DU LANGUEDOC.",
+"slug": "itineraire-des-tresors-de-carcassonne-et-decouverte-au-choeur-des-marbres-du-languedoc",
+"official": false,
+"hits": 1
+},
+{
+"uid": 99024850,
+"title": "C de C du Minervois au Caroux",
+"slug": "cdcmc",
+"official": false,
+"hits": 1
+}
+]
