@@ -1,0 +1,204 @@
+{
+ "maj": "2026-12-29",
+ "par_semaine": 6,
+ "note": "Notre sélection : 7 endroits pour boire un verre, un par jour (j = 1 lundi … 7 dimanche). Première semaine : les 7 mieux notés ; ensuite 5 meilleurs (top) + 2 qui montent (monte, « On nous en a parlé »). Aucune mention de la source des notes dans l'appli.",
+ "bars": [
+  {
+   "n": "La Barre",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Vieux-Lille.",
+    "en": "Signature cocktail bar with a cosy atmosphere – Vieux-Lille.",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Vieux-Lille.",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Vieux-Lille.",
+    "es": "Coctelería de autor con ambiente acogedor – Vieux-Lille."
+   },
+   "a": "28 rue de la Barre, 59800 Lille",
+   "lat": 50.63876,
+   "lng": 3.05736
+  },
+  {
+   "n": "Shelby Bar",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Lille centre, bar caché.",
+    "en": "Signature cocktail bar with a cosy atmosphere – Lille centre, bar caché.",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Lille centre, bar caché.",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Lille centre, bar caché.",
+    "es": "Coctelería de autor con ambiente acogedor – Lille centre, bar caché."
+   },
+   "a": "15 rue Sainte-Anne, 59800 Lille",
+   "lat": 50.63551,
+   "lng": 3.06944
+  },
+  {
+   "n": "Vespero",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Vieux-Lille, rue de Gand.",
+    "en": "Signature cocktail bar with a cosy atmosphere – Vieux-Lille, rue de Gand.",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Vieux-Lille, rue de Gand.",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Vieux-Lille, rue de Gand.",
+    "es": "Coctelería de autor con ambiente acogedor – Vieux-Lille, rue de Gand."
+   },
+   "a": "11 rue de Gand, 59800 Lille",
+   "lat": 50.64167,
+   "lng": 3.06558
+  },
+  {
+   "n": "Drops",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Vieux-Lille.",
+    "en": "Signature cocktail bar with a cosy atmosphere – Vieux-Lille.",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Vieux-Lille.",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Vieux-Lille.",
+    "es": "Coctelería de autor con ambiente acogedor – Vieux-Lille."
+   },
+   "a": "67 rue Basse, 59800 Lille",
+   "lat": 50.63864,
+   "lng": 3.06034
+  },
+  {
+   "n": "Jacqueline",
+   "t": "vin",
+   "d": {
+    "fr": "Bar à vins : verres bien choisis et assiettes à partager – Vieux-Lille, rue de Gand.",
+    "en": "Wine bar: well-chosen wines by the glass and sharing plates – Vieux-Lille, rue de Gand.",
+    "nl": "Wijnbar: goed gekozen wijnen per glas en deelgerechten – Vieux-Lille, rue de Gand.",
+    "de": "Weinbar: gut ausgewählte offene Weine und Teller zum Teilen – Vieux-Lille, rue de Gand.",
+    "es": "Bar de vinos: buena selección por copas y platos para compartir – Vieux-Lille, rue de Gand."
+   },
+   "a": "27 rue de Gand, 59800 Lille",
+   "lat": 50.64215,
+   "lng": 3.06596
+  },
+  {
+   "n": "Le 1920",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Vieux-Lille, rue Saint-André.",
+    "en": "Signature cocktail bar with a cosy atmosphere – Vieux-Lille, rue Saint-André.",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Vieux-Lille, rue Saint-André.",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Vieux-Lille, rue Saint-André.",
+    "es": "Coctelería de autor con ambiente acogedor – Vieux-Lille, rue Saint-André."
+   },
+   "a": "80 rue Saint-André, 59800 Lille",
+   "lat": 50.64496,
+   "lng": 3.05724
+  },
+  {
+   "n": "Laverse",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Lille centre.",
+    "en": "Signature cocktail bar with a cosy atmosphere – Lille centre.",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Lille centre.",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Lille centre.",
+    "es": "Coctelería de autor con ambiente acogedor – Lille centre."
+   },
+   "a": "10 rue du Curé Saint-Étienne, 59800 Lille",
+   "lat": 50.63808,
+   "lng": 3.06239
+  }
+ ],
+ "clubs": [
+  {
+   "n": "Kodz",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Englos. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Englos. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Englos. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Englos. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Englos. Programa en «La noche»."
+   },
+   "a": "Englos",
+   "lat": 50.634519,
+   "lng": 2.965848
+  },
+  {
+   "n": "Slalom",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Lille. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Lille. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Lille. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Lille. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Lille. Programa en «La noche»."
+   },
+   "a": "Lille",
+   "lat": 50.6225,
+   "lng": 3.075
+  },
+  {
+   "n": "Gotham",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Lille. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Lille. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Lille. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Lille. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Lille. Programa en «La noche»."
+   },
+   "a": "Lille",
+   "lat": 50.63187,
+   "lng": 3.05337
+  },
+  {
+   "n": "Le Troisième",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Lille. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Lille. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Lille. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Lille. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Lille. Programa en «La noche»."
+   },
+   "a": "Lille",
+   "lat": 50.63202,
+   "lng": 3.05557
+  }
+ ],
+ "selection": {
+  "du": "2026-12-28",
+  "au": "2027-01-03",
+  "jours": [
+   {
+    "j": 1,
+    "n": "La Barre",
+    "tag": "top"
+   },
+   {
+    "j": 2,
+    "n": "Shelby Bar",
+    "tag": "top"
+   },
+   {
+    "j": 3,
+    "n": "Vespero",
+    "tag": "top"
+   },
+   {
+    "j": 4,
+    "n": "Drops",
+    "tag": "top"
+   },
+   {
+    "j": 5,
+    "n": "Jacqueline",
+    "tag": "top"
+   },
+   {
+    "j": 6,
+    "n": "Le 1920",
+    "tag": "top"
+   },
+   {
+    "j": 7,
+    "n": "Laverse",
+    "tag": "top"
+   }
+  ]
+ }
+}

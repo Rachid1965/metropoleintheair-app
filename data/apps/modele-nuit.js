@@ -44,9 +44,17 @@ es:{h:'¿Dónde salir esta noche?',o1:'¿Tomar algo?',o2:'¿Empezar la noche?',b
 var ICO={dj:'🎧',club:'🪩',concert:'🎷',spec:'🎭',fete:'🎉',fam:'✨',cave:'🍷',pub:'🍺',bar:'🍸'};
 
 /* ---------- mise en place de la page ---------- */
-var main=document.querySelector('main'),ch=$('chercher'),ou=document.querySelector('.ouBox');if(!main||!ch)return;
-main.insertBefore(ch,main.firstChild);ch.open=true;
-var body=ch.querySelector('.body'),qb=ch.querySelector('.qbox');
+var GU=!!M.guide,main=GU?document.body:document.querySelector('main'),ch=GU?null:$('chercher'),ou=GU?null:document.querySelector('.ouBox');if(!main||(!GU&&!ch))return;
+if(GU){var gw=document.createElement('div');gw.className='w jnW';var an=document.querySelector(M.apres||'header');if(!an)return;an.parentNode.insertBefore(gw,an.nextSibling);ch=document.createElement('span');gw.appendChild(ch);document.documentElement.classList.add('jnGuide');
+ var cg=document.createElement('style');cg.textContent=
+ '.jnW{padding-top:12px}.jnW .jn{margin:0 0 12px}#la-nuit{background:#fff;color:#0b1d3a;font:15px/1.45 system-ui,-apple-system,sans-serif}#la-nuit .intro{font-size:13.5px;color:#5a6478;margin:0 0 8px}'+
+ '#la-nuit details.day{background:#fff;border-radius:14px;margin:8px 0;border:1px solid #e3dccb;overflow:hidden}#la-nuit details.day>summary{list-style:none;cursor:pointer;padding:12px 15px;display:flex;align-items:center;gap:10px;font-weight:600;font-size:14.5px}#la-nuit details.day>summary::-webkit-details-marker{display:none}'+
+ '#la-nuit details.day>summary .c{margin-left:auto;background:#0b1d3a;color:#e9c46a;border-radius:12px;font-size:12px;padding:2px 9px}#la-nuit details.day>summary::after{content:\'\u25be\';color:#5a6478}#la-nuit details.day[open]>summary::after{transform:rotate(180deg)}#la-nuit details.day .in{padding:0 10px 6px}'+
+ '#la-nuit .card{background:#fbf8f1;border-radius:14px;padding:12px 14px;margin:8px 0;border:1px solid #e3dccb}#la-nuit .card .n{font:600 17px/1.25 Gelasio,Georgia,serif;margin:4px 0}#la-nuit .card .m{font-size:13px;color:#5a6478}#la-nuit .card .acts{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}#la-nuit .card .acts a{font:500 12.5px system-ui,sans-serif;text-decoration:none;border:1px solid #e3dccb;background:#fff;border-radius:14px;padding:5px 10px;color:#0b1d3a}'+
+ '#la-nuit .empty{font-size:14px;color:#5a6478;padding:8px 2px}html.jnGuide .jnOff{display:none!important}.jnW .jn .t{color:#0b1d3a}';
+ document.head.appendChild(cg)}
+else{main.insertBefore(ch,main.firstChild);ch.open=true}
+var body=GU?null:ch.querySelector('.body'),qb=GU?null:ch.querySelector('.qbox');
 if(body&&qb&&!$('qL2')){var lab=document.createElement('span');lab.className='qL';lab.innerHTML='🔎 <span id="qL2"></span>';body.insertBefore(lab,qb);
  var z=document.createElement('div');z.id='qZ';var qr=$('qR');if(qr)body.insertBefore(z,qr);else body.appendChild(z)}
 var ap=ou||ch;
@@ -60,9 +68,9 @@ if(ou&&!ou.querySelector('.itaDp')){var dp=document.createElement('span');dp.cla
 
 /* ---------- Le jour / La nuit ---------- */
 var hh=new Date().getHours(),MODE=(hh>=18||hh<5)?'nuit':'jour';try{var mm=sessionStorage.getItem('jn-'+M.nuit);if(mm)MODE=mm}catch(e){}
-function jourSecs(){return [].slice.call(main.querySelectorAll(':scope>details.sec')).filter(function(d){return d.id!=='chercher'})}
+function jourSecs(){if(GU)return [].slice.call(document.querySelectorAll(M.jour||'section.sec'));return [].slice.call(main.querySelectorAll(':scope>details.sec')).filter(function(d){return d.id!=='chercher'})}
 function tuiles(){var x=TX[lg()];$('jnJ').textContent=x.jour;$('jnN').textContent=x.nuit;
- var a=($('agN')||{}).textContent||'',n=(a.match(/\d+/)||[''])[0];$('jnJc').textContent=n?(+n).toLocaleString(LOC[lg()])+' '+x.rdv:'';$('jnNc').textContent=NB?NB+' '+x.n[NB>1?1:0]:'';
+ var a=(GU?(document.querySelector(M.cpt||'.cptT b')||{}).textContent:($('agN')||{}).textContent)||'',n=(a.replace(/[\s\u202f\u00a0.]/g,'').match(/\d+/)||[''])[0];$('jnJc').textContent=n?(+n).toLocaleString(LOC[lg()])+' '+x.rdv:'';$('jnNc').textContent=NB?NB+' '+x.n[NB>1?1:0]:'';
  jourSecs().forEach(function(d){d.classList.toggle('jnOff',MODE!=='jour')});sec.classList.toggle('jnOff',MODE!=='nuit');
  [].forEach.call(jn.querySelectorAll('.t'),function(b){b.setAttribute('aria-pressed',b.dataset.v===MODE)});
  var p=x.ph,q=$('q');if(q&&q.getAttribute('placeholder')!==p)q.setAttribute('placeholder',p);
@@ -123,7 +131,7 @@ tuiles();setInterval(tuiles,1500);addEventListener('resize',fit);
 /* ---------- bandeau compact, comme Carcassonne (29/12/2026, demande de Christophe : « la réduction des bandeaux… dès la homepage ») :
    une phrase par ligne (taille ajustée à la largeur, 5 langues), cadre du haut raccourci ---------- */
 (function(){
-if(window.__itaBand)return;window.__itaBand=1;
+if(window.__itaBand||!document.querySelector('.hero h1'))return;window.__itaBand=1;
 var st=document.createElement('style');st.textContent=
 'header .brand{flex:1;min-width:0}header .s,.hero h1 .l1,.hero h1 .l2{white-space:nowrap;overflow:hidden}header .s>span,.hero h1 span>span{display:inline-block}'+
 'header button{flex:none;max-width:68px;line-height:1.15}header .t{white-space:nowrap}'+
