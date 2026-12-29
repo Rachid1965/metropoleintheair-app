@@ -268,5 +268,23 @@
   "prix": "",
   "enfants": false,
   "source": "montauban-tourisme.com"
+ },
+ {
+  "d": "2027-01-31",
+  "h": "17:00",
+  "t": "Musique : Quatuor Zaïde",
+  "en": "Music: Zaïde Quartet",
+  "nl": "Muziek: Zaïde Kwartet",
+  "de": "Musik: Zaïde-Quartett",
+  "es": "Música: Cuarteto Zaïde",
+  "lieu": "Théâtre Olympe de Gouges, 4 place Lefranc de Pompignan",
+  "commune": "Montauban",
+  "key": "montauban",
+  "lat": 44.019273,
+  "lng": 1.353625,
+  "type": "spec",
+  "prix": "dès 11 €",
+  "enfants": true,
+  "source": "montauban-tourisme.com"
  }
 ]

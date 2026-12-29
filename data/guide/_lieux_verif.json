@@ -21660,7 +21660,8 @@
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "CEPAC Vélodrome, 3 Boulevard Michelet, Marseille",
-   "sig": "Big Top Village (Prado)|43.27000|5.39600"
+   "sig": "Big Top Village (Prado)|43.27000|5.39600",
+   "note": "29/12/2026 : le village de chapiteaux de la Biennale du cirque était aux plages du Prado (13008, arrêt « La Plage », éditions 2024-2025, biennale-cirque.com / marseille-tourisme.com), sans adresse ni point publiés ; notre point (43.27, 5.396) est vers le Vélodrome : lieu de l'édition 2027 à confirmer avant de déplacer"
   },
   "ma_citeradieuse": {
    "nom": "Cité radieuse Le Corbusier",
@@ -25503,8 +25504,8 @@
    ],
    "ecart_m": 12574,
    "score": 0.5,
-   "etat": "à vérifier",
-   "raison": "écart de plus de 3 km",
+   "etat": "ok",
+   "raison": "vérifié à la main (29/12/2026) : Calle de Bailén s/n, 28071 Madrid (spain.info ; point latlong.net 40.417953, -3.714312, à environ 70 m)",
    "sig": "Palacio Real de Madrid|40.41783|-3.71511"
   },
   "md_carros": {
@@ -29603,7 +29604,8 @@
    "score": 1.0,
    "etat": "à vérifier",
    "raison": "plusieurs lieux possibles",
-   "sig": "De Schorre (Boom)|51.08978|4.38430"
+   "sig": "De Schorre (Boom)|51.08978|4.38430",
+   "note": "29/12/2026 : domaine provincial d'environ 75 ha, entrée principale Schommelei, Boom (campercontact 51.08949, 4.3757 ; aroundus 51.08870, 4.37953) ; notre point est à 350-600 m à l'est, peut-être encore dans le domaine : point non changé, à confirmer sur deschorre.be"
   },
   "an_scheldekaaien": {
    "nom": "Quais de l'Escaut – Sint-Michielskaai",
