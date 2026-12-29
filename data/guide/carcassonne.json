@@ -29,6 +29,16 @@
    "Limoux et la Haute Vallée",
    43.0547,
    2.2189
+  ],
+  "capendu": [
+   "Capendu et le Minervois – Le Chai",
+   43.1849,
+   2.5597
+  ],
+  "sud": [
+   "Sud carcassonnais – Couffoulens, Leuc, Cavanac",
+   43.1559,
+   2.3066
   ]
  },
  "P": {
@@ -115,6 +125,24 @@
    "cabardes",
    43.337005,
    2.377839
+  ],
+  "ca_jesuites": [
+   "Auditorium – chapelle des Jésuites",
+   "bastide",
+   43.211938,
+   2.348458
+  ],
+  "ca_ecole": [
+   "Musée de l'École (Cité)",
+   "cite",
+   43.205293,
+   2.363909
+  ],
+  "ca_montolieu": [
+   "Montolieu, village du livre",
+   "ouest",
+   43.31053,
+   2.214494
   ]
  },
  "E": [
@@ -500,6 +528,14 @@
    "du 1er au 28 juillet 2027",
    0,
    "2027-07-28"
+  ],
+  [
+   "cite",
+   "L'Embrasement de la Cité",
+   "Chaque 14 juillet, le grand feu d'artifice embrase les remparts de la Cité.",
+   "le 14 juillet — compléments d'information dès que les organisateurs les communiqueront",
+   1,
+   "2027-07-14"
   ]
  ],
  "LA": [
