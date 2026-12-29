@@ -57,24 +57,6 @@
   "fin": "2027-01-03"
  },
  {
-  "d": "2026-12-26",
-  "h": "17:30",
-  "t": "Célébrons Noël ensemble – visite commentée (Sophia Cantinotti), vin chaud offert",
-  "en": "Let's celebrate Christmas together – guided tour, mulled wine",
-  "nl": "Laten we samen Kerst vieren – rondleiding, glühwein",
-  "de": "Feiern wir gemeinsam Weihnachten – Führung, Glühwein",
-  "es": "Celebremos juntos la Navidad – visita guiada, vino caliente",
-  "lieu": "Fondation Pierre Gianadda, rue du Forum 59",
-  "commune": "Martigny",
-  "key": "martigny",
-  "lat": 46.09514,
-  "lng": 7.070804,
-  "type": "expo",
-  "prix": "",
-  "enfants": false,
-  "source": "gianadda.ch"
- },
- {
   "d": "2026-12-30",
   "h": "20:00",
   "t": "Le Rosegorge – « Mon manège à moi c'est toi »",

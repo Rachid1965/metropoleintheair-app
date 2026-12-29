@@ -21420,7 +21420,8 @@
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "19 Rue François Simon, Marseille",
-   "sig": "L'Idéaliste – Fabrique magique|43.31150|5.39050"
+   "sig": "L'Idéaliste – Fabrique magique|43.31150|5.39050",
+   "note": "29/12/2026 : adresse officielle non trouvée (recherche web sans résultat), point laissé tel quel"
   },
   "ma_dome": {
    "nom": "Le Dôme",
@@ -23207,8 +23208,8 @@
     7.282807
    ],
    "vu": "2026-12-29",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (29/12/2026) : 2 rue Caissotti, 06300 Nice (explorenicecotedazur.com, point 43.706, 7.28275)",
    "au_point": "Bouff'scene, Rue Caissotti, Nice",
    "sig": "Café-théâtre Bouff'Scène|43.70604|7.28281"
   },
@@ -24474,8 +24475,8 @@
    ],
    "ecart_m": 3574,
    "score": 0.67,
-   "etat": "à vérifier",
-   "raison": "écart de plus de 3 km",
+   "etat": "ok",
+   "raison": "vérifié à la main (29/12/2026) : C. Montseny, 47, 08012 Barcelone (teatrelliure.com ; point identique à celui de guia.barcelona.cat)",
    "sig": "Teatre Lliure – Lliure de Gràcia|41.40276|2.15603"
   },
   "bc_cat": {
@@ -24535,8 +24536,8 @@
    ],
    "ecart_m": 10289,
    "score": 0.5,
-   "etat": "à vérifier",
-   "raison": "écart de plus de 3 km",
+   "etat": "ok",
+   "raison": "vérifié à la main (29/12/2026) : Carrer de Verdi, 32, Gràcia, Barcelone (guia.barcelona.cat, point 41.40419, 2.15723 à environ 35 m)",
    "sig": "Cinemes Verdi|41.40402|2.15688"
   },
   "bc_vicens": {
@@ -26198,8 +26199,8 @@
     -3.70156
    ],
    "vu": "2026-12-29",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (29/12/2026) : calle del Olivar, 46, Madrid (diario.madrid.es, Ayuntamiento de Madrid)",
    "au_point": "46 Calle del Olivar, Madrid",
    "sig": "Centro Cultural Lavapiés|40.40968|-3.70156"
   },
@@ -29342,8 +29343,8 @@
     4.462137
    ],
    "vu": "2026-12-29",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (29/12/2026) : Hooftvunderlei 160, 2100 Anvers (Deurne) (Wikipédia, point 51.214992, 4.462777 à environ 50 m)",
    "au_point": "Sterckshof, 160 Hooftvunderlei, Anvers",
    "sig": "Château Sterckshof|51.21489|4.46214"
   },
