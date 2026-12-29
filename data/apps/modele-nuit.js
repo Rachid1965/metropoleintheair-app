@@ -103,11 +103,14 @@ function nuit(){var N=window['ITA_NUIT_'+M.nuit.toUpperCase()];if(!N)return;var 
  L2.forEach(function(s){var kk=!grp?'':(s.d<lim?s.d:s.d.slice(0,7)),g=G[G.length-1];if(!g||g.k!==kk){g={k:kk,l:[]};G.push(g)}g.l.push(s)});
  function jour(dd){return new Date(dd+'T12:00:00').toLocaleDateString(LOC[lg()],{weekday:'long',day:'numeric',month:'long'})}
  function mois(m){var t=new Date(m+'-15T12:00:00').toLocaleDateString(LOC[lg()],{month:'long',year:'numeric'});return '📅 '+t.charAt(0).toUpperCase()+t.slice(1)}
- var h='';G.forEach(function(g,gi){var o=OP[g.k]!==undefined?OP[g.k]:gi===0;if(grp)h+='<details class="day nuG" data-k="'+g.k+'"'+(o?' open':'')+'><summary>'+esc(g.k.length===10?jour(g.k):mois(g.k))+'<span class="c">'+g.l.length+'</span></summary><div class="in">';var cur=grp&&g.k.length===10?g.k:'';
-  g.l.forEach(function(s){if(s.d!==cur){cur=s.d;h+='<div class="nuD">'+esc(jour(s.d))+'</div>'}
-   var t=(lg()!=='fr'&&s.tr&&s.tr[lg()])||s.t,pr=s.g?x.gr:(s.p||''),map='https://www.google.com/maps/dir/?api=1&destination='+s.la+','+s.lo+'&travelmode=transit';
+ function carteS(s){var t=(lg()!=='fr'&&s.tr&&s.tr[lg()])||s.t,pr=s.g?x.gr:(s.p||''),map='https://www.google.com/maps/dir/?api=1&destination='+s.la+','+s.lo+'&travelmode=transit';
    var fin=s._fin&&s._fin>s.d?' · '+x.chq+new Date(s._fin+'T12:00:00').toLocaleDateString(LOC[lg()],{day:'numeric',month:'long'}):'';
-   h+='<div class="card"><div class="m">'+(ICO[s.k]||'🌙')+' '+esc((s.h||'').replace(':','h'))+esc(fin)+(pr?' · '+esc(pr):'')+'</div><div class="n">'+esc(t)+'</div><div class="m">📍 '+esc(s.l)+(s.c?' · '+esc(s.c):'')+(s.s?' · 🚇 '+esc(s.s):'')+'</div><div class="acts">'+(s.la!=null?'<a href="'+map+'" target="_blank" rel="noopener">🧭 '+esc(x.go)+'</a>':'')+(s.u?'<a href="'+esc(s.u)+'" target="_blank" rel="noopener">🎟️ '+esc(x.bil)+'</a>':'')+'</div></div>'});
+   return '<div class="card"><div class="m">'+(ICO[s.k]||'🌙')+' '+esc((s.h||'').replace(':','h'))+esc(fin)+(pr?' · '+esc(pr):'')+'</div><div class="n">'+esc(t)+'</div><div class="m">📍 '+esc(s.l)+(s.c?' · '+esc(s.c):'')+(s.s?' · 🚇 '+esc(s.s):'')+'</div><div class="acts">'+(s.la!=null?'<a href="'+map+'" target="_blank" rel="noopener">🧭 '+esc(x.go)+'</a>':'')+(s.u?'<a href="'+esc(s.u)+'" target="_blank" rel="noopener">🎟️ '+esc(x.bil)+'</a>':'')+'</div></div>'}
+ var h='';if(grp&&M.mois){var MS=[];L2.forEach(function(s){var mk=s.d.slice(0,7),m=MS[MS.length-1];if(!m||m.k!==mk){m={k:mk,j:[]};MS.push(m)}var jj=m.j[m.j.length-1];if(!jj||jj.k!==s.d){jj={k:s.d,l:[]};m.j.push(jj)}jj.l.push(s)});
+  MS.forEach(function(m){var n=0;m.j.forEach(function(j){n+=j.l.length});h+='<details class="day nuG nuM" data-k="'+m.k+'"'+(OP[m.k]?' open':'')+'><summary>'+esc(mois(m.k))+'<span class="c">'+n+'</span></summary><div class="in">';
+   m.j.forEach(function(j){h+='<details class="day nuG nuJ2" data-k="'+j.k+'"'+(OP[j.k]?' open':'')+'><summary>'+esc(jour(j.k))+'<span class="c">'+j.l.length+'</span></summary><div class="in">'+j.l.map(carteS).join('')+'</div></details>'});h+='</div></details>'})}
+ else G.forEach(function(g,gi){var o=OP[g.k]!==undefined?OP[g.k]:gi===0;if(grp)h+='<details class="day nuG" data-k="'+g.k+'"'+(o?' open':'')+'><summary>'+esc(g.k.length===10?jour(g.k):mois(g.k))+'<span class="c">'+g.l.length+'</span></summary><div class="in">';var cur=grp&&g.k.length===10?g.k:'';
+  g.l.forEach(function(s){if(s.d!==cur){cur=s.d;h+='<div class="nuD">'+esc(jour(s.d))+'</div>'}h+=carteS(s)});
   if(grp)h+='</div></details>'});
  $('nu').innerHTML=h;tuiles()}
 var sc=document.createElement('script');sc.src=B0+'data/guide/nuit-'+M.nuit+'.js?t='+Math.floor(Date.now()/12e4);sc.onload=nuit;document.head.appendChild(sc);
