@@ -339,7 +339,7 @@ METROS = {
     },
     # Édition Carcassonne (29/12/2026, accord de Christophe : « ok pour le touriste à Carcassonne… GO ») : cachée ; DATAtourisme (offres Tourinsoft de l'Aude) + OpenAgenda ; zones = clés C
     'carcassonne': {
-        'geo': '43.20,2.35,30km', 'bbox': '42.98,2.05,43.40,2.62', 'maxd': 9000,
+        'geo': '43.20,2.35,30km', 'bbox': '42.98,2.05,43.40,2.72', 'maxd': 9000,
         'zones': {'cite': (43.2063, 2.3637), 'bastide': (43.2128, 2.3520), 'trebes': (43.2106, 2.4423), 'cabardes': (43.2850, 2.3700),
                   'ouest': (43.2390, 2.2400), 'limoux': (43.0547, 2.2189),
                   'capendu': (43.1849, 2.5597), 'sud': (43.1559, 2.3066),
