@@ -14469,6 +14469,26 @@
    "score": 1.0,
    "etat": "ok",
    "sig": "Parc des Princes|48.84229|2.25444"
+  },
+  "p_portestmartin": {
+   "nom": "Théâtre de la Porte Saint-Martin",
+   "quartier": "centre",
+   "point": [
+    48.86896,
+    2.35672
+   ],
+   "vu": "2026-12-29",
+   "osm": [
+    "Théâtre de la Porte Saint-Martin",
+    48.868975,
+    2.356577,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 11,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre de la Porte Saint-Martin|48.86896|2.35672"
   }
  },
  "strasbourg": {
