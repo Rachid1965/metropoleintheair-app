@@ -24148,8 +24148,8 @@
    "nom": "Gran Via de les Corts Catalanes (fira de Santo Tomàs i Reis)",
    "quartier": "esquerra",
    "point": [
-    41.383078,
-    2.16057
+    41.384783,
+    2.162505
    ],
    "vu": "2026-12-29",
    "osm": [
@@ -24161,9 +24161,13 @@
    ],
    "ecart_m": 255,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
-   "sig": "Gran Via de les Corts Catalanes (fira de Santo Tomàs i Reis)|41.38308|2.16057"
+   "etat": "corrigé",
+   "raison": "vérifié à la main (29/12/2026) : Gran Via de les Corts Catalanes 580, entre Muntaner et Rocafort (barcelona.cat, point du lien « Cómo llegar »)",
+   "sig": "Gran Via de les Corts Catalanes (fira de Santo Tomàs i Reis)|41.38478|2.16250",
+   "ancien": [
+    41.383078,
+    2.16057
+   ]
   },
   "bc_psj": {
    "nom": "Palau Sant Jordi",
@@ -29067,7 +29071,8 @@
    "score": 0.5,
    "etat": "à vérifier",
    "raison": "écart de plus de 3 km",
-   "sig": "Zoo d'Anvers|51.21644|4.42342"
+   "sig": "Zoo d'Anvers|51.21644|4.42342",
+   "note": "29/12 : adresse officielle confirmée (Koningin Astridplein 20-26, 2018 Anvers ; museum.de, whichmuseum) mais aucune coordonnée publiée trouvée : point non changé"
   },
   "an_elisabethzaal": {
    "nom": "Koningin Elisabethzaal",
