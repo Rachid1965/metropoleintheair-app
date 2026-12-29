@@ -550,7 +550,7 @@ if(document.readyState!=='loading')go();else document.addEventListener('DOMConte
 <script>window.ITA_A11Y={app:"carcassonne",nom:"CarcassonneInTheAir"}</script>
 <script src="https://app.metropoleintheair.com/data/a11y/a11y.js?v=1" defer></script>
 <script>/* Base commune InTheAir : une seule rubrique ouverte à la fois, à tous les niveaux (rubriques, sous-rubriques, mois, jours), et tout se referme quand on remonte en haut de la page. */
-(function(){var KEEP={chercher:1},busy=false;
+(function(){var KEEP={chercher:1,'la-nuit':1},busy=false;
 function secs(){return [].slice.call(document.querySelectorAll('main details[open]'))}
 function sticky(){var b=0;[].slice.call(document.querySelectorAll('body *')).slice(0,60).forEach(function(e){var s=getComputedStyle(e);if(s.position==='sticky'||s.position==='fixed'){var r=e.getBoundingClientRect();if(r.top<=1&&r.height<200&&r.bottom>b)b=r.bottom}});return b}
 document.addEventListener('toggle',function(e){var d=e.target;if(busy||!d.open||d.tagName!=='DETAILS'||KEEP[d.id]||!d.closest('main'))return;
