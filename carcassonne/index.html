@@ -113,16 +113,21 @@ html.installee #instFoot,html.installee #instBox{display:none!important}
 @media (display-mode: standalone){#instFoot,#instBox{display:none!important}}
 .qbox{display:flex;gap:8px;margin-top:12px}.qbox input{flex:1;font:16px Inter,sans-serif;padding:11px 14px;border:1px solid #d9c3c0;border-radius:24px;background:#fff;color:var(--ink);min-width:0}.qbox button{border:none;background:transparent;font-size:18px;color:var(--muted);cursor:pointer;padding:0 6px}#q::-webkit-search-cancel-button{display:none}#qN:empty{display:none}.qhint{font-size:13px;color:var(--muted);margin:8px 4px}
 details.sec.vp{border:2px solid var(--gold)}details.sec.vp>summary{background:linear-gradient(90deg,#fff4cc,#fff)}#fvp{padding:0 4px 6px}
+/* bandeau compact (29/12/2026) : une phrase par ligne, cadre rouge raccourci */
+header .brand{flex:1;min-width:0}header .s,.hero h1 .l1,.hero h1 .l2{white-space:nowrap;overflow:hidden}header .s>span,.hero h1 span>span{display:inline-block}
+header button{flex:none}
+.hero{padding:10px 14px 10px}.hero h1{line-height:1.22}.hero h1 .l1,.hero h1 .l2{display:block}.hero h1 .l2{font-size:20px}
+.hero p{margin-top:4px;font-size:13px}.hero .cpt{margin:4px 0 0}.hero .prof:empty{display:none}.hero .prof{margin-top:6px}
 </style>
 </head>
 <body>
 <header>
  <img src="icon-192.png" alt="">
- <div class="brand"><div class="t">Carcassonne<b>InTheAir</b></div><span class="lh2"><i></i><svg class="bl" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 120"><defs><clipPath id="shca1"><path d="M6 6H94V62C94 92 72 108 50 116C28 108 6 92 6 62Z"/></clipPath></defs><g clip-path="url(#shca1)"><rect width="100" height="120" fill="#fff"/><g fill="#9b2f1f"><path d="M24 22L33 40H15Z"/><rect x="16" y="40" width="16" height="40"/><path d="M76 22L85 40H67Z"/><rect x="68" y="40" width="16" height="40"/><path d="M50 30L57 44H43Z"/><rect x="43" y="44" width="14" height="36"/><path d="M32 56H43V80H32ZM57 56H68V80H57Z"/><path d="M32 52h3v4h-3zM38 52h3v4h-3zM59 52h3v4h-3zM65 52h3v4h-3z"/></g><g fill="#fff"><path d="M46 80V70Q50 63 54 70V80Z"/><rect x="22" y="50" width="4" height="7" rx="2"/><rect x="74" y="50" width="4" height="7" rx="2"/><rect x="48" y="52" width="4" height="7" rx="2"/></g><rect y="80" width="100" height="40" fill="#9b2f1f"/><path d="M14 94Q23 88 32 94T50 94T68 94T86 94" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/><path d="M20 104Q29 98 38 104T56 104T74 104" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/></g><path d="M6 6H94V62C94 92 72 108 50 116C28 108 6 92 6 62Z" fill="none" stroke="#fff" stroke-width="5"/><path d="M6 6H94V62C94 92 72 108 50 116C28 108 6 92 6 62Z" fill="none" stroke="#9b2f1f" stroke-width="2.5"/></svg><i></i></span><div class="s">Les sorties de Carcassonne et des environs</div></div>
+ <div class="brand"><div class="t">Carcassonne<b>InTheAir</b></div><span class="lh2"><i></i><svg class="bl" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 120"><defs><clipPath id="shca1"><path d="M6 6H94V62C94 92 72 108 50 116C28 108 6 92 6 62Z"/></clipPath></defs><g clip-path="url(#shca1)"><rect width="100" height="120" fill="#fff"/><g fill="#9b2f1f"><path d="M24 22L33 40H15Z"/><rect x="16" y="40" width="16" height="40"/><path d="M76 22L85 40H67Z"/><rect x="68" y="40" width="16" height="40"/><path d="M50 30L57 44H43Z"/><rect x="43" y="44" width="14" height="36"/><path d="M32 56H43V80H32ZM57 56H68V80H57Z"/><path d="M32 52h3v4h-3zM38 52h3v4h-3zM59 52h3v4h-3zM65 52h3v4h-3z"/></g><g fill="#fff"><path d="M46 80V70Q50 63 54 70V80Z"/><rect x="22" y="50" width="4" height="7" rx="2"/><rect x="74" y="50" width="4" height="7" rx="2"/><rect x="48" y="52" width="4" height="7" rx="2"/></g><rect y="80" width="100" height="40" fill="#9b2f1f"/><path d="M14 94Q23 88 32 94T50 94T68 94T86 94" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/><path d="M20 104Q29 98 38 104T56 104T74 104" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/></g><path d="M6 6H94V62C94 92 72 108 50 116C28 108 6 92 6 62Z" fill="none" stroke="#fff" stroke-width="5"/><path d="M6 6H94V62C94 92 72 108 50 116C28 108 6 92 6 62Z" fill="none" stroke="#9b2f1f" stroke-width="2.5"/></svg><i></i></span><div class="s"><span>Les sorties de Carcassonne et des environs</span></div></div>
  <button id="btnProf" type="button">Mes envies</button>
 </header>
 <div class="hero"><div class="hallw" id="hallw"></div><div class="langs"><button type="button" data-l="fr">🇫🇷 FR</button><button type="button" data-l="en">🇬🇧 EN</button><button type="button" data-l="nl">🇳🇱 NL</button><button type="button" data-l="de">🇩🇪 DE</button><button type="button" data-l="es">🇪🇸 ES</button></div>
- <h1>Dites-nous ce que vous <em>aimez</em>,<br>on vous dit où, quand et comment y aller.</h1>
+ <h1><span class="l1"><span>Dites-nous ce que vous <em>aimez</em>,</span></span><span class="l2"><span>on vous dit où, quand et comment y aller.</span></span></h1>
  <p>Spectacles, concerts, expos, fêtes, sorties en famille… à Carcassonne et tout autour.</p>
  <div class="cpt" translate="no"></div>
  <div class="prof" id="profTags"></div>
@@ -592,5 +597,10 @@ const sc=document.createElement('script');sc.src='https://app.metropoleintheair.
 const R=window.render;window.render=function(){R.apply(this,arguments);try{draw()}catch(e){}};
 new MutationObserver(()=>{try{draw()}catch(e){}}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});})();</script>
 <style>.nuF{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 8px}.nuF button{font:600 12.5px Inter,sans-serif;border:1px solid var(--line);background:var(--cream);border-radius:14px;padding:6px 11px;color:var(--ink);cursor:pointer;min-height:32px}.nuF button.on{background:var(--navy);color:#fff;border-color:var(--navy)}.nuD{font:600 13px Inter,sans-serif;color:var(--navy);margin:14px 0 2px}.nuD::first-letter{text-transform:uppercase}#la-nuit>summary{background:linear-gradient(90deg,#1d1530,#3a2350);color:#fff}#la-nuit>summary .h{color:#fff}</style>
+<script>/* une phrase = une ligne, dans les 5 langues : la taille s'ajuste à la largeur */
+(function(){const L=[['header .s',11.5,8.5],['.hero h1 .l1',25,14],['.hero h1 .l2',20,12]];
+function aj(){L.forEach(([q,M,m])=>{const b=document.querySelector(q),t=b&&b.firstElementChild;if(!t)return;b.style.fontSize=M+'px';const w=t.offsetWidth,d=b.clientWidth;if(w>d&&d)b.style.fontSize=Math.max(m,Math.floor(M*d/w*10-1)/10)+'px'})}
+aj();addEventListener('resize',aj);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(aj);
+const o=new MutationObserver(aj);L.forEach(([q])=>{const e=document.querySelector(q);if(e)o.observe(e,{childList:true,characterData:true,subtree:true})})})();</script>
 </body>
 </html>
