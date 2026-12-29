@@ -64,5 +64,11 @@
 "toulouse|DIAM":{"vu":"2026-12-28","etat":"deja_present","note":"20e édition du 27/01 au 10/02/2027 déjà dans le flux automatique (OpenAgenda et DATAtourisme)"},
 "bordeaux|Festival 123musique":{"vu":"2026-12-28","etat":"pas_de_dates","note":"aucun site ni date 2027 trouvés (Gradignan)"},
 "limoges|Festival Salsa carnaval":{"vu":"2026-12-28","etat":"pas_de_dates","note":"seule l'édition 2026 (13 – 14/03) est annoncée (visitlimousin.com)"},
-"strasbourg|Central Vapeur":{"vu":"2026-12-28","etat":"pas_de_dates","note":"aucune date 2027 publiée"}
+"strasbourg|Central Vapeur":{"vu":"2026-12-28","etat":"pas_de_dates","note":"aucune date 2027 publiée"},
+"paris|Banlieues Bleues":{"vu":"2026-12-29","etat":"ajoute","note":"44e édition, 5/03 – 2/04/2027 (banlieuesbleues.org) ; ligne E + TF, lieu La Dynamo (Pantin, acceslibre) ; prix 2027 pas publiés"},
+"lille|Jazz en Nord":{"vu":"2026-12-29","etat":"ajoute","note":"édition de printemps 2/02 – 21/05/2027 (jazzenord.com) ; soirée de rentrée 2/02 19 h 30 au Théâtre Charcot ajoutée ; concert d'Awa Ly (9/04) déjà présent ; dates contradictoires pour Josy & The Pony, Duo Tortiller"},
+"lyon|Absolute Gospel":{"vu":"2026-12-29","etat":"ajoute","note":"23e édition, 5 et 6/06/2027, Salle Molière (absolutegospel.fr) ; soirée comédies musicales 5/06 17 h ; prix non publiés"},
+"montpellier|Tangosud":{"vu":"2026-12-29","etat":"pas_de_dates","note":"montpellier-france.com : 7 – 12 mai sans année ; site officiel illisible depuis le cloud"},
+"toulouse|Festival Cinéma et droits de l’Homme":{"vu":"2026-12-29","etat":"pas_de_dates","note":"édition 2027 annoncée (23 films, 49 séances) mais dates sur l'agenda / PDF non lus : à reprendre"},
+"nantes|Les Enfants terribles":{"vu":"2026-12-29","etat":"pas_de_dates","note":"aucune édition récente trouvée sur le site du Théâtre ONYX ni l'agenda de Nantes Métropole"}
 }
