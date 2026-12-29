@@ -636,18 +636,18 @@ new MutationObserver(()=>{try{draw()}catch(e){}}).observe(document.documentEleme
 <script>/* 29/12/2026 (Christophe) : titre de l'Agenda sur une seule ligne, taille ajustée à la largeur, 5 langues */
 (function(){function fit(){var c=document.getElementById('agN'),m=c&&c.textContent.match(/^\s*(\d+)/);if(m&&c.textContent!==m[1])c.textContent=m[1];['#agenda','#pas-loin'].forEach(function(q){var h=document.querySelector(q+' summary .h');if(!h||!h.clientWidth)return;var f=17;h.style.fontSize=f+'px';while(h.scrollWidth>h.clientWidth&&f>12){f-=.5;h.style.fontSize=f+'px'}})}
 fit();addEventListener('resize',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);['#agenda summary','#pas-loin summary'].forEach(function(q){var s=document.querySelector(q);if(s)new MutationObserver(function(){clearTimeout(fit.t);fit.t=setTimeout(fit,50)}).observe(s,{childList:true,characterData:true,subtree:true})})})();</script>
-<style>.jn{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0 12px}.jn .t{display:flex;flex-direction:column;align-items:center;gap:2px;border-radius:16px;padding:14px 8px 12px;border:1px solid #eadcd8;background:#fff;cursor:pointer;font:600 16px Gelasio,serif;color:#5a3a1a;transition:opacity .2s,transform .1s}.jn .t:active{transform:scale(.97)}.jn .t .i{font-size:26px;line-height:1}.jn .t .c{font:500 12px Inter,sans-serif;opacity:.85}.jn .t.jo{background:#fff4d6;border-color:#e9c46a;color:#6b4a00}.jn .t.nu{background:#2a1d40;border-color:#2a1d40;color:#fff}.jn .t[aria-pressed=false]{opacity:.5}.jn .t[aria-pressed=true]{box-shadow:0 0 0 2px #9b2f1f}.jnOff{display:none!important}body.jnNuit #la-nuit>summary{display:none}body.jnNuit #la-nuit{margin-top:0}</style>
+<style>.jn{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0 12px}.jn .t{display:flex;flex-direction:column;align-items:center;gap:2px;border-radius:16px;padding:14px 8px 12px;border:1px solid #eadcd8;background:#fff;cursor:pointer;font:600 16px Gelasio,serif;color:#5a3a1a;transition:opacity .2s,transform .1s}.jn .t:active{transform:scale(.97)}.jn .t .i{font-size:26px;line-height:1}.jn .t .c{font:500 12px Inter,sans-serif;opacity:.85}.jn .t.jo{background:#fff4d6;border-color:#e9c46a;color:#6b4a00}.jn .t.nu{background:#2a1d40;border-color:#2a1d40;color:#fff}.jn .t[aria-pressed=false]{opacity:.5}.jn .t[aria-pressed=true]{box-shadow:0 0 0 2px #9b2f1f}.jnOff{display:none!important}body.jnNuit #la-nuit[open]>summary{display:none}body.jnNuit #la-nuit{margin-top:0}</style>
 <script>/* ESSAI 29/12/2026 (Christophe) : deux tuiles « Le jour » / « La nuit » côte à côte ; après 18 h « La nuit » par défaut ; page non référencée */
 (function(){var $=function(i){return document.getElementById(i)};
 var X={fr:['Le jour','La nuit','rendez-vous'],en:['Day','Night','events'],nl:['Overdag','De nacht','activiteiten'],de:['Am Tag','Die Nacht','Termine'],es:['De día','La noche','eventos']};
 var JOUR=['pour-vous','agenda','expos','pas-loin','manger','dormir'],NUIT=['la-nuit'];
 var h=new Date().getHours(),V=(h>=18||h<5)?'nuit':'jour';try{var m=sessionStorage.getItem('jn');if(m)V=m}catch(e){}
 function lg(){try{return X[L]?L:'fr'}catch(e){return 'fr'}}
-function maj(){var x=X[lg()];$('jnJ').textContent=x[0];$('jnN').textContent=x[1];
+function maj(ouvre){var x=X[lg()];$('jnJ').textContent=x[0];$('jnN').textContent=x[1];
  var a=($('agN')||{}).textContent||'',n=(a.match(/\d+/)||[''])[0];$('jnJc').textContent=n?n+' '+x[2]:'';$('jnNc').textContent=($('nuN')||{}).textContent||'';
- JOUR.forEach(function(k){var e=$(k);if(e)e.classList.toggle('jnOff',V!=='jour')});NUIT.forEach(function(k){var e=$(k);if(e){e.classList.toggle('jnOff',V!=='nuit');if(V==='nuit')e.open=true}});
+ JOUR.forEach(function(k){var e=$(k);if(e)e.classList.toggle('jnOff',V!=='jour')});NUIT.forEach(function(k){var e=$(k);if(e){e.classList.toggle('jnOff',V!=='nuit');if(ouvre&&V==='nuit'&&!e.open)e.open=true}});
  document.body.classList.toggle('jnNuit',V==='nuit');document.querySelectorAll('#jn .t').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.v===V)})}
-$('jn').addEventListener('click',function(e){var b=e.target.closest('.t');if(!b)return;V=b.dataset.v;try{sessionStorage.setItem('jn',V)}catch(e){}maj()});
-maj();setInterval(maj,1500);new MutationObserver(maj).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})})();</script>
+$('jn').addEventListener('click',function(e){var b=e.target.closest('.t');if(!b)return;V=b.dataset.v;try{sessionStorage.setItem('jn',V)}catch(e){}maj(true)});
+maj(true);setInterval(function(){maj(false)},1500);new MutationObserver(function(){maj(false)}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})})();</script>
 </body>
 </html>
