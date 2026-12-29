@@ -1,0 +1,105 @@
+{
+ "source": "guide lille",
+ "manger": {
+  "du": "2026-12-28",
+  "au": "2027-01-03",
+  "Z": [
+   [
+    "Lille",
+    [
+     {
+      "n": "Sébastopol",
+      "a": "1 place Sébastopol, Lille",
+      "d": {
+       "fr": "Cuisine moderne et de saison face au théâtre Sébastopol, avec un menu dégustation. Sélection du Guide Michelin. Fermé le dimanche.",
+       "en": "Seasonal modern cooking opposite the Théâtre Sébastopol, with a tasting menu option. Selected in the Michelin Guide. Closed on Sundays.",
+       "nl": "Moderne seizoenskeuken tegenover het Théâtre Sébastopol, met een degustatiemenu. Selectie van de Michelingids. Gesloten op zondag.",
+       "de": "Moderne, saisonale Küche gegenüber dem Théâtre Sébastopol, auch mit Degustationsmenü. Auswahl des Guide Michelin. Sonntags geschlossen.",
+       "es": "Cocina moderna de temporada frente al Théâtre Sébastopol, con menú degustación. Selección de la Guía Michelin. Cierra los domingos."
+      },
+      "lat": 50.6289783,
+      "lon": 3.0589891
+     },
+     {
+      "n": "Krevette",
+      "a": "66 boulevard Jean-Baptiste-Lebas, Lille",
+      "d": {
+       "fr": "Poissons et fruits de mer locaux signés Florent Ladeyn, dont des croquettes de crevettes grises. Sélection du Guide Michelin. Fermé le lundi.",
+       "en": "Local fish and seafood from chef Florent Ladeyn, including grey shrimp croquettes. Selected in the Michelin Guide. Closed on Mondays.",
+       "nl": "Lokale vis en zeevruchten van chef Florent Ladeyn, met onder meer grijze garnaalkroketten. Selectie van de Michelingids. Gesloten op maandag.",
+       "de": "Regionaler Fisch und Meeresfrüchte von Florent Ladeyn, etwa Kroketten mit Nordseekrabben. Auswahl des Guide Michelin. Montags geschlossen.",
+       "es": "Pescado y marisco local del chef Florent Ladeyn, con croquetas de quisquilla gris. Selección de la Guía Michelin. Cierra los lunes."
+      },
+      "lat": 50.625001,
+      "lon": 3.068264
+     }
+    ]
+   ]
+  ]
+ },
+ "dormir": {
+  "mois": "2026-12",
+  "Z": [
+   [
+    "Lille",
+    [
+     {
+      "n": "Clarance",
+      "a": "32 rue de la Barre, Lille",
+      "d": {
+       "fr": "Hôtel 5 étoiles dans une maison de ville du XVIIIe siècle, avec jardin. Sélection du Guide Michelin.",
+       "en": "Five-star hotel in an 18th-century townhouse with a garden. Michelin Guide selection.",
+       "nl": "Vijfsterrenhotel in een herenhuis uit de 18e eeuw, met tuin. Selectie van de Michelin Gids.",
+       "de": "Fünf-Sterne-Hotel in einem Stadthaus aus dem 18. Jahrhundert mit Garten. Auswahl des Guide Michelin.",
+       "es": "Hotel de 5 estrellas en una casa señorial del siglo XVIII, con jardín. Selección de la Guía Michelin."
+      },
+      "lat": 50.638731,
+      "lon": 3.057084,
+      "site": "https://www.clarancehotel.com/"
+     },
+     {
+      "n": "L’Hermitage Gantois",
+      "a": "224 rue Pierre Mauroy, Lille",
+      "d": {
+       "fr": "Ancien hospice du XVe siècle, avec spa et piscine couverte. Sélection du Guide Michelin.",
+       "en": "Former 15th-century hospice with a spa and indoor pool. Michelin Guide selection.",
+       "nl": "Voormalig godshuis uit de 15e eeuw, met spa en binnenzwembad. Selectie van de Michelin Gids.",
+       "de": "Ehemaliges Hospiz aus dem 15. Jahrhundert mit Spa und Hallenbad. Auswahl des Guide Michelin.",
+       "es": "Antiguo hospicio del siglo XV, con spa y piscina cubierta. Selección de la Guía Michelin."
+      },
+      "lat": 50.631578,
+      "lon": 3.068149,
+      "site": "https://www.hotelhermitagegantois.com/"
+     },
+     {
+      "n": "Mama Shelter Lille",
+      "a": "97 place Saint-Hubert, Lille",
+      "d": {
+       "fr": "Hôtel coloré près des gares, avec restaurant et toit-terrasse. Sélection du Guide Michelin.",
+       "en": "Colourful hotel near the stations, with a restaurant and rooftop. Michelin Guide selection.",
+       "nl": "Kleurrijk hotel vlak bij de stations, met restaurant en dakterras. Selectie van de Michelin Gids.",
+       "de": "Farbenfrohes Hotel nahe den Bahnhöfen mit Restaurant und Dachterrasse. Auswahl des Guide Michelin.",
+       "es": "Hotel colorido cerca de las estaciones, con restaurante y azotea. Selección de la Guía Michelin."
+      },
+      "lat": 50.638688,
+      "lon": 3.071528,
+      "site": "https://fr.mamashelter.com/lille/"
+     },
+     {
+      "n": "CENTRAL Hostel",
+      "a": "10 rue du Maréchal-de-Lattre-de-Tassigny, Lille",
+      "d": {
+       "fr": "Auberge en plein centre, pour les petits budgets.",
+       "en": "Hostel right in the centre, for smaller budgets.",
+       "nl": "Hostel midden in het centrum, voor een klein budget.",
+       "de": "Hostel mitten im Zentrum, für kleines Budget.",
+       "es": "Albergue en pleno centro, para presupuestos ajustados."
+      },
+      "lat": 50.6347745,
+      "lon": 3.0550666
+     }
+    ]
+   ]
+  ]
+ }
+}

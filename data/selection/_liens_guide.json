@@ -540,5 +540,15 @@
     "Bruxelles"
    ]
   ]
+ },
+ "lille": {
+  "edition": "lille",
+  "zones": [
+   [
+    "lille",
+    "Lille",
+    "Lille"
+   ]
+  ]
  }
 }

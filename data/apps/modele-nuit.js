@@ -63,7 +63,7 @@ var jn=document.createElement('div');jn.className='jn';jn.id='jn';jn.setAttribut
 jn.innerHTML='<button type="button" class="t jo" data-v="jour"><span class="i">☀️</span><span class="l" id="jnJ"></span><span class="c" id="jnJc"></span></button><button type="button" class="t nu" data-v="nuit"><span class="i">🌙</span><span class="l" id="jnN"></span><span class="c" id="jnNc"></span></button>';
 ap.parentNode.insertBefore(jn,ap.nextSibling);
 var sec=document.createElement('section');sec.id='la-nuit';sec.setAttribute('translate','no');
-sec.innerHTML='<p class="intro" id="nuI"></p><div id="nuV"></div><div class="nuF" id="nuF"></div><div id="nu"></div><div id="nuO"></div>';
+sec.innerHTML=M.mois?'<p class="intro" id="nuI" hidden></p><div id="nuV"></div><div id="nuO"></div><div class="nuF" id="nuF"></div><div id="nu"></div>':'<p class="intro" id="nuI"></p><div id="nuV"></div><div class="nuF" id="nuF"></div><div id="nu"></div><div id="nuO"></div>';
 jn.parentNode.insertBefore(sec,jn.nextSibling);
 if(ou&&!ou.querySelector('.itaDp')){var dp=document.createElement('span');dp.className='itaDp';dp.setAttribute('aria-hidden','true');dp.innerHTML='<span class="r"></span><span class="d">👆</span>';ou.appendChild(dp)}
 
