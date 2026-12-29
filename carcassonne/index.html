@@ -606,26 +606,23 @@ new MutationObserver(()=>{try{draw()}catch(e){}}).observe(document.documentEleme
 function aj(){L.forEach(([q,M,m])=>{const b=document.querySelector(q),t=b&&b.firstElementChild;if(!t)return;b.style.fontSize=M+'px';const w=t.offsetWidth,d=b.clientWidth;if(w>d&&d)b.style.fontSize=Math.max(m,Math.floor(M*d/w*10-1)/10)+'px'})}
 aj();addEventListener('resize',aj);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(aj);
 const o=new MutationObserver(aj);L.forEach(([q])=>{const e=document.querySelector(q);if(e)o.observe(e,{childList:true,characterData:true,subtree:true})})})();</script>
-<script>/* OÙ SORTIR LE SOIR (29/12/2026, demande de Christophe) : base de bars, pubs et caves (data/sortir/carcassonne.json) ; 6 par semaine, tirés selon le numéro de la semaine (même choix pour tous, change chaque lundi) ; discothèques toujours affichées. */
+<script>/* OÙ SORTIR LE SOIR (29/12/2026, demandes de Christophe) : « Notre sélection » = 7 endroits pour boire un verre, un par jour de la semaine (data/sortir/carcassonne.json, champ selection, revue chaque semaine : 5 meilleurs + 2 qui montent, marqués « On nous en a parlé ») ; discothèques et bars de nuit toujours affichés. Aucune source de notes citée. */
 (function(){const $=id=>document.getElementById(id),esc=t=>String(t||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const X={fr:{h:'Où sortir le soir',b:'Bars et pubs de la semaine',c:'Pour finir la nuit',w:'Sélection du {du} au {au}, renouvelée chaque lundi.',go:'Y aller'},
-en:{h:'Where to go out',b:'Bars and pubs of the week',c:'To end the night',w:'Selection from {du} to {au}, renewed every Monday.',go:'Get there'},
-nl:{h:'Waar uitgaan',b:'Bars en pubs van de week',c:'Om de nacht af te sluiten',w:'Selectie van {du} tot {au}, elke maandag vernieuwd.',go:'Erheen'},
-de:{h:'Wohin am Abend',b:'Bars und Pubs der Woche',c:'Zum Ausklang der Nacht',w:'Auswahl vom {du} bis {au}, jeden Montag erneuert.',go:'Hinkommen'},
-es:{h:'Dónde salir',b:'Bares y pubs de la semana',c:'Para terminar la noche',w:'Selección del {du} al {au}, renovada cada lunes.',go:'Cómo llegar'}};
-const ICO={club:'🪩',dj:'🎧',pub:'🍺',cave:'🍷',concert:'🎷',bar:'🍸'};let D=null;
-const lg=()=>X[L]?L:'fr',LOC=()=>({fr:'fr-FR',en:'en-GB',nl:'nl-BE',de:'de-DE',es:'es-ES'}[lg()]);
-function lundi(){const d=new Date();d.setHours(12,0,0,0);d.setDate(d.getDate()-((d.getDay()+6)%7));return d}
-function h32(s){let h=2166136261;for(const c of s){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0}
-function carte(v){const x=X[lg()],map='https://www.google.com/maps/dir/?api=1&destination='+v.lat+','+v.lng;
- return `<div class="card"><div class="n">${ICO[v.t]||'🍸'} ${esc(v.n)}</div><div class="m">${esc(v.d[lg()]||v.d.fr)}</div><div class="m">📍 ${esc(v.a)}</div><div class="acts"><a href="${map}" target="_blank" rel="noopener">🧭 ${x.go}</a></div></div>`}
-function draw(){if(!D||!$('nuO'))return;const x=X[lg()],l=lundi(),di=new Date(l);di.setDate(di.getDate()+6);const cle=l.toISOString().slice(0,10);
- const sel=D.bars.slice().sort((a,b)=>h32(cle+a.n)-h32(cle+b.n)).slice(0,D.par_semaine||6);
- const f=d=>d.toLocaleDateString(LOC(),{day:'numeric',month:'long'});
- $('nuO').innerHTML=`<div class="nuS">🍸 ${x.h}</div><div class="nuD">${x.b}</div><p class="intro">${esc(x.w.replace('{du}',f(l)).replace('{au}',f(di)))}</p>${sel.map(carte).join('')}<div class="nuD">${x.c}</div>${D.clubs.map(carte).join('')}`}
+const X={fr:{h:'Où sortir le soir',b:'Un verre ce soir : notre sélection',i:'Chaque semaine, nous choisissons 7 endroits pour boire un verre, un par jour.',s:'Ce soir',m:'🔥 On nous en a parlé',c:'Pour finir la nuit',go:'Y aller',j:['lundi','mardi','mercredi','jeudi','vendredi','samedi','dimanche']},
+en:{h:'Where to go out',b:'A drink tonight: our pick',i:'Every week we choose 7 places for a drink, one for each day.',s:'Tonight',m:'🔥 People told us about it',c:'To end the night',go:'Get there',j:['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday']},
+nl:{h:'Waar uitgaan',b:'Vanavond iets drinken: onze keuze',i:'Elke week kiezen we 7 plekken om iets te drinken, één per dag.',s:'Vanavond',m:'🔥 Er werd ons over verteld',c:'Om de nacht af te sluiten',go:'Erheen',j:['maandag','dinsdag','woensdag','donderdag','vrijdag','zaterdag','zondag']},
+de:{h:'Wohin am Abend',b:'Heute Abend ein Glas: unsere Auswahl',i:'Jede Woche wählen wir 7 Orte für ein Glas aus, einen pro Tag.',s:'Heute Abend',m:'🔥 Man hat uns davon erzählt',c:'Zum Ausklang der Nacht',go:'Hinkommen',j:['Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag','Sonntag']},
+es:{h:'Dónde salir',b:'Una copa esta noche: nuestra selección',i:'Cada semana elegimos 7 sitios para tomar algo, uno por día.',s:'Esta noche',m:'🔥 Nos han hablado de él',c:'Para terminar la noche',go:'Cómo llegar',j:['lunes','martes','miércoles','jueves','viernes','sábado','domingo']}};
+const ICO={club:'🪩',dj:'🎧',pub:'🍺',cave:'🍷',concert:'🎷',bar:'🍸'};let D=null;const lg=()=>X[L]?L:'fr';
+function carte(v,tete,soir){const x=X[lg()],map='https://www.google.com/maps/dir/?api=1&destination='+v.lat+','+v.lng;
+ return `<div class="card${soir?' nuSoir':''}">${tete?`<div class="m nuJ">${tete}</div>`:''}<div class="n">${ICO[v.t]||'🍸'} ${esc(v.n)}</div><div class="m">${esc(v.d[lg()]||v.d.fr)}</div><div class="m">📍 ${esc(v.a)}</div><div class="acts"><a href="${map}" target="_blank" rel="noopener">🧭 ${x.go}</a></div></div>`}
+function draw(){if(!D||!$('nuO'))return;const x=X[lg()],B={};D.bars.forEach(b=>B[b.n]=b);const auj=((new Date().getDay()+6)%7)+1;
+ const J=((D.selection||{}).jours||[]).filter(e=>B[e.n]).slice().sort((a,b)=>((a.j-auj+7)%7)-((b.j-auj+7)%7));
+ const tete=e=>(e.j===auj?'<b>'+x.s+'</b> · ':'')+x.j[e.j-1]+(e.tag==='monte'?' · '+x.m:'');
+ $('nuO').innerHTML=`<div class="nuS">🍸 ${x.h}</div><div class="nuD">${x.b}</div><p class="intro">${x.i}</p>${J.map(e=>carte(B[e.n],tete(e),e.j===auj)).join('')}<div class="nuD">${x.c}</div>${D.clubs.map(v=>carte(v)).join('')}`}
 fetch('https://app.metropoleintheair.com/data/sortir/carcassonne.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{D=j;draw()}).catch(()=>{});
 const R=window.render;window.render=function(){R.apply(this,arguments);try{draw()}catch(e){}};
 new MutationObserver(()=>{try{draw()}catch(e){}}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});})();</script>
-<style>.nuS{font:700 17px Gelasio,serif;color:#fff;background:linear-gradient(90deg,#1d1530,#3a2350);border-radius:12px;padding:9px 13px;margin:22px 0 4px}</style>
+<style>.nuSoir{border:2px solid var(--navy)}.nuJ{text-transform:none;font-weight:600;color:var(--navy)}.nuJ::first-letter{text-transform:uppercase}.nuS{font:700 17px Gelasio,serif;color:#fff;background:linear-gradient(90deg,#1d1530,#3a2350);border-radius:12px;padding:9px 13px;margin:22px 0 4px}</style>
 </body>
 </html>

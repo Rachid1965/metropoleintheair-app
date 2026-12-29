@@ -1,7 +1,7 @@
 {
  "maj": "2026-12-29",
  "par_semaine": 6,
- "note": "Base de sélection : bars, pubs et caves de Carcassonne (fiches Office de tourisme de Carcassonne et Aude Tourisme). L'appli en montre 6 par semaine, tirés selon le numéro de la semaine ; les discothèques sont toujours affichées.",
+ "note": "Notre sélection : 7 endroits pour boire un verre, un par jour de la semaine (j = 1 lundi … 7 dimanche). Première semaine : les 7 mieux notés. Ensuite chaque semaine : les 5 meilleurs (tag top) + 2 qui montent (tag monte, affichés « On nous en a parlé »). « bars » = base de choix ; discothèques (« clubs ») toujours affichées. Aucune mention de la source des notes dans l'appli.",
  "clubs": [
   {
    "n": "Le Café de Nuit",
@@ -242,6 +242,103 @@
    "a": "7 rue Viollet-le-Duc, Cité",
    "lat": 43.207285,
    "lng": 2.364117
+  },
+  {
+   "n": "Ô Sheridans",
+   "t": "pub",
+   "d": {
+    "fr": "Pub irlandais de la Bastide : bières pression, fléchettes et matchs sur écran.",
+    "en": "Irish pub in the Bastide: draught beers, darts and matches on screen.",
+    "nl": "Ierse pub in de Bastide: tapbier, darts en wedstrijden op het scherm.",
+    "de": "Irish Pub in der Bastide: Bier vom Fass, Darts und Spiele auf dem Bildschirm.",
+    "es": "Pub irlandés en la Bastide: cerveza de barril, dardos y partidos en pantalla."
+   },
+   "a": "13 rue Victor-Hugo",
+   "lat": 43.213398,
+   "lng": 2.350591
+  },
+  {
+   "n": "La Taverne des sorcières",
+   "t": "bar",
+   "d": {
+    "fr": "Taverne à thème dans la Cité : cocktails « potions » et soirées karaoké.",
+    "en": "Themed tavern in the Cité: “potion” cocktails and karaoke nights.",
+    "nl": "Themataverne in de Cité: „toverdrank”-cocktails en karaokeavonden.",
+    "de": "Thementaverne in der Cité: „Zaubertrank“-Cocktails und Karaoke-Abende.",
+    "es": "Taberna temática en la Cité: cócteles «pociones» y noches de karaoke."
+   },
+   "a": "2 rue Saint-Jean, Cité",
+   "lat": 43.207613,
+   "lng": 2.364432
+  },
+  {
+   "n": "Bar Bibliothèque de l’Hôtel de la Cité",
+   "t": "cave",
+   "d": {
+    "fr": "Bar à vins et cocktails dans un décor de bibliothèque, avec jardin, au cœur de la Cité.",
+    "en": "Wine and cocktail bar in a library setting, with a garden, in the heart of the Cité.",
+    "nl": "Wijn- en cocktailbar in een bibliotheekdecor, met tuin, midden in de Cité.",
+    "de": "Wein- und Cocktailbar im Bibliotheksambiente mit Garten, mitten in der Cité.",
+    "es": "Bar de vinos y cócteles con decoración de biblioteca y jardín, en pleno corazón de la Cité."
+   },
+   "a": "place Auguste-Pierre-Pont, Cité",
+   "lat": 43.205403,
+   "lng": 2.363043
+  },
+  {
+   "n": "La Métairie",
+   "t": "bar",
+   "d": {
+    "fr": "Pizzas au feu de bois et verre en terrasse face à la Cité, idéal au coucher du soleil.",
+    "en": "Wood-fired pizzas and a drink on the terrace facing the Cité, ideal at sunset.",
+    "nl": "Pizza’s uit de houtoven en een drankje op het terras met zicht op de Cité, ideaal bij zonsondergang.",
+    "de": "Pizza aus dem Holzofen und ein Glas auf der Terrasse mit Blick auf die Cité, ideal bei Sonnenuntergang.",
+    "es": "Pizzas al horno de leña y una copa en la terraza frente a la Cité, ideal al atardecer."
+   },
+   "a": "3 chemin de Montlegun",
+   "lat": 43.205457,
+   "lng": 2.371398
   }
- ]
+ ],
+ "selection": {
+  "du": "2026-12-28",
+  "au": "2027-01-03",
+  "jours": [
+   {
+    "j": 1,
+    "n": "The Celt",
+    "tag": "top"
+   },
+   {
+    "j": 2,
+    "n": "Jungle Taverne",
+    "tag": "top"
+   },
+   {
+    "j": 3,
+    "n": "Ô Sheridans",
+    "tag": "top"
+   },
+   {
+    "j": 4,
+    "n": "La Métairie",
+    "tag": "top"
+   },
+   {
+    "j": 5,
+    "n": "La Taverne des sorcières",
+    "tag": "top"
+   },
+   {
+    "j": 6,
+    "n": "Bar Bibliothèque de l’Hôtel de la Cité",
+    "tag": "top"
+   },
+   {
+    "j": 7,
+    "n": "Bastid’Café",
+    "tag": "top"
+   }
+  ]
+ }
 }
