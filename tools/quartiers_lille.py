@@ -2,15 +2,19 @@
 """Télécharge la délimitation officielle des quartiers de Lille (+ Lomme, Hellemmes), Ville de Lille, opendata.lillemetropole.fr,
 et l'écrit simplifiée dans data/geo/quartiers-lille.json (nom + polygones). Lancé à la main par l'action « Quartiers de Lille »."""
 import json, urllib.request, urllib.parse
-B='https://opendata.lillemetropole.fr/api/explore/v2.1/catalog/datasets'
-H={'User-Agent':'metropoleintheair'}
-get=lambda u:json.loads(urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=60).read())
-c=get(B+'?'+urllib.parse.urlencode({'where':'search("quartiers")','limit':50,'select':'dataset_id,metas'}))
-ds=[(d['dataset_id'],d['metas']['default'].get('title','')) for d in c['results']]
-for x in ds:print('JEU',x)
-cand=[d for d,t in ds if 'quartier' in t.lower() and 'lille' in t.lower() and 'loyer' not in t.lower()]
+G='https://data.lillemetropole.fr/geoserver/ogc/features/v1/collections'
+H={'User-Agent':'metropoleintheair','Accept':'application/json'}
+def get(u):
+    r=urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=90).read()
+    try:return json.loads(r)
+    except Exception:print('PAS JSON',u,r[:300]);raise
+c=get(G+'?f=application/json')
+ids=[(x['id'],x.get('title','')) for x in c['collections']]
+q=[x for x in ids if 'quartier' in (x[0]+x[1]).lower()]
+for x in q:print('JEU',x)
+cand=[i for i,t in q if 'lille' in (i+t).lower() and 'loyer' not in (i+t).lower() and 'villeneuve' not in (i+t).lower()]
 print('CHOIX',cand)
-d=cand[0];g=get(B+'/'+d+'/exports/geojson')
+d=cand[0];g=get(G+'/'+d+'/items?f=application/json&limit=200')
 out=[]
 for f in g['features']:
     p=f['properties'];nom=next((p[k] for k in p if 'nom' in k.lower() and isinstance(p[k],str)),None) or next(v for v in p.values() if isinstance(v,str))
