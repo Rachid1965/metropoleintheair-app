@@ -342,7 +342,8 @@ METROS = {
         'geo': '43.20,2.35,30km', 'bbox': '42.98,2.05,43.40,2.62', 'maxd': 9000,
         'zones': {'cite': (43.2063, 2.3637), 'bastide': (43.2128, 2.3520), 'trebes': (43.2106, 2.4423), 'cabardes': (43.2850, 2.3700),
                   'ouest': (43.2390, 2.2400), 'limoux': (43.0547, 2.2189),
-                  'capendu': (43.1849, 2.5597), 'sud': (43.1559, 2.3066)},  # 29/12 (Christophe : « oui ») : Capendu (Le Chai) et Couffoulens ajoutés
+                  'capendu': (43.1849, 2.5597), 'sud': (43.1559, 2.3066),
+                  'minervois': (43.3300, 2.6000), 'corbieres': (43.1050, 2.6500)},  # 29/12 16 h (Christophe : « rajoute-les »)  # 29/12 (Christophe : « oui ») : Capendu (Le Chai) et Couffoulens ajoutés
     },
     # Édition Barcelone (27/12/2026, accord de Christophe) : cachée ; agenda culturel open data de la Generalitat (live_odm.py) ; zones = clés C
     'barcelone': {

@@ -39,6 +39,16 @@
    "Sud carcassonnais – Couffoulens, Leuc, Cavanac",
    43.1559,
    2.3066
+  ],
+  "minervois": [
+   "Minervois – Caunes, Félines, Azille",
+   43.33,
+   2.6
+  ],
+  "corbieres": [
+   "Corbières – Lagrasse, Ribaute, Fabrezan",
+   43.105,
+   2.65
   ]
  },
  "P": {
@@ -562,11 +572,11 @@
   "name": "Carcassonne",
   "ico": "🛡️",
   "sb": {
-   "fr": "La Cité, la Bastide, Trèbes, Limoux…",
-   "en": "La Cité, la Bastide, Trèbes, Limoux…",
-   "nl": "La Cité, la Bastide, Trèbes, Limoux…",
-   "de": "La Cité, la Bastide, Trèbes, Limoux…",
-   "es": "La Cité, la Bastide, Trèbes, Limoux…"
+   "fr": "La Cité, la Bastide, Minervois, Corbières…",
+   "en": "La Cité, la Bastide, Minervois, Corbières…",
+   "nl": "La Cité, la Bastide, Minervois, Corbières…",
+   "de": "La Cité, la Bastide, Minervois, Corbières…",
+   "es": "La Cité, la Bastida, Minervois, Corbières…"
   },
   "comm": 1,
   "city": "Carcassonne",
