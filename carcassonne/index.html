@@ -573,25 +573,29 @@ var n=0;function poser(){[].forEach.call(document.querySelectorAll('main>details
 poser();setInterval(poser,1500)})();</script>
 <script>/* LA NUIT (29/12/2026, demande de Christophe : « pour les noctambules ») : soirées, DJ, concerts et spectacles du soir, lus dans data/guide/nuit-carcassonne.js du guide MetropoleInTheAir ; filtres ce soir / demain / ce week-end / tout ; 5 langues. */
 (function(){const $=id=>document.getElementById(id);
-const X={fr:{h:'La nuit',i:'Pour les noctambules : DJ, concerts, jams, scènes rap et spectacles du soir, à Carcassonne et autour.',f:['Ce soir','Demain','Ce week-end','Tout'],v:'Rien de prévu pour ce choix. Regardez « Tout ».',go:'Y aller',n:['soirée','soirées'],fr:'gratuit'},
-en:{h:'The night',i:'For night owls: DJs, gigs, jams, rap nights and evening shows in and around Carcassonne.',f:['Tonight','Tomorrow','This weekend','All'],v:'Nothing planned for this choice. Try “All”.',go:'Get there',n:['night out','nights out'],fr:'free'},
-nl:{h:'De nacht',i:'Voor nachtuilen: dj’s, concerten, jams, rapavonden en avondvoorstellingen in en rond Carcassonne.',f:['Vanavond','Morgen','Dit weekend','Alles'],v:'Niets gepland voor deze keuze. Kijk bij „Alles”.',go:'Erheen',n:['avond','avonden'],fr:'gratis'},
-de:{h:'Die Nacht',i:'Für Nachtschwärmer: DJs, Konzerte, Jams, Rap-Abende und Abendvorstellungen in und um Carcassonne.',f:['Heute Abend','Morgen','Dieses Wochenende','Alle'],v:'Nichts geplant für diese Auswahl. Schauen Sie unter „Alle“.',go:'Hinkommen',n:['Abend','Abende'],fr:'gratis'},
-es:{h:'La noche',i:'Para noctámbulos: DJ, conciertos, jams, noches de rap y espectáculos nocturnos en Carcasona y alrededores.',f:['Esta noche','Mañana','Este fin de semana','Todo'],v:'Nada previsto para esta opción. Mire «Todo».',go:'Cómo llegar',n:['salida','salidas'],fr:'gratis'}};
+const X={fr:{h:'La nuit',i:'Pour les noctambules : DJ, concerts, jams, scènes rap et spectacles du soir, à Carcassonne et autour.',f:['Ce soir','Demain','Ce week-end','Tout'],v:'Rien de prévu pour ce choix. Regardez « Tout ».',go:'Y aller',n:['soirée','soirées'],fr:'gratuit',ch:'chaque soir jusqu’au '},
+en:{h:'The night',i:'For night owls: DJs, gigs, jams, rap nights and evening shows in and around Carcassonne.',f:['Tonight','Tomorrow','This weekend','All'],v:'Nothing planned for this choice. Try “All”.',go:'Get there',n:['night out','nights out'],fr:'free',ch:'every evening until '},
+nl:{h:'De nacht',i:'Voor nachtuilen: dj’s, concerten, jams, rapavonden en avondvoorstellingen in en rond Carcassonne.',f:['Vanavond','Morgen','Dit weekend','Alles'],v:'Niets gepland voor deze keuze. Kijk bij „Alles”.',go:'Erheen',n:['avond','avonden'],fr:'gratis',ch:'elke avond tot '},
+de:{h:'Die Nacht',i:'Für Nachtschwärmer: DJs, Konzerte, Jams, Rap-Abende und Abendvorstellungen in und um Carcassonne.',f:['Heute Abend','Morgen','Dieses Wochenende','Alle'],v:'Nichts geplant für diese Auswahl. Schauen Sie unter „Alle“.',go:'Hinkommen',n:['Abend','Abende'],fr:'gratis',ch:'jeden Abend bis '},
+es:{h:'La noche',i:'Para noctámbulos: DJ, conciertos, jams, noches de rap y espectáculos nocturnos en Carcasona y alrededores.',f:['Esta noche','Mañana','Este fin de semana','Todo'],v:'Nada previsto para esta opción. Mire «Todo».',go:'Cómo llegar',n:['salida','salidas'],fr:'gratis',ch:'cada noche hasta el '}};
 const ICO={dj:'🎧',club:'🪩',concert:'🎷',spec:'🎭',fete:'🎉',fam:'✨',cave:'🍷'};
 let F=3;const lg=()=>X[L]?L:'fr',iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 const esc=t=>String(t||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function jour(d){const D=new Date(d+'T12:00:00');return D.toLocaleDateString({fr:'fr-FR',en:'en-GB',nl:'nl-BE',de:'de-DE',es:'es-ES'}[lg()],{weekday:'long',day:'numeric',month:'long'})}
 function draw(){const N=window.ITA_NUIT_CARCASSONNE;if(!N)return;const x=X[lg()],now=new Date(),A=iso(now),B=iso(new Date(now.getFullYear(),now.getMonth(),now.getDate()+1)),we=[];
  for(let i=0;i<7;i++){const d=new Date(now.getFullYear(),now.getMonth(),now.getDate()+i);if([5,6,0].includes(d.getDay()))we.push(iso(d));if(d.getDay()===0&&i>0)break}
- const fut=N.filter(s=>s.d>=A),Q=[s=>s.d===A,s=>s.d===B,s=>we.includes(s.d),()=>true],L2=fut.filter(Q[F]);
+ const fut=N.filter(s=>s.d>=A),Q=[s=>s.d===A,s=>s.d===B,s=>we.includes(s.d),()=>true];let L2=fut.filter(Q[F]);
+ /* même spectacle chaque soir (son et lumière…) : une seule ligne « chaque soir jusqu'au … » quand plusieurs jours sont affichés */
+ if(F>=2){const k=s=>s.t+'|'+s.l+'|'+s.h,last={},seen=new Set();L2.forEach(s=>{last[k(s)]=s.d});const cnt={};L2.forEach(s=>{cnt[k(s)]=(cnt[k(s)]||0)+1});
+  L2=L2.filter(s=>{const K=k(s);if(cnt[K]<3)return true;if(seen.has(K))return false;seen.add(K);s._fin=last[K];return true})}
  $('nuH').textContent=x.h;$('nuI').textContent=x.i;$('nuN').textContent=fut.length+' '+x.n[fut.length>1?1:0];
  $('nuF').innerHTML=x.f.map((t,i)=>`<button type="button" data-f="${i}" class="${i===F?'on':''}">${t}</button>`).join('');
  $('nuF').querySelectorAll('button').forEach(b=>b.onclick=()=>{F=+b.dataset.f;draw()});
  if(!L2.length){$('nu').innerHTML=`<div class="empty">${x.v}</div>`;return}
  let h='',cur='';for(const s of L2){if(s.d!==cur){cur=s.d;h+=`<div class="nuD">${esc(jour(s.d))}</div>`}
   const t=(lg()!=='fr'&&s.tr&&s.tr[lg()])||s.t,pr=s.g?x.fr:(s.p||''),map='https://www.google.com/maps/dir/?api=1&destination='+s.la+','+s.lo;
-  h+=`<div class="card"><div class="m">${ICO[s.k]||'🌙'} ${esc(s.h.replace(':','h'))}${pr?' · '+esc(pr):''}</div><div class="n">${esc(t)}</div><div class="m">📍 ${esc(s.l)}</div><div class="acts"><a href="${map}" target="_blank" rel="noopener">🧭 ${x.go}</a></div></div>`}
+  const fin=s._fin&&s._fin>s.d?' · '+x.ch+new Date(s._fin+'T12:00:00').toLocaleDateString({fr:'fr-FR',en:'en-GB',nl:'nl-BE',de:'de-DE',es:'es-ES'}[lg()],{day:'numeric',month:'long'}):'';
+  h+=`<div class="card"><div class="m">${ICO[s.k]||'🌙'} ${esc(s.h.replace(':','h'))}${esc(fin)}${pr?' · '+esc(pr):''}</div><div class="n">${esc(t)}</div><div class="m">📍 ${esc(s.l)}</div><div class="acts"><a href="${map}" target="_blank" rel="noopener">🧭 ${x.go}</a></div></div>`}
  $('nu').innerHTML=h}
 const sc=document.createElement('script');sc.src='https://app.metropoleintheair.com/data/guide/nuit-carcassonne.js?t='+Math.floor(Date.now()/12e4);sc.onload=draw;document.head.appendChild(sc);
 const R=window.render;window.render=function(){R.apply(this,arguments);try{draw()}catch(e){}};
