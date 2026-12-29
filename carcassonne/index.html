@@ -135,9 +135,10 @@ header button{flex:none;max-width:68px;line-height:1.15}header .t{white-space:no
 </div>
 
 <main>
+ <details class="sec" id="chercher" translate="no" open><summary><span class="ic">🔎</span><span class="h" id="qH">Chercher</span><span class="c" id="qN"></span></summary><div class="body"><span class="qL">🔎 <span id="qL2">Chercher</span></span><div class="qbox"><input id="q" type="search" autocomplete="off" enterkeyhint="search"><button type="button" id="qX" aria-label="Effacer">✕</button></div><div class="qhint" id="qHint"></div><div id="qZ"></div><div id="qR"></div></div></details>
  <div class="ouBox" translate="no"><label for="ou" id="ouL">📍 Où ?</label><select id="ou"></select></div>
+ <div class="jn" id="jn" translate="no"><button type="button" class="t jo" data-v="jour"><span class="i">☀️</span><span class="l" id="jnJ">Le jour</span><span class="c" id="jnJc"></span></button><button type="button" class="t nu" data-v="nuit"><span class="i">🌙</span><span class="l" id="jnN">La nuit</span><span class="c" id="jnNc"></span></button></div>
  <details class="sec" id="la-nuit" translate="no"><summary><span class="ic">🌙</span><span class="h" id="nuH">La nuit</span><span class="c" id="nuN"></span></summary><div class="body"><p class="intro" id="nuI"></p><div class="nuF" id="nuF"></div><div id="nu"></div><div id="nuO"></div></div></details>
- <details class="sec" id="chercher" translate="no" open><summary><span class="ic">🔎</span><span class="h" id="qH">Chercher</span><span class="c" id="qN"></span></summary><div class="body"><div class="qbox"><input id="q" type="search" autocomplete="off" enterkeyhint="search"><button type="button" id="qX" aria-label="Effacer">✕</button></div><div class="qhint" id="qHint"></div><div id="qR"></div></div></details>
 
  <details class="sec" id="pour-vous" open><summary><span class="ic">💛</span><span class="h">Pour vous</span><span class="c" id="pvN"></span></summary><div class="body"><p class="intro">Selon vos envies, à Carcassonne d'abord, puis tout autour.</p><div id="pv"></div></div></details>
  <details class="sec" id="agenda"><summary><span class="ic">📅</span><span class="h">Agenda de Carcassonne<span class="sub">jour par jour</span></span><span class="c" id="agN"></span></summary><div class="body"><div id="ag"></div></div></details>
@@ -548,7 +549,7 @@ if(document.readyState!=='loading')go();else document.addEventListener('DOMConte
 <script>window.ITA_A11Y={app:"carcassonne",nom:"CarcassonneInTheAir"}</script>
 <script src="https://app.metropoleintheair.com/data/a11y/a11y.js?v=1" defer></script>
 <script>/* Base commune InTheAir : une seule rubrique ouverte à la fois, à tous les niveaux (rubriques, sous-rubriques, mois, jours), et tout se referme quand on remonte en haut de la page. */
-(function(){var KEEP={chercher:1},busy=false;
+(function(){var KEEP={chercher:1,'la-nuit':1},busy=false;
 function secs(){return [].slice.call(document.querySelectorAll('main details[open]'))}
 function sticky(){var b=0;[].slice.call(document.querySelectorAll('body *')).slice(0,60).forEach(function(e){var s=getComputedStyle(e);if(s.position==='sticky'||s.position==='fixed'){var r=e.getBoundingClientRect();if(r.top<=1&&r.height<200&&r.bottom>b)b=r.bottom}});return b}
 document.addEventListener('toggle',function(e){var d=e.target;if(busy||!d.open||d.tagName!=='DETAILS'||KEEP[d.id]||!d.closest('main'))return;
@@ -634,5 +635,23 @@ new MutationObserver(()=>{try{draw()}catch(e){}}).observe(document.documentEleme
 <script>/* 29/12/2026 (Christophe) : titre de l'Agenda sur une seule ligne, taille ajustée à la largeur, 5 langues */
 (function(){function fit(){var c=document.getElementById('agN'),m=c&&c.textContent.match(/^\s*(\d+)/);if(m&&c.textContent!==m[1])c.textContent=m[1];['#agenda','#pas-loin'].forEach(function(q){var h=document.querySelector(q+' summary .h');if(!h||!h.clientWidth)return;var f=17;h.style.fontSize=f+'px';while(h.scrollWidth>h.clientWidth&&f>12){f-=.5;h.style.fontSize=f+'px'}})}
 fit();addEventListener('resize',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);['#agenda summary','#pas-loin summary'].forEach(function(q){var s=document.querySelector(q);if(s)new MutationObserver(function(){clearTimeout(fit.t);fit.t=setTimeout(fit,50)}).observe(s,{childList:true,characterData:true,subtree:true})})})();</script>
+<style>.jn{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0 12px}.jn .t{display:flex;flex-direction:column;align-items:center;gap:2px;border-radius:16px;padding:14px 8px 12px;border:1px solid #eadcd8;background:#fff;cursor:pointer;font:600 16px Gelasio,serif;color:#5a3a1a;transition:opacity .2s,transform .1s}.jn .t:active{transform:scale(.97)}.jn .t .i{font-size:26px;line-height:1}.jn .t .c{font:500 12px Inter,sans-serif;opacity:.85}.jn .t.jo{background:#fff4d6;border-color:#e9c46a;color:#6b4a00}.jn .t.nu{background:#2a1d40;border-color:#2a1d40;color:#fff}.jn .t[aria-pressed=false]{opacity:.5}.jn .t[aria-pressed=true]{box-shadow:0 0 0 2px #9b2f1f}.jnOff{display:none!important}#chercher{margin:10px 0 6px}#chercher>summary{display:none!important}#chercher>.body{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:8px 10px 8px 12px}#chercher .qL{font:600 16px Gelasio,serif;color:var(--navy);white-space:nowrap}#chercher .qbox{flex:1;min-width:0;margin:0}#chercher #qHint,#chercher #qR,#chercher #qZ{flex-basis:100%}#chercher #qHint:empty,#chercher #qZ:empty{display:none}#qZ{font:500 12.5px Inter,sans-serif;color:var(--muted);margin-top:2px}.ouBox{margin-top:0}body.jnNuit #la-nuit[open]>summary{display:none}body.jnNuit #la-nuit{margin-top:0}</style>
+<script>/* 29/12/2026 (Christophe, essai validé) : deux tuiles « Le jour » / « La nuit » côte à côte ; après 18 h « La nuit » par défaut */
+(function(){var $=function(i){return document.getElementById(i)};
+var X={fr:['Le jour','La nuit','rendez-vous'],en:['Day','Night','events'],nl:['Overdag','De nacht','activiteiten'],de:['Am Tag','Die Nacht','Termine'],es:['De día','La noche','eventos']};
+var JOUR=['pour-vous','agenda','expos','pas-loin','manger','dormir'],NUIT=['la-nuit'];
+var h=new Date().getHours(),V=(h>=18||h<5)?'nuit':'jour';try{var m=sessionStorage.getItem('jn');if(m)V=m}catch(e){}
+function lg(){try{return X[L]?L:'fr'}catch(e){return 'fr'}}
+function maj(ouvre){var x=X[lg()];$('jnJ').textContent=x[0];$('jnN').textContent=x[1];
+ var a=($('agN')||{}).textContent||'',n=(a.match(/\d+/)||[''])[0];$('jnJc').textContent=n?n+' '+x[2]:'';$('jnNc').textContent=($('nuN')||{}).textContent||'';
+ JOUR.forEach(function(k){var e=$(k);if(e)e.classList.toggle('jnOff',V!=='jour')});NUIT.forEach(function(k){var e=$(k);if(e){e.classList.toggle('jnOff',V!=='nuit');if(ouvre&&V==='nuit'&&!e.open)e.open=true}});
+ document.body.classList.toggle('jnNuit',V==='nuit');document.querySelectorAll('#jn .t').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.v===V)})}
+$('jn').addEventListener('click',function(e){var b=e.target.closest('.t');if(!b)return;V=b.dataset.v;try{sessionStorage.setItem('jn',V)}catch(e){}maj(true)});
+maj(true);setInterval(function(){maj(false)},1500);new MutationObserver(function(){maj(false)}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})})();
+(function(){var $=function(i){return document.getElementById(i)};var P={fr:['Ex. : concert, loto…','dans : '],en:['E.g. concert, bingo…','in: '],nl:['Bv. concert, bingo…','in: '],de:['Z. B. Konzert, Bingo…','in: '],es:['Ej.: concierto, bingo…','en: ']};
+function lg(){try{return P[L]?L:'fr'}catch(e){return 'fr'}}
+function maj(){var p=P[lg()],q=$('q'),o=$('ou');if(!q)return;if(q.getAttribute('placeholder')!==p[0])q.setAttribute('placeholder',p[0]);var h=$('qH');if(h&&$('qL2').textContent!==h.textContent)$('qL2').textContent=h.textContent;
+ var z=q.value.trim()&&o&&o.selectedIndex>=0?p[1]+o.options[o.selectedIndex].textContent:'';if($('qZ').textContent!==z)$('qZ').textContent=z}
+maj();setInterval(maj,800);document.addEventListener('input',maj);document.addEventListener('change',maj);new MutationObserver(maj).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})})();</script>
 </body>
 </html>
