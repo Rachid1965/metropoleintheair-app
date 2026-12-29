@@ -29625,5 +29625,287 @@
    "etat": "ok",
    "sig": "Quais de l'Escaut – Sint-Michielskaai|51.21445|4.39223"
   }
+ },
+ "carcassonne": {
+  "ca_chateau": {
+   "nom": "Château comtal et remparts de la Cité",
+   "quartier": "cite",
+   "point": [
+    43.20722,
+    2.363197
+   ],
+   "vu": "2026-12-29",
+   "osm": [
+    "Château Comtal",
+    43.20722,
+    2.363197,
+    "photon",
+    "Carcassonne"
+   ],
+   "ecart_m": 0,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Château comtal et remparts de la Cité|43.20722|2.36320"
+  },
+  "ca_nazaire": {
+   "nom": "Basilique Saint-Nazaire",
+   "quartier": "cite",
+   "point": [
+    43.205228,
+    2.362857
+   ],
+   "vu": "2026-12-29",
+   "osm": [
+    "Basilique Saint-Nazaire",
+    43.205228,
+    2.362857,
+    "photon",
+    "Carcassonne"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Basilique Saint-Nazaire|43.20523|2.36286"
+  },
+  "ca_deschamps": {
+   "nom": "Théâtre Jean-Deschamps (Cité)",
+   "quartier": "cite",
+   "point": [
+    43.204895,
+    2.362113
+   ],
+   "vu": "2026-12-29",
+   "osm": [
+    "Théâtre Jean Deschamps",
+    43.204895,
+    2.362113,
+    "photon",
+    "Carcassonne"
+   ],
+   "ecart_m": 0,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Théâtre Jean-Deschamps (Cité)|43.20490|2.36211"
+  },
+  "ca_narbonnaise": {
+   "nom": "Porte Narbonnaise, entrée de la Cité",
+   "quartier": "cite",
+   "point": [
+    43.206612,
+    2.36588
+   ],
+   "vu": "2026-12-29",
+   "osm": [
+    "Porte Narbonnaise",
+    43.206815,
+    2.365674,
+    "photon",
+    "Carcassonne"
+   ],
+   "ecart_m": 28,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Porte Narbonnaise, entrée de la Cité|43.20661|2.36588"
+  },
+  "ca_carnot": {
+   "nom": "Place Carnot",
+   "quartier": "bastide",
+   "point": [
+    43.212975,
+    2.352227
+   ],
+   "vu": "2026-12-29",
+   "osm": [
+    "Place Carnot",
+    43.213197,
+    2.352258,
+    "photon",
+    "Carcassonne"
+   ],
+   "ecart_m": 25,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Place Carnot|43.21298|2.35223"
+  },
+  "ca_gambetta": {
+   "nom": "Square Gambetta",
+   "quartier": "bastide",
+   "point": [
+    43.212088,
+    2.356499
+   ],
+   "vu": "2026-12-29",
+   "osm": [
+    "Square Gambetta",
+    43.212088,
+    2.356499,
+    "photon",
+    "Carcassonne"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Square Gambetta|43.21209|2.35650"
+  },
+  "ca_beauxarts": {
+   "nom": "Musée des Beaux-Arts",
+   "quartier": "bastide",
+   "point": [
+    43.212583,
+    2.355525
+   ],
+   "vu": "2026-12-29",
+   "osm": [
+    "Musée des Beaux-Arts",
+    43.212482,
+    2.355296,
+    "photon",
+    "Carcassonne"
+   ],
+   "ecart_m": 22,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Musée des Beaux-Arts|43.21258|2.35553"
+  },
+  "ca_alary": {
+   "nom": "Théâtre Jean-Alary",
+   "quartier": "bastide",
+   "point": [
+    43.211316,
+    2.352777
+   ],
+   "vu": "2026-12-29",
+   "osm": [
+    "Théâtre Jean Alary",
+    43.211316,
+    2.352777,
+    "photon",
+    "Carcassonne"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre Jean-Alary|43.21132|2.35278"
+  },
+  "ca_domec": {
+   "nom": "Stade Albert-Domec",
+   "quartier": "bastide",
+   "point": [
+    43.217914,
+    2.364339
+   ],
+   "vu": "2026-12-29",
+   "osm": [
+    "Stade Albert Domec",
+    43.217914,
+    2.364339,
+    "photon",
+    "Carcassonne"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Stade Albert-Domec|43.21791|2.36434"
+  },
+  "ca_omer": {
+   "nom": "Boulevard Omer-Sarraut (Festival du film politique)",
+   "quartier": "bastide",
+   "point": [
+    43.216587,
+    2.352707
+   ],
+   "vu": "2026-12-29",
+   "osm": [
+    "Boulevard Omer Sarraut",
+    43.216426,
+    2.351546,
+    "photon",
+    "Carcassonne"
+   ],
+   "ecart_m": 96,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Boulevard Omer-Sarraut (Festival du film politique)|43.21659|2.35271"
+  },
+  "ca_pontvieux": {
+   "nom": "Pont Vieux",
+   "quartier": "bastide",
+   "point": [
+    43.210167,
+    2.359545
+   ],
+   "vu": "2026-12-29",
+   "osm": [
+    "Pont-Vieux",
+    43.210167,
+    2.359545,
+    "photon",
+    "Carcassonne"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Pont Vieux|43.21017|2.35954"
+  },
+  "ca_cavayere": {
+   "nom": "Lac de la Cavayère",
+   "quartier": "trebes",
+   "point": [
+    43.182712,
+    2.422118
+   ],
+   "vu": "2026-12-29",
+   "osm": [
+    "Lac de la Cavayère",
+    43.182712,
+    2.422118,
+    "photon",
+    "Montirat"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Lac de la Cavayère|43.18271|2.42212"
+  },
+  "ca_trebesport": {
+   "nom": "Port de Trèbes, canal du Midi",
+   "quartier": "trebes",
+   "point": [
+    43.209959,
+    2.444423
+   ],
+   "vu": "2026-12-29",
+   "osm": [
+    "Port du Canal",
+    43.210176,
+    2.445087,
+    "photon",
+    "Trèbes"
+   ],
+   "ecart_m": 59,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Port de Trèbes, canal du Midi|43.20996|2.44442"
+  },
+  "ca_lastours": {
+   "nom": "Châteaux de Lastours",
+   "quartier": "cabardes",
+   "point": [
+    43.337005,
+    2.377839
+   ],
+   "vu": "2026-12-29",
+   "osm": [
+    "Châteaux de Lastours",
+    43.337005,
+    2.377839,
+    "photon",
+    "Lastours"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Châteaux de Lastours|43.33700|2.37784"
+  }
  }
 }
