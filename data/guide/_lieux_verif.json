@@ -29906,6 +29906,66 @@
    "score": 1.0,
    "etat": "ok",
    "sig": "Châteaux de Lastours|43.33700|2.37784"
+  },
+  "ca_jesuites": {
+   "nom": "Auditorium – chapelle des Jésuites",
+   "quartier": "bastide",
+   "point": [
+    43.211938,
+    2.348458
+   ],
+   "vu": "2026-12-29",
+   "osm": [
+    "Ancienne Chapelle des Jésuites",
+    43.211938,
+    2.348458,
+    "photon",
+    "Carcassonne"
+   ],
+   "ecart_m": 0,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Auditorium – chapelle des Jésuites|43.21194|2.34846"
+  },
+  "ca_ecole": {
+   "nom": "Musée de l'École (Cité)",
+   "quartier": "cite",
+   "point": [
+    43.205293,
+    2.363909
+   ],
+   "vu": "2026-12-29",
+   "osm": [
+    "Le Musée de l'École",
+    43.205293,
+    2.363909,
+    "photon",
+    "Carcassonne"
+   ],
+   "ecart_m": 0,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Musée de l'École (Cité)|43.20529|2.36391"
+  },
+  "ca_montolieu": {
+   "nom": "Montolieu, village du livre",
+   "quartier": "ouest",
+   "point": [
+    43.31053,
+    2.214494
+   ],
+   "vu": "2026-12-29",
+   "osm": [
+    "Montolieu",
+    43.31053,
+    2.214494,
+    "photon",
+    "Aude"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Montolieu, village du livre|43.31053|2.21449"
   }
  }
 }
