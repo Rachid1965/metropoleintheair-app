@@ -17,7 +17,7 @@ print('CHOIX',cand)
 d=cand[0];g=get(G+'/'+d+'/items?f=application/json&limit=200')
 out=[]
 for f in g['features']:
-    p=f['properties'];nom=next((p[k] for k in p if 'nom' in k.lower() and isinstance(p[k],str)),None) or next(v for v in p.values() if isinstance(v,str))
+    p=f['properties'];nom=p.get('quartier') or next((p[k] for k in p if 'nom' in k.lower() and isinstance(p[k],str)),None) or next(v for v in p.values() if isinstance(v,str))
     geo=f['geometry'];polys=geo['coordinates'] if geo['type']=='MultiPolygon' else [geo['coordinates']]
     out.append({'n':nom,'p':[[[round(x,5),round(y,5)] for x,y in ring[::2] or ring] for ring in [pl[0] for pl in polys]]})
     print('Q',nom,list(p.keys()))
