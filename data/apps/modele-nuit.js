@@ -119,3 +119,25 @@ new MutationObserver(function(){try{nuit();sortir();tuiles()}catch(e){}}).observ
 document.addEventListener('input',function(e){if(e.target&&e.target.id==='q')tuiles()});document.addEventListener('change',function(e){if(e.target&&e.target.id==='ou')tuiles()});
 tuiles();setInterval(tuiles,1500);addEventListener('resize',fit);
 })();
+
+/* ---------- bandeau compact, comme Carcassonne (29/12/2026, demande de Christophe : « la réduction des bandeaux… dès la homepage ») :
+   une phrase par ligne (taille ajustée à la largeur, 5 langues), cadre du haut raccourci ---------- */
+(function(){
+if(window.__itaBand)return;window.__itaBand=1;
+var st=document.createElement('style');st.textContent=
+'header .brand{flex:1;min-width:0}header .s,.hero h1 .l1,.hero h1 .l2{white-space:nowrap;overflow:hidden}header .s>span,.hero h1 span>span{display:inline-block}'+
+'header button{flex:none;max-width:68px;line-height:1.15}header .t{white-space:nowrap}'+
+'.hero{padding:10px 14px 10px}.hero h1{line-height:1.22}.hero h1 .l1,.hero h1 .l2{display:block}.hero h1 .l2{font-size:20px}'+
+'.hero p{margin-top:4px;font-size:13px}.hero .cpt{margin:4px 0 0}.hero .prof:empty{display:none}.hero .prof{margin-top:6px}';
+document.head.appendChild(st);
+function wrap(el,cls){var o=document.createElement('span');if(cls)o.className=cls;var i=document.createElement('span');o.appendChild(i);return [o,i]}
+var s=document.querySelector('header .s');
+if(s&&!(s.firstElementChild&&s.firstElementChild.tagName==='SPAN'&&s.childNodes.length===1)){var w=document.createElement('span');while(s.firstChild)w.appendChild(s.firstChild);s.appendChild(w)}
+var h=document.querySelector('.hero h1');
+if(h&&!h.querySelector('.l1')){var br=h.querySelector('br');if(br){var a=wrap(0,'l1'),b=wrap(0,'l2'),n;
+ while((n=h.firstChild)&&n!==br)a[1].appendChild(n);h.removeChild(br);while(h.firstChild)b[1].appendChild(h.firstChild);h.appendChild(a[0]);h.appendChild(b[0])}}
+var Lq=[['header .s',11.5,8.5],['.hero h1 .l1',25,14],['.hero h1 .l2',20,12]];
+function aj(){Lq.forEach(function(x){var e=document.querySelector(x[0]),t=e&&e.firstElementChild;if(!t)return;e.style.fontSize=x[1]+'px';var wd=t.offsetWidth,d=e.clientWidth;if(wd>d&&d)e.style.fontSize=Math.max(x[2],Math.floor(x[1]*d/wd*10-1)/10)+'px'})}
+aj();addEventListener('resize',aj);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(aj);
+var o=new MutationObserver(aj);Lq.forEach(function(x){var e=document.querySelector(x[0]);if(e)o.observe(e,{childList:true,characterData:true,subtree:true})});
+})();
