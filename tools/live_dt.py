@@ -337,6 +337,12 @@ METROS = {
                   'cagnes': (43.6636, 7.1489), 'villefranche': (43.7040, 7.3115), 'vence': (43.7225, 7.1119), 'est': (43.7180, 7.2950),
                   'menton': (43.7765, 7.5040), 'antibes': (43.5808, 7.1239)},
     },
+    # Édition Carcassonne (29/12/2026, accord de Christophe : « ok pour le touriste à Carcassonne… GO ») : cachée ; DATAtourisme (offres Tourinsoft de l'Aude) + OpenAgenda ; zones = clés C
+    'carcassonne': {
+        'geo': '43.20,2.35,30km', 'bbox': '42.98,2.05,43.40,2.62', 'maxd': 9000,
+        'zones': {'cite': (43.2063, 2.3637), 'bastide': (43.2128, 2.3520), 'trebes': (43.2106, 2.4423), 'cabardes': (43.2850, 2.3700),
+                  'ouest': (43.2390, 2.2400), 'limoux': (43.0547, 2.2189)},
+    },
     # Édition Barcelone (27/12/2026, accord de Christophe) : cachée ; agenda culturel open data de la Generalitat (live_odm.py) ; zones = clés C
     'barcelone': {
         'nodt': True, 'geo': '41.39,2.16,12km', 'bbox': '41.32,2.05,41.47,2.23', 'maxd': 4000,

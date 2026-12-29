@@ -1,0 +1,543 @@
+{
+ "C": {
+  "cite": [
+   "La Cité médiévale – Château comtal, Saint-Nazaire",
+   43.2063,
+   2.3637
+  ],
+  "bastide": [
+   "Bastide Saint-Louis – centre-ville, gare",
+   43.2128,
+   2.352
+  ],
+  "trebes": [
+   "Trèbes, lac de la Cavayère et canal du Midi",
+   43.2106,
+   2.4423
+  ],
+  "cabardes": [
+   "Cabardès – Lastours, Montagne Noire",
+   43.285,
+   2.37
+  ],
+  "ouest": [
+   "Ouest carcassonnais – Pennautier, Alzonne",
+   43.239,
+   2.24
+  ],
+  "limoux": [
+   "Limoux et la Haute Vallée",
+   43.0547,
+   2.2189
+  ]
+ },
+ "P": {
+  "ca_chateau": [
+   "Château comtal et remparts de la Cité",
+   "cite",
+   43.20722,
+   2.363197
+  ],
+  "ca_nazaire": [
+   "Basilique Saint-Nazaire",
+   "cite",
+   43.205228,
+   2.362857
+  ],
+  "ca_deschamps": [
+   "Théâtre Jean-Deschamps (Cité)",
+   "cite",
+   43.204895,
+   2.362113
+  ],
+  "ca_narbonnaise": [
+   "Porte Narbonnaise, entrée de la Cité",
+   "cite",
+   43.206612,
+   2.36588
+  ],
+  "ca_carnot": [
+   "Place Carnot",
+   "bastide",
+   43.212975,
+   2.352227
+  ],
+  "ca_gambetta": [
+   "Square Gambetta",
+   "bastide",
+   43.212088,
+   2.356499
+  ],
+  "ca_beauxarts": [
+   "Musée des Beaux-Arts",
+   "bastide",
+   43.212583,
+   2.355525
+  ],
+  "ca_alary": [
+   "Théâtre Jean-Alary",
+   "bastide",
+   43.211316,
+   2.352777
+  ],
+  "ca_domec": [
+   "Stade Albert-Domec",
+   "bastide",
+   43.217914,
+   2.364339
+  ],
+  "ca_omer": [
+   "Boulevard Omer-Sarraut (Festival du film politique)",
+   "bastide",
+   43.216587,
+   2.352707
+  ],
+  "ca_pontvieux": [
+   "Pont Vieux",
+   "bastide",
+   43.210167,
+   2.359545
+  ],
+  "ca_cavayere": [
+   "Lac de la Cavayère",
+   "trebes",
+   43.182712,
+   2.422118
+  ],
+  "ca_trebesport": [
+   "Port de Trèbes, canal du Midi",
+   "trebes",
+   43.209959,
+   2.444423
+  ],
+  "ca_lastours": [
+   "Châteaux de Lastours",
+   "cabardes",
+   43.337005,
+   2.377839
+  ]
+ },
+ "E": [
+  [
+   "2027-01-08",
+   "19:30",
+   "Rugby, Nationale : US Carcassonne – US Bressane",
+   "ca_domec",
+   "",
+   0,
+   1,
+   "sport",
+   0,
+   "",
+   "Rugby, Nationale: US Carcassonne v US Bressane",
+   "Rugby, Nationale: US Carcassonne – US Bressane"
+  ],
+  [
+   "2027-01-22",
+   "19:30",
+   "Rugby, Nationale : US Carcassonne – Marcq-en-Barœul",
+   "ca_domec",
+   "",
+   0,
+   1,
+   "sport",
+   0,
+   "",
+   "Rugby, Nationale: US Carcassonne v Marcq-en-Barœul",
+   "Rugby, Nationale: US Carcassonne – Marcq-en-Barœul"
+  ],
+  [
+   "2027-02-12",
+   "19:30",
+   "Rugby, Nationale : US Carcassonne – Chambéry",
+   "ca_domec",
+   "",
+   0,
+   1,
+   "sport",
+   0,
+   "",
+   "Rugby, Nationale: US Carcassonne v Chambéry",
+   "Rugby, Nationale: US Carcassonne – Chambéry"
+  ],
+  [
+   "2027-02-26",
+   "19:30",
+   "Rugby, Nationale : US Carcassonne – Bourgoin-Jallieu",
+   "ca_domec",
+   "",
+   0,
+   1,
+   "sport",
+   0,
+   "",
+   "Rugby, Nationale: US Carcassonne v Bourgoin-Jallieu",
+   "Rugby, Nationale: US Carcassonne – Bourgoin-Jallieu"
+  ],
+  [
+   "2027-03-19",
+   "19:30",
+   "Rugby, Nationale : US Carcassonne – Orléans",
+   "ca_domec",
+   "",
+   0,
+   1,
+   "sport",
+   0,
+   "",
+   "Rugby, Nationale: US Carcassonne v Orléans",
+   "Rugby, Nationale: US Carcassonne – Orléans"
+  ],
+  [
+   "2027-03-26",
+   "19:30",
+   "Rugby, Nationale : US Carcassonne – Rennes",
+   "ca_domec",
+   "",
+   0,
+   1,
+   "sport",
+   0,
+   "",
+   "Rugby, Nationale: US Carcassonne v Rennes",
+   "Rugby, Nationale: US Carcassonne – Rennes"
+  ],
+  [
+   "2027-04-17",
+   "17:00",
+   "Rugby, Nationale : US Carcassonne – Vienne",
+   "ca_domec",
+   "",
+   0,
+   1,
+   "sport",
+   0,
+   "",
+   "Rugby, Nationale: US Carcassonne v Vienne",
+   "Rugby, Nationale: US Carcassonne – Vienne"
+  ],
+  [
+   "2027-01-27",
+   "",
+   "Festival international du film politique (9e édition)",
+   "ca_omer",
+   "",
+   0,
+   0,
+   "cine",
+   0,
+   "2027-02-01",
+   "International Political Film Festival (9th edition)",
+   "Internationaal Festival van de Politieke Film (9e editie)"
+  ],
+  [
+   "2027-03-26",
+   "20:30",
+   "Jérôme Commandeur, « Tente des trucs » (humour)",
+   "ca_alary",
+   "dès 35 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Jérôme Commandeur, “Tente des trucs” (comedy, in French)",
+   "Jérôme Commandeur, “Tente des trucs” (humor, in het Frans)"
+  ],
+  [
+   "2027-07-01",
+   "21:30",
+   "Festival de Carcassonne : Roberto Alagna, « C'est magnifique ! »",
+   "ca_deschamps",
+   "dès 49 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Carcassonne Festival: Roberto Alagna, “C'est magnifique !”",
+   "Festival van Carcassonne: Roberto Alagna, “C'est magnifique !”"
+  ],
+  [
+   "2027-07-03",
+   "21:30",
+   "Festival de Carcassonne : Jeanne Cherhal, musiques de film",
+   "ca_deschamps",
+   "44 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Carcassonne Festival: Jeanne Cherhal, film music",
+   "Festival van Carcassonne: Jeanne Cherhal, filmmuziek"
+  ],
+  [
+   "2027-07-06",
+   "",
+   "Festival de Carcassonne : Les Musiciens du Louvre, dir. Marc Minkowski (soirée lyrique au Château comtal)",
+   "ca_chateau",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Carcassonne Festival: Les Musiciens du Louvre, conducted by Marc Minkowski (opera evening at the Château comtal)",
+   "Festival van Carcassonne: Les Musiciens du Louvre o.l.v. Marc Minkowski (operavond in het Château comtal)"
+  ],
+  [
+   "2027-07-08",
+   "21:30",
+   "Festival de Carcassonne : Ballet de Barcelone, « Le Lac des cygnes »",
+   "ca_deschamps",
+   "dès 25 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Carcassonne Festival: Barcelona Ballet, “Swan Lake”",
+   "Festival van Carcassonne: Ballet van Barcelona, “Het Zwanenmeer”"
+  ],
+  [
+   "2027-07-10",
+   "",
+   "Festival de Carcassonne : « Étoiles d'aujourd'hui, étoiles de demain » (danse, étoiles de l'Opéra de Paris)",
+   "ca_deschamps",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Carcassonne Festival: “Stars of today, stars of tomorrow” (dance, Paris Opera étoiles)",
+   "Festival van Carcassonne: “Sterren van vandaag, sterren van morgen” (dans, étoiles van de Opéra de Paris)"
+  ],
+  [
+   "2027-07-12",
+   "21:30",
+   "Festival de Carcassonne : James Blunt",
+   "ca_deschamps",
+   "dès 69 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Carcassonne Festival: James Blunt",
+   "Festival van Carcassonne: James Blunt"
+  ],
+  [
+   "2027-07-15",
+   "21:30",
+   "Festival de Carcassonne : Joe Satriani & Steve Vai",
+   "ca_deschamps",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Carcassonne Festival: Joe Satriani & Steve Vai",
+   "Festival van Carcassonne: Joe Satriani & Steve Vai"
+  ],
+  [
+   "2027-07-16",
+   "21:30",
+   "Festival de Carcassonne : Europe",
+   "ca_deschamps",
+   "dès 59 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Carcassonne Festival: Europe",
+   "Festival van Carcassonne: Europe"
+  ],
+  [
+   "2027-07-17",
+   "",
+   "Festival de Carcassonne : Pomme",
+   "ca_deschamps",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Carcassonne Festival: Pomme",
+   "Festival van Carcassonne: Pomme"
+  ],
+  [
+   "2027-07-21",
+   "",
+   "Festival de Carcassonne : Tom Jones",
+   "ca_deschamps",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Carcassonne Festival: Tom Jones",
+   "Festival van Carcassonne: Tom Jones"
+  ],
+  [
+   "2027-07-22",
+   "21:30",
+   "Festival de Carcassonne : Hubert-Félix Thiéfaine, tournée d'adieux",
+   "ca_deschamps",
+   "dès 65 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Carcassonne Festival: Hubert-Félix Thiéfaine, farewell tour",
+   "Festival van Carcassonne: Hubert-Félix Thiéfaine, afscheidstournee"
+  ],
+  [
+   "2027-07-23",
+   "",
+   "Festival de Carcassonne : Luz Casal et Julien Clerc",
+   "ca_deschamps",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Carcassonne Festival: Luz Casal and Julien Clerc",
+   "Festival van Carcassonne: Luz Casal en Julien Clerc"
+  ],
+  [
+   "2027-07-24",
+   "21:30",
+   "Festival de Carcassonne : Vianney",
+   "ca_deschamps",
+   "dès 69 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Carcassonne Festival: Vianney",
+   "Festival van Carcassonne: Vianney"
+  ],
+  [
+   "2027-07-27",
+   "20:30",
+   "Festival de Carcassonne : Axel Bauer (20 h 30) et Zazie (22 h)",
+   "ca_deschamps",
+   "dès 64 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Carcassonne Festival: Axel Bauer (8.30 pm) and Zazie (10 pm)",
+   "Festival van Carcassonne: Axel Bauer (20.30 uur) en Zazie (22 uur)"
+  ],
+  [
+   "2027-07-28",
+   "21:30",
+   "Festival de Carcassonne : Jean-Louis Aubert",
+   "ca_deschamps",
+   "dès 69 €",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Carcassonne Festival: Jean-Louis Aubert",
+   "Festival van Carcassonne: Jean-Louis Aubert"
+  ]
+ ],
+ "K": [],
+ "X": [],
+ "R": {
+  "cite": [
+   [
+    "La Table de Franck Putelat",
+    "80 chemin des Anglais",
+    "Cuisine créative au pied des remparts de la Cité. Deux étoiles au Guide Michelin.",
+    43.202625,
+    2.362505
+   ]
+  ]
+ },
+ "TF": [
+  [
+   "bastide",
+   "La Magie de Noël",
+   "Marché de Noël, parc du Père Noël, parades et animations dans la Bastide Saint-Louis ; son et lumière « L'incroyable histoire de Carcassonne » dans la Cité.",
+   "jusqu'au dimanche 3/01",
+   0,
+   "2027-01-03"
+  ],
+  [
+   "bastide",
+   "Festival international du film politique",
+   "Avant-premières, rencontres et masterclass, à Carcassonne, Villemoustaussou et Limoux.",
+   "du 27 janvier au 1er février 2027",
+   0,
+   "2027-02-01"
+  ],
+  [
+   "bastide",
+   "Le rugby au stade Albert-Domec",
+   "L'US Carcassonne reçoit en Nationale, le plus souvent le vendredi à 19 h 30.",
+   "de janvier à avril 2027",
+   0,
+   "2027-04-17"
+  ],
+  [
+   "cite",
+   "Le Festival de Carcassonne",
+   "Au Théâtre Jean-Deschamps, au cœur de la Cité : Roberto Alagna, James Blunt, Europe, Tom Jones, Vianney, Zazie, Jean-Louis Aubert…",
+   "du 1er au 28 juillet 2027",
+   0,
+   "2027-07-28"
+  ]
+ ],
+ "LA": [
+  43.0,
+  43.36
+ ],
+ "LO": [
+  2.15,
+  2.56
+ ],
+ "lbl": {},
+ "txt": [
+  "L'air du temps à Carcassonne",
+  "",
+  "Carcassonne, la Cité médiévale et la Bastide Saint-Louis, entre canal du Midi et Pays cathare",
+  "Nos adresses pour se divertir, se cultiver, se régaler… de la Cité à la Bastide, du lac de la Cavayère au canal du Midi, jusqu'à Lastours et Limoux",
+  "Édition en français · aussi en English et Nederlands"
+ ],
+ "lead": "Une première sélection de rendez-vous publics à Carcassonne et alentour : Magie de Noël, rugby à Albert-Domec, Festival du film politique et grands concerts du Festival de Carcassonne en juillet. La sélection s'étoffe chaque jour.",
+ "src": "Dates, heures et tarifs relevés le 29/12/2026 dans l'agenda de l'Office municipal de tourisme de Carcassonne (fiches de l'Agence de développement touristique de l'Aude) et sur le Guide Michelin ; agenda complété automatiquement par DATAtourisme et OpenAgenda.",
+ "note": "Édition de Carcassonne en préparation : la sélection s'étoffe chaque jour.",
+ "dt": false,
+ "meta": {
+  "name": "Carcassonne",
+  "ico": "🛡️",
+  "sb": {
+   "fr": "La Cité, la Bastide, Trèbes, Limoux…",
+   "en": "La Cité, la Bastide, Trèbes, Limoux…",
+   "nl": "La Cité, la Bastide, Trèbes, Limoux…",
+   "de": "La Cité, la Bastide, Trèbes, Limoux…",
+   "es": "La Cité, la Bastide, Trèbes, Limoux…"
+  },
+  "comm": 1,
+  "city": "Carcassonne",
+  "country": "France",
+  "live": 1,
+  "from": "2099-01-01T00:00:00+01:00"
+ },
+ "n25": "Le 25 décembre, la plupart des musées et des salles sont fermés ; la Magie de Noël continue jusqu'au 3 janvier.",
+ "nE": "Pas de rendez-vous daté retenu à ce jour : profitez de la Cité, de la Bastide et du canal du Midi."
+}
