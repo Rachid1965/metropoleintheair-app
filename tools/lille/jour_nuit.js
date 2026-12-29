@@ -1,0 +1,17 @@
+/* Appli Lille : modèle « Le jour / La nuit » (29/12/2026, accord de Christophe) : réglages du module data/apps/modele-nuit.js et bas de page court.
+   Source : tools/lille/jour_nuit.js ; copié dans lille/ par tools/lille_build.py. */
+window.ITA_MOD={nuit:'lille',guide:1,apres:'header.top',jour:'#pour-vous,section.sec',cpt:'.cptT b',filtre:function(){var b=document.querySelector('#cities button[aria-pressed=true]');if(!b||!b.dataset.c)return null;var c=b.dataset.c,T=window.itaTER||{},K=c.indexOf('t_')===0?((T[c]||{}).k||[]):[c];if(!K.length)return null;
+ var nz=function(t){return String(t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z]/g,'')},MAP={};[].forEach.call(document.querySelectorAll('#cities button'),function(x){if(x.dataset.c&&x.dataset.c.indexOf('t_')!==0)MAP[nz(x.textContent)]=x.dataset.c});
+ var lab=(b.querySelector('.nm')||b).textContent.trim();return {lab:lab,test:function(s){var k=MAP[nz(String(s.c||'').split(' · ')[0])];return K.indexOf(k)>=0}}},v:{fr:'Lille et sa métropole',en:'Lille and its metropolis',nl:'Rijsel en de metropool',de:'Lille und Umgebung',es:'Lille y su metrópolis'}};
+/* bas de page court (29/12/2026, demande de Christophe) : une ligne, le reste dans « Infos et mentions » */
+(function(){var W={fr:['ⓘ Infos, sources et mentions','Fermer'],en:['ⓘ Info, sources and legal notice','Close'],nl:['ⓘ Info, bronnen en wettelijke vermeldingen','Sluiten'],de:['ⓘ Infos, Quellen und Impressum','Schließen'],es:['ⓘ Información, fuentes y aviso legal','Cerrar']};
+function lg(){var l=(document.documentElement.lang||'fr').slice(0,2);return W[l]?l:'fr'}
+function go(){var w=document.querySelector('footer.ft .w');if(!w)return;var bx=document.getElementById('ftX');
+ if(!bx){var top=document.createElement('p');top.className='ftC';top.innerHTML='<b>MetropoleInTheAir</b>-Lille · <button type="button" id="ftB"></button>';bx=document.createElement('div');bx.id='ftX';bx.hidden=true;w.insertBefore(bx,w.firstChild);w.insertBefore(top,bx);
+  document.getElementById('ftB').onclick=function(){bx.hidden=!bx.hidden;lab()};var st=document.createElement('style');st.textContent='.ftC{margin:4px 0}#ftB{font:inherit;background:none;border:0;color:inherit;text-decoration:underline;cursor:pointer;padding:6px 0;min-height:40px}#ftX{font-size:12px;opacity:.9}';document.head.appendChild(st)}
+ var ft=w.parentNode,tc=w.querySelector('.ftC');[].slice.call(ft.children).forEach(function(e){if(e!==w&&!e.dataset.mv){e.dataset.mv=1;var a2=e.tagName==='A'?e:e.querySelector('a');if(a2){tc.appendChild(document.createTextNode(' · '));a2.style.cssText='color:inherit;font-size:inherit';tc.appendChild(a2)}if(e!==a2)e.remove()}});
+ var vu={};[].slice.call(w.children).forEach(function(e){if(e===bx||e.className==='ftC')return;bx.appendChild(e)});
+ [].slice.call(bx.children).forEach(function(e){var t=e.textContent.trim().slice(0,40);if(vu[t])e.remove();else vu[t]=1});lab()}
+function lab(){var b=document.getElementById('ftB'),x=document.getElementById('ftX');var t=x&&!x.hidden?W[lg()][1]:W[lg()][0];if(b&&b.textContent!==t)b.textContent=t}
+go();addEventListener('load',function(){go();setTimeout(go,1500)});var f=document.querySelector('footer.ft');if(f)new MutationObserver(function(){setTimeout(go,0)}).observe(f,{childList:true,subtree:true});
+new MutationObserver(lab).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})})();

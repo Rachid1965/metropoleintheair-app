@@ -51,6 +51,7 @@ t = rep(t, 'if(window.itaTOUT)return;', 'if(window.itaTOUT)return;var IN=functio
 t = sub(r'v&&(f\[0\]|c)!==v', r'v&&!IN(\1,v)', t, 3); t = rep(t, 'P[p][1]===v', 'IN(P[p][1],v)')
 (O / 'recherche_tout.js').write_text(t, encoding='utf-8')
 (O / 'haut.js').write_text((S / 'haut.js').read_text(encoding='utf-8'), encoding='utf-8')
+(O / 'jour_nuit.js').write_text((S / 'jour_nuit.js').read_text(encoding='utf-8'), encoding='utf-8')  # 29/12/2026 : Le jour / La nuit
 
 # --- la page
 p = re.sub(r"<script>/\* Accueil de l'appli[\s\S]*?</script>", '<meta name="robots" content="noindex">\n<script>window.itaCPT=1</script>', page, count=1)
@@ -67,7 +68,7 @@ p = sub(r'(Bienvenue dans|Welcome to|Welkom bij|Willkommen bei|Bienvenido a) Met
 p = sub(r'"MetropoleInTheAir (sur votre|on your|op uw|auf Ihrem|en su)', r'"MetropoleInTheAir-Lille \1', p, 5)
 p = re.sub(r"(['\"])(ita-metro|ita-inst-x|ita-app-ed|mita-vu)\1", lambda m: m[1] + 'lil-' + m[2].split('ita-')[1] + m[1], p)
 p = sub(r'<script src="https://app\.metropoleintheair\.com/data/guide/guide-data\.js"></script>', '<script src="guide-data.js"></script>\n<script src="haut.js"></script>', p)
-p = sub(r"<script>if\(!window\.ITA_G\)document\.write\('<script src=\"https://cdn[^\n]*\n", '', p)
+p = sub(r"<script>if\(!window\.ITA_G\)document\.write\('<script src=\"https://cdn[^\n]*\n", '', p, 0)  # 29/12/2026 : ligne disparue du guide le 27/12 (polices servies par notre serveur) ; facultatif
 # moteur : une seule métropole, filtre par commune OU par territoire
 p = sub(r"const MT=\{paris:.*\};", "const MT={lille:['Métropole de Lille']};const IN=(k,c)=>k===c||!!(window.itaTER[c]&&window.itaTER[c].k.includes(k));const CNM=c=>window.itaTER[c]?window.itaTER[c].n:C[c][0];", p)
 p = sub(r'((?:cityOf|cy)\([a-z]\[\d\]\))===(city|v|o\.v)(?![\w.])', r'IN(\1,\2)', p, 10)
@@ -93,14 +94,16 @@ p = rep(p, '<!--GUIDE:END-->', '<!--GUIDE:END-->\n' + fin)
 p = rep(p, '· initiative indépendante, ouverte aux partenariats · <a href="mailto:contact@metropoleintheair.com">contact@metropoleintheair.com</a></p>', '· initiative indépendante, ouverte aux partenariats · <a href="mailto:contact@metropoleintheair.com">contact@metropoleintheair.com</a></p>\n<p id="indep">Appli indépendante, non éditée par la Ville de Lille ni par la Métropole européenne de Lille.</p>')
 # rubrique « Sport et loisirs » (data/sport/sport.js, données data/sport/lille.json)
 p = rep(p, '</body>', '<script>window.ITA_SPORT={key:"lille",home:[50.6369,3.0635],commune:"Lille"}</script><script src="/data/sport/sport.js?v=9" defer></script><script>window.ITA_METRO="lille"</script><script src="/data/guide/contacts.js?v=1" defer></script>\n</body>')
+# 29/12/2026 : modèle « Le jour / La nuit » (tuiles, La nuit qui suit la ville choisie, « Où sortir ce soir ? », bas de page court)
+p = rep(p, '</body>', '<script src="jour_nuit.js"></script><script src="/data/apps/modele-nuit.js?v=4"></script>\n</body>')
 p = rep(p, 'r[7],r[8]||1,', 'r[7],r[8]===0?0:(r[8]||1),')  # ajouts vérifiés à la main : pas de mention DATAtourisme
 # doublons : même règle que le guide (même commune, ou à moins de 1,5 km) ; en plus, deux ajouts vérifiés à la main à des heures différentes sont deux séances
 p = rep(p, "&&(pr(t)||r[7]!=='cine'&&MT2(t,r)))", "&&(pr(t)||r[7]!=='cine'&&MT2(t,r))&&!(t[3]===0&&r[8]===0&&t[2]!==r[1]))")
-for f in ('guide-data.js', 'haut.js', 'recherche_haut.js', 'recherche_tout.js'):  # numéro de version : un fichier modifié n'est jamais repris du cache
+for f in ('guide-data.js', 'haut.js', 'recherche_haut.js', 'recherche_tout.js', 'jour_nuit.js'):  # numéro de version : un fichier modifié n'est jamais repris du cache
     p = rep(p, f'src="{f}"', f'src="{f}?v={hashlib.sha1((O / f).read_bytes()).hexdigest()[:8]}"')
 (O / 'index.html').write_text(p, encoding='utf-8')
 m = json.loads(lire('manifest.json')); m.update(name='MetropoleInTheAir-Lille', short_name='InTheAir-Lille', description='Les sorties de la métropole lilloise', theme_color='#7a1633', id='/lille/')
 (O / 'manifest.json').write_text(json.dumps(m, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
-v = hashlib.sha1(b''.join((O / f).read_bytes() for f in ('index.html', 'haut.js', 'recherche_haut.js', 'recherche_tout.js'))).hexdigest()[:8]
+v = hashlib.sha1(b''.join((O / f).read_bytes() for f in ('index.html', 'haut.js', 'recherche_haut.js', 'recherche_tout.js', 'jour_nuit.js'))).hexdigest()[:8]
 (O / 'sw.js').write_text((S / 'sw.js').read_text(encoding='utf-8').replace('@@V@@', v), encoding='utf-8')
 print('lille/ :', {f.name: f.stat().st_size for f in O.iterdir()})
