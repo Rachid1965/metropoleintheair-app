@@ -654,5 +654,6 @@ function lg(){try{return P[L]?L:'fr'}catch(e){return 'fr'}}
 function maj(){var p=P[lg()],q=$('q'),o=$('ou');if(!q)return;if(q.getAttribute('placeholder')!==p[0])q.setAttribute('placeholder',p[0]);var h=$('qH');if(h&&$('qL2').textContent!==h.textContent)$('qL2').textContent=h.textContent;
  var z=q.value.trim()&&o&&o.selectedIndex>=0?p[1]+o.options[o.selectedIndex].textContent:'';if($('qZ').textContent!==z)$('qZ').textContent=z}
 maj();setInterval(maj,800);document.addEventListener('input',maj);document.addEventListener('change',maj);new MutationObserver(maj).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})})();</script>
+<script src="https://app.metropoleintheair.com/data/apps/amj.js?v=1"></script>
 </body>
 </html>

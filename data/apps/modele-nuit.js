@@ -9,7 +9,7 @@
    Aucune source de notes citée. 5 langues. */
 (function(){
 if(window.__itaMod)return;window.__itaMod=1;
-var M=window.ITA_MOD||{};if(!M.nuit)return;
+var M=window.ITA_MOD||{};if(!M.nuit)return;if(M.mois===undefined)M.mois=1; /* 30/12 : Année › Mois › Jour partout */
 var B0='https://app.metropoleintheair.com/';
 function $(i){return document.getElementById(i)}
 function lg(){try{return ['fr','en','nl','de','es'].indexOf(L)>=0?L:'fr'}catch(e){return 'fr'}}
