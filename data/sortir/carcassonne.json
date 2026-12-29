@@ -1,0 +1,247 @@
+{
+ "maj": "2026-12-29",
+ "par_semaine": 6,
+ "note": "Base de sélection : bars, pubs et caves de Carcassonne (fiches Office de tourisme de Carcassonne et Aude Tourisme). L'appli en montre 6 par semaine, tirés selon le numéro de la semaine ; les discothèques sont toujours affichées.",
+ "clubs": [
+  {
+   "n": "Le Café de Nuit",
+   "t": "club",
+   "d": {
+    "fr": "Discothèque sur deux étages, bar et DJ, près du canal du Midi et de la gare.",
+    "en": "Two-floor nightclub with bar and DJs, near the Canal du Midi and the station.",
+    "nl": "Discotheek op twee verdiepingen met bar en dj’s, bij het Canal du Midi en het station.",
+    "de": "Diskothek auf zwei Etagen mit Bar und DJs, nahe Canal du Midi und Bahnhof.",
+    "es": "Discoteca de dos plantas con bar y DJ, junto al Canal du Midi y la estación."
+   },
+   "a": "31 boulevard Omer-Sarraut",
+   "lat": 43.21631,
+   "lng": 2.35058
+  },
+  {
+   "n": "Le Conti",
+   "t": "club",
+   "d": {
+    "fr": "Discothèque et bar d’ambiance au cœur de la Bastide, avec terrasse.",
+    "en": "Nightclub and lounge bar in the heart of the Bastide, with a terrace.",
+    "nl": "Discotheek en sfeerbar in het hart van de Bastide, met terras.",
+    "de": "Diskothek und Stimmungsbar mitten in der Bastide, mit Terrasse.",
+    "es": "Discoteca y bar de ambiente en pleno corazón de la Bastide, con terraza."
+   },
+   "a": "16 rue de l’Aigle-d’Or",
+   "lat": 43.21374,
+   "lng": 2.35182
+  },
+  {
+   "n": "Le S-Club",
+   "t": "club",
+   "d": {
+    "fr": "Discothèque de la zone de Maquens, ouverte le vendredi jusqu’à 4 h 30 et le samedi jusqu’à 5 h 30.",
+    "en": "Nightclub in the Maquens area, open Fridays until 4:30 am and Saturdays until 5:30 am.",
+    "nl": "Discotheek in de zone Maquens, vrijdag open tot 4.30 uur en zaterdag tot 5.30 uur.",
+    "de": "Diskothek im Gebiet Maquens, freitags bis 4:30 Uhr und samstags bis 5:30 Uhr geöffnet.",
+    "es": "Discoteca en la zona de Maquens, abierta los viernes hasta las 4:30 y los sábados hasta las 5:30."
+   },
+   "a": "chemin de Maquens",
+   "lat": 43.207234,
+   "lng": 2.314479
+  },
+  {
+   "n": "L’Opale",
+   "t": "dj",
+   "d": {
+    "fr": "Bar-restaurant lounge : l’ambiance monte au fil de la soirée avec des sets house et électro.",
+    "en": "Lounge bar-restaurant: the mood builds through the evening with house and electro sets.",
+    "nl": "Lounge bar-restaurant: de sfeer stijgt in de loop van de avond met house- en electrosets.",
+    "de": "Lounge-Bar-Restaurant: Im Lauf des Abends steigt die Stimmung mit House- und Elektro-Sets.",
+    "es": "Bar-restaurante lounge: el ambiente sube a lo largo de la noche con sesiones house y electro."
+   },
+   "a": "2 boulevard Paul-Sabatier",
+   "lat": 43.217583,
+   "lng": 2.361298
+  }
+ ],
+ "bars": [
+  {
+   "n": "Le Bar à Vins",
+   "t": "cave",
+   "d": {
+    "fr": "Le « jardin secret » de la Cité depuis 1989 : vins, tapas, cocktails et soirées musicales.",
+    "en": "The Cité’s “secret garden” since 1989: wines, tapas, cocktails and music nights.",
+    "nl": "De „geheime tuin” van de Cité sinds 1989: wijn, tapas, cocktails en muziekavonden.",
+    "de": "Der „geheime Garten“ der Cité seit 1989: Weine, Tapas, Cocktails und Musikabende.",
+    "es": "El «jardín secreto» de la Cité desde 1989: vinos, tapas, cócteles y noches musicales."
+   },
+   "a": "6 rue du Plô, Cité",
+   "lat": 43.20513,
+   "lng": 2.36418
+  },
+  {
+   "n": "Jungle Taverne",
+   "t": "bar",
+   "d": {
+    "fr": "Bar à bières et tapas dans une ruelle piétonne de la Bastide.",
+    "en": "Beer and tapas bar in a pedestrian lane of the Bastide.",
+    "nl": "Bier- en tapasbar in een voetgangersstraatje van de Bastide.",
+    "de": "Bier- und Tapasbar in einer Fußgängergasse der Bastide.",
+    "es": "Bar de cervezas y tapas en un callejón peatonal de la Bastide."
+   },
+   "a": "4 rue Denisse",
+   "lat": 43.21286,
+   "lng": 2.35265
+  },
+  {
+   "n": "The Celt",
+   "t": "pub",
+   "d": {
+    "fr": "Pub irlandais tenu par des Irlandais : concerts en saison, sport sur grand écran.",
+    "en": "Irish pub run by Irish owners: live music in season, sport on the big screen.",
+    "nl": "Ierse pub met Ierse eigenaars: livemuziek in het seizoen, sport op groot scherm.",
+    "de": "Irish Pub mit irischen Wirten: Live-Musik in der Saison, Sport auf Großbildleinwand.",
+    "es": "Pub irlandés llevado por irlandeses: música en directo en temporada, deporte en pantalla grande."
+   },
+   "a": "5 rue Armagnac",
+   "lat": 43.213684,
+   "lng": 2.351187
+  },
+  {
+   "n": "Le Couvent",
+   "t": "bar",
+   "d": {
+    "fr": "Bar à tapas dans un ancien couvent du XVIIe siècle : cloître, rooftop, soirées à thème et DJ.",
+    "en": "Tapas bar in a 17th-century former convent: cloister, rooftop, theme nights and DJs.",
+    "nl": "Tapasbar in een voormalig 17e-eeuws klooster: kloostergang, rooftop, themaavonden en dj’s.",
+    "de": "Tapasbar in einem ehemaligen Kloster aus dem 17. Jh.: Kreuzgang, Dachterrasse, Themenabende und DJs.",
+    "es": "Bar de tapas en un antiguo convento del siglo XVII: claustro, azotea, noches temáticas y DJ."
+   },
+   "a": "31 rue du 4-Septembre",
+   "lat": 43.214958,
+   "lng": 2.351539
+  },
+  {
+   "n": "Le Ménestrel",
+   "t": "bar",
+   "d": {
+    "fr": "Bar-restaurant de la place Marcou, dans la Cité, avec piano-bar et terrasse.",
+    "en": "Bar-restaurant on Place Marcou in the Cité, with piano bar and terrace.",
+    "nl": "Bar-restaurant op de Place Marcou in de Cité, met pianobar en terras.",
+    "de": "Bar-Restaurant an der Place Marcou in der Cité, mit Pianobar und Terrasse.",
+    "es": "Bar-restaurante en la plaza Marcou, en la Cité, con piano bar y terraza."
+   },
+   "a": "13 place Marcou, Cité",
+   "lat": 43.206671,
+   "lng": 2.364706
+  },
+  {
+   "n": "Café de la Comédie",
+   "t": "bar",
+   "d": {
+    "fr": "L’un des plus vieux cafés de Carcassonne, face au théâtre Jean-Alary : parfait avant ou après le spectacle.",
+    "en": "One of Carcassonne’s oldest cafés, opposite the Jean-Alary theatre: ideal before or after a show.",
+    "nl": "Een van de oudste cafés van Carcassonne, tegenover theater Jean-Alary: ideaal voor of na de voorstelling.",
+    "de": "Eines der ältesten Cafés von Carcassonne, gegenüber dem Théâtre Jean-Alary: ideal vor oder nach der Vorstellung.",
+    "es": "Uno de los cafés más antiguos de Carcasona, frente al teatro Jean-Alary: ideal antes o después del espectáculo."
+   },
+   "a": "13 rue Courtejaire",
+   "lat": 43.211353,
+   "lng": 2.352441
+  },
+  {
+   "n": "Le Croco Bleu",
+   "t": "concert",
+   "d": {
+    "fr": "Café-concert : jams, jazz, rap et petites scènes plusieurs soirs par mois.",
+    "en": "Music café: jams, jazz, rap and small gigs several nights a month.",
+    "nl": "Muziekcafé: jams, jazz, rap en kleine concerten meerdere avonden per maand.",
+    "de": "Musikcafé: Jams, Jazz, Rap und kleine Konzerte an mehreren Abenden im Monat.",
+    "es": "Café-concierto: jams, jazz, rap y pequeños conciertos varias noches al mes."
+   },
+   "a": "135 avenue Roosevelt",
+   "lat": 43.220973,
+   "lng": 2.338411
+  },
+  {
+   "n": "L’Accolade",
+   "t": "bar",
+   "d": {
+    "fr": "Café associatif près du Dôme : concerts, débats, jeux et projections.",
+    "en": "Community café near the Dôme: gigs, debates, games and screenings.",
+    "nl": "Verenigingscafé bij de Dôme: concerten, debatten, spellen en vertoningen.",
+    "de": "Vereinscafé beim Dôme: Konzerte, Debatten, Spiele und Filmvorführungen.",
+    "es": "Café asociativo junto al Dôme: conciertos, debates, juegos y proyecciones."
+   },
+   "a": "28 rue Georges-Brassens",
+   "lat": 43.211127,
+   "lng": 2.355851
+  },
+  {
+   "n": "Les Arches de la Cité",
+   "t": "bar",
+   "d": {
+    "fr": "Café culturel sans alcool : 1 200 livres et 60 jeux de société.",
+    "en": "Alcohol-free cultural café: 1,200 books and 60 board games.",
+    "nl": "Alcoholvrij cultureel café: 1.200 boeken en 60 gezelschapsspellen.",
+    "de": "Alkoholfreies Kulturcafé: 1.200 Bücher und 60 Brettspiele.",
+    "es": "Café cultural sin alcohol: 1.200 libros y 60 juegos de mesa."
+   },
+   "a": "7 rue Pinel",
+   "lat": 43.213084,
+   "lng": 2.352794
+  },
+  {
+   "n": "Bastid’Café",
+   "t": "bar",
+   "d": {
+    "fr": "Bar de la place Carnot, cœur de la Bastide et de ses terrasses.",
+    "en": "Bar on Place Carnot, heart of the Bastide and its terraces.",
+    "nl": "Bar op de Place Carnot, het hart van de Bastide en zijn terrassen.",
+    "de": "Bar an der Place Carnot, Herz der Bastide und ihrer Terrassen.",
+    "es": "Bar en la plaza Carnot, corazón de la Bastide y sus terrazas."
+   },
+   "a": "26 place Carnot",
+   "lat": 43.21291,
+   "lng": 2.352038
+  },
+  {
+   "n": "Le Florian",
+   "t": "bar",
+   "d": {
+    "fr": "Café historique de la place Carnot, en terrasse sous les platanes.",
+    "en": "Historic café on Place Carnot, with a terrace under the plane trees.",
+    "nl": "Historisch café op de Place Carnot, met terras onder de platanen.",
+    "de": "Traditionscafé an der Place Carnot, Terrasse unter Platanen.",
+    "es": "Café histórico de la plaza Carnot, con terraza bajo los plátanos."
+   },
+   "a": "21 place Carnot",
+   "lat": 43.212904,
+   "lng": 2.3517
+  },
+  {
+   "n": "L’Endroit",
+   "t": "bar",
+   "d": {
+    "fr": "Café-bar de la place Carnot, pour l’apéro avant de sortir.",
+    "en": "Café-bar on Place Carnot, for a drink before heading out.",
+    "nl": "Café-bar op de Place Carnot, voor een aperitief voor het uitgaan.",
+    "de": "Café-Bar an der Place Carnot, für den Aperitif vor dem Ausgehen.",
+    "es": "Café-bar en la plaza Carnot, para el aperitivo antes de salir."
+   },
+   "a": "25 place Carnot",
+   "lat": 43.21291,
+   "lng": 2.351984
+  },
+  {
+   "n": "L’Escargot",
+   "t": "cave",
+   "d": {
+    "fr": "Bar à vins de la Cité, à l’écart de la foule.",
+    "en": "Wine bar in the Cité, away from the crowds.",
+    "nl": "Wijnbar in de Cité, weg van de drukte.",
+    "de": "Weinbar in der Cité, abseits des Trubels.",
+    "es": "Bar de vinos en la Cité, lejos del gentío."
+   },
+   "a": "7 rue Viollet-le-Duc, Cité",
+   "lat": 43.207285,
+   "lng": 2.364117
+  }
+ ]
+}

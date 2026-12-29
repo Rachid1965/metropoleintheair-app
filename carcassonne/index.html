@@ -138,7 +138,7 @@ header button{flex:none;max-width:68px;line-height:1.15}header .t{white-space:no
  <div class="ouBox" translate="no"><label for="ou" id="ouL">📍 Où ?</label><select id="ou"></select></div>
  <details class="sec" id="chercher" translate="no" open><summary><span class="ic">🔎</span><span class="h" id="qH">Chercher</span><span class="c" id="qN"></span></summary><div class="body"><div class="qbox"><input id="q" type="search" autocomplete="off" enterkeyhint="search"><button type="button" id="qX" aria-label="Effacer">✕</button></div><div class="qhint" id="qHint"></div><div id="qR"></div></div></details>
 
- <details class="sec" id="la-nuit" translate="no"><summary><span class="ic">🌙</span><span class="h" id="nuH">La nuit</span><span class="c" id="nuN"></span></summary><div class="body"><p class="intro" id="nuI"></p><div class="nuF" id="nuF"></div><div id="nu"></div></div></details>
+ <details class="sec" id="la-nuit" translate="no"><summary><span class="ic">🌙</span><span class="h" id="nuH">La nuit</span><span class="c" id="nuN"></span></summary><div class="body"><p class="intro" id="nuI"></p><div class="nuF" id="nuF"></div><div id="nu"></div><div id="nuO"></div></div></details>
  <details class="sec" id="pour-vous" open><summary><span class="ic">💛</span><span class="h">Pour vous</span><span class="c" id="pvN"></span></summary><div class="body"><p class="intro">Selon vos envies, à Carcassonne d'abord, puis tout autour.</p><div id="pv"></div></div></details>
  <details class="sec" id="agenda"><summary><span class="ic">📅</span><span class="h">Agenda de Carcassonne, jour par jour</span><span class="c" id="agN"></span></summary><div class="body"><div id="ag"></div></div></details>
  <details class="sec" id="expos"><summary><span class="ic">🖼️</span><span class="h">Expositions en cours</span><span class="c" id="exN"></span></summary><div class="body"><div id="ex"></div></div></details>
@@ -606,5 +606,26 @@ new MutationObserver(()=>{try{draw()}catch(e){}}).observe(document.documentEleme
 function aj(){L.forEach(([q,M,m])=>{const b=document.querySelector(q),t=b&&b.firstElementChild;if(!t)return;b.style.fontSize=M+'px';const w=t.offsetWidth,d=b.clientWidth;if(w>d&&d)b.style.fontSize=Math.max(m,Math.floor(M*d/w*10-1)/10)+'px'})}
 aj();addEventListener('resize',aj);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(aj);
 const o=new MutationObserver(aj);L.forEach(([q])=>{const e=document.querySelector(q);if(e)o.observe(e,{childList:true,characterData:true,subtree:true})})})();</script>
+<script>/* OÙ SORTIR LE SOIR (29/12/2026, demande de Christophe) : base de bars, pubs et caves (data/sortir/carcassonne.json) ; 6 par semaine, tirés selon le numéro de la semaine (même choix pour tous, change chaque lundi) ; discothèques toujours affichées. */
+(function(){const $=id=>document.getElementById(id),esc=t=>String(t||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const X={fr:{h:'Où sortir le soir',b:'Bars et pubs de la semaine',c:'Pour finir la nuit',w:'Sélection du {du} au {au}, renouvelée chaque lundi.',go:'Y aller'},
+en:{h:'Where to go out',b:'Bars and pubs of the week',c:'To end the night',w:'Selection from {du} to {au}, renewed every Monday.',go:'Get there'},
+nl:{h:'Waar uitgaan',b:'Bars en pubs van de week',c:'Om de nacht af te sluiten',w:'Selectie van {du} tot {au}, elke maandag vernieuwd.',go:'Erheen'},
+de:{h:'Wohin am Abend',b:'Bars und Pubs der Woche',c:'Zum Ausklang der Nacht',w:'Auswahl vom {du} bis {au}, jeden Montag erneuert.',go:'Hinkommen'},
+es:{h:'Dónde salir',b:'Bares y pubs de la semana',c:'Para terminar la noche',w:'Selección del {du} al {au}, renovada cada lunes.',go:'Cómo llegar'}};
+const ICO={club:'🪩',dj:'🎧',pub:'🍺',cave:'🍷',concert:'🎷',bar:'🍸'};let D=null;
+const lg=()=>X[L]?L:'fr',LOC=()=>({fr:'fr-FR',en:'en-GB',nl:'nl-BE',de:'de-DE',es:'es-ES'}[lg()]);
+function lundi(){const d=new Date();d.setHours(12,0,0,0);d.setDate(d.getDate()-((d.getDay()+6)%7));return d}
+function h32(s){let h=2166136261;for(const c of s){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0}
+function carte(v){const x=X[lg()],map='https://www.google.com/maps/dir/?api=1&destination='+v.lat+','+v.lng;
+ return `<div class="card"><div class="n">${ICO[v.t]||'🍸'} ${esc(v.n)}</div><div class="m">${esc(v.d[lg()]||v.d.fr)}</div><div class="m">📍 ${esc(v.a)}</div><div class="acts"><a href="${map}" target="_blank" rel="noopener">🧭 ${x.go}</a></div></div>`}
+function draw(){if(!D||!$('nuO'))return;const x=X[lg()],l=lundi(),di=new Date(l);di.setDate(di.getDate()+6);const cle=l.toISOString().slice(0,10);
+ const sel=D.bars.slice().sort((a,b)=>h32(cle+a.n)-h32(cle+b.n)).slice(0,D.par_semaine||6);
+ const f=d=>d.toLocaleDateString(LOC(),{day:'numeric',month:'long'});
+ $('nuO').innerHTML=`<div class="nuS">🍸 ${x.h}</div><div class="nuD">${x.b}</div><p class="intro">${esc(x.w.replace('{du}',f(l)).replace('{au}',f(di)))}</p>${sel.map(carte).join('')}<div class="nuD">${x.c}</div>${D.clubs.map(carte).join('')}`}
+fetch('https://app.metropoleintheair.com/data/sortir/carcassonne.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{D=j;draw()}).catch(()=>{});
+const R=window.render;window.render=function(){R.apply(this,arguments);try{draw()}catch(e){}};
+new MutationObserver(()=>{try{draw()}catch(e){}}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});})();</script>
+<style>.nuS{font:700 17px Gelasio,serif;color:#fff;background:linear-gradient(90deg,#1d1530,#3a2350);border-radius:12px;padding:9px 13px;margin:22px 0 4px}</style>
 </body>
 </html>
