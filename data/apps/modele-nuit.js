@@ -71,7 +71,7 @@ if(ou&&!ou.querySelector('.itaDp')){var dp=document.createElement('span');dp.cla
 var hh=new Date().getHours(),MODE=(hh>=18||hh<5)?'nuit':'jour';try{var mm=sessionStorage.getItem('jn-'+M.nuit);if(mm)MODE=mm}catch(e){}
 function jourSecs(){if(GU)return [].slice.call(document.querySelectorAll(M.jour||'section.sec'));return [].slice.call(main.querySelectorAll(':scope>details.sec')).filter(function(d){return d.id!=='chercher'})}
 function tuiles(){var x=TX[lg()];$('jnJ').textContent=x.jour;$('jnN').textContent=x.nuit;
- var a=(GU?(document.querySelector(M.cpt||'.cptT b')||{}).textContent:($('agN')||{}).textContent)||'',n=(a.replace(/[\s\u202f\u00a0.]/g,'').match(/\d+/)||[''])[0];$('jnJc').textContent=n?(+n).toLocaleString(LOC[lg()])+' '+x.rdv:'';$('jnNc').textContent=NB?NB+' '+x.n[NB>1?1:0]:'';
+ var a=(GU?(document.querySelector(M.cpt||'.cptT b')||{}).textContent:($('agN')||{}).textContent)||'',n=(a.replace(/[\s\u202f\u00a0.,'’]/g,'').match(/\d+/)||[''])[0];$('jnJc').textContent=n?(+n).toLocaleString(LOC[lg()])+' '+x.rdv:'';$('jnNc').textContent=NB?NB+' '+x.n[NB>1?1:0]:'';
  jourSecs().forEach(function(d){d.classList.toggle('jnOff',MODE!=='jour')});sec.classList.toggle('jnOff',MODE!=='nuit');
  [].forEach.call(jn.querySelectorAll('.t'),function(b){b.setAttribute('aria-pressed',b.dataset.v===MODE)});
  var p=x.ph,q=$('q');if(q&&q.getAttribute('placeholder')!==p)q.setAttribute('placeholder',p);
