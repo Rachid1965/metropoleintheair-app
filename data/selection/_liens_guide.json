@@ -549,6 +549,260 @@
     "Lille",
     "Lille"
    ]
-  ]
+  ],
+  "en_plus": {
+   "manger": [
+    [
+     "Lille",
+     [
+      {
+       "n": "Bocal",
+       "a": "33 rue des Bouchers, Lille",
+       "d": {
+        "fr": "Bistrot de la mer du Vieux-Lille : poissons et fruits de mer.",
+        "en": "Seafood bistro in Old Lille: fish and shellfish.",
+        "nl": "Visbistro in Oud-Rijsel: vis en zeevruchten.",
+        "de": "Fischbistro in der Lille-Altstadt: Fisch und Meeresfrüchte.",
+        "es": "Bistró marinero en el Viejo Lille: pescado y marisco."
+       },
+       "lat": 50.637864,
+       "lon": 3.058403,
+       "lab": "c"
+      },
+      {
+       "n": "Balme",
+       "a": "12 rue de la Monnaie, Lille",
+       "d": {
+        "fr": "Petite table de la rue de la Monnaie, au cœur du Vieux-Lille.",
+        "en": "A small restaurant on rue de la Monnaie, in the heart of Old Lille.",
+        "nl": "Klein restaurant in de rue de la Monnaie, hartje Oud-Rijsel.",
+        "de": "Kleines Restaurant in der Rue de la Monnaie, mitten in der Altstadt.",
+        "es": "Pequeño restaurante en la rue de la Monnaie, en pleno Viejo Lille."
+       },
+       "lat": 50.640769,
+       "lon": 3.063804,
+       "lab": "c"
+      },
+      {
+       "n": "Al’ Fameuse Franquette",
+       "a": "42 rue de Gand, Lille",
+       "d": {
+        "fr": "Estaminet de la rue de Gand : cuisine du Nord, carbonade, welsh.",
+        "en": "Traditional estaminet on rue de Gand: northern French dishes such as carbonade and welsh.",
+        "nl": "Estaminet in de rue de Gand: Noord-Franse keuken, stoofvlees en welsh.",
+        "de": "Estaminet in der Rue de Gand: nordfranzösische Küche wie Carbonade und Welsh.",
+        "es": "Estaminet de la rue de Gand: cocina del norte, carbonade y welsh."
+       },
+       "lat": 50.642166,
+       "lon": 3.066157,
+       "lab": "c"
+      },
+      {
+       "n": "Patrimoine Kabyle",
+       "a": "30 rue Nicolas Leblanc, Lille",
+       "d": {
+        "fr": "Cuisine kabyle familiale : couscous, tajines et pâtisseries maison.",
+        "en": "Home-style Kabyle cooking: couscous, tagines and homemade pastries.",
+        "nl": "Kabylische huiskeuken: couscous, tajines en zelfgemaakt gebak.",
+        "de": "Kabylische Hausmannskost: Couscous, Tajines und hausgemachtes Gebäck.",
+        "es": "Cocina cabileña casera: cuscús, tajines y pasteles caseros."
+       },
+       "lat": 50.629269,
+       "lon": 3.061207,
+       "lab": "c"
+      },
+      {
+       "n": "Fost",
+       "a": "7 rue des Primeurs, Lille",
+       "d": {
+        "fr": "Adresse de quartier près de la place des Halles, cuisine faite maison.",
+        "en": "Neighbourhood spot near the covered market, homemade cooking.",
+        "nl": "Buurtadres bij de markthallen, huisgemaakte keuken.",
+        "de": "Lokal im Viertel nahe der Markthalle, hausgemachte Küche.",
+        "es": "Local de barrio cerca del mercado cubierto, cocina casera."
+       },
+       "lat": 50.63238,
+       "lon": 3.053449,
+       "lab": "c"
+      },
+      {
+       "n": "Chimi",
+       "a": "225 rue Léon Gambetta, Lille",
+       "d": {
+        "fr": "Cuisine coréenne et asiatique à Wazemmes : ramen, bibimbap, bo bun.",
+        "en": "Korean and Asian food in Wazemmes: ramen, bibimbap, bo bun.",
+        "nl": "Koreaanse en Aziatische keuken in Wazemmes: ramen, bibimbap, bo bun.",
+        "de": "Koreanische und asiatische Küche in Wazemmes: Ramen, Bibimbap, Bo Bun.",
+        "es": "Cocina coreana y asiática en Wazemmes: ramen, bibimbap, bo bun."
+       },
+       "lat": 50.628694,
+       "lon": 3.05292,
+       "lab": "c"
+      },
+      {
+       "n": "Mezze Royal",
+       "a": "165 rue Léon Gambetta, Lille",
+       "d": {
+        "fr": "Libanais généreux : mezzés à partager, grillades. Fermé le lundi.",
+        "en": "Generous Lebanese food: mezze to share and grills. Closed on Mondays.",
+        "nl": "Gul Libanees: mezze om te delen en grillgerechten. Gesloten op maandag.",
+        "de": "Großzügige libanesische Küche: Mezze zum Teilen, Gegrilltes. Montags geschlossen.",
+        "es": "Libanés generoso: mezze para compartir y parrilla. Cierra los lunes."
+       },
+       "lat": 50.629401,
+       "lon": 3.054742,
+       "lab": "c"
+      },
+      {
+       "n": "Tasty",
+       "a": "154 rue Colbert, Lille",
+       "d": {
+        "fr": "Cuisine indienne du nord et du sud, aux épices nombreuses.",
+        "en": "North and South Indian cooking with plenty of spices.",
+        "nl": "Noord- en Zuid-Indiase keuken met veel specerijen.",
+        "de": "Nord- und südindische Küche mit vielen Gewürzen.",
+        "es": "Cocina india del norte y del sur, muy especiada."
+       },
+       "lat": 50.63203,
+       "lon": 3.043074,
+       "lab": "c"
+      },
+      {
+       "n": "Layalina",
+       "a": "14 rue d’Arras, Lille",
+       "d": {
+        "fr": "Institution libanaise de Moulins depuis 1993 : mezzés et grillades maison.",
+        "en": "A Lebanese institution in Moulins since 1993: homemade mezze and grills.",
+        "nl": "Libanees instituut in Moulins sinds 1993: zelfgemaakte mezze en grill.",
+        "de": "Libanesische Institution in Moulins seit 1993: hausgemachte Mezze und Gegrilltes.",
+        "es": "Institución libanesa de Moulins desde 1993: mezze y parrilla caseros."
+       },
+       "lat": 50.623697,
+       "lon": 3.067838,
+       "lab": "c"
+      },
+      {
+       "n": "La Promenade",
+       "a": "107 avenue de Bretagne, Lille",
+       "d": {
+        "fr": "Bistronomie entre Nord et Nice, terrasse et pétanque. Fermé le week-end.",
+        "en": "Bistro cooking between northern France and Nice, terrace and pétanque. Closed at weekends.",
+        "nl": "Bistronomie tussen Noord-Frankrijk en Nice, terras en petanque. Gesloten in het weekend.",
+        "de": "Bistroküche zwischen Nordfrankreich und Nizza, Terrasse und Boule. Am Wochenende geschlossen.",
+        "es": "Bistronomía entre el norte y Niza, terraza y petanca. Cierra el fin de semana."
+       },
+       "lat": 50.634682,
+       "lon": 3.022587,
+       "lab": "c"
+      },
+      {
+       "n": "Chez Tizote",
+       "a": "251 avenue de Dunkerque, Lille",
+       "d": {
+        "fr": "Estaminet des Bois-Blancs : cuisine flamande copieuse et faite maison.",
+        "en": "Estaminet in Bois-Blancs: hearty homemade Flemish cooking.",
+        "nl": "Estaminet in Bois-Blancs: stevige, zelfgemaakte Vlaamse keuken.",
+        "de": "Estaminet in Bois-Blancs: deftige, hausgemachte flämische Küche.",
+        "es": "Estaminet de Bois-Blancs: cocina flamenca casera y abundante."
+       },
+       "lat": 50.637664,
+       "lon": 3.023706,
+       "lab": "c"
+      },
+      {
+       "n": "Crêperie Saint-Georges",
+       "a": "19 rue Bartholomé Masurel, Lille",
+       "d": {
+        "fr": "Crêpes et galettes originales dans le Vieux-Lille. Sélection Gault&Millau.",
+        "en": "Inventive crêpes and galettes in Old Lille. Gault&Millau selection.",
+        "nl": "Originele crêpes en galettes in Oud-Rijsel. Selectie Gault&Millau.",
+        "de": "Originelle Crêpes und Galettes in der Altstadt. Auswahl von Gault&Millau.",
+        "es": "Crepes y galettes originales en el Viejo Lille. Selección Gault&Millau."
+       },
+       "lat": 50.639527,
+       "lon": 3.061337,
+       "lab": "g"
+      },
+      {
+       "n": "La Ch’tite Brigitte",
+       "a": "10 rue des Bouchers, Lille",
+       "d": {
+        "fr": "Cuisine du Nord conviviale et généreuse. Sélection Gault&Millau.",
+        "en": "Friendly, generous northern French cooking. Gault&Millau selection.",
+        "nl": "Gezellige, gulle Noord-Franse keuken. Selectie Gault&Millau.",
+        "de": "Gesellige, großzügige nordfranzösische Küche. Auswahl von Gault&Millau.",
+        "es": "Cocina del norte, generosa y acogedora. Selección Gault&Millau."
+       },
+       "lat": 50.638468,
+       "lon": 3.058304,
+       "lab": "g"
+      },
+      {
+       "n": "’T Rijsel",
+       "a": "25 rue de Gand, Lille",
+       "d": {
+        "fr": "Estaminet flamand de la rue de Gand. Sélection Gault&Millau.",
+        "en": "Flemish estaminet on rue de Gand. Gault&Millau selection.",
+        "nl": "Vlaams estaminet in de rue de Gand. Selectie Gault&Millau.",
+        "de": "Flämisches Estaminet in der Rue de Gand. Auswahl von Gault&Millau.",
+        "es": "Estaminet flamenco de la rue de Gand. Selección Gault&Millau."
+       },
+       "lat": 50.642102,
+       "lon": 3.065927,
+       "lab": "g"
+      },
+      {
+       "n": "Les Bouchers Bien Élevés",
+       "a": "14 rue des Bouchers, Lille",
+       "d": {
+        "fr": "Viandes choisies et grillées dans le Vieux-Lille. Sélection Gault&Millau.",
+        "en": "Carefully sourced grilled meats in Old Lille. Gault&Millau selection.",
+        "nl": "Zorgvuldig gekozen, gegrild vlees in Oud-Rijsel. Selectie Gault&Millau.",
+        "de": "Ausgewähltes Fleisch vom Grill in der Altstadt. Auswahl von Gault&Millau.",
+        "es": "Carnes seleccionadas a la parrilla en el Viejo Lille. Selección Gault&Millau."
+       },
+       "lat": 50.638257,
+       "lon": 3.058318,
+       "lab": "g"
+      },
+      {
+       "n": "Grand Scène",
+       "a": "31 rue de Béthune, Lille",
+       "d": {
+        "fr": "Halle gourmande du centre : pizzas, street food, tapas. Sélection Gault&Millau.",
+        "en": "Food hall in the centre: pizza, street food, tapas. Gault&Millau selection.",
+        "nl": "Foodhal in het centrum: pizza, streetfood, tapas. Selectie Gault&Millau.",
+        "de": "Food-Halle im Zentrum: Pizza, Streetfood, Tapas. Auswahl von Gault&Millau.",
+        "es": "Mercado gastronómico del centro: pizzas, street food, tapas. Selección Gault&Millau."
+       },
+       "lat": 50.634537,
+       "lon": 3.064057,
+       "lab": "g"
+      }
+     ]
+    ]
+   ],
+   "dormir": [
+    [
+     "Lille",
+     [
+      {
+       "n": "Alliance Couvent des Minimes",
+       "a": "17 quai du Wault, Lille",
+       "d": {
+        "fr": "Hôtel dans un couvent du XVIIe siècle, au bord du quai du Wault. Sélection Gault&Millau.",
+        "en": "Hotel in a 17th-century convent on the Quai du Wault. Gault&Millau selection.",
+        "nl": "Hotel in een 17e-eeuws klooster aan de Quai du Wault. Selectie Gault&Millau.",
+        "de": "Hotel in einem Kloster aus dem 17. Jahrhundert am Quai du Wault. Auswahl von Gault&Millau.",
+        "es": "Hotel en un convento del siglo XVII junto al Quai du Wault. Selección Gault&Millau."
+       },
+       "lat": 50.637867,
+       "lon": 3.054652,
+       "lab": "g"
+      }
+     ]
+    ]
+   ]
+  }
  }
 }
