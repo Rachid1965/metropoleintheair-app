@@ -51,6 +51,7 @@ if(GU){var gw=document.createElement('div');gw.className='w jnW';var an=document
  '#la-nuit details.day{background:#fff;border-radius:14px;margin:8px 0;border:1px solid #e3dccb;overflow:hidden}#la-nuit details.day>summary{list-style:none;cursor:pointer;padding:12px 15px;display:flex;align-items:center;gap:10px;font-weight:600;font-size:14.5px}#la-nuit details.day>summary::-webkit-details-marker{display:none}'+
  '#la-nuit details.day>summary .c{margin-left:auto;background:#0b1d3a;color:#e9c46a;border-radius:12px;font-size:12px;padding:2px 9px}#la-nuit details.day>summary::after{content:\'\u25be\';color:#5a6478}#la-nuit details.day[open]>summary::after{transform:rotate(180deg)}#la-nuit details.day .in{padding:0 10px 6px}'+
  '#la-nuit .card{background:#fbf8f1;border-radius:14px;padding:12px 14px;margin:8px 0;border:1px solid #e3dccb}#la-nuit .card .n{font:600 17px/1.25 Gelasio,Georgia,serif;margin:4px 0}#la-nuit .card .m{font-size:13px;color:#5a6478}#la-nuit .card .acts{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}#la-nuit .card .acts a{font:500 12.5px system-ui,sans-serif;text-decoration:none;border:1px solid #e3dccb;background:#fff;border-radius:14px;padding:5px 10px;color:#0b1d3a}'+
+ '#la-nuit .nuVl{font-size:13.5px;color:#0b1d3a;margin:0 0 8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}#nuVb{font:600 12.5px system-ui,sans-serif;border:1px solid #e3dccb;background:#fbf8f1;border-radius:14px;padding:5px 10px;color:#0b1d3a;cursor:pointer}'+
  '#la-nuit .empty{font-size:14px;color:#5a6478;padding:8px 2px}html.jnGuide .jnOff{display:none!important}.jnW .jn .t{color:#0b1d3a}';
  document.head.appendChild(cg)}
 else{main.insertBefore(ch,main.firstChild);ch.open=true}
@@ -62,7 +63,7 @@ var jn=document.createElement('div');jn.className='jn';jn.id='jn';jn.setAttribut
 jn.innerHTML='<button type="button" class="t jo" data-v="jour"><span class="i">☀️</span><span class="l" id="jnJ"></span><span class="c" id="jnJc"></span></button><button type="button" class="t nu" data-v="nuit"><span class="i">🌙</span><span class="l" id="jnN"></span><span class="c" id="jnNc"></span></button>';
 ap.parentNode.insertBefore(jn,ap.nextSibling);
 var sec=document.createElement('section');sec.id='la-nuit';sec.setAttribute('translate','no');
-sec.innerHTML='<p class="intro" id="nuI"></p><div class="nuF" id="nuF"></div><div id="nu"></div><div id="nuO"></div>';
+sec.innerHTML='<p class="intro" id="nuI"></p><div id="nuV"></div><div class="nuF" id="nuF"></div><div id="nu"></div><div id="nuO"></div>';
 jn.parentNode.insertBefore(sec,jn.nextSibling);
 if(ou&&!ou.querySelector('.itaDp')){var dp=document.createElement('span');dp.className='itaDp';dp.setAttribute('aria-hidden','true');dp.innerHTML='<span class="r"></span><span class="d">👆</span>';ou.appendChild(dp)}
 
@@ -79,14 +80,18 @@ function tuiles(){var x=TX[lg()];$('jnJ').textContent=x.jour;$('jnN').textConten
  var c=$('agN'),m=c&&c.textContent.match(/^\s*(\d+)/);if(m&&c.textContent!==m[1])c.textContent=m[1];
  var ah=document.querySelector('#agenda summary .h'),tn=ah&&ah.firstChild;if(tn&&tn.nodeType===3){var i2=tn.nodeValue.lastIndexOf(', ');if(i2>0)tn.nodeValue=tn.nodeValue.slice(0,i2)}
  fit()}
+if(GU){document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest(M.villes||'#cities')){VALL=false;setTimeout(function(){try{nuit()}catch(x){}},60)}});document.addEventListener('change',function(){setTimeout(function(){try{nuit()}catch(x){}},60)})}
 jn.addEventListener('click',function(e){var b=e.target.closest('.t');if(!b)return;MODE=b.dataset.v;try{sessionStorage.setItem('jn-'+M.nuit,MODE)}catch(e){}tuiles()});
 function fit(){['#agenda','#pas-loin'].forEach(function(s){var h=document.querySelector(s+' summary .h');if(!h||!h.clientWidth)return;var sp=h.querySelector('.sub');if(sp)sp.style.display='none';var f=17;h.style.fontSize=f+'px';while(h.scrollWidth>h.clientWidth&&f>12){f-=.5;h.style.fontSize=f+'px'}})}
 
 /* ---------- La nuit ---------- */
-var F=3,NB=0;
+var F=3,NB=0,VALL=false;
 function nuit(){var N=window['ITA_NUIT_'+M.nuit.toUpperCase()];if(!N)return;var x=TX[lg()],t0=now(),A=iso(t0),Bd=iso(new Date(t0.getFullYear(),t0.getMonth(),t0.getDate()+1)),we=[];
  for(var i=0;i<7;i++){var d=new Date(t0.getFullYear(),t0.getMonth(),t0.getDate()+i);if([5,6,0].indexOf(d.getDay())>=0)we.push(iso(d));if(d.getDay()===0&&i>0)break}
- var fut=N.filter(function(s){return s.d>=A}),Q=[function(s){return s.d===A},function(s){return s.d===Bd},function(s){return we.indexOf(s.d)>=0},function(){return true}],L2=fut.filter(Q[F]);NB=fut.length;
+ var fut=N.filter(function(s){return s.d>=A}),VF=null;try{VF=M.filtre&&M.filtre()}catch(e){}
+ var vv=$('nuV');if(vv){vv.innerHTML='';if(VF){var f2=fut.filter(VF.test),VX={fr:['Soirées à ','Voir toute la métropole','Revenir à ','Rien de prévu ici : toute la métropole'],en:['Nights out in ','See the whole metropolis','Back to ','Nothing here: whole metropolis'],nl:['Uitgaan in ','Hele metropool bekijken','Terug naar ','Niets hier: hele metropool'],de:['Abends in ','Ganze Metropole ansehen','Zurück zu ','Nichts hier: ganze Metropole'],es:['Noches en ','Ver toda la metrópolis','Volver a ','Nada aquí: toda la metrópolis']}[lg()];
+  if(!f2.length)vv.innerHTML='<p class="nuVl">📍 '+esc(VX[3])+'</p>';else{if(!VALL)fut=f2;vv.innerHTML='<p class="nuVl">📍 '+esc(VALL?'':VF.lab+' · '+f2.length+' '+TX[lg()].n[f2.length>1?1:0])+' <button type="button" id="nuVb">'+esc(VALL?VX[2]+VF.lab:VX[1])+' ›</button></p>';$('nuVb').onclick=function(){VALL=!VALL;nuit()}}}}
+ var Q=[function(s){return s.d===A},function(s){return s.d===Bd},function(s){return we.indexOf(s.d)>=0},function(){return true}],L2=fut.filter(Q[F]);NB=fut.length;
  if(F>=2){var k=function(s){return s.t+'|'+s.l+'|'+s.h},last={},cnt={},seen={};L2.forEach(function(s){last[k(s)]=s.d;cnt[k(s)]=(cnt[k(s)]||0)+1});
   L2=L2.filter(function(s){var K=k(s);if(cnt[K]<3)return true;if(seen[K])return false;seen[K]=1;s._fin=last[K];return true})}
  $('nuI').textContent=x.i.replace('{v}',V());
