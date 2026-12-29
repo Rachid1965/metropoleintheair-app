@@ -1,0 +1,204 @@
+{
+ "maj": "2026-12-29",
+ "par_semaine": 6,
+ "note": "Notre sélection : 7 endroits pour boire un verre, un par jour (j = 1 lundi … 7 dimanche). Première semaine : les 7 mieux notés ; ensuite 5 meilleurs (top) + 2 qui montent (monte, « On nous en a parlé »). Aucune mention de la source des notes dans l'appli.",
+ "bars": [
+  {
+   "n": "Madame George",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Midtown.",
+    "en": "Signature cocktail bar with a cosy atmosphere – Midtown.",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Midtown.",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Midtown.",
+    "es": "Coctelería de autor con ambiente acogedor – Midtown."
+   },
+   "a": "45 West 45th Street, New York, NY 10036",
+   "lat": 40.75635,
+   "lng": -73.98113
+  },
+  {
+   "n": "The Bar at Mandarin Oriental",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Columbus Circle, 35e étage.",
+    "en": "Signature cocktail bar with a cosy atmosphere – Columbus Circle, 35e étage.",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Columbus Circle, 35e étage.",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Columbus Circle, 35e étage.",
+    "es": "Coctelería de autor con ambiente acogedor – Columbus Circle, 35e étage."
+   },
+   "a": "80 Columbus Circle, New York, NY 10023",
+   "lat": 40.76901,
+   "lng": -73.98291
+  },
+  {
+   "n": "Monkey Thief",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Hell’s Kitchen.",
+    "en": "Signature cocktail bar with a cosy atmosphere – Hell’s Kitchen.",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Hell’s Kitchen.",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Hell’s Kitchen.",
+    "es": "Coctelería de autor con ambiente acogedor – Hell’s Kitchen."
+   },
+   "a": "754 9th Avenue, New York, NY 10019",
+   "lat": 40.76383,
+   "lng": -73.98829
+  },
+  {
+   "n": "Clemente Bar",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Flatiron.",
+    "en": "Signature cocktail bar with a cosy atmosphere – Flatiron.",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Flatiron.",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Flatiron.",
+    "es": "Coctelería de autor con ambiente acogedor – Flatiron."
+   },
+   "a": "11 Madison Avenue, New York, NY 10010",
+   "lat": 40.7416,
+   "lng": -73.98719
+  },
+  {
+   "n": "Death & Co",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – East Village.",
+    "en": "Signature cocktail bar with a cosy atmosphere – East Village.",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – East Village.",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – East Village.",
+    "es": "Coctelería de autor con ambiente acogedor – East Village."
+   },
+   "a": "433 East 6th Street, New York, NY 10009",
+   "lat": 40.72594,
+   "lng": -73.98466
+  },
+  {
+   "n": "The Woo Woo",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Theater District.",
+    "en": "Signature cocktail bar with a cosy atmosphere – Theater District.",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Theater District.",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Theater District.",
+    "es": "Coctelería de autor con ambiente acogedor – Theater District."
+   },
+   "a": "266 West 47th Street, New York, NY 10036",
+   "lat": 40.76012,
+   "lng": -73.98725
+  },
+  {
+   "n": "The Dickens",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Hell’s Kitchen.",
+    "en": "Signature cocktail bar with a cosy atmosphere – Hell’s Kitchen.",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Hell’s Kitchen.",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Hell’s Kitchen.",
+    "es": "Coctelería de autor con ambiente acogedor – Hell’s Kitchen."
+   },
+   "a": "783 8th Avenue, New York, NY 10036",
+   "lat": 40.76092,
+   "lng": -73.98749
+  }
+ ],
+ "clubs": [
+  {
+   "n": "Signal",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Williamsburg, Greenpoint. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Williamsburg, Greenpoint. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Williamsburg, Greenpoint. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Williamsburg, Greenpoint. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Williamsburg, Greenpoint. Programa en «La noche»."
+   },
+   "a": "Williamsburg, Greenpoint",
+   "lat": 40.71009,
+   "lng": -73.93347
+  },
+  {
+   "n": "Public Records",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – BAM, Prospect Park. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – BAM, Prospect Park. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – BAM, Prospect Park. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – BAM, Prospect Park. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – BAM, Prospect Park. Programa en «La noche»."
+   },
+   "a": "BAM, Prospect Park",
+   "lat": 40.6821,
+   "lng": -73.9864
+  },
+  {
+   "n": "Elsewhere",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Bushwick, Ridgewood. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Bushwick, Ridgewood. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Bushwick, Ridgewood. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Bushwick, Ridgewood. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Bushwick, Ridgewood. Programa en «La noche»."
+   },
+   "a": "Bushwick, Ridgewood",
+   "lat": 40.7094,
+   "lng": -73.923
+  },
+  {
+   "n": "House of Yes",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Bushwick, Ridgewood. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Bushwick, Ridgewood. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Bushwick, Ridgewood. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Bushwick, Ridgewood. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Bushwick, Ridgewood. Programa en «La noche»."
+   },
+   "a": "Bushwick, Ridgewood",
+   "lat": 40.70677,
+   "lng": -73.92361
+  }
+ ],
+ "selection": {
+  "du": "2026-12-28",
+  "au": "2027-01-03",
+  "jours": [
+   {
+    "j": 1,
+    "n": "Madame George",
+    "tag": "top"
+   },
+   {
+    "j": 2,
+    "n": "The Bar at Mandarin Oriental",
+    "tag": "top"
+   },
+   {
+    "j": 3,
+    "n": "Monkey Thief",
+    "tag": "top"
+   },
+   {
+    "j": 4,
+    "n": "Clemente Bar",
+    "tag": "top"
+   },
+   {
+    "j": 5,
+    "n": "Death & Co",
+    "tag": "top"
+   },
+   {
+    "j": 6,
+    "n": "The Woo Woo",
+    "tag": "top"
+   },
+   {
+    "j": 7,
+    "n": "The Dickens",
+    "tag": "top"
+   }
+  ]
+ }
+}

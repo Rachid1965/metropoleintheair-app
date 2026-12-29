@@ -1,0 +1,204 @@
+{
+ "maj": "2026-12-29",
+ "par_semaine": 6,
+ "note": "Notre sélection : 7 endroits pour boire un verre, un par jour (j = 1 lundi … 7 dimanche). Première semaine : les 7 mieux notés ; ensuite 5 meilleurs (top) + 2 qui montent (monte, « On nous en a parlé »). Aucune mention de la source des notes dans l'appli.",
+ "bars": [
+  {
+   "n": "Medusa",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Bouffay.",
+    "en": "Signature cocktail bar with a cosy atmosphere – Bouffay.",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Bouffay.",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Bouffay.",
+    "es": "Coctelería de autor con ambiente acogedor – Bouffay."
+   },
+   "a": "10 rue Bon-Secours, 44000 Nantes",
+   "lat": 47.21346,
+   "lng": -1.55355
+  },
+  {
+   "n": "Chez Manu",
+   "t": "vin",
+   "d": {
+    "fr": "Bar à vins : verres bien choisis et assiettes à partager – centre.",
+    "en": "Wine bar: well-chosen wines by the glass and sharing plates – centre.",
+    "nl": "Wijnbar: goed gekozen wijnen per glas en deelgerechten – centre.",
+    "de": "Weinbar: gut ausgewählte offene Weine und Teller zum Teilen – centre.",
+    "es": "Bar de vinos: buena selección por copas y platos para compartir – centre."
+   },
+   "a": "8 rue Armand-Brossard, 44000 Nantes",
+   "lat": 47.21677,
+   "lng": -1.55628
+  },
+  {
+   "n": "19:33 Cocktail Experience",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Graslin.",
+    "en": "Signature cocktail bar with a cosy atmosphere – Graslin.",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Graslin.",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Graslin.",
+    "es": "Coctelería de autor con ambiente acogedor – Graslin."
+   },
+   "a": "8 rue Voltaire, 44000 Nantes",
+   "lat": 47.21265,
+   "lng": -1.56387
+  },
+  {
+   "n": "Le Drop",
+   "t": "vin",
+   "d": {
+    "fr": "Bar à vins : verres bien choisis et assiettes à partager – centre.",
+    "en": "Wine bar: well-chosen wines by the glass and sharing plates – centre.",
+    "nl": "Wijnbar: goed gekozen wijnen per glas en deelgerechten – centre.",
+    "de": "Weinbar: gut ausgewählte offene Weine und Teller zum Teilen – centre.",
+    "es": "Bar de vinos: buena selección por copas y platos para compartir – centre."
+   },
+   "a": "18 rue Jean-Jaurès, 44000 Nantes",
+   "lat": 47.21877,
+   "lng": -1.56118
+  },
+  {
+   "n": "Bar303",
+   "t": "vin",
+   "d": {
+    "fr": "Bar à vins : verres bien choisis et assiettes à partager – centre.",
+    "en": "Wine bar: well-chosen wines by the glass and sharing plates – centre.",
+    "nl": "Wijnbar: goed gekozen wijnen per glas en deelgerechten – centre.",
+    "de": "Weinbar: gut ausgewählte offene Weine und Teller zum Teilen – centre.",
+    "es": "Bar de vinos: buena selección por copas y platos para compartir – centre."
+   },
+   "a": "1 rue Jean-Jaurès, 44000 Nantes",
+   "lat": 47.21992,
+   "lng": -1.55937
+  },
+  {
+   "n": "Le Labo",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Decré.",
+    "en": "Signature cocktail bar with a cosy atmosphere – Decré.",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Decré.",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Decré.",
+    "es": "Coctelería de autor con ambiente acogedor – Decré."
+   },
+   "a": "19 rue Léon-Blum, 44000 Nantes",
+   "lat": 47.21933,
+   "lng": -1.55502
+  },
+  {
+   "n": "Le Mirza",
+   "t": "vin",
+   "d": {
+    "fr": "Bar à vins : verres bien choisis et assiettes à partager – Saint-Félix.",
+    "en": "Wine bar: well-chosen wines by the glass and sharing plates – Saint-Félix.",
+    "nl": "Wijnbar: goed gekozen wijnen per glas en deelgerechten – Saint-Félix.",
+    "de": "Weinbar: gut ausgewählte offene Weine und Teller zum Teilen – Saint-Félix.",
+    "es": "Bar de vinos: buena selección por copas y platos para compartir – Saint-Félix."
+   },
+   "a": "5 rue Châteaubriand, 44000 Nantes",
+   "lat": 47.22154,
+   "lng": -1.55501
+  }
+ ],
+ "clubs": [
+  {
+   "n": "Macadam",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Nantes. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Nantes. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Nantes. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Nantes. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Nantes. Programa en «La noche»."
+   },
+   "a": "Nantes",
+   "lat": 47.19746,
+   "lng": -1.58909
+  },
+  {
+   "n": "Warehouse",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Nantes. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Nantes. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Nantes. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Nantes. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Nantes. Programa en «La noche»."
+   },
+   "a": "Nantes",
+   "lat": 47.20118,
+   "lng": -1.57296
+  },
+  {
+   "n": "CO2 Club Origin",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Nantes. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Nantes. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Nantes. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Nantes. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Nantes. Programa en «La noche»."
+   },
+   "a": "Nantes",
+   "lat": 47.19785,
+   "lng": -1.58577
+  },
+  {
+   "n": "Le Ferrailleur",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Nantes. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Nantes. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Nantes. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Nantes. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Nantes. Programa en «La noche»."
+   },
+   "a": "Nantes",
+   "lat": 47.20055,
+   "lng": -1.57373
+  }
+ ],
+ "selection": {
+  "du": "2026-12-28",
+  "au": "2027-01-03",
+  "jours": [
+   {
+    "j": 1,
+    "n": "Medusa",
+    "tag": "top"
+   },
+   {
+    "j": 2,
+    "n": "Chez Manu",
+    "tag": "top"
+   },
+   {
+    "j": 3,
+    "n": "19:33 Cocktail Experience",
+    "tag": "top"
+   },
+   {
+    "j": 4,
+    "n": "Le Drop",
+    "tag": "top"
+   },
+   {
+    "j": 5,
+    "n": "Bar303",
+    "tag": "top"
+   },
+   {
+    "j": 6,
+    "n": "Le Labo",
+    "tag": "top"
+   },
+   {
+    "j": 7,
+    "n": "Le Mirza",
+    "tag": "top"
+   }
+  ]
+ }
+}

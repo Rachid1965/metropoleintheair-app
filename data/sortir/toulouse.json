@@ -1,0 +1,204 @@
+{
+ "maj": "2026-12-29",
+ "par_semaine": 6,
+ "note": "Notre sélection : 7 endroits pour boire un verre, un par jour (j = 1 lundi … 7 dimanche). Première semaine : les 7 mieux notés ; ensuite 5 meilleurs (top) + 2 qui montent (monte, « On nous en a parlé »). Aucune mention de la source des notes dans l'appli.",
+ "bars": [
+  {
+   "n": "Les Petits Crus",
+   "t": "vin",
+   "d": {
+    "fr": "Bar à vins : verres bien choisis et assiettes à partager – Carmes.",
+    "en": "Wine bar: well-chosen wines by the glass and sharing plates – Carmes.",
+    "nl": "Wijnbar: goed gekozen wijnen per glas en deelgerechten – Carmes.",
+    "de": "Weinbar: gut ausgewählte offene Weine und Teller zum Teilen – Carmes.",
+    "es": "Bar de vinos: buena selección por copas y platos para compartir – Carmes."
+   },
+   "a": "17 rue des Couteliers, 31000 Toulouse",
+   "lat": 43.59831,
+   "lng": 1.44178
+  },
+  {
+   "n": "Partage",
+   "t": "vin",
+   "d": {
+    "fr": "Bar à vins : verres bien choisis et assiettes à partager – Jean-Jaurès.",
+    "en": "Wine bar: well-chosen wines by the glass and sharing plates – Jean-Jaurès.",
+    "nl": "Wijnbar: goed gekozen wijnen per glas en deelgerechten – Jean-Jaurès.",
+    "de": "Weinbar: gut ausgewählte offene Weine und Teller zum Teilen – Jean-Jaurès.",
+    "es": "Bar de vinos: buena selección por copas y platos para compartir – Jean-Jaurès."
+   },
+   "a": "19 rue des Sept-Troubadours, 31000 Toulouse",
+   "lat": 43.60617,
+   "lng": 1.45044
+  },
+  {
+   "n": "Pompette Bar",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Jean-Jaurès.",
+    "en": "Signature cocktail bar with a cosy atmosphere – Jean-Jaurès.",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Jean-Jaurès.",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Jean-Jaurès.",
+    "es": "Coctelería de autor con ambiente acogedor – Jean-Jaurès."
+   },
+   "a": "27 rue Gabriel-Péri, 31000 Toulouse",
+   "lat": 43.60614,
+   "lng": 1.45383
+  },
+  {
+   "n": "L’Arrosoir",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – centre, près des Augustins.",
+    "en": "Signature cocktail bar with a cosy atmosphere – centre, près des Augustins.",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – centre, près des Augustins.",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – centre, près des Augustins.",
+    "es": "Coctelería de autor con ambiente acogedor – centre, près des Augustins."
+   },
+   "a": "47 rue de Metz, 31000 Toulouse",
+   "lat": 43.6006,
+   "lng": 1.45137
+  },
+  {
+   "n": "Nabuchodonosor",
+   "t": "vin",
+   "d": {
+    "fr": "Bar à vins : verres bien choisis et assiettes à partager – Carmes.",
+    "en": "Wine bar: well-chosen wines by the glass and sharing plates – Carmes.",
+    "nl": "Wijnbar: goed gekozen wijnen per glas en deelgerechten – Carmes.",
+    "de": "Weinbar: gut ausgewählte offene Weine und Teller zum Teilen – Carmes.",
+    "es": "Bar de vinos: buena selección por copas y platos para compartir – Carmes."
+   },
+   "a": "15 rue du Coq-d’Inde, 31000 Toulouse",
+   "lat": 43.59951,
+   "lng": 1.44347
+  },
+  {
+   "n": "La Comtesse",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Saint-Pierre, près du Capitole.",
+    "en": "Signature cocktail bar with a cosy atmosphere – Saint-Pierre, près du Capitole.",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Saint-Pierre, près du Capitole.",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Saint-Pierre, près du Capitole.",
+    "es": "Coctelería de autor con ambiente acogedor – Saint-Pierre, près du Capitole."
+   },
+   "a": "20 rue Peyrolières, 31000 Toulouse",
+   "lat": 43.60069,
+   "lng": 1.44072
+  },
+  {
+   "n": "Bistroquet côté bar",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Capitole.",
+    "en": "Signature cocktail bar with a cosy atmosphere – Capitole.",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Capitole.",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Capitole.",
+    "es": "Coctelería de autor con ambiente acogedor – Capitole."
+   },
+   "a": "12 rue Labéda, 31000 Toulouse",
+   "lat": 43.60469,
+   "lng": 1.44872
+  }
+ ],
+ "clubs": [
+  {
+   "n": "Interference",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Balma. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Balma. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Balma. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Balma. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Balma. Programa en «La noche»."
+   },
+   "a": "Balma",
+   "lat": 43.63139,
+   "lng": 1.48914
+  },
+  {
+   "n": "L'Étoile Club",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Toulouse. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Toulouse. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Toulouse. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Toulouse. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Toulouse. Programa en «La noche»."
+   },
+   "a": "Toulouse",
+   "lat": 43.64129,
+   "lng": 1.46723
+  },
+  {
+   "n": "Le Rex",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Toulouse. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Toulouse. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Toulouse. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Toulouse. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Toulouse. Programa en «La noche»."
+   },
+   "a": "Toulouse",
+   "lat": 43.61199,
+   "lng": 1.43832
+  },
+  {
+   "n": "Le Bikini",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Ramonville-Saint-Agne. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Ramonville-Saint-Agne. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Ramonville-Saint-Agne. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Ramonville-Saint-Agne. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Ramonville-Saint-Agne. Programa en «La noche»."
+   },
+   "a": "Ramonville-Saint-Agne",
+   "lat": 43.54805,
+   "lng": 1.4854
+  }
+ ],
+ "selection": {
+  "du": "2026-12-28",
+  "au": "2027-01-03",
+  "jours": [
+   {
+    "j": 1,
+    "n": "Les Petits Crus",
+    "tag": "top"
+   },
+   {
+    "j": 2,
+    "n": "Partage",
+    "tag": "top"
+   },
+   {
+    "j": 3,
+    "n": "Pompette Bar",
+    "tag": "top"
+   },
+   {
+    "j": 4,
+    "n": "L’Arrosoir",
+    "tag": "top"
+   },
+   {
+    "j": 5,
+    "n": "Nabuchodonosor",
+    "tag": "top"
+   },
+   {
+    "j": 6,
+    "n": "La Comtesse",
+    "tag": "top"
+   },
+   {
+    "j": 7,
+    "n": "Bistroquet côté bar",
+    "tag": "top"
+   }
+  ]
+ }
+}

@@ -1,0 +1,204 @@
+{
+ "maj": "2026-12-29",
+ "par_semaine": 6,
+ "note": "Notre sélection : 7 endroits pour boire un verre, un par jour (j = 1 lundi … 7 dimanche). Première semaine : les 7 mieux notés ; ensuite 5 meilleurs (top) + 2 qui montent (monte, « On nous en a parlé »). Aucune mention de la source des notes dans l'appli.",
+ "bars": [
+  {
+   "n": "London Cocktail Exchange",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Fitzrovia.",
+    "en": "Signature cocktail bar with a cosy atmosphere – Fitzrovia.",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Fitzrovia.",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Fitzrovia.",
+    "es": "Coctelería de autor con ambiente acogedor – Fitzrovia."
+   },
+   "a": "31 Windmill Street, London W1T 2JN",
+   "lat": 51.51904,
+   "lng": -0.13361
+  },
+  {
+   "n": "The Rabbits Hole",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Clerkenwell.",
+    "en": "Signature cocktail bar with a cosy atmosphere – Clerkenwell.",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Clerkenwell.",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Clerkenwell.",
+    "es": "Coctelería de autor con ambiente acogedor – Clerkenwell."
+   },
+   "a": "168 Clerkenwell Road, London EC1R 5DD",
+   "lat": 51.52183,
+   "lng": -0.11238
+  },
+  {
+   "n": "Amaro Bar",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Kensington.",
+    "en": "Signature cocktail bar with a cosy atmosphere – Kensington.",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Kensington.",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Kensington.",
+    "es": "Coctelería de autor con ambiente acogedor – Kensington."
+   },
+   "a": "15 Kensington High Street, London W8 5NP",
+   "lat": 51.50218,
+   "lng": -0.18821
+  },
+  {
+   "n": "SOMA",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Soho.",
+    "en": "Signature cocktail bar with a cosy atmosphere – Soho.",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Soho.",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Soho.",
+    "es": "Coctelería de autor con ambiente acogedor – Soho."
+   },
+   "a": "14 Denman Street, London W1D 7HJ",
+   "lat": 51.51082,
+   "lng": -0.13526
+  },
+  {
+   "n": "The Cocktail Trading Co.",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Shoreditch.",
+    "en": "Signature cocktail bar with a cosy atmosphere – Shoreditch.",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Shoreditch.",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Shoreditch.",
+    "es": "Coctelería de autor con ambiente acogedor – Shoreditch."
+   },
+   "a": "68 Bethnal Green Road, London E1 6GQ",
+   "lat": 51.52434,
+   "lng": -0.07248
+  },
+  {
+   "n": "Florattica Rooftop",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Aldgate, toit-terrasse.",
+    "en": "Signature cocktail bar with a cosy atmosphere – Aldgate, toit-terrasse.",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Aldgate, toit-terrasse.",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Aldgate, toit-terrasse.",
+    "es": "Coctelería de autor con ambiente acogedor – Aldgate, toit-terrasse."
+   },
+   "a": "11-15 Minories, London EC3N 1BJ",
+   "lat": 51.51293,
+   "lng": -0.07529
+  },
+  {
+   "n": "The Little Violet Door",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Carnaby, Soho.",
+    "en": "Signature cocktail bar with a cosy atmosphere – Carnaby, Soho.",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Carnaby, Soho.",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Carnaby, Soho.",
+    "es": "Coctelería de autor con ambiente acogedor – Carnaby, Soho."
+   },
+   "a": "9 Kingly Street, London W1B 5PH",
+   "lat": 51.51247,
+   "lng": -0.13896
+  }
+ ],
+ "clubs": [
+  {
+   "n": "fabric",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Islington. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Islington. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Islington. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Islington. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Islington. Programa en «La noche»."
+   },
+   "a": "Islington",
+   "lat": 51.519611,
+   "lng": -0.102496
+  },
+  {
+   "n": "Phonox",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Lambeth. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Lambeth. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Lambeth. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Lambeth. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Lambeth. Programa en «La noche»."
+   },
+   "a": "Lambeth",
+   "lat": 51.4644,
+   "lng": -0.114
+  },
+  {
+   "n": "Village Underground",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Hackney. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Hackney. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Hackney. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Hackney. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Hackney. Programa en «La noche»."
+   },
+   "a": "Hackney",
+   "lat": 51.523595,
+   "lng": -0.078664
+  },
+  {
+   "n": "FOLD",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Newham. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Newham. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Newham. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Newham. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Newham. Programa en «La noche»."
+   },
+   "a": "Newham",
+   "lat": 51.5155,
+   "lng": 0.006
+  }
+ ],
+ "selection": {
+  "du": "2026-12-28",
+  "au": "2027-01-03",
+  "jours": [
+   {
+    "j": 1,
+    "n": "London Cocktail Exchange",
+    "tag": "top"
+   },
+   {
+    "j": 2,
+    "n": "The Rabbits Hole",
+    "tag": "top"
+   },
+   {
+    "j": 3,
+    "n": "Amaro Bar",
+    "tag": "top"
+   },
+   {
+    "j": 4,
+    "n": "SOMA",
+    "tag": "top"
+   },
+   {
+    "j": 5,
+    "n": "The Cocktail Trading Co.",
+    "tag": "top"
+   },
+   {
+    "j": 6,
+    "n": "Florattica Rooftop",
+    "tag": "top"
+   },
+   {
+    "j": 7,
+    "n": "The Little Violet Door",
+    "tag": "top"
+   }
+  ]
+ }
+}

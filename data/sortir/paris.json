@@ -1,0 +1,204 @@
+{
+ "maj": "2026-12-29",
+ "par_semaine": 6,
+ "note": "Notre sélection : 7 endroits pour boire un verre, un par jour (j = 1 lundi … 7 dimanche). Première semaine : les 7 mieux notés ; ensuite 5 meilleurs (top) + 2 qui montent (monte, « On nous en a parlé »). Aucune mention de la source des notes dans l'appli.",
+ "bars": [
+  {
+   "n": "Little Red Door",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Haut-Marais (3e).",
+    "en": "Signature cocktail bar with a cosy atmosphere – Haut-Marais (3e).",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Haut-Marais (3e).",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Haut-Marais (3e).",
+    "es": "Coctelería de autor con ambiente acogedor – Haut-Marais (3e)."
+   },
+   "a": "60 rue Charlot, 75003 Paris",
+   "lat": 48.86364,
+   "lng": 2.36354
+  },
+  {
+   "n": "Solera",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Quartier latin (5e).",
+    "en": "Signature cocktail bar with a cosy atmosphere – Quartier latin (5e).",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Quartier latin (5e).",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Quartier latin (5e).",
+    "es": "Coctelería de autor con ambiente acogedor – Quartier latin (5e)."
+   },
+   "a": "283 rue Saint-Jacques, 75005 Paris",
+   "lat": 48.84031,
+   "lng": 2.3407
+  },
+  {
+   "n": "Le Pinardier",
+   "t": "vin",
+   "d": {
+    "fr": "Bar à vins : verres bien choisis et assiettes à partager – Haut-Marais (3e).",
+    "en": "Wine bar: well-chosen wines by the glass and sharing plates – Haut-Marais (3e).",
+    "nl": "Wijnbar: goed gekozen wijnen per glas en deelgerechten – Haut-Marais (3e).",
+    "de": "Weinbar: gut ausgewählte offene Weine und Teller zum Teilen – Haut-Marais (3e).",
+    "es": "Bar de vinos: buena selección por copas y platos para compartir – Haut-Marais (3e)."
+   },
+   "a": "65 rue de Bretagne, 75003 Paris",
+   "lat": 48.86426,
+   "lng": 2.36008
+  },
+  {
+   "n": "Bar Nouveau",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Marais (3e).",
+    "en": "Signature cocktail bar with a cosy atmosphere – Marais (3e).",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Marais (3e).",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Marais (3e).",
+    "es": "Coctelería de autor con ambiente acogedor – Marais (3e)."
+   },
+   "a": "5 rue des Haudriettes, 75003 Paris",
+   "lat": 48.86153,
+   "lng": 2.35756
+  },
+  {
+   "n": "Arbane",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Saint-Germain (6e).",
+    "en": "Signature cocktail bar with a cosy atmosphere – Saint-Germain (6e).",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Saint-Germain (6e).",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Saint-Germain (6e).",
+    "es": "Coctelería de autor con ambiente acogedor – Saint-Germain (6e)."
+   },
+   "a": "10 rue Guénégaud, 75006 Paris",
+   "lat": 48.85564,
+   "lng": 2.33835
+  },
+  {
+   "n": "Les Amoureuses",
+   "t": "vin",
+   "d": {
+    "fr": "Bar à vins : verres bien choisis et assiettes à partager – Marais, près de la Bastille (4e).",
+    "en": "Wine bar: well-chosen wines by the glass and sharing plates – Marais, près de la Bastille (4e).",
+    "nl": "Wijnbar: goed gekozen wijnen per glas en deelgerechten – Marais, près de la Bastille (4e).",
+    "de": "Weinbar: gut ausgewählte offene Weine und Teller zum Teilen – Marais, près de la Bastille (4e).",
+    "es": "Bar de vinos: buena selección por copas y platos para compartir – Marais, près de la Bastille (4e)."
+   },
+   "a": "3 rue des Tournelles, 75004 Paris",
+   "lat": 48.85398,
+   "lng": 2.36728
+  },
+  {
+   "n": "Baba Yaga",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Quartier latin (5e).",
+    "en": "Signature cocktail bar with a cosy atmosphere – Quartier latin (5e).",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Quartier latin (5e).",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Quartier latin (5e).",
+    "es": "Coctelería de autor con ambiente acogedor – Quartier latin (5e)."
+   },
+   "a": "1 rue des Grands-Degrés, 75005 Paris",
+   "lat": 48.85122,
+   "lng": 2.35006
+  }
+ ],
+ "clubs": [
+  {
+   "n": "Sacré",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Paris 2e. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Paris 2e. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Paris 2e. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Paris 2e. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Paris 2e. Programa en «La noche»."
+   },
+   "a": "Paris 2e",
+   "lat": 48.86907,
+   "lng": 2.34337
+  },
+  {
+   "n": "Le Trabendo",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Paris 19e. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Paris 19e. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Paris 19e. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Paris 19e. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Paris 19e. Programa en «La noche»."
+   },
+   "a": "Paris 19e",
+   "lat": 48.8915,
+   "lng": 2.3905
+  },
+  {
+   "n": "Rex Club",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Paris 2e. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Paris 2e. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Paris 2e. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Paris 2e. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Paris 2e. Programa en «La noche»."
+   },
+   "a": "Paris 2e",
+   "lat": 48.87057,
+   "lng": 2.34738
+  },
+  {
+   "n": "Cabaret Sauvage",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Paris 19e. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Paris 19e. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Paris 19e. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Paris 19e. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Paris 19e. Programa en «La noche»."
+   },
+   "a": "Paris 19e",
+   "lat": 48.89545,
+   "lng": 2.39216
+  }
+ ],
+ "selection": {
+  "du": "2026-12-28",
+  "au": "2027-01-03",
+  "jours": [
+   {
+    "j": 1,
+    "n": "Little Red Door",
+    "tag": "top"
+   },
+   {
+    "j": 2,
+    "n": "Solera",
+    "tag": "top"
+   },
+   {
+    "j": 3,
+    "n": "Le Pinardier",
+    "tag": "top"
+   },
+   {
+    "j": 4,
+    "n": "Bar Nouveau",
+    "tag": "top"
+   },
+   {
+    "j": 5,
+    "n": "Arbane",
+    "tag": "top"
+   },
+   {
+    "j": 6,
+    "n": "Les Amoureuses",
+    "tag": "top"
+   },
+   {
+    "j": 7,
+    "n": "Baba Yaga",
+    "tag": "top"
+   }
+  ]
+ }
+}

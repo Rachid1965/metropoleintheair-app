@@ -1,0 +1,204 @@
+{
+ "maj": "2026-12-29",
+ "par_semaine": 6,
+ "note": "Notre sélection : 7 endroits pour boire un verre, un par jour (j = 1 lundi … 7 dimanche). Première semaine : les 7 mieux notés ; ensuite 5 meilleurs (top) + 2 qui montent (monte, « On nous en a parlé »). Aucune mention de la source des notes dans l'appli.",
+ "bars": [
+  {
+   "n": "The Modern Alchemist",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Saint-Gilles.",
+    "en": "Signature cocktail bar with a cosy atmosphere – Saint-Gilles.",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Saint-Gilles.",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Saint-Gilles.",
+    "es": "Coctelería de autor con ambiente acogedor – Saint-Gilles."
+   },
+   "a": "Avenue Adolphe Demeur 55, 1060 Saint-Gilles",
+   "lat": 50.82531,
+   "lng": 4.34421
+  },
+  {
+   "n": "Lary",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Sainte-Catherine.",
+    "en": "Signature cocktail bar with a cosy atmosphere – Sainte-Catherine.",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Sainte-Catherine.",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Sainte-Catherine.",
+    "es": "Coctelería de autor con ambiente acogedor – Sainte-Catherine."
+   },
+   "a": "Quai au Bois à Brûler 9, 1000 Bruxelles",
+   "lat": 50.8515,
+   "lng": 4.34873
+  },
+  {
+   "n": "The Green Man",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – près de la Grand-Place.",
+    "en": "Signature cocktail bar with a cosy atmosphere – près de la Grand-Place.",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – près de la Grand-Place.",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – près de la Grand-Place.",
+    "es": "Coctelería de autor con ambiente acogedor – près de la Grand-Place."
+   },
+   "a": "Rue des Chapeliers 20, 1000 Bruxelles",
+   "lat": 50.8457,
+   "lng": 4.35257
+  },
+  {
+   "n": "Gotha Bar",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – quartier européen.",
+    "en": "Signature cocktail bar with a cosy atmosphere – quartier européen.",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – quartier européen.",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – quartier européen.",
+    "es": "Coctelería de autor con ambiente acogedor – quartier européen."
+   },
+   "a": "Rue du Noyer 187, 1000 Bruxelles",
+   "lat": 50.84735,
+   "lng": 4.39241
+  },
+  {
+   "n": "Life Is Beautiful",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Dansaert.",
+    "en": "Signature cocktail bar with a cosy atmosphere – Dansaert.",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Dansaert.",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Dansaert.",
+    "es": "Coctelería de autor con ambiente acogedor – Dansaert."
+   },
+   "a": "Rue Antoine Dansaert 161, 1000 Bruxelles",
+   "lat": 50.85263,
+   "lng": 4.34308
+  },
+  {
+   "n": "Chemistry & Botanic’s",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – près de la Grand-Place.",
+    "en": "Signature cocktail bar with a cosy atmosphere – près de la Grand-Place.",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – près de la Grand-Place.",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – près de la Grand-Place.",
+    "es": "Coctelería de autor con ambiente acogedor – près de la Grand-Place."
+   },
+   "a": "Place de la Vieille Halle aux Blés 49, 1000 Bruxelles",
+   "lat": 50.84447,
+   "lng": 4.35269
+  },
+  {
+   "n": "The Eight Rooftop",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – centre, toit-terrasse.",
+    "en": "Signature cocktail bar with a cosy atmosphere – centre, toit-terrasse.",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – centre, toit-terrasse.",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – centre, toit-terrasse.",
+    "es": "Coctelería de autor con ambiente acogedor – centre, toit-terrasse."
+   },
+   "a": "Rue du Midi 135, 1000 Bruxelles",
+   "lat": 50.84426,
+   "lng": 4.3474
+  }
+ ],
+ "clubs": [
+  {
+   "n": "Fuse",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Bruxelles. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Bruxelles. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Bruxelles. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Bruxelles. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Bruxelles. Programa en «La noche»."
+   },
+   "a": "Bruxelles",
+   "lat": 50.835397,
+   "lng": 4.344687
+  },
+  {
+   "n": "UMI",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Bruxelles. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Bruxelles. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Bruxelles. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Bruxelles. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Bruxelles. Programa en «La noche»."
+   },
+   "a": "Bruxelles",
+   "lat": 50.84597,
+   "lng": 4.35315
+  },
+  {
+   "n": "C12",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Bruxelles. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Bruxelles. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Bruxelles. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Bruxelles. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Bruxelles. Programa en «La noche»."
+   },
+   "a": "Bruxelles",
+   "lat": 50.847,
+   "lng": 4.3545
+  },
+  {
+   "n": "Bloody Louis",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Bruxelles. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Bruxelles. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Bruxelles. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Bruxelles. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Bruxelles. Programa en «La noche»."
+   },
+   "a": "Bruxelles",
+   "lat": 50.8344,
+   "lng": 4.3577
+  }
+ ],
+ "selection": {
+  "du": "2026-12-28",
+  "au": "2027-01-03",
+  "jours": [
+   {
+    "j": 1,
+    "n": "The Modern Alchemist",
+    "tag": "top"
+   },
+   {
+    "j": 2,
+    "n": "Lary",
+    "tag": "top"
+   },
+   {
+    "j": 3,
+    "n": "The Green Man",
+    "tag": "top"
+   },
+   {
+    "j": 4,
+    "n": "Gotha Bar",
+    "tag": "top"
+   },
+   {
+    "j": 5,
+    "n": "Life Is Beautiful",
+    "tag": "top"
+   },
+   {
+    "j": 6,
+    "n": "Chemistry & Botanic’s",
+    "tag": "top"
+   },
+   {
+    "j": 7,
+    "n": "The Eight Rooftop",
+    "tag": "top"
+   }
+  ]
+ }
+}

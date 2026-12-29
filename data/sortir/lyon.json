@@ -1,0 +1,204 @@
+{
+ "maj": "2026-12-29",
+ "par_semaine": 6,
+ "note": "Notre sélection : 7 endroits pour boire un verre, un par jour (j = 1 lundi … 7 dimanche). Première semaine : les 7 mieux notés ; ensuite 5 meilleurs (top) + 2 qui montent (monte, « On nous en a parlé »). Aucune mention de la source des notes dans l'appli.",
+ "bars": [
+  {
+   "n": "Pompette",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Presqu’île (2e).",
+    "en": "Signature cocktail bar with a cosy atmosphere – Presqu’île (2e).",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Presqu’île (2e).",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Presqu’île (2e).",
+    "es": "Coctelería de autor con ambiente acogedor – Presqu’île (2e)."
+   },
+   "a": "12 rue Palais-Grillet, 69002 Lyon",
+   "lat": 45.76278,
+   "lng": 4.83514
+  },
+  {
+   "n": "Le Grisbi",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Terreaux (1er).",
+    "en": "Signature cocktail bar with a cosy atmosphere – Terreaux (1er).",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Terreaux (1er).",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Terreaux (1er).",
+    "es": "Coctelería de autor con ambiente acogedor – Terreaux (1er)."
+   },
+   "a": "1 rue Chavanne, 69001 Lyon",
+   "lat": 45.7655,
+   "lng": 4.83287
+  },
+  {
+   "n": "Bonsoir Bienvenue",
+   "t": "vin",
+   "d": {
+    "fr": "Bar à vins : verres bien choisis et assiettes à partager – Cordeliers (2e).",
+    "en": "Wine bar: well-chosen wines by the glass and sharing plates – Cordeliers (2e).",
+    "nl": "Wijnbar: goed gekozen wijnen per glas en deelgerechten – Cordeliers (2e).",
+    "de": "Weinbar: gut ausgewählte offene Weine und Teller zum Teilen – Cordeliers (2e).",
+    "es": "Bar de vinos: buena selección por copas y platos para compartir – Cordeliers (2e)."
+   },
+   "a": "26 rue Neuve, 69002 Lyon",
+   "lat": 45.76527,
+   "lng": 4.83631
+  },
+  {
+   "n": "Big Easy",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Vieux-Lyon (5e).",
+    "en": "Signature cocktail bar with a cosy atmosphere – Vieux-Lyon (5e).",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Vieux-Lyon (5e).",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Vieux-Lyon (5e).",
+    "es": "Coctelería de autor con ambiente acogedor – Vieux-Lyon (5e)."
+   },
+   "a": "17 quai Romain-Rolland, 69005 Lyon",
+   "lat": 45.76279,
+   "lng": 4.82889
+  },
+  {
+   "n": "Bambi",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Pentes de la Croix-Rousse (1er).",
+    "en": "Signature cocktail bar with a cosy atmosphere – Pentes de la Croix-Rousse (1er).",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Pentes de la Croix-Rousse (1er).",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Pentes de la Croix-Rousse (1er).",
+    "es": "Coctelería de autor con ambiente acogedor – Pentes de la Croix-Rousse (1er)."
+   },
+   "a": "2 petite rue des Feuillants, 69001 Lyon",
+   "lat": 45.76921,
+   "lng": 4.83638
+  },
+  {
+   "n": "You Cocktail Bar",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Brotteaux (6e).",
+    "en": "Signature cocktail bar with a cosy atmosphere – Brotteaux (6e).",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Brotteaux (6e).",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Brotteaux (6e).",
+    "es": "Coctelería de autor con ambiente acogedor – Brotteaux (6e)."
+   },
+   "a": "56 rue Ney, 69006 Lyon",
+   "lat": 45.7679,
+   "lng": 4.85544
+  },
+  {
+   "n": "Le G5",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Ainay (2e).",
+    "en": "Signature cocktail bar with a cosy atmosphere – Ainay (2e).",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Ainay (2e).",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Ainay (2e).",
+    "es": "Coctelería de autor con ambiente acogedor – Ainay (2e)."
+   },
+   "a": "76 rue de la Charité, 69002 Lyon",
+   "lat": 45.74999,
+   "lng": 4.82999
+  }
+ ],
+ "clubs": [
+  {
+   "n": "Le Petit Salon",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Lyon 7e. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Lyon 7e. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Lyon 7e. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Lyon 7e. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Lyon 7e. Programa en «La noche»."
+   },
+   "a": "Lyon 7e",
+   "lat": 45.74091,
+   "lng": 4.84896
+  },
+  {
+   "n": "Le Sucre",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Lyon 2e. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Lyon 2e. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Lyon 2e. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Lyon 2e. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Lyon 2e. Programa en «La noche»."
+   },
+   "a": "Lyon 2e",
+   "lat": 45.73656,
+   "lng": 4.81512
+  },
+  {
+   "n": "Azar Club",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Lyon 2e. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Lyon 2e. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Lyon 2e. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Lyon 2e. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Lyon 2e. Programa en «La noche»."
+   },
+   "a": "Lyon 2e",
+   "lat": 45.73538,
+   "lng": 4.81526
+  },
+  {
+   "n": "Transbordeur",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Villeurbanne. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Villeurbanne. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Villeurbanne. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Villeurbanne. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Villeurbanne. Programa en «La noche»."
+   },
+   "a": "Villeurbanne",
+   "lat": 45.7839,
+   "lng": 4.86045
+  }
+ ],
+ "selection": {
+  "du": "2026-12-28",
+  "au": "2027-01-03",
+  "jours": [
+   {
+    "j": 1,
+    "n": "Pompette",
+    "tag": "top"
+   },
+   {
+    "j": 2,
+    "n": "Le Grisbi",
+    "tag": "top"
+   },
+   {
+    "j": 3,
+    "n": "Bonsoir Bienvenue",
+    "tag": "top"
+   },
+   {
+    "j": 4,
+    "n": "Big Easy",
+    "tag": "top"
+   },
+   {
+    "j": 5,
+    "n": "Bambi",
+    "tag": "top"
+   },
+   {
+    "j": 6,
+    "n": "You Cocktail Bar",
+    "tag": "top"
+   },
+   {
+    "j": 7,
+    "n": "Le G5",
+    "tag": "top"
+   }
+  ]
+ }
+}

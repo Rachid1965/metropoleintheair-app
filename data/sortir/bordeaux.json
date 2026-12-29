@@ -1,0 +1,204 @@
+{
+ "maj": "2026-12-29",
+ "par_semaine": 6,
+ "note": "Notre sélection : 7 endroits pour boire un verre, un par jour (j = 1 lundi … 7 dimanche). Première semaine : les 7 mieux notés ; ensuite 5 meilleurs (top) + 2 qui montent (monte, « On nous en a parlé »). Aucune mention de la source des notes dans l'appli.",
+ "bars": [
+  {
+   "n": "Le Bar à Vin",
+   "t": "vin",
+   "d": {
+    "fr": "Bar à vins : verres bien choisis et assiettes à partager – Quinconces.",
+    "en": "Wine bar: well-chosen wines by the glass and sharing plates – Quinconces.",
+    "nl": "Wijnbar: goed gekozen wijnen per glas en deelgerechten – Quinconces.",
+    "de": "Weinbar: gut ausgewählte offene Weine und Teller zum Teilen – Quinconces.",
+    "es": "Bar de vinos: buena selección por copas y platos para compartir – Quinconces."
+   },
+   "a": "3 cours du 30-Juillet, 33000 Bordeaux",
+   "lat": 44.8437,
+   "lng": -0.57472
+  },
+  {
+   "n": "Blouge",
+   "t": "vin",
+   "d": {
+    "fr": "Bar à vins : verres bien choisis et assiettes à partager – Saint-Pierre.",
+    "en": "Wine bar: well-chosen wines by the glass and sharing plates – Saint-Pierre.",
+    "nl": "Wijnbar: goed gekozen wijnen per glas en deelgerechten – Saint-Pierre.",
+    "de": "Weinbar: gut ausgewählte offene Weine und Teller zum Teilen – Saint-Pierre.",
+    "es": "Bar de vinos: buena selección por copas y platos para compartir – Saint-Pierre."
+   },
+   "a": "16 rue Fernand-Philippart, 33000 Bordeaux",
+   "lat": 44.84093,
+   "lng": -0.5713
+  },
+  {
+   "n": "Maison Julien",
+   "t": "vin",
+   "d": {
+    "fr": "Bar à vins : verres bien choisis et assiettes à partager – centre, près de Gambetta.",
+    "en": "Wine bar: well-chosen wines by the glass and sharing plates – centre, près de Gambetta.",
+    "nl": "Wijnbar: goed gekozen wijnen per glas en deelgerechten – centre, près de Gambetta.",
+    "de": "Weinbar: gut ausgewählte offene Weine und Teller zum Teilen – centre, près de Gambetta.",
+    "es": "Bar de vinos: buena selección por copas y platos para compartir – centre, près de Gambetta."
+   },
+   "a": "35 rue Bouffard, 33000 Bordeaux",
+   "lat": 44.83924,
+   "lng": -0.57976
+  },
+  {
+   "n": "Frou Frou Cocktail Club",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – centre.",
+    "en": "Signature cocktail bar with a cosy atmosphere – centre.",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – centre.",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – centre.",
+    "es": "Coctelería de autor con ambiente acogedor – centre."
+   },
+   "a": "3 bis rue du Hâ, 33000 Bordeaux",
+   "lat": 44.8363,
+   "lng": -0.57606
+  },
+  {
+   "n": "Blue Letchi",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Saint-Michel, bord de Garonne.",
+    "en": "Signature cocktail bar with a cosy atmosphere – Saint-Michel, bord de Garonne.",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Saint-Michel, bord de Garonne.",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Saint-Michel, bord de Garonne.",
+    "es": "Coctelería de autor con ambiente acogedor – Saint-Michel, bord de Garonne."
+   },
+   "a": "8 quai de la Monnaie, 33800 Bordeaux",
+   "lat": 44.83432,
+   "lng": -0.56349
+  },
+  {
+   "n": "Les Trois Pinardiers",
+   "t": "vin",
+   "d": {
+    "fr": "Bar à vins : verres bien choisis et assiettes à partager – place Gambetta.",
+    "en": "Wine bar: well-chosen wines by the glass and sharing plates – place Gambetta.",
+    "nl": "Wijnbar: goed gekozen wijnen per glas en deelgerechten – place Gambetta.",
+    "de": "Weinbar: gut ausgewählte offene Weine und Teller zum Teilen – place Gambetta.",
+    "es": "Bar de vinos: buena selección por copas y platos para compartir – place Gambetta."
+   },
+   "a": "2 rue Georges-Bonnac, 33000 Bordeaux",
+   "lat": 44.84046,
+   "lng": -0.58131
+  },
+  {
+   "n": "Le Sobre Chartrons",
+   "t": "vin",
+   "d": {
+    "fr": "Bar à vins : verres bien choisis et assiettes à partager – Chartrons.",
+    "en": "Wine bar: well-chosen wines by the glass and sharing plates – Chartrons.",
+    "nl": "Wijnbar: goed gekozen wijnen per glas en deelgerechten – Chartrons.",
+    "de": "Weinbar: gut ausgewählte offene Weine und Teller zum Teilen – Chartrons.",
+    "es": "Bar de vinos: buena selección por copas y platos para compartir – Chartrons."
+   },
+   "a": "24 quai des Chartrons, 33000 Bordeaux",
+   "lat": 44.85003,
+   "lng": -0.57025
+  }
+ ],
+ "clubs": [
+  {
+   "n": "Hangar DS",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Bordeaux. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Bordeaux. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Bordeaux. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Bordeaux. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Bordeaux. Programa en «La noche»."
+   },
+   "a": "Bordeaux",
+   "lat": 44.8857324,
+   "lng": -0.5445289
+  },
+  {
+   "n": "Lorganiq",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Bordeaux. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Bordeaux. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Bordeaux. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Bordeaux. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Bordeaux. Programa en «La noche»."
+   },
+   "a": "Bordeaux",
+   "lat": 44.85996,
+   "lng": -0.55681
+  },
+  {
+   "n": "Club L'Entrepôt",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Bordeaux. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Bordeaux. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Bordeaux. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Bordeaux. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Bordeaux. Programa en «La noche»."
+   },
+   "a": "Bordeaux",
+   "lat": 44.883598,
+   "lng": -0.5412649
+  },
+  {
+   "n": "Gilly Club",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Bordeaux. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Bordeaux. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Bordeaux. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Bordeaux. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Bordeaux. Programa en «La noche»."
+   },
+   "a": "Bordeaux",
+   "lat": 44.85245,
+   "lng": -0.57052
+  }
+ ],
+ "selection": {
+  "du": "2026-12-28",
+  "au": "2027-01-03",
+  "jours": [
+   {
+    "j": 1,
+    "n": "Le Bar à Vin",
+    "tag": "top"
+   },
+   {
+    "j": 2,
+    "n": "Blouge",
+    "tag": "top"
+   },
+   {
+    "j": 3,
+    "n": "Maison Julien",
+    "tag": "top"
+   },
+   {
+    "j": 4,
+    "n": "Frou Frou Cocktail Club",
+    "tag": "top"
+   },
+   {
+    "j": 5,
+    "n": "Blue Letchi",
+    "tag": "top"
+   },
+   {
+    "j": 6,
+    "n": "Les Trois Pinardiers",
+    "tag": "top"
+   },
+   {
+    "j": 7,
+    "n": "Le Sobre Chartrons",
+    "tag": "top"
+   }
+  ]
+ }
+}

@@ -1,0 +1,204 @@
+{
+ "maj": "2026-12-29",
+ "par_semaine": 6,
+ "note": "Notre sélection : 7 endroits pour boire un verre, un par jour (j = 1 lundi … 7 dimanche). Première semaine : les 7 mieux notés ; ensuite 5 meilleurs (top) + 2 qui montent (monte, « On nous en a parlé »). Aucune mention de la source des notes dans l'appli.",
+ "bars": [
+  {
+   "n": "Tub",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Écusson.",
+    "en": "Signature cocktail bar with a cosy atmosphere – Écusson.",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Écusson.",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Écusson.",
+    "es": "Coctelería de autor con ambiente acogedor – Écusson."
+   },
+   "a": "6 rue du Petit-Scel, 34000 Montpellier",
+   "lat": 43.61061,
+   "lng": 3.87459
+  },
+  {
+   "n": "Chez Pinot",
+   "t": "vin",
+   "d": {
+    "fr": "Bar à vins : verres bien choisis et assiettes à partager – Écusson.",
+    "en": "Wine bar: well-chosen wines by the glass and sharing plates – Écusson.",
+    "nl": "Wijnbar: goed gekozen wijnen per glas en deelgerechten – Écusson.",
+    "de": "Weinbar: gut ausgewählte offene Weine und Teller zum Teilen – Écusson.",
+    "es": "Bar de vinos: buena selección por copas y platos para compartir – Écusson."
+   },
+   "a": "17 rue des Sœurs-Noires, 34000 Montpellier",
+   "lat": 43.60889,
+   "lng": 3.87488
+  },
+  {
+   "n": "Le Fav",
+   "t": "vin",
+   "d": {
+    "fr": "Bar à vins : verres bien choisis et assiettes à partager – Écusson.",
+    "en": "Wine bar: well-chosen wines by the glass and sharing plates – Écusson.",
+    "nl": "Wijnbar: goed gekozen wijnen per glas en deelgerechten – Écusson.",
+    "de": "Weinbar: gut ausgewählte offene Weine und Teller zum Teilen – Écusson.",
+    "es": "Bar de vinos: buena selección por copas y platos para compartir – Écusson."
+   },
+   "a": "16 rue Diderot, 34000 Montpellier",
+   "lat": 43.60689,
+   "lng": 3.87736
+  },
+  {
+   "n": "Bonsoir Cocktail Bar",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails de création, ambiance feutrée – Écusson.",
+    "en": "Signature cocktail bar with a cosy atmosphere – Écusson.",
+    "nl": "Cocktailbar met eigen creaties en een gezellige sfeer – Écusson.",
+    "de": "Cocktailbar mit eigenen Kreationen und gemütlicher Stimmung – Écusson.",
+    "es": "Coctelería de autor con ambiente acogedor – Écusson."
+   },
+   "a": "6 rue de la Croix-d’Or, 34000 Montpellier",
+   "lat": 43.60892,
+   "lng": 3.87822
+  },
+  {
+   "n": "La Part des Anges",
+   "t": "vin",
+   "d": {
+    "fr": "Bar à vins : verres bien choisis et assiettes à partager – Écusson.",
+    "en": "Wine bar: well-chosen wines by the glass and sharing plates – Écusson.",
+    "nl": "Wijnbar: goed gekozen wijnen per glas en deelgerechten – Écusson.",
+    "de": "Weinbar: gut ausgewählte offene Weine und Teller zum Teilen – Écusson.",
+    "es": "Bar de vinos: buena selección por copas y platos para compartir – Écusson."
+   },
+   "a": "10 rue Collot, 34000 Montpellier",
+   "lat": 43.60991,
+   "lng": 3.8787
+  },
+  {
+   "n": "Le Clandestin",
+   "t": "vin",
+   "d": {
+    "fr": "Bar à vins : verres bien choisis et assiettes à partager – Écusson.",
+    "en": "Wine bar: well-chosen wines by the glass and sharing plates – Écusson.",
+    "nl": "Wijnbar: goed gekozen wijnen per glas en deelgerechten – Écusson.",
+    "de": "Weinbar: gut ausgewählte offene Weine und Teller zum Teilen – Écusson.",
+    "es": "Bar de vinos: buena selección por copas y platos para compartir – Écusson."
+   },
+   "a": "18 rue de la Valfère, 34000 Montpellier",
+   "lat": 43.60997,
+   "lng": 3.87334
+  },
+  {
+   "n": "Maison Fleurie",
+   "t": "vin",
+   "d": {
+    "fr": "Bar à vins : verres bien choisis et assiettes à partager – Écusson.",
+    "en": "Wine bar: well-chosen wines by the glass and sharing plates – Écusson.",
+    "nl": "Wijnbar: goed gekozen wijnen per glas en deelgerechten – Écusson.",
+    "de": "Weinbar: gut ausgewählte offene Weine und Teller zum Teilen – Écusson.",
+    "es": "Bar de vinos: buena selección por copas y platos para compartir – Écusson."
+   },
+   "a": "16 rue des Sœurs-Noires, 34000 Montpellier",
+   "lat": 43.60904,
+   "lng": 3.87531
+  }
+ ],
+ "clubs": [
+  {
+   "n": "Mélomane Club",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Montpellier. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Montpellier. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Montpellier. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Montpellier. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Montpellier. Programa en «La noche»."
+   },
+   "a": "Montpellier",
+   "lat": 43.58802,
+   "lng": 3.88618
+  },
+  {
+   "n": "Dieze Warehouse",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Montpellier. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Montpellier. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Montpellier. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Montpellier. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Montpellier. Programa en «La noche»."
+   },
+   "a": "Montpellier",
+   "lat": 43.58548,
+   "lng": 3.87843
+  },
+  {
+   "n": "Club Casita",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Saint-Jean-de-Védas. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Saint-Jean-de-Védas. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Saint-Jean-de-Védas. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Saint-Jean-de-Védas. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Saint-Jean-de-Védas. Programa en «La noche»."
+   },
+   "a": "Saint-Jean-de-Védas",
+   "lat": 43.57189,
+   "lng": 3.85097
+  },
+  {
+   "n": "Rockstore",
+   "t": "club",
+   "d": {
+    "fr": "Club : soirées DJ – Montpellier. Le programme est dans « La nuit ».",
+    "en": "Club: DJ nights – Montpellier. See “The night” for the line-up.",
+    "nl": "Club: dj-avonden – Montpellier. Programma bij „De nacht”.",
+    "de": "Club: DJ-Nächte – Montpellier. Programm unter „Die Nacht“.",
+    "es": "Club: noches de DJ – Montpellier. Programa en «La noche»."
+   },
+   "a": "Montpellier",
+   "lat": 43.60617,
+   "lng": 3.88123
+  }
+ ],
+ "selection": {
+  "du": "2026-12-28",
+  "au": "2027-01-03",
+  "jours": [
+   {
+    "j": 1,
+    "n": "Tub",
+    "tag": "top"
+   },
+   {
+    "j": 2,
+    "n": "Chez Pinot",
+    "tag": "top"
+   },
+   {
+    "j": 3,
+    "n": "Le Fav",
+    "tag": "top"
+   },
+   {
+    "j": 4,
+    "n": "Bonsoir Cocktail Bar",
+    "tag": "top"
+   },
+   {
+    "j": 5,
+    "n": "La Part des Anges",
+    "tag": "top"
+   },
+   {
+    "j": 6,
+    "n": "Le Clandestin",
+    "tag": "top"
+   },
+   {
+    "j": 7,
+    "n": "Maison Fleurie",
+    "tag": "top"
+   }
+  ]
+ }
+}
