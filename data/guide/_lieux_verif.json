@@ -3351,7 +3351,8 @@
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "35 Rue de l'Herrengrie, Marcq-en-Barœul",
-   "sig": "Danse Création|50.66681|3.10682"
+   "sig": "Danse Création|50.66681|3.10682",
+   "note": "29/12/2026 : aucune adresse officielle trouvée en ligne ; point laissé tel quel"
   },
   "equestre_marcq": {
    "nom": "Centre équestre régional René-Dujardin",
@@ -17387,7 +17388,8 @@
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Allée Suzanne Deilhes-Sorano, Toulouse",
-   "sig": "O Club by Charleston|43.62100|1.48000"
+   "sig": "O Club by Charleston|43.62100|1.48000",
+   "note": "29/12/2026 : adresse non publiée sur Xceed (page illisible) ni sur une autre source sûre ; point laissé tel quel"
   },
   "t_downtown": {
    "nom": "Downtown Factory",
