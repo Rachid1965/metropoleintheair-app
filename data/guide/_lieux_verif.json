@@ -21189,8 +21189,8 @@
     5.36144
    ],
    "vu": "2026-12-30",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (30/12/2026) : esplanade du J4, 7 promenade Robert Laffont, 13002 Marseille (mucem.org ; point de marseille-tourisme.com 43.296761, 5.360963 à environ 100 m)",
    "au_point": "Promenade Robert Laffont, Marseille",
    "sig": "Esplanade Gisèle-Halimi (J4)|43.29763|5.36144"
   },
@@ -21785,8 +21785,8 @@
    "nom": "Parc de la campagne Pastré",
    "quartier": "plages",
    "point": [
-    43.23358,
-    5.37255
+    43.239915,
+    5.366846
    ],
    "vu": "2026-12-30",
    "osm": [
@@ -21798,9 +21798,13 @@
    ],
    "ecart_m": 833,
    "score": 0.67,
-   "etat": "à vérifier",
-   "raison": "nom approchant seulement",
-   "sig": "Parc de la campagne Pastré|43.23358|5.37255"
+   "etat": "corrigé",
+   "raison": "vérifié à la main (30/12/2026) : 155 avenue de Montredon, 13008 Marseille (point d'itinéraire de marseille-tourisme.com, à environ 30 m du point OSM)",
+   "sig": "Parc de la campagne Pastré|43.23992|5.36685",
+   "ancien": [
+    43.23358,
+    5.37255
+   ]
   },
   "ma_pharo": {
    "nom": "Palais du Pharo",
@@ -26212,7 +26216,8 @@
    "score": 1.0,
    "etat": "à vérifier",
    "raison": "plusieurs lieux possibles",
-   "sig": "Casa de Campo (centre d'information et d'éducation à l'environnement)|40.41790|-3.73094"
+   "sig": "Casa de Campo (centre d'information et d'éducation à l'environnement)|40.41790|-3.73094",
+   "note": "30/12/2026 : centre situé « junto al embarcadero del lago » (planomato.com) ; aucune adresse ni point GPS publiés sur diario.madrid.es : point non changé"
   },
   "md_imprenta": {
    "nom": "Imprenta Municipal – Artes del Libro",
