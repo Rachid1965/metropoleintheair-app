@@ -378,7 +378,7 @@ const CNT=(n,k)=>({idees:{fr:n+' idées',en:n+' ideas',nl:n+' ideeën',de:n+' Id
 // Compteur de rendez-vous (60 prochains jours), en haut de l'accueil et avant le choix des envies
 function cpt(l){const s=new Set(),h=new Set();l.forEach(e=>{const k=e.d+'|'+String(e.t).toLowerCase().replace(/[^a-z0-9à-ÿ]+/g,' ').trim();s.add(k);if(e.key===CFG.key)h.add(k)});
  const F=n=>n.toLocaleString({fr:'fr-FR',en:'en-GB',nl:'nl-BE',de:'de-DE',es:'es-ES'}[L],{useGrouping:'always'}),c=esc(CFG.commune);
- const t={fr:['rendez-vous dans les 60 prochains jours','dont {n} '+esc(CFG.a)],en:['events in the next 60 days','including {n} in '+c],nl:['activiteiten in de komende 60 dagen','waarvan {n} in '+c],de:['Termine in den nächsten 60 Tagen','davon {n} in '+c],es:['eventos en los próximos 60 días','{n} de ellos en '+c]}[L];
+ const t={fr:['rendez-vous dans les 60 prochains jours','{n} '+esc(CFG.a)],en:['events in the next 60 days','{n} in '+c],nl:['activiteiten in de komende 60 dagen','{n} in '+c],de:['Termine in den nächsten 60 Tagen','{n} in '+c],es:['eventos en los próximos 60 días','{n} en '+c]}[L];
  document.querySelectorAll('.cpt').forEach(x=>{x.innerHTML=s.size?'<b>'+F(s.size)+'</b> '+t[0]+(h.size?'<br><span>'+t[1].replace('{n}',F(h.size))+'</span>':''):''})}
 /* Agenda compact (Christophe, 21/12/2026 : « éviter de faire glisser l'écran ») : les 7 prochains jours en menus déroulants,
    puis un menu par mois avec « Un jour précis » ; dans un jour chargé (plus de 6 rendez-vous) et dans un mois, les rendez-vous sont rangés par type avec leur nombre. */
@@ -583,7 +583,10 @@ var n=0;function poser(){[].forEach.call(document.querySelectorAll('main>details
 poser();setInterval(poser,1500)})();</script>
 
 <style>
-.hero{padding:12px 14px 14px!important}
+.hero{padding:6px 14px 10px!important}
+.hero .cpt{margin:4px 0 2px!important}
+.cpt span{font-size:11.5px!important}
+header .s{white-space:nowrap}
 .hero h1{margin-top:6px!important;line-height:1.2!important}
 .hero h1 .l1,.hero h1 .l2{display:block;white-space:nowrap}
 .hero h1 .l2{font-size:.62em;font-weight:500;margin-top:2px;opacity:.95}
@@ -595,8 +598,9 @@ poser();setInterval(poser,1500)})();</script>
 function fit(){var h=document.querySelector('.hero h1');if(!h)return;
  if(!h.querySelector('.l1')){var parts=h.innerHTML.split(/<br\s*\/?>/i);if(parts.length<2)return;h.innerHTML='<span class="l1">'+parts[0]+'</span><span class="l2">'+parts.slice(1).join(' ')+'</span>'}
  var w=h.clientWidth;[['.l1',25],['.l2',25]].forEach(function(a){var e=h.querySelector(a[0]);if(!e)return;var f=a[0]==='.l1'?25:16;e.style.fontSize=f+'px';while(e.scrollWidth>w&&f>11){f-=.5;e.style.fontSize=f+'px'}})}
-window.addEventListener('load',function(){fit();setTimeout(fit,400);var h=document.querySelector('.hero h1');if(h)new MutationObserver(function(){if(!h.querySelector('.l1'))fit()}).observe(h,{childList:true})});window.addEventListener('resize',fit);
-new MutationObserver(function(){setTimeout(fit,30)}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+function fitS(){var e=document.querySelector('header .s');if(!e)return;var p=e.parentNode,f=11.5;e.style.fontSize=f+'px';var b=document.querySelector('header button'),lim=function(){return b?b.getBoundingClientRect().left-e.getBoundingClientRect().left-6:p.clientWidth};while(e.scrollWidth>lim()&&f>8.5){f-=.25;e.style.fontSize=f+'px'}}
+window.addEventListener('load',function(){fitS();setTimeout(fitS,400);fit();setTimeout(fit,400);var h=document.querySelector('.hero h1');if(h)new MutationObserver(function(){if(!h.querySelector('.l1'))fit()}).observe(h,{childList:true})});window.addEventListener('resize',function(){fit();fitS()});
+new MutationObserver(function(){setTimeout(function(){fit();fitS()},60)}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 })();
 </script>
 
