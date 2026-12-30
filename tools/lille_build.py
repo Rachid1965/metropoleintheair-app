@@ -13,6 +13,8 @@ def rep(s, a, b, n=1):
     if s.count(a) != n: sys.exit(f'lille_build : {s.count(a)} fois au lieu de {n} : {a[:90]}')
     return s.replace(a, b)
 
+OG_TAGS = '<meta property="og:type" content="website"><meta property="og:site_name" content="MetropoleInTheAir"><meta property="og:locale" content="fr_FR"><meta property="og:title" content="MetropoleInTheAir-Lille"><meta property="og:description" content="Les sorties des 95 communes de la métropole lilloise, jour et nuit."><meta property="og:url" content="https://lille.metropoleintheair.com/"><meta property="og:image" content="https://lille.metropoleintheair.com/og.png?v=1"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="MetropoleInTheAir-Lille"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://lille.metropoleintheair.com/og.png?v=1">'
+
 def sub(pat, b, s, mini=1):
     s, n = re.subn(pat, b, s)
     if n < mini: sys.exit(f'lille_build : motif introuvable : {pat[:90]}')
@@ -98,6 +100,7 @@ p = rep(p, '</body>', '<script>window.ITA_SPORT={key:"lille",home:[50.6369,3.063
 # 29/12/2026 : modèle « Le jour / La nuit » (tuiles, La nuit qui suit la ville choisie, « Où sortir ce soir ? », bas de page court)
 p = rep(p, '</body>', '<script src="jour_nuit.js"></script><script src="jour_ville.js"></script><script src="/data/apps/modele-nuit.js?v=9"></script>\n</body>')
 # 30/12/2026 (Christophe : « un reliquat… Sport et loisirs restent plusieurs secondes ») : en mode nuit, les rubriques du jour sont masquées dès le 1er affichage
+p = rep(p, '</head>', OG_TAGS + '</head>')
 p = rep(p, '</head>', '<script>(function(){if(window.__itaTop)return;window.__itaTop=1;try{history.scrollRestoration="manual"}catch(e){}var top=function(){try{window.scrollTo(0,0)}catch(e){}},cache=0;top();window.addEventListener("load",function(){top();setTimeout(top,300)});window.addEventListener("pageshow",function(e){if(e.persisted)top()});document.addEventListener("visibilitychange",function(){if(document.hidden)cache=Date.now();else if(cache&&Date.now()-cache>600000)top()});})();</script><script>(function(){try{var h=new Date().getHours(),m=(h>=18||h<5)?"nuit":"jour",s=sessionStorage.getItem("jn-lille");if(s)m=s;if(m==="nuit")document.documentElement.classList.add("jnPreN")}catch(e){}})()</script><style>html.jnPreN #pour-vous,html.jnPreN section.sec,html.jnN #pour-vous,html.jnN section.sec:not(#la-nuit):not(:has(#la-nuit)){display:none!important}html.jnPreN,html.jnPreN body,html.jnN,html.jnN body{background-color:#0f1d3a}</style>\n</head>')
 p = rep(p, 'r[7],r[8]||1,', 'r[7],r[8]===0?0:(r[8]||1),')  # ajouts vérifiés à la main : pas de mention DATAtourisme
 # doublons : même règle que le guide (même commune, ou à moins de 1,5 km) ; en plus, deux ajouts vérifiés à la main à des heures différentes sont deux séances
