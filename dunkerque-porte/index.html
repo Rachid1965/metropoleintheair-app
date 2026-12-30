@@ -638,8 +638,7 @@ function ranger(p){var ag=$('agenda');if(!ag)return;var main=ag.parentNode;
  [].forEach.call(document.querySelectorAll('.ptGarde'),function(e){e.classList.remove('ptGarde')});(CACHE[p]||[]).forEach(function(id){var e=$(id);if(e)e.classList.add('ptHide')});(GARDE[p]||[]).forEach(function(id){var e=$(id);if(e)e.classList.add('ptGarde')});
  var l=ORD[p].map($).filter(function(e){return e&&e.parentNode===main});if(!l.length)return;
  var ch=$('chercher'),ref=ch&&ch.parentNode===main?ch.nextSibling:main.firstChild;
- l.forEach(function(e){main.insertBefore(e,ref);ref=e.nextSibling});
- if(p==='noctambule'&&ag.tagName==='DETAILS')ag.open=true}
+ l.forEach(function(e){main.insertBefore(e,ref);ref=e.nextSibling});}
 function mode(m){var b=document.querySelector('#jn .t[data-v="'+m+'"]');if(!b)return false;if(b.getAttribute('aria-pressed')!=='true')b.click();return true}
 function appliquer(p){var n=0;(function t(){if((!$('maville')||!mode(p==='noctambule'?'nuit':'jour'))&&n++<30)return setTimeout(t,200);ranger(p);window.scrollTo(0,0)})();chip()}
 function chip(){var p=get(),c=$('ptChip');if(!p||!TX.fr.p[p]){c.hidden=true;return}var x=TX[lg()];c.textContent=x.p[p][0]+' '+x.p[p][1]+' · '+x.c;c.hidden=false}
