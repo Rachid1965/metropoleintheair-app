@@ -28350,6 +28350,72 @@
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Botermarkt, Gand",
    "sig": "Musées de Gand (plusieurs lieux)|51.05430|3.72500"
+  },
+  "ga_minard": {
+   "nom": "Minardschouwburg",
+   "quartier": "kouter",
+   "point": [
+    51.049009,
+    3.727678
+   ],
+   "vu": "2026-12-30",
+   "osm": [
+    "Minardschouwburg",
+    51.049009,
+    3.727678,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Minardschouwburg|51.04901|3.72768"
+  },
+  "ga_miry": {
+   "nom": "MIRY Concertzaal",
+   "quartier": "centre",
+   "point": [
+    51.054038,
+    3.726753
+   ],
+   "vu": "2026-12-30",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Biezekapelstraat, Gand",
+   "sig": "MIRY Concertzaal|51.05404|3.72675"
+  },
+  "ga_stpieterskerk": {
+   "nom": "Église Notre-Dame-Saint-Pierre (Sint-Pieterskerk)",
+   "quartier": "stpieters",
+   "point": [
+    51.042378,
+    3.727438
+   ],
+   "vu": "2026-12-30",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Onze-Lieve-Vrouw Sint-Pieterskerk, Sint-Pietersplein, Gand",
+   "sig": "Église Notre-Dame-Saint-Pierre (Sint-Pieterskerk)|51.04238|3.72744"
+  },
+  "ga_centrale": {
+   "nom": "De Centrale",
+   "quartier": "dampoort",
+   "point": [
+    51.060922,
+    3.734487
+   ],
+   "vu": "2026-12-30",
+   "osm": [
+    "De Centrale",
+    51.060922,
+    3.734487,
+    "photon",
+    "Gand"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "De Centrale|51.06092|3.73449"
   }
  },
  "anvers": {
@@ -29627,6 +29693,52 @@
    "score": 1.0,
    "etat": "ok",
    "sig": "Quais de l'Escaut – Sint-Michielskaai|51.21445|4.39223"
+  },
+  "an_kavka": {
+   "nom": "Kavka Oudaan",
+   "quartier": "meir",
+   "point": [
+    51.215437,
+    4.40329
+   ],
+   "vu": "2026-12-30",
+   "osm": [
+    "Kavka",
+    51.215679,
+    4.403101,
+    "photon",
+    "Anvers"
+   ],
+   "ecart_m": 30,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Kavka Oudaan|51.21544|4.40329"
+  },
+  "an_zappa": {
+   "nom": "Kavka Zappa",
+   "quartier": "zuid",
+   "point": [
+    51.195268,
+    4.379463
+   ],
+   "vu": "2026-12-30",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "August Leyweg, Anvers",
+   "sig": "Kavka Zappa|51.19527|4.37946"
+  },
+  "an_athena": {
+   "nom": "Zaal AthenA",
+   "quartier": "centraal",
+   "point": [
+    51.220582,
+    4.418346
+   ],
+   "vu": "2026-12-30",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Koninklijk Atheneum, 11 Franklin Rooseveltplaats, Anvers",
+   "sig": "Zaal AthenA|51.22058|4.41835"
   }
  },
  "carcassonne": {
