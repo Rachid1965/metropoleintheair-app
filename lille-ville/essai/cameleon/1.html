@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Essai caméléon 1 – La porte d'entrée</title><link rel="stylesheet" href="cam.css?v=1">
+<style>
+#porte{position:fixed;inset:0;background:linear-gradient(160deg,var(--r),var(--r2));color:#fff;display:flex;flex-direction:column;justify-content:center;padding:24px;z-index:40}
+#porte[hidden]{display:none}#porte h2{font:700 26px Georgia,serif;margin:0 0 4px;text-align:center}#porte p{text-align:center;opacity:.85;margin:0 0 20px}
+.pb{display:flex;align-items:center;gap:14px;background:#fff;color:var(--ink);border:0;border-radius:16px;padding:16px;margin:8px 0;text-align:left;width:100%;font:inherit}
+.pb .e{font-size:30px}.pb b{display:block;font-size:17px}.pb span{color:var(--mu);font-size:13px}
+</style></head><body>
+<div class="essai">Essai 1 sur 3 · « La porte d'entrée » · <a href="./">voir les 3</a></div>
+<header class="top"><h1>Lille<i>InTheAir</i></h1><div class="sub" id="sub"></div><span class="chip" id="chip" onclick="porte()"></span></header>
+<div class="wrap" id="liste"></div>
+<div class="pied">Page d'essai · petite base de données (10 exemples au plus par rubrique)</div>
+<div id="porte" hidden><h2>Je suis…</h2><p>On range l'appli pour vous. Vous pourrez changer à tout moment.</p><div id="choix"></div></div>
+<script src="donnees.js?v=1"></script><script src="cam.js?v=1"></script>
+<script>
+const R=CAMR,P=R.PROFILS;
+function porte(){document.getElementById('choix').innerHTML=Object.entries(P).map(([k,p])=>`<button class="pb" onclick="choisir('${k}')"><span class="e">${p.ic}</span><span><b>${p.n}</b><span>${p.d}</span></span></button>`).join('');document.getElementById('porte').hidden=false}
+function choisir(k){R.set('cam1',k);document.getElementById('porte').hidden=true;dessin()}
+function dessin(){let k=R.get('cam1','');if(!k){porte();return}
+ const p=P[k];let o=p.o.slice();
+ if(R.soir()&&k!=='noctambule'){o=['nuit'].concat(o.filter(x=>x!=='nuit'))}
+ document.getElementById('chip').innerHTML=p.ic+' '+p.n+' · changer';
+ document.getElementById('sub').textContent=R.soir()?'Ce soir à Lille':'Aujourd’hui à Lille';
+ document.getElementById('liste').innerHTML=o.map((b,i)=>R.bloc(b,4,i<2)).join('')}
+dessin();
+</script></body></html>

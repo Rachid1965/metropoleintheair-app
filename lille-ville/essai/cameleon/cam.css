@@ -1,0 +1,22 @@
+:root{--r:#b0182f;--r2:#7d0f20;--bg:#fbf6f4;--ink:#231417;--mu:#6d5a5d;--li:#ecdcd8}
+*{box-sizing:border-box}body{margin:0;font:15px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);max-width:520px;margin:0 auto;padding-bottom:90px}
+header.top{background:linear-gradient(160deg,var(--r),var(--r2));color:#fff;padding:14px 16px 16px}
+header.top h1{margin:0;font:700 22px Georgia,serif}header.top h1 i{color:#f5c84c;font-style:normal}
+header.top .sub{opacity:.85;font-size:13px;margin-top:2px}
+.essai{background:#fff3c4;color:#5a4500;font-size:12px;padding:6px 12px;text-align:center}
+.wrap{padding:10px 12px}
+details.bl{background:#fff;border:1px solid var(--li);border-radius:14px;margin:10px 0;overflow:hidden}
+details.bl summary{list-style:none;display:flex;justify-content:space-between;align-items:center;padding:12px 14px;font-weight:700;cursor:pointer}
+details.bl summary::-webkit-details-marker{display:none}
+details.bl summary b{background:var(--r);color:#fff;border-radius:20px;padding:1px 9px;font-size:12px}
+.cd{display:flex;gap:10px;padding:10px 14px;border-top:1px solid var(--li);cursor:pointer}
+.cd:active{background:#fbeeee}.cd .ic{font-size:22px;width:28px;text-align:center}
+.cd .t{font-weight:600}.cd .s{color:var(--mu);font-size:13px}.cd .p{color:var(--r);font-size:12px;margin-top:2px}
+.plus{display:block;width:100%;border:0;border-top:1px solid var(--li);background:#fff;color:var(--r);padding:10px;font-weight:600}
+#feuille{position:fixed;inset:0;background:rgba(0,0,0,.45);display:none;align-items:flex-end;justify-content:center;z-index:50}
+#feuille.on{display:flex}#feuille .fe{background:#fff;width:100%;max-width:520px;max-height:85vh;overflow:auto;border-radius:18px 18px 0 0;padding:16px;position:relative}
+#feuille .x{position:absolute;right:10px;top:8px;border:0;background:none;font-size:20px}
+.fi{text-align:center}.fi .big{font-size:44px}.fi h2{margin:6px 0}.fi .s{color:var(--mu)}.fi .p{color:var(--r)}
+.btn{display:inline-block;background:var(--r);color:#fff;text-decoration:none;border-radius:24px;padding:10px 22px;margin-top:8px;font-weight:700}
+.chip{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.18);color:#fff;border:1px solid rgba(255,255,255,.4);border-radius:20px;padding:4px 10px;font-size:13px;cursor:pointer;margin-top:8px}
+.pied{text-align:center;font-size:12px;color:var(--mu);padding:16px}.pied a{color:var(--r)}

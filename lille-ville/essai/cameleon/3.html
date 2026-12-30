@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Essai caméléon 3 – L'appli qui devine</title><link rel="stylesheet" href="cam.css?v=1">
+<style>
+.devine{background:#fff;border:2px solid var(--r);border-radius:14px;padding:12px;margin:10px 0}
+.devine b{color:var(--r)}.devine .bt{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+.devine button{border:1px solid var(--r);background:#fff;color:var(--r);border-radius:20px;padding:6px 12px;font:inherit;font-size:13px}
+.devine button.ok{background:var(--r);color:#fff}
+.pourquoi{font-size:12px;color:var(--mu);margin-top:6px}
+.sim{background:#eef;border-radius:12px;padding:8px 10px;font-size:12px;margin:10px 0}.sim button{font-size:12px;margin:2px}
+</style></head><body>
+<div class="essai">Essai 3 sur 3 · « L'appli qui devine » · <a href="./">voir les 3</a></div>
+<header class="top"><h1>Lille<i>InTheAir</i></h1><div class="sub" id="sub"></div><span class="chip" id="chip"></span></header>
+<div class="wrap"><div id="bandeau"></div><div id="liste"></div>
+<div class="sim">🧪 Pour l'essai, simuler : <button onclick="sim('heure')">le soir</button><button onclick="sim('langue')">un téléphone en anglais</button><button onclick="sim('visites')">5 visites</button><button onclick="sim('raz')">tout remettre à zéro</button></div></div>
+<div class="pied">Page d'essai · petite base de données (10 exemples au plus par rubrique)</div>
+<script src="donnees.js?v=1"></script><script src="cam.js?v=1"></script>
+<script>
+const R=CAMR,P=R.PROFILS;let S={soir:R.soir(),langue:(navigator.language||'fr').slice(0,2),visites:+R.get('cam3v','0')+1};
+R.set('cam3v',S.visites);
+function deviner(){if(S.soir)return['noctambule','il est plus de 18 h'];
+ if(S.langue!=='fr')return['touriste','votre téléphone n’est pas en français'];
+ if(S.visites>=5)return['habitant','vous revenez souvent'];
+ return['touriste','c’est votre première visite']}
+function dessin(){const conf=R.get('cam3','');const[g,why]=deviner();const k=conf||g;const p=P[k];
+ document.getElementById('chip').innerHTML=p.ic+' '+p.n;document.getElementById('chip').onclick=()=>{R.set('cam3','');dessin()};
+ document.getElementById('sub').textContent=S.soir?'Ce soir à Lille':'Aujourd’hui à Lille';
+ document.getElementById('bandeau').innerHTML=conf?'':`<div class="devine">Vous êtes plutôt <b>${p.ic} ${p.n}</b> ?<div class="bt"><button class="ok" onclick="R.set('cam3','${k}');dessin()">Oui</button>${Object.entries(P).filter(([x])=>x!==k).map(([x,q])=>`<button onclick="R.set('cam3','${x}');dessin()">${q.ic} ${q.n}</button>`).join('')}</div><div class="pourquoi">On le pense parce que ${why}.</div></div>`;
+ document.getElementById('liste').innerHTML=p.o.map((b,i)=>R.bloc(b,4,i<2)).join('')}
+function sim(w){if(w==='heure')S.soir=!S.soir;if(w==='langue')S.langue=S.langue==='fr'?'en':'fr';if(w==='visites'){S.visites=5;R.set('cam3v',5)}if(w==='raz'){S={soir:false,langue:'fr',visites:1};R.set('cam3v',0)}R.set('cam3','');dessin()}
+dessin();
+</script></body></html>
