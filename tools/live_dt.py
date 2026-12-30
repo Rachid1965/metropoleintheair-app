@@ -345,6 +345,14 @@ METROS = {
                   'capendu': (43.1849, 2.5597), 'sud': (43.1559, 2.3066),
                   'minervois': (43.3300, 2.6000), 'corbieres': (43.1050, 2.6500)},  # 29/12 16 h (Christophe : « rajoute-les »)  # 29/12 (Christophe : « oui ») : Capendu (Le Chai) et Couffoulens ajoutés
     },
+    # Appli DraguignanInTheAir (30/12/2026, demande spéciale de Christophe, comme Carcassonne) : DATAtourisme (offres de l'Office de tourisme
+    # Dracénie Provence Verdon) + OpenAgenda ; zones = secteurs de la Dracénie, centres = mairies géocodées par l'action « Géocodage »
+    'draguignan': {
+        'geo': '43.55,6.45,30km', 'bbox': '43.38,6.10,43.78,6.70', 'maxd': 9000,
+        'zones': {'draguignan': (43.538052, 6.463491), 'nord': (43.612751, 6.481568), 'artuby': (43.70971, 6.508626),
+                  'est': (43.471391, 6.566297), 'sud': (43.463103, 6.478947), 'lorgues': (43.493323, 6.360002),
+                  'salernes': (43.562812, 6.233419)},
+    },
     # Édition Barcelone (27/12/2026, accord de Christophe) : cachée ; agenda culturel open data de la Generalitat (live_odm.py) ; zones = clés C
     'barcelone': {
         'nodt': True, 'geo': '41.39,2.16,12km', 'bbox': '41.32,2.05,41.47,2.23', 'maxd': 4000,
