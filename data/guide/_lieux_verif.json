@@ -28380,8 +28380,8 @@
     3.726753
    ],
    "vu": "2026-12-30",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (30/12/2026) : Biezekapelstraat 9, 9000 Gand (schoolofartsgent.be)",
    "au_point": "Biezekapelstraat, Gand",
    "sig": "MIRY Concertzaal|51.05404|3.72675"
   },
@@ -29723,8 +29723,8 @@
     4.379463
    ],
    "vu": "2026-12-30",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (30/12/2026) : August Leyweg 6, 2020 Anvers (belgiantrain.be, Bravo! Kavka)",
    "au_point": "August Leyweg, Anvers",
    "sig": "Kavka Zappa|51.19527|4.37946"
   },
@@ -29736,8 +29736,8 @@
     4.418346
    ],
    "vu": "2026-12-30",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (30/12/2026) : Franklin Rooseveltplaats 11, 2060 Anvers (antwerpconventionbureau.be)",
    "au_point": "Koninklijk Atheneum, 11 Franklin Rooseveltplaats, Anvers",
    "sig": "Zaal AthenA|51.22058|4.41835"
   }
