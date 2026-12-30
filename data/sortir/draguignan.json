@@ -1,0 +1,21 @@
+{
+ "maj": "2026-12-30",
+ "note": "Draguignan (30/12/2026) : bars à sélectionner (Google recoupé avec une autre source, aucune note affichée) ; Studio 87 pour commencer la nuit.",
+ "bars": [],
+ "clubs": [
+  {
+   "n": "Studio 87",
+   "t": "club",
+   "d": {
+    "fr": "Restaurant et soirées DJ, au sud de la ville.",
+    "en": "Restaurant and DJ nights, south of town.",
+    "nl": "Restaurant en DJ-avonden, ten zuiden van de stad.",
+    "de": "Restaurant und DJ-Abende im Süden der Stadt.",
+    "es": "Restaurante y noches con DJ, al sur de la ciudad."
+   },
+   "a": "564 chemin des Incapis, 83300 Draguignan",
+   "lat": 43.522005,
+   "lng": 6.46552
+  }
+ ]
+}

@@ -14,6 +14,7 @@
     ['nantes', 'Nantes', 'NantesInTheAir', 'https://nantes.metropoleintheair.com/', 47.2186, -1.5536, 20],
     ['montpellier', 'Montpellier', 'MontpellierInTheAir', 'https://montpellier.metropoleintheair.com/', 43.6086, 3.8797, 18],
     ['carcassonne', 'Carcassonne', 'CarcassonneInTheAir', 'https://carcassonne.metropoleintheair.com/', 43.2130, 2.3491, 30],
+    ['draguignan', 'Draguignan', 'DraguignanInTheAir', 'https://draguignan.metropoleintheair.com/', 43.538052, 6.463491, 20],
     ['bruxelles', 'Bruxelles', 'BruxellesInTheAir', 'https://bruxelles.metropoleintheair.com/', 50.8467, 4.3525, 20],
     ['london', 'London', 'LondonInTheAir', 'https://london.metropoleintheair.com/', 51.508, -0.128, 40],
     ['newyork', 'New York', 'NewYorkInTheAir', 'https://newyork.metropoleintheair.com/', 40.758, -73.9855, 40],
@@ -32,6 +33,7 @@
   var h = location.hostname, p = location.pathname, moi = (h.split('.')[0] || '');
   if (h === 'lille.ville.metropoleintheair.com' || p.indexOf('/lille-ville/') === 0) moi = 'lille';
   else if (p.indexOf('/carcassonne/') === 0) moi = 'carcassonne';
+  else if (p.indexOf('/draguignan/') === 0) moi = 'draguignan';
   else if (h === 'lille.metropoleintheair.com') moi = 'mel';
   else if (h === 'app.metropoleintheair.com' || h === 'www.metropoleintheair.com') return; // le guide couvre déjà toutes les villes
   if (p.indexOf('/essai/') >= 0) return;
