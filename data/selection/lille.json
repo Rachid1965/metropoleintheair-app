@@ -320,7 +320,8 @@
        "es": "Albergue en pleno centro, para presupuestos ajustados."
       },
       "lat": 50.6347745,
-      "lon": 3.0550666
+      "lon": 3.0550666,
+      "lab": "c"
      },
      {
       "n": "Alliance Couvent des Minimes",
