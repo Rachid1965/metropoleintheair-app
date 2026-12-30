@@ -47,6 +47,17 @@ var J=null;
 (function(){var s=document.createElement('script');s.src=B+'data/guide/compact.js'+NT;s.async=true;document.head.appendChild(s)})();
 /* accueil du site et de l'appli : 5 drapeaux sur une ligne, « Choisissez votre ville » dès l'ouverture (accueil_haut.js, 25/12/2026) */
 (function(){var s=document.createElement('script');s.src=B+'data/guide/accueil_haut.js'+NT;s.async=true;document.head.appendChild(s)})();
+/* 30/12/2026 (Christophe : « je ne vois toujours pas Gand et Anvers sur l'appli ») : une ville vient d'ouvrir mais l'appareil a gardé l'ancienne liste en mémoire :
+   les données du guide sont rechargées, puis la page une seule fois */
+(function(){try{var G=window.ITA_G&&window.ITA_G.DS;if(!G||sessionStorage.getItem('ita-maj'))return;
+ fetch(B+'data/guide/_compteurs.json'+NT,{cache:'no-store'}).then(function(r){return r.json()}).then(function(c){
+  var v=Object.keys(c.metropoles||{}).some(function(k){var m=G[k]&&G[k].meta;return m&&m.from&&new Date(m.from)>new Date()});if(!v)return;
+  sessionStorage.setItem('ita-maj','1');
+  var vide=window.caches?caches.open('ita-data').then(function(o){return o.keys().then(function(l){return Promise.all(l.filter(function(q){return /guide-data/.test(q.url)}).map(function(q){return o.delete(q)}))})}):Promise.resolve();
+  return vide.catch(function(){}).then(function(){return Promise.all(['','-fr','-en','-nl','-de','-es'].filter(function(x){return !x||x==='-'+lg()}).map(function(x){return fetch(B+'data/guide/guide-data'+x+'.js',{cache:'reload'}).then(function(r){return r.text()})}))}).then(function(){location.reload()})
+ }).catch(function(){})}catch(e){}})();
+/* annonce Gand et Anvers, jusqu'au 31/12/2026 inclus (annonce.js, 30/12/2026) */
+(function(){var s=document.createElement('script');s.src=B+'data/guide/annonce.js'+NT;s.async=true;document.head.appendChild(s)})();
 /* bas de page allégé : sources et mentions dans une fenêtre (pied_popup.js, 27/12/2026) */
 (function(){var s=document.createElement('script');s.src=B+'data/guide/pied_popup.js'+NT;s.async=true;document.head.appendChild(s)})();
 /* comptage anonyme des clics vers les billetteries, par ville et par site (billets.js, 27/12/2026) */
