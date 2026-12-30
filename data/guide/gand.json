@@ -3593,7 +3593,7 @@
  ],
  "lead": "Une première sélection de rendez-vous publics à Gand : fêtes d'hiver jusqu'au 3 janvier, comédies musicales et concerts au Capitole, danse et théâtre au Viernulvier, Brussels Philharmonic à la Bijloke, grandes expositions du S.M.A.K., du MSK et du Design Museum, l'Agneau mystique en avril, Gent Jazz et Gentse Feesten en juillet. La sélection s'étoffe chaque jour.",
  "src": "Dates, heures et tarifs relevés le 27/12/2026 auprès de l'office de tourisme (visit.gent.be), de la Ville de Gand (stad.gent, historischehuizen.stad.gent), du Capitole Gent, de Viernulvier, de NTGent, de De Bijloke et du Brussels Philharmonic, d'Opera Ballet Vlaanderen, des musées S.M.A.K., MSK et Design Museum Gent, du Guide Michelin ; Gent Jazz d'après la presse (La Libre, Festivalinfo). Coordonnées : OpenStreetMap. Complété le 30/12/2026 : agendas du Capitole, de Viernulvier et de De Bijloke, Ville de Gand, Fever (Candlelight). Vérifiez avant de vous déplacer.",
- "note": "Édition de Gand en préparation, visible seulement avec le lien d'aperçu.",
+ "note": "Édition de Gand lancée le 30/12/2026 : la sélection s'étoffe chaque jour.",
  "dt": false,
  "meta": {
   "name": "Gand",
@@ -3609,7 +3609,7 @@
   "city": "Gent",
   "country": "Belgique",
   "live": 1,
-  "from": "2099-01-01T00:00:00+01:00"
+  "from": "2026-12-30T00:00:00+01:00"
  },
  "n25": "Le 25 décembre et le 1er janvier, la plupart des musées et des salles de Gand sont fermés ; le Gravensteen ferme aussi les 24 et 31 décembre.",
  "nE": "Pas de rendez-vous daté retenu à ce jour : profitez des fêtes d'hiver, du Gravensteen et des expositions en cours."

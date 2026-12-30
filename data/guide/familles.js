@@ -7,7 +7,7 @@
 if(window.itaFAM)return;window.itaFAM=1;
 var INTL={londres:1,bruxelles:1,kortrijk:1,gand:1,newyork:1,barcelone:1,madrid:1,anvers:1,bruges:1};
 var DEF={fr:'lille',intl:'londres'};
-var GEO={newyork:[40.758,-73.9855],marseille:[43.2965,5.3698],nice:[43.7102,7.262],barcelone:[41.3874,2.1686],madrid:[40.4168,-3.7038],montpellier:[43.6108,3.8767],paris:[48.8566,2.3522],londres:[51.5074,-0.1278],bruxelles:[50.8503,4.3517],lille:[50.6292,3.0573],lyon:[45.764,4.8357],strasbourg:[48.5734,7.7521],toulouse:[43.6047,1.4442],bordeaux:[44.8378,-0.5792],nantes:[47.2184,-1.5536]};
+var GEO={gand:[51.0543,3.7174],anvers:[51.2194,4.4025],newyork:[40.758,-73.9855],marseille:[43.2965,5.3698],nice:[43.7102,7.262],barcelone:[41.3874,2.1686],madrid:[40.4168,-3.7038],montpellier:[43.6108,3.8767],paris:[48.8566,2.3522],londres:[51.5074,-0.1278],bruxelles:[50.8503,4.3517],lille:[50.6292,3.0573],lyon:[45.764,4.8357],strasbourg:[48.5734,7.7521],toulouse:[43.6047,1.4442],bordeaux:[44.8378,-0.5792],nantes:[47.2184,-1.5536]};
 var TX={
  fr:{fr:'France',intl:'International',q:'Où sortez-vous ?',ev:'événements à venir, en 5 langues',go:'Entrer →',soon:'Bientôt :',keep:'Votre choix est gardé pour la prochaine fois.',nyc:'Le guide de New York',lab:'Choisir l\u2019appli',met:'métropoles',wait:'Recherche de la métropole la plus proche…'},
  en:{fr:'France',intl:'International',q:'Where are you going out?',ev:'upcoming events, in 5 languages',go:'Enter →',soon:'Soon:',keep:'Your choice is kept for next time.',nyc:'The New York guide',lab:'Choose the app',met:'cities',wait:'Finding the nearest city…'},

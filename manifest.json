@@ -1,7 +1,7 @@
 {
  "name": "MetropoleInTheAir",
  "short_name": "InTheAir",
- "description": "Le guide des sorties de 15 métropoles : Lille, Paris, Londres, Bruxelles, New York, Barcelone, Madrid, Lyon, Marseille, Nice, Strasbourg, Nantes, Toulouse, Bordeaux et Montpellier",
+ "description": "Le guide des sorties de 17 métropoles : Lille, Paris, Londres, Bruxelles, Gand, Anvers, New York, Barcelone, Madrid, Lyon, Marseille, Nice, Strasbourg, Nantes, Toulouse, Bordeaux et Montpellier",
  "lang": "fr",
  "start_url": "./?source=app",
  "scope": "./",

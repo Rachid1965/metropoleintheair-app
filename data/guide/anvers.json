@@ -5553,7 +5553,7 @@
  ],
  "lead": "Une première sélection de rendez-vous publics à Anvers : Winter in Antwerpen jusqu'au 3 janvier, concerts à De Roma et à la Koningin Elisabethzaal, danse, théâtre et musique à deSingel, Opera Ballet Vlaanderen, grandes expositions du KMSKA, du MAS et du M HKA, les 450 ans de Rubens tout au long de 2027 et Tomorrowland en juillet. La sélection s'étoffe chaque jour.",
  "src": "Dates, heures et tarifs relevés le 27/12/2026 auprès de la Ville d'Anvers (antwerpen.be, Winter in Antwerpen), de De Roma, de la Koningin Elisabethzaal et de l'Antwerp Symphony Orchestra, de la Stadsschouwburg Antwerpen, de la billetterie be-at (Lotto Arena), de deSingel, du Trix, de Live Nation (AFAS Dome), des musées KMSKA, MAS, M HKA et Rubenshuis, du Guide Michelin ; Opera Ballet Vlaanderen d'après Bachtrack et Music & Opera ; 450 ans de Rubens et Tomorrowland d'après la presse (The Brussels Times, The Art Newspaper, DJ Mag). Coordonnées : OpenStreetMap. Complété le 30/12/2026 : agendas de l'Arenberg, de De Roma, du Kavka et de be-at (Stadsschouwburg, Lotto Arena, AFAS Dome), Fever (Candlelight). Vérifiez avant de vous déplacer.",
- "note": "Édition d'Anvers en préparation, visible seulement avec le lien d'aperçu.",
+ "note": "Édition d'Anvers lancée le 30/12/2026 : la sélection s'étoffe chaque jour.",
  "dt": false,
  "meta": {
   "name": "Anvers",
@@ -5569,7 +5569,7 @@
   "city": "Antwerpen",
   "country": "Belgique",
   "live": 1,
-  "from": "2099-01-01T00:00:00+01:00"
+  "from": "2026-12-30T00:00:00+01:00"
  },
  "n25": "Le 25 décembre et le 1er janvier, la plupart des musées d'Anvers sont fermés ; le marché de Noël est fermé le 1er janvier et ferme à 18 h les 24 et 31 décembre.",
  "nE": "Pas de rendez-vous daté retenu à ce jour : profitez de Winter in Antwerpen, du MAS et des expositions en cours."
