@@ -547,5 +547,61 @@ if(document.readyState!=='loading')go();else document.addEventListener('DOMConte
 <script>window.ITA_A11Y={app:"dunkerque",nom:"DunkerqueInTheAir"}</script>
 <script src="https://app.metropoleintheair.com/data/a11y/a11y.js?v=1" defer></script>
 <script>window.ITA_MOD={nuit:'dunkerque',v:{fr:'Dunkerque',en:'Dunkirk',nl:'Duinkerke',de:'Dünkirchen',es:'Dunkerque'}}</script><script src="https://app.metropoleintheair.com/data/guide/nuit-dunkerque.js?v=1"></script><script src="https://app.metropoleintheair.com/data/apps/modele-nuit.js?v=9"></script>
+<!-- Profils Habitant / Touriste / Noctambule (31/12/2026) -->
+<style>
+#ptOv{position:fixed;inset:0;z-index:99999;background:rgba(8,30,60,.80);backdrop-filter:blur(3px);display:flex;align-items:center;justify-content:center;padding:20px}
+#ptOv[hidden]{display:none}#ptOv .bx{width:100%;max-width:420px;text-align:center;color:#fff}
+#ptOv h2{font:700 30px Georgia,serif;margin:0 0 6px}#ptOv p{margin:0 0 20px;font-size:15px;opacity:.92}
+#ptOv button.ch{display:flex;align-items:center;gap:14px;width:100%;margin:0 0 12px;padding:14px 18px;border:0;border-radius:16px;background:#fff;color:#1d2a3a;text-align:left;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+#ptOv button.ch .i{font-size:30px}#ptOv button.ch b{display:block;font-size:18px}#ptOv button.ch small{font-size:13.5px;opacity:.75}
+#ptChip{position:fixed;right:12px;bottom:14px;z-index:9000;border:0;border-radius:22px;padding:9px 14px;font:600 14px system-ui,sans-serif;background:#0b4f8a;color:#fff;box-shadow:0 3px 12px rgba(0,0,0,.25);cursor:pointer}
+#ptEs{position:fixed;left:10px;bottom:14px;z-index:9000;font:600 11px system-ui;background:#222;color:#fff;border-radius:10px;padding:4px 8px;opacity:.75}
+.ptHide{display:none!important}
+.ptGarde.jnOff{display:block!important}
+</style>
+<div id="ptOv" hidden><div class="bx"><h2 id="ptT"></h2><p id="ptS"></p><div id="ptB"></div></div></div>
+<button type="button" id="ptChip" hidden></button>
+<script>
+(function(){
+var K='dk-profil',TX={
+fr:{t:'Je suis…',s:"On range l'appli pour vous. Vous pourrez changer à tout moment.",p:{habitant:['🏠','Habitant','Agenda, sport, sorties près de chez moi'],touriste:['🧳','Touriste','Visiter, manger, dormir'],noctambule:['🌙','Noctambule','Sortir ce soir']},c:'changer'},
+en:{t:'I am…',s:'We arrange the app for you. You can change at any time.',p:{habitant:['🏠','Resident','Events, sport, outings near home'],touriste:['🧳','Visitor','See, eat, sleep'],noctambule:['🌙','Night owl','Going out tonight']},c:'change'},
+nl:{t:'Ik ben…',s:'We richten de app voor u in. U kunt altijd wisselen.',p:{habitant:['🏠','Inwoner','Agenda, sport, uitjes dichtbij huis'],touriste:['🧳','Bezoeker','Bezoeken, eten, slapen'],noctambule:['🌙','Nachtuil','Vanavond uitgaan']},c:'wijzigen'},
+de:{t:'Ich bin…',s:'Wir richten die App für Sie ein. Sie können jederzeit wechseln.',p:{habitant:['🏠','Einwohner','Termine, Sport, Ausflüge in der Nähe'],touriste:['🧳','Besucher','Besichtigen, essen, schlafen'],noctambule:['🌙','Nachtschwärmer','Heute Abend ausgehen']},c:'ändern'},
+es:{t:'Soy…',s:'Ordenamos la app para usted. Puede cambiar en cualquier momento.',p:{habitant:['🏠','Residente','Agenda, deporte, salidas cerca de casa'],touriste:['🧳','Turista','Visitar, comer, dormir'],noctambule:['🌙','Noctámbulo','Salir esta noche']},c:'cambiar'}};
+function lg(){var l=(document.documentElement.lang||'fr').slice(0,2);return TX[l]?l:'fr'}
+function $(i){return document.getElementById(i)}
+function get(){try{return localStorage.getItem(K)}catch(e){return null}}
+var ORD={habitant:['maville','durable','sport','pour-vous','expos','agenda','manger','pas-loin'],touriste:['dormir','pour-vous','expos','maville','agenda','manger','pas-loin'],noctambule:['jn','la-nuit','agenda','manger','pas-loin']};
+var CACHE={habitant:['dormir','jn','la-nuit'],touriste:['durable','sport','sport-w','jn','la-nuit'],noctambule:['maville','durable','sport','sport-w','dormir','expos','pour-vous']};
+var GARDE={noctambule:['agenda','manger','pas-loin']};
+function ranger(p){var ag=$('agenda');if(!ag)return;var main=ag.parentNode;
+ [].forEach.call(document.querySelectorAll('.ptHide'),function(e){e.classList.remove('ptHide')});
+ [].forEach.call(document.querySelectorAll('.ptGarde'),function(e){e.classList.remove('ptGarde')});(CACHE[p]||[]).forEach(function(id){var e=$(id);if(e)e.classList.add('ptHide')});(GARDE[p]||[]).forEach(function(id){var e=$(id);if(e)e.classList.add('ptGarde')});
+ var l=ORD[p].map($).filter(function(e){return e&&e.parentNode===main});if(!l.length)return;
+ var ch=$('chercher'),ref=ch&&ch.parentNode===main?ch.nextSibling:main.firstChild;
+ l.forEach(function(e){main.insertBefore(e,ref);ref=e.nextSibling});var ob=document.querySelector('.ouBox');if(ob&&ch&&ob.parentNode===main)main.insertBefore(ob,ch.nextSibling);}
+function mode(m){var b=document.querySelector('#jn .t[data-v="'+m+'"]');if(!b)return false;if(b.getAttribute('aria-pressed')!=='true')b.click();return true}
+function appliquer(p){var n=0;(function t(){if(!mode(p==='noctambule'?'nuit':'jour')&&n++<30)return setTimeout(t,200);ranger(p);soirFiltre();mvOrdre();window.scrollTo(0,0)})();chip()}
+function chip(){var p=get(),c=$('ptChip');if(!p||!TX.fr.p[p]){c.hidden=true;return}var x=TX[lg()];c.textContent=x.p[p][0]+' '+x.p[p][1]+' · '+x.c;c.hidden=false}
+function porte(){var x=TX[lg()];$('ptT').textContent=x.t;$('ptS').textContent=x.s;
+ $('ptB').innerHTML=['habitant','touriste','noctambule'].map(function(k){var v=x.p[k];return '<button type="button" class="ch" data-p="'+k+'"><span class="i">'+v[0]+'</span><span><b>'+v[1]+'</b><small>'+v[2]+'</small></span></button>'}).join('');
+ [].forEach.call($('ptB').querySelectorAll('button'),function(b){b.onclick=function(){var old=get(),p=b.dataset.p;try{localStorage.setItem(K,p)}catch(e){}
+  $('ptOv').hidden=true;appliquer(p)}});
+ $('ptOv').hidden=false}
+
+
+function mvOrdre(){if(get()!=='habitant')return;var t=document.querySelector('#maville .mvT');if(!t)return;var O=['act','sig','dem','son','bus','srv','app'],b=[].slice.call(t.querySelectorAll(':scope>button[data-p]'));if(!b.length)return;
+ var w=b.slice().sort(function(x,y){var i=O.indexOf(x.dataset.p),j=O.indexOf(y.dataset.p);return (i<0?99:i)-(j<0?99:j)});if(w.every(function(x,i){return x===b[i]}))return;w.forEach(function(x){t.appendChild(x)})}
+function soirFiltre(){var on=get()==='noctambule',ag=$('agenda');if(!ag)return;
+ [].forEach.call(ag.querySelectorAll('.card'),function(c){var m=c.querySelector('.m'),t=m?m.textContent:'',h=t.match(/(^|\D)(\d{1,2})\s?h/),soir=h&&(+h[2]>=18||+h[2]<5);c.classList.toggle('ptHide',on&&!soir)});
+ [].forEach.call(ag.querySelectorAll('details'),function(d){var v=[].some.call(d.querySelectorAll('.card'),function(c){return !c.classList.contains('ptHide')});d.classList.toggle('ptHide',on&&d.querySelector('.card')&&!v)})}
+var sfT;try{new MutationObserver(function(){clearTimeout(sfT);sfT=setTimeout(function(){soirFiltre();mvOrdre()},80)}).observe(document.body,{childList:true,subtree:true})}catch(e){}
+$('ptChip').onclick=porte;
+function go(){var p=get();if(p&&TX.fr.p[p])appliquer(p);else porte()}
+if(document.readyState==='complete')setTimeout(go,300);else window.addEventListener('load',function(){setTimeout(go,300)});
+new MutationObserver(function(){chip()}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+})();
+</script>
 </body>
 </html>
