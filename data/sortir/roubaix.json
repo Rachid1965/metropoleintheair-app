@@ -1,8 +1,79 @@
 {
  "maj": "2026-12-30",
  "par_semaine": 7,
- "note": "Roubaix (essai du 30/12/2026) : salles de concert et soirées ; sélection de bars « un par jour » en attente (3 adresses seulement passent nos critères à Roubaix).",
- "bars": [],
+ "note": "Roubaix et alentours (30/12/2026) : 5 bars retenus (Google recoupé avec une autre source ; aucune note affichée), un par jour, JB's Pub et Mercado Negro deux fois en attendant 2 adresses de plus ; + salles de concerts.",
+ "bars": [
+  {
+   "n": "Mercado Negro",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar à cocktails latino, ambiance festive – boulevard Gambetta.",
+    "en": "Latin cocktail bar with a festive vibe – boulevard Gambetta.",
+    "nl": "Latino cocktailbar met feestelijke sfeer – boulevard Gambetta.",
+    "de": "Latino-Cocktailbar mit festlicher Stimmung – Boulevard Gambetta.",
+    "es": "Coctelería latina con ambiente festivo – bulevar Gambetta."
+   },
+   "a": "288 boulevard Gambetta, 59100 Roubaix",
+   "lat": 50.692483,
+   "lng": 3.190374
+  },
+  {
+   "n": "Le JB's Pub",
+   "t": "pub",
+   "d": {
+    "fr": "Pub convivial en plein centre, bières et matchs – près de la Grand-Place.",
+    "en": "Friendly pub right in the centre, beers and matches – near the Grand-Place.",
+    "nl": "Gezellige pub in het centrum, bier en wedstrijden – bij de Grand-Place.",
+    "de": "Gemütlicher Pub im Zentrum, Bier und Spiele – nahe der Grand-Place.",
+    "es": "Pub acogedor en pleno centro, cervezas y partidos – cerca de la Grand-Place."
+   },
+   "a": "12 rue du Maréchal Foch, 59100 Roubaix",
+   "lat": 50.69067,
+   "lng": 3.173285
+  },
+  {
+   "n": "Café Jean",
+   "t": "bar",
+   "d": {
+    "fr": "Café de quartier chaleureux, l'esprit roubaisien – quartier du Pile.",
+    "en": "Warm neighbourhood café with a true Roubaix spirit – Pile district.",
+    "nl": "Warm buurtcafé met echte Roubaix-sfeer – wijk Pile.",
+    "de": "Herzliches Viertelcafé mit Roubaix-Flair – Viertel Pile.",
+    "es": "Café de barrio acogedor con espíritu de Roubaix – barrio del Pile."
+   },
+   "a": "230 boulevard Gambetta, 59100 Roubaix",
+   "lat": 50.692697,
+   "lng": 3.187915
+  },
+  {
+   "n": "La Dame Jeanne",
+   "t": "biere",
+   "d": {
+    "fr": "Cave et bar à bières artisanales, 8 tireuses – Mouvaux, à deux pas de Roubaix.",
+    "en": "Craft beer shop and bar, 8 taps – Mouvaux, next to Roubaix.",
+    "nl": "Speciaalbierwinkel en bar, 8 tappen – Mouvaux, vlak bij Roubaix.",
+    "de": "Craft-Beer-Laden und Bar, 8 Zapfhähne – Mouvaux, gleich bei Roubaix.",
+    "es": "Tienda y bar de cerveza artesanal, 8 grifos – Mouvaux, junto a Roubaix."
+   },
+   "a": "25 rue Franklin Roosevelt, 59420 Mouvaux",
+   "lat": 50.700784,
+   "lng": 3.136119
+  },
+  {
+   "n": "Le Central",
+   "t": "bar",
+   "d": {
+    "fr": "Bar-restaurant au cadre verdoyant, terrasse et jardin – Croix.",
+    "en": "Bar-restaurant in a green setting, terrace and garden – Croix.",
+    "nl": "Bar-restaurant in het groen, terras en tuin – Croix.",
+    "de": "Bar-Restaurant im Grünen, Terrasse und Garten – Croix.",
+    "es": "Bar-restaurante en un entorno verde, terraza y jardín – Croix."
+   },
+   "a": "103 rue Jean-Baptiste Lebas, 59170 Croix",
+   "lat": 50.674761,
+   "lng": 3.15458
+  }
+ ],
  "clubs": [
   {
    "n": "La Cave aux Poètes",
@@ -32,5 +103,46 @@
    "lat": 50.69084,
    "lng": 3.18875
   }
- ]
+ ],
+ "selection": {
+  "du": "2026-12-28",
+  "au": "2027-01-03",
+  "jours": [
+   {
+    "j": 1,
+    "n": "Le Central",
+    "tag": "top"
+   },
+   {
+    "j": 2,
+    "n": "Café Jean",
+    "tag": "top"
+   },
+   {
+    "j": 3,
+    "n": "La Dame Jeanne",
+    "tag": "top"
+   },
+   {
+    "j": 4,
+    "n": "Le JB's Pub",
+    "tag": "top"
+   },
+   {
+    "j": 5,
+    "n": "Mercado Negro",
+    "tag": "top"
+   },
+   {
+    "j": 6,
+    "n": "Le JB's Pub",
+    "tag": "top"
+   },
+   {
+    "j": 7,
+    "n": "Mercado Negro",
+    "tag": "top"
+   }
+  ]
+ }
 }
