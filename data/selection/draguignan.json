@@ -1,0 +1,290 @@
+{
+ "source": "guides (Michelin, Gault&Millau, Petit Futé, Good Hotel Guide) recoupés avec Google ; aucune note affichée — 30/12/2026",
+ "manger": {
+  "du": "2026-12-28",
+  "au": "2027-01-03",
+  "Z": [
+   [
+    "Draguignan",
+    [
+     {
+      "n": "Le Domino",
+      "a": "28 avenue Lazare-Carnot, Draguignan",
+      "d": {
+       "fr": "Maison ancienne avec cour-jardin, cuisine du marché soignée. Cité par le Gault&Millau.",
+       "en": "Old house with a garden courtyard, careful market cooking. Listed by Gault&Millau.",
+       "nl": "Oud huis met tuinbinnenplaats, verzorgde marktkeuken. Vermeld door Gault&Millau.",
+       "de": "Altes Haus mit Gartenhof, sorgfältige Marktküche. Vom Gault&Millau empfohlen.",
+       "es": "Casa antigua con patio ajardinado, cocina de mercado cuidada. Citado por Gault&Millau."
+      },
+      "lat": 43.534844,
+      "lon": 6.466854
+     },
+     {
+      "n": "Les Trois Garçons",
+      "a": "10 boulevard du Maréchal-Joffre, Draguignan",
+      "d": {
+       "fr": "Brasserie-table gourmande du centre, ouverte tous les jours. Cité par le Gault&Millau.",
+       "en": "Gourmet brasserie in the centre, open every day. Listed by Gault&Millau.",
+       "nl": "Gastronomische brasserie in het centrum, elke dag open. Vermeld door Gault&Millau.",
+       "de": "Gehobene Brasserie im Zentrum, täglich geöffnet. Vom Gault&Millau empfohlen.",
+       "es": "Brasserie gastronómica en el centro, abierta todos los días. Citada por Gault&Millau."
+      },
+      "lat": 43.537022,
+      "lon": 6.460838
+     },
+     {
+      "n": "L'Androuno",
+      "a": "11 rue des Endronnes, Draguignan",
+      "d": {
+       "fr": "Petite carte de produits frais, véranda au calme. Recommandé par le Petit Futé. Le soir : vendredi et samedi.",
+       "en": "Short menu of fresh produce, quiet veranda. Recommended by the Petit Futé. Evenings: Friday and Saturday.",
+       "nl": "Korte kaart met verse producten, rustige veranda. Aanbevolen door de Petit Futé. 's Avonds: vrijdag en zaterdag.",
+       "de": "Kleine Karte mit frischen Produkten, ruhige Veranda. Vom Petit Futé empfohlen. Abends: Freitag und Samstag.",
+       "es": "Carta corta de productos frescos, veranda tranquila. Recomendado por el Petit Futé. Por la noche: viernes y sábado."
+      },
+      "lat": 43.536846,
+      "lon": 6.464591
+     },
+     {
+      "n": "La Boîte à Crêpes",
+      "a": "1 place René-Cassin, Draguignan",
+      "d": {
+       "fr": "Crêperie familiale en plein centre, grande terrasse. Recommandée par le Petit Futé. Réservation conseillée.",
+       "en": "Family crêperie right in the centre, big terrace. Recommended by the Petit Futé. Booking advised.",
+       "nl": "Familiecrêperie in het centrum, groot terras. Aanbevolen door de Petit Futé. Reserveren aanbevolen.",
+       "de": "Familiäre Crêperie im Zentrum, große Terrasse. Vom Petit Futé empfohlen. Reservierung empfohlen.",
+       "es": "Crepería familiar en pleno centro, gran terraza. Recomendada por el Petit Futé. Se aconseja reservar."
+      },
+      "lat": 43.537844,
+      "lon": 6.462902
+     }
+    ]
+   ],
+   [
+    "Flayosc",
+    [
+     {
+      "n": "Le Nid",
+      "a": "37 boulevard Jean-Moulin, Flayosc",
+      "d": {
+       "fr": "Table intimiste, menus créatifs autour des produits de saison. Sélection du Guide Michelin, recommandée par le Petit Futé.",
+       "en": "Intimate restaurant, creative set menus built on seasonal produce. Michelin Guide selection, recommended by the Petit Futé.",
+       "nl": "Intiem restaurant, creatieve menu's met seizoensproducten. Michelin-selectie, aanbevolen door de Petit Futé.",
+       "de": "Intimes Restaurant, kreative Menüs mit Saisonprodukten. Auswahl des Guide Michelin, vom Petit Futé empfohlen.",
+       "es": "Mesa íntima, menús creativos con productos de temporada. Selección de la Guía Michelin, recomendado por el Petit Futé."
+      },
+      "lat": 43.53446,
+      "lon": 6.39501
+     },
+     {
+      "n": "Le Bistrot du Château de Berne",
+      "a": "Chemin des Imberts, Flayosc",
+      "d": {
+       "fr": "Bistrot d'un grand domaine viticole, terrasse au milieu des vignes. Sélection du Guide Michelin.",
+       "en": "Bistro of a large wine estate, terrace among the vines. Michelin Guide selection.",
+       "nl": "Bistro van een groot wijndomein, terras tussen de wijngaarden. Michelin-selectie.",
+       "de": "Bistro eines großen Weinguts, Terrasse inmitten der Reben. Auswahl des Guide Michelin.",
+       "es": "Bistró de una gran finca vinícola, terraza entre viñedos. Selección de la Guía Michelin."
+      },
+      "lat": 43.517133,
+      "lon": 6.365895
+     }
+    ]
+   ],
+   [
+    "Lorgues",
+    [
+     {
+      "n": "Chez Bruno",
+      "a": "2350 route des Arcs, Lorgues",
+      "d": {
+       "fr": "La maison de la truffe, dans un mas provençal. Une étoile au Guide Michelin, recommandée par le Petit Futé.",
+       "en": "The house of truffles, in a Provençal farmhouse. One Michelin star, recommended by the Petit Futé.",
+       "nl": "Het huis van de truffel, in een Provençaalse boerderij. Eén Michelinster, aanbevolen door de Petit Futé.",
+       "de": "Das Haus der Trüffel, in einem provenzalischen Bauernhaus. Ein Michelin-Stern, vom Petit Futé empfohlen.",
+       "es": "La casa de la trufa, en una masía provenzal. Una estrella Michelin, recomendada por el Petit Futé."
+      },
+      "lat": 43.470132,
+      "lon": 6.377512
+     },
+     {
+      "n": "L'Estellan",
+      "a": "1000 route de Saint-Antonin, Lorgues",
+      "d": {
+       "fr": "Cuisine moderne et terrasse face aux vignes. Sélection du Guide Michelin. Réservation conseillée.",
+       "en": "Modern cooking and a terrace facing the vines. Michelin Guide selection. Booking advised.",
+       "nl": "Moderne keuken en terras met uitzicht op de wijngaarden. Michelin-selectie. Reserveren aanbevolen.",
+       "de": "Moderne Küche und Terrasse mit Blick auf die Reben. Auswahl des Guide Michelin. Reservierung empfohlen.",
+       "es": "Cocina moderna y terraza frente a los viñedos. Selección de la Guía Michelin. Se aconseja reservar."
+      },
+      "lat": 43.498107,
+      "lon": 6.342223
+     },
+     {
+      "n": "La Table de Pôl",
+      "a": "18 boulevard Georges-Clemenceau, Lorgues",
+      "d": {
+       "fr": "Jeune équipe, cuisine moderne et menu dégustation. Sélection du Guide Michelin.",
+       "en": "Young team, modern cooking and a tasting menu. Michelin Guide selection.",
+       "nl": "Jong team, moderne keuken en proefmenu. Michelin-selectie.",
+       "de": "Junges Team, moderne Küche und Degustationsmenü. Auswahl des Guide Michelin.",
+       "es": "Equipo joven, cocina moderna y menú degustación. Selección de la Guía Michelin."
+      },
+      "lat": 43.49319,
+      "lon": 6.36182
+     }
+    ]
+   ],
+   [
+    "Saint-Antonin-du-Var",
+    [
+     {
+      "n": "La Table de Mentone",
+      "a": "401 chemin de Mentone, Saint-Antonin-du-Var",
+      "d": {
+       "fr": "Table d'un domaine viticole, cuisine provençale à partager. Sélection du Guide Michelin.",
+       "en": "Restaurant of a wine estate, Provençal dishes to share. Michelin Guide selection.",
+       "nl": "Restaurant van een wijndomein, Provençaalse gerechten om te delen. Michelin-selectie.",
+       "de": "Restaurant eines Weinguts, provenzalische Gerichte zum Teilen. Auswahl des Guide Michelin.",
+       "es": "Mesa de una finca vinícola, cocina provenzal para compartir. Selección de la Guía Michelin."
+      },
+      "lat": 43.525661,
+      "lon": 6.277571
+     }
+    ]
+   ],
+   [
+    "Les Arcs",
+    [
+     {
+      "n": "Le Relais des Moines",
+      "a": "Route de Sainte-Roseline, Les Arcs",
+      "d": {
+       "fr": "Ancienne bergerie, produits locaux et vue sur les collines. Une étoile au Guide Michelin, recommandé par le Petit Futé.",
+       "en": "Former sheepfold, local produce and views over the hills. One Michelin star, recommended by the Petit Futé.",
+       "nl": "Voormalige schaapskooi, lokale producten en uitzicht op de heuvels. Eén Michelinster, aanbevolen door de Petit Futé.",
+       "de": "Ehemaliger Schafstall, regionale Produkte und Blick auf die Hügel. Ein Michelin-Stern, vom Petit Futé empfohlen.",
+       "es": "Antiguo aprisco, productos locales y vistas a las colinas. Una estrella Michelin, recomendado por el Petit Futé."
+      },
+      "lat": 43.466097,
+      "lon": 6.490526
+     }
+    ]
+   ],
+   [
+    "Vidauban",
+    [
+     {
+      "n": "La Bastide des Magnans",
+      "a": "32 avenue Galliéni, Vidauban",
+      "d": {
+       "fr": "Cuisine méditerranéenne, jardin ombragé. Sélection du Guide Michelin, recommandée par le Petit Futé.",
+       "en": "Mediterranean cooking, shady garden. Michelin Guide selection, recommended by the Petit Futé.",
+       "nl": "Mediterrane keuken, schaduwrijke tuin. Michelin-selectie, aanbevolen door de Petit Futé.",
+       "de": "Mediterrane Küche, schattiger Garten. Auswahl des Guide Michelin, vom Petit Futé empfohlen.",
+       "es": "Cocina mediterránea, jardín sombreado. Selección de la Guía Michelin, recomendada por el Petit Futé."
+      },
+      "lat": 43.424563,
+      "lon": 6.431101
+     }
+    ]
+   ],
+   [
+    "Callas",
+    [
+     {
+      "n": "Hostellerie Les Gorges de Pennafort",
+      "a": "RD 25, Callas",
+      "d": {
+       "fr": "Table gastronomique face aux gorges de Pennafort. Sélection du Guide Michelin, cité par le Gault&Millau.",
+       "en": "Fine dining facing the Pennafort gorges. Michelin Guide selection, listed by Gault&Millau.",
+       "nl": "Gastronomisch restaurant tegenover de kloven van Pennafort. Michelin-selectie, vermeld door Gault&Millau.",
+       "de": "Feinschmeckerrestaurant gegenüber der Pennafort-Schlucht. Auswahl des Guide Michelin, vom Gault&Millau empfohlen.",
+       "es": "Mesa gastronómica frente a las gargantas de Pennafort. Selección de la Guía Michelin, citada por Gault&Millau."
+      },
+      "lat": 43.54475,
+      "lon": 6.574784
+     }
+    ]
+   ]
+  ]
+ },
+ "dormir": {
+  "mois": "2026-12",
+  "Z": [
+   [
+    "Draguignan",
+    [
+     {
+      "n": "Le Domino (chambres)",
+      "a": "28 avenue Lazare-Carnot, Draguignan",
+      "d": {
+       "fr": "Quatre chambres dans une maison ancienne aux murs peints, au-dessus du restaurant. Cité par le Gault&Millau.",
+       "en": "Four rooms in an old house with painted walls, above the restaurant. Listed by Gault&Millau.",
+       "nl": "Vier kamers in een oud huis met beschilderde muren, boven het restaurant. Vermeld door Gault&Millau.",
+       "de": "Vier Zimmer in einem alten Haus mit bemalten Wänden, über dem Restaurant. Vom Gault&Millau empfohlen.",
+       "es": "Cuatro habitaciones en una casa antigua de paredes pintadas, sobre el restaurante. Citado por Gault&Millau."
+      },
+      "lat": 43.534844,
+      "lon": 6.466854
+     }
+    ]
+   ],
+   [
+    "Flayosc",
+    [
+     {
+      "n": "Château de Berne",
+      "a": "Chemin des Imberts, Flayosc",
+      "d": {
+       "fr": "Hôtel d'un grand domaine viticole : spa, piscines, restaurant étoilé. Une Clef Michelin.",
+       "en": "Hotel on a large wine estate: spa, pools, starred restaurant. One Michelin Key.",
+       "nl": "Hotel op een groot wijndomein: spa, zwembaden, sterrenrestaurant. Eén Michelin-sleutel.",
+       "de": "Hotel auf einem großen Weingut: Spa, Pools, Sterne-Restaurant. Ein Michelin-Schlüssel.",
+       "es": "Hotel en una gran finca vinícola: spa, piscinas, restaurante con estrella. Una Llave Michelin."
+      },
+      "lat": 43.517133,
+      "lon": 6.365895
+     }
+    ]
+   ],
+   [
+    "Lorgues",
+    [
+     {
+      "n": "Chez Bruno (chambres)",
+      "a": "2350 route des Arcs, Lorgues",
+      "d": {
+       "fr": "Chambres meublées d'antiquités et piscine, autour de la table étoilée de la truffe. Une étoile au Guide Michelin pour le restaurant.",
+       "en": "Antique-filled rooms and a pool around the starred truffle restaurant. One Michelin star for the restaurant.",
+       "nl": "Kamers met antiek en een zwembad rond het truffelrestaurant met ster. Eén Michelinster voor het restaurant.",
+       "de": "Mit Antiquitäten eingerichtete Zimmer und Pool rund um das Trüffel-Sterne-Restaurant. Ein Michelin-Stern für das Restaurant.",
+       "es": "Habitaciones con antigüedades y piscina junto al restaurante de la trufa con estrella. Una estrella Michelin para el restaurante."
+      },
+      "lat": 43.470132,
+      "lon": 6.377512
+     }
+    ]
+   ],
+   [
+    "Callas",
+    [
+     {
+      "n": "Hostellerie Les Gorges de Pennafort",
+      "a": "RD 25, Callas",
+      "d": {
+       "fr": "Ancien relais de poste face aux gorges : chambres, piscine, spa et table gastronomique. Recommandé par le Good Hotel Guide.",
+       "en": "Former coaching inn facing the gorges: rooms, pool, spa and fine dining. Recommended by the Good Hotel Guide.",
+       "nl": "Voormalige poststation tegenover de kloven: kamers, zwembad, spa en gastronomie. Aanbevolen door de Good Hotel Guide.",
+       "de": "Ehemalige Poststation gegenüber der Schlucht: Zimmer, Pool, Spa und Gourmetküche. Vom Good Hotel Guide empfohlen.",
+       "es": "Antigua posta frente a las gargantas: habitaciones, piscina, spa y cocina gastronómica. Recomendado por la Good Hotel Guide."
+      },
+      "lat": 43.54475,
+      "lon": 6.574784
+     }
+    ]
+   ]
+  ]
+ }
+}
