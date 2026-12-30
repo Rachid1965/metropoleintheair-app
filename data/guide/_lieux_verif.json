@@ -17387,7 +17387,8 @@
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Allée Suzanne Deilhes-Sorano, Toulouse",
-   "sig": "O Club by Charleston|43.62100|1.48000"
+   "sig": "O Club by Charleston|43.62100|1.48000",
+   "note": "30/12/2026 (18 h 13) : adresse officielle introuvable (Xceed et Nightflow sans adresse ; seule une page Mobypark évoque la route d'Agde, sans numéro sûr) : point inchangé"
   },
   "t_downtown": {
    "nom": "Downtown Factory",
