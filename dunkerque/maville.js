@@ -1,7 +1,7 @@
 /* « Ma ville » – démo InTheAir pour Dunkerque (alertes, bus en temps réel, signalements, actualités, démarches, autres applis) */
 (function(){
 'use strict';
-var HUB='https://app.metropoleintheair.com',TR=HUB+'/data/transport/dunkerque',RT='https://gtfs.bus-tracker.fr/gtfs-rt/dunkerque/',ANN=HUB+'/data/annonces/dunkerque-plus.json?t='+Date.now();
+var HUB='https://app.metropoleintheair.com',TR=HUB+'/data/transport/dunkerque',RT='https://gtfs.bus-tracker.fr/gtfs-rt/dunkerque/',ANN=HUB+'/data/annonces/dunkerque.json?t='+Date.now();
 var GAS='';/* appli publique : aucun envoi (signalements, sondages) tant que la mairie n'a pas validé le service *//* web app Google Apps Script : annonces de la mairie + signalements avec photo */
 function lg(){return String(document.documentElement.lang||'fr').slice(0,2)}
 var D={
