@@ -47,3 +47,10 @@ function init(){watch('ex');watch('qR');var pv=document.getElementById('pour-vou
  try{if(typeof window.render==='function')window.render()}catch(e){}}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();
+/* 30/12/2026 (Christophe : « ne redescend pas totalement lorsqu'on la relance ») : à chaque ouverture ou relance, l'appli repart du haut */
+(function(){if(window.__itaTop)return;window.__itaTop=1;try{history.scrollRestoration='manual'}catch(e){}
+var top=function(){try{window.scrollTo(0,0)}catch(e){}},cache=0;
+top();window.addEventListener('load',function(){top();setTimeout(top,300)});
+window.addEventListener('pageshow',function(e){if(e.persisted)top()});
+document.addEventListener('visibilitychange',function(){if(document.hidden)cache=Date.now();else if(cache&&Date.now()-cache>600000)top()});
+})();
