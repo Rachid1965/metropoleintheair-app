@@ -605,5 +605,25 @@ if(document.readyState==='complete')setTimeout(go,300);else window.addEventListe
 new MutationObserver(function(){chip()}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 })();
 </script>
+<!-- Bus gratuits : bouton à côté de « Partagez l'appli » (31/12/2026) -->
+<style>#itaRow{display:flex;justify-content:center;align-items:center;gap:8px;flex-wrap:wrap;margin:-4px auto 12px}#itaRow #itaShr{margin:0}
+#itaBus{font:600 13px/1.2 Inter,system-ui,sans-serif;color:#fff;background:#0f8a5f;border:0;border-radius:16px;padding:6px 14px;min-height:32px;cursor:pointer}#itaBus:focus-visible{outline:3px solid #fff;outline-offset:2px}
+#itaBusD{position:fixed;inset:0;margin:auto!important;height:fit-content;max-width:440px;width:calc(100% - 32px);border:0;border-radius:16px;padding:20px 18px 16px;font:15px/1.5 Inter,system-ui,sans-serif;color:#0b1d3a}#itaBusD::backdrop{background:rgba(0,0,0,.45)}#itaBusD h4{margin:0 30px 8px 0;font-size:18px}#itaBusD p{margin:0 0 8px}#itaBusD .x{position:absolute;top:10px;right:12px;border:0;background:none;font-size:20px;cursor:pointer}</style>
+<dialog id="itaBusD" aria-labelledby="itaBusT"><button type="button" class="x" id="itaBusX" aria-label="Fermer">✕</button><h4 id="itaBusT"></h4><p id="itaBusP1"></p><p id="itaBusP2"></p></dialog>
+<script>(function(){var T={
+fr:['🚌 Bus gratuits','🚌 Le bus est gratuit pour tous','Sur tout le réseau DK’BUS de la Communauté urbaine de Dunkerque, le bus est gratuit pour tout le monde, habitants comme visiteurs, 7 jours sur 7, depuis le 1er septembre 2018 : pas de ticket, pas de carte, on monte.','Prochains passages et arrêts : rubrique « Ma ville », onglet « Bus en temps réel ».','Fermer'],
+en:['🚌 Free buses','🚌 The bus is free for everyone','Across the whole DK’BUS network of the Dunkirk urban community, buses are free for everyone, residents and visitors alike, 7 days a week, since 1 September 2018: no ticket, no card, just hop on.','Next departures and stops: “My town” section, “Live buses” tab.','Close'],
+nl:['🚌 Gratis bus','🚌 De bus is gratis voor iedereen','Op het hele DK’BUS-net van de stedelijke gemeenschap Duinkerke is de bus gratis voor iedereen, inwoners en bezoekers, 7 dagen op 7, sinds 1 september 2018: geen ticket, geen kaart, gewoon instappen.','Volgende vertrekken en haltes: rubriek “Mijn stad”, tabblad “Bus live”.','Sluiten'],
+de:['🚌 Gratis Bus','🚌 Der Bus ist für alle kostenlos','Im gesamten DK’BUS-Netz der Stadtgemeinschaft Dünkirchen ist der Bus seit dem 1. September 2018 für alle kostenlos, für Einwohner wie Besucher, 7 Tage die Woche: kein Ticket, keine Karte, einfach einsteigen.','Nächste Abfahrten und Haltestellen: Rubrik „Meine Stadt“, Reiter „Bus live“.','Schließen'],
+es:['🚌 Bus gratis','🚌 El autobús es gratis para todos','En toda la red DK’BUS de la Comunidad urbana de Dunkerque, el autobús es gratuito para todos, vecinos y visitantes, 7 días a la semana, desde el 1 de septiembre de 2018: sin billete, sin tarjeta, se sube y listo.','Próximos pasos y paradas: sección “Mi ciudad”, pestaña “Bus en tiempo real”.','Cerrar']};
+function lg(){var l=String(document.documentElement.lang||'fr').slice(0,2);return T[l]?l:'fr'}
+function txt(){var t=T[lg()],b=document.getElementById('itaBus');if(b)b.textContent=t[0];document.getElementById('itaBusT').textContent=t[1];document.getElementById('itaBusP1').textContent=t[2];document.getElementById('itaBusP2').textContent=t[3];document.getElementById('itaBusX').setAttribute('aria-label',t[4])}
+function go(){var s=document.getElementById('itaShr');if(!s){setTimeout(go,300);return}if(document.getElementById('itaBus'))return;
+ var r=document.createElement('div');r.id='itaRow';s.parentNode.insertBefore(r,s);r.appendChild(s);
+ var b=document.createElement('button');b.type='button';b.id='itaBus';b.setAttribute('translate','no');r.appendChild(b);txt();
+ var d=document.getElementById('itaBusD');b.onclick=function(){txt();if(d.showModal)d.showModal();else d.setAttribute('open','');try{window.goatcounter&&goatcounter.count({path:'bus-gratuits-dunkerque',title:'Bus gratuits',event:true})}catch(e){}};
+ document.getElementById('itaBusX').onclick=function(){d.close?d.close():d.removeAttribute('open')};d.addEventListener('click',function(e){if(e.target===d)d.close()})}
+new MutationObserver(txt).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go()})();</script>
 </body>
 </html>
