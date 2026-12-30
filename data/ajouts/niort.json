@@ -432,6 +432,24 @@
   "source": "jds.fr / L'Acclameur"
  },
  {
+  "d": "2027-03-11",
+  "h": "20:00",
+  "t": "Bernard Lavilliers en concert",
+  "en": "Bernard Lavilliers in concert",
+  "nl": "Bernard Lavilliers in concert",
+  "de": "Bernard Lavilliers im Konzert",
+  "es": "Bernard Lavilliers en concierto",
+  "prix": "voir site",
+  "source": "infoconcert.com / songkick.com (L'Acclameur)",
+  "lieu": "L'Acclameur, 50 rue Charles-Darwin",
+  "commune": "Niort",
+  "key": "niort",
+  "lat": 46.315261,
+  "lng": -0.410041,
+  "type": "spec",
+  "enfants": false
+ },
+ {
   "d": "2027-03-13",
   "h": "20:00",
   "t": "ABBA Gold – hommage à ABBA",
@@ -556,6 +574,24 @@
   "enfants": false,
   "source": "infoconcert.com (liste de L'Acclameur)",
   "prix": "dès 37 €"
+ },
+ {
+  "d": "2027-05-22",
+  "h": "20:00",
+  "t": "200 voix pour Goldman – hommage à Jean-Jacques Goldman (Flo Gallo)",
+  "en": "200 voices for Goldman – Jean-Jacques Goldman tribute (Flo Gallo)",
+  "nl": "200 stemmen voor Goldman – eerbetoon aan Jean-Jacques Goldman (Flo Gallo)",
+  "de": "200 Stimmen für Goldman – Hommage an Jean-Jacques Goldman (Flo Gallo)",
+  "es": "200 voces para Goldman – homenaje a Jean-Jacques Goldman (Flo Gallo)",
+  "prix": "dès 18 €",
+  "source": "infoconcert.com (L'Acclameur)",
+  "lieu": "L'Acclameur, 50 rue Charles-Darwin",
+  "commune": "Niort",
+  "key": "niort",
+  "lat": 46.315261,
+  "lng": -0.410041,
+  "type": "spec",
+  "enfants": false
  },
  {
   "d": "2027-06-03",
