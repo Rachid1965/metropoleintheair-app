@@ -54,3 +54,11 @@ top();window.addEventListener('load',function(){top();setTimeout(top,300)});
 window.addEventListener('pageshow',function(e){if(e.persisted)top()});
 document.addEventListener('visibilitychange',function(){if(document.hidden)cache=Date.now();else if(cache&&Date.now()-cache>600000)top()});
 })();
+
+/* Bas de page : « Infos et mentions » sur la même ligne que « Accessibilité » (30/12/2026, demande de Christophe) */
+(function(){if(window.__itaFtLigne)return;window.__itaFtLigne=1;
+function go(){var b=document.getElementById('ftBtn'),a=document.getElementById('itaAaF');if(!b||!a||b.dataset.ligne)return;var l=a.parentNode,old=b.parentNode;b.dataset.ligne=1;
+ var s=document.createElement('span');s.textContent=' · ';s.className='ftSep';l.insertBefore(s,l.firstChild);l.insertBefore(b,l.firstChild);
+ if(old&&old!==l&&!old.textContent.trim())old.parentNode.removeChild(old);
+ b.style.cssText+='display:inline;padding:0;margin:0';var f=b.closest('footer');if(f){f.style.paddingTop='10px';f.style.paddingBottom='12px'}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();setTimeout(go,800);})();
