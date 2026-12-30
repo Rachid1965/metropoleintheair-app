@@ -581,7 +581,7 @@ var haut=true;addEventListener('scroll',function(){var y=scrollY||document.docum
 var n=0;function poser(){[].forEach.call(document.querySelectorAll('main>details.sec>summary,.mvT button,#btnProf'),function(e){if(e.querySelector(':scope>.itaDp')||e.offsetParent===null)return;
  var d=document.createElement('span');d.className='itaDp';d.setAttribute('aria-hidden','true');var t=(n++%6)*0.3;d.innerHTML='<span class="r" style="animation-delay:'+t+'s"></span><span class="d" style="animation-delay:'+t+'s">👆</span>';e.appendChild(d)})}
 poser();setInterval(poser,1500)})();</script>
-
+<script>window.ITA_MOD={nuit:'dunkerque',v:{fr:'Dunkerque',en:'Dunkirk',nl:'Duinkerke',de:'Dünkirchen',es:'Dunkerque'}}</script><script src="/data/guide/nuit-dunkerque.js?v=1"></script><script src="/data/apps/modele-nuit.js?v=9"></script>
 <style>
 .hero{padding:4px 14px 5px!important}
 .hero #profTags{display:none!important}
@@ -615,6 +615,7 @@ new MutationObserver(function(){setTimeout(function(){fit();fitS()},60)}).observ
 #ptChip{position:fixed;right:12px;bottom:14px;z-index:9000;border:0;border-radius:22px;padding:9px 14px;font:600 14px system-ui,sans-serif;background:#0b4f8a;color:#fff;box-shadow:0 3px 12px rgba(0,0,0,.25);cursor:pointer}
 #ptEs{position:fixed;left:10px;bottom:14px;z-index:9000;font:600 11px system-ui;background:#222;color:#fff;border-radius:10px;padding:4px 8px;opacity:.75}
 .ptHide{display:none!important}
+.ptGarde.jnOff{display:block!important}
 </style>
 <div id="ptOv" hidden><div class="bx"><h2 id="ptT"></h2><p id="ptS"></p><div id="ptB"></div></div></div>
 <button type="button" id="ptChip" hidden></button><span id="ptEs">ESSAI</span>
@@ -629,16 +630,18 @@ es:{t:'Soy…',s:'Ordenamos la app para usted. Puede cambiar en cualquier moment
 function lg(){var l=(document.documentElement.lang||'fr').slice(0,2);return TX[l]?l:'fr'}
 function $(i){return document.getElementById(i)}
 function get(){try{return localStorage.getItem(K)}catch(e){return null}}
-var ORD={habitant:['maville','durable','agenda','pour-vous','pas-loin','expos','sport','manger'],touriste:['expos','manger','dormir','agenda','pas-loin','pour-vous','maville'],noctambule:['agenda','manger','pas-loin']};
-var CACHE={habitant:['dormir'],touriste:['durable','sport','sport-w'],noctambule:['maville','durable','sport','sport-w','dormir','expos','pour-vous']};
+var ORD={habitant:['maville','durable','sport','pour-vous','expos','agenda','manger','pas-loin'],touriste:['dormir','pour-vous','expos','maville','agenda','manger','pas-loin'],noctambule:['jn','la-nuit','agenda','manger','pas-loin']};
+var CACHE={habitant:['dormir','jn','la-nuit'],touriste:['durable','sport','sport-w','jn','la-nuit'],noctambule:['maville','durable','sport','sport-w','dormir','expos','pour-vous']};
+var GARDE={noctambule:['agenda','manger','pas-loin']};
 function ranger(p){var ag=$('agenda');if(!ag)return;var main=ag.parentNode;
  [].forEach.call(document.querySelectorAll('.ptHide'),function(e){e.classList.remove('ptHide')});
- (CACHE[p]||[]).forEach(function(id){var e=$(id);if(e)e.classList.add('ptHide')});
+ [].forEach.call(document.querySelectorAll('.ptGarde'),function(e){e.classList.remove('ptGarde')});(CACHE[p]||[]).forEach(function(id){var e=$(id);if(e)e.classList.add('ptHide')});(GARDE[p]||[]).forEach(function(id){var e=$(id);if(e)e.classList.add('ptGarde')});
  var l=ORD[p].map($).filter(function(e){return e&&e.parentNode===main});if(!l.length)return;
  var ch=$('chercher'),ref=ch&&ch.parentNode===main?ch.nextSibling:main.firstChild;
  l.forEach(function(e){main.insertBefore(e,ref);ref=e.nextSibling});
  if(p==='noctambule'&&ag.tagName==='DETAILS')ag.open=true}
-function appliquer(p){var n=0;(function t(){if(!$('maville')&&n++<30)return setTimeout(t,200);ranger(p);window.scrollTo(0,0)})();chip()}
+function mode(m){var b=document.querySelector('#jn .t[data-v="'+m+'"]');if(!b)return false;if(b.getAttribute('aria-pressed')!=='true')b.click();return true}
+function appliquer(p){var n=0;(function t(){if((!$('maville')||!mode(p==='noctambule'?'nuit':'jour'))&&n++<30)return setTimeout(t,200);ranger(p);window.scrollTo(0,0)})();chip()}
 function chip(){var p=get(),c=$('ptChip');if(!p||!TX.fr.p[p]){c.hidden=true;return}var x=TX[lg()];c.textContent=x.p[p][0]+' '+x.p[p][1]+' · '+x.c;c.hidden=false}
 function porte(){var x=TX[lg()];$('ptT').textContent=x.t;$('ptS').textContent=x.s;
  $('ptB').innerHTML=['habitant','touriste','noctambule'].map(function(k){var v=x.p[k];return '<button type="button" class="ch" data-p="'+k+'"><span class="i">'+v[0]+'</span><span><b>'+v[1]+'</b><small>'+v[2]+'</small></span></button>'}).join('');
