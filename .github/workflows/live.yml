@@ -40,7 +40,7 @@ jobs:
       - name: Publication
         run: |
           git config user.name "MetropoleInTheAir"; git config user.email "contact@metropoleintheair.com"
-          git add -A data/live data/guide/_compteurs.json data/selection lille data/ajouts/_mel.json gand gent ghent anvers antwerpen antwerp sitemap.xml
+          git add -A data/live data/guide/_compteurs.json data/selection lille data/ajouts/_mel.json gand gent ghent anvers antwerpen antwerp que-faire whats-on wat-te-doen veranstaltungen que-hacer sitemap.xml
           git diff --cached --quiet && echo "Rien de nouveau" && exit 0
           git commit -m "Rendez-vous DATAtourisme $(date -u +%F' '%H:%M)"
           git pull --rebase -X theirs -q && git push
