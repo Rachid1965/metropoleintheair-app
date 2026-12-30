@@ -1,0 +1,148 @@
+{
+ "maj": "2026-12-30",
+ "par_semaine": 7,
+ "note": "Dunkerque (30/12/2026) : 5 bars retenus (Google au moins 4,5 avec au moins 30 avis, recoupé avec Tripadvisor et les fiches de l'Office de tourisme ou du Petit Futé ; aucune note affichée), un par jour, Tchin Tchin et Red Rock Café deux fois ; soirs d'ouverture non vérifiés. Écartés sous le seuil : Estaminet Flamand, Civette Jean Bart, Au Bureau, Bommel Bar, Cactus Café. Le Seven Club (Petit Futé) et Les 4Écluses en « Commencer la nuit ».",
+ "bars": [
+  {
+   "n": "Tchin Tchin",
+   "t": "cocktail",
+   "d": {
+    "fr": "Bar lounge sur la digue de Malo, cocktails et grand choix de bières, face à la mer.",
+    "en": "Lounge bar on the Malo seafront: cocktails and a wide choice of beers, facing the sea.",
+    "nl": "Loungebar op de dijk van Malo: cocktails en veel bieren, met zicht op zee.",
+    "de": "Lounge-Bar an der Strandpromenade von Malo: Cocktails und große Bierauswahl, mit Meerblick.",
+    "es": "Bar lounge en el paseo de Malo: cócteles y gran selección de cervezas, frente al mar."
+   },
+   "a": "46 digue de Mer, 59240 Dunkerque",
+   "lat": 51.050361,
+   "lng": 2.394883
+  },
+  {
+   "n": "Red Rock Café",
+   "t": "pub",
+   "d": {
+    "fr": "Bar à bières et à cocktails animé sur la digue de Malo, concerts et fléchettes.",
+    "en": "Lively beer and cocktail bar on the Malo seafront, with gigs and darts.",
+    "nl": "Levendige bier- en cocktailbar op de dijk van Malo, met concerten en darts.",
+    "de": "Lebhafte Bier- und Cocktailbar an der Promenade von Malo, mit Konzerten und Darts.",
+    "es": "Animado bar de cervezas y cócteles en el paseo de Malo, con conciertos y dardos."
+   },
+   "a": "34 digue de Mer, 59240 Dunkerque",
+   "lat": 51.050289,
+   "lng": 2.394068
+  },
+  {
+   "n": "À l'Abordage",
+   "t": "pub",
+   "d": {
+    "fr": "Pub irlandais sur le quai de la Citadelle, au bord du port.",
+    "en": "Irish pub on the Citadelle quay, by the harbour.",
+    "nl": "Ierse pub aan de kade van de Citadelle, bij de haven.",
+    "de": "Irish Pub am Quai de la Citadelle, direkt am Hafen.",
+    "es": "Pub irlandés en el muelle de la Citadelle, junto al puerto."
+   },
+   "a": "1 quai de la Citadelle, 59140 Dunkerque",
+   "lat": 51.036875,
+   "lng": 2.370828
+  },
+  {
+   "n": "L'Apéro Bistrot",
+   "t": "vin",
+   "d": {
+    "fr": "Bistrot de l'apéro place Roger-Salengro, en plein centre.",
+    "en": "Aperitif bistro on place Roger-Salengro, right in the centre.",
+    "nl": "Aperitiefbistro op het place Roger-Salengro, in het centrum.",
+    "de": "Aperitif-Bistro an der Place Roger-Salengro, mitten im Zentrum.",
+    "es": "Bistró de aperitivo en la plaza Roger-Salengro, en pleno centro."
+   },
+   "a": "20 place Roger-Salengro, 59140 Dunkerque",
+   "lat": 51.036093,
+   "lng": 2.37427
+  },
+  {
+   "n": "Sekhmet",
+   "t": "biere",
+   "d": {
+    "fr": "Bar à bières de la Citadelle, près de l'université.",
+    "en": "Beer bar in the Citadelle district, near the university.",
+    "nl": "Bierbar in de wijk Citadelle, bij de universiteit.",
+    "de": "Bierbar im Viertel Citadelle, nahe der Universität.",
+    "es": "Bar de cervezas del barrio de la Citadelle, cerca de la universidad."
+   },
+   "a": "105 avenue de l'Université, 59140 Dunkerque",
+   "lat": 51.037751,
+   "lng": 2.369797
+  }
+ ],
+ "clubs": [
+  {
+   "n": "Le Seven Club",
+   "t": "club",
+   "d": {
+    "fr": "Bar de nuit et discothèque à Rosendaël.",
+    "en": "Late-night bar and club in Rosendaël.",
+    "nl": "Nachtbar en discotheek in Rosendaël.",
+    "de": "Nachtbar und Diskothek in Rosendaël.",
+    "es": "Bar nocturno y discoteca en Rosendaël."
+   },
+   "a": "490 rue Winston-Churchill, 59240 Dunkerque",
+   "lat": 51.042785,
+   "lng": 2.397957
+  },
+  {
+   "n": "Les 4Écluses",
+   "t": "club",
+   "d": {
+    "fr": "Salle de concerts (rock, rap, électro) sur son îlot entre les canaux. Le programme est dans « La nuit ».",
+    "en": "Concert venue (rock, rap, electronic) on its island between the canals. See “The night” for the line-up.",
+    "nl": "Concertzaal (rock, rap, elektro) op een eilandje tussen de kanalen. Programma bij „De nacht”.",
+    "de": "Konzertsaal (Rock, Rap, Elektro) auf einer Insel zwischen den Kanälen. Programm unter „Die Nacht“.",
+    "es": "Sala de conciertos (rock, rap, electrónica) en un islote entre canales. Programa en «La noche»."
+   },
+   "a": "1 rue de la Cunette, 59140 Dunkerque",
+   "lat": 51.02963,
+   "lng": 2.3809
+  }
+ ],
+ "selection": {
+  "du": "2026-12-28",
+  "au": "2027-01-03",
+  "jours": [
+   {
+    "j": 1,
+    "n": "Sekhmet",
+    "tag": "top"
+   },
+   {
+    "j": 2,
+    "n": "L'Apéro Bistrot",
+    "tag": "top"
+   },
+   {
+    "j": 3,
+    "n": "Tchin Tchin",
+    "tag": "top"
+   },
+   {
+    "j": 4,
+    "n": "À l'Abordage",
+    "tag": "top"
+   },
+   {
+    "j": 5,
+    "n": "Red Rock Café",
+    "tag": "top"
+   },
+   {
+    "j": 6,
+    "n": "Tchin Tchin",
+    "tag": "top"
+   },
+   {
+    "j": 7,
+    "n": "Red Rock Café",
+    "tag": "top"
+   }
+  ]
+ }
+}
