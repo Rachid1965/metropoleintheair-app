@@ -98,7 +98,7 @@ p = rep(p, '</body>', '<script>window.ITA_SPORT={key:"lille",home:[50.6369,3.063
 # 29/12/2026 : modèle « Le jour / La nuit » (tuiles, La nuit qui suit la ville choisie, « Où sortir ce soir ? », bas de page court)
 p = rep(p, '</body>', '<script src="jour_nuit.js"></script><script src="jour_ville.js"></script><script src="/data/apps/modele-nuit.js?v=8"></script>\n</body>')
 # 30/12/2026 (Christophe : « un reliquat… Sport et loisirs restent plusieurs secondes ») : en mode nuit, les rubriques du jour sont masquées dès le 1er affichage
-p = rep(p, '</head>', '<script>(function(){try{var h=new Date().getHours(),m=(h>=18||h<5)?"nuit":"jour",s=sessionStorage.getItem("jn-lille");if(s)m=s;if(m==="nuit")document.documentElement.classList.add("jnPreN")}catch(e){}})()</script><style>html.jnPreN #pour-vous,html.jnPreN section.sec{display:none!important}</style>\n</head>')
+p = rep(p, '</head>', '<script>(function(){try{var h=new Date().getHours(),m=(h>=18||h<5)?"nuit":"jour",s=sessionStorage.getItem("jn-lille");if(s)m=s;if(m==="nuit")document.documentElement.classList.add("jnPreN")}catch(e){}})()</script><style>html.jnPreN #pour-vous,html.jnPreN section.sec,html.jnN #pour-vous,html.jnN section.sec:not(#la-nuit):not(:has(#la-nuit)){display:none!important}html.jnPreN,html.jnPreN body,html.jnN,html.jnN body{background-color:#0f1d3a}</style>\n</head>')
 p = rep(p, 'r[7],r[8]||1,', 'r[7],r[8]===0?0:(r[8]||1),')  # ajouts vérifiés à la main : pas de mention DATAtourisme
 # doublons : même règle que le guide (même commune, ou à moins de 1,5 km) ; en plus, deux ajouts vérifiés à la main à des heures différentes sont deux séances
 p = rep(p, "&&(pr(t)||r[7]!=='cine'&&MT2(t,r)))", "&&(pr(t)||r[7]!=='cine'&&MT2(t,r))&&!(t[3]===0&&r[8]===0&&t[2]!==r[1]))")
