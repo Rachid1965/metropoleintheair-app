@@ -1,7 +1,64 @@
 {
  "maj": "2026-12-30",
- "note": "Draguignan (30/12/2026) : bars à sélectionner (Google recoupé avec une autre source, aucune note affichée) ; Studio 87 pour commencer la nuit.",
- "bars": [],
+ "note": "Draguignan (30/12/2026) : 4 bars retenus (Google recoupé avec l'Office de tourisme Dracénie Provence Verdon et le Petit Futé ; aucune note affichée), un par jour selon les soirs d'ouverture ; Studio 87 pour commencer la nuit.",
+ "bars": [
+  {
+   "n": "The One",
+   "t": "pub",
+   "d": {
+    "fr": "Pub irlandais chaleureux, bières à la pression et soirées à thème (jam du mercredi, karaoké).",
+    "en": "Warm Irish pub, draught beers and theme nights (Wednesday jam, karaoke).",
+    "nl": "Gezellige Ierse pub, tapbier en themaavonden (jam op woensdag, karaoke).",
+    "de": "Gemütlicher Irish Pub, Fassbier und Themenabende (Jam am Mittwoch, Karaoke).",
+    "es": "Pub irlandés acogedor, cerveza de barril y noches temáticas (jam los miércoles, karaoke)."
+   },
+   "a": "47 boulevard Joseph Bernard, 83300 Draguignan",
+   "lat": 43.536254,
+   "lng": 6.467223
+  },
+  {
+   "n": "Why Not by Zyw",
+   "t": "vin",
+   "d": {
+    "fr": "Bar à vins et bières sur la place du Marché, planches de produits locaux.",
+    "en": "Wine and beer bar on the place du Marché, platters of local produce.",
+    "nl": "Wijn- en bierbar aan de place du Marché, plankjes met lokale producten.",
+    "de": "Wein- und Bierbar an der Place du Marché, Platten mit regionalen Produkten.",
+    "es": "Bar de vinos y cervezas en la place du Marché, tablas de productos locales."
+   },
+   "a": "17 place du Marché, 83300 Draguignan",
+   "lat": 43.538566,
+   "lng": 6.465253
+  },
+  {
+   "n": "La Bière Dracénoise",
+   "t": "biere",
+   "d": {
+    "fr": "Brasserie artisanale : bières brassées sur place, ouverte tous les soirs.",
+    "en": "Craft brewery: beers brewed on site, open every evening.",
+    "nl": "Ambachtelijke brouwerij: ter plaatse gebrouwen bier, elke avond open.",
+    "de": "Handwerksbrauerei: vor Ort gebrautes Bier, jeden Abend geöffnet.",
+    "es": "Cervecería artesanal: cervezas elaboradas en el local, abierta todas las noches."
+   },
+   "a": "44 boulevard Marx Dormoy, 83300 Draguignan",
+   "lat": 43.535644,
+   "lng": 6.464362
+  },
+  {
+   "n": "Tonka'fé",
+   "t": "vin",
+   "d": {
+    "fr": "Bar à vins nature et bio, planches et fromages – boulevard Clemenceau.",
+    "en": "Natural and organic wine bar, platters and cheeses – boulevard Clemenceau.",
+    "nl": "Bar met natuur- en biowijnen, plankjes en kaas – boulevard Clemenceau.",
+    "de": "Bar für Natur- und Biowein, Platten und Käse – Boulevard Clemenceau.",
+    "es": "Bar de vinos naturales y ecológicos, tablas y quesos – bulevar Clemenceau."
+   },
+   "a": "11 boulevard Georges Clemenceau, 83300 Draguignan",
+   "lat": 43.537136,
+   "lng": 6.463333
+  }
+ ],
  "clubs": [
   {
    "n": "Studio 87",
@@ -17,5 +74,47 @@
    "lat": 43.522005,
    "lng": 6.46552
   }
- ]
+ ],
+ "par_semaine": 7,
+ "selection": {
+  "du": "2026-12-28",
+  "au": "2027-01-03",
+  "jours": [
+   {
+    "j": 1,
+    "n": "La Bière Dracénoise",
+    "tag": "top"
+   },
+   {
+    "j": 2,
+    "n": "Tonka'fé",
+    "tag": "top"
+   },
+   {
+    "j": 3,
+    "n": "Why Not by Zyw",
+    "tag": "top"
+   },
+   {
+    "j": 4,
+    "n": "The One",
+    "tag": "top"
+   },
+   {
+    "j": 5,
+    "n": "Why Not by Zyw",
+    "tag": "top"
+   },
+   {
+    "j": 6,
+    "n": "The One",
+    "tag": "top"
+   },
+   {
+    "j": 7,
+    "n": "La Bière Dracénoise",
+    "tag": "top"
+   }
+  ]
+ }
 }
