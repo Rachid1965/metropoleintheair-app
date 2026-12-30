@@ -114,6 +114,8 @@ html.instDeja #instBox{display:none!important}
 .qbox{display:flex;gap:8px;margin-top:12px}.qbox input{flex:1;font:16px Inter,sans-serif;padding:11px 14px;border:1px solid #bcd4dd;border-radius:24px;background:#fff;color:var(--ink);min-width:0}.qbox button{border:none;background:transparent;font-size:18px;color:var(--muted);cursor:pointer;padding:0 6px}#q::-webkit-search-cancel-button{display:none}#qN:empty{display:none}.qhint{font-size:13px;color:var(--muted);margin:8px 4px}
 details.sec.vp{border:2px solid var(--gold)}details.sec.vp>summary{background:linear-gradient(90deg,#fff4cc,#fff)}#fvp{padding:0 4px 6px}
 #ftBtn{border:0;background:none;color:var(--ink);font:inherit;text-decoration:underline;cursor:pointer;padding:0}#ftDlg{max-width:520px;width:calc(100% - 32px);border:0;border-radius:14px;padding:18px 18px 14px;text-align:left;font-size:13px;line-height:1.5;color:var(--ink)}#ftDlg::backdrop{background:rgba(0,0,0,.45)}#ftDlg h4{margin:0 30px 8px 0;font-size:16px}#ftDlg>div{margin:0 0 6px}.ftX{position:absolute;top:10px;right:12px;border:0;background:none;font-size:18px;cursor:pointer;color:var(--ink)}</style>
+<script>/* profils : appliqués dès le chargement, sans flash */try{var _p=localStorage.getItem('dk-profil');if(_p){document.documentElement.setAttribute('data-pt',_p);document.documentElement.classList.add('ptWait');setTimeout(function(){document.documentElement.classList.remove('ptWait')},3500)}}catch(e){}</script>
+<style>html.ptWait main{opacity:0}html[data-pt=habitant] #dormir,html[data-pt=habitant] #jn,html[data-pt=habitant] #la-nuit,html[data-pt=touriste] #durable,html[data-pt=touriste] #sport,html[data-pt=touriste] #sport-w,html[data-pt=touriste] #jn,html[data-pt=touriste] #la-nuit,html[data-pt=noctambule] #durable,html[data-pt=noctambule] #sport,html[data-pt=noctambule] #sport-w,html[data-pt=noctambule] #dormir,html[data-pt=noctambule] #expos,html[data-pt=noctambule] #pour-vous{display:none!important}</style>
 </head>
 <body>
 <header>
@@ -582,11 +584,11 @@ function ranger(p){var ag=$('agenda');if(!ag)return;var main=ag.parentNode;
  var ch=$('chercher'),ref=ch&&ch.parentNode===main?ch.nextSibling:main.firstChild;
  l.forEach(function(e){main.insertBefore(e,ref);ref=e.nextSibling});var ob=document.querySelector('.ouBox');if(ob&&ch&&ob.parentNode===main)main.insertBefore(ob,ch.nextSibling);}
 function mode(m){var b=document.querySelector('#jn .t[data-v="'+m+'"]');if(!b)return false;if(b.getAttribute('aria-pressed')!=='true')b.click();return true}
-function appliquer(p){var n=0;(function t(){if(!mode(p==='noctambule'?'nuit':'jour')&&n++<30)return setTimeout(t,200);ranger(p);soirFiltre();mvOrdre();window.scrollTo(0,0)})();chip()}
+function appliquer(p){var n=0;(function t(){if(!mode(p==='noctambule'?'nuit':'jour')&&n++<30)return setTimeout(t,200);ranger(p);soirFiltre();mvOrdre();window.scrollTo(0,0);document.documentElement.setAttribute('data-pt',p);document.documentElement.classList.remove('ptWait')})();chip()}
 function chip(){var p=get(),c=$('ptChip');if(!p||!TX.fr.p[p]){c.hidden=true;return}var x=TX[lg()];c.textContent=x.p[p][0]+' '+x.p[p][1]+' · '+x.c;c.hidden=false}
 function porte(){var x=TX[lg()];$('ptT').textContent=x.t;$('ptS').textContent=x.s;
  $('ptB').innerHTML=['habitant','touriste','noctambule'].map(function(k){var v=x.p[k];return '<button type="button" class="ch" data-p="'+k+'"><span class="i">'+v[0]+'</span><span><b>'+v[1]+'</b><small>'+v[2]+'</small></span></button>'}).join('');
- [].forEach.call($('ptB').querySelectorAll('button'),function(b){b.onclick=function(){var old=get(),p=b.dataset.p;try{localStorage.setItem(K,p)}catch(e){}
+ [].forEach.call($('ptB').querySelectorAll('button'),function(b){b.onclick=function(){var old=get(),p=b.dataset.p;try{localStorage.setItem(K,p)}catch(e){}document.documentElement.setAttribute('data-pt',p);
   $('ptOv').hidden=true;appliquer(p)}});
  $('ptOv').hidden=false}
 
