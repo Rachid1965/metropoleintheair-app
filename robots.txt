@@ -24,3 +24,5 @@ Disallow: /data/
 
 User-agent: *
 Allow: /
+
+Sitemap: https://app.metropoleintheair.com/sitemap.xml

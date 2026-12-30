@@ -25,8 +25,12 @@ jobs:
           OPENAGENDA_KEY: ${{ secrets.OPENAGENDA_KEY }}
           SAMPLE: ${{ github.event.inputs.sample }}
         run: python3 tools/live_dt.py
+      - name: Garder les dates d'une salle qui n'a pas répondu
+        run: python3 tools/garde_salles.py || echo "::warning::garde_salles non passé"
       - name: Compteurs de rendez-vous
         run: python3 tools/compteurs.py
+      - name: Pages de ville pour les moteurs de recherche
+        run: python3 tools/pages_villes.py || echo "::warning::pages de ville non refaites"
       - name: Regrouper les rendez-vous faits à la main de la MEL
         run: python3 tools/ajouts_mel.py || echo "::warning::_mel.json non refait"
       - name: Appli d'essai de la métropole lilloise
@@ -36,7 +40,7 @@ jobs:
       - name: Publication
         run: |
           git config user.name "MetropoleInTheAir"; git config user.email "contact@metropoleintheair.com"
-          git add -A data/live data/guide/_compteurs.json data/selection lille data/ajouts/_mel.json
+          git add -A data/live data/guide/_compteurs.json data/selection lille data/ajouts/_mel.json gand gent ghent anvers antwerpen antwerp sitemap.xml
           git diff --cached --quiet && echo "Rien de nouveau" && exit 0
           git commit -m "Rendez-vous DATAtourisme $(date -u +%F' '%H:%M)"
           git pull --rebase -X theirs -q && git push
