@@ -640,13 +640,18 @@ function ranger(p){var ag=$('agenda');if(!ag)return;var main=ag.parentNode;
  var ch=$('chercher'),ref=ch&&ch.parentNode===main?ch.nextSibling:main.firstChild;
  l.forEach(function(e){main.insertBefore(e,ref);ref=e.nextSibling});var ob=document.querySelector('.ouBox');if(ob&&ch&&ob.parentNode===main)main.insertBefore(ob,ch.nextSibling);}
 function mode(m){var b=document.querySelector('#jn .t[data-v="'+m+'"]');if(!b)return false;if(b.getAttribute('aria-pressed')!=='true')b.click();return true}
-function appliquer(p){var n=0;(function t(){if((!$('maville')||!mode(p==='noctambule'?'nuit':'jour'))&&n++<30)return setTimeout(t,200);ranger(p);window.scrollTo(0,0)})();chip()}
+function appliquer(p){var n=0;(function t(){if((!$('maville')||!mode(p==='noctambule'?'nuit':'jour'))&&n++<30)return setTimeout(t,200);ranger(p);soirFiltre();window.scrollTo(0,0)})();chip()}
 function chip(){var p=get(),c=$('ptChip');if(!p||!TX.fr.p[p]){c.hidden=true;return}var x=TX[lg()];c.textContent=x.p[p][0]+' '+x.p[p][1]+' · '+x.c;c.hidden=false}
 function porte(){var x=TX[lg()];$('ptT').textContent=x.t;$('ptS').textContent=x.s;
  $('ptB').innerHTML=['habitant','touriste','noctambule'].map(function(k){var v=x.p[k];return '<button type="button" class="ch" data-p="'+k+'"><span class="i">'+v[0]+'</span><span><b>'+v[1]+'</b><small>'+v[2]+'</small></span></button>'}).join('');
  [].forEach.call($('ptB').querySelectorAll('button'),function(b){b.onclick=function(){var old=get(),p=b.dataset.p;try{localStorage.setItem(K,p);localStorage.setItem('mv_mode',p==='habitant'?'habitant':'visiteur')}catch(e){}
   $('ptOv').hidden=true;var om=old?(old==='habitant'?'habitant':'visiteur'):null,nm=p==='habitant'?'habitant':'visiteur';if(om!==nm&&old){location.reload();return}if(!old){location.reload();return}appliquer(p)}});
  $('ptOv').hidden=false}
+
+function soirFiltre(){var on=get()==='noctambule',ag=$('agenda');if(!ag)return;
+ [].forEach.call(ag.querySelectorAll('.card'),function(c){var m=c.querySelector('.m'),t=m?m.textContent:'',h=t.match(/(^|\D)(\d{1,2})\s?h/),soir=h&&(+h[2]>=18||+h[2]<5);c.classList.toggle('ptHide',on&&!soir)});
+ [].forEach.call(ag.querySelectorAll('details'),function(d){var v=[].some.call(d.querySelectorAll('.card'),function(c){return !c.classList.contains('ptHide')});d.classList.toggle('ptHide',on&&d.querySelector('.card')&&!v)})}
+var sfT;try{new MutationObserver(function(){clearTimeout(sfT);sfT=setTimeout(soirFiltre,80)}).observe(document.body,{childList:true,subtree:true})}catch(e){}
 $('ptChip').onclick=porte;
 function go(){var p=get();if(p&&TX.fr.p[p])appliquer(p);else porte()}
 if(document.readyState==='complete')setTimeout(go,300);else window.addEventListener('load',function(){setTimeout(go,300)});
