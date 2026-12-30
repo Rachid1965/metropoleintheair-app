@@ -1,0 +1,36 @@
+{
+ "maj": "2026-12-30",
+ "par_semaine": 7,
+ "note": "Roubaix (essai du 30/12/2026) : salles de concert et soirées ; sélection de bars « un par jour » en attente (3 adresses seulement passent nos critères à Roubaix).",
+ "bars": [],
+ "clubs": [
+  {
+   "n": "La Cave aux Poètes",
+   "t": "club",
+   "d": {
+    "fr": "Salle de concerts (rap, rock, électro) – centre de Roubaix. Le programme est dans « La nuit ».",
+    "en": "Concert venue (rap, rock, electronic) – central Roubaix. See “The night” for the line-up.",
+    "nl": "Concertzaal (rap, rock, elektro) – centrum van Roubaix. Programma bij „De nacht”.",
+    "de": "Konzertsaal (Rap, Rock, Elektro) – Zentrum von Roubaix. Programm unter „Die Nacht“.",
+    "es": "Sala de conciertos (rap, rock, electrónica) – centro de Roubaix. Programa en «La noche»."
+   },
+   "a": "16 rue du Grand Chemin, 59100 Roubaix",
+   "lat": 50.69217,
+   "lng": 3.16927
+  },
+  {
+   "n": "La Condition Publique",
+   "t": "club",
+   "d": {
+    "fr": "Ancienne usine devenue lieu de concerts et de fêtes – quartier du Pile. Le programme est dans « La nuit ».",
+    "en": "Former factory turned concert and party venue – Pile district. See “The night” for the line-up.",
+    "nl": "Voormalige fabriek, nu concert- en feestlocatie – wijk Pile. Programma bij „De nacht”.",
+    "de": "Ehemalige Fabrik, heute Konzert- und Partyort – Viertel Pile. Programm unter „Die Nacht“.",
+    "es": "Antigua fábrica convertida en sala de conciertos y fiestas – barrio del Pile. Programa en «La noche»."
+   },
+   "a": "14 place Faidherbe, 59100 Roubaix",
+   "lat": 50.69084,
+   "lng": 3.18875
+  }
+ ]
+}
