@@ -135,7 +135,7 @@ details.sec.vp{border:2px solid var(--gold)}details.sec.vp>summary{background:li
  <div class="ouBox" translate="no"><label for="ou" id="ouL">📍 Où ?</label><select id="ou"></select></div>
  <details class="sec" id="chercher" translate="no" open><summary><span class="ic">🔎</span><span class="h" id="qH">Chercher</span><span class="c" id="qN"></span></summary><div class="body"><div class="qbox"><input id="q" type="search" autocomplete="off" enterkeyhint="search"><button type="button" id="qX" aria-label="Effacer">✕</button></div><div class="qhint" id="qHint"></div><div id="qR"></div></div></details>
 
- <details class="sec" id="pour-vous" open><summary><span class="ic">💛</span><span class="h">Pour vous</span><span class="c" id="pvN"></span></summary><div class="body"><p class="intro">Selon vos envies, à Dunkerque d'abord, puis tout autour.</p><div id="pv"></div></div></details>
+ <details class="sec" id="pour-vous"><summary><span class="ic">💛</span><span class="h">Pour vous</span><span class="c" id="pvN"></span></summary><div class="body"><p class="intro">Selon vos envies, à Dunkerque d'abord, puis tout autour.</p><div id="pv"></div></div></details>
  <details class="sec" id="agenda"><summary><span class="ic">📅</span><span class="h">Agenda de Dunkerque, jour par jour</span><span class="c" id="agN"></span></summary><div class="body"><div id="ag"></div></div></details>
  <details class="sec" id="expos"><summary><span class="ic">🖼️</span><span class="h">Expositions en cours</span><span class="c" id="exN"></span></summary><div class="body"><div id="ex"></div></div></details>
  <details class="sec" id="pas-loin"><summary><span class="ic">🚗</span><span class="h">Autour de Dunkerque</span><span class="c" id="plN"></span></summary><div class="body"><p class="intro">Les temps forts des 10 prochains jours aux alentours, du plus proche au plus loin.</p><div id="pl"></div></div></details>
@@ -545,7 +545,7 @@ function go(){var w=document.querySelector('.langs');if(!w){setTimeout(go,300);r
   else if(navigator.clipboard){navigator.clipboard.writeText(u).then(function(){b.textContent=TX[l][1];setTimeout(lab,2000)},function(){prompt('',u)})}else prompt('',u)})}
 if(document.readyState!=='loading')go();else document.addEventListener('DOMContentLoaded',go)})();</script>
 <!-- /PARTAGE -->
-<script src="natif.js" defer></script><script src="https://app.metropoleintheair.com/data/sport/sport.js" defer></script><script src="https://app.metropoleintheair.com/data/durable/durable.js" defer></script><script src="maville.js?v=1" defer></script>
+<script src="natif.js" defer></script><script src="https://app.metropoleintheair.com/data/sport/sport.js" defer></script><script src="https://app.metropoleintheair.com/data/durable/durable.js" defer></script><script src="maville.js?v=2" defer></script>
 <script>window.ITA_A11Y={app:"dunkerque",nom:"DunkerqueInTheAir"}</script>
 <script src="https://app.metropoleintheair.com/data/a11y/a11y.js?v=1" defer></script>
 <script>window.ITA_MOD={nuit:'dunkerque',v:{fr:'Dunkerque',en:'Dunkirk',nl:'Duinkerke',de:'Dünkirchen',es:'Dunkerque'}}</script><script src="https://app.metropoleintheair.com/data/guide/nuit-dunkerque.js?v=1"></script><script src="https://app.metropoleintheair.com/data/apps/modele-nuit.js?v=9"></script>
