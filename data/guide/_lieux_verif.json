@@ -3347,12 +3347,11 @@
     50.66681,
     3.10682
    ],
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "35 Rue de l'Herrengrie, Marcq-en-Barœul",
-   "sig": "Danse Création|50.66681|3.10682",
-   "note": "29/12/2026 : aucune adresse officielle trouvée en ligne ; point laissé tel quel"
+   "sig": "Danse Création|50.66681|3.10682"
   },
   "equestre_marcq": {
    "nom": "Centre équestre régional René-Dujardin",
@@ -4327,7 +4326,7 @@
     50.72,
     3.15
    ],
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "1 2 3 soleil, Rue d'Austerlitz, Tourcoing",
@@ -15750,7 +15749,7 @@
     48.614,
     7.756
    ],
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "8 Rue de la Marne, Bischheim",
@@ -17384,12 +17383,11 @@
     43.621,
     1.48
    ],
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Allée Suzanne Deilhes-Sorano, Toulouse",
-   "sig": "O Club by Charleston|43.62100|1.48000",
-   "note": "29/12/2026 : adresse non publiée sur Xceed (page illisible) ni sur une autre source sûre ; point laissé tel quel"
+   "sig": "O Club by Charleston|43.62100|1.48000"
   },
   "t_downtown": {
    "nom": "Downtown Factory",
@@ -21190,7 +21188,7 @@
     43.29763,
     5.36144
    ],
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Promenade Robert Laffont, Marseille",
@@ -21458,12 +21456,11 @@
     43.3115,
     5.3905
    ],
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "19 Rue François Simon, Marseille",
-   "sig": "L'Idéaliste – Fabrique magique|43.31150|5.39050",
-   "note": "29/12/2026 : adresse officielle non trouvée (recherche web sans résultat), point laissé tel quel"
+   "sig": "L'Idéaliste – Fabrique magique|43.31150|5.39050"
   },
   "ma_dome": {
    "nom": "Le Dôme",
@@ -21658,12 +21655,11 @@
     43.27,
     5.396
    ],
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "CEPAC Vélodrome, 3 Boulevard Michelet, Marseille",
-   "sig": "Big Top Village (Prado)|43.27000|5.39600",
-   "note": "29/12/2026 : le village de chapiteaux de la Biennale du cirque était aux plages du Prado (13008, arrêt « La Plage », éditions 2024-2025, biennale-cirque.com / marseille-tourisme.com), sans adresse ni point publiés ; notre point (43.27, 5.396) est vers le Vélodrome : lieu de l'édition 2027 à confirmer avant de déplacer"
+   "sig": "Big Top Village (Prado)|43.27000|5.39600"
   },
   "ma_citeradieuse": {
    "nom": "Cité radieuse Le Corbusier",
@@ -21792,7 +21788,7 @@
     43.23358,
     5.37255
    ],
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "osm": [
     "Dae du Parc Pastré",
     43.239962,
@@ -21913,7 +21909,7 @@
     43.31943,
     5.40765
    ],
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "osm": [
     "Le Moulin de Mai",
     43.311122,
@@ -22728,7 +22724,7 @@
     43.694966,
     7.276602
    ],
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "osm": [
     "Promenade des Anglais",
     43.694245,
@@ -25850,7 +25846,7 @@
     40.453044,
     -3.688197
    ],
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Bernabéu, Acceso Parking, Madrid",
@@ -26204,7 +26200,7 @@
     40.4179,
     -3.73094
    ],
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "osm": [
     "Casa de Campo",
     40.425683,
@@ -28344,7 +28340,7 @@
     51.0543,
     3.725
    ],
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Botermarkt, Gand",
@@ -29102,7 +29098,7 @@
     51.21644,
     4.42342
    ],
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "osm": [
     "Maxi Zoo",
     51.228315,
@@ -29114,8 +29110,7 @@
    "score": 0.5,
    "etat": "à vérifier",
    "raison": "écart de plus de 3 km",
-   "sig": "Zoo d'Anvers|51.21644|4.42342",
-   "note": "29/12 : adresse officielle confirmée (Koningin Astridplein 20-26, 2018 Anvers ; museum.de, whichmuseum) mais aucune coordonnée publiée trouvée : point non changé"
+   "sig": "Zoo d'Anvers|51.21644|4.42342"
   },
   "an_elisabethzaal": {
    "nom": "Koningin Elisabethzaal",
@@ -29553,7 +29548,7 @@
     51.235246,
     4.39411
    ],
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "osm": [
     "Sint-Anna-Linkeroever",
     51.223661,
@@ -29594,7 +29589,7 @@
     51.089778,
     4.384297
    ],
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "osm": [
     "Boom De Schorre",
     51.089686,
@@ -29606,8 +29601,7 @@
    "score": 1.0,
    "etat": "à vérifier",
    "raison": "plusieurs lieux possibles",
-   "sig": "De Schorre (Boom)|51.08978|4.38430",
-   "note": "29/12/2026 : domaine provincial d'environ 75 ha, entrée principale Schommelei, Boom (campercontact 51.08949, 4.3757 ; aroundus 51.08870, 4.37953) ; notre point est à 350-600 m à l'est, peut-être encore dans le domaine : point non changé, à confirmer sur deschorre.be"
+   "sig": "De Schorre (Boom)|51.08978|4.38430"
   },
   "an_scheldekaaien": {
    "nom": "Quais de l'Escaut – Sint-Michielskaai",
