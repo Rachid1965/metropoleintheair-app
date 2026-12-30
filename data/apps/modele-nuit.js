@@ -166,5 +166,5 @@ var o=new MutationObserver(aj);Lq.forEach(function(x){var e=document.querySelect
 function go(){var b=document.getElementById('ftBtn'),a=document.getElementById('itaAaF');if(!b||!a||b.dataset.ligne)return;var l=a.parentNode,old=b.parentNode;b.dataset.ligne=1;
  var s=document.createElement('span');s.textContent=' · ';s.className='ftSep';l.insertBefore(s,l.firstChild);l.insertBefore(b,l.firstChild);
  if(old&&old!==l&&!old.textContent.trim())old.parentNode.removeChild(old);
- b.style.cssText+='display:inline;padding:0;margin:0';var f=b.closest('footer');if(f){f.style.paddingTop='10px';f.style.paddingBottom='12px'}}
+ b.style.cssText+='display:inline;padding:0;margin:0';var f=b.closest('footer');if(f){f.style.paddingTop='5px';f.style.paddingBottom='6px';f.style.lineHeight='1.35'}}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();setTimeout(go,800);})();
