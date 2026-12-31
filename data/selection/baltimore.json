@@ -1,0 +1,251 @@
+{
+ "source": "guide baltimore",
+ "manger": {
+  "du": "2026-12-31",
+  "au": "2027-02-28",
+  "Z": [
+   [
+    "Fells Point",
+    [
+     {
+      "n": "Thames Street Oyster House",
+      "a": "1728 Thames Street, Baltimore",
+      "d": {
+       "fr": "Huîtres de la baie de Chesapeake, crab cakes et lobster rolls dans une maison du port ; réservation conseillée.",
+       "en": "Chesapeake Bay oysters, crab cakes and lobster rolls in a waterfront house; booking advised.",
+       "nl": "Oesters uit de Chesapeake Bay, crab cakes en lobster rolls aan de haven; reserveren aangeraden.",
+       "de": "Austern aus der Chesapeake Bay, Crab Cakes und Lobster Rolls am Hafen; Reservierung empfohlen.",
+       "es": "Ostras de la bahía de Chesapeake, crab cakes y lobster rolls junto al puerto; se recomienda reservar."
+      },
+      "lat": 39.282161,
+      "lon": -76.59161
+     },
+     {
+      "n": "Ekiben",
+      "a": "1622 Eastern Avenue, Baltimore",
+      "d": {
+       "fr": "Cuisine asiatique fusion, brioches vapeur et poulet frit, dans un petit comptoir.",
+       "en": "Asian fusion, steamed buns and fried chicken at a small counter.",
+       "nl": "Aziatische fusion, gestoomde broodjes en gefrituurde kip aan een kleine toog.",
+       "de": "Asiatische Fusionsküche, gedämpfte Brötchen und Brathähnchen an einer kleinen Theke.",
+       "es": "Cocina asiática de fusión, bollos al vapor y pollo frito en una pequeña barra."
+      },
+      "lat": 39.285686,
+      "lon": -76.594552
+     }
+    ]
+   ],
+   [
+    "Harbor East",
+    [
+     {
+      "n": "Charleston",
+      "a": "1000 Lancaster Street, Baltimore",
+      "d": {
+       "fr": "Table gastronomique de la cheffe Cindy Wolf : cuisine du Sud et technique française, en menu dégustation.",
+       "en": "Chef Cindy Wolf's fine-dining table: Southern cooking with French technique, as a tasting menu.",
+       "nl": "Gastronomisch restaurant van chef Cindy Wolf: zuidelijke keuken met Franse techniek, als proefmenu.",
+       "de": "Gourmetrestaurant von Köchin Cindy Wolf: Südstaatenküche mit französischer Technik, als Degustationsmenü.",
+       "es": "Restaurante gastronómico de la chef Cindy Wolf: cocina del Sur con técnica francesa, en menú degustación."
+      },
+      "lat": 39.282551,
+      "lon": -76.599585
+     }
+    ]
+   ],
+   [
+    "Canton, Patterson Park",
+    [
+     {
+      "n": "Alma Cocina Latina",
+      "a": "2400 Boston Street, Baltimore",
+      "d": {
+       "fr": "Cuisine vénézuélienne du chef Héctor Romero, dans l'ancienne conserverie de Canton.",
+       "en": "Venezuelan cooking by chef Héctor Romero in Canton's old cannery.",
+       "nl": "Venezolaanse keuken van chef Héctor Romero in de oude conservenfabriek van Canton.",
+       "de": "Venezolanische Küche von Koch Héctor Romero in der alten Konservenfabrik von Canton.",
+       "es": "Cocina venezolana del chef Héctor Romero en la antigua conservera de Canton."
+      },
+      "lat": 39.281748,
+      "lon": -76.581656
+     }
+    ]
+   ],
+   [
+    "Station North, Bolton Hill",
+    [
+     {
+      "n": "Le Comptoir du Vin",
+      "a": "1729 Maryland Avenue, Baltimore",
+      "d": {
+       "fr": "Petit bistrot à vins : quelques plats écrits chaque jour à la craie.",
+       "en": "A small wine bistro with a handful of dishes chalked up daily.",
+       "nl": "Kleine wijnbistro met een paar gerechten, elke dag op het krijtbord.",
+       "de": "Kleines Weinbistro mit wenigen Gerichten, täglich auf der Kreidetafel.",
+       "es": "Pequeño bistró de vinos con unos pocos platos escritos cada día en la pizarra."
+      },
+      "lat": 39.309494,
+      "lon": -76.617581
+     }
+    ]
+   ],
+   [
+    "Charles Village, Remington",
+    [
+     {
+      "n": "Clavel",
+      "a": "225 West 23rd Street, Baltimore",
+      "d": {
+       "fr": "Taqueria et bar à mezcal de Remington.",
+       "en": "Taquería and mezcal bar in Remington.",
+       "nl": "Taquería en mezcalbar in Remington.",
+       "de": "Taquería und Mezcal-Bar in Remington.",
+       "es": "Taquería y bar de mezcal en Remington."
+      },
+      "lat": 39.315015,
+      "lon": -76.620453
+     }
+    ]
+   ],
+   [
+    "Mount Vernon",
+    [
+     {
+      "n": "The Prime Rib",
+      "a": "1101 North Calvert Street, Baltimore",
+      "d": {
+       "fr": "Grill historique ouvert en 1965 : viandes et fruits de mer dans un décor de club.",
+       "en": "Historic grill opened in 1965: steaks and seafood in a supper-club setting.",
+       "nl": "Historische grill uit 1965: vlees en zeevruchten in een clubdecor.",
+       "de": "Historischer Grill von 1965: Steaks und Meeresfrüchte im Clubambiente.",
+       "es": "Parrilla histórica abierta en 1965: carnes y mariscos en un ambiente de club."
+      },
+      "lat": 39.302737,
+      "lon": -76.612845
+     }
+    ]
+   ],
+   [
+    "Hampden, Woodberry, Roland Park",
+    [
+     {
+      "n": "Woodberry Tavern",
+      "a": "2010 Clipper Park Road, Baltimore",
+      "d": {
+       "fr": "Héritière de Woodberry Kitchen : produits des fermes et des pêcheurs de la Chesapeake, dans un ancien moulin.",
+       "en": "Heir to Woodberry Kitchen: produce from Chesapeake farms and watermen, in an old mill.",
+       "nl": "Opvolger van Woodberry Kitchen: producten van boeren en vissers uit de Chesapeake, in een oude molen.",
+       "de": "Nachfolger der Woodberry Kitchen: Produkte von Bauern und Fischern der Chesapeake, in einer alten Mühle.",
+       "es": "Heredero de Woodberry Kitchen: productos de granjas y pescadores de la Chesapeake, en un antiguo molino."
+      },
+      "lat": 39.331952,
+      "lon": -76.64573
+     },
+     {
+      "n": "Dylan's Oyster Cellar",
+      "a": "3601 Chestnut Avenue, Baltimore",
+      "d": {
+       "fr": "Bar à huîtres de Hampden : huîtres de la Chesapeake et des deux côtes.",
+       "en": "Hampden oyster bar: oysters from the Chesapeake and both coasts.",
+       "nl": "Oesterbar in Hampden: oesters uit de Chesapeake en van beide kusten.",
+       "de": "Austernbar in Hampden: Austern aus der Chesapeake und von beiden Küsten.",
+       "es": "Bar de ostras en Hampden: ostras de la Chesapeake y de ambas costas."
+      },
+      "lat": 39.331352,
+      "lon": -76.629148
+     },
+     {
+      "n": "Petit Louis Bistro",
+      "a": "4800 Roland Avenue, Baltimore",
+      "d": {
+       "fr": "Bistrot français de Roland Park.",
+       "en": "French bistro in Roland Park.",
+       "nl": "Franse bistro in Roland Park.",
+       "de": "Französisches Bistro in Roland Park.",
+       "es": "Bistró francés en Roland Park."
+      },
+      "lat": 39.350432,
+      "lon": -76.635652
+     }
+    ]
+   ],
+   [
+    "Downtown, Camden Yards",
+    [
+     {
+      "n": "Faidley's",
+      "a": "Lexington Market, 201 North Eutaw Street, Baltimore",
+      "d": {
+       "fr": "Comptoir historique du Lexington Market, pour les crab cakes du Maryland.",
+       "en": "Historic Lexington Market counter for Maryland crab cakes.",
+       "nl": "Historische toog in Lexington Market, voor de crab cakes uit Maryland.",
+       "de": "Historische Theke im Lexington Market, für Crab Cakes aus Maryland.",
+       "es": "Barra histórica del Lexington Market, para los crab cakes de Maryland."
+      },
+      "lat": 39.291683,
+      "lon": -76.620704
+     }
+    ]
+   ]
+  ]
+ },
+ "dormir": {
+  "mois": "2026-12",
+  "Z": [
+   [
+    "Mount Vernon",
+    [
+     {
+      "n": "The Ivy Hotel",
+      "a": "205 East Biddle Street, Baltimore",
+      "d": {
+       "fr": "Hôtel particulier du XIXe siècle devenu petit hôtel de luxe, avec spa et restaurant Magdalena. Deux Clés au Guide Michelin.",
+       "en": "A 19th-century mansion turned small luxury hotel, with a spa and the Magdalena restaurant. Two Keys in the Michelin Guide.",
+       "nl": "Negentiende-eeuws herenhuis, nu een klein luxehotel met spa en restaurant Magdalena. Twee Sleutels in de Michelin Gids.",
+       "de": "Herrenhaus aus dem 19. Jahrhundert, heute ein kleines Luxushotel mit Spa und Restaurant Magdalena. Zwei Schlüssel im Guide Michelin.",
+       "es": "Mansión del siglo XIX convertida en pequeño hotel de lujo, con spa y el restaurante Magdalena. Dos Llaves en la Guía Michelin."
+      },
+      "lat": 39.303361,
+      "lon": -76.613036
+     }
+    ]
+   ],
+   [
+    "Fells Point",
+    [
+     {
+      "n": "Sagamore Pendry",
+      "a": "1715 Thames Street, Baltimore",
+      "d": {
+       "fr": "Sur l'ancien Recreation Pier de Fells Point : chambres au décor marin discret, piscine face au port. Une Clé au Guide Michelin.",
+       "en": "On Fells Point's historic Recreation Pier: rooms with a light nautical touch and a pool facing the harbor. One Key in the Michelin Guide.",
+       "nl": "Op de historische Recreation Pier van Fells Point: kamers met een licht maritiem tintje en een zwembad aan de haven. Eén Sleutel in de Michelin Gids.",
+       "de": "Auf dem historischen Recreation Pier in Fells Point: Zimmer mit dezent maritimem Flair und Pool mit Hafenblick. Ein Schlüssel im Guide Michelin.",
+       "es": "En el histórico Recreation Pier de Fells Point: habitaciones con un toque marinero y piscina frente al puerto. Una Llave en la Guía Michelin."
+      },
+      "lat": 39.28111,
+      "lon": -76.591908
+     }
+    ]
+   ],
+   [
+    "Inner Harbor",
+    [
+     {
+      "n": "Kimpton Hotel Monaco",
+      "a": "2 North Charles Street, Baltimore",
+      "d": {
+       "fr": "L'ancien siège de la compagnie ferroviaire B&O (1906), escaliers de marbre et vitraux Tiffany, à deux rues du port. Sélection du Guide Michelin.",
+       "en": "The former B&O Railroad headquarters (1906), with marble staircases and Tiffany glass, two blocks from the harbor. In the Michelin Guide selection.",
+       "nl": "Het voormalige hoofdkantoor van spoorwegmaatschappij B&O (1906), met marmeren trappen en Tiffany-glas, twee straten van de haven. Selectie van de Michelin Gids.",
+       "de": "Der frühere Sitz der Eisenbahngesellschaft B&O (1906), mit Marmortreppen und Tiffany-Glas, zwei Straßen vom Hafen. Auswahl des Guide Michelin.",
+       "es": "La antigua sede del ferrocarril B&O (1906), con escaleras de mármol y vidrieras Tiffany, a dos calles del puerto. Selección de la Guía Michelin."
+      },
+      "lat": 39.28979,
+      "lon": -76.615558
+     }
+    ]
+   ]
+  ]
+ }
+}

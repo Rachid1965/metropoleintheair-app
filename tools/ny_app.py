@@ -8,7 +8,7 @@ from zoneinfo import ZoneInfo
 D = Path(__file__).resolve().parent.parent / 'data'
 TOUT = json.loads((D / 'guide' / 'trad.json').read_text('utf-8'))['TRAD']; STN = json.loads((D / 'guide' / 'st.json').read_text('utf-8'))['ST']
 # clé de l'appli : (édition du guide, fuseau, anglais d'Amérique, nom)
-APPS = {'nyc': ('newyork', 'America/New_York', True, 'NewYorkInTheAir'), 'london': ('londres', 'Europe/London', False, 'LondonInTheAir'), 'bruxelles': ('bruxelles', 'Europe/Brussels', False, 'BruxellesInTheAir')}
+APPS = {'nyc': ('newyork', 'America/New_York', True, 'NewYorkInTheAir'), 'london': ('londres', 'Europe/London', False, 'LondonInTheAir'), 'bruxelles': ('bruxelles', 'Europe/Brussels', False, 'BruxellesInTheAir'), 'baltimore': ('baltimore', 'America/New_York', True, 'BaltimoreInTheAir')}
 M = 'January February March April May June July August September October November December'.split(); RM = '|'.join(M)
 US = {'theatre': 'theater', 'theatres': 'theaters', 'centre': 'center', 'colour': 'color', 'colours': 'colors', 'programme': 'program', 'programmes': 'programs', 'neighbourhood': 'neighborhood', 'neighbourhoods': 'neighborhoods', 'organiser': 'organizer', 'organisers': 'organizers', 'jewellery': 'jewelry', 'favourite': 'favorite', 'favourites': 'favorites', 'travelling': 'traveling'}
 def us(s):  # anglais d'Amérique : dates (mois d'abord) et orthographe ; les noms propres (majuscule) ne changent pas
