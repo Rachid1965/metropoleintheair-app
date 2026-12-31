@@ -1,5 +1,5 @@
 {
-"maj": "2026-12-31T22:13+00:00",
+"maj": "2026-12-31T22:16+00:00",
 "events": [
 {
 "d": "2026-12-31",
@@ -11,6 +11,31 @@
 "type": "spec",
 "fam": 0,
 "fin": ""
+},
+{
+"d": "2026-12-31",
+"h": "13:00",
+"t": "Winter Art Break",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2026-12-31",
+"h": "20:00",
+"t": "Baltimore Rock Opera Society Presents: Beneath the Bay",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": "2027-01-01"
 },
 {
 "d": "2026-12-31",
@@ -145,6 +170,28 @@
 },
 {
 "d": "2027-01-02",
+"h": "10:00",
+"t": "Drop-in Art Making: Monument to a Memory",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-02",
+"h": "12:30",
+"t": "Conservation Window",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-02",
 "h": "18:00",
 "t": "Anthony David",
 "k": "bm_keystone",
@@ -156,11 +203,39 @@
 },
 {
 "d": "2027-01-03",
+"h": "13:30",
+"t": "B’more Yoyo Club",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-03",
 "h": "17:00",
 "t": "Force M.D.’s",
 "k": "bm_keystone",
 "lieu": "Keystone Korner Baltimore",
 "ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-06",
+"h": "18:00",
+"t": "Community Stitch Night | JAN 6, 2027",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
 "type": "spec",
 "fam": 0,
 "fin": ""
@@ -182,9 +257,45 @@
 {
 "d": "2027-01-06",
 "h": "19:00",
+"t": "FREE Intro to Improv | JAN 2027",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-06",
+"h": "19:00",
 "t": "Minh Vo",
 "k": "bm_keystone",
 "lieu": "Keystone Korner Baltimore",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-07",
+"h": "16:00",
+"t": "Teen Lab: Bookbinding",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-07",
+"h": "18:00",
+"t": "Make and Mingle: Places for Pollinators",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
 "ll": null,
 "type": "spec",
 "fam": 0,
@@ -203,11 +314,72 @@
 },
 {
 "d": "2027-01-08",
+"h": "10:00",
+"t": "Conservation Window",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-08",
 "h": "18:00",
 "t": "Delfeayo Marsalis & The Uptown Jazz Orchestra",
 "k": "bm_keystone",
 "lieu": "Keystone Korner Baltimore",
 "ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-09",
+"h": "12:00",
+"t": "Community Yoga",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-09",
+"h": "12:30",
+"t": "Conservation Window",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-09",
+"h": "13:00",
+"t": "Family Day: Dreams",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 1,
+"fin": ""
+},
+{
+"d": "2027-01-09",
+"h": "14:00",
+"t": "Baker Artist Peer Review | JAN 9, 2027",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
 "type": "spec",
 "fam": 0,
 "fin": ""
@@ -242,6 +414,20 @@
 },
 {
 "d": "2027-01-09",
+"h": "19:30",
+"t": "Rockaway Bound & Forsyth",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-09",
 "h": "21:00",
 "t": "Ottobar-lesque – Baltimore",
 "k": null,
@@ -262,6 +448,20 @@
 "lieu": "M&T Bank Stadium",
 "ll": null,
 "type": "sport",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-10",
+"h": "15:00",
+"t": "Boh Re Mi",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
 "fam": 0,
 "fin": ""
 },
@@ -307,6 +507,20 @@
 {
 "d": "2027-01-12",
 "h": "19:00",
+"t": "Burlesque Academy | JAN-MAR",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-12",
+"h": "19:00",
 "t": "Celebrating the Life and Legacy of Robert Shahid",
 "k": "bm_keystone",
 "lieu": "Keystone Korner Baltimore",
@@ -332,11 +546,36 @@
 {
 "d": "2027-01-13",
 "h": "19:00",
+"t": "Fundamentals of Improv – LEVEL 1 | JAN-FEB 2027",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-13",
+"h": "19:00",
 "t": "Julius Rodriguez",
 "k": "bm_keystone",
 "lieu": "Keystone Korner Baltimore",
 "ll": null,
 "type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-14",
+"h": "18:00",
+"t": "Express and Explore Tour: Birdwatching in the Galleries",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "atel",
 "fam": 0,
 "fin": ""
 },
@@ -349,6 +588,20 @@
 "ll": [
 39.275837,
 -76.627058
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-14",
+"h": "18:30",
+"t": "Learning to Live Fully: Introduction to Mindfulness Meditation",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
 ],
 "type": "spec",
 "fam": 0,
@@ -389,11 +642,36 @@
 },
 {
 "d": "2027-01-15",
+"h": "10:00",
+"t": "Conservation Window",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-15",
 "h": "18:00",
 "t": "Dwele",
 "k": "bm_keystone",
 "lieu": "Keystone Korner Baltimore",
 "ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-15",
+"h": "19:00",
+"t": "Elvis Birthday Fight Club",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
 "type": "spec",
 "fam": 0,
 "fin": ""
@@ -425,6 +703,42 @@
 },
 {
 "d": "2027-01-16",
+"h": "10:00",
+"t": "Drop-in Art Making: Monument to a Memory",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-16",
+"h": "12:00",
+"t": "Community Yoga",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-16",
+"h": "12:30",
+"t": "Conservation Window",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-16",
 "h": "14:00",
 "t": "Fundamentals of Improv Level 1: Multi-Week Class",
 "k": null,
@@ -439,11 +753,61 @@
 },
 {
 "d": "2027-01-16",
+"h": "15:00",
+"t": "Animal Conservation in Art and Action",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-16",
 "h": "18:00",
 "t": "Just Fine: The Ultimate Mary J. Blige Tribute",
 "k": "bm_keystone",
 "lieu": "Keystone Korner Baltimore",
 "ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-16",
+"h": "19:00",
+"t": "Elvis Birthday Fight Club",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-17",
+"h": "14:00",
+"t": "Curator Tour: Homeric Art in the Ancient Galleries",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "atel",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-17",
+"h": "17:00",
+"t": "Elvis Birthday Fight Club",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
 "type": "spec",
 "fam": 0,
 "fin": ""
@@ -486,6 +850,17 @@
 },
 {
 "d": "2027-01-21",
+"h": "18:00",
+"t": "Sketching Sessions",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-21",
 "h": "19:00",
 "t": "Cyrus Chestnut & Affirmation with Tim Green, Eric Kennedy & Obasi Akoto",
 "k": "bm_keystone",
@@ -511,11 +886,36 @@
 },
 {
 "d": "2027-01-22",
+"h": "10:00",
+"t": "Conservation Window",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-22",
 "h": "18:30",
 "t": "Candlelight: Peaky Blinders",
 "k": "bm_bma",
 "lieu": "Baltimore Museum of Art",
 "ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-22",
+"h": "19:00",
+"t": "Elvis Birthday Fight Club",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
 "type": "spec",
 "fam": 0,
 "fin": ""
@@ -567,6 +967,20 @@
 {
 "d": "2027-01-23",
 "h": "12:00",
+"t": "Community Yoga",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-23",
+"h": "12:00",
 "t": "Local Charm Expo: Baltimore Actvity Fair 2027",
 "k": null,
 "lieu": "Peabody Heights Brewery",
@@ -575,6 +989,42 @@
 -76.610413
 ],
 "type": "fete",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-23",
+"h": "12:30",
+"t": "Conservation Window",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-23",
+"h": "14:00",
+"t": "Curator Tour: <em>Luxury and Loss</em>",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "atel",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-23",
+"h": "17:00",
+"t": "Elvis Birthday Fight Club",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
 "fam": 0,
 "fin": ""
 },
@@ -652,11 +1102,39 @@
 },
 {
 "d": "2027-01-26",
+"h": "18:30",
+"t": "Heels Performance Class",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "atel",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-26",
 "h": "19:00",
 "t": "Bright Moments Jam Session",
 "k": "bm_keystone",
 "lieu": "Keystone Korner Baltimore",
 "ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-26",
+"h": "20:15",
+"t": "Burlesque 101 | 2027",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
 "type": "spec",
 "fam": 0,
 "fin": ""
@@ -685,10 +1163,32 @@
 },
 {
 "d": "2027-01-28",
+"h": "18:00",
+"t": "Art / Sound / Now with Mind on Fire",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-28",
 "h": "19:00",
 "t": "Lafayette Gilchrist with Carl Filipiak",
 "k": "bm_keystone",
 "lieu": "Keystone Korner Baltimore",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-29",
+"h": "10:00",
+"t": "Conservation Window",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
 "ll": null,
 "type": "spec",
 "fam": 0,
@@ -715,6 +1215,45 @@
 "k": "bm_bma",
 "lieu": "Baltimore Museum of Art",
 "ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-30",
+"h": "12:00",
+"t": "Community Yoga",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-30",
+"h": "12:30",
+"t": "Conservation Window",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-30",
+"h": "19:00",
+"t": "Baltimore Mandolin Orchestra",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
 "type": "spec",
 "fam": 0,
 "fin": ""
@@ -779,6 +1318,20 @@
 },
 {
 "d": "2027-02-03",
+"h": "18:00",
+"t": "Community Stitch Night | FEB 3, 2027",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-03",
 "h": "19:00",
 "t": "The Naptown Brass Band",
 "k": "bm_keystone",
@@ -795,6 +1348,53 @@
 "k": "bm_meyerhoff",
 "lieu": "Meyerhoff Symphony Hall",
 "ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-04",
+"h": "16:00",
+"t": "Teen Lab: Embroidery",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-04",
+"h": "16:30",
+"t": "Student Film Screening: Baltimore School for the Arts",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "cine",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-04",
+"h": "18:00",
+"t": "Make and Mingle: Vases to Honor",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-04",
+"h": "18:30",
+"t": "Belly Dance with Naimah Dances: Winter Series | FEB-MAR",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
 "type": "spec",
 "fam": 0,
 "fin": ""
@@ -836,6 +1436,31 @@
 "fin": ""
 },
 {
+"d": "2027-02-04",
+"h": "19:30",
+"t": "Crankie Fest | FEB 2027",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "fete",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-05",
+"h": "10:00",
+"t": "Conservation Window",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
 "d": "2027-02-05",
 "h": "18:00",
 "t": "80s R&B Queens Teena Marie/Stephanie Mills Tribute",
@@ -843,6 +1468,20 @@
 "lieu": "Keystone Korner Baltimore",
 "ll": null,
 "type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-05",
+"h": "19:30",
+"t": "Crankie Fest | FEB 2027",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "fete",
 "fam": 0,
 "fin": ""
 },
@@ -857,6 +1496,98 @@
 -76.619669
 ],
 "type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-05",
+"h": "",
+"t": "Tending",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": "2027-03-13"
+},
+{
+"d": "2027-02-06",
+"h": "10:00",
+"t": "Drop-in Art Making: Notes to the G.O.A.T.",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-06",
+"h": "12:00",
+"t": "Community Yoga",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-06",
+"h": "12:00",
+"t": "Kerplunk! Free Family Art Drop-In | Winter 2027",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 1,
+"fin": ""
+},
+{
+"d": "2027-02-06",
+"h": "12:30",
+"t": "Conservation Window",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-06",
+"h": "13:30",
+"t": "B’more Yoyo Club",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-06",
+"h": "14:00",
+"t": "Crankie Fest | FEB 2027",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "fete",
 "fam": 0,
 "fin": ""
 },
@@ -907,6 +1638,45 @@
 "lieu": "Meyerhoff Symphony Hall",
 "ll": null,
 "type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-07",
+"h": "13:00",
+"t": "All You Need Is Chocolate!",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-07",
+"h": "14:00",
+"t": "Crankie Fest | FEB 2027",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "fete",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-07",
+"h": "14:00",
+"t": "Curator Tour: Sacred and Secular Love in the Middle Ages",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "atel",
 "fam": 0,
 "fin": ""
 },
@@ -984,10 +1754,82 @@
 },
 {
 "d": "2027-02-11",
+"h": "13:00",
+"t": "Hearts for Art",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-11",
+"h": "18:00",
+"t": "Express and Explore Tour: Black History Month",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "atel",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-11",
+"h": "18:30",
+"t": "Belly Dance with Naimah Dances: Winter Series | FEB-MAR",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-11",
+"h": "18:30",
+"t": "Learning to Live Fully: Introduction to Mindfulness Meditation",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-11",
 "h": "19:00",
 "t": "Love & Sax ft. Isaac Parham, Eddie Baccus & more",
 "k": "bm_keystone",
 "lieu": "Keystone Korner Baltimore",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-12",
+"h": "10:00",
+"t": "Conservation Window",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-12",
+"h": "10:00",
+"t": "Hearts for Art",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
 "ll": null,
 "type": "spec",
 "fam": 0,
@@ -1014,6 +1856,20 @@
 "k": "bm_science",
 "lieu": "Maryland Science Center",
 "ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-12",
+"h": "19:00",
+"t": "Mortified Baltimore: Doomed Valentine’s",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
 "type": "spec",
 "fam": 0,
 "fin": ""
@@ -1047,12 +1903,137 @@
 "fin": ""
 },
 {
+"d": "2027-02-13",
+"h": "10:00",
+"t": "Drop-in Art Making: Notes to the G.O.A.T.",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-13",
+"h": "10:00",
+"t": "Hearts for Art",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-13",
+"h": "12:00",
+"t": "Community Yoga",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-13",
+"h": "12:00",
+"t": "Kerplunk! Free Family Art Drop-In | Winter 2027",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 1,
+"fin": ""
+},
+{
+"d": "2027-02-13",
+"h": "12:30",
+"t": "Conservation Window",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-13",
+"h": "15:30",
+"t": "Wondering & Wandering: Photo Workshop",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "atel",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-14",
+"h": "10:00",
+"t": "Hearts for Art",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-15",
+"h": "18:00",
+"t": "Love Songs of the Presidents: Dan Meyer Choir",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
 "d": "2027-02-16",
 "h": "19:00",
 "t": "B. Thompson",
 "k": "bm_keystone",
 "lieu": "Keystone Korner Baltimore",
 "ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-18",
+"h": "18:00",
+"t": "Sketching Sessions",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-18",
+"h": "18:30",
+"t": "Belly Dance with Naimah Dances: Winter Series | FEB-MAR",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
 "type": "spec",
 "fam": 0,
 "fin": ""
@@ -1084,6 +2065,31 @@
 },
 {
 "d": "2027-02-19",
+"h": "10:00",
+"t": "Conservation Window",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-19",
+"h": "19:30",
+"t": "Awkward Sex… and the City",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-19",
 "h": "20:00",
 "t": "Jo Koy: Koy Meets World Tour",
 "k": "bm_lyric",
@@ -1095,10 +2101,60 @@
 },
 {
 "d": "2027-02-20",
+"h": "10:00",
+"t": "Lunar New Year: Year of the Goat",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-20",
+"h": "12:00",
+"t": "Community Yoga",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-20",
 "h": "12:00",
 "t": "Jedi Academy",
 "k": "bm_science",
 "lieu": "Maryland Science Center",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-20",
+"h": "12:00",
+"t": "Kerplunk! Free Family Art Drop-In | Winter 2027",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 1,
+"fin": ""
+},
+{
+"d": "2027-02-20",
+"h": "12:30",
+"t": "Conservation Window",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
 "ll": null,
 "type": "spec",
 "fam": 0,
@@ -1134,6 +2190,20 @@
 },
 {
 "d": "2027-02-23",
+"h": "18:30",
+"t": "Heels Performance Class",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "atel",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-23",
 "h": "19:00",
 "t": "Ronnie Burrage & Holographic Principle",
 "k": "bm_keystone",
@@ -1150,6 +2220,20 @@
 "k": "bm_meyerhoff",
 "lieu": "Meyerhoff Symphony Hall",
 "ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-23",
+"h": "20:15",
+"t": "Burlesque 101 | 2027",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
 "type": "spec",
 "fam": 0,
 "fin": ""
@@ -1194,6 +2278,34 @@
 "fin": ""
 },
 {
+"d": "2027-02-25",
+"h": "18:30",
+"t": "Belly Dance with Naimah Dances: Winter Series | FEB-MAR",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-25",
+"h": "19:00",
+"t": "Heels Training Series | FEB – APR 2027",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
 "d": "2027-02-26",
 "h": "10:00",
 "t": "CIAA Tech Summit",
@@ -1209,6 +2321,17 @@
 },
 {
 "d": "2027-02-26",
+"h": "10:00",
+"t": "Conservation Window",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-26",
 "h": "11:00",
 "t": "CIAA Health & Wellness Summit",
 "k": null,
@@ -1216,6 +2339,20 @@
 "ll": [
 39.285189,
 -76.616151
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-26",
+"h": "19:00",
+"t": "Stoop Storytelling: DUMPED!",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
 ],
 "type": "spec",
 "fam": 0,
@@ -1252,6 +2389,20 @@
 {
 "d": "2027-02-27",
 "h": "12:00",
+"t": "Community Yoga",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-27",
+"h": "12:00",
 "t": "Cupid’s Undie Run",
 "k": null,
 "lieu": "The Admiral's Cup ",
@@ -1260,6 +2411,45 @@
 -76.593322
 ],
 "type": "sport",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-27",
+"h": "12:00",
+"t": "Kerplunk! Free Family Art Drop-In | Winter 2027",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 1,
+"fin": ""
+},
+{
+"d": "2027-02-27",
+"h": "12:30",
+"t": "Conservation Window",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-27",
+"h": "19:30",
+"t": "Viva Brasil",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
 "fam": 0,
 "fin": ""
 },
@@ -1289,6 +2479,70 @@
 "fin": ""
 },
 {
+"d": "2027-03-03",
+"h": "18:00",
+"t": "Community Stitch Night | MAR 3, 2027",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-04",
+"h": "16:00",
+"t": "Teen Lab: Weaving",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-04",
+"h": "18:00",
+"t": "Make and Mingle: Bookbinding",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-04",
+"h": "18:30",
+"t": "Belly Dance with Naimah Dances: Winter Series | FEB-MAR",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-04",
+"h": "19:30",
+"t": "Missy Raines & Allegheny",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
 "d": "2027-03-04",
 "h": "20:00",
 "t": "Don Omar – The Last King World Tour",
@@ -1300,6 +2554,67 @@
 "fin": ""
 },
 {
+"d": "2027-03-05",
+"h": "10:00",
+"t": "Conservation Window",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-06",
+"h": "10:00",
+"t": "Drop-in Art Making: Clay Exploration",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-06",
+"h": "12:00",
+"t": "Community Yoga",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-06",
+"h": "12:00",
+"t": "Kerplunk! Free Family Art Drop-In | Winter 2027",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 1,
+"fin": ""
+},
+{
+"d": "2027-03-06",
+"h": "12:30",
+"t": "Conservation Window",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
 "d": "2027-03-06",
 "h": "18:00",
 "t": "Staind – Baltimore, MD – Break The Cycle 25th Anniversary Tour",
@@ -1307,6 +2622,20 @@
 "lieu": "CFG Bank Arena",
 "ll": null,
 "type": "atel",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-06",
+"h": "19:30",
+"t": "Martin O’ Malley & Friends",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
 "fam": 0,
 "fin": ""
 },
@@ -1324,12 +2653,37 @@
 {
 "d": "2027-03-07",
 "h": "14:00",
+"t": "Curator Tour: Remarkable Tales of Survival from the Walters’ Bookshelves",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "atel",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-07",
+"h": "14:00",
 "t": "Music at Evergreen- Clarement Trio",
 "k": null,
 "lieu": "Evergreen Museum & Library",
 "ll": [
 39.349074,
 -76.620847
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-07",
+"h": "16:00",
+"t": "Tidewater",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
 ],
 "type": "spec",
 "fam": 0,
@@ -1390,6 +2744,45 @@
 },
 {
 "d": "2027-03-11",
+"h": "18:00",
+"t": "Express and Explore Tour: Women’s Work",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "atel",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-11",
+"h": "18:30",
+"t": "Belly Dance with Naimah Dances: Winter Series | FEB-MAR",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-11",
+"h": "18:30",
+"t": "Learning to Live Fully: Introduction to Mindfulness Meditation",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-11",
 "h": "19:00",
 "t": "MORBIKON with Ninth Realm, Necrosexual and Stellar Rot at Metro Baltimore",
 "k": null,
@@ -1404,6 +2797,31 @@
 },
 {
 "d": "2027-03-12",
+"h": "10:00",
+"t": "Conservation Window",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-12",
+"h": "15:30",
+"t": "Wondering & Wandering: Photo Workshop",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "atel",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-12",
 "h": "18:00",
 "t": "Closing Reception for Baltimore Clayworks Clay Biennial",
 "k": null,
@@ -1411,6 +2829,81 @@
 "ll": [
 39.36817,
 -76.653273
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-13",
+"h": "11:30",
+"t": "Clay in Motion Film Series: Wallace and Gromit Shorts",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "cine",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-13",
+"h": "12:00",
+"t": "Community Yoga",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-13",
+"h": "12:00",
+"t": "Kerplunk! Free Family Art Drop-In | Winter 2027",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 1,
+"fin": ""
+},
+{
+"d": "2027-03-13",
+"h": "12:30",
+"t": "Conservation Window",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-13",
+"h": "13:00",
+"t": "Family Day: Claymates",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 1,
+"fin": ""
+},
+{
+"d": "2027-03-13",
+"h": "13:30",
+"t": "B’more Yoyo Club",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
 ],
 "type": "spec",
 "fam": 0,
@@ -1434,6 +2927,20 @@
 "k": "bm_meyerhoff",
 "lieu": "Meyerhoff Symphony Hall",
 "ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-13",
+"h": "20:00",
+"t": "Synthwave Dance Party",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
 "type": "spec",
 "fam": 0,
 "fin": ""
@@ -1506,6 +3013,45 @@
 "fin": ""
 },
 {
+"d": "2027-03-17",
+"h": "19:00",
+"t": "Fundamentals of Improv – LEVEL 2 | MAR-APR 2027",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-18",
+"h": "18:00",
+"t": "Sketching Sessions",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-18",
+"h": "19:00",
+"t": "Lisa Cerbone",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
 "d": "2027-03-18",
 "h": "20:00",
 "t": "Jared Benjamin",
@@ -1521,10 +3067,71 @@
 },
 {
 "d": "2027-03-19",
+"h": "10:00",
+"t": "Conservation Window",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-19",
 "h": "20:00",
 "t": "Brit Floyd – Animals 50",
 "k": "bm_lyric",
 "lieu": "The Lyric",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-20",
+"h": "10:00",
+"t": "Drop-in Art Making: Clay Exploration",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-20",
+"h": "12:00",
+"t": "Community Yoga",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-20",
+"h": "12:00",
+"t": "Kerplunk! Free Family Art Drop-In | Winter 2027",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 1,
+"fin": ""
+},
+{
+"d": "2027-03-20",
+"h": "12:30",
+"t": "Conservation Window",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
 "ll": null,
 "type": "spec",
 "fam": 0,
@@ -1568,10 +3175,85 @@
 },
 {
 "d": "2027-03-26",
+"h": "10:00",
+"t": "Conservation Window",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-26",
+"h": "10:00",
+"t": "Spring Art Break",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-26",
+"h": "18:00",
+"t": "Shake, Stir, Sip: Spring Edition",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-26",
 "h": "19:00",
 "t": "Katt Williams Live – Baltimore, MD",
 "k": "bm_cfg",
 "lieu": "CFG Bank Arena",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-27",
+"h": "12:00",
+"t": "Community Yoga",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-27",
+"h": "12:00",
+"t": "Kerplunk! Free Family Art Drop-In | Winter 2027",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 1,
+"fin": ""
+},
+{
+"d": "2027-03-27",
+"h": "12:30",
+"t": "Conservation Window",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
 "ll": null,
 "type": "spec",
 "fam": 0,
@@ -1590,12 +3272,82 @@
 },
 {
 "d": "2027-03-29",
+"h": "08:30",
+"t": "Spring Break Camp 2027",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-29",
 "h": "15:05",
 "t": "Baseball : Orioles – Toronto Blue Jays",
 "k": "bm_camden",
 "lieu": "Oriole Park at Camden Yards",
 "ll": null,
 "type": "sport",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-30",
+"h": "08:30",
+"t": "Spring Break Camp 2027",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-30",
+"h": "18:30",
+"t": "Heels Performance Class",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "atel",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-30",
+"h": "20:15",
+"t": "Burlesque 101 | 2027",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-31",
+"h": "08:30",
+"t": "Spring Break Camp 2027",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
 "fam": 0,
 "fin": ""
 },
