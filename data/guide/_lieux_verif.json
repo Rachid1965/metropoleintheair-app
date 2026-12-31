@@ -3347,7 +3347,7 @@
     50.66681,
     3.10682
    ],
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "35 Rue de l'Herrengrie, Marcq-en-Barœul",
@@ -4326,7 +4326,7 @@
     50.72,
     3.15
    ],
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "1 2 3 soleil, Rue d'Austerlitz, Tourcoing",
@@ -15749,7 +15749,7 @@
     48.614,
     7.756
    ],
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "8 Rue de la Marne, Bischheim",
@@ -17383,12 +17383,11 @@
     43.621,
     1.48
    ],
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Allée Suzanne Deilhes-Sorano, Toulouse",
-   "sig": "O Club by Charleston|43.62100|1.48000",
-   "note": "30/12/2026 (18 h 13) : adresse officielle introuvable (Xceed et Nightflow sans adresse ; seule une page Mobypark évoque la route d'Agde, sans numéro sûr) : point inchangé"
+   "sig": "O Club by Charleston|43.62100|1.48000"
   },
   "t_downtown": {
    "nom": "Downtown Factory",
@@ -21457,7 +21456,7 @@
     43.3115,
     5.3905
    ],
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "19 Rue François Simon, Marseille",
@@ -21656,7 +21655,7 @@
     43.27,
     5.396
    ],
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "CEPAC Vélodrome, 3 Boulevard Michelet, Marseille",
@@ -21914,7 +21913,7 @@
     43.31943,
     5.40765
    ],
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "osm": [
     "Le Moulin de Mai",
     43.311122,
@@ -22729,7 +22728,7 @@
     43.694966,
     7.276602
    ],
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "osm": [
     "Promenade des Anglais",
     43.694245,
@@ -25851,7 +25850,7 @@
     40.453044,
     -3.688197
    ],
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Bernabéu, Acceso Parking, Madrid",
@@ -26205,7 +26204,7 @@
     40.4179,
     -3.73094
    ],
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "osm": [
     "Casa de Campo",
     40.425683,
@@ -26217,8 +26216,7 @@
    "score": 1.0,
    "etat": "à vérifier",
    "raison": "plusieurs lieux possibles",
-   "sig": "Casa de Campo (centre d'information et d'éducation à l'environnement)|40.41790|-3.73094",
-   "note": "30/12/2026 : centre situé « junto al embarcadero del lago » (planomato.com) ; aucune adresse ni point GPS publiés sur diario.madrid.es : point non changé"
+   "sig": "Casa de Campo (centre d'information et d'éducation à l'environnement)|40.41790|-3.73094"
   },
   "md_imprenta": {
    "nom": "Imprenta Municipal – Artes del Libro",
@@ -28346,7 +28344,7 @@
     51.0543,
     3.725
    ],
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Botermarkt, Gand",
@@ -28392,7 +28390,7 @@
     51.042378,
     3.727438
    ],
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Onze-Lieve-Vrouw Sint-Pieterskerk, Sint-Pietersplein, Gand",
@@ -29620,7 +29618,7 @@
     51.235246,
     4.39411
    ],
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "osm": [
     "Sint-Anna-Linkeroever",
     51.223661,
@@ -29661,7 +29659,7 @@
     51.089778,
     4.384297
    ],
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "osm": [
     "Boom De Schorre",
     51.089686,
