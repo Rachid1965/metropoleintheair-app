@@ -628,6 +628,24 @@
    "oranie",
    34.881789,
    -1.316699
+  ],
+  "dz_saada": [
+   "Salle Es-Saâda (cinéma), Oran",
+   "oranie",
+   35.702605,
+   -0.641867
+  ],
+  "dz_pcoran": [
+   "Palais de la culture et des arts d'Oran",
+   "oranie",
+   35.700334,
+   -0.647784
+  ],
+  "dz_bachtarzi": [
+   "Dar El Bachtarzi (basse Casbah)",
+   "alger",
+   36.784149,
+   3.060242
   ]
  },
  "E": [
@@ -644,6 +662,20 @@
    "",
    "“Les Scouts de la forêt”: show for children",
    "“Les Scouts de la forêt”: voorstelling voor kinderen"
+  ],
+  [
+   "2027-01-01",
+   "15:00",
+   "« La Fleur des souhaits » : spectacle pour enfants",
+   "dz_saada",
+   "",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "“La Fleur des souhaits”: show for children",
+   "“La Fleur des souhaits”: voorstelling voor kinderen"
   ],
   [
    "2027-01-01",
@@ -700,6 +732,34 @@
    "",
    "Chaâbi concert with Reda Laâlal and Amine Bouchala",
    "Chaâbi-concert met Reda Laâlal en Amine Bouchala"
+  ],
+  [
+   "2027-01-02",
+   "14:00",
+   "« La Danse d'espoir » : spectacle pour enfants",
+   "dz_saada",
+   "",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "“La Danse d'espoir”: show for children",
+   "“La Danse d'espoir”: voorstelling voor kinderen"
+  ],
+  [
+   "2027-01-02",
+   "16:00",
+   "Soirée andalouse avec Marwa Laraabi",
+   "dz_bachtarzi",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Andalusian evening with Marwa Laraabi",
+   "Andalusische avond met Marwa Laraabi"
   ],
   [
    "2027-01-02",
@@ -784,6 +844,20 @@
    "",
    "Lounis Aït Menguellet in concert for Yennayer 2977",
    "Lounis Aït Menguellet in concert voor Yennayer 2977"
+  ],
+  [
+   "2027-01-22",
+   "17:30",
+   "Concert Legends : soirée de concerts",
+   "dz_pcoran",
+   "1 000 DA",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Concert Legends: an evening of concerts",
+   "Concert Legends: concertavond"
   ]
  ],
  "K": [
