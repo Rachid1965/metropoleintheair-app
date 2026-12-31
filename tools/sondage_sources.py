@@ -5,9 +5,9 @@ import json, os, sys, urllib.request, datetime as dt
 UA = {'User-Agent': 'MetropoleInTheAir (contact@metropoleintheair.com)', 'Accept': 'application/json,text/calendar,*/*'}
 AUJ = dt.date.today().isoformat()
 def get(u):
-    with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=25) as r: return r.status, r.headers.get('content-type', ''), r.read(400000).decode('utf-8', 'replace')
+    with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=8) as r: return r.status, r.headers.get('content-type', ''), r.read(400000).decode('utf-8', 'replace')
 SITES = [x.strip() for x in os.environ.get('SITES', '').split(',') if x.strip()]
-for s in SITES:
+def sonde(s):
     base = s if s.startswith('http') else 'https://' + s
     res = []
     try:
@@ -32,4 +32,6 @@ for s in SITES:
             ns = [n for n in json.loads(b).get('namespaces', []) if any(w in n for w in ('event', 'tribe', 'calendar', 'mec', 'eo', 'ai1ec', 'tickets'))]
             res.append('WP ' + ','.join(ns))
     except Exception: pass
-    print('SONDE', s, '|', ' ; '.join(res) or 'rien')
+    print('SONDE', s, '|', ' ; '.join(res) or 'rien', flush=True)
+from concurrent.futures import ThreadPoolExecutor
+with ThreadPoolExecutor(12) as ex: list(ex.map(sonde, SITES))
