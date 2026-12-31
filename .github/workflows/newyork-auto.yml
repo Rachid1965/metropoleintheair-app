@@ -1,0 +1,31 @@
+name: New York, rendez-vous automatiques
+on:
+  push:
+    branches: [main]
+    paths: ['tools/live_newyork.py']
+  workflow_dispatch: {}
+  schedule:
+    - cron: '50 6 * * *'
+    - cron: '50 12 * * *'
+    - cron: '50 18 * * *'
+permissions: { contents: write }
+concurrency: { group: guide-build, cancel-in-progress: false }
+jobs:
+  newyork:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Lire les sources
+        run: python3 tools/live_newyork.py
+      - name: Refaire l'agenda de l'appli
+        run: python3 tools/ny_app.py
+      - name: Publication
+        run: |
+          git config user.name "MetropoleInTheAir"; git config user.email "contact@metropoleintheair.com"
+          git add data/live/nyc.json data/live/_auto_nyc.json data/live/_geo_nyc.json data/live/baltimore.json data/live/nyc.json data/live/london.json data/live/bruxelles.json
+          git diff --cached --quiet && echo "Rien de nouveau" && exit 0
+          git commit -m "New York automatique $(date -u +%F' '%H:%M)"
+          git pull --rebase -X theirs -q && git push

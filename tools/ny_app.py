@@ -45,8 +45,10 @@ def fabrique(cle, ed, fuseau, usa, nom):
                     la, lo = a['ll']; q = min(g['C'], key=lambda c: (g['C'][c][1] - la) ** 2 + (g['C'][c][2] - lo) ** 2)
                     g['P'][k] = [a['lieu'], q, la, lo]
             if (a['d'], k) in deja or (a['d'], a['t'].lower()) in deja_t: continue
-            t = a['t']; en = t.replace('Baseball : Orioles – ', 'Baseball: Orioles vs ')
-            pose(a['d'], a['h'], t, k, '', 0, a.get('fam', 0), a.get('type', 'spec'), a.get('fin', ''), '', en, en.replace('Baseball:', 'Honkbal:'))
+            t = a['t']; m = re.match(r'^(Baseball|Hockey NHL) : (.+?) – (.+)$', t)
+            en = ({'Baseball': 'Baseball: ', 'Hockey NHL': 'NHL hockey: '}[m[1]] + m[2] + ' vs ' + m[3]) if m else t
+            nl = ({'Baseball': 'Honkbal: ', 'Hockey NHL': 'IJshockey NHL: '}[m[1]] + m[2] + ' – ' + m[3]) if m else t
+            pose(a['d'], a['h'], t, k, '', a.get('g', 0), a.get('fam', 0), a.get('type', 'spec'), a.get('fin', ''), '', en, nl)
             deja.add((a['d'], k))
     for k in g['K']: pose(debut, '', k[0], k[1], k[3], k[4], k[5], k[6], k[8] or '2027-12-31', k[2])  # en continu
     for x in g['X']: pose(debut, '', x[0], x[1], '', 1 if 'gratuit' in x[0].lower() else 0, 0, 'expo', x[4] or '2027-12-31', '' if x[4] and ' · ' not in x[2] else x[2])
