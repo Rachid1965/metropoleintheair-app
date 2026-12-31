@@ -11,13 +11,19 @@ try{if((window.Capacitor&&Capacitor.isNativePlatform&&Capacitor.isNativePlatform
 /* profil « Je suis… » (attribut data-pt) : Habitant, Touriste, Noctambule */
 var H=document.documentElement,NOM={habitant:'Habitant',touriste:'Touriste',noctambule:'Noctambule'},prof=H.getAttribute('data-pt')||'',aProfil=s.hasAttribute('data-profils');
 function ev(a){if(NOM[prof])window._paq.push(['trackEvent','Profil',a,NOM[prof]])}
-function vue(){var q=window._paq;q.push(['setCustomUrl',location.origin+location.pathname]);q.push(['setDocumentTitle',(aProfil?(NOM[prof]||'Sans profil')+' · ':'')+mode]);q.push(['trackPageView']);if(aProfil)ev('Utilisé')}
+/* langue de l'appli (attribut lang de la page) */
+var LG={fr:'Français',en:'Anglais',nl:'Néerlandais',de:'Allemand',es:'Espagnol'};
+function lgx(){return LG[String(H.lang||'fr').slice(0,2)]||''}
+var langue='';
+function evL(a){if(langue)window._paq.push(['trackEvent','Langue',a,langue])}
+function vue(){langue=lgx();var q=window._paq;q.push(['setCustomUrl',location.origin+location.pathname]);q.push(['setDocumentTitle',(aProfil?(NOM[prof]||'Sans profil')+' · ':'')+mode]);q.push(['trackPageView']);if(aProfil)ev('Utilisé');evL('Utilisée')}
 function demarre(){if(lance||nous||lu())return;lance=true;var q=window._paq=window._paq||[];
  q.push(['disableCookies']);q.push(['setTrackerUrl',B+'matomo.php']);q.push(['setSiteId',site]);vue();
  var g=document.createElement('script');g.async=true;g.src=B+'matomo.js';document.head.appendChild(g);
  /* appli laissée ouverte : un retour après 30 minutes est une nouvelle visite */
  var parti=0;document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')parti=Date.now();else if(parti&&Date.now()-parti>18e5&&!lu()){parti=0;vue()}})}
 demarre();
+new MutationObserver(function(){var n=lgx();if(!n||n===langue)return;langue=n;if(lance&&!lu()){evL('Choisie');evL('Utilisée')}}).observe(H,{attributes:true,attributeFilter:['lang']});
 if(aProfil)new MutationObserver(function(){var n=H.getAttribute('data-pt')||'';if(!n||n===prof)return;prof=n;if(nous||lu())return;if(lance){ev('Choisi');ev('Utilisé')}
  try{window.goatcounter&&goatcounter.count&&goatcounter.count({path:'profil-'+n+'-'+(s.getAttribute('data-nom')||site),title:'Profil '+(NOM[n]||n),event:true})}catch(e){}}).observe(H,{attributes:true,attributeFilter:['data-pt']});
 /* Information et refus, dans la fenêtre « Infos et mentions » */
