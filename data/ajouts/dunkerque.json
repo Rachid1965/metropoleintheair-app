@@ -1890,5 +1890,24 @@
   "prix": "49 à 69 €",
   "enfants": false,
   "source": "spectable.com"
+ },
+ {
+  "d": "2027-01-21",
+  "h": "19:00",
+  "t": "Soirée LaLaLa : on chante tous ensemble, au profit de l'association Pour Audrey",
+  "en": "LaLaLa night: everyone sings together, in aid of the charity Pour Audrey",
+  "nl": "LaLaLa-avond: samen zingen ten voordele van de vereniging Pour Audrey",
+  "de": "LaLaLa-Abend: gemeinsam singen zugunsten des Vereins Pour Audrey",
+  "es": "Noche LaLaLa: todos a cantar juntos, a beneficio de la asociación Pour Audrey",
+  "lieu": "La Concorde, 281 chemin du Banc Vert",
+  "commune": "Dunkerque",
+  "key": "dunkerque",
+  "lat": 51.020131,
+  "lng": 2.33991,
+  "type": "spec",
+  "prix": "20 €",
+  "enfants": false,
+  "desc": "Accueil à 19 h, chant de 20 h 45 à 22 h 45. Une touche de rose est conseillée.",
+  "source": "soirees-lalala.fr"
  }
 ]
