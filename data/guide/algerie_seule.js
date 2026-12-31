@@ -189,7 +189,7 @@ setInterval(run,1500);document.addEventListener('change',function(e){if(e.target
  var vu=false;try{vu=sessionStorage.getItem('dzDoigt')==='1'}catch(e){}
  function doigt(){var on=document.documentElement.classList.contains('itaDZ'),d=document.getElementById('dzDoigt');
   if(!on||vu){if(d)d.remove();return}
-  var b=document.querySelector('#resG .rdc>button');if(!b||b.offsetHeight===0){return}
+  var b=document.querySelector('#resG .rdc>button');if(!b||b.offsetHeight===0)b=document.getElementById('dzRegBtn');if(!b||b.offsetHeight===0){return}
   if(!d){d=document.createElement('span');d.id='dzDoigt';d.textContent='👆';d.setAttribute('aria-hidden','true')}
   if(d.parentNode!==b)b.appendChild(d)}
  setInterval(doigt,1500);setTimeout(doigt,800);
@@ -198,4 +198,27 @@ setInterval(run,1500);document.addEventListener('change',function(e){if(e.target
   vu=true;try{sessionStorage.setItem('dzDoigt','1')}catch(x){}var d=document.getElementById('dzDoigt');if(d)d.remove();
   if(b.getAttribute('aria-expanded')==='true')return; /* on ouvre celle-ci : on ferme les autres juste après */
   setTimeout(function(){[].forEach.call(document.querySelectorAll('#resG .rdc>button[aria-expanded=true]'),function(o){if(o!==b)o.click()})},50)},true);
+})();
+
+/* 31/12/2026, 13 h 11 (Christophe) : « les différentes régions devraient être dans un menu déroulant, évitez de tout faire défiler » :
+   les fenêtres (régions, types ou moments selon « Ranger par ») sont rangées dans un seul menu, fermé à l'arrivée. */
+(function(){
+ var T={fr:{zone:'Les régions',ty:'Les types',h:'Les moments'},en:{zone:'Regions',ty:'Types',h:'Times of day'},nl:{zone:'De regio\'s',ty:'Soorten',h:'Momenten'},de:{zone:'Die Regionen',ty:'Arten',h:'Tageszeiten'},es:{zone:'Las regiones',ty:'Los tipos',h:'Los momentos'}};
+ var IC={zone:'🗺️',ty:'🏷️',h:'🕒'},ouvert=false;
+ var st=document.createElement('style');st.textContent=
+  "#dzRegBtn{display:none}html.itaDZ #dzRegBtn{display:flex;align-items:center;gap:10px;width:100%;box-sizing:border-box;margin:6px 0 8px;padding:13px 16px;border-radius:14px;border:1px solid rgba(233,196,106,.55);background:rgba(233,196,106,.12);color:#f5ecd6;font:600 17px Gelasio,Georgia,serif;cursor:pointer;position:relative;text-align:left}"+
+  "#dzRegBtn b{margin-left:auto;background:#e9c46a;color:#0b1d3a;border-radius:12px;padding:1px 9px;font:700 13px system-ui,sans-serif}#dzRegBtn .ch{transition:transform .2s;font-size:14px}#dzRegBtn[aria-expanded=true] .ch{transform:rotate(180deg)}"+
+  "html.itaDZ #resG:not(.dzRegOuvert) .rdg{display:none!important}";
+ document.head.appendChild(st);
+ function lgx(){var q=(document.documentElement.lang||'fr').slice(0,2);return T[q]?q:'fr'}
+ function mode(){var b=document.querySelector('#resG .rdh button[aria-pressed=true]');return b&&IC[b.dataset.d]?b.dataset.d:'zone'}
+ function run(){var g=document.getElementById('resG');if(!g||!document.documentElement.classList.contains('itaDZ'))return;
+  var r=g.querySelector('.rdg'),b=document.getElementById('dzRegBtn');if(!r){if(b)b.remove();return}
+  if(!b){b=document.createElement('button');b.type='button';b.id='dzRegBtn';b.addEventListener('click',function(){ouvert=!ouvert;run()})}
+  if(b.nextElementSibling!==r)r.parentNode.insertBefore(b,r);
+  var m=mode(),n=r.querySelectorAll('.rdc').length,h='<span aria-hidden="true">'+IC[m]+'</span><span>'+T[lgx()][m]+'</span><b>'+n+'</b><span class="ch" aria-hidden="true">▾</span>';
+  if(b.dataset.h!==h){var d=document.getElementById('dzDoigt'),dd=d&&d.parentNode===b;b.innerHTML=h;b.dataset.h=h;if(dd)b.appendChild(d)}
+  b.setAttribute('aria-expanded',String(ouvert));g.classList.toggle('dzRegOuvert',ouvert)}
+ new MutationObserver(function(){if(document.documentElement.classList.contains('itaDZ'))run()}).observe(document.documentElement,{childList:true,subtree:true});
+ setInterval(run,1500);setTimeout(run,300);
 })();
