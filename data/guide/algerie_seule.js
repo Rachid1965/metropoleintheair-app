@@ -5,7 +5,7 @@
 (function(){
 if(window.itaDZ)return;window.itaDZ=1;
 var st=document.createElement('style');
-st.textContent='html.itaDZ #itaFam,html.itaDZ #metH,html.itaDZ #mets .cptT,html.itaDZ #acc2N,html.itaDZ #odr-app,html.itaDZ #recherche #cnt,html.itaDZ #recherche .itaDZno{display:none!important}html.itaDZ #manger.sec.alg>h2 button[data-dzs]::before{content:attr(data-dzs)!important}';
+st.textContent='html.itaDZ #itaFam,html.itaDZ #metH,html.itaDZ #mets .cptT,html.itaDZ #acc2N,html.itaDZ #odr-app,html.itaDZ #recherche #cnt,html.itaDZ #recherche .itaDZno{display:none!important}html.itaDZ #manger.sec.alg>h2 button[data-dzs]::before{content:attr(data-dzs)!important}#dzSel{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 4px}#dzSel button{flex:1 1 45%;padding:10px 12px;border-radius:999px;border:1.5px solid #e8c36a;background:transparent;color:#f4ead2;font:600 15px/1.2 Inter,system-ui,sans-serif;cursor:pointer}#dzSel button b{margin-left:6px;opacity:.8;font-weight:700}#dzSel button[aria-pressed=true]{background:#e8c36a;color:#10204a}html.dzN #res li:not([data-dzn]),html.dzN #cont li:not([data-dzn]),html.dzN #days li:not([data-dzn]),html.dzN #temps-forts li,html.dzA #res li[data-dzn],html.dzA #cont li[data-dzn],html.dzA #days li[data-dzn]{display:none!important}';
 document.head.appendChild(st);
 function cur(){var b=document.querySelector('#mets .eg button[data-m][aria-pressed=true]');if(b)return b.dataset.m;
  try{return new URLSearchParams(location.search).get('m')||''}catch(e){return ''}}
@@ -24,7 +24,28 @@ function dz(on){var l=lg();
  var c=document.getElementById('fll');if(c){var lb=c.closest('label');if(lb&&lb.classList.contains('itaDZno')!==on)lb.classList.toggle('itaDZno',on)}
  var bt=document.querySelector('#manger h2 button');if(bt&&bt.getAttribute('data-dzs')!==MG[l])bt.setAttribute('data-dzs',MG[l]);
 }
-function run(){var m=cur(),on=m==='algerie';try{dz(on)}catch(e){}if(document.documentElement.classList.contains('itaDZ')!==on)document.documentElement.classList.toggle('itaDZ',on);/* nom du haut : AlgérieInTheAir (Christophe, 31/12, 9 h) */var b=document.querySelector('#logo-app b');if(b){var t=m==='algerie'?'Algérie':'Metropole';if(b.textContent!==t)b.textContent=t}var dt=m==='algerie'?"AlgérieInTheAir – l'air du temps en Algérie":null;if(dt&&document.title!==dt){window.itaT0=window.itaT0||document.title;document.title=dt}else if(!dt&&window.itaT0&&document.title!==window.itaT0)document.title=window.itaT0}
+/* 31/12/2026, 9 h 58 (Christophe) : sélecteur « Nature et balades » / « Visites et activités » sous la carte Algérie,
+   qui trie les listes (recherche, événements en cours, agenda, temps forts) ; compteur de la carte = tout ce qu'il y a à découvrir. */
+var SEL={fr:['🌿 Nature et balades','🏛️ Visites et activités','à découvrir'],en:['🌿 Nature and walks','🏛️ Sights and activities','to discover'],
+ nl:['🌿 Natuur en wandelingen','🏛️ Bezienswaardigheden en activiteiten','te ontdekken'],de:['🌿 Natur und Wanderungen','🏛️ Sehenswertes und Aktivitäten','zu entdecken'],
+ es:['🌿 Naturaleza y paseos','🏛️ Visitas y actividades','por descubrir']};
+var NATRE=/Nature et découverte|Nature and discovery|Natuur en ontdekking|Natur und Entdeckung|Naturaleza y descubrimiento/;
+var NB=null;
+function cnt(){if(NB||!window.fetch)return;NB={n:0,a:0,t:0};fetch('/data/guide/algerie.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(j){var n=0;(j.K||[]).forEach(function(k){if(/^Nature et découverte/.test(k[0]))n++});NB={n:n,a:(j.K||[]).length-n+(j.TF||[]).length+(j.E||[]).length,t:(j.K||[]).length+(j.TF||[]).length+(j.E||[]).length};run()}).catch(function(){NB=null})}
+function mode(){try{return sessionStorage.getItem('dzMode')||''}catch(e){return window.dzM||''}}
+function setMode(v){try{sessionStorage.setItem('dzMode',v)}catch(e){window.dzM=v}run()}
+function sel(on){var l=lg(),T=SEL[l],m=mode(),x=document.getElementById('dzSel'),eg=document.getElementById('mets');
+ var h=document.documentElement;if(h.classList.contains('dzN')!==(on&&m==='n'))h.classList.toggle('dzN',on&&m==='n');if(h.classList.contains('dzA')!==(on&&m==='a'))h.classList.toggle('dzA',on&&m==='a');
+ if(!on){if(x)x.style.display='none';return}
+ cnt();if(!eg)return;
+ if(!x){x=document.createElement('div');x.id='dzSel';x.setAttribute('role','group');x.innerHTML='<button type="button" data-v="n"></button><button type="button" data-v="a"></button>';
+  x.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;e.stopPropagation();setMode(mode()===b.dataset.v?'':b.dataset.v)});}
+ if(x.previousElementSibling!==eg)eg.insertAdjacentElement('afterend',x);x.style.display='';
+ var bs=x.querySelectorAll('button');[['n',0],['a',1]].forEach(function(p,i){var b=bs[i],c=NB&&NB.t?(p[0]==='n'?NB.n:NB.a):'',html=T[p[1]]+(c!==''?'<b>'+c+'</b>':'');if(b.innerHTML!==html)b.innerHTML=html;var pr=String(m===p[0]);if(b.getAttribute('aria-pressed')!==pr)b.setAttribute('aria-pressed',pr)});
+ var cp=document.querySelector('#mets button[data-m=algerie] .cptN');if(cp&&NB&&NB.t){var t=NB.t+' '+T[2];if(cp.textContent!==t)cp.textContent=t}
+ document.querySelectorAll('#res li,#cont li,#days li,#temps-forts li').forEach(function(li){var nat=NATRE.test(li.textContent);if(nat!==li.hasAttribute('data-dzn')){if(nat)li.setAttribute('data-dzn','');else li.removeAttribute('data-dzn')}});
+}
+function run(){var m=cur(),on=m==='algerie';try{dz(on)}catch(e){}try{sel(on)}catch(e){}if(document.documentElement.classList.contains('itaDZ')!==on)document.documentElement.classList.toggle('itaDZ',on);/* nom du haut : AlgérieInTheAir (Christophe, 31/12, 9 h) */var b=document.querySelector('#logo-app b');if(b){var t=m==='algerie'?'Algérie':'Metropole';if(b.textContent!==t)b.textContent=t}var dt=m==='algerie'?"AlgérieInTheAir – l'air du temps en Algérie":null;if(dt&&document.title!==dt){window.itaT0=window.itaT0||document.title;document.title=dt}else if(!dt&&window.itaT0&&document.title!==window.itaT0)document.title=window.itaT0}
 run();new MutationObserver(run).observe(document.body,{childList:true,subtree:true});new MutationObserver(run).observe(document.documentElement,{subtree:true,attributes:true,attributeFilter:['aria-pressed']});
 setInterval(run,1500);
 })();
