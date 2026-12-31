@@ -41,6 +41,7 @@ s = rep(s, 'href="favicon-32.png"', 'href="/algerie/favicon-32.png"')
 s = s.replace('apple-touch-icon.png', '/algerie/apple-touch-icon.png')
 s = rep(s, '<meta name="apple-mobile-web-app-title" content="InTheAir">', '<meta name="apple-mobile-web-app-title" content="AlgérieInTheAir">')
 s = rep(s, "navigator.serviceWorker.register('sw.js')", "navigator.serviceWorker.register('/algerie/sw.js',{scope:'/algerie/'})")
+s = re.sub(r'<script defer src="[^"]*/data/mesure\.js[^>]*></script>', '', s)  # mesure Matomo propre à MetropoleInTheAir
 s = rep(s, "'ita-inst-x'", "'ita-inst-x-dz'", 2)
 # invitation à installer : nom de l'appli
 s = re.sub(r'(var TX=\{.*?\};)', lambda m: m.group(1).replace('MetropoleInTheAir', 'AlgérieInTheAir'), s, count=1, flags=re.S)

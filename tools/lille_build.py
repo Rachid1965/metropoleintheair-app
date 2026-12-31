@@ -109,6 +109,7 @@ p = rep(p, 'r[7],r[8]||1,', 'r[7],r[8]===0?0:(r[8]||1),')  # ajouts vérifiés �
 p = rep(p, "&&(pr(t)||r[7]!=='cine'&&MT2(t,r)))", "&&(pr(t)||r[7]!=='cine'&&MT2(t,r))&&!(t[3]===0&&r[8]===0&&t[2]!==r[1]))")
 for f in ('guide-data.js', 'haut.js', 'recherche_haut.js', 'recherche_tout.js', 'jour_nuit.js', 'jour_ville.js'):  # numéro de version : un fichier modifié n'est jamais repris du cache
     p = rep(p, f'src="{f}"', f'src="{f}?v={hashlib.sha1((O / f).read_bytes()).hexdigest()[:8]}"')
+p = rep(p, 'data-site="2" data-nom="metropole" data-guide="villes"', 'data-site="3" data-nom="lille" data-guide="lille"')  # mesure Matomo : site propre à Lille
 (O / 'index.html').write_text(p, encoding='utf-8')
 m = json.loads(lire('manifest.json')); m.update(name='MetropoleInTheAir-Lille', short_name='InTheAir-Lille', description='Les sorties de la métropole lilloise', theme_color='#7a1633', id='/lille/')
 (O / 'manifest.json').write_text(json.dumps(m, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
