@@ -31264,6 +31264,815 @@
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Assekrem, Tamanrasset",
    "sig": "Assekrem|23.26219|5.63129"
+  },
+  "dz_rais": {
+   "nom": "Palais des Raïs (Bastion 23)",
+   "quartier": "alger",
+   "point": [
+    36.788287,
+    3.064063
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Palais Côtier du Raïs",
+    36.788287,
+    3.064063,
+    "photon",
+    "Casbah"
+   ],
+   "ecart_m": 0,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Palais des Raïs (Bastion 23)|36.78829|3.06406"
+  },
+  "dz_beauxarts": {
+   "nom": "Musée national des Beaux-Arts d'Alger",
+   "quartier": "alger",
+   "point": [
+    36.746018,
+    3.072404
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Musée des Beaux-Arts",
+    36.746018,
+    3.072404,
+    "photon",
+    "Alger"
+   ],
+   "ecart_m": 0,
+   "score": 0.6,
+   "etat": "ok",
+   "sig": "Musée national des Beaux-Arts d'Alger|36.74602|3.07240"
+  },
+  "dz_ketchaoua": {
+   "nom": "Mosquée Ketchaoua",
+   "quartier": "alger",
+   "point": [
+    36.785095,
+    3.060743
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Mosquée Ketchaoua",
+    36.785095,
+    3.060743,
+    "photon",
+    "Casbah"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Mosquée Ketchaoua|36.78509|3.06074"
+  },
+  "dz_grandeposte": {
+   "nom": "Grande Poste d'Alger",
+   "quartier": "alger",
+   "point": [
+    36.772712,
+    3.060789
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "La Grande Poste d'Alger",
+    36.773077,
+    3.059579,
+    "photon",
+    "Alger"
+   ],
+   "ecart_m": 115,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Grande Poste d'Alger|36.77271|3.06079"
+  },
+  "dz_antiquites": {
+   "nom": "Musée national des Antiquités et des Arts islamiques",
+   "quartier": "alger",
+   "point": [
+    36.76169,
+    3.045958
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Musée national des antiquités et des arts islamiques",
+    36.76169,
+    3.045958,
+    "photon",
+    "Alger"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Musée national des Antiquités et des Arts islamiques|36.76169|3.04596"
+  },
+  "dz_tombeau": {
+   "nom": "Mausolée royal de Maurétanie (Tombeau de la Chrétienne)",
+   "quartier": "alger",
+   "point": [
+    36.574956,
+    2.552793
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Mausolée Royal de Maurétanie, Route de la mausolée, Sidi Rached",
+   "sig": "Mausolée royal de Maurétanie (Tombeau de la Chrétienne)|36.57496|2.55279"
+  },
+  "dz_cherchell": {
+   "nom": "Cherchell",
+   "quartier": "alger",
+   "point": [
+    36.607502,
+    2.190198
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Cherchell, Daïra Cherchell",
+   "sig": "Cherchell|36.60750|2.19020"
+  },
+  "dz_palaisoran": {
+   "nom": "Palais du Bey d'Oran",
+   "quartier": "oranie",
+   "point": [
+    35.705635,
+    -0.648875
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Palais du Bey, Rue Meftah Kouider, Oran",
+   "sig": "Palais du Bey d'Oran|35.70564|-0.64887"
+  },
+  "dz_andalouses": {
+   "nom": "Les Andalouses",
+   "quartier": "oranie",
+   "point": [
+    35.705067,
+    -0.896909
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Les Andalouses, El Ançor",
+   "sig": "Les Andalouses|35.70507|-0.89691"
+  },
+  "dz_boumediene": {
+   "nom": "Sidi Boumediene (El Eubbad)",
+   "quartier": "oranie",
+   "point": [
+    34.879463,
+    -1.289395
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Sidi Boumediene",
+    35.338469,
+    -0.888869,
+    "photon",
+    "Daïra Ain El Arbaa"
+   ],
+   "ecart_m": 62709,
+   "score": 1.0,
+   "etat": "à vérifier",
+   "raison": "plusieurs lieux possibles",
+   "sig": "Sidi Boumediene (El Eubbad)|34.87946|-1.28940"
+  },
+  "dz_mechouar": {
+   "nom": "Le Méchouar de Tlemcen",
+   "quartier": "oranie",
+   "point": [
+    34.880497,
+    -1.309438
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Mosquée d'El Mechouar, Rue Commandant Ferradj, Tlemcen",
+   "sig": "Le Méchouar de Tlemcen|34.88050|-1.30944"
+  },
+  "dz_beniadd": {
+   "nom": "Grottes de Beni Add",
+   "quartier": "oranie",
+   "point": [
+    34.885467,
+    -1.203359
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Aïn Fezza, Daïra Chetouane",
+   "sig": "Grottes de Beni Add|34.88547|-1.20336"
+  },
+  "dz_lallasetti": {
+   "nom": "Plateau de Lalla Setti",
+   "quartier": "oranie",
+   "point": [
+    34.868125,
+    -1.318767
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Plateau de Lalla Setti, Tlemcen",
+   "sig": "Plateau de Lalla Setti|34.86812|-1.31877"
+  },
+  "dz_nedroma": {
+   "nom": "Nedroma",
+   "quartier": "oranie",
+   "point": [
+    35.01076,
+    -1.74805
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Nedroma, Daïra Nedroma",
+   "sig": "Nedroma|35.01076|-1.74805"
+  },
+  "dz_mosta": {
+   "nom": "Mostaganem",
+   "quartier": "oranie",
+   "point": [
+    35.928808,
+    0.089978
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Mostaganem, Daïra Mostaganem",
+   "sig": "Mostaganem|35.92881|0.08998"
+  },
+  "dz_casbahbejaia": {
+   "nom": "Casbah de Béjaïa",
+   "quartier": "kabylie",
+   "point": [
+    36.751322,
+    5.083797
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Casbah de Béjaïa",
+    36.751322,
+    5.083797,
+    "photon",
+    "Béjaïa"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Casbah de Béjaïa|36.75132|5.08380"
+  },
+  "dz_kherrata": {
+   "nom": "Gorges de Kherrata",
+   "quartier": "kabylie",
+   "point": [
+    36.493626,
+    5.277104
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Kherrata, Daïra Kherrata",
+   "sig": "Gorges de Kherrata|36.49363|5.27710"
+  },
+  "dz_grottesjijel": {
+   "nom": "Grottes merveilleuses de Jijel",
+   "quartier": "kabylie",
+   "point": [
+    36.69309,
+    5.523605
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "La Grotte Merveilleuse, Ziama Mansouriah",
+   "sig": "Grottes merveilleuses de Jijel|36.69309|5.52360"
+  },
+  "dz_tigzirt": {
+   "nom": "Tigzirt",
+   "quartier": "kabylie",
+   "point": [
+    36.892661,
+    4.126179
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Tigzirt, Daïra Tigzirt",
+   "sig": "Tigzirt|36.89266|4.12618"
+  },
+  "dz_azeffoun": {
+   "nom": "Azeffoun",
+   "quartier": "kabylie",
+   "point": [
+    36.893073,
+    4.420392
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Azeffoun, Daïra Azeffoun",
+   "sig": "Azeffoun|36.89307|4.42039"
+  },
+  "dz_athyenni": {
+   "nom": "Ath Yenni",
+   "quartier": "kabylie",
+   "point": [
+    36.582945,
+    4.196474
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Aït Yenni, Daïra Beni Yenni",
+   "sig": "Ath Yenni|36.58295|4.19647"
+  },
+  "dz_tikjda": {
+   "nom": "Tikjda",
+   "quartier": "kabylie",
+   "point": [
+    36.447799,
+    4.1259
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Tikjda, El Asnam",
+   "sig": "Tikjda|36.44780|4.12590"
+  },
+  "dz_sidirached": {
+   "nom": "Pont Sidi Rached",
+   "quartier": "est",
+   "point": [
+    36.363156,
+    6.612256
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Pont de Sidi Rached, Avenue Zaabane, Constantine",
+   "sig": "Pont Sidi Rached|36.36316|6.61226"
+  },
+  "dz_emir": {
+   "nom": "Mosquée Émir-Abdelkader",
+   "quartier": "est",
+   "point": [
+    36.346841,
+    6.603319
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Mosquée Emir Abdelkader, Rue Ernesto Che Guevara, Constantine",
+   "sig": "Mosquée Émir-Abdelkader|36.34684|6.60332"
+  },
+  "dz_tiddis": {
+   "nom": "Tiddis",
+   "quartier": "est",
+   "point": [
+    36.475502,
+    6.496201
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Tiddis, Beni Hamidene",
+   "sig": "Tiddis|36.47550|6.49620"
+  },
+  "dz_augustin": {
+   "nom": "Basilique Saint-Augustin",
+   "quartier": "est",
+   "point": [
+    36.881923,
+    7.744737
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Basilique Saint-Augustin, Route de la maison des personne âgées et de la basilique Saint-Augustin, Annaba",
+   "sig": "Basilique Saint-Augustin|36.88192|7.74474"
+  },
+  "dz_guelma": {
+   "nom": "Théâtre romain de Guelma",
+   "quartier": "est",
+   "point": [
+    36.467211,
+    7.430192
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Théatre Romain, Rue Mouhamed Debabi, Guelma",
+   "sig": "Théâtre romain de Guelma|36.46721|7.43019"
+  },
+  "dz_maskhoutine": {
+   "nom": "Hammam Debagh (Maskhoutine)",
+   "quartier": "est",
+   "point": [
+    36.460265,
+    7.267695
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Daïra Hammam Debagh",
+    36.532305,
+    7.188047,
+    "photon",
+    ""
+   ],
+   "ecart_m": 10717,
+   "score": 0.67,
+   "etat": "à vérifier",
+   "raison": "écart de plus de 3 km",
+   "sig": "Hammam Debagh (Maskhoutine)|36.46026|7.26769"
+  },
+  "dz_madaure": {
+   "nom": "Madaure (M'Daourouch)",
+   "quartier": "est",
+   "point": [
+    36.077309,
+    7.821238
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "M'Daourouch, daïra M'Daourouch",
+   "sig": "Madaure (M'Daourouch)|36.07731|7.82124"
+  },
+  "dz_khamissa": {
+   "nom": "Khamissa",
+   "quartier": "est",
+   "point": [
+    36.193689,
+    7.655956
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Ancient Roman theater in Khamissa, Hanancha",
+   "sig": "Khamissa|36.19369|7.65596"
+  },
+  "dz_ghoufi": {
+   "nom": "Balcons de Ghoufi",
+   "quartier": "aures",
+   "point": [
+    35.059359,
+    6.168087
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Ghoufi, Ghassira",
+   "sig": "Balcons de Ghoufi|35.05936|6.16809"
+  },
+  "dz_medghassen": {
+   "nom": "Medracen (Imedghassen)",
+   "quartier": "aures",
+   "point": [
+    35.707062,
+    6.433734
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Medracen",
+    35.707062,
+    6.433734,
+    "photon",
+    "Boumia"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Medracen (Imedghassen)|35.70706|6.43373"
+  },
+  "dz_lambese": {
+   "nom": "Lambèse (Tazoult)",
+   "quartier": "aures",
+   "point": [
+    35.486009,
+    6.25361
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Tazoult",
+    35.486009,
+    6.25361,
+    "photon",
+    "Daïra de Tazoult"
+   ],
+   "ecart_m": 0,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Lambèse (Tazoult)|35.48601|6.25361"
+  },
+  "dz_kantara": {
+   "nom": "El Kantara",
+   "quartier": "aures",
+   "point": [
+    35.225678,
+    5.710295
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "EL KANTARA, El Kantara",
+   "sig": "El Kantara|35.22568|5.71030"
+  },
+  "dz_biskra": {
+   "nom": "Biskra et ses palmeraies",
+   "quartier": "aures",
+   "point": [
+    34.850882,
+    5.729074
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Biskra, Daïra Biskra",
+   "sig": "Biskra et ses palmeraies|34.85088|5.72907"
+  },
+  "dz_sidiokba": {
+   "nom": "Mosquée de Sidi Okba",
+   "quartier": "aures",
+   "point": [
+    34.749761,
+    5.910785
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Sidi Okba, Daïra Sidi Okba",
+   "sig": "Mosquée de Sidi Okba|34.74976|5.91078"
+  },
+  "dz_ainfouara": {
+   "nom": "Aïn El Fouara (Sétif)",
+   "quartier": "hautsplateaux",
+   "point": [
+    36.189391,
+    5.404881
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Fontaine d'Aïn El Fouara, Rue Abane Remdane, Sétif",
+   "sig": "Aïn El Fouara (Sétif)|36.18939|5.40488"
+  },
+  "dz_boussaada": {
+   "nom": "Bou Saâda",
+   "quartier": "hautsplateaux",
+   "point": [
+    35.213312,
+    4.18097
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Bou Saâda, Daïra Bou Sâada",
+   "sig": "Bou Saâda|35.21331|4.18097"
+  },
+  "dz_dinet": {
+   "nom": "Musée national Nasr-Eddine-Dinet",
+   "quartier": "hautsplateaux",
+   "point": [
+    35.21618,
+    4.18118
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "musée étienne dinet, Rue Nacereddine Dinet, Bou Saâda",
+   "sig": "Musée national Nasr-Eddine-Dinet|35.21618|4.18118"
+  },
+  "dz_djeddars": {
+   "nom": "Djeddars de Frenda",
+   "quartier": "hautsplateaux",
+   "point": [
+    35.063741,
+    1.05786
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Inspection des impôts, Frenda",
+   "sig": "Djeddars de Frenda|35.06374|1.05786"
+  },
+  "dz_tiaret": {
+   "nom": "Tiaret (Tihert)",
+   "quartier": "hautsplateaux",
+   "point": [
+    35.366145,
+    1.319469
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Tiaret, Daïra Tiaret",
+   "sig": "Tiaret (Tihert)|35.36615|1.31947"
+  },
+  "dz_laghouat": {
+   "nom": "Laghouat",
+   "quartier": "hautsplateaux",
+   "point": [
+    33.806345,
+    2.880263
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Laghouat, Daïra Laghouat",
+   "sig": "Laghouat|33.80635|2.88026"
+  },
+  "dz_atteuf": {
+   "nom": "El Atteuf",
+   "quartier": "mzab",
+   "point": [
+    32.476746,
+    3.747124
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "El Atteuf",
+    32.476746,
+    3.747124,
+    "photon",
+    "Daïra Bounoura"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "El Atteuf|32.47675|3.74712"
+  },
+  "dz_ghardaia": {
+   "nom": "Ghardaïa, la place du marché",
+   "quartier": "mzab",
+   "point": [
+    32.485588,
+    3.67715
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Ghardaïa",
+    32.485588,
+    3.67715,
+    "photon",
+    "Daïra Ghardaia"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Ghardaïa, la place du marché|32.48559|3.67715"
+  },
+  "dz_menia": {
+   "nom": "El Menia (El Goléa)",
+   "quartier": "mzab",
+   "point": [
+    30.583668,
+    2.883089
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "El Menia, Daïra El Menia",
+   "sig": "El Menia (El Goléa)|30.58367|2.88309"
+  },
+  "dz_ouargla": {
+   "nom": "Ksar de Ouargla",
+   "quartier": "mzab",
+   "point": [
+    31.9445,
+    5.321781
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Ouargla, Daïra Ouargla",
+   "sig": "Ksar de Ouargla|31.94450|5.32178"
+  },
+  "dz_metlili": {
+   "nom": "Metlili",
+   "quartier": "mzab",
+   "point": [
+    32.260517,
+    3.625912
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "METLILI",
+    32.268596,
+    3.632055,
+    "photon",
+    "Metlili Chaanba"
+   ],
+   "ecart_m": 1068,
+   "score": 1.0,
+   "etat": "à vérifier",
+   "raison": "plusieurs lieux possibles",
+   "sig": "Metlili|32.26052|3.62591"
+  },
+  "dz_beniabbes": {
+   "nom": "Béni Abbès",
+   "quartier": "saoura",
+   "point": [
+    30.131743,
+    -2.169031
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Béni Abbès, Daïra Béni Abbès",
+   "sig": "Béni Abbès|30.13174|-2.16903"
+  },
+  "dz_timimoun": {
+   "nom": "Timimoun, l'oasis rouge",
+   "quartier": "saoura",
+   "point": [
+    29.260512,
+    0.228592
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Timimoun, Daïra Timimoun",
+   "sig": "Timimoun, l'oasis rouge|29.26051|0.22859"
+  },
+  "dz_kenadsa": {
+   "nom": "Kenadsa",
+   "quartier": "saoura",
+   "point": [
+    31.554532,
+    -2.432661
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Kenadsa, Daïra de Kenadsa",
+   "sig": "Kenadsa|31.55453|-2.43266"
+  },
+  "dz_adrar": {
+   "nom": "Adrar et ses foggaras",
+   "quartier": "saoura",
+   "point": [
+    27.873203,
+    -0.287602
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Adrar, Daïra d'Adrar",
+   "sig": "Adrar et ses foggaras|27.87320|-0.28760"
+  },
+  "dz_djanet": {
+   "nom": "Djanet",
+   "quartier": "grandsud",
+   "point": [
+    24.553885,
+    9.484194
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Djanet, Daïra de Djanet",
+   "sig": "Djanet|24.55389|9.48419"
+  },
+  "dz_tadrart": {
+   "nom": "Tadrart Rouge",
+   "quartier": "grandsud",
+   "point": [
+    24.114114,
+    10.887183
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Tadrart Rouge",
+   "sig": "Tadrart Rouge|24.11411|10.88718"
+  },
+  "dz_ihrir": {
+   "nom": "Iherir",
+   "quartier": "grandsud",
+   "point": [
+    25.396778,
+    8.403896
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Ihrir, Bordj El Haouas",
+   "sig": "Iherir|25.39678|8.40390"
+  },
+  "dz_tamanrasset": {
+   "nom": "Tamanrasset",
+   "quartier": "grandsud",
+   "point": [
+    22.785937,
+    5.52914
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Tamanrasset, Daïra de Tamanrasset",
+   "sig": "Tamanrasset|22.78594|5.52914"
   }
  }
 }
