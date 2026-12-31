@@ -27,6 +27,10 @@ def lieu_connu(nom):
 VAGUE = {'manhattan', 'brooklyn', 'queens', 'bronx', 'the bronx', 'staten island', 'new york', 'new york city', 'nyc', 'virtual', 'online', 'tbd', 'various locations'}
 GEOF = D / 'live' / '_geo_nyc.json'; GEO = json.loads(GEOF.read_text('utf-8')) if GEOF.exists() else {}
 def place(q):
+    r = place1(q)
+    if not r and q.count(', ') >= 2: r = place1(q.split(', ', 1)[1])  # sans le nom du lieu, l'adresse seule
+    return r
+def place1(q):
     if q in GEO: return GEO[q]
     r = None
     try:
