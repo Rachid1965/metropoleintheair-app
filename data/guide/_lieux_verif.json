@@ -32166,6 +32166,175 @@
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Tamanrasset, Daïra de Tamanrasset",
    "sig": "Tamanrasset|22.78594|5.52914"
+  },
+  "dz_ibnkhaldoun": {
+   "nom": "Salle Ibn Khaldoun",
+   "quartier": "alger",
+   "point": [
+    36.774144,
+    3.057043
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Salle Ibn Khaldoun",
+    36.774144,
+    3.057043,
+    "photon",
+    "Alger"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Salle Ibn Khaldoun|36.77414|3.05704"
+  },
+  "dz_ibnzeydoun": {
+   "nom": "Salle Ibn Zeydoun (Riadh El Feth)",
+   "quartier": "alger",
+   "point": [
+    36.743027,
+    3.069981
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Salle Ibn Zeydoun Riadh El Feth",
+    36.743027,
+    3.069981,
+    "photon",
+    "Alger"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Salle Ibn Zeydoun (Riadh El Feth)|36.74303|3.06998"
+  },
+  "dz_coupole": {
+   "nom": "La Coupole, complexe olympique Mohamed-Boudiaf",
+   "quartier": "alger",
+   "point": [
+    36.764419,
+    2.999699
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "La Coupole",
+    36.764419,
+    2.999699,
+    "photon",
+    "Daïra de Chéraga"
+   ],
+   "ecart_m": 350,
+   "score": 1.0,
+   "etat": "corrigé",
+   "ancien": [
+    36.762042,
+    2.997124
+   ],
+   "sig": "La Coupole, complexe olympique Mohamed-Boudiaf|36.76442|2.99970"
+  },
+  "dz_palaisdey": {
+   "nom": "Palais du Dey (Casbah)",
+   "quartier": "alger",
+   "point": [
+    36.784546,
+    3.055111
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Palais du Dey",
+    36.784546,
+    3.055111,
+    "photon",
+    "Casbah"
+   ],
+   "ecart_m": 0,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Palais du Dey (Casbah)|36.78455|3.05511"
+  },
+  "dz_pcannaba": {
+   "nom": "Palais de la culture Mohamed-Boudiaf, Annaba",
+   "quartier": "est",
+   "point": [
+    36.9027,
+    7.757135
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Palais de la Culture Mohamed Boudiaf, Rue du 17 Octobre, Annaba",
+   "sig": "Palais de la culture Mohamed-Boudiaf, Annaba|36.90270|7.75713"
+  },
+  "dz_zenithcne": {
+   "nom": "Zénith de Constantine (salle Ahmed-Bey)",
+   "quartier": "est",
+   "point": [
+    36.29508,
+    6.623562
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Zénith de Constantine, Autoroute Est-Ouest, Constantine",
+   "sig": "Zénith de Constantine (salle Ahmed-Bey)|36.29508|6.62356"
+  },
+  "dz_touriblida": {
+   "nom": "Théâtre municipal Mohamed-Touri, Blida",
+   "quartier": "alger",
+   "point": [
+    36.469728,
+    2.828154
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Théâtre Mohamed El Touri, Boulevard Mahdjoub Boualem, Blida",
+   "sig": "Théâtre municipal Mohamed-Touri, Blida|36.46973|2.82815"
+  },
+  "dz_safex": {
+   "nom": "Palais des expositions des Pins maritimes (SAFEX)",
+   "quartier": "alger",
+   "point": [
+    36.733178,
+    3.160673
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Moussala de la SAFEX (Palais des Expositions)",
+    36.733178,
+    3.160673,
+    "photon",
+    "City Moukoudi Ahmed"
+   ],
+   "ecart_m": 0,
+   "score": 0.6,
+   "etat": "ok",
+   "sig": "Palais des expositions des Pins maritimes (SAFEX)|36.73318|3.16067"
+  },
+  "dz_sba": {
+   "nom": "Sidi Bel Abbès",
+   "quartier": "oranie",
+   "point": [
+    35.19074,
+    -0.634115
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Sidi Bel Abbès, Daïra Sidi Bel Abbès",
+   "sig": "Sidi Bel Abbès|35.19074|-0.63411"
+  },
+  "dz_tlemcen": {
+   "nom": "Tlemcen",
+   "quartier": "oranie",
+   "point": [
+    34.881789,
+    -1.316699
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Tlemcen, Daïra Tlemcen",
+   "sig": "Tlemcen|34.88179|-1.31670"
   }
  }
 }
