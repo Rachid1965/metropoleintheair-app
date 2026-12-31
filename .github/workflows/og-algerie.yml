@@ -1,0 +1,16 @@
+name: Image d'aperçu Algérie
+on:
+  push:
+    paths: ['tools/og_algerie/**']
+  workflow_dispatch:
+permissions: { contents: write }
+jobs:
+  og:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow && python3 tools/og_algerie/build.py
+      - run: |
+          git config user.name "metropoleintheair-bot"; git config user.email "bot@metropoleintheair.com"
+          git add algerie/og.jpg; if git diff --cached --quiet; then exit 0; fi
+          git commit -q -m "Algérie : image d'aperçu de lien (Esprit nomade)"; git pull --rebase -q -X theirs && git push
