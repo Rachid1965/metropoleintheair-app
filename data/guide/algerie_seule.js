@@ -126,7 +126,7 @@ function natph(on){if(!on)return;
  var names=Object.keys(NPN);if(!names.length)return;
  document.querySelectorAll('li[data-dzn]').forEach(function(li){var m=li.querySelector('.m'),t=m?m.textContent.trim():'',k=li.dataset.dzp;
   if(!k){for(var i=0;i<names.length;i++)if(t.indexOf(names[i])===0){k=NPN[names[i]];break}if(!k)return;li.dataset.dzp=k}
-  if(!li.classList.contains('dzPh')){li.classList.add('dzPh');li.style.backgroundImage='linear-gradient(rgba(12,24,52,.70),rgba(12,24,52,.84)),url("'+NP[k][0]+'")'}})}
+  var bg='linear-gradient(rgba(12,24,52,.50),rgba(12,24,52,.72)),url("'+NP[k][0]+'")';li.classList.add('dzPh');if(li.style.backgroundImage.indexOf(NP[k][0])<0)li.style.backgroundImage=bg})}
 function run(){var m=cur(),on=m==='algerie';try{vads(on)}catch(e){}try{natph(on)}catch(e){}try{agenda(on)}catch(e){}try{envies(on)}catch(e){}try{dz(on)}catch(e){}try{sel(on)}catch(e){}try{photo(on)}catch(e){}if(document.documentElement.classList.contains('itaDZ')!==on)document.documentElement.classList.toggle('itaDZ',on);/* nom du haut : AlgérieInTheAir (Christophe, 31/12, 9 h) */var b=document.querySelector('#logo-app b');if(b){var t=m==='algerie'?'Algérie':'Metropole';if(b.textContent!==t)b.textContent=t}var dt=m==='algerie'?"AlgérieInTheAir – l'air du temps en Algérie":null;if(dt&&document.title!==dt){window.itaT0=window.itaT0||document.title;document.title=dt}else if(!dt&&window.itaT0&&document.title!==window.itaT0)document.title=window.itaT0}
 run();new MutationObserver(run).observe(document.body,{childList:true,subtree:true});new MutationObserver(run).observe(document.documentElement,{subtree:true,attributes:true,attributeFilter:['aria-pressed']});
 
