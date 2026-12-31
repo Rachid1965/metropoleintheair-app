@@ -45,7 +45,7 @@ def heure(s):
 TYPES = [('sport', r'\b(vs\.?|game|match|run|race|5k|10k|marathon|orioles|ravens|blast|wrestling|basketball)\b'), ('expo', r'\b(exhibit|exhibition|gallery)\b'),
          ('atel', r'\b(workshop|class|lecture|talk|tour|walk)\b'), ('fete', r'\b(festival|fest|market|parade|fair|celebration)\b'), ('cine', r'\b(film|movie|screening|cinema)\b')]
 FAM = r'\b(kids?|family|children|sesame|disney|puppet|storytime)\b'
-NON = r'\b(brunch|buffet|happy hour|dinner|bottomless|speed dating|networking|job fair|hiring)\b'
+NON = r'\b(brunch|buffet|happy hour|dinner|bottomless|speed dating|networking|job fair|hiring|certification|application|info session|webinar|virtual|online|support group|meeting)\b'
 out, vus = [], set()
 def ajoute(d, h, t, lieu, fin=''):
     t = html.unescape(re.sub(r'\s+', ' ', t)).strip()
