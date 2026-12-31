@@ -600,6 +600,15 @@ function soirFiltre(){var on=get()==='noctambule',ag=$('agenda');if(!ag)return;
  [].forEach.call(ag.querySelectorAll('details'),function(d){var v=[].some.call(d.querySelectorAll('.card'),function(c){return !c.classList.contains('ptHide')});d.classList.toggle('ptHide',on&&d.querySelector('.card')&&!v)})}
 var sfT;try{new MutationObserver(function(){clearTimeout(sfT);sfT=setTimeout(function(){soirFiltre();mvOrdre()},80)}).observe(document.body,{childList:true,subtree:true})}catch(e){}
 $('ptChip').onclick=porte;
+/* le bouton de profil remonte au-dessus du pied de page (il ne cache plus les liens du bas) et se déplace au doigt */
+(function(){var c=$('ptChip'),f=document.querySelector('footer'),r=0,X=0,Y=0,d=null,bouge=false;if(!f)return;f.style.marginTop='64px';c.style.touchAction='none';c.style.userSelect='none';c.style.webkitUserSelect='none';
+function pose(){r=0;var h=Math.max(0,innerHeight-f.getBoundingClientRect().top),w=c.offsetWidth,k=c.offsetHeight;X=Math.min(0,Math.max(X,-(innerWidth-w-24)));Y=Math.min(0,Math.max(Y,-(innerHeight-k-28)));var y=Math.max(Math.min(Y,-h),-(innerHeight-k-28));c.style.transform=X||y?'translate('+Math.round(X)+'px,'+Math.round(y)+'px)':''}
+function va(){if(!r)r=requestAnimationFrame(pose)}
+c.addEventListener('pointerdown',function(e){if(e.button)return;bouge=false;var m=new DOMMatrix(getComputedStyle(c).transform);d={x:e.clientX,y:e.clientY,X:m.e,Y:m.f};try{c.setPointerCapture(e.pointerId)}catch(z){}});
+c.addEventListener('pointermove',function(e){if(!d)return;var a=e.clientX-d.x,b=e.clientY-d.y;if(!bouge&&Math.abs(a)+Math.abs(b)<9)return;bouge=true;X=d.X+a;Y=d.Y+b;va()});
+c.addEventListener('pointerup',function(){d=null});c.addEventListener('pointercancel',function(){d=null;bouge=false});
+window.addEventListener('click',function(e){if(bouge&&c.contains(e.target)&&e.detail){bouge=false;e.preventDefault();e.stopImmediatePropagation()}},true);
+addEventListener('scroll',va,{passive:true});addEventListener('resize',va);document.addEventListener('toggle',va,true);if(window.ResizeObserver)new ResizeObserver(va).observe(document.body);va()})();
 function go(){var p=get();if(p&&TX.fr.p[p])appliquer(p);else porte()}
 if(document.readyState==='complete')setTimeout(go,300);else window.addEventListener('load',function(){setTimeout(go,300)});
 new MutationObserver(function(){chip()}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
@@ -625,6 +634,6 @@ function go(){var s=document.getElementById('itaShr');if(!s){setTimeout(go,300);
  document.getElementById('itaBusX').onclick=function(){d.close?d.close():d.removeAttribute('open')};d.addEventListener('click',function(e){if(e.target===d)d.close()})}
 new MutationObserver(txt).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go()})();</script>
-<script defer src="https://app.metropoleintheair.com/data/mesure.js?v=4" data-site="1" data-nom="dunkerque" data-profils data-circuit></script>
+<script defer src="https://app.metropoleintheair.com/data/mesure.js?v=5" data-site="1" data-nom="dunkerque" data-profils data-circuit></script>
 </body>
 </html>
