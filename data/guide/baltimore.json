@@ -1,0 +1,1506 @@
+{
+ "C": {
+  "innerharbor": [
+   "Inner Harbor",
+   39.285,
+   -76.61
+  ],
+  "downtown": [
+   "Downtown, Camden Yards",
+   39.2895,
+   -76.619
+  ],
+  "mountvernon": [
+   "Mount Vernon",
+   39.2985,
+   -76.6155
+  ],
+  "fellspoint": [
+   "Fells Point",
+   39.283,
+   -76.594
+  ],
+  "harboreast": [
+   "Harbor East",
+   39.283,
+   -76.5995
+  ],
+  "federalhill": [
+   "Federal Hill, Locust Point",
+   39.274,
+   -76.605
+  ],
+  "stationnorth": [
+   "Station North, Bolton Hill",
+   39.307,
+   -76.618
+  ],
+  "charlesvillage": [
+   "Charles Village, Remington",
+   39.32,
+   -76.62
+  ],
+  "canton": [
+   "Canton, Patterson Park",
+   39.284,
+   -76.579
+  ],
+  "hampden": [
+   "Hampden, Woodberry, Roland Park",
+   39.333,
+   -76.634
+  ],
+  "druidhill": [
+   "Druid Hill, Park Heights",
+   39.33,
+   -76.65
+  ]
+ },
+ "P": {
+  "bm_hippodrome": [
+   "Hippodrome Theatre",
+   "downtown",
+   39.289802,
+   -76.620909
+  ],
+  "bm_meyerhoff": [
+   "Meyerhoff Symphony Hall",
+   "mountvernon",
+   39.303876,
+   -76.618989
+  ],
+  "bm_centerstage": [
+   "Baltimore Center Stage",
+   "mountvernon",
+   39.298003,
+   -76.613255
+  ],
+  "bm_everyman": [
+   "Everyman Theatre",
+   "downtown",
+   39.290114,
+   -76.620419
+  ],
+  "bm_lyric": [
+   "The Lyric",
+   "stationnorth",
+   39.305976,
+   -76.618201
+  ],
+  "bm_cfg": [
+   "CFG Bank Arena",
+   "downtown",
+   39.288604,
+   -76.618709
+  ],
+  "bm_bma": [
+   "Baltimore Museum of Art",
+   "charlesvillage",
+   39.325818,
+   -76.619723
+  ],
+  "bm_walters": [
+   "Walters Art Museum",
+   "mountvernon",
+   39.297004,
+   -76.616017
+  ],
+  "bm_keystone": [
+   "Keystone Korner",
+   "harboreast",
+   39.282461,
+   -76.59792
+  ],
+  "bm_patterson": [
+   "Patterson Park",
+   "canton",
+   39.288933,
+   -76.578805
+  ],
+  "bm_camden": [
+   "Oriole Park at Camden Yards",
+   "downtown",
+   39.283738,
+   -76.621606
+  ],
+  "bm_mtbank": [
+   "M&T Bank Stadium",
+   "downtown",
+   39.277973,
+   -76.622665
+  ],
+  "bm_cityhall": [
+   "City Hall (Artscape)",
+   "downtown",
+   39.290883,
+   -76.610712
+  ],
+  "bm_aquarium": [
+   "National Aquarium",
+   "innerharbor",
+   39.284758,
+   -76.60769
+  ],
+  "bm_science": [
+   "Maryland Science Center",
+   "innerharbor",
+   39.281522,
+   -76.612172
+  ],
+  "bm_mchenry": [
+   "Fort McHenry",
+   "federalhill",
+   39.26324,
+   -76.579789
+  ],
+  "bm_avam": [
+   "American Visionary Art Museum",
+   "federalhill",
+   39.280055,
+   -76.606858
+  ],
+  "bm_bo": [
+   "B&O Railroad Museum",
+   "downtown",
+   39.28475,
+   -76.63347
+  ],
+  "bm_portdisc": [
+   "Port Discovery",
+   "innerharbor",
+   39.289037,
+   -76.606284
+  ],
+  "bm_zoo": [
+   "Maryland Zoo",
+   "druidhill",
+   39.324453,
+   -76.648085
+  ],
+  "bm_lexington": [
+   "Lexington Market",
+   "downtown",
+   39.291683,
+   -76.620704
+  ],
+  "bm_peabody": [
+   "Peabody Institute",
+   "mountvernon",
+   39.296875,
+   -76.614732
+  ],
+  "bm_monument": [
+   "Washington Monument",
+   "mountvernon",
+   39.297491,
+   -76.615654
+  ],
+  "bm_constellation": [
+   "USS Constellation",
+   "innerharbor",
+   39.285544,
+   -76.611204
+  ],
+  "bm_broadway": [
+   "Broadway Market",
+   "fellspoint",
+   39.284246,
+   -76.593393
+  ],
+  "bm_crossst": [
+   "Cross Street Market",
+   "federalhill",
+   39.276809,
+   -76.61333
+  ],
+  "bm_ramshead": [
+   "Rams Head Live",
+   "innerharbor",
+   39.289262,
+   -76.607192
+  ],
+  "bm_druidpark": [
+   "Druid Hill Park",
+   "druidhill",
+   39.323457,
+   -76.644519
+  ],
+  "bm_pimlico": [
+   "Pimlico Race Course",
+   "druidhill",
+   39.353492,
+   -76.672998
+  ],
+  "bm_rash": [
+   "Rash Field",
+   "innerharbor",
+   39.280794,
+   -76.610205
+  ]
+ },
+ "E": [
+  [
+   "2027-01-01",
+   "20:00",
+   "Concert symphonique : Neuvième symphonie de Beethoven (dir. Peter Oundjian)",
+   "bm_meyerhoff",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Symphony concert: Beethoven's Ninth Symphony (cond. Peter Oundjian)",
+   "Symfonisch concert: Negende symfonie van Beethoven (dir. Peter Oundjian)"
+  ],
+  [
+   "2027-01-01",
+   "",
+   "Théâtre : The Mirror Crack'd (Agatha Christie)",
+   "bm_everyman",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-01-03",
+   "Theatre: The Mirror Crack'd (Agatha Christie)",
+   "Theater: The Mirror Crack'd (Agatha Christie)"
+  ],
+  [
+   "2027-01-01",
+   "",
+   "Soul : The Blackbyrds, Glenn Jones, Kevin Ross",
+   "bm_keystone",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Soul: The Blackbyrds, Glenn Jones, Kevin Ross",
+   "Soul: The Blackbyrds, Glenn Jones, Kevin Ross"
+  ],
+  [
+   "2027-01-01",
+   "",
+   "Course à pied : Resolution Run du Nouvel An",
+   "bm_patterson",
+   "",
+   0,
+   0,
+   "sport",
+   0,
+   "",
+   "Running: New Year Resolution Run",
+   "Hardloopwedstrijd: Resolution Run op Nieuwjaarsdag"
+  ],
+  [
+   "2027-01-02",
+   "",
+   "Soul : Anthony David",
+   "bm_keystone",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Soul: Anthony David",
+   "Soul: Anthony David"
+  ],
+  [
+   "2027-01-03",
+   "15:00",
+   "Concert symphonique : Neuvième symphonie de Beethoven (dir. Peter Oundjian)",
+   "bm_meyerhoff",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Symphony concert: Beethoven's Ninth Symphony (cond. Peter Oundjian)",
+   "Symfonisch concert: Negende symfonie van Beethoven (dir. Peter Oundjian)"
+  ],
+  [
+   "2027-01-03",
+   "",
+   "Soul : Force M.D.'s",
+   "bm_keystone",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Soul: Force M.D.'s",
+   "Soul: Force M.D.'s"
+  ],
+  [
+   "2027-01-05",
+   "",
+   "Comédie musicale : The Sound of Music",
+   "bm_hippodrome",
+   "",
+   0,
+   1,
+   "spec",
+   0,
+   "2027-01-10",
+   "Musical: The Sound of Music",
+   "Musical: The Sound of Music"
+  ],
+  [
+   "2027-01-09",
+   "20:00",
+   "Concert symphonique : Grieg et Moussorgski (dir. Jonathon Heyward, avec Jan Lisiecki)",
+   "bm_meyerhoff",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Symphony concert: Grieg & Mussorgsky (cond. Jonathon Heyward, with Jan Lisiecki)",
+   "Symfonisch concert: Grieg en Moessorgski (dir. Jonathon Heyward, met Jan Lisiecki)"
+  ],
+  [
+   "2027-01-10",
+   "15:00",
+   "Concert symphonique : Grieg et Moussorgski (dir. Jonathon Heyward, avec Jan Lisiecki)",
+   "bm_meyerhoff",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Symphony concert: Grieg & Mussorgsky (cond. Jonathon Heyward, with Jan Lisiecki)",
+   "Symfonisch concert: Grieg en Moessorgski (dir. Jonathon Heyward, met Jan Lisiecki)"
+  ],
+  [
+   "2027-01-15",
+   "19:30",
+   "Théâtre : Palmer Williams Jr., « Get Your House In Order »",
+   "bm_lyric",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-01-16",
+   "Theatre: Palmer Williams Jr., \"Get Your House In Order\"",
+   "Theater: Palmer Williams Jr., \"Get Your House In Order\""
+  ],
+  [
+   "2027-01-16",
+   "",
+   "Théâtre : Liberation",
+   "bm_centerstage",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-02-07",
+   "Theatre: Liberation",
+   "Theater: Liberation"
+  ],
+  [
+   "2027-01-22",
+   "19:30",
+   "Spectacle familial : Hot Wheels Monster Trucks Live",
+   "bm_cfg",
+   "",
+   0,
+   1,
+   "spec",
+   0,
+   "2027-01-24",
+   "Family show: Hot Wheels Monster Trucks Live",
+   "Familievoorstelling: Hot Wheels Monster Trucks Live"
+  ],
+  [
+   "2027-01-22",
+   "20:00",
+   "Concert symphonique : Mahler, symphonie « Titan » (avec Gil Shaham)",
+   "bm_meyerhoff",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Symphony concert: Mahler's Titan (with Gil Shaham)",
+   "Symfonisch concert: Mahler, symfonie \"Titan\" (met Gil Shaham)"
+  ],
+  [
+   "2027-01-22",
+   "",
+   "Cabaret : Betty Buckley",
+   "bm_centerstage",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-01-23",
+   "Cabaret: Betty Buckley",
+   "Cabaret: Betty Buckley"
+  ],
+  [
+   "2027-01-22",
+   "",
+   "Humour : Vir Das",
+   "bm_lyric",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Comedy: Vir Das",
+   "Comedy: Vir Das"
+  ],
+  [
+   "2027-01-23",
+   "20:00",
+   "Ciné-concert : Romeo + Juliet",
+   "bm_lyric",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Film in concert: Romeo + Juliet",
+   "Filmconcert: Romeo + Juliet"
+  ],
+  [
+   "2027-01-28",
+   "19:30",
+   "Concert symphonique : Elgar, Tchaïkovski et Strauss (dir. Daniele Rustioni)",
+   "bm_meyerhoff",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Symphony concert: Elgar, Tchaikovsky & Strauss (cond. Daniele Rustioni)",
+   "Symfonisch concert: Elgar, Tsjaikovski en Strauss (dir. Daniele Rustioni)"
+  ],
+  [
+   "2027-01-29",
+   "11:00",
+   "Concert symphonique : Elgar, Tchaïkovski et Strauss (dir. Daniele Rustioni)",
+   "bm_meyerhoff",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Symphony concert: Elgar, Tchaikovsky & Strauss (cond. Daniele Rustioni)",
+   "Symfonisch concert: Elgar, Tsjaikovski en Strauss (dir. Daniele Rustioni)"
+  ],
+  [
+   "2027-01-31",
+   "20:00",
+   "Concert : Andrea Bocelli",
+   "bm_cfg",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Concert: Andrea Bocelli",
+   "Concert: Andrea Bocelli"
+  ],
+  [
+   "2027-01-31",
+   "",
+   "Théâtre : The Mountaintop",
+   "bm_everyman",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-02-28",
+   "Theatre: The Mountaintop",
+   "Theater: The Mountaintop"
+  ],
+  [
+   "2027-02-02",
+   "",
+   "Comédie musicale : Death Becomes Her",
+   "bm_hippodrome",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-02-07",
+   "Musical: Death Becomes Her",
+   "Musical: Death Becomes Her"
+  ],
+  [
+   "2027-02-03",
+   "",
+   "Concert symphonique : Nouvel An lunaire",
+   "bm_meyerhoff",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Symphony concert: Lunar New Year",
+   "Symfonisch concert: Chinees Nieuwjaar"
+  ],
+  [
+   "2027-02-09",
+   "19:30",
+   "Spectacle : Dancing with the Stars Live",
+   "bm_cfg",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Show: Dancing with the Stars Live",
+   "Show: Dancing with the Stars Live"
+  ],
+  [
+   "2027-02-11",
+   "",
+   "Ciné-concert : « The Planets: An HD Odyssey », Holst et images de la NASA",
+   "bm_meyerhoff",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-02-13",
+   "Film in concert: The Planets: An HD Odyssey",
+   "Filmconcert: The Planets: An HD Odyssey, Holst met NASA-beelden"
+  ],
+  [
+   "2027-02-25",
+   "19:30",
+   "Concert symphonique : les concertos pour piano de Beethoven (avec Yeol Eum Son)",
+   "bm_meyerhoff",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Symphony concert: Beethoven's piano concertos (with Yeol Eum Son)",
+   "Symfonisch concert: de pianoconcerten van Beethoven (met Yeol Eum Son)"
+  ],
+  [
+   "2027-02-26",
+   "20:00",
+   "Concert symphonique : les concertos pour piano de Beethoven (avec Yeol Eum Son)",
+   "bm_meyerhoff",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Symphony concert: Beethoven's piano concertos (with Yeol Eum Son)",
+   "Symfonisch concert: de pianoconcerten van Beethoven (met Yeol Eum Son)"
+  ],
+  [
+   "2027-02-27",
+   "18:00",
+   "Concert symphonique : les concertos pour piano de Beethoven (avec Yeol Eum Son)",
+   "bm_meyerhoff",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Symphony concert: Beethoven's piano concertos (with Yeol Eum Son)",
+   "Symfonisch concert: de pianoconcerten van Beethoven (met Yeol Eum Son)"
+  ],
+  [
+   "2027-03-06",
+   "20:00",
+   "Concert symphonique : Chostakovitch et Haydn",
+   "bm_meyerhoff",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Symphony concert: Shostakovich & Haydn",
+   "Symfonisch concert: Sjostakovitsj en Haydn"
+  ],
+  [
+   "2027-03-07",
+   "15:00",
+   "Concert symphonique : Chostakovitch et Haydn",
+   "bm_meyerhoff",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Symphony concert: Shostakovich & Haydn",
+   "Symfonisch concert: Sjostakovitsj en Haydn"
+  ],
+  [
+   "2027-03-09",
+   "",
+   "Comédie musicale : Hamilton",
+   "bm_hippodrome",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-03-28",
+   "Musical: Hamilton",
+   "Musical: Hamilton"
+  ],
+  [
+   "2027-03-11",
+   "",
+   "Théâtre : King Hedley II (August Wilson)",
+   "bm_centerstage",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-04-11",
+   "Theatre: King Hedley II (August Wilson)",
+   "Theater: King Hedley II (August Wilson)"
+  ],
+  [
+   "2027-03-28",
+   "",
+   "Théâtre : Agnes of God",
+   "bm_everyman",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-04-25",
+   "Theatre: Agnes of God",
+   "Theater: Agnes of God"
+  ],
+  [
+   "2027-03-29",
+   "",
+   "Baseball : Orioles – Blue Jays, ouverture de la saison à domicile",
+   "bm_camden",
+   "",
+   0,
+   0,
+   "sport",
+   0,
+   "",
+   "Baseball: Orioles v Blue Jays, home opener",
+   "Honkbal: Orioles – Blue Jays, eerste thuiswedstrijd"
+  ],
+  [
+   "2027-03-31",
+   "",
+   "Baseball : Orioles – Blue Jays",
+   "bm_camden",
+   "",
+   0,
+   0,
+   "sport",
+   0,
+   "",
+   "Baseball: Orioles – Blue Jays",
+   "Honkbal: Orioles – Blue Jays"
+  ],
+  [
+   "2027-04-01",
+   "19:30",
+   "Concert symphonique : Cinquième symphonie de Prokofiev (dir. Marin Alsop)",
+   "bm_meyerhoff",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Symphony concert: Prokofiev's Fifth (cond. Marin Alsop)",
+   "Symfonisch concert: Vijfde symfonie van Prokofjev (dir. Marin Alsop)"
+  ],
+  [
+   "2027-04-01",
+   "",
+   "Baseball : Orioles – Blue Jays",
+   "bm_camden",
+   "",
+   0,
+   0,
+   "sport",
+   0,
+   "",
+   "Baseball: Orioles – Blue Jays",
+   "Honkbal: Orioles – Blue Jays"
+  ],
+  [
+   "2027-04-03",
+   "",
+   "Spectacle familial : Don't Let the Pigeon Drive the Bus!",
+   "bm_centerstage",
+   "",
+   0,
+   1,
+   "spec",
+   0,
+   "2027-04-04",
+   "Family show: Don't Let the Pigeon Drive the Bus!",
+   "Familievoorstelling: Don't Let the Pigeon Drive the Bus!"
+  ],
+  [
+   "2027-04-04",
+   "15:00",
+   "Concert symphonique : Cinquième symphonie de Prokofiev (dir. Marin Alsop)",
+   "bm_meyerhoff",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Symphony concert: Prokofiev's Fifth (cond. Marin Alsop)",
+   "Symfonisch concert: Vijfde symfonie van Prokofjev (dir. Marin Alsop)"
+  ],
+  [
+   "2027-04-17",
+   "18:00",
+   "Concert symphonique : Schumann et Brahms (avec Isabelle Faust)",
+   "bm_meyerhoff",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Symphony concert: Schumann & Brahms (with Isabelle Faust)",
+   "Symfonisch concert: Schumann en Brahms (met Isabelle Faust)"
+  ],
+  [
+   "2027-04-18",
+   "15:00",
+   "Concert symphonique : Schumann et Brahms (avec Isabelle Faust)",
+   "bm_meyerhoff",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Symphony concert: Schumann & Brahms (with Isabelle Faust)",
+   "Symfonisch concert: Schumann en Brahms (met Isabelle Faust)"
+  ],
+  [
+   "2027-04-20",
+   "",
+   "Comédie musicale : The Outsiders",
+   "bm_hippodrome",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-04-25",
+   "Musical: The Outsiders",
+   "Musical: The Outsiders"
+  ],
+  [
+   "2027-04-23",
+   "11:00",
+   "Concert symphonique : Deuxième concerto pour piano de Rachmaninov",
+   "bm_meyerhoff",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Symphony concert: Rachmaninoff's Second Piano Concerto",
+   "Symfonisch concert: Tweede pianoconcert van Rachmaninov"
+  ],
+  [
+   "2027-04-24",
+   "20:00",
+   "Concert symphonique : Deuxième concerto pour piano de Rachmaninov",
+   "bm_meyerhoff",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Symphony concert: Rachmaninoff's Second Piano Concerto",
+   "Symfonisch concert: Tweede pianoconcert van Rachmaninov"
+  ],
+  [
+   "2027-05-07",
+   "",
+   "Théâtre : XTRAVAGANZA",
+   "bm_centerstage",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-06-13",
+   "Theatre: XTRAVAGANZA",
+   "Theater: XTRAVAGANZA"
+  ],
+  [
+   "2027-05-09",
+   "",
+   "Baseball : Orioles – White Sox, fête des mères",
+   "bm_camden",
+   "",
+   0,
+   0,
+   "sport",
+   0,
+   "",
+   "Baseball: Orioles v White Sox, Mother's Day",
+   "Honkbal: Orioles – White Sox, Moederdag"
+  ],
+  [
+   "2027-05-13",
+   "19:30",
+   "Concert symphonique : Voices Within",
+   "bm_meyerhoff",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Symphony concert: Voices Within",
+   "Symfonisch concert: Voices Within"
+  ],
+  [
+   "2027-05-15",
+   "",
+   "Comédie musicale : Heathers, lancement de la tournée",
+   "bm_hippodrome",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-05-22",
+   "Musical: Heathers, tour launch",
+   "Musical: Heathers, start van de tournee"
+  ],
+  [
+   "2027-05-22",
+   "20:00",
+   "Concert symphonique : Jean-Yves Thibaudet et la symphonie « du Nouveau Monde »",
+   "bm_meyerhoff",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Symphony concert: Thibaudet & the New World Symphony",
+   "Symfonisch concert: Jean-Yves Thibaudet en de \"Nieuwe Wereld\"-symfonie"
+  ],
+  [
+   "2027-05-23",
+   "15:00",
+   "Concert symphonique : Jean-Yves Thibaudet et la symphonie « du Nouveau Monde »",
+   "bm_meyerhoff",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Symphony concert: Thibaudet & the New World Symphony",
+   "Symfonisch concert: Jean-Yves Thibaudet en de \"Nieuwe Wereld\"-symfonie"
+  ],
+  [
+   "2027-05-23",
+   "",
+   "Théâtre : Rope",
+   "bm_everyman",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-06-20",
+   "Theatre: Rope",
+   "Theater: Rope"
+  ],
+  [
+   "2027-05-29",
+   "",
+   "Festival d'art : Artscape",
+   "bm_cityhall",
+   "gratuit",
+   1,
+   1,
+   "fete",
+   0,
+   "2027-05-30",
+   "Arts festival: Artscape",
+   "Kunstfestival: Artscape"
+  ],
+  [
+   "2027-05-30",
+   "",
+   "Course hippique : 152e Preakness Stakes",
+   "bm_pimlico",
+   "",
+   0,
+   0,
+   "sport",
+   0,
+   "",
+   "Horse racing: 152nd Preakness Stakes",
+   "Paardenrace: 152e Preakness Stakes"
+  ],
+  [
+   "2027-05-31",
+   "",
+   "Baseball : Orioles – Mets, Memorial Day",
+   "bm_camden",
+   "",
+   0,
+   0,
+   "sport",
+   0,
+   "",
+   "Baseball: Orioles v Mets, Memorial Day",
+   "Honkbal: Orioles – Mets, Memorial Day"
+  ],
+  [
+   "2027-06-04",
+   "11:00",
+   "Concert symphonique : Copland",
+   "bm_meyerhoff",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Symphony concert: Copland",
+   "Symfonisch concert: Copland"
+  ],
+  [
+   "2027-06-06",
+   "15:00",
+   "Concert symphonique : Copland",
+   "bm_meyerhoff",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Symphony concert: Copland",
+   "Symfonisch concert: Copland"
+  ],
+  [
+   "2027-06-16",
+   "",
+   "Comédie musicale : Beauty and the Beast",
+   "bm_hippodrome",
+   "",
+   0,
+   1,
+   "spec",
+   0,
+   "2027-06-20",
+   "Musical: Beauty and the Beast",
+   "Musical: Beauty and the Beast"
+  ],
+  [
+   "2027-07-16",
+   "",
+   "Baseball : Orioles – Nationals",
+   "bm_camden",
+   "",
+   0,
+   0,
+   "sport",
+   0,
+   "2027-07-18",
+   "Baseball: Orioles – Nationals",
+   "Honkbal: Orioles – Nationals"
+  ],
+  [
+   "2027-09-06",
+   "",
+   "Baseball : Orioles – Rays, Labor Day",
+   "bm_camden",
+   "",
+   0,
+   0,
+   "sport",
+   0,
+   "",
+   "Baseball: Orioles v Rays, Labor Day",
+   "Honkbal: Orioles – Rays, Labor Day"
+  ]
+ ],
+ "K": [
+  [
+   "National Aquarium : requins, dauphins et forêt tropicale au bord du port",
+   "bm_aquarium",
+   "heures et tarifs sur le site du lieu",
+   "",
+   0,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Fort McHenry : le fort dont la défense, en 1814, inspira l'hymne américain",
+   "bm_mchenry",
+   "heures et tarifs sur le site du lieu",
+   "",
+   0,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Maryland Science Center : sciences, planétarium et dinosaures",
+   "bm_science",
+   "heures et tarifs sur le site du lieu",
+   "",
+   0,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "American Visionary Art Museum : l'art des autodidactes",
+   "bm_avam",
+   "heures et tarifs sur le site du lieu",
+   "",
+   0,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "B&O Railroad Museum : locomotives historiques sous la rotonde de 1884",
+   "bm_bo",
+   "heures et tarifs sur le site du lieu",
+   "",
+   0,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Port Discovery : le musée des enfants",
+   "bm_portdisc",
+   "heures et tarifs sur le site du lieu",
+   "",
+   0,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Maryland Zoo, dans le parc de Druid Hill",
+   "bm_zoo",
+   "heures et tarifs sur le site du lieu",
+   "",
+   0,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "USS Constellation : voilier de guerre de 1854 amarré dans l'Inner Harbor",
+   "bm_constellation",
+   "heures et tarifs sur le site du lieu",
+   "",
+   0,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Washington Monument de Mount Vernon : la ville vue du sommet",
+   "bm_monument",
+   "heures et tarifs sur le site du lieu",
+   "",
+   0,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Lexington Market : marché couvert fondé en 1782, comptoirs de crabe et cuisines du monde",
+   "bm_lexington",
+   "heures et tarifs sur le site du lieu",
+   "",
+   0,
+   0,
+   "fete",
+   0,
+   ""
+  ],
+  [
+   "Cross Street Market : la halle gourmande de Federal Hill",
+   "bm_crossst",
+   "heures et tarifs sur le site du lieu",
+   "",
+   0,
+   0,
+   "fete",
+   0,
+   ""
+  ],
+  [
+   "Broadway Market : la halle de Fells Point",
+   "bm_broadway",
+   "heures et tarifs sur le site du lieu",
+   "",
+   0,
+   0,
+   "fete",
+   0,
+   ""
+  ],
+  [
+   "Walters Art Museum : de l'Antiquité au XIXe siècle",
+   "bm_walters",
+   "entrée gratuite ; heures sur le site du musée",
+   "",
+   1,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Baltimore Museum of Art : les Matisse de la collection Cone",
+   "bm_bma",
+   "entrée gratuite ; heures sur le site du musée",
+   "",
+   1,
+   0,
+   "expo",
+   0,
+   ""
+  ]
+ ],
+ "X": [
+  [
+   "« Flashback » : deux siècles de photographie à Baltimore",
+   "bm_bma",
+   "jusqu'au 21 février 2027",
+   0,
+   "2027-02-21"
+  ],
+  [
+   "Diedrick Brackens : tapisseries tissées",
+   "bm_bma",
+   "jusqu'au 28 février 2027",
+   0,
+   "2027-02-28"
+  ],
+  [
+   "« Woven Monuments » : textiles monumentaux",
+   "bm_bma",
+   "jusqu'au 7 mars 2027",
+   0,
+   "2027-03-07"
+  ],
+  [
+   "Jerrell Gibbs : peintures",
+   "bm_bma",
+   "jusqu'au 2 mai 2027",
+   0,
+   "2027-05-02"
+  ],
+  [
+   "Les 200 ans du Maryland Institute College of Art (MICA)",
+   "bm_bma",
+   "jusqu'au 17 janvier 2027",
+   0,
+   "2027-01-17"
+  ],
+  [
+   "Raúl de Nieves : installation",
+   "bm_bma",
+   "jusqu'au 3 janvier 2027",
+   0,
+   "2027-01-03"
+  ],
+  [
+   "Harmonia Rosales, « War of the Gods » : les divinités yoruba",
+   "bm_bma",
+   "du 9 janvier 2027 au 3 juillet 2027",
+   0,
+   "2027-07-03"
+  ],
+  [
+   "« Giants » : la collection Dean (Swizz Beatz et Alicia Keys)",
+   "bm_bma",
+   "du 18 avril 2027 au 8 août 2027",
+   0,
+   "2027-08-08"
+  ],
+  [
+   "« Tempting to Touch » : la matière et le toucher",
+   "bm_bma",
+   "du 2 mai 2027 au 5 septembre 2027",
+   0,
+   "2027-09-05"
+  ],
+  [
+   "« Monet, Fabergé, and More » : chefs-d'œuvre des collections",
+   "bm_walters",
+   "jusqu'au 29 août 2027",
+   0,
+   "2027-08-29"
+  ],
+  [
+   "« Luxury & Loss » : objets de luxe et leur histoire",
+   "bm_walters",
+   "jusqu'au 24 janvier 2027",
+   0,
+   "2027-01-24"
+  ],
+  [
+   "« Divine Inspiration » : art sacré",
+   "bm_walters",
+   "jusqu'au 7 février 2027",
+   0,
+   "2027-02-07"
+  ],
+  [
+   "Stephanie Mercedes : installation",
+   "bm_walters",
+   "jusqu'au 28 février 2027",
+   0,
+   "2027-02-28"
+  ],
+  [
+   "Mann / Adili : regards croisés",
+   "bm_walters",
+   "jusqu'au 28 mars 2027",
+   0,
+   "2027-03-28"
+  ],
+  [
+   "« Against the Odds »",
+   "bm_walters",
+   "à partir du 10 février 2027",
+   0,
+   ""
+  ],
+  [
+   "« Throw/Back » et céramiques de la Grèce antique",
+   "bm_walters",
+   "à partir du 10 mars 2027",
+   0,
+   ""
+  ]
+ ],
+ "R": {
+  "fellspoint": [
+   [
+    "Thames Street Oyster House",
+    "1728 Thames Street",
+    "Huîtres de la baie de Chesapeake, crab cakes et lobster rolls dans une maison du port ; réservation conseillée.",
+    39.282161,
+    -76.59161
+   ],
+   [
+    "Ekiben",
+    "1622 Eastern Avenue",
+    "Cuisine asiatique fusion, brioches vapeur et poulet frit, dans un petit comptoir.",
+    39.285686,
+    -76.594552
+   ]
+  ],
+  "harboreast": [
+   [
+    "Charleston",
+    "1000 Lancaster Street",
+    "Table gastronomique de la cheffe Cindy Wolf : cuisine du Sud et technique française, en menu dégustation.",
+    39.282551,
+    -76.599585
+   ]
+  ],
+  "canton": [
+   [
+    "Alma Cocina Latina",
+    "2400 Boston Street",
+    "Cuisine vénézuélienne du chef Héctor Romero, dans l'ancienne conserverie de Canton.",
+    39.281748,
+    -76.581656
+   ]
+  ],
+  "stationnorth": [
+   [
+    "Le Comptoir du Vin",
+    "1729 Maryland Avenue",
+    "Petit bistrot à vins : quelques plats écrits chaque jour à la craie.",
+    39.309494,
+    -76.617581
+   ]
+  ],
+  "charlesvillage": [
+   [
+    "Clavel",
+    "225 West 23rd Street",
+    "Taqueria et bar à mezcal de Remington.",
+    39.315015,
+    -76.620453
+   ]
+  ],
+  "mountvernon": [
+   [
+    "The Prime Rib",
+    "1101 North Calvert Street",
+    "Grill historique ouvert en 1965 : viandes et fruits de mer dans un décor de club.",
+    39.302737,
+    -76.612845
+   ]
+  ],
+  "hampden": [
+   [
+    "Woodberry Tavern",
+    "2010 Clipper Park Road",
+    "Héritière de Woodberry Kitchen : produits des fermes et des pêcheurs de la Chesapeake, dans un ancien moulin.",
+    39.331952,
+    -76.64573
+   ],
+   [
+    "Dylan's Oyster Cellar",
+    "3601 Chestnut Avenue",
+    "Bar à huîtres de Hampden : huîtres de la Chesapeake et des deux côtes.",
+    39.331352,
+    -76.629148
+   ],
+   [
+    "Petit Louis Bistro",
+    "4800 Roland Avenue",
+    "Bistrot français de Roland Park.",
+    39.350432,
+    -76.635652
+   ]
+  ],
+  "downtown": [
+   [
+    "Faidley's",
+    "Lexington Market, 201 North Eutaw Street",
+    "Comptoir historique du Lexington Market, pour les crab cakes du Maryland.",
+    39.291683,
+    -76.620704
+   ]
+  ]
+ },
+ "TF": [
+  [
+   "downtown",
+   "Baltimore Restaurant Week",
+   "Dix jours de menus à prix fixe dans les restaurants de la ville.",
+   "du 15 janvier 2027 au 24 janvier 2027",
+   0,
+   "2027-01-24"
+  ],
+  [
+   "downtown",
+   "Ouverture de la saison des Orioles",
+   "Premier match à domicile à Camden Yards, face aux Blue Jays de Toronto.",
+   "29 mars 2027",
+   0,
+   "2027-03-29"
+  ],
+  [
+   "downtown",
+   "Artscape",
+   "Le grand festival d'art gratuit de Baltimore, autour de l'hôtel de ville et du War Memorial, précédé d'une semaine des arts dès le 23 mai.",
+   "29 et 30 mai 2027",
+   1,
+   "2027-05-30"
+  ],
+  [
+   "druidhill",
+   "Preakness Stakes",
+   "La deuxième course de la Triple Couronne revient à Pimlico et se court pour la première fois un dimanche.",
+   "30 mai 2027",
+   0,
+   "2027-05-30"
+  ]
+ ],
+ "LA": [
+  39.19,
+  39.38
+ ],
+ "LO": [
+  -76.72,
+  -76.52
+ ],
+ "lbl": {},
+ "txt": [
+  "L'air du temps à Baltimore",
+  "",
+  "Baltimore, « Charm City », du port de l'Inner Harbor aux ruelles de Fells Point",
+  "Nos adresses pour se divertir et se cultiver… de Mount Vernon à Hampden, de Camden Yards à Canton",
+  "Édition en français · aussi en English et Nederlands"
+ ],
+ "lead": "Essai non public : une première sélection de rendez-vous à Baltimore, du Nouvel An à l'été 2027. Prix en dollars, taxes et frais souvent en plus ; heures de Baltimore (6 heures de moins qu'à Paris).",
+ "src": "Dates et heures relevées le 31/12/2026 auprès de Visit Baltimore (baltimore.org), du Baltimore Symphony Orchestra, du Hippodrome Theatre, de Baltimore Center Stage, de l'Everyman Theatre, du Lyric, de la CFG Bank Arena, de la Baltimore Museum of Art, du Walters Art Museum et de la MLB (Orioles) ; Restaurant Week, Artscape et Preakness d'après la presse. Coordonnées : OpenStreetMap. Vérifiez avant de vous déplacer.",
+ "note": "Édition de Baltimore préparée le 31/12/2026 : la sélection s'étoffera.",
+ "dt": false,
+ "meta": {
+  "name": "Baltimore",
+  "ico": "🦀",
+  "sb": {
+   "fr": "Inner Harbor, Mount Vernon, Fells Point et environs",
+   "en": "Inner Harbor, Mount Vernon, Fells Point and beyond",
+   "nl": "Inner Harbor, Mount Vernon, Fells Point en omgeving",
+   "de": "Inner Harbor, Mount Vernon, Fells Point und Umgebung",
+   "es": "Inner Harbor, Mount Vernon, Fells Point y alrededores"
+  },
+  "comm": 0,
+  "city": "Baltimore",
+  "country": "États-Unis",
+  "live": 0,
+  "from": "2099-01-01T00:00:00+01:00"
+ },
+ "n25": "Le 25 décembre, la plupart des musées et des salles de Baltimore sont fermés : vérifiez avant de vous déplacer.",
+ "nE": "Pas de rendez-vous daté retenu à ce jour : profitez des musées, de l'Inner Harbor et des marchés couverts."
+}
