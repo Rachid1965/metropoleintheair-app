@@ -148,7 +148,9 @@ function grp(on){if(!on)return;
  if(!DZK){DZK={};fetch('/data/guide/algerie.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(j){var P=j.P||{};Object.keys(P).forEach(function(k){DZK[P[k][0]]=k});run()}).catch(function(){});return}
  var names=Object.keys(DZK).sort(function(a,b){return b.length-a.length});if(!names.length)return;var L=GL[lg()]||GL.fr;
  document.querySelectorAll('ul.res').forEach(function(u){var lis=[].filter.call(u.children,function(x){return x.tagName==='LI'&&!x.classList.contains('dzGh')});
-  if(lis.length<6){u.querySelectorAll(':scope>li.dzGh').forEach(function(h){h.remove()});return}
+  if(lis.length<6){lis.forEach(function(li){if(li.dataset.dzk===undefined){var b=li.querySelector('b'),ts=[(li.querySelector('.m')||{}).textContent||'',b?b.textContent.trim():''],k='';ts.push(ts[1].replace(/^[^·]{1,25}·\s*/,''));for(var n=0;n<names.length&&!k;n++)for(var z=0;z<3;z++)if(ts[z].trim().indexOf(names[n])===0){k=DZK[names[n]];break}li.dataset.dzk=k||''}
+    if(UN[li.dataset.dzk]&&!li.querySelector(':scope>.dzUn')){var un=document.createElement('span');un.className='dzUn';un.innerHTML='<i aria-hidden="true">🏛️</i>UNESCO';un.title=UNT[lg()]||UNT.fr;un.setAttribute('aria-label',un.title);li.appendChild(un)}});
+   u.querySelectorAll(':scope>li.dzGh').forEach(function(h){h.remove()});return}
   var seen={};lis.forEach(function(li,i){var g=li.dataset.dzg;if(g===undefined){var m=li.querySelector('.m'),b=li.querySelector('b'),ts=[m?m.textContent.trim():'',b?b.textContent.trim():'',li.textContent.trim()],k=null;ts.push(ts[1].replace(/^[^·]{1,25}·\s*/,''));
     for(var n=0;n<names.length&&!k;n++)for(var z=0;z<4;z++)if(ts[z].indexOf(names[n])===0){k=DZK[names[n]];break}
     var dated=/^(Temps fort|Highlight|Hoogtepunt|Höhepunkt|Momento)/i.test(ts[1])||b&&/\d{1,2}[:h]\d{2}|^(lun|mar|mer|jeu|ven|sam|dim|mon|tue|wed|thu|fri|sat|sun)/i.test(b.textContent.trim())&&!/^(En continu|Ongoing|Doorlopend|Fortlaufend|En curso)/i.test(b.textContent.trim());
