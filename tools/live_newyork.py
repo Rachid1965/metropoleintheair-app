@@ -13,7 +13,7 @@ from zoneinfo import ZoneInfo
 D = Path(__file__).resolve().parent.parent / 'data'
 UA = {'User-Agent': 'MetropoleInTheAir (contact@metropoleintheair.com)', 'Accept': 'application/json,text/calendar,*/*'}
 TZ = ZoneInfo('America/New_York')
-AUJ = dt.datetime.now(TZ).date(); FIN = AUJ + dt.timedelta(days=90)
+AUJ = dt.datetime.now(TZ).date(); FIN = AUJ + dt.timedelta(days=150)
 BBOX = (40.45, 41.15, -74.35, -73.40)  # New York et ses environs (Newark, Long Island proche, Westchester)
 def raw(u):
     with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60) as r: return r.read().decode('utf-8', 'replace')
@@ -41,7 +41,7 @@ def place(q):
 TYPES = [('sport', r'\b(vs\.?|game|match|run|race|5k|10k|marathon|yoga|fitness|bike|kayak)\b'), ('expo', r'\b(exhibit|exhibition|gallery)\b'),
          ('atel', r'\b(workshop|class|lecture|talk|tour|walk|birding|nature)\b'), ('fete', r'\b(festival|fest|market|parade|fair|celebration)\b'), ('cine', r'\b(film|movie|screening|cinema)\b')]
 FAM = r'\b(kids?|family|families|children|toddlers?|puppet|storytime)\b'
-NON = r'\b(volunteer|volunteering|meeting|webinar|virtual|online|registration|application|hiring|job fair|certification|board of|closed|cancel+ed|private)\b'
+NON = r'(it.s my park|\b(?:volunteer|volunteering|meeting|webinar|virtual|online|registration|application|hiring|job fair|certification|board of|closed|cancel+ed|private)\b)'
 out, vus = [], set()
 def ajoute(d, h, t, lieu, q, fin='', gratuit=0):
     t = html.unescape(re.sub(r'<[^>]+>', '', re.sub(r'\s+', ' ', t or ''))).strip()
@@ -65,6 +65,8 @@ for site, defaut, ville in SITES:
             for e in J.get('events', []):
                 v = e.get('venue') if isinstance(e.get('venue'), dict) else {}
                 lieu = v.get('venue') or defaut
+                cats = ' '.join(c.get('name', '') for c in e.get('categories', []) if isinstance(c, dict))
+                if 'SummerStage' in cats and nrm(lieu) == 'manhattan': lieu, v = 'SummerStage, Rumsey Playfield', {'address': 'Central Park', 'city': 'New York'}
                 adr = ', '.join(x for x in (v.get('address'), v.get('city') or ville, v.get('state') or 'New York') if x)
                 q = (html.unescape(lieu) + ', ' + adr) if v.get('address') else (html.unescape(lieu) + ', ' + ville + ', New York')
                 d0, h0, d1 = e['start_date'][:10], e['start_date'][11:16], e['end_date'][:10]
@@ -96,9 +98,11 @@ for u, ville in ICAL:
             if 'DTSTART' not in f or 'SUMMARY' not in f: continue
             d0, h0 = ics_date(':'.join(f['DTSTART']))
             if not (AUJ <= d0 <= FIN): continue
-            loc = f.get('LOCATION', ('', ''))[1].replace('\\,', ',')
-            lieu = loc.split(',')[0].strip()
-            if re.match(r'^\d', lieu): lieu = loc.split(',')[0].strip() if len(loc.split(',')) < 2 else loc.rsplit(',', 2)[0].strip()
+            loc = f.get('LOCATION', ('', ''))[1].replace('\\,', ',').replace('\\n', ', ').strip()
+            if n2 < 5: print('iCal LOCATION :', repr(loc)[:120])
+            parts = [x.strip() for x in loc.split(',') if x.strip()]
+            if not parts: continue
+            lieu = parts[0] if not re.match(r'^\d', parts[0]) else ', '.join(parts[:2])
             ajoute(d0.isoformat(), h0, f['SUMMARY'][1].replace('\\,', ','), lieu, (loc + ', New York') if loc else '', ''); n2 += 1
     except Exception as e:
         print('::warning::flux iCal non lu :', u, repr(e)[:200])
