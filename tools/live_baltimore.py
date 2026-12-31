@@ -45,7 +45,7 @@ def heure(s):
 TYPES = [('sport', r'\b(vs\.?|game|match|run|race|5k|10k|marathon|orioles|ravens|blast|wrestling|basketball)\b'), ('expo', r'\b(exhibit|exhibition|gallery)\b'),
          ('atel', r'\b(workshop|class|lecture|talk|tour|walk)\b'), ('fete', r'\b(festival|fest|market|parade|fair|celebration)\b'), ('cine', r'\b(film|movie|screening|cinema)\b')]
 FAM = r'\b(kids?|family|children|sesame|disney|puppet|storytime)\b'
-NON = r'\b(brunch|buffet|happy hour|dinner|bottomless|speed dating|networking|job fair|hiring|certification|application|info session|webinar|virtual|online|support group|meeting)\b'
+NON = r'\b(brunch|buffet|happy hour|dinner|bottomless|speed dating|networking|job fair|hiring|certification|application|info session|webinar|virtual|online|support group|meeting|office hours|working sessions?|registration)\b'
 out, vus = [], set()
 def ajoute(d, h, t, lieu, fin=''):
     t = html.unescape(re.sub(r'\s+', ' ', t)).strip()
@@ -87,6 +87,22 @@ try:
         n1 += 1
 except Exception as e:
     print('::warning::agenda de l\'office du tourisme non lu :', repr(e)[:200])
+# 1 bis. Agendas des lieux (module WordPress « The Events Calendar », interface publique /wp-json/tribe/events/v1/events)
+SALLES = [('https://creativealliance.org', 'Creative Alliance'), ('https://thewalters.org', 'The Walters Art Museum')]
+n3 = 0
+for site, lieu in SALLES:
+    try:
+        u = site + '/wp-json/tribe/events/v1/events?per_page=50&start_date=%s&end_date=%s' % (AUJ.isoformat(), FIN.isoformat())
+        for _ in range(10):
+            J = get(u)
+            for e in J.get('events', []):
+                d0, h0 = e['start_date'][:10], e['start_date'][11:16]; d1 = e['end_date'][:10]
+                if e.get('all_day'): h0 = ''
+                ajoute(d0, '' if h0 == '00:00' else h0, e.get('title', ''), lieu, d1 if d1 > d0 else ''); n3 += 1
+            u = J.get('next_rest_url')
+            if not u: break
+    except Exception as e:
+        print('::warning::agenda non lu :', site, repr(e)[:200])
 # 2. Orioles à Camden Yards
 n2 = 0
 try:
@@ -103,4 +119,4 @@ out.sort(key=lambda e: (e['d'], e['h'] or '99', e['t']))
 if out or not (D / 'live' / '_auto_baltimore.json').exists():
     (D / 'live' / '_auto_baltimore.json').write_text(json.dumps({'maj': dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M+00:00'), 'events': out}, ensure_ascii=False, indent=0) + '\n', 'utf-8')
 GEOF.write_text(json.dumps(GEO, ensure_ascii=False, indent=0, sort_keys=True) + '\n', 'utf-8')
-print('Baltimore automatique :', len(out), 'rendez-vous (office du tourisme :', n1, 'fiches ; Orioles :', n2, 'matchs)', '; lieux géocodés en cache :', sum(1 for v in GEO.values() if v))
+print('Baltimore automatique :', len(out), 'rendez-vous (office du tourisme :', n1, 'fiches ; lieux :', n3, '; Orioles :', n2, 'matchs)', '; lieux géocodés en cache :', sum(1 for v in GEO.values() if v))
