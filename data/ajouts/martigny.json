@@ -908,5 +908,23 @@
   "enfants": true,
   "fin": "2027-10-17",
   "source": "valais.ch"
+ },
+ {
+  "d": "2027-01-23",
+  "h": "20:30",
+  "t": "Orti Sumus (slam et électroacoustique, fin de résidence)",
+  "en": "Orti Sumus (slam poetry and electroacoustic music, end of residency)",
+  "nl": "Orti Sumus (slam en elektroakoestiek, einde residentie)",
+  "de": "Orti Sumus (Slam und Elektroakustik, Residenzabschluss)",
+  "es": "Orti Sumus (slam y electroacústica, fin de residencia)",
+  "lieu": "Espace Parallèle, route Cantonale 5, Saint-Maurice",
+  "commune": "Saint-Maurice",
+  "key": "saintmaurice",
+  "lat": 46.1968129,
+  "lng": 7.0213956,
+  "type": "spec",
+  "prix": "voir site",
+  "enfants": false,
+  "source": "guidle.com (agenda culturevalais)"
  }
 ]

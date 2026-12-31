@@ -21659,7 +21659,8 @@
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "CEPAC Vélodrome, 3 Boulevard Michelet, Marseille",
-   "sig": "Big Top Village (Prado)|43.27000|5.39600"
+   "sig": "Big Top Village (Prado)|43.27000|5.39600",
+   "note": "31/12/2026 : fiche BIAC 2027 de l'office de tourisme sans adresse du village de chapiteaux (« différents lieux, 13008 ») ; plages du Prado seulement pour une édition antérieure. Point non changé."
   },
   "ma_citeradieuse": {
    "nom": "Cité radieuse Le Corbusier",
@@ -22738,8 +22739,8 @@
    ],
    "ecart_m": 1494,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (31/12/2026) : parcours officiel des batailles de fleurs : place Masséna, avenue de Verdun, Promenade des Anglais, quai des États-Unis (explorenicecotedazur.com) ; le point est sur le quai des États-Unis, dans le parcours",
    "sig": "Promenade des Anglais (quai des États-Unis)|43.69497|7.27660"
   },
   "ni_massenamusee": {
@@ -28348,7 +28349,8 @@
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Botermarkt, Gand",
-   "sig": "Musées de Gand (plusieurs lieux)|51.05430|3.72500"
+   "sig": "Musées de Gand (plusieurs lieux)|51.05430|3.72500",
+   "note": "31/12/2026 : lieu générique (Late Thursday dans plusieurs musées), pas d'adresse unique ; point au centre gardé."
   },
   "ga_minard": {
    "nom": "Minardschouwburg",
@@ -28391,8 +28393,8 @@
     3.727438
    ],
    "vu": "2026-12-31",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (31/12/2026) : Sint-Pietersplein (le point est sur l'église Onze-Lieve-Vrouw Sint-Pieterskerk dans OpenStreetMap)",
    "au_point": "Onze-Lieve-Vrouw Sint-Pieterskerk, Sint-Pietersplein, Gand",
    "sig": "Église Notre-Dame-Saint-Pierre (Sint-Pieterskerk)|51.04238|3.72744"
   },
@@ -30091,8 +30093,8 @@
     -76.620909
    ],
    "vu": "2026-12-31",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (31/12/2026) : 12 North Eutaw Street (fiches Ticketmaster, Visit Maryland ; point à moins de 10 m de l'adresse géocodée)",
    "au_point": "9 North Eutaw Street, Baltimore",
    "sig": "Hippodrome Theatre|39.28980|-76.62091"
   },
@@ -30164,8 +30166,8 @@
     -76.618201
    ],
    "vu": "2026-12-31",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (31/12/2026) : 140 West Mount Royal Avenue (Modell Performing Arts Center at the Lyric ; point identique à l'adresse géocodée)",
    "au_point": "The Patricia and Arthur Modell Performing Arts Center at the Lyric, 140 West Mount Royal Avenue, Baltimore",
    "sig": "The Lyric|39.30598|-76.61820"
   },

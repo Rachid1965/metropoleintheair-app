@@ -899,5 +899,23 @@
   "nl": "„Le mensonge suffit”: Cie Halte, naar Christopher Bouix",
   "de": "„Le mensonge suffit“: Cie Halte, nach Christopher Bouix",
   "es": "«Le mensonge suffit»: Cie Halte, basado en Christopher Bouix"
+ },
+ {
+  "d": "2027-02-26",
+  "h": "20:00",
+  "t": "Mathieu Madénian, « À pleurer de rire » (humour)",
+  "en": "Mathieu Madénian, “À pleurer de rire” (stand-up comedy)",
+  "nl": "Mathieu Madénian, „À pleurer de rire” (humor)",
+  "de": "Mathieu Madénian, „À pleurer de rire“ (Comedy)",
+  "es": "Mathieu Madénian, «À pleurer de rire» (humor)",
+  "lieu": "Salle Aristide Briand, avenue Antoine-Pinay",
+  "commune": "Saint-Chamond",
+  "key": "saintchamond",
+  "lat": 45.47516,
+  "lng": 4.51271,
+  "type": "spec",
+  "prix": "voir site",
+  "enfants": false,
+  "source": "infoconcert.com, fest.fr"
  }
 ]
