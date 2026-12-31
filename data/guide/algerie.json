@@ -1,89 +1,49 @@
 {
  "C": {
   "alger": [
-   "Alger",
-   36.76,
-   3.05
+   "Alger et la côte centrale",
+   36.711,
+   2.974
   ],
-  "tipaza": [
-   "Tipasa",
-   36.592,
-   2.448
-  ],
-  "blida": [
-   "Blida, Chréa",
-   36.427,
-   2.877
-  ],
-  "oran": [
-   "Oran",
-   35.7,
-   -0.645
-  ],
-  "tlemcen": [
-   "Tlemcen",
-   34.88,
-   -1.32
-  ],
-  "constantine": [
-   "Constantine",
-   36.366,
-   6.61
-  ],
-  "annaba": [
-   "Annaba, El Kala",
-   36.89,
-   7.75
-  ],
-  "bejaia": [
-   "Béjaïa",
-   36.76,
-   5.06
+  "oranie": [
+   "L'Oranie et Tlemcen",
+   35.363,
+   -0.935
   ],
   "kabylie": [
-   "Kabylie, Djurdjura",
-   36.6,
-   4.1
+   "La Kabylie et la côte des Babors",
+   36.675,
+   4.961
   ],
-  "jijel": [
-   "Jijel, Taza",
-   36.7,
-   5.7
-  ],
-  "setif": [
-   "Sétif, Djémila",
-   36.25,
-   5.6
+  "est": [
+   "Le Constantinois et l'Est",
+   36.513,
+   6.956
   ],
   "aures": [
-   "Batna, Aurès",
-   35.55,
-   6.3
+   "Les Aurès",
+   35.549,
+   6.278
   ],
-  "ouarsenis": [
-   "Ouarsenis",
+  "hautsplateaux": [
+   "Les Hauts Plateaux et l'Ouarsenis",
    35.854,
    1.973
   ],
   "mzab": [
-   "Ghardaïa, vallée du M'zab",
-   32.48,
-   3.68
+   "Le M'zab et les oasis",
+   32.477,
+   3.697
   ],
   "saoura": [
-   "Taghit, Saoura",
+   "La Saoura et le Grand Erg",
    30.917,
    -2.029
   ],
-  "tassili": [
-   "Djanet, Tassili n'Ajjer",
-   24.3,
-   9.5
-  ],
-  "hoggar": [
-   "Tamanrasset, Hoggar",
-   23.0,
-   5.58
+  "grandsud": [
+   "Le Grand Sud : Tassili et Hoggar",
+   23.667,
+   7.623
   ]
  },
  "P": {
@@ -137,85 +97,85 @@
   ],
   "dz_tipasa": [
    "Tipasa",
-   "tipaza",
+   "alger",
    36.591818,
    2.448251
   ],
   "dz_chrea": [
    "Parc national de Chréa",
-   "blida",
+   "alger",
    36.426785,
    2.876503
   ],
   "dz_santacruz": [
    "Fort de Santa Cruz",
-   "oran",
+   "oranie",
    35.709224,
    -0.665046
   ],
   "dz_zabana": [
    "Musée national Ahmed-Zabana",
-   "oran",
+   "oranie",
    35.695636,
    -0.645124
   ],
   "dz_frontmer": [
    "Front de mer d'Oran",
-   "oran",
+   "oranie",
    35.706108,
    -0.634588
   ],
   "dz_sidimcid": [
    "Pont de Sidi M'Cid",
-   "constantine",
+   "est",
    36.372423,
    6.614298
   ],
   "dz_palaisbey": [
    "Palais Ahmed Bey",
-   "constantine",
+   "est",
    36.367755,
    6.611644
   ],
   "dz_cirta": [
    "Musée national Cirta",
-   "constantine",
+   "est",
    36.36285,
    6.607111
   ],
   "dz_mansourah": [
    "Mansourah",
-   "tlemcen",
+   "oranie",
    34.873317,
    -1.330265
   ],
   "dz_pntlemcen": [
    "Parc national de Tlemcen",
-   "tlemcen",
+   "oranie",
    34.828481,
    -1.400865
   ],
   "dz_hippone": [
    "Hippone",
-   "annaba",
+   "est",
    36.882034,
    7.751782
   ],
   "dz_elkala": [
    "Parc national d'El Kala",
-   "annaba",
+   "est",
    36.770828,
    8.415758
   ],
   "dz_gouraya": [
    "Parc national de Gouraya",
-   "bejaia",
+   "kabylie",
    36.783915,
    5.01624
   ],
   "dz_capcarbon": [
    "Cap Carbon",
-   "bejaia",
+   "kabylie",
    36.776074,
    5.102859
   ],
@@ -227,13 +187,13 @@
   ],
   "dz_taza": [
    "Parc national de Taza",
-   "jijel",
+   "kabylie",
    36.692246,
    5.597892
   ],
   "dz_djemila": [
    "Djémila",
-   "setif",
+   "est",
    36.3209,
    5.73679
   ],
@@ -251,7 +211,7 @@
   ],
   "dz_theniet": [
    "Parc national de Theniet El Had",
-   "ouarsenis",
+   "hautsplateaux",
    35.853715,
    1.973026
   ],
@@ -269,13 +229,13 @@
   ],
   "dz_tassili": [
    "Tassili n'Ajjer",
-   "tassili",
+   "grandsud",
    24.071521,
    9.615585
   ],
   "dz_assekrem": [
    "Assekrem",
-   "hoggar",
+   "grandsud",
    23.26219,
    5.631292
   ]
@@ -657,16 +617,14 @@
     3.250161
    ]
   ],
-  "oran": [
+  "oranie": [
    [
     "La Comète",
     "1 rue de la Paix, Oran",
     "Adresse historique du centre d'Oran : cuisine française aux accents méditerranéens et poisson frais.",
     35.703036,
     -0.645933
-   ]
-  ],
-  "tlemcen": [
+   ],
    [
     "Restaurant Marrakech",
     "78 lotissement Korso, boulevard Imama, Mansourah",
@@ -722,26 +680,26 @@
  "txt": [
   "L'air du temps en Algérie",
   "",
-  "L'Algérie, de la Casbah d'Alger aux grès du Tassili",
-  "Nos adresses pour se cultiver et découvrir… d'Oran à Constantine, de la Kabylie au Hoggar",
+  "L'Algérie, de la Méditerranée au Sahara, en neuf grandes régions",
+  "Nos adresses pour se cultiver et découvrir… de la Casbah au Tassili, de la Kabylie au Hoggar",
   "Édition en français · aussi en English et Nederlands"
  ],
- "lead": "Essai non public : une première sélection pour découvrir l'Algérie, ville par ville, avec une rubrique « Nature et découverte ». Prix en dinars (DA) ; heure d'Alger (la même qu'à Paris en hiver, une heure de moins en été). Avant d'aller dans le Sud ou près des frontières, consultez les conseils aux voyageurs (diplomatie.gouv.fr).",
+ "lead": "Essai non public : une première sélection pour découvrir l'Algérie, par grandes régions touristiques, avec une rubrique « Nature et découverte ». Prix en dinars (DA) ; heure d'Alger (la même qu'à Paris en hiver, une heure de moins en été). Avant d'aller dans le Sud ou près des frontières, consultez les conseils aux voyageurs (diplomatie.gouv.fr).",
  "src": "Relevé le 31/12/2026 : Opéra d'Alger (operaalger.dz), UNESCO, guides de voyage (Routard, Petit Futé, Lonely Planet), Office national du tourisme ; dates de Yennayer, du Ramadan et des fêtes d'après la loi et la presse algérienne (APS, Observalgérie), sous réserve de l'annonce officielle. Coordonnées : OpenStreetMap. Vérifiez avant de vous déplacer.",
- "note": "Édition Algérie préparée le 31/12/2026 : la sélection s'étoffera ville par ville.",
+ "note": "Édition Algérie préparée le 31/12/2026, par grandes régions touristiques : la sélection s'étoffera.",
  "dt": false,
  "meta": {
   "name": "Algérie",
   "ico": "🇩🇿",
   "sb": {
-   "fr": "Alger, Oran, Constantine, Tlemcen et tout le pays",
-   "en": "Algiers, Oran, Constantine, Tlemcen and the whole country",
-   "nl": "Algiers, Oran, Constantine, Tlemcen en het hele land",
-   "de": "Algier, Oran, Constantine, Tlemcen und das ganze Land",
-   "es": "Argel, Orán, Constantine, Tremecén y todo el país"
+   "fr": "Neuf grandes régions, de la Méditerranée au Sahara",
+   "en": "Nine great regions, from the Mediterranean to the Sahara",
+   "nl": "Negen grote regio's, van de Middellandse Zee tot de Sahara",
+   "de": "Neun große Regionen, vom Mittelmeer bis zur Sahara",
+   "es": "Nueve grandes regiones, del Mediterráneo al Sáhara"
   },
   "comm": 0,
-  "city": "Alger",
+  "city": "Algérie",
   "country": "Algérie",
   "live": 0,
   "from": "2099-01-01T00:00:00+01:00"
