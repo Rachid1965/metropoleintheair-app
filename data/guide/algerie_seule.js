@@ -254,5 +254,9 @@ setInterval(run,1500);document.addEventListener('change',function(e){if(e.target
   o.innerHTML='<div class="bx"><h3>🏛️ '+t[0]+'</h3><p>'+t[1]+'</p>'+S.map(function(x,i){return '<button type="button" class="s" data-i="'+i+'">'+x[0]+'</button>'}).join('')+'<button type="button" class="x">'+t[2]+'</button></div>';
   o.addEventListener('click',function(e){var s=e.target.closest('button.s');if(s){var f=document.getElementById('fq');o.remove();if(f){f.value=S[+s.dataset.i][1];f.dispatchEvent(new Event('input',{bubbles:true}));f.dispatchEvent(new Event('change',{bubbles:true}));setTimeout(function(){var r=document.querySelector('#recherche');if(r)r.scrollIntoView({behavior:'smooth',block:'start'})},300)}return}
    if(e.target===o||e.target.closest('button.x'))o.remove()});document.body.appendChild(o)}
- setInterval(put,1500);setTimeout(put,400);
+ var UNN=["Casbah d'Alger","Tipasa","Mausolée royal de Maurétanie","Djémila","Timgad","Vallée du M'zab","El Atteuf","Ghardaïa","Tassili n'Ajjer"];
+ /* agenda et « Événements en cours » : le nom du lieu est dans span.v */
+ function ag(){if(!document.documentElement.classList.contains('itaDZ'))return;document.querySelectorAll('#cont li,#days li').forEach(function(li){if(li.querySelector('.dzUn'))return;var v=li.querySelector('.v');if(!v)return;var t=v.textContent.trim();
+  if(!UNN.some(function(n){return t.indexOf(n)===0}))return;var un=document.createElement('span');un.className='dzUn';un.innerHTML='<i aria-hidden="true">🏛️</i>UNESCO';un.title=(typeof UNT!=='undefined'&&(UNT[L()]||UNT.fr))||'UNESCO';un.setAttribute('aria-label',un.title);li.appendChild(un)})}
+ setInterval(function(){put();ag()},1500);setTimeout(function(){put();ag()},400);
 })();
