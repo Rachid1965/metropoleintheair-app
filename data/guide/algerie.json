@@ -568,9 +568,97 @@
    "grandsud",
    22.785937,
    5.52914
+  ],
+  "dz_ibnkhaldoun": [
+   "Salle Ibn Khaldoun",
+   "alger",
+   36.774144,
+   3.057043
+  ],
+  "dz_ibnzeydoun": [
+   "Salle Ibn Zeydoun (Riadh El Feth)",
+   "alger",
+   36.743027,
+   3.069981
+  ],
+  "dz_coupole": [
+   "La Coupole, complexe olympique Mohamed-Boudiaf",
+   "alger",
+   36.762042,
+   2.997124
+  ],
+  "dz_palaisdey": [
+   "Palais du Dey (Casbah)",
+   "alger",
+   36.784546,
+   3.055111
+  ],
+  "dz_pcannaba": [
+   "Palais de la culture Mohamed-Boudiaf, Annaba",
+   "est",
+   36.9027,
+   7.757135
+  ],
+  "dz_zenithcne": [
+   "Zénith de Constantine (salle Ahmed-Bey)",
+   "est",
+   36.29508,
+   6.623562
+  ],
+  "dz_touriblida": [
+   "Théâtre municipal Mohamed-Touri, Blida",
+   "alger",
+   36.469728,
+   2.828154
+  ],
+  "dz_safex": [
+   "Palais des expositions des Pins maritimes (SAFEX)",
+   "alger",
+   36.733178,
+   3.160673
+  ],
+  "dz_sba": [
+   "Sidi Bel Abbès",
+   "oranie",
+   35.19074,
+   -0.634115
+  ],
+  "dz_tlemcen": [
+   "Tlemcen",
+   "oranie",
+   34.881789,
+   -1.316699
   ]
  },
  "E": [
+  [
+   "2027-01-01",
+   "15:00",
+   "« Les Scouts de la forêt » : spectacle pour enfants",
+   "dz_zenithcne",
+   "",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "“Les Scouts de la forêt”: show for children",
+   "“Les Scouts de la forêt”: voorstelling voor kinderen"
+  ],
+  [
+   "2027-01-01",
+   "18:00",
+   "Concert de Babylone",
+   "dz_ibnkhaldoun",
+   "2 300 DA",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Babylone in concert",
+   "Concert van Babylone"
+  ],
   [
    "2027-01-01",
    "19:30",
@@ -584,6 +672,118 @@
    "",
    "Concert: Viennese waltzes",
    "Concert: Weense walsen"
+  ],
+  [
+   "2027-01-01",
+   "20:30",
+   "Qaâda chaâbi avec Rachid Chiyah et Karim Touzout, sur la placette du café Tlemçani",
+   "dz_casbah",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Chaâbi evening with Rachid Chiyah and Karim Touzout, on the Café Tlemçani square",
+   "Chaâbi-avond met Rachid Chiyah en Karim Touzout, op het pleintje van café Tlemçani"
+  ],
+  [
+   "2027-01-01",
+   "20:30",
+   "Concert chaâbi avec Reda Laâlal et Amine Bouchala",
+   "dz_palaisdey",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Chaâbi concert with Reda Laâlal and Amine Bouchala",
+   "Chaâbi-concert met Reda Laâlal en Amine Bouchala"
+  ],
+  [
+   "2027-01-02",
+   "17:00",
+   "Fares Barket : spectacle d'humour",
+   "dz_pcannaba",
+   "1 000 DA",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Fares Barket: comedy show",
+   "Fares Barket: comedyshow"
+  ],
+  [
+   "2027-01-03",
+   "17:00",
+   "« La Symphonie du Tassili » : concert sur le site de Tisras, dans le Tassili n'Ajjer",
+   "dz_tassili",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“The Tassili Symphony”: concert at the Tisras site in the Tassili n'Ajjer",
+   "“De symfonie van de Tassili”: concert op de site van Tisras, in de Tassili n'Ajjer"
+  ],
+  [
+   "2027-01-05",
+   "10:00",
+   "Journées du théâtre court de la wilaya de Blida",
+   "dz_touriblida",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Short theatre days of Blida province",
+   "Dagen van het korte theater van Blida"
+  ],
+  [
+   "2027-01-07",
+   "18:00",
+   "Concert de Hassiba Abderraouf",
+   "dz_ibnzeydoun",
+   "1 000 DA",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Hassiba Abderraouf in concert",
+   "Concert van Hassiba Abderraouf"
+  ],
+  [
+   "2027-01-07",
+   "19:00",
+   "Concert du groupe El Besta",
+   "dz_ibnkhaldoun",
+   "dès 2 800 DA",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "El Besta in concert",
+   "Concert van de groep El Besta"
+  ],
+  [
+   "2027-01-15",
+   "15:00",
+   "Lounis Aït Menguellet en concert pour Yennayer 2977",
+   "dz_coupole",
+   "2 000 DA",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Lounis Aït Menguellet in concert for Yennayer 2977",
+   "Lounis Aït Menguellet in concert voor Yennayer 2977"
   ]
  ],
  "K": [
@@ -1594,9 +1794,17 @@
  },
  "TF": [
   [
+   "saoura",
+   "Festival culturel national d'Ahellil à Timimoun",
+   "18e édition ouverte le 26 décembre 2026 : plus de 40 troupes d'ahellil, le chant du Gourara inscrit au patrimoine immatériel de l'UNESCO.",
+   "depuis le 26 décembre 2026 · date de clôture non publiée",
+   1,
+   "2027-01-03"
+  ],
+  [
    "kabylie",
    "Yennayer 2977, le Nouvel An amazigh",
-   "Jour férié dans toute l'Algérie ; le grand repas se prend la veille au soir, en famille.",
+   "Jour férié dans toute l'Algérie ; le grand repas se prend la veille au soir, en famille. Célébration nationale à Tlemcen du 10 au 12 janvier : défilés, souk de Yennayer et rencontres.",
    "12 janvier 2027",
    1,
    "2027-01-12"
@@ -1604,7 +1812,7 @@
   [
    "alger",
    "Ramadan 1448",
-   "Début prévu vers le 8 février 2027 selon les calculs astronomiques, date officielle annoncée la veille ; la vie nocturne se déplace après la rupture du jeûne.",
+   "Début prévu vers le 8 février 2027 selon les calculs astronomiques, date officielle annoncée la veille ; la vie nocturne se déplace après la rupture du jeûne ; soirées musicales chaque soir à l'Opéra d'Alger, vers 22 h.",
    "vers le 8 février – 9 mars 2027 (à confirmer)",
    0,
    "2027-03-10"
@@ -1619,19 +1827,11 @@
   ],
   [
    "alger",
-   "Fête de l'Indépendance",
-   "Fête nationale, jour férié, célébrée dans tout le pays.",
-   "5 juillet 2027",
-   1,
-   "2027-07-05"
-  ],
-  [
-   "saoura",
-   "Festival culturel national d'Ahellil à Timimoun",
-   "18e édition ouverte le 26 décembre 2026 : plus de 40 troupes d'ahellil, le chant du Gourara inscrit au patrimoine immatériel de l'UNESCO.",
-   "depuis le 26 décembre 2026 · date de clôture non publiée",
-   1,
-   "2027-01-03"
+   "Festival national de la chanson chaâbi",
+   "La musique populaire d'Alger à l'honneur pendant quatre soirées ; en 2026, du 9 au 12 mars.",
+   "vers mi-mars 2027 (date approximative)",
+   0,
+   "2027-03-20"
   ],
   [
    "mzab",
@@ -1642,36 +1842,28 @@
    "2027-03-31"
   ],
   [
-   "grandsud",
-   "La Sbeïba de Djanet",
-   "La danse des épées des ksour d'El Mihan et de Zelouaz, pour l'Achoura, inscrite au patrimoine immatériel de l'UNESCO ; en 2026, festival du 22 au 26 juin.",
-   "autour de l'Achoura, vers le 15 juin 2027 (à confirmer)",
-   1,
-   "2027-06-20"
+   "est",
+   "Festival du film méditerranéen d'Annaba",
+   "Plus de 50 films d'une vingtaine de pays du bassin méditerranéen ; la 6e édition s'est tenue en avril 2026.",
+   "en avril 2027 (date approximative)",
+   0,
+   "2027-04-30"
+  ],
+  [
+   "alger",
+   "Festival international de musique symphonique",
+   "Une vingtaine d'orchestres étrangers à l'Opéra d'Alger, avec des concerts aussi à Oran ; en 2026, du 30 avril au 7 mai.",
+   "fin avril – début mai 2027 (date approximative)",
+   0,
+   "2027-05-10"
   ],
   [
    "aures",
-   "Festival international de Timgad",
-   "Concerts d'été au théâtre de plein air voisin de la cité romaine ; la 43e édition s'est tenue du 9 au 13 juillet 2026.",
-   "en juillet (dates 2027 à confirmer)",
+   "Festival international du film Imedghassen à Batna",
+   "Courts métrages du monde entier et ateliers de cinéma, du nom du mausolée numide voisin ; en 2026, du 5 au 11 mai.",
+   "début mai 2027 (date approximative)",
    0,
-   "2027-07-31"
-  ],
-  [
-   "alger",
-   "FIBDA, Festival international de la bande dessinée d'Alger",
-   "Expositions, rencontres et dédicaces sur l'esplanade de Riadh El Feth ; en 2026, du 1er au 5 octobre.",
-   "début octobre (dates 2027 à confirmer)",
-   1,
-   "2027-10-10"
-  ],
-  [
-   "alger",
-   "SILA, Salon international du livre d'Alger",
-   "Le grand salon du livre du Maghreb, au Palais des expositions des Pins maritimes ; en 2026, du 28 octobre au 7 novembre.",
-   "fin octobre – début novembre (dates 2027 à confirmer)",
-   0,
-   "2027-11-15"
+   "2027-05-15"
   ],
   [
    "alger",
@@ -1682,36 +1874,12 @@
    "2027-05-18"
   ],
   [
-   "alger",
-   "Mawlid Ennabaoui",
-   "L'anniversaire du Prophète, jour férié : veillées, bougies et pétards dans les quartiers.",
-   "vers le 14 ou 15 août 2027 (date approximative)",
+   "grandsud",
+   "La Sbeïba de Djanet",
+   "La danse des épées des ksour d'El Mihan et de Zelouaz, pour l'Achoura, inscrite au patrimoine immatériel de l'UNESCO ; en 2026, festival du 22 au 26 juin.",
+   "autour de l'Achoura, vers le 15 juin 2027 (à confirmer)",
    1,
-   "2027-08-16"
-  ],
-  [
-   "alger",
-   "Fête de la Révolution",
-   "Anniversaire du déclenchement de la guerre de libération (1954), jour férié et cérémonies dans tout le pays.",
-   "1er novembre 2027",
-   1,
-   "2027-11-01"
-  ],
-  [
-   "alger",
-   "Festival national de la chanson chaâbi",
-   "La musique populaire d'Alger à l'honneur pendant quatre soirées ; en 2026, du 9 au 12 mars.",
-   "vers mi-mars 2027 (date approximative)",
-   0,
-   "2027-03-20"
-  ],
-  [
-   "alger",
-   "Festival international de musique symphonique",
-   "Une vingtaine d'orchestres étrangers à l'Opéra d'Alger, avec des concerts aussi à Oran ; en 2026, du 30 avril au 7 mai.",
-   "fin avril – début mai 2027 (date approximative)",
-   0,
-   "2027-05-10"
+   "2027-06-20"
   ],
   [
    "alger",
@@ -1723,11 +1891,99 @@
   ],
   [
    "alger",
+   "Foire internationale d'Alger",
+   "La grande foire annuelle du pays, avec ses pavillons nationaux et étrangers, au Palais des expositions des Pins maritimes.",
+   "du 21 au 26 juin 2027",
+   0,
+   "2027-06-26"
+  ],
+  [
+   "alger",
+   "Fête de l'Indépendance",
+   "Fête nationale, jour férié, célébrée dans tout le pays.",
+   "5 juillet 2027",
+   1,
+   "2027-07-05"
+  ],
+  [
+   "aures",
+   "Festival international de Timgad",
+   "Concerts d'été au théâtre de plein air voisin de la cité romaine ; la 43e édition s'est tenue du 9 au 13 juillet 2026.",
+   "en juillet (dates 2027 à confirmer)",
+   0,
+   "2027-07-31"
+  ],
+  [
+   "kabylie",
+   "Fête du bijou d'Ath Yenni",
+   "Les bijoutiers kabyles exposent l'argent émaillé dans les villages perchés des Ath Yenni ; l'édition 2026, prévue du 30 juillet au 8 août, a été reportée.",
+   "fin juillet – début août 2027 (date approximative)",
+   1,
+   "2027-08-15"
+  ],
+  [
+   "alger",
+   "Mawlid Ennabaoui",
+   "L'anniversaire du Prophète, jour férié : veillées, bougies et pétards dans les quartiers.",
+   "vers le 14 ou 15 août 2027 (date approximative)",
+   1,
+   "2027-08-16"
+  ],
+  [
+   "alger",
    "Festival national de la musique actuelle de Tipasa",
    "Rock, rap, fusion et nouvelles scènes algériennes, à la fin de l'été ; en 2026, du 27 au 30 août.",
    "fin août 2027 (date approximative)",
    0,
    "2027-09-01"
+  ],
+  [
+   "oranie",
+   "Festival national du raï à Sidi Bel Abbès",
+   "Le raï retrouve sa ville natale pour quatre soirées de concerts ; en 2026, du 31 août au 3 septembre.",
+   "fin août – début septembre 2027 (date approximative)",
+   0,
+   "2027-09-05"
+  ],
+  [
+   "alger",
+   "FIBDA, Festival international de la bande dessinée d'Alger",
+   "Expositions, rencontres et dédicaces sur l'esplanade de Riadh El Feth ; en 2026, du 1er au 5 octobre.",
+   "début octobre (dates 2027 à confirmer)",
+   1,
+   "2027-10-10"
+  ],
+  [
+   "kabylie",
+   "Festival international du théâtre de Béjaïa",
+   "Troupes algériennes et étrangères au Théâtre régional de Béjaïa ; en 2026, du 15 au 23 octobre.",
+   "mi-octobre 2027 (date approximative)",
+   0,
+   "2027-10-31"
+  ],
+  [
+   "grandsud",
+   "Festival international de l'art rupestre à Djanet",
+   "Expositions, conférences et sorties vers les gravures et peintures du Tassili n'Ajjer ; 1re édition du 20 au 24 octobre 2026.",
+   "fin octobre 2027 (date approximative)",
+   0,
+   "2027-10-31"
+  ],
+  [
+   "alger",
+   "Fête de la Révolution",
+   "Anniversaire du déclenchement de la guerre de libération (1954), jour férié et cérémonies dans tout le pays.",
+   "1er novembre 2027",
+   1,
+   "2027-11-01"
+  ],
+  [
+   "alger",
+   "SILA, Salon international du livre d'Alger",
+   "Le grand salon du livre du Maghreb, au Palais des expositions des Pins maritimes ; en 2026, du 28 octobre au 7 novembre.",
+   "fin octobre – début novembre (dates 2027 à confirmer)",
+   0,
+   "2027-11-15"
   ],
   [
    "alger",
@@ -1746,6 +2002,14 @@
    "2027-12-15"
   ],
   [
+   "est",
+   "DimaJazz, festival international de jazz de Constantine",
+   "Le grand rendez-vous du jazz en Algérie, au Théâtre régional de Constantine ; en 2026, du 9 au 12 décembre.",
+   "décembre 2027 (date approximative)",
+   0,
+   "2027-12-15"
+  ],
+  [
    "oranie",
    "Festival international du raï d'Oran",
    "Les grandes voix du raï et des artistes étrangers dans la ville où ce chant est né ; 1re édition du 26 au 30 décembre 2026.",
@@ -1760,46 +2024,6 @@
    "en fin d'année 2027 (date approximative)",
    0,
    "2027-12-31"
-  ],
-  [
-   "kabylie",
-   "Fête du bijou d'Ath Yenni",
-   "Les bijoutiers kabyles exposent l'argent émaillé dans les villages perchés des Ath Yenni ; l'édition 2026, prévue du 30 juillet au 8 août, a été reportée.",
-   "fin juillet – début août 2027 (date approximative)",
-   1,
-   "2027-08-15"
-  ],
-  [
-   "kabylie",
-   "Festival international du théâtre de Béjaïa",
-   "Troupes algériennes et étrangères au Théâtre régional de Béjaïa ; en 2026, du 15 au 23 octobre.",
-   "mi-octobre 2027 (date approximative)",
-   0,
-   "2027-10-31"
-  ],
-  [
-   "est",
-   "Festival du film méditerranéen d'Annaba",
-   "Plus de 50 films d'une vingtaine de pays du bassin méditerranéen ; la 6e édition s'est tenue en avril 2026.",
-   "en avril 2027 (date approximative)",
-   0,
-   "2027-04-30"
-  ],
-  [
-   "aures",
-   "Festival international du film Imedghassen à Batna",
-   "Courts métrages du monde entier et ateliers de cinéma, du nom du mausolée numide voisin ; en 2026, du 5 au 11 mai.",
-   "début mai 2027 (date approximative)",
-   0,
-   "2027-05-15"
-  ],
-  [
-   "grandsud",
-   "Festival international de l'art rupestre à Djanet",
-   "Expositions, conférences et sorties vers les gravures et peintures du Tassili n'Ajjer ; 1re édition du 20 au 24 octobre 2026.",
-   "fin octobre 2027 (date approximative)",
-   0,
-   "2027-10-31"
   ],
   [
    "grandsud",
