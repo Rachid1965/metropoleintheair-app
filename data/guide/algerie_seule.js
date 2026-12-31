@@ -71,14 +71,14 @@ function photo(on){var t=document.getElementById('metF'),cr=document.getElementB
  ft.style.display='none';
  var w=document.querySelector('footer.ft .w'),bt=document.getElementById('dzCrBtn'),lb='📷 '+(T[l]||T.fr)+' ›';
  if(w){if(!bt){bt=document.createElement('button');bt.type='button';bt.id='dzCrBtn';bt.className='ftIn';
-   bt.style.cssText='background:none;border:0;padding:0;margin:4px 0 0;font:inherit;font-size:13px;color:#e9c46a;text-decoration:underline;cursor:pointer;display:block';
+   bt.style.cssText='background:none;border:0;padding:0;margin:1px 0 0 10px;font:inherit;font-size:10px;line-height:1.3;color:#e3c171;text-decoration:underline;text-underline-offset:3px;cursor:pointer;display:inline';/* 31/12/2026, 21 h 24 (Christophe) : sur la même ligne que « Sources, données et mentions légales » */
    bt.addEventListener('click',function(){var d=document.getElementById('dzCredits'),o=document.createElement('div');o.id='ftPop';o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');
     var X={fr:'Fermer',en:'Close',nl:'Sluiten',de:'Schließen',es:'Cerrar'}[lg()]||'Fermer';
     o.innerHTML='<div class="bx"><button class="x" type="button">'+X+' ✕</button><p style="font-size:14px;line-height:1.7">'+(d?d.innerHTML:'')+'</p></div>';document.body.appendChild(o);
     var close=function(){o.remove();document.removeEventListener('keydown',k);bt.focus()},k=function(e){if(e.key==='Escape')close()};
     o.addEventListener('click',function(e){if(e.target===o||e.target.closest('.x'))close()});document.addEventListener('keydown',k);o.querySelector('.x').focus()});}
   var ref=document.getElementById('ftPlus');if(ref&&bt.previousElementSibling!==ref)ref.after(bt);else if(!ref&&bt.parentNode!==w)w.appendChild(bt);
-  bt.style.display='block';if(bt.textContent!==lb)bt.textContent=lb}
+  bt.style.display='inline';if(bt.textContent!==lb)bt.textContent=lb}
 }
 /* 31/12/2026, 11 h 02 (Christophe) : « Mes envies : personnaliser mon guide » au même niveau que « Tout » et « Expos » (Algérie seulement). */
 function envies(on){var b=document.getElementById('prefb'),z=document.querySelector('#recherche .tyz');if(!b)return;
