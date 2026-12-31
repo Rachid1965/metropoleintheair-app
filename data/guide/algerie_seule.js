@@ -139,8 +139,11 @@ var DZG={"dz_casbah":7,"dz_notredame":6,"dz_maqam":7,"dz_djamaa":6,"dz_jardin":7
 /* 31/12/2026, 13 h 20 (Christophe : « les deux ») : patrimoine découpé en 4 (sites antiques, musées, mosquées et basiliques, villes, palais et monuments)
    et étiquette « Patrimoine mondial de l'UNESCO » sur les lieux inscrits (Casbah d'Alger, Tipasa et le Mausolée royal de Maurétanie, Djémila, Timgad, vallée du M'zab, Tassili n'Ajjer). */
 var UN={dz_casbah:1,dz_tipasa:1,dz_tombeau:1,dz_djemila:1,dz_timgad:1,dz_mzab:1,dz_atteuf:1,dz_ghardaia:1,dz_tassili:1},
- UNL={fr:"🏅 Patrimoine mondial de l'UNESCO",en:'🏅 UNESCO World Heritage',nl:'🏅 UNESCO-werelderfgoed',de:'🏅 UNESCO-Welterbe',es:'🏅 Patrimonio mundial de la UNESCO'};
-(function(){var st=document.createElement('style');st.textContent="li .dzUn{display:none}html.itaDZ li .dzUn{display:inline-block;margin-top:6px;padding:2px 9px;border-radius:10px;background:#e9c46a;color:#0b1d3a;font:700 11.5px system-ui,sans-serif;text-shadow:none;width:max-content}";document.head.appendChild(st)})();
+ UNL={fr:'UNESCO',en:'UNESCO',nl:'UNESCO',de:'UNESCO',es:'UNESCO'},UNT={fr:"Patrimoine mondial de l'UNESCO",en:'UNESCO World Heritage',nl:'UNESCO-werelderfgoed',de:'UNESCO-Welterbe',es:'Patrimonio mundial de la UNESCO'};
+(function(){var st=document.createElement('style');st.textContent="li .dzUn{display:none}html.itaDZ li .dzUn{display:inline-flex;align-items:center;gap:4px;margin-top:6px;padding:1px 8px 1px 5px;border-radius:10px;background:linear-gradient(110deg,#c9a24a 0%,#e9c46a 40%,#fff6d8 50%,#e9c46a 60%,#c9a24a 100%);background-size:250% 100%;animation:dzUnB 3.2s linear infinite;color:#0b1d3a;font:800 10.5px/1.6 system-ui,sans-serif;letter-spacing:.06em;text-shadow:none;width:max-content}"+
+ "html.itaDZ li .dzUn i{font-style:normal;display:inline-block;animation:dzUnS 3.2s ease-in-out infinite}"+
+ "@keyframes dzUnB{0%{background-position:100% 0}100%{background-position:-150% 0}}@keyframes dzUnS{0%,70%,100%{transform:rotate(0) scale(1)}80%{transform:rotate(-12deg) scale(1.2)}90%{transform:rotate(10deg) scale(1.1)}}"+
+ "@media (prefers-reduced-motion:reduce){html.itaDZ li .dzUn,html.itaDZ li .dzUn i{animation:none}}";document.head.appendChild(st)})();
 function grp(on){if(!on)return;
  if(!DZK){DZK={};fetch('/data/guide/algerie.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(j){var P=j.P||{};Object.keys(P).forEach(function(k){DZK[P[k][0]]=k});run()}).catch(function(){});return}
  var names=Object.keys(DZK).sort(function(a,b){return b.length-a.length});if(!names.length)return;var L=GL[lg()]||GL.fr;
@@ -150,7 +153,7 @@ function grp(on){if(!on)return;
     for(var n=0;n<names.length&&!k;n++)for(var z=0;z<4;z++)if(ts[z].indexOf(names[n])===0){k=DZK[names[n]];break}
     var dated=/^(Temps fort|Highlight|Hoogtepunt|Höhepunkt|Momento)/i.test(ts[1])||b&&/\d{1,2}[:h]\d{2}|^(lun|mar|mer|jeu|ven|sam|dim|mon|tue|wed|thu|fri|sat|sun)/i.test(b.textContent.trim())&&!/^(En continu|Ongoing|Doorlopend|Fortlaufend|En curso)/i.test(b.textContent.trim());
     g=String(!dated&&k&&DZG[k]?DZG[k]:0);li.dataset.dzg=g;li.dataset.dzk=!dated&&k?k:''}
-   if(UN[li.dataset.dzk]&&!li.querySelector(':scope>.dzUn')){var un=document.createElement('span');un.className='dzUn';un.textContent=UNL[lg()]||UNL.fr;li.appendChild(un)}
+   if(UN[li.dataset.dzk]&&!li.querySelector(':scope>.dzUn')){var un=document.createElement('span');un.className='dzUn';un.innerHTML='<i aria-hidden="true">🏛️</i>UNESCO';un.title=UNT[lg()]||UNT.fr;un.setAttribute('aria-label',un.title);li.appendChild(un)}
    seen[g]=1;var o=String(+g*1000+i+1);if(li.style.order!==o)li.style.order=o});
   var gs=Object.keys(seen);if(gs.length<2){u.querySelectorAll(':scope>li.dzGh').forEach(function(h){h.remove()});return}
   var d=getComputedStyle(u).display;if(d!=='grid'&&d!=='flex'){u.style.display='flex';u.style.flexDirection='column'}
