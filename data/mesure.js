@@ -8,13 +8,18 @@ function lu(){try{return localStorage.getItem(K)==='1'}catch(e){return false}}
 function ecrit(non){try{if(non){localStorage.setItem(K,'1');localStorage.setItem('skipgc','t')}else{localStorage.removeItem(K);localStorage.removeItem('skipgc')}return true}catch(e){return false}}
 var nous=/(^|; )ita_nous=1/.test(document.cookie),lance=false,mode='navigateur';
 try{if((window.Capacitor&&Capacitor.isNativePlatform&&Capacitor.isNativePlatform())||navigator.standalone===true||['standalone','fullscreen','minimal-ui'].some(function(d){return matchMedia('(display-mode: '+d+')').matches}))mode='appli installée'}catch(e){}
-function vue(){var q=window._paq;q.push(['setCustomUrl',location.origin+location.pathname]);q.push(['setDocumentTitle',mode]);q.push(['trackPageView'])}
+/* profil « Je suis… » (attribut data-pt) : Habitant, Touriste, Noctambule */
+var H=document.documentElement,NOM={habitant:'Habitant',touriste:'Touriste',noctambule:'Noctambule'},prof=H.getAttribute('data-pt')||'',aProfil=s.hasAttribute('data-profils');
+function ev(a){if(NOM[prof])window._paq.push(['trackEvent','Profil',a,NOM[prof]])}
+function vue(){var q=window._paq;q.push(['setCustomUrl',location.origin+location.pathname]);q.push(['setDocumentTitle',(aProfil?(NOM[prof]||'Sans profil')+' · ':'')+mode]);q.push(['trackPageView']);if(aProfil)ev('Utilisé')}
 function demarre(){if(lance||nous||lu())return;lance=true;var q=window._paq=window._paq||[];
  q.push(['disableCookies']);q.push(['setTrackerUrl',B+'matomo.php']);q.push(['setSiteId',site]);vue();
  var g=document.createElement('script');g.async=true;g.src=B+'matomo.js';document.head.appendChild(g);
  /* appli laissée ouverte : un retour après 30 minutes est une nouvelle visite */
  var parti=0;document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')parti=Date.now();else if(parti&&Date.now()-parti>18e5&&!lu()){parti=0;vue()}})}
 demarre();
+if(aProfil)new MutationObserver(function(){var n=H.getAttribute('data-pt')||'';if(!n||n===prof)return;prof=n;if(nous||lu())return;if(lance){ev('Choisi');ev('Utilisé')}
+ try{window.goatcounter&&goatcounter.count&&goatcounter.count({path:'profil-'+n+'-'+(s.getAttribute('data-nom')||site),title:'Profil '+(NOM[n]||n),event:true})}catch(e){}}).observe(H,{attributes:true,attributeFilter:['data-pt']});
 /* Information et refus, dans la fenêtre « Infos et mentions » */
 var T={fr:["Mesure d'audience : nous comptons les visites sur notre propre serveur en France, sans cookie et de façon anonyme.","Refuser","Vos visites ne sont plus comptées sur cet appareil.","Accepter de nouveau","Choix impossible à enregistrer sur cet appareil."],
 en:["Visitor statistics: we count visits on our own server in France, without cookies and anonymously.","Opt out","Your visits are no longer counted on this device.","Opt back in","Your choice could not be saved on this device."],
