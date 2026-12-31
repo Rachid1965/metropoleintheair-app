@@ -16,7 +16,8 @@ var LG={fr:'Français',en:'Anglais',nl:'Néerlandais',de:'Allemand',es:'Espagnol
 function lgx(){return LG[String(H.lang||'fr').slice(0,2)]||''}
 var langue='';
 function evL(a){if(langue)window._paq.push(['trackEvent','Langue',a,langue])}
-function vue(){langue=lgx();var q=window._paq;q.push(['setCustomUrl',location.origin+location.pathname]);q.push(['setDocumentTitle',(aProfil?(NOM[prof]||'Sans profil')+' · ':'')+mode]);q.push(['trackPageView']);if(aProfil)ev('Utilisé');evL('Utilisée')}
+function base(){return location.origin+location.pathname+(aProfil&&NOM[prof]?prof+'/':'')} /* le profil est dans l'adresse comptée : un parcours par profil */
+function vue(){langue=lgx();var q=window._paq;q.push(['setCustomUrl',base()]);q.push(['setDocumentTitle',(aProfil?(NOM[prof]||'Sans profil')+' · ':'')+mode]);q.push(['trackPageView']);if(aProfil)ev('Utilisé');evL('Utilisée')}
 function demarre(){if(lance||nous||lu())return;lance=true;var q=window._paq=window._paq||[];
  q.push(['disableCookies']);q.push(['setTrackerUrl',B+'matomo.php']);q.push(['setSiteId',site]);vue();
  var g=document.createElement('script');g.async=true;g.src=B+'matomo.js';document.head.appendChild(g);
@@ -35,7 +36,7 @@ var MV={act:'Actualités',sig:'Signaler un problème',dem:'Démarches',son:'Sond
 var SP={piscine:'Piscines et baignade',raquettes:'Tennis, padel, squash',golf:'Golf',glisse:'Patinoire, skate, roller',escalade:'Escalade et accrobranche',nautique:'Activités nautiques',equitation:'Équitation',nature:'Randonnée et parcours',loisirs:'Bowling, karting, loisirs'};
 var CAT=[['🎭','Spectacles et concerts'],['🎉','Fêtes et marchés'],['✂','Ateliers'],['🖼','Expositions'],['🎬','Cinéma'],['⚽','Sport']];
 var BT={btnProf:'Mes envies',itaAa:'Accessibilité',itaAaF:'Accessibilité',itaShr:"Partager l'appli",itaBus:'Bus gratuits',ftBtn:'Infos et mentions',itaDn:'Vos données de navigation',inst:"Installer l'appli",instBtn:"Installer l'appli",ptChip:'Changer de profil'};
-function page(slug,titre){if(!ok())return;var q=window._paq;q.push(['setCustomUrl',location.origin+location.pathname+slug]);q.push(['setDocumentTitle','Rubrique · '+titre]);q.push(['trackPageView'])}
+function page(slug,titre){if(!ok())return;var q=window._paq;q.push(['setCustomUrl',base()+slug]);q.push(['setDocumentTitle','Rubrique · '+titre]);q.push(['trackPageView'])}
 function nomRub(d){return RUB[d.id]||d.id}
 function titre(el){var c=el.closest('.card');if(!c)return '';var b=c.querySelector('[data-ics]');
  try{if(b&&typeof EVS!=='undefined'&&EVS[+b.dataset.ics])return String(EVS[+b.dataset.ics].t).slice(0,120)}catch(e){}
