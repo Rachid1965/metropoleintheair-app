@@ -4604,6 +4604,19 @@
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "3 Rue Ernest Deconynck, Lille",
    "sig": "Joy Club|50.63197|3.05545"
+  },
+  "gardenbar": {
+   "nom": "The Garden Bar",
+   "quartier": "lille",
+   "point": [
+    50.633303,
+    3.055182
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "13 Rue Masséna, Lille",
+   "sig": "The Garden Bar|50.63330|3.05518"
   }
  },
  "londres": {
