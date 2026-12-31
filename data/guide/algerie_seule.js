@@ -113,3 +113,19 @@ document.addEventListener('click',function(e){if(!document.documentElement.class
  var f=document.getElementById('fv');if(!f)return;e.preventDefault();e.stopPropagation();f.scrollIntoView({behavior:'smooth',block:'center'});setTimeout(function(){try{f.focus();if(f.showPicker)f.showPicker()}catch(x){}},450)},true);
 setInterval(run,1500);document.addEventListener('change',function(e){if(e.target&&e.target.id==='fv')run()});
 })();
+
+/* 31/12/2026, 11 h 52 (Christophe : « oui » aux deux détails) : texte du plan adapté à l'Algérie,
+   et le bouton « Agenda » du bas amène au début de l'agenda (pas à la fin des grands événements). */
+(function(){
+ var PL={fr:"Les lieux des 30 prochains jours en Algérie. Touchez un point pour voir ce qui s'y passe, ou un nom de région pour la choisir.",
+  en:"Places for the next 30 days in Algeria. Tap a dot to see what is on, or a region name to choose it.",
+  nl:"Plekken voor de komende 30 dagen in Algerije. Tik op een punt om te zien wat er gebeurt, of op een regio om die te kiezen.",
+  de:"Orte der nächsten 30 Tage in Algerien. Tippen Sie auf einen Punkt, um zu sehen, was los ist, oder auf eine Region, um sie zu wählen.",
+  es:"Lugares de los próximos 30 días en Argelia. Toque un punto para ver qué pasa, o el nombre de una región para elegirla."};
+ function plan(){if(!document.documentElement.classList.contains('itaDZ'))return;var p=document.querySelector('#carte p.lead');if(!p)return;
+  var l=(document.documentElement.lang||'fr').slice(0,2),t=PL[l]||PL.fr;if(p.textContent!==t)p.textContent=t}
+ setInterval(plan,1500);setTimeout(plan,500);
+ document.addEventListener('click',function(e){if(!document.documentElement.classList.contains('itaDZ'))return;
+  var b=e.target.closest&&e.target.closest('.acc2bar button[data-v=agenda]');if(!b)return;
+  setTimeout(function(){var a=document.getElementById('agenda');if(a)a.scrollIntoView({behavior:'smooth',block:'start'})},450)},false);
+})();
