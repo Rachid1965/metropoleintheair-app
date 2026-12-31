@@ -32335,6 +32335,53 @@
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Tlemcen, Daïra Tlemcen",
    "sig": "Tlemcen|34.88179|-1.31670"
+  },
+  "dz_saada": {
+   "nom": "Salle Es-Saâda (cinéma), Oran",
+   "quartier": "oranie",
+   "point": [
+    35.702605,
+    -0.641867
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Cinéma Es Saada, Rue Bendjahtet Hadj, Oran",
+   "sig": "Salle Es-Saâda (cinéma), Oran|35.70260|-0.64187"
+  },
+  "dz_pcoran": {
+   "nom": "Palais de la culture et des arts d'Oran",
+   "quartier": "oranie",
+   "point": [
+    35.700334,
+    -0.647784
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Palais de la Culture et des arts d'Oran, Boulevard Commandant Abderrahmane Mira, Oran",
+   "sig": "Palais de la culture et des arts d'Oran|35.70033|-0.64778"
+  },
+  "dz_bachtarzi": {
+   "nom": "Dar El Bachtarzi (basse Casbah)",
+   "quartier": "alger",
+   "point": [
+    36.784149,
+    3.060242
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Dar El Beida",
+    36.714977,
+    3.209461,
+    "photon",
+    "Daïra Dar el-Beïda"
+   ],
+   "ecart_m": 15359,
+   "score": 0.67,
+   "etat": "à vérifier",
+   "raison": "plusieurs lieux possibles",
+   "sig": "Dar El Bachtarzi (basse Casbah)|36.78415|3.06024"
   }
  }
 }
