@@ -30669,5 +30669,601 @@
    "etat": "ok",
    "sig": "Rash Field|39.28079|-76.61020"
   }
+ },
+ "algerie": {
+  "dz_opera": {
+   "nom": "Opéra d'Alger Boualem-Bessaïh",
+   "quartier": "alger",
+   "point": [
+    36.737401,
+    2.929852
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Opéra d'Alger, Autoroute de Bouchaoui, Ouled Fayet",
+   "sig": "Opéra d'Alger Boualem-Bessaïh|36.73740|2.92985"
+  },
+  "dz_casbah": {
+   "nom": "Casbah d'Alger",
+   "quartier": "alger",
+   "point": [
+    36.784635,
+    3.058663
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Casbah d'Alger",
+    36.784635,
+    3.058663,
+    "photon",
+    "Casbah"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Casbah d'Alger|36.78464|3.05866"
+  },
+  "dz_jardin": {
+   "nom": "Jardin d'Essai du Hamma",
+   "quartier": "alger",
+   "point": [
+    36.746676,
+    3.072736
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Jardin d'essai d'El Hamma",
+    36.748552,
+    3.075927,
+    "photon",
+    "بلوزداد"
+   ],
+   "ecart_m": 353,
+   "score": 0.75,
+   "etat": "à vérifier",
+   "raison": "nom approchant seulement",
+   "sig": "Jardin d'Essai du Hamma|36.74668|3.07274"
+  },
+  "dz_bardo": {
+   "nom": "Musée national du Bardo",
+   "quartier": "alger",
+   "point": [
+    36.760376,
+    3.046146
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Musée Public National du Bardo",
+    36.760376,
+    3.046146,
+    "photon",
+    "Alger"
+   ],
+   "ecart_m": 0,
+   "score": 0.75,
+   "etat": "ok",
+   "sig": "Musée national du Bardo|36.76038|3.04615"
+  },
+  "dz_mama": {
+   "nom": "MAMA, musée d'art moderne et contemporain",
+   "quartier": "alger",
+   "point": [
+    36.77734,
+    3.05761
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Musée public national d’Art moderne et contemporain d’Alger",
+    36.77734,
+    3.05761,
+    "photon",
+    "Alger"
+   ],
+   "ecart_m": 0,
+   "score": 0.57,
+   "etat": "ok",
+   "sig": "MAMA, musée d'art moderne et contemporain|36.77734|3.05761"
+  },
+  "dz_maqam": {
+   "nom": "Maqam Echahid",
+   "quartier": "alger",
+   "point": [
+    36.745711,
+    3.069725
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Makam E'chahid, Chemin Kechkar Omar, Alger",
+   "sig": "Maqam Echahid|36.74571|3.06973"
+  },
+  "dz_notredame": {
+   "nom": "Notre-Dame d'Afrique",
+   "quartier": "alger",
+   "point": [
+    36.800965,
+    3.043277
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Notre Dame d'Afrique",
+    36.800965,
+    3.043277,
+    "photon",
+    "Beau Fraisier"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Notre-Dame d'Afrique|36.80096|3.04328"
+  },
+  "dz_djamaa": {
+   "nom": "Djamaâ El Djazaïr",
+   "quartier": "alger",
+   "point": [
+    36.734753,
+    3.140328
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Park Djamaâ El-Djazaïr",
+    36.738813,
+    3.139493,
+    "photon",
+    "Cité Diar El Afia Bourouba"
+   ],
+   "ecart_m": 458,
+   "score": 0.75,
+   "etat": "à vérifier",
+   "raison": "plusieurs lieux possibles",
+   "sig": "Djamaâ El Djazaïr|36.73475|3.14033"
+  },
+  "dz_tipasa": {
+   "nom": "Tipasa",
+   "quartier": "tipaza",
+   "point": [
+    36.591818,
+    2.448251
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Tipaza, Daïra Tipaza",
+   "sig": "Tipasa|36.59182|2.44825"
+  },
+  "dz_chrea": {
+   "nom": "Parc national de Chréa",
+   "quartier": "blida",
+   "point": [
+    36.426785,
+    2.876503
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Parc National de Chréa",
+    36.405827,
+    2.86459,
+    "photon",
+    "Daïra Ouled Yaïch"
+   ],
+   "ecart_m": 2563,
+   "score": 1.0,
+   "etat": "à vérifier",
+   "raison": "plusieurs lieux possibles",
+   "sig": "Parc national de Chréa|36.42679|2.87650"
+  },
+  "dz_santacruz": {
+   "nom": "Fort de Santa Cruz",
+   "quartier": "oran",
+   "point": [
+    35.709224,
+    -0.665046
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Fort Santa Cruz",
+    35.709224,
+    -0.665046,
+    "photon",
+    "Mers El Kebir"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Fort de Santa Cruz|35.70922|-0.66505"
+  },
+  "dz_zabana": {
+   "nom": "Musée national Ahmed-Zabana",
+   "quartier": "oran",
+   "point": [
+    35.695636,
+    -0.645124
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Musée National Ahmed Zabana",
+    35.695636,
+    -0.645124,
+    "photon",
+    "Oran"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Musée national Ahmed-Zabana|35.69564|-0.64512"
+  },
+  "dz_frontmer": {
+   "nom": "Front de mer d'Oran",
+   "quartier": "oran",
+   "point": [
+    35.706108,
+    -0.634588
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Polyclinique Front de mer",
+    35.705234,
+    -0.640467,
+    "photon",
+    "Oran"
+   ],
+   "ecart_m": 540,
+   "score": 0.67,
+   "etat": "à vérifier",
+   "raison": "plusieurs lieux possibles",
+   "sig": "Front de mer d'Oran|35.70611|-0.63459"
+  },
+  "dz_sidimcid": {
+   "nom": "Pont de Sidi M'Cid",
+   "quartier": "constantine",
+   "point": [
+    36.372423,
+    6.614298
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Pont Sidi-M'Cid",
+    36.372423,
+    6.614298,
+    "photon",
+    "Constantine"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Pont de Sidi M'Cid|36.37242|6.61430"
+  },
+  "dz_palaisbey": {
+   "nom": "Palais Ahmed Bey",
+   "quartier": "constantine",
+   "point": [
+    36.367755,
+    6.611644
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Palais du Bey, Rue BOULAKLAB Mostapha, Constantine",
+   "sig": "Palais Ahmed Bey|36.36776|6.61164"
+  },
+  "dz_cirta": {
+   "nom": "Musée national Cirta",
+   "quartier": "constantine",
+   "point": [
+    36.36285,
+    6.607111
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Musée Public National Cirta",
+    36.36285,
+    6.607111,
+    "photon",
+    "Constantine"
+   ],
+   "ecart_m": 0,
+   "score": 0.75,
+   "etat": "ok",
+   "sig": "Musée national Cirta|36.36285|6.60711"
+  },
+  "dz_mansourah": {
+   "nom": "Mansourah",
+   "quartier": "tlemcen",
+   "point": [
+    34.873317,
+    -1.330265
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Mansourah",
+    34.873317,
+    -1.330265,
+    "photon",
+    "Daïra Mansourah"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Mansourah|34.87332|-1.33027"
+  },
+  "dz_pntlemcen": {
+   "nom": "Parc national de Tlemcen",
+   "quartier": "tlemcen",
+   "point": [
+    34.828481,
+    -1.400865
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Parc national de Tlemcen",
+    34.828481,
+    -1.400865,
+    "photon",
+    "Tlemcen"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Parc national de Tlemcen|34.82848|-1.40087"
+  },
+  "dz_hippone": {
+   "nom": "Hippone",
+   "quartier": "annaba",
+   "point": [
+    36.882034,
+    7.751782
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Collège hippone",
+    36.891176,
+    7.749723,
+    "photon",
+    "Annaba"
+   ],
+   "ecart_m": 1033,
+   "score": 0.5,
+   "etat": "à vérifier",
+   "raison": "nom approchant seulement",
+   "sig": "Hippone|36.88203|7.75178"
+  },
+  "dz_elkala": {
+   "nom": "Parc national d'El Kala",
+   "quartier": "annaba",
+   "point": [
+    36.770828,
+    8.415758
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Parc National d'El Kala, Daïra El Tarf",
+   "sig": "Parc national d'El Kala|36.77083|8.41576"
+  },
+  "dz_gouraya": {
+   "nom": "Parc national de Gouraya",
+   "quartier": "bejaia",
+   "point": [
+    36.783915,
+    5.01624
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Parc national de Gouraya",
+    36.783915,
+    5.01624,
+    "photon",
+    "Béjaïa"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Parc national de Gouraya|36.78392|5.01624"
+  },
+  "dz_capcarbon": {
+   "nom": "Cap Carbon",
+   "quartier": "bejaia",
+   "point": [
+    36.776074,
+    5.102859
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Cap Carbon",
+    36.776074,
+    5.102859,
+    "photon",
+    "Béjaïa"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Cap Carbon|36.77607|5.10286"
+  },
+  "dz_djurdjura": {
+   "nom": "Parc national du Djurdjura (Tikjda)",
+   "quartier": "kabylie",
+   "point": [
+    36.447799,
+    4.1259
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Parc national du Djurdjura",
+    36.464622,
+    4.154204,
+    "photon",
+    "Daïra Bechloul"
+   ],
+   "ecart_m": 3148,
+   "score": 0.75,
+   "etat": "à vérifier",
+   "raison": "écart de plus de 3 km",
+   "sig": "Parc national du Djurdjura (Tikjda)|36.44780|4.12590"
+  },
+  "dz_taza": {
+   "nom": "Parc national de Taza",
+   "quartier": "jijel",
+   "point": [
+    36.692246,
+    5.597892
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Parc National de Taza",
+    36.692246,
+    5.597892,
+    "photon",
+    "Selma Ben Ziada"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Parc national de Taza|36.69225|5.59789"
+  },
+  "dz_djemila": {
+   "nom": "Djémila",
+   "quartier": "setif",
+   "point": [
+    36.3209,
+    5.73679
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Djemila",
+    36.3209,
+    5.73679,
+    "photon",
+    "Djemila"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Djémila|36.32090|5.73679"
+  },
+  "dz_timgad": {
+   "nom": "Timgad",
+   "quartier": "aures",
+   "point": [
+    35.493856,
+    6.470569
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Timgad",
+    35.493856,
+    6.470569,
+    "photon",
+    "Daïra de Timgad"
+   ],
+   "ecart_m": 1187,
+   "score": 1.0,
+   "etat": "corrigé",
+   "ancien": [
+    35.483633,
+    6.466812
+   ],
+   "sig": "Timgad|35.49386|6.47057"
+  },
+  "dz_belezma": {
+   "nom": "Parc national de Belezma",
+   "quartier": "aures",
+   "point": [
+    35.604378,
+    6.084898
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Parc National de Belezma",
+    35.604378,
+    6.084898,
+    "photon",
+    "Daïra Batna"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Parc national de Belezma|35.60438|6.08490"
+  },
+  "dz_theniet": {
+   "nom": "Parc national de Theniet El Had",
+   "quartier": "ouarsenis",
+   "point": [
+    35.853715,
+    1.973026
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Parc National de Theniet El Had",
+    35.853715,
+    1.973026,
+    "photon",
+    "Theniet El Had"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Parc national de Theniet El Had|35.85372|1.97303"
+  },
+  "dz_mzab": {
+   "nom": "Vallée du M'zab (Beni Isguen)",
+   "quartier": "mzab",
+   "point": [
+    32.476644,
+    3.697238
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Beni Isguen, Bounoura",
+   "sig": "Vallée du M'zab (Beni Isguen)|32.47664|3.69724"
+  },
+  "dz_taghit": {
+   "nom": "Taghit",
+   "quartier": "saoura",
+   "point": [
+    30.917061,
+    -2.029475
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Taghit",
+    30.917061,
+    -2.029475,
+    "photon",
+    "Daïra de Taghit"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Taghit|30.91706|-2.02948"
+  },
+  "dz_tassili": {
+   "nom": "Tassili n'Ajjer",
+   "quartier": "tassili",
+   "point": [
+    24.071521,
+    9.615585
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Djanet",
+   "sig": "Tassili n'Ajjer|24.07152|9.61558"
+  },
+  "dz_assekrem": {
+   "nom": "Assekrem",
+   "quartier": "hoggar",
+   "point": [
+    23.26219,
+    5.631292
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Assekrem, Tamanrasset",
+   "sig": "Assekrem|23.26219|5.63129"
+  }
  }
 }
