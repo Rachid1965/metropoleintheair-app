@@ -1,5 +1,5 @@
 // AlgérieInTheAir – service worker (portée /algerie/) : réseau d'abord pour la page, copie en mémoire hors connexion
-const V='dz-v13';const CORE=['/algerie/','/algerie/manifest.json','/algerie/icon-192.png','/algerie/icon-512.png','/algerie/apple-touch-icon.png','/algerie/favicon-32.png'];
+const V='dz-v14';const CORE=['/algerie/','/algerie/manifest.json','/algerie/icon-192.png','/algerie/icon-512.png','/algerie/apple-touch-icon.png','/algerie/favicon-32.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('dz-')&&k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET')return;const u=new URL(r.url);
