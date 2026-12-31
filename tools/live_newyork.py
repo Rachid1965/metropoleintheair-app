@@ -23,7 +23,8 @@ G = json.loads((D / 'guide' / 'newyork.json').read_text('utf-8'))
 LIEUX = {nrm(v[0]): k for k, v in G['P'].items()}
 def lieu_connu(nom):
     n = nrm(nom)
-    return LIEUX.get(n) or next((k for a, k in LIEUX.items() if len(a) > 10 and (a in n or n in a)), None)
+    return LIEUX.get(n) or next((k for a, k in LIEUX.items() if len(a) > 10 and len(n) > 10 and (a in n or n in a)), None)
+VAGUE = {'manhattan', 'brooklyn', 'queens', 'bronx', 'the bronx', 'staten island', 'new york', 'new york city', 'nyc', 'virtual', 'online', 'tbd', 'various locations'}
 GEOF = D / 'live' / '_geo_nyc.json'; GEO = json.loads(GEOF.read_text('utf-8')) if GEOF.exists() else {}
 def place(q):
     if q in GEO: return GEO[q]
@@ -45,7 +46,7 @@ out, vus = [], set()
 def ajoute(d, h, t, lieu, q, fin='', gratuit=0):
     t = html.unescape(re.sub(r'<[^>]+>', '', re.sub(r'\s+', ' ', t or ''))).strip()
     cle = (d, nrm(t))
-    if not t or not lieu or cle in vus or re.search(NON, t, re.I): return
+    if not t or not lieu or nrm(lieu) in VAGUE or cle in vus or re.search(NON, t, re.I): return
     k = lieu_connu(lieu); ll = None
     if not k:
         ll = place(q or lieu)
@@ -97,6 +98,7 @@ for u, ville in ICAL:
             if not (AUJ <= d0 <= FIN): continue
             loc = f.get('LOCATION', ('', ''))[1].replace('\\,', ',')
             lieu = loc.split(',')[0].strip()
+            if re.match(r'^\d', lieu): lieu = loc.split(',')[0].strip() if len(loc.split(',')) < 2 else loc.rsplit(',', 2)[0].strip()
             ajoute(d0.isoformat(), h0, f['SUMMARY'][1].replace('\\,', ','), lieu, (loc + ', New York') if loc else '', ''); n2 += 1
     except Exception as e:
         print('::warning::flux iCal non lu :', u, repr(e)[:200])
