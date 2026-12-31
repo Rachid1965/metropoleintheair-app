@@ -2596,6 +2596,26 @@
    "score": 1.0,
    "etat": "ok",
    "sig": "Novum – Théâtre Saint-Michel|50.83389|4.40722"
+  },
+  "jazzstation": {
+   "nom": "Jazz Station",
+   "quartier": "centre",
+   "point": [
+    50.850564,
+    4.380659
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Jazz Station",
+    50.85071,
+    4.380798,
+    "photon",
+    "Saint-Josse-ten-Noode"
+   ],
+   "ecart_m": 19,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Jazz Station|50.85056|4.38066"
   }
  },
  "lille": {
@@ -9736,6 +9756,27 @@
    "score": 1.0,
    "etat": "ok",
    "sig": "Basilique Notre-Dame de Fourvière|45.76192|4.82254"
+  },
+  "guignollyon": {
+   "nom": "Théâtre Le Guignol de Lyon",
+   "quartier": "vieux",
+   "point": [
+    45.765538,
+    4.828591
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Théâtre de Guignol",
+    45.77614,
+    4.853783,
+    "photon",
+    "Lyon"
+   ],
+   "ecart_m": 2282,
+   "score": 0.5,
+   "etat": "à vérifier",
+   "raison": "plusieurs lieux possibles",
+   "sig": "Théâtre Le Guignol de Lyon|45.76554|4.82859"
   }
  },
  "montpellier": {
