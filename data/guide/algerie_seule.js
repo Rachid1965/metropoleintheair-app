@@ -5,7 +5,7 @@
 (function(){
 if(window.itaDZ)return;window.itaDZ=1;
 var st=document.createElement('style');
-st.textContent='html.itaDZ #itaFam,html.itaDZ #metH,html.itaDZ #mets .cptT,html.itaDZ #acc2N,html.itaDZ .acc2band,html.itaDZ #odr-app,html.itaDZ #recherche #cnt,html.itaDZ #recherche .itaDZno{display:none!important}html.itaDZ #manger.sec.alg>h2 button[data-dzs]::before{content:attr(data-dzs)!important}#dzSel{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 4px}#dzSel button{flex:1 1 45%;padding:10px 12px;border-radius:999px;border:1.5px solid #e8c36a;background:transparent;color:#f4ead2;font:600 15px/1.2 Inter,system-ui,sans-serif;cursor:pointer}#dzSel button b{margin-left:6px;opacity:.8;font-weight:700}#dzSel button[aria-pressed=true]{background:#e8c36a;color:#10204a}html.dzN #res li:not([data-dzn]),html.dzN #cont li:not([data-dzn]),html.dzN #days li:not([data-dzn]),html.dzN #temps-forts li,html.dzA #res li[data-dzn],html.dzA #cont li[data-dzn],html.dzA #days li[data-dzn]{display:none!important}';
+st.textContent='html.itaDZ #itaFam,html.itaDZ #metH,html.itaDZ #mets .cptT,html.itaDZ #acc2N,html.itaDZ .acc2band,html.itaDZ #odr-app,html.itaDZ #recherche #cnt,html.itaDZ #recherche .itaDZno{display:none!important}html.itaDZ #prefb.dzHid{display:none!important}#recherche .tyz #dzEnv{color:#e9c46a;border-style:dashed}html.itaDZ #manger.sec.alg>h2 button[data-dzs]::before{content:attr(data-dzs)!important}#dzSel{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 4px}#dzSel button{flex:1 1 45%;padding:10px 12px;border-radius:999px;border:1.5px solid #e8c36a;background:transparent;color:#f4ead2;font:600 15px/1.2 Inter,system-ui,sans-serif;cursor:pointer}#dzSel button b{margin-left:6px;opacity:.8;font-weight:700}#dzSel button[aria-pressed=true]{background:#e8c36a;color:#10204a}html.dzN #res li:not([data-dzn]),html.dzN #cont li:not([data-dzn]),html.dzN #days li:not([data-dzn]),html.dzN #temps-forts li,html.dzA #res li[data-dzn],html.dzA #cont li[data-dzn],html.dzA #days li[data-dzn]{display:none!important}';
 document.head.appendChild(st);
 function cur(){var b=document.querySelector('#mets .eg button[data-m][aria-pressed=true]');if(b)return b.dataset.m;
  try{return new URLSearchParams(location.search).get('m')||''}catch(e){return ''}}
@@ -59,7 +59,16 @@ function photo(on){var t=document.getElementById('metF'),cr=document.getElementB
  if(cr.previousElementSibling!==x)x.insertAdjacentElement('afterend',cr);cr.style.display='';
  var h=PHL[lg()]+' : <a href="'+p[1]+'" target="_blank" rel="noopener" style="color:inherit">'+p[2]+'</a>, '+p[3]+' (Wikimedia Commons)';if(cr.innerHTML!==h)cr.innerHTML=h;
 }
-function run(){var m=cur(),on=m==='algerie';try{dz(on)}catch(e){}try{sel(on)}catch(e){}try{photo(on)}catch(e){}if(document.documentElement.classList.contains('itaDZ')!==on)document.documentElement.classList.toggle('itaDZ',on);/* nom du haut : AlgérieInTheAir (Christophe, 31/12, 9 h) */var b=document.querySelector('#logo-app b');if(b){var t=m==='algerie'?'Algérie':'Metropole';if(b.textContent!==t)b.textContent=t}var dt=m==='algerie'?"AlgérieInTheAir – l'air du temps en Algérie":null;if(dt&&document.title!==dt){window.itaT0=window.itaT0||document.title;document.title=dt}else if(!dt&&window.itaT0&&document.title!==window.itaT0)document.title=window.itaT0}
+/* 31/12/2026, 11 h 02 (Christophe) : « Mes envies : personnaliser mon guide » au même niveau que « Tout » et « Expos » (Algérie seulement). */
+function envies(on){var b=document.getElementById('prefb'),z=document.querySelector('#recherche .tyz');if(!b)return;
+ if(b.classList.contains('dzHid')!==!!(on&&z))b.classList.toggle('dzHid',!!(on&&z));
+ var c=document.getElementById('dzEnv');
+ if(!on||!z){if(c)c.remove();return}
+ if(!c){c=document.createElement('button');c.type='button';c.id='dzEnv';c.addEventListener('click',function(e){e.stopPropagation();var o=document.getElementById('prefb');if(o)o.click()})}
+ var t=(b.firstChild&&b.firstChild.nodeType===3?b.firstChild.nodeValue:b.textContent).trim();if(c.textContent!==t)c.textContent=t;
+ var h=z.querySelector('.tyh');if(c.parentElement!==z||c.nextElementSibling!==h)z.insertBefore(c,h||null);
+}
+function run(){var m=cur(),on=m==='algerie';try{envies(on)}catch(e){}try{dz(on)}catch(e){}try{sel(on)}catch(e){}try{photo(on)}catch(e){}if(document.documentElement.classList.contains('itaDZ')!==on)document.documentElement.classList.toggle('itaDZ',on);/* nom du haut : AlgérieInTheAir (Christophe, 31/12, 9 h) */var b=document.querySelector('#logo-app b');if(b){var t=m==='algerie'?'Algérie':'Metropole';if(b.textContent!==t)b.textContent=t}var dt=m==='algerie'?"AlgérieInTheAir – l'air du temps en Algérie":null;if(dt&&document.title!==dt){window.itaT0=window.itaT0||document.title;document.title=dt}else if(!dt&&window.itaT0&&document.title!==window.itaT0)document.title=window.itaT0}
 run();new MutationObserver(run).observe(document.body,{childList:true,subtree:true});new MutationObserver(run).observe(document.documentElement,{subtree:true,attributes:true,attributeFilter:['aria-pressed']});
 setInterval(run,1500);document.addEventListener('change',function(e){if(e.target&&e.target.id==='fv')run()});
 })();
