@@ -694,6 +694,12 @@
    "oranie",
    34.882823,
    -1.311544
+  ],
+  "dz_ifalger": [
+   "Institut français d'Alger",
+   "alger",
+   36.774484,
+   3.060086
   ]
  },
  "E": [
@@ -880,6 +886,20 @@
    "“De symfonie van de Tassili”: concert op de site van Tisras, in de Tassili n'Ajjer"
   ],
   [
+   "2027-01-03",
+   "18:00",
+   "« Alea Jacarandas » : projection-débat en présence du réalisateur Hassen Ferhani",
+   "dz_ifalger",
+   "",
+   1,
+   0,
+   "spec",
+   0,
+   "",
+   "“Alea Jacarandas”: screening and discussion with director Hassen Ferhani",
+   "“Alea Jacarandas”: vertoning en debat met regisseur Hassen Ferhani"
+  ],
+  [
    "2027-01-05",
    "10:00",
    "Journées du théâtre court de la wilaya de Blida",
@@ -892,6 +912,20 @@
    "",
    "Short theatre days of Blida province",
    "Dagen van het korte theater van Blida"
+  ],
+  [
+   "2027-01-05",
+   "14:30",
+   "L'heure du conte : « Le grand voyage de Monsieur Papier » (atelier pour enfants, sur réservation)",
+   "dz_ifalger",
+   "",
+   1,
+   1,
+   "spec",
+   0,
+   "",
+   "Story time: “Mr Paper's Great Journey” (children's workshop, booking required)",
+   "Verhaaltjesuur: “De grote reis van meneer Papier” (kinderworkshop, reserveren verplicht)"
   ],
   [
    "2027-01-07",
