@@ -127,6 +127,7 @@ function natph(on){if(!on)return;
  document.querySelectorAll('ul.res>li:not(.dzGh),#cont li,#days li').forEach(function(li){var k=li.dataset.dzp;
   if(!k){var m=li.querySelector('.m'),b=li.querySelector('b'),ts=[m?m.textContent.trim():'',b?b.textContent.trim().replace(/^[^·]{1,25}·\s*/,''):''];
    for(var i=0;i<names.length&&!k;i++)for(var z=0;z<2;z++)if(ts[z].indexOf(names[i])===0){k=NPN[names[i]];break}if(!k)return;li.dataset.dzp=k}
+  if(typeof UN!=='undefined'&&UN[k]&&!li.querySelector(':scope>.dzUn')){var un=document.createElement('span');un.className='dzUn';un.innerHTML='<i aria-hidden="true">🏛️</i>UNESCO';un.title=UNT[lg()]||UNT.fr;un.setAttribute('aria-label',un.title);li.appendChild(un)}
   var bg='linear-gradient(rgba(12,24,52,.50),rgba(12,24,52,.72)),url("'+NP[k][0]+'")';li.classList.add('dzPh');if(li.style.backgroundImage.indexOf(NP[k][0])<0)li.style.backgroundImage=bg})}
 
 /* 31/12/2026, 12 h 13 (Christophe : « quand je fais une recherche Kabylie… tout le menu défile… le classer côte, nature, montagne ») :
@@ -232,4 +233,26 @@ setInterval(run,1500);document.addEventListener('change',function(e){if(e.target
   b.setAttribute('aria-expanded',String(ouvert));g.classList.toggle('dzRegOuvert',ouvert)}
  new MutationObserver(function(){if(document.documentElement.classList.contains('itaDZ'))run()}).observe(document.documentElement,{childList:true,subtree:true});
  setInterval(run,1500);setTimeout(run,300);
+})();
+
+/* 31/12/2026, 14 h 18 (Christophe : « en face de Recherche, le petit GIF de l'UNESCO ») : badge UNESCO animé à côté du titre « Recherche » ;
+   un appui ouvre la liste des sites du patrimoine mondial présents dans le guide, un appui sur un site le cherche. */
+(function(){
+ var T={fr:["Patrimoine mondial de l'UNESCO en Algérie","Touchez un site pour le voir.","Fermer"],en:["UNESCO World Heritage in Algeria","Tap a site to see it.","Close"],nl:["UNESCO-werelderfgoed in Algerije","Tik op een site om hem te bekijken.","Sluiten"],de:["UNESCO-Welterbe in Algerien","Tippen Sie auf eine Stätte, um sie zu sehen.","Schließen"],es:["Patrimonio mundial de la UNESCO en Argelia","Toque un sitio para verlo.","Cerrar"]};
+ var S=[["Casbah d'Alger","Casbah d'Alger"],["Tipasa","Tipasa"],["Mausolée royal de Maurétanie","Mausolée royal"],["Djémila","Djémila"],["Timgad","Timgad"],["Vallée du M'zab","M'zab"],["Tassili n'Ajjer","Tassili"]];
+ var st=document.createElement('style');st.textContent="#dzUnBtn{display:none}html.itaDZ #dzUnBtn{display:inline-flex;align-items:center;gap:4px;margin-left:12px;vertical-align:middle;padding:3px 10px 3px 7px;border:0;border-radius:12px;cursor:pointer;background:linear-gradient(110deg,#c9a24a 0%,#e9c46a 40%,#fff6d8 50%,#e9c46a 60%,#c9a24a 100%);background-size:250% 100%;animation:dzUnB 3.2s linear infinite;color:#0b1d3a;font:800 12px/1.5 system-ui,sans-serif;letter-spacing:.06em}"+
+  "#dzUnBtn i{font-style:normal;display:inline-block;animation:dzUnS 3.2s ease-in-out infinite}"+
+  "#dzUnPop{position:fixed;inset:0;z-index:99998;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;padding:16px}#dzUnPop .bx{background:#0b1d3a;color:#f5ecd6;border:1px solid rgba(233,196,106,.6);border-radius:16px;max-width:420px;width:100%;padding:18px;font:15px/1.4 system-ui,sans-serif}"+
+  "#dzUnPop h3{margin:0 0 4px;font:700 19px Gelasio,Georgia,serif;color:#e9c46a}#dzUnPop p{margin:0 0 10px;opacity:.85;font-size:13px}#dzUnPop button.s{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border-radius:10px;border:1px solid rgba(233,196,106,.35);background:rgba(233,196,106,.08);color:#f5ecd6;font:600 15px system-ui,sans-serif;cursor:pointer}#dzUnPop button.x{margin-top:8px;background:#e9c46a;color:#0b1d3a;border:0;border-radius:16px;padding:8px 16px;font-weight:700;cursor:pointer}"+
+  "@media (prefers-reduced-motion:reduce){#dzUnBtn,#dzUnBtn i{animation:none}}";
+ document.head.appendChild(st);
+ function L(){var q=(document.documentElement.lang||'fr').slice(0,2);return T[q]?q:'fr'}
+ function put(){var h=document.querySelector('#recherche h2');if(!h)return;var b=document.getElementById('dzUnBtn');
+  if(!b){b=document.createElement('button');b.type='button';b.id='dzUnBtn';b.innerHTML='<i aria-hidden="true">🏛️</i>UNESCO';b.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();pop()})}
+  if(b.parentNode!==h)h.appendChild(b);var t=T[L()][0];if(b.title!==t){b.title=t;b.setAttribute('aria-label',t)}}
+ function pop(){var o=document.getElementById('dzUnPop');if(o)o.remove();var t=T[L()];o=document.createElement('div');o.id='dzUnPop';o.setAttribute('role','dialog');o.setAttribute('aria-label',t[0]);
+  o.innerHTML='<div class="bx"><h3>🏛️ '+t[0]+'</h3><p>'+t[1]+'</p>'+S.map(function(x,i){return '<button type="button" class="s" data-i="'+i+'">'+x[0]+'</button>'}).join('')+'<button type="button" class="x">'+t[2]+'</button></div>';
+  o.addEventListener('click',function(e){var s=e.target.closest('button.s');if(s){var f=document.getElementById('fq');o.remove();if(f){f.value=S[+s.dataset.i][1];f.dispatchEvent(new Event('input',{bubbles:true}));f.dispatchEvent(new Event('change',{bubbles:true}));setTimeout(function(){var r=document.querySelector('#recherche');if(r)r.scrollIntoView({behavior:'smooth',block:'start'})},300)}return}
+   if(e.target===o||e.target.closest('button.x'))o.remove()});document.body.appendChild(o)}
+ setInterval(put,1500);setTimeout(put,400);
 })();
