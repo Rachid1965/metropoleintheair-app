@@ -80,12 +80,13 @@ function envies(on){var b=document.getElementById('prefb'),z=document.querySelec
    - Où manger / Où dormir : la liste s'ouvre tout de suite sur la région choisie dans « Où ? » (ou toute l'Algérie), au lieu d'attendre un choix ;
    - Agenda : les jours sans rendez-vous sont masqués et les grands événements de l'année (dates approximatives) sont rangés mois par mois. */
 var RG={fr:['Choisir une région',"Toute l'Algérie"],en:['Choose a region','All of Algeria'],nl:['Kies een regio','Heel Algerije'],de:['Region wählen','Ganz Algerien'],es:['Elegir una región','Toda Argelia']};
-function vads(on){if(!on)return;var l=lg(),R=RG[l]||RG.fr,f=document.getElementById('fv'),want=f&&f.value?f.value:'*';
+var VFV=null;function vads(on){if(!on)return;var l=lg(),R=RG[l]||RG.fr,f=document.getElementById('fv'),want=f&&f.value?f.value:'*',fvChg=VFV!==null&&VFV!==want;
  document.querySelectorAll('#manger .vad select,#dormir .vad select').forEach(function(sl){
   for(var i=0;i<sl.options.length;i++){var o=sl.options[i];if(o.value===''&&o.text!==R[0])o.text=R[0];if(o.value==='*'){var t=o.text.replace(/^[^(]*/,R[1]+' ');if(o.text!==t)o.text=t}}
   var has=false;for(var j=0;j<sl.options.length;j++)if(sl.options[j].value===want)has=true;var w=has?want:'*';
-  if(sl.dataset.dzW!==w||sl.value===''){sl.dataset.dzW=w;if(sl.value!==w){sl.value=w;sl.dispatchEvent(new Event('change',{bubbles:true}))}}
- });}
+  /* 31/12, 11 h 50 : ne suit « Où ? » que s'il change ou si rien n'est choisi ; le choix fait à la main dans la liste est gardé */
+  if(sl.value===''||(fvChg&&sl.value!==w)){sl.value=w;sl.dispatchEvent(new Event('change',{bubbles:true}))}
+ });VFV=want}
 var TFD=null,MO={fr:['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'],en:['January','February','March','April','May','June','July','August','September','October','November','December'],nl:['januari','februari','maart','april','mei','juni','juli','augustus','september','oktober','november','december'],de:['Januar','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember'],es:['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre']};
 var GT={fr:"🎉 Les grands événements de l'année (dates approximatives, mises à jour au fil des annonces)",en:'🎉 Major events of the year (approximate dates, updated as they are announced)',nl:'🎉 Grote evenementen van het jaar (data bij benadering, bijgewerkt zodra ze bekend zijn)',de:'🎉 Große Ereignisse des Jahres (ungefähre Termine, laufend aktualisiert)',es:'🎉 Grandes eventos del año (fechas aproximadas, actualizadas según se anuncian)'};
 function agenda(on){var days=document.getElementById('days'),b=document.getElementById('dzTF');
