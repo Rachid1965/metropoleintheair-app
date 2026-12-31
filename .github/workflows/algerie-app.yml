@@ -1,0 +1,19 @@
+name: Appli Algérie
+on:
+  push:
+    branches: [main]
+    paths: ['index.html', 'tools/algerie_app/build.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/algerie_app/build.py
+      - run: |
+          git config user.name metropoleintheair-bot
+          git config user.email bot@metropoleintheair.com
+          git add algerie/index.html
+          git diff --cached --quiet || (git commit -m "Appli Algérie : page refaite depuis index.html" && git pull -q --rebase origin main && git push -q origin HEAD:main)

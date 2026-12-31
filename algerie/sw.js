@@ -1,0 +1,10 @@
+// AlgérieInTheAir – service worker (portée /algerie/) : réseau d'abord pour la page, copie en mémoire hors connexion
+const V='dz-v1';const CORE=['/algerie/','/algerie/manifest.json','/algerie/icon-192.png','/algerie/icon-512.png','/algerie/apple-touch-icon.png','/algerie/favicon-32.png'];
+self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
+self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('dz-')&&k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
+self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET')return;const u=new URL(r.url);
+ if(r.mode==='navigate'){e.respondWith(fetch(r.url,{cache:'no-cache'}).then(res=>{if(res.ok){const cp=res.clone();caches.open(V).then(c=>c.put('/algerie/',cp))}return res}).catch(()=>caches.match('/algerie/')));return}
+ if(u.origin===location.origin&&u.pathname==='/data/guide/guide-data.js'&&!u.search&&r.destination==='script'){e.respondWith(new Response("(function(){var q=null;try{q=new URLSearchParams(location.search).get('lang')}catch(e){}if(!q){try{q=localStorage.getItem('ita-lang')}catch(e){}}if(!q){try{var p=JSON.parse(localStorage.getItem('mita-profil')||'null');q=p&&p.lang}catch(e){}}if(!q)q=(navigator.language||'fr').slice(0,2);q=String(q).slice(0,2).toLowerCase();if(['fr','en','nl','de','es'].indexOf(q)<0)q='fr';document.write('<script src=\"/data/guide/guide-data-'+q+'.js\"><\\/script>')})();",{headers:{'Content-Type':'text/javascript; charset=utf-8'}}));return}
+ if(u.origin===location.origin&&/\/data\/(live|guide|ajouts)\//.test(u.pathname)){const key=u.origin+u.pathname;e.respondWith(fetch(r.url,{cache:'no-cache'}).then(res=>{if(res.ok){const cp=res.clone();caches.open(V).then(c=>c.put(key,cp))}return res}).catch(()=>caches.match(key)));return}
+ if(u.origin===location.origin||/fonts\.(googleapis|gstatic)\.com$/.test(u.hostname)){e.respondWith(caches.match(r).then(m=>{const f=fetch(r).then(res=>{if(res&&(res.ok||res.type==='opaque')){const cp=res.clone();caches.open(V).then(c=>c.put(r,cp))}return res}).catch(()=>m);return m||f}))}
+});
