@@ -42,7 +42,7 @@ var RUB={chercher:'Chercher',maville:'Ma ville',durable:'Ma ville durable',sport
 var MV={act:'Actualités',sig:'Signaler un problème',dem:'Démarches',son:'Sondage',bus:'Bus en temps réel',srv:'Services utiles',app:'Autres applis'};
 var SP={piscine:'Piscines et baignade',raquettes:'Tennis, padel, squash',golf:'Golf',glisse:'Patinoire, skate, roller',escalade:'Escalade et accrobranche',nautique:'Activités nautiques',equitation:'Équitation',nature:'Randonnée et parcours',loisirs:'Bowling, karting, loisirs'};
 var CAT=[['🎭','Spectacles et concerts'],['🎉','Fêtes et marchés'],['✂','Ateliers'],['🖼','Expositions'],['🎬','Cinéma'],['⚽','Sport']];
-var BT={btnProf:'Mes envies',itaAa:'Accessibilité',itaAaF:'Accessibilité',itaShr:"Partager l'appli",itaBus:'Bus gratuits',ftBtn:'Infos et mentions',itaDn:'Vos données de navigation',inst:"Installer l'appli",instBtn:"Installer l'appli",ptChip:'Changer de profil',itaEnv:'Mes envies',prefb:'Mes envies',metH:'Autres métropoles',ftPlus:'Infos et mentions'};
+var BT={btnProf:'Mes envies',itaAa:'Accessibilité',itaAaF:'Accessibilité',itaShr:"Partager l'appli",itaBus:'Bus gratuits',ftBtn:'Infos et mentions',itaDn:'Vos données de navigation',inst:"Installer l'appli",instBtn:"Installer l'appli",ptChip:'Changer de profil',ptBas:'Changer de profil',itaEnv:'Mes envies',prefb:'Mes envies',metH:'Autres métropoles',ftPlus:'Infos et mentions'};
 if(GU)RUB.expos='Événements en cours';
 function page(slug,titre){if(!ok())return;var q=window._paq;q.push(['setCustomUrl',base()+slug]);q.push(['setDocumentTitle','Rubrique · '+titre]);q.push(['trackPageView'])}
 function nomRub(d){return RUB[d.id]||d.id}
