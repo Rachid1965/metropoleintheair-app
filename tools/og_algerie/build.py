@@ -2,7 +2,7 @@
 # (demande de Christophe, 31/12/2026, 11 h 54). Photo : Hamdanmourad, CC BY-SA 3.0, Wikimedia Commons.
 import io, urllib.request
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
-URL = "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Esprit_nomade.JPG/1600px-Esprit_nomade.JPG"
+URL = "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Esprit_nomade.JPG/1280px-Esprit_nomade.JPG"
 req = urllib.request.Request(URL, headers={"User-Agent": "MetropoleInTheAir/1.0 (contact@metropoleintheair.com)"})
 src = Image.open(io.BytesIO(urllib.request.urlopen(req, timeout=60).read())).convert("RGB")
 W, H = 1200, 630
