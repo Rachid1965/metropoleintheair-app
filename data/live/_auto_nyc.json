@@ -1,5 +1,5 @@
 {
-"maj": "2026-12-31T23:06+00:00",
+"maj": "2026-12-31T23:10+00:00",
 "events": [
 {
 "d": "2026-12-31",
@@ -2002,6 +2002,1371 @@
 "t": "Baseball : Yankees – Athletics",
 "k": "ny_yankee",
 "lieu": "Yankee Stadium",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-04-01",
+"h": "10:00",
+"t": "Sexual Health Mobile Medical Unit",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-04-02",
+"h": "15:10",
+"t": "Baseball : Mets – San Francisco Giants",
+"k": "ny_citi",
+"lieu": "Citi Field",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-04-02",
+"h": "19:00",
+"t": "Hockey NHL : Islanders – Senators",
+"k": "ny_ubs",
+"lieu": "UBS Arena",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-04-03",
+"h": "08:00",
+"t": "Greenmarket at Grand Army Plaza",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-04-03",
+"h": "10:00",
+"t": "Introduction to Birdwatching Outings",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-04-03",
+"h": "12:30",
+"t": "Hockey NHL : Rangers – Panthers",
+"k": "ny_msg",
+"lieu": "Madison Square Garden",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-04-03",
+"h": "19:10",
+"t": "Baseball : Mets – San Francisco Giants",
+"k": "ny_citi",
+"lieu": "Citi Field",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-04-04",
+"h": "13:40",
+"t": "Baseball : Mets – San Francisco Giants",
+"k": "ny_citi",
+"lieu": "Citi Field",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-04-04",
+"h": "19:30",
+"t": "Hockey NHL : Islanders – Canadiens",
+"k": "ny_ubs",
+"lieu": "UBS Arena",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-04-05",
+"h": "10:00",
+"t": "Sexual Health Mobile Medical Unit",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-04-05",
+"h": "19:10",
+"t": "Baseball : Mets – Cincinnati Reds",
+"k": "ny_citi",
+"lieu": "Citi Field",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-04-06",
+"h": "19:00",
+"t": "Hockey NHL : Rangers – Penguins",
+"k": "ny_msg",
+"lieu": "Madison Square Garden",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-04-06",
+"h": "19:10",
+"t": "Baseball : Mets – Cincinnati Reds",
+"k": "ny_citi",
+"lieu": "Citi Field",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-04-06",
+"h": "19:30",
+"t": "Hockey NHL : Islanders – Red Wings",
+"k": "ny_ubs",
+"lieu": "UBS Arena",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-04-07",
+"h": "08:00",
+"t": "Wednesday Greenmarket at Bartel-Pritchard Square",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-04-07",
+"h": "13:10",
+"t": "Baseball : Mets – Cincinnati Reds",
+"k": "ny_citi",
+"lieu": "Citi Field",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-04-08",
+"h": "10:00",
+"t": "Sexual Health Mobile Medical Unit",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-04-08",
+"h": "16:10",
+"t": "Baseball : Mets – Cincinnati Reds",
+"k": "ny_citi",
+"lieu": "Citi Field",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-04-09",
+"h": "19:05",
+"t": "Baseball : Yankees – Arizona Diamondbacks",
+"k": "ny_yankee",
+"lieu": "Yankee Stadium",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-04-10",
+"h": "08:00",
+"t": "Greenmarket at Grand Army Plaza",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-04-10",
+"h": "10:00",
+"t": "Introduction to Birdwatching Outings",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-04-10",
+"h": "13:35",
+"t": "Baseball : Yankees – Arizona Diamondbacks",
+"k": "ny_yankee",
+"lieu": "Yankee Stadium",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-04-10",
+"h": "17:00",
+"t": "Hockey NHL : Islanders – Blue Jackets",
+"k": "ny_ubs",
+"lieu": "UBS Arena",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-04-10",
+"h": "19:00",
+"t": "Hockey NHL : Rangers – Maple Leafs",
+"k": "ny_msg",
+"lieu": "Madison Square Garden",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-04-11",
+"h": "13:35",
+"t": "Baseball : Yankees – Arizona Diamondbacks",
+"k": "ny_yankee",
+"lieu": "Yankee Stadium",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-04-12",
+"h": "10:00",
+"t": "Sexual Health Mobile Medical Unit",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-04-13",
+"h": "19:10",
+"t": "Baseball : Mets – Los Angeles Angels",
+"k": "ny_citi",
+"lieu": "Citi Field",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-04-14",
+"h": "08:00",
+"t": "Wednesday Greenmarket at Bartel-Pritchard Square",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-04-14",
+"h": "19:10",
+"t": "Baseball : Mets – Los Angeles Angels",
+"k": "ny_citi",
+"lieu": "Citi Field",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-04-15",
+"h": "10:00",
+"t": "Sexual Health Mobile Medical Unit",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-04-15",
+"h": "13:10",
+"t": "Baseball : Mets – Los Angeles Angels",
+"k": "ny_citi",
+"lieu": "Citi Field",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-04-16",
+"h": "19:05",
+"t": "Baseball : Yankees – Washington Nationals",
+"k": "ny_yankee",
+"lieu": "Yankee Stadium",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-04-17",
+"h": "08:00",
+"t": "Greenmarket at Grand Army Plaza",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-04-17",
+"h": "10:00",
+"t": "Introduction to Birdwatching Outings",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-04-17",
+"h": "13:35",
+"t": "Baseball : Yankees – Washington Nationals",
+"k": "ny_yankee",
+"lieu": "Yankee Stadium",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-04-18",
+"h": "13:35",
+"t": "Baseball : Yankees – Washington Nationals",
+"k": "ny_yankee",
+"lieu": "Yankee Stadium",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-04-19",
+"h": "10:00",
+"t": "Sexual Health Mobile Medical Unit",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-04-19",
+"h": "19:05",
+"t": "Baseball : Yankees – Milwaukee Brewers",
+"k": "ny_yankee",
+"lieu": "Yankee Stadium",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-04-20",
+"h": "19:05",
+"t": "Baseball : Yankees – Milwaukee Brewers",
+"k": "ny_yankee",
+"lieu": "Yankee Stadium",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-04-21",
+"h": "08:00",
+"t": "Wednesday Greenmarket at Bartel-Pritchard Square",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-04-21",
+"h": "19:05",
+"t": "Baseball : Yankees – Milwaukee Brewers",
+"k": "ny_yankee",
+"lieu": "Yankee Stadium",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-04-22",
+"h": "10:00",
+"t": "Sexual Health Mobile Medical Unit",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-04-23",
+"h": "19:10",
+"t": "Baseball : Mets – Texas Rangers",
+"k": "ny_citi",
+"lieu": "Citi Field",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-04-24",
+"h": "08:00",
+"t": "Greenmarket at Grand Army Plaza",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-04-24",
+"h": "10:00",
+"t": "Introduction to Birdwatching Outings",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-04-24",
+"h": "16:10",
+"t": "Baseball : Mets – Texas Rangers",
+"k": "ny_citi",
+"lieu": "Citi Field",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-04-25",
+"h": "13:40",
+"t": "Baseball : Mets – Texas Rangers",
+"k": "ny_citi",
+"lieu": "Citi Field",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-04-26",
+"h": "10:00",
+"t": "Sexual Health Mobile Medical Unit",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-04-26",
+"h": "19:10",
+"t": "Baseball : Mets – Toronto Blue Jays",
+"k": "ny_citi",
+"lieu": "Citi Field",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-04-27",
+"h": "19:10",
+"t": "Baseball : Mets – Toronto Blue Jays",
+"k": "ny_citi",
+"lieu": "Citi Field",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-04-28",
+"h": "08:00",
+"t": "Wednesday Greenmarket at Bartel-Pritchard Square",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-04-28",
+"h": "13:10",
+"t": "Baseball : Mets – Toronto Blue Jays",
+"k": "ny_citi",
+"lieu": "Citi Field",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-04-29",
+"h": "10:00",
+"t": "Sexual Health Mobile Medical Unit",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-04-30",
+"h": "19:05",
+"t": "Baseball : Yankees – Chicago Cubs",
+"k": "ny_yankee",
+"lieu": "Yankee Stadium",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-05-01",
+"h": "08:00",
+"t": "Greenmarket at Grand Army Plaza",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-05-01",
+"h": "10:00",
+"t": "Introduction to Birdwatching Outings",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-05-01",
+"h": "13:35",
+"t": "Baseball : Yankees – Chicago Cubs",
+"k": "ny_yankee",
+"lieu": "Yankee Stadium",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-05-02",
+"h": "13:35",
+"t": "Baseball : Yankees – Chicago Cubs",
+"k": "ny_yankee",
+"lieu": "Yankee Stadium",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-05-03",
+"h": "10:00",
+"t": "Sexual Health Mobile Medical Unit",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-05-03",
+"h": "19:05",
+"t": "Baseball : Yankees – Tampa Bay Rays",
+"k": "ny_yankee",
+"lieu": "Yankee Stadium",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-05-04",
+"h": "19:05",
+"t": "Baseball : Yankees – Tampa Bay Rays",
+"k": "ny_yankee",
+"lieu": "Yankee Stadium",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-05-05",
+"h": "08:00",
+"t": "Wednesday Greenmarket at Bartel-Pritchard Square",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-05-05",
+"h": "19:05",
+"t": "Baseball : Yankees – Tampa Bay Rays",
+"k": "ny_yankee",
+"lieu": "Yankee Stadium",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-05-06",
+"h": "10:00",
+"t": "Sexual Health Mobile Medical Unit",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-05-06",
+"h": "12:35",
+"t": "Baseball : Yankees – Tampa Bay Rays",
+"k": "ny_yankee",
+"lieu": "Yankee Stadium",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-05-07",
+"h": "19:10",
+"t": "Baseball : Mets – Tampa Bay Rays",
+"k": "ny_citi",
+"lieu": "Citi Field",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-05-08",
+"h": "08:00",
+"t": "Greenmarket at Grand Army Plaza",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-05-08",
+"h": "10:00",
+"t": "Introduction to Birdwatching Outings",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-05-08",
+"h": "16:10",
+"t": "Baseball : Mets – Tampa Bay Rays",
+"k": "ny_citi",
+"lieu": "Citi Field",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-05-09",
+"h": "13:40",
+"t": "Baseball : Mets – Tampa Bay Rays",
+"k": "ny_citi",
+"lieu": "Citi Field",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-05-10",
+"h": "10:00",
+"t": "Sexual Health Mobile Medical Unit",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-05-11",
+"h": "19:10",
+"t": "Baseball : Mets – Philadelphia Phillies",
+"k": "ny_citi",
+"lieu": "Citi Field",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-05-12",
+"h": "08:00",
+"t": "Wednesday Greenmarket at Bartel-Pritchard Square",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-05-12",
+"h": "19:10",
+"t": "Baseball : Mets – Philadelphia Phillies",
+"k": "ny_citi",
+"lieu": "Citi Field",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-05-13",
+"h": "10:00",
+"t": "Sexual Health Mobile Medical Unit",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-05-13",
+"h": "13:10",
+"t": "Baseball : Mets – Philadelphia Phillies",
+"k": "ny_citi",
+"lieu": "Citi Field",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-05-14",
+"h": "19:05",
+"t": "Baseball : Yankees – Philadelphia Phillies",
+"k": "ny_yankee",
+"lieu": "Yankee Stadium",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-05-15",
+"h": "08:00",
+"t": "Greenmarket at Grand Army Plaza",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-05-15",
+"h": "10:00",
+"t": "Introduction to Birdwatching Outings",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-05-15",
+"h": "13:35",
+"t": "Baseball : Yankees – Philadelphia Phillies",
+"k": "ny_yankee",
+"lieu": "Yankee Stadium",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-05-16",
+"h": "13:35",
+"t": "Baseball : Yankees – Philadelphia Phillies",
+"k": "ny_yankee",
+"lieu": "Yankee Stadium",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-05-17",
+"h": "10:00",
+"t": "Sexual Health Mobile Medical Unit",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-05-18",
+"h": "19:05",
+"t": "Baseball : Yankees – Los Angeles Angels",
+"k": "ny_yankee",
+"lieu": "Yankee Stadium",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-05-19",
+"h": "08:00",
+"t": "Wednesday Greenmarket at Bartel-Pritchard Square",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-05-19",
+"h": "19:05",
+"t": "Baseball : Yankees – Los Angeles Angels",
+"k": "ny_yankee",
+"lieu": "Yankee Stadium",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-05-20",
+"h": "10:00",
+"t": "Sexual Health Mobile Medical Unit",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-05-20",
+"h": "19:05",
+"t": "Baseball : Yankees – Los Angeles Angels",
+"k": "ny_yankee",
+"lieu": "Yankee Stadium",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-05-21",
+"h": "19:05",
+"t": "Baseball : Yankees – San Francisco Giants",
+"k": "ny_yankee",
+"lieu": "Yankee Stadium",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-05-22",
+"h": "08:00",
+"t": "Greenmarket at Grand Army Plaza",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-05-22",
+"h": "10:00",
+"t": "Introduction to Birdwatching Outings",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-05-22",
+"h": "13:35",
+"t": "Baseball : Yankees – San Francisco Giants",
+"k": "ny_yankee",
+"lieu": "Yankee Stadium",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-05-23",
+"h": "13:35",
+"t": "Baseball : Yankees – San Francisco Giants",
+"k": "ny_yankee",
+"lieu": "Yankee Stadium",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-05-24",
+"h": "10:00",
+"t": "Sexual Health Mobile Medical Unit",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-05-24",
+"h": "19:10",
+"t": "Baseball : Mets – Atlanta Braves",
+"k": "ny_citi",
+"lieu": "Citi Field",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-05-25",
+"h": "19:10",
+"t": "Baseball : Mets – Atlanta Braves",
+"k": "ny_citi",
+"lieu": "Citi Field",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-05-26",
+"h": "08:00",
+"t": "Wednesday Greenmarket at Bartel-Pritchard Square",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-05-26",
+"h": "12:10",
+"t": "Baseball : Mets – Atlanta Braves",
+"k": "ny_citi",
+"lieu": "Citi Field",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-05-27",
+"h": "10:00",
+"t": "Sexual Health Mobile Medical Unit",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-05-28",
+"h": "19:10",
+"t": "Baseball : Mets – New York Yankees",
+"k": "ny_citi",
+"lieu": "Citi Field",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-05-29",
+"h": "08:00",
+"t": "Greenmarket at Grand Army Plaza",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-05-29",
+"h": "10:00",
+"t": "Introduction to Birdwatching Outings",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-05-29",
+"h": "16:10",
+"t": "Baseball : Mets – New York Yankees",
+"k": "ny_citi",
+"lieu": "Citi Field",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-05-30",
+"h": "19:20",
+"t": "Baseball : Mets – New York Yankees",
+"k": "ny_citi",
+"lieu": "Citi Field",
 "ll": null,
 "type": "spec",
 "fam": 0,
