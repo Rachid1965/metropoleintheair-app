@@ -208,7 +208,7 @@ setInterval(run,1500);document.addEventListener('change',function(e){if(e.target
  var st=document.createElement('style');st.textContent=
   "#dzRegBtn{display:none}html.itaDZ #dzRegBtn{display:flex;align-items:center;gap:10px;width:100%;box-sizing:border-box;margin:6px 0 8px;padding:13px 16px;border-radius:14px;border:1px solid rgba(233,196,106,.55);background:rgba(233,196,106,.12);color:#f5ecd6;font:600 17px Gelasio,Georgia,serif;cursor:pointer;position:relative;text-align:left}"+
   "#dzRegBtn b{margin-left:auto;background:#e9c46a;color:#0b1d3a;border-radius:12px;padding:1px 9px;font:700 13px system-ui,sans-serif}#dzRegBtn .ch{transition:transform .2s;font-size:14px}#dzRegBtn[aria-expanded=true] .ch{transform:rotate(180deg)}"+
-  "html.itaDZ #resG:not(.dzRegOuvert) .rdg{display:none!important}";
+  "html.itaDZ #resG:not(.dzRegOuvert) .rdg{display:none!important}#dzRegBtn #dzDoigt{right:auto;left:62%}";
  document.head.appendChild(st);
  function lgx(){var q=(document.documentElement.lang||'fr').slice(0,2);return T[q]?q:'fr'}
  function mode(){var b=document.querySelector('#resG .rdh button[aria-pressed=true]');return b&&IC[b.dataset.d]?b.dataset.d:'zone'}
