@@ -31,6 +31,11 @@ def sonde(s):
         if 'json' in ct and '"namespaces"' in b:
             ns = [n for n in json.loads(b).get('namespaces', []) if any(w in n for w in ('event', 'tribe', 'calendar', 'mec', 'eo', 'ai1ec', 'tickets'))]
             res.append('WP ' + ','.join(ns))
+            try:
+                st, ct, b = get(base + '/wp-json/wp/v2/types')
+                ty = [v.get('rest_base') for k, v in json.loads(b).items() if any(w in k for w in ('event', 'spectacle', 'agenda', 'show', 'concert', 'manifestation', 'evenement', 'programm', 'date'))]
+                if ty: res.append('WP-TYPES ' + ','.join(t for t in ty if t))
+            except Exception: pass
     except Exception: pass
     print('SONDE', s, '|', ' ; '.join(res) or 'rien', flush=True)
 from concurrent.futures import ThreadPoolExecutor
