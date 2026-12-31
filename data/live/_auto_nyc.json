@@ -1,5 +1,5 @@
 {
-"maj": "2026-12-31T23:04+00:00",
+"maj": "2026-12-31T23:06+00:00",
 "events": [
 {
 "d": "2026-12-31",
@@ -93,36 +93,6 @@
 },
 {
 "d": "2027-01-02",
-"h": "09:00",
-"t": "It’s My Park at Westerleigh Park",
-"k": null,
-"lieu": "Staten Island",
-"ll": [
-40.583456,
--74.149605
-],
-"type": "spec",
-"fam": 0,
-"fin": "",
-"g": 1
-},
-{
-"d": "2027-01-02",
-"h": "09:00",
-"t": "It’s My Park at Wolfe’s Pond Park",
-"k": null,
-"lieu": "Staten Island",
-"ll": [
-40.583456,
--74.149605
-],
-"type": "spec",
-"fam": 0,
-"fin": "",
-"g": 1
-},
-{
-"d": "2027-01-02",
 "h": "10:00",
 "t": "Introduction to Birdwatching Outings",
 "k": null,
@@ -131,18 +101,6 @@
 40.661774,
 -73.97109
 ],
-"type": "spec",
-"fam": 0,
-"fin": "",
-"g": 1
-},
-{
-"d": "2027-01-02",
-"h": "10:00",
-"t": "It’s My Park at Leif Ericson Park",
-"k": "ny_brooklynmuseum",
-"lieu": "Brooklyn",
-"ll": null,
 "type": "spec",
 "fam": 0,
 "fin": "",
@@ -165,18 +123,6 @@
 },
 {
 "d": "2027-01-03",
-"h": "09:00",
-"t": "It’s My Park at Lost Battalion Hall Recreation Center",
-"k": "ny_queensm",
-"lieu": "Queens",
-"ll": null,
-"type": "spec",
-"fam": 0,
-"fin": "",
-"g": 1
-},
-{
-"d": "2027-01-03",
 "h": "10:00",
 "t": "Birdwatching: First Sunday Outings",
 "k": null,
@@ -185,30 +131,6 @@
 40.661774,
 -73.97109
 ],
-"type": "spec",
-"fam": 0,
-"fin": "",
-"g": 1
-},
-{
-"d": "2027-01-03",
-"h": "10:00",
-"t": "It’s My Park at McKinley Park",
-"k": "ny_brooklynmuseum",
-"lieu": "Brooklyn",
-"ll": null,
-"type": "spec",
-"fam": 0,
-"fin": "",
-"g": 1
-},
-{
-"d": "2027-01-03",
-"h": "10:00",
-"t": "It’s My Park at Sunset Park",
-"k": "ny_brooklynmuseum",
-"lieu": "Brooklyn",
-"ll": null,
 "type": "spec",
 "fam": 0,
 "fin": "",
@@ -360,45 +282,6 @@
 },
 {
 "d": "2027-01-09",
-"h": "09:00",
-"t": "It’s My Park at Hillside Dog Park",
-"k": "ny_brooklynmuseum",
-"lieu": "Brooklyn",
-"ll": null,
-"type": "spec",
-"fam": 0,
-"fin": "",
-"g": 1
-},
-{
-"d": "2027-01-09",
-"h": "09:00",
-"t": "It’s My Park at Westerleigh Park",
-"k": null,
-"lieu": "Staten Island",
-"ll": [
-40.583456,
--74.149605
-],
-"type": "spec",
-"fam": 0,
-"fin": "",
-"g": 1
-},
-{
-"d": "2027-01-09",
-"h": "09:30",
-"t": "It’s My Park at Marine Park",
-"k": "ny_brooklynmuseum",
-"lieu": "Brooklyn",
-"ll": null,
-"type": "spec",
-"fam": 0,
-"fin": "",
-"g": 1
-},
-{
-"d": "2027-01-09",
 "h": "10:00",
 "t": "Introduction to Birdwatching Outings",
 "k": null,
@@ -406,33 +289,6 @@
 "ll": [
 40.661774,
 -73.97109
-],
-"type": "spec",
-"fam": 0,
-"fin": "",
-"g": 1
-},
-{
-"d": "2027-01-09",
-"h": "10:00",
-"t": "It’s My Park at Leif Ericson Park",
-"k": "ny_brooklynmuseum",
-"lieu": "Brooklyn",
-"ll": null,
-"type": "spec",
-"fam": 0,
-"fin": "",
-"g": 1
-},
-{
-"d": "2027-01-09",
-"h": "10:00",
-"t": "It’s My Park at Tompkins Square Park",
-"k": null,
-"lieu": "Manhattan",
-"ll": [
-40.757955,
--73.985532
 ],
 "type": "spec",
 "fam": 0,
@@ -468,90 +324,6 @@
 "fam": 0,
 "fin": "",
 "g": 0
-},
-{
-"d": "2027-01-09",
-"h": "11:00",
-"t": "It’s My Park at Brower Park",
-"k": "ny_brooklynmuseum",
-"lieu": "Brooklyn",
-"ll": null,
-"type": "spec",
-"fam": 0,
-"fin": "",
-"g": 1
-},
-{
-"d": "2027-01-09",
-"h": "11:00",
-"t": "It’s My Park at Dyker Beach Park",
-"k": "ny_brooklynmuseum",
-"lieu": "Brooklyn",
-"ll": null,
-"type": "spec",
-"fam": 0,
-"fin": "",
-"g": 1
-},
-{
-"d": "2027-01-09",
-"h": "12:00",
-"t": "It’s My Park at Marcy Green North",
-"k": "ny_brooklynmuseum",
-"lieu": "Brooklyn",
-"ll": null,
-"type": "spec",
-"fam": 0,
-"fin": "",
-"g": 1
-},
-{
-"d": "2027-01-10",
-"h": "09:00",
-"t": "It’s My Park at Hillside Dog Park",
-"k": "ny_brooklynmuseum",
-"lieu": "Brooklyn",
-"ll": null,
-"type": "spec",
-"fam": 0,
-"fin": "",
-"g": 1
-},
-{
-"d": "2027-01-10",
-"h": "09:30",
-"t": "It’s My Park at Forest Park",
-"k": "ny_queensm",
-"lieu": "Queens",
-"ll": null,
-"type": "spec",
-"fam": 0,
-"fin": "",
-"g": 1
-},
-{
-"d": "2027-01-10",
-"h": "10:00",
-"t": "It’s My Park at McKinley Park",
-"k": "ny_brooklynmuseum",
-"lieu": "Brooklyn",
-"ll": null,
-"type": "spec",
-"fam": 0,
-"fin": "",
-"g": 1
-},
-{
-"d": "2027-01-10",
-"h": "10:00",
-"t": "It’s My Park at Sunset Park",
-"k": "ny_brooklynmuseum",
-"lieu": "Brooklyn",
-"ll": null,
-"type": "spec",
-"fam": 0,
-"fin": "",
-"g": 1
 },
 {
 "d": "2027-01-10",
@@ -699,21 +471,6 @@
 },
 {
 "d": "2027-01-16",
-"h": "09:00",
-"t": "It’s My Park at Westerleigh Park",
-"k": null,
-"lieu": "Staten Island",
-"ll": [
-40.583456,
--74.149605
-],
-"type": "spec",
-"fam": 0,
-"fin": "",
-"g": 1
-},
-{
-"d": "2027-01-16",
 "h": "10:00",
 "t": "Introduction to Birdwatching Outings",
 "k": null,
@@ -722,18 +479,6 @@
 40.661774,
 -73.97109
 ],
-"type": "spec",
-"fam": 0,
-"fin": "",
-"g": 1
-},
-{
-"d": "2027-01-16",
-"h": "10:00",
-"t": "It’s My Park at Leif Ericson Park",
-"k": "ny_brooklynmuseum",
-"lieu": "Brooklyn",
-"ll": null,
 "type": "spec",
 "fam": 0,
 "fin": "",
@@ -753,30 +498,6 @@
 },
 {
 "d": "2027-01-17",
-"h": "10:00",
-"t": "It’s My Park at McKinley Park",
-"k": "ny_brooklynmuseum",
-"lieu": "Brooklyn",
-"ll": null,
-"type": "spec",
-"fam": 0,
-"fin": "",
-"g": 1
-},
-{
-"d": "2027-01-17",
-"h": "10:00",
-"t": "It’s My Park at Sunset Park",
-"k": "ny_brooklynmuseum",
-"lieu": "Brooklyn",
-"ll": null,
-"type": "spec",
-"fam": 0,
-"fin": "",
-"g": 1
-},
-{
-"d": "2027-01-17",
 "h": "18:00",
 "t": "Hockey NHL : Rangers – Stars",
 "k": "ny_msg",
@@ -786,21 +507,6 @@
 "fam": 0,
 "fin": "",
 "g": 0
-},
-{
-"d": "2027-01-18",
-"h": "10:00",
-"t": "It’s My Park at Happy Warrior Playground",
-"k": null,
-"lieu": "Manhattan",
-"ll": [
-40.757955,
--73.985532
-],
-"type": "spec",
-"fam": 0,
-"fin": "",
-"g": 1
 },
 {
 "d": "2027-01-18",
@@ -945,21 +651,6 @@
 },
 {
 "d": "2027-01-23",
-"h": "09:00",
-"t": "It’s My Park at Westerleigh Park",
-"k": null,
-"lieu": "Staten Island",
-"ll": [
-40.583456,
--74.149605
-],
-"type": "spec",
-"fam": 0,
-"fin": "",
-"g": 1
-},
-{
-"d": "2027-01-23",
 "h": "10:00",
 "t": "Introduction to Birdwatching Outings",
 "k": null,
@@ -968,18 +659,6 @@
 40.661774,
 -73.97109
 ],
-"type": "spec",
-"fam": 0,
-"fin": "",
-"g": 1
-},
-{
-"d": "2027-01-23",
-"h": "10:00",
-"t": "It’s My Park at Leif Ericson Park",
-"k": "ny_brooklynmuseum",
-"lieu": "Brooklyn",
-"ll": null,
 "type": "spec",
 "fam": 0,
 "fin": "",
@@ -1192,21 +871,6 @@
 "ll": [
 40.661774,
 -73.97109
-],
-"type": "spec",
-"fam": 0,
-"fin": "",
-"g": 1
-},
-{
-"d": "2027-02-06",
-"h": "09:00",
-"t": "It’s My Park at Wolfe’s Pond Park",
-"k": null,
-"lieu": "Staten Island",
-"ll": [
-40.583456,
--74.149605
 ],
 "type": "spec",
 "fam": 0,
