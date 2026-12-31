@@ -4591,6 +4591,19 @@
    "score": 1.0,
    "etat": "ok",
    "sig": "Comité de quartier de l'Hommelet|50.69619|3.18694"
+  },
+  "joyclub": {
+   "nom": "Joy Club",
+   "quartier": "lille",
+   "point": [
+    50.631969,
+    3.055447
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "3 Rue Ernest Deconynck, Lille",
+   "sig": "Joy Club|50.63197|3.05545"
   }
  },
  "londres": {
