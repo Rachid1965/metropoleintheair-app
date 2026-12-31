@@ -66,9 +66,11 @@ try:
     IDX = {}
     for o in J:
         for y, ms in o.items():
-            if not y.isdigit() or not isinstance(ms, dict): continue
+            if not y.isdigit() or len(y) != 4 or not isinstance(ms, dict) or 'title' in ms: continue
             for m, ds in ms.items():
+                if not isinstance(ds, dict): continue
                 for j, l in ds.items():
+                    if not isinstance(l, list): continue
                     try: jour = dt.date(int(y), int(m), int(j))
                     except Exception: continue
                     if AUJ <= jour <= FIN:
