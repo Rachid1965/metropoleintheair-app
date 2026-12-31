@@ -32493,6 +32493,26 @@
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Institut Français de Tlemcen, Rue Commandant Djaber, Tlemcen",
    "sig": "Institut français de Tlemcen|34.88282|-1.31154"
+  },
+  "dz_ifalger": {
+   "nom": "Institut français d'Alger",
+   "quartier": "alger",
+   "point": [
+    36.774484,
+    3.060086
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Institut Français d'Alger",
+    36.774484,
+    3.060086,
+    "photon",
+    "Alger"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Institut français d'Alger|36.77448|3.06009"
   }
  }
 }
