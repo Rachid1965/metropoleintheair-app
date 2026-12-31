@@ -28,7 +28,8 @@ VAGUE = {'manhattan', 'brooklyn', 'queens', 'bronx', 'the bronx', 'staten island
 GEOF = D / 'live' / '_geo_nyc.json'; GEO = json.loads(GEOF.read_text('utf-8')) if GEOF.exists() else {}
 def place(q):
     r = place1(q)
-    if not r and q.count(', ') >= 2: r = place1(q.split(', ', 1)[1])  # sans le nom du lieu, l'adresse seule
+    rest = q.split(', ', 1)[1] if ', ' in q else ''
+    if not r and q.count(', ') >= 2 and nrm(rest.split(',')[0]) not in VAGUE and not re.match(r'^(new york|brooklyn|manhattan|queens)\b', nrm(rest)): r = place1(rest)  # sans le nom du lieu, l'adresse seule
     return r
 def place1(q):
     if q in GEO: return GEO[q]
@@ -70,9 +71,10 @@ for site, defaut, ville in SITES:
                 v = e.get('venue') if isinstance(e.get('venue'), dict) else {}
                 lieu = v.get('venue') or defaut
                 cats = ' '.join(c.get('name', '') for c in e.get('categories', []) if isinstance(c, dict))
-                if 'SummerStage' in cats and nrm(lieu) == 'manhattan': lieu, v = 'SummerStage, Rumsey Playfield', {'address': 'Central Park', 'city': 'New York'}
+                if 'SummerStage' in cats and nrm(lieu) == 'manhattan': lieu, v = 'Central Park SummerStage', {'address': 'Rumsey Playfield', 'city': 'Manhattan'}
                 adr = ', '.join(x for x in (v.get('address'), v.get('city') or ville, v.get('state') or 'New York') if x)
                 q = (html.unescape(lieu) + ', ' + adr) if v.get('address') else (html.unescape(lieu) + ', ' + ville + ', New York')
+                if lieu == 'Central Park SummerStage': q = 'Central Park SummerStage, New York'
                 d0, h0, d1 = e['start_date'][:10], e['start_date'][11:16], e['end_date'][:10]
                 if e.get('all_day') or h0 == '00:00': h0 = ''
                 cout = (e.get('cost') or '').lower()
