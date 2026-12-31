@@ -16,7 +16,7 @@ var TX={
  es:{fr:'Francia',intl:'Internacional',q:'¿Dónde sale?',ev:'eventos próximos, en 5 idiomas',go:'Entrar →',soon:'Pronto:',keep:'Su elección se guarda para la próxima vez.',nyc:'La guía de Nueva York',lab:'Elegir la app',met:'ciudades',wait:'Buscando la ciudad más cercana…'}};
 function lg(){var l='fr';try{l=String((typeof LANG!=='undefined'&&LANG)||new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')||document.documentElement.lang||'fr').slice(0,2)}catch(e){}return TX[l]?l:'fr'}
 function X(){return TX[lg()]}
-function fam(m){return m==='algerie'?'dz':INTL[m]?'intl':'fr'} /* 31/12/2026 : l'Algérie est une édition à part, ni France ni International (algerie_seule.js) */
+function fam(m){return (m==='algerie'||m==='baltimore')?'dz':INTL[m]?'intl':'fr'} /* 31/12/2026 : l'Algérie et Baltimore sont des éditions à part, ni France ni International (algerie_seule.js) */
 function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){}}
 var ICF='<svg viewBox="0 0 48 48" width="22" height="22" fill="none" aria-hidden="true"><path d="M24 4l17 9.8v20.4L24 44 7 34.2V13.8z" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M24 15.5l2.6 5.6 6.1.6-4.6 4.1 1.3 6-5.4-3.1-5.4 3.1 1.3-6-4.6-4.1 6.1-.6z" fill="currentColor"/></svg>';
 var ICI='<svg viewBox="0 0 48 48" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><circle cx="24" cy="24" r="15"/><path d="M9 24h30M24 9c-5 5-5 25 0 30M24 9c5 5 5 25 0 30"/><path d="M4 30c8 6 32 2 40-14" stroke-linecap="round"/></svg>';
