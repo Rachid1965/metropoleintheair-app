@@ -1,5 +1,5 @@
 {
-"maj": "2026-12-31T22:12+00:00",
+"maj": "2026-12-31T22:13+00:00",
 "events": [
 {
 "d": "2026-12-31",
@@ -425,20 +425,6 @@
 },
 {
 "d": "2027-01-16",
-"h": "10:00",
-"t": "BCYF Launchpad 2: In-Person Application Support for the 2027 Grassroots Fund & Community Accountable Fund",
-"k": null,
-"lieu": "Unity Hall",
-"ll": [
-39.30595,
--76.628049
-],
-"type": "spec",
-"fam": 0,
-"fin": ""
-},
-{
-"d": "2027-01-16",
 "h": "14:00",
 "t": "Fundamentals of Improv Level 1: Multi-Week Class",
 "k": null,
@@ -729,20 +715,6 @@
 "k": "bm_bma",
 "lieu": "Baltimore Museum of Art",
 "ll": null,
-"type": "spec",
-"fam": 0,
-"fin": ""
-},
-{
-"d": "2027-01-30",
-"h": "10:00",
-"t": "BCYF Launchpad 3: In-Person Application Support for the 2027 Grassroots Fund & Community Accountable Fund",
-"k": null,
-"lieu": "Unity Hall 1505 Eutaw Place Baltimore, MD 21217",
-"ll": [
-39.30595,
--76.628049
-],
 "type": "spec",
 "fam": 0,
 "fin": ""
