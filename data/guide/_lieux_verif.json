@@ -32382,6 +32382,65 @@
    "etat": "à vérifier",
    "raison": "plusieurs lieux possibles",
    "sig": "Dar El Bachtarzi (basse Casbah)|36.78415|3.06024"
+  },
+  "dz_tna": {
+   "nom": "Théâtre national algérien Mahieddine-Bachtarzi",
+   "quartier": "alger",
+   "point": [
+    36.781252,
+    3.060074
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Théâtre National Algérien Mahieddine Bachtarzi",
+    36.781252,
+    3.060074,
+    "photon",
+    "Casbah"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre national algérien Mahieddine-Bachtarzi|36.78125|3.06007"
+  },
+  "dz_alloula": {
+   "nom": "Théâtre régional Abdelkader-Alloula d'Oran",
+   "quartier": "oranie",
+   "point": [
+    35.70339,
+    -0.650245
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Théâtre Régional Abdelkader Alloula, Place 1er Novembre, Oran",
+   "sig": "Théâtre régional Abdelkader-Alloula d'Oran|35.70339|-0.65024"
+  },
+  "dz_trc": {
+   "nom": "Théâtre régional de Constantine",
+   "quartier": "est",
+   "point": [
+    36.365179,
+    6.610728
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Théâtre Régional - Constantine, 1 Rue Bounab Ali, Constantine",
+   "sig": "Théâtre régional de Constantine|36.36518|6.61073"
+  },
+  "dz_malekhaddad": {
+   "nom": "Maison de la culture Malek-Haddad, Constantine",
+   "quartier": "est",
+   "point": [
+    36.351565,
+    6.60943
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Maison de la culture Malek Haddad, Rue Ernesto Che Guevara, Constantine",
+   "sig": "Maison de la culture Malek-Haddad, Constantine|36.35157|6.60943"
   }
  }
 }
