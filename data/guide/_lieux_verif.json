@@ -30761,6 +30761,46 @@
    "score": 1.0,
    "etat": "ok",
    "sig": "Rash Field|39.28079|-76.61020"
+  },
+  "bm_harborpoint": {
+   "nom": "Harbor Point, Central Plaza",
+   "quartier": "harboreast",
+   "point": [
+    39.280491,
+    -76.597604
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Harbor Point Central Plaza",
+    39.280569,
+    -76.598428,
+    "photon",
+    "Baltimore"
+   ],
+   "ecart_m": 71,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Harbor Point, Central Plaza|39.28049|-76.59760"
+  },
+  "bm_peabodylib": {
+   "nom": "George Peabody Library",
+   "quartier": "mountvernon",
+   "point": [
+    39.297202,
+    -76.615048
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "George Peabody Library",
+    39.297202,
+    -76.615048,
+    "photon",
+    "Baltimore"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "George Peabody Library|39.29720|-76.61505"
   }
  },
  "algerie": {
