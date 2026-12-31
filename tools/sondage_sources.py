@@ -1,0 +1,35 @@
+#!/usr/bin/env python3
+"""Sondage des sources automatiques d'une ville (rien n'est publié) : pour chaque site, essaie les interfaces publiques courantes
+(module WordPress The Events Calendar, Squarespace ?format=json, flux iCal, WordPress REST) et affiche ce qui répond. Lancé à la main (sondage.yml)."""
+import json, os, sys, urllib.request, datetime as dt
+UA = {'User-Agent': 'MetropoleInTheAir (contact@metropoleintheair.com)', 'Accept': 'application/json,text/calendar,*/*'}
+AUJ = dt.date.today().isoformat()
+def get(u):
+    with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=25) as r: return r.status, r.headers.get('content-type', ''), r.read(400000).decode('utf-8', 'replace')
+SITES = [x.strip() for x in os.environ.get('SITES', '').split(',') if x.strip()]
+for s in SITES:
+    base = s if s.startswith('http') else 'https://' + s
+    res = []
+    try:
+        st, ct, b = get(base + '/wp-json/tribe/events/v1/events?per_page=1&start_date=' + AUJ)
+        if 'json' in ct and '"events"' in b: res.append('TRIBE total=%s' % json.loads(b).get('total'))
+    except Exception as e: pass
+    for chemin in ('/events', '/calendar', '/events-calendar', '/whats-on', '/shows', '/upcoming-events'):
+        try:
+            st, ct, b = get(base + chemin + '?format=json')
+            if 'json' in ct:
+                j = json.loads(b); n = len(j.get('upcoming') or [])
+                if n or j.get('collection'): res.append('SQUARESPACE %s upcoming=%d' % (chemin, n))
+        except Exception: pass
+    for chemin in ('/?ical=1', '/events/?ical=1', '/calendar.ics', '/events.ics', '/feed/calendar'):
+        try:
+            st, ct, b = get(base + chemin)
+            if 'BEGIN:VCALENDAR' in b: res.append('ICAL %s evts=%d' % (chemin, b.count('BEGIN:VEVENT')))
+        except Exception: pass
+    try:
+        st, ct, b = get(base + '/wp-json/')
+        if 'json' in ct and '"namespaces"' in b:
+            ns = [n for n in json.loads(b).get('namespaces', []) if any(w in n for w in ('event', 'tribe', 'calendar', 'mec', 'eo', 'ai1ec', 'tickets'))]
+            res.append('WP ' + ','.join(ns))
+    except Exception: pass
+    print('SONDE', s, '|', ' ; '.join(res) or 'rien')

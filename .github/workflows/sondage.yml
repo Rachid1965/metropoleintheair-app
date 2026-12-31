@@ -1,0 +1,15 @@
+name: Sondage des sources automatiques (rien n'est publié)
+on:
+  workflow_dispatch:
+    inputs:
+      sites: { description: "Domaines séparés par des virgules", required: true }
+permissions: { contents: read }
+jobs:
+  sonde:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sonder
+        env: { SITES: "${{ github.event.inputs.sites }}" }
+        run: python3 tools/sondage_sources.py
