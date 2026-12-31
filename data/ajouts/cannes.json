@@ -1,23 +1,5 @@
 [
  {
-  "d": "2026-12-27",
-  "h": "16:00",
-  "t": "Le Bal féerique de Noël – Le Bal des Fous",
-  "en": "The Christmas fairy ball – Le Bal des Fous",
-  "nl": "Het sprookjesachtige kerstbal – Le Bal des Fous",
-  "de": "Märchenhafter Weihnachtsball – Le Bal des Fous",
-  "es": "El baile mágico de Navidad – Le Bal des Fous",
-  "lieu": "Palais des Festivals et des Congrès, 1 boulevard de la Croisette",
-  "commune": "Cannes",
-  "key": "cannes",
-  "lat": 43.551407,
-  "lng": 7.017984,
-  "type": "fete",
-  "prix": "",
-  "enfants": true,
-  "source": "palaisdesfestivals.com"
- },
- {
   "d": "2026-12-31",
   "h": "20:30",
   "t": "Murmuration – Level 2 (Sadeck Berrabah, danse)",

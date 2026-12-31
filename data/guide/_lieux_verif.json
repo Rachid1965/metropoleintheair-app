@@ -4350,7 +4350,8 @@
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "1 2 3 soleil, Rue d'Austerlitz, Tourcoing",
-   "sig": "Matériaux Authentiques|50.72000|3.15000"
+   "sig": "Matériaux Authentiques|50.72000|3.15000",
+   "note": "31/12/2026 : adresses contradictoires (13 rue Michel Raillard chez Opalis ; 212 rue du Flocon, 50.71161, 3.14705, chez Mapstr) ; point approximatif non modifié, à trancher sur le site de l'entreprise."
   },
   "bulle": {
    "nom": "La Bulle Café",
@@ -4600,8 +4601,8 @@
     3.055447
    ],
    "vu": "2026-12-31",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (31/12/2026) : 3 rue Ernest Deconynck, 59800 Lille (Office de tourisme de Lille ; point publié 50.63199, 3.05554, à ~10 m)",
    "au_point": "3 Rue Ernest Deconynck, Lille",
    "sig": "Joy Club|50.63197|3.05545"
   },
@@ -4613,8 +4614,8 @@
     3.055182
    ],
    "vu": "2026-12-31",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (31/12/2026) : 13 rue Masséna, 59800 Lille (Privateaser, Schlouk Map ; point publié 50.63329, 3.05531, à ~10 m)",
    "au_point": "13 Rue Masséna, Lille",
    "sig": "The Garden Bar|50.63330|3.05518"
   }
@@ -17475,7 +17476,8 @@
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Allée Suzanne Deilhes-Sorano, Toulouse",
-   "sig": "O Club by Charleston|43.62100|1.48000"
+   "sig": "O Club by Charleston|43.62100|1.48000",
+   "note": "31/12/2026 : aucune adresse postale trouvée (Xceed, Nightflow : « près du métro » seulement) ; point non modifié."
   },
   "t_downtown": {
    "nom": "Downtown Factory",
