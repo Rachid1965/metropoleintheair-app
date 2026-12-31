@@ -20,7 +20,7 @@ jobs:
       - name: Publier
         run: |
           git config user.name "MetropoleInTheAir"; git config user.email "contact@metropoleintheair.com"
-          git add data/guide/guide-data.js data/guide/guide-data-*.js data/guide/ed data/guide/_dernier_assemblage.txt data/guide/_compteurs.json data/live/nyc.json data/live/london.json data/live/bruxelles.json
+          git add data/guide/guide-data.js data/guide/guide-data-*.js data/guide/ed data/guide/_dernier_assemblage.txt data/guide/_compteurs.json data/live/nyc.json data/live/london.json data/live/bruxelles.json data/live/baltimore.json
           git diff --cached --quiet && echo "guide-data.js déjà à jour" && exit 0
           git commit -m "Guide assemblé $(date -u +%F' '%H:%M)"
           git pull --rebase -q -X theirs && git push

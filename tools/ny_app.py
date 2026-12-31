@@ -33,6 +33,21 @@ def fabrique(cle, ed, fuseau, usa, nom):
     for e in g["E"]:
         e = list(e) + [""] * (10 - len(e)); e[0] = e[0] if len(str(e[0])) > 2 else "2026-12-" + str(e[0]).zfill(2)  # anciennes lignes de Bruxelles : jour de décembre 2026, sans année
         pose(e[0], e[1], e[2], e[3], e[4], e[5], e[6], e[7], e[9] or "", '', *(list(e[10:12]) + ['', ''])[:2])
+    af = D / 'live' / ('_auto_' + cle + '.json')
+    if af.exists():  # rendez-vous automatiques (tools/live_baltimore.py) : après ceux du guide, sans doublon même jour et même lieu
+        deja = {(e[0], e[3]) for e in ev}; deja_t = {(e[0], e[2].lower()) for e in ev}
+        for a in json.loads(af.read_text('utf-8')).get('events', []):
+            k = a.get('k')
+            if not k:
+                if not a.get('ll'): continue
+                k = 'auto_' + re.sub(r'[^a-z0-9]+', '', a['lieu'].lower())[:24]
+                if k not in g['P']:
+                    la, lo = a['ll']; q = min(g['C'], key=lambda c: (g['C'][c][1] - la) ** 2 + (g['C'][c][2] - lo) ** 2)
+                    g['P'][k] = [a['lieu'], q, la, lo]
+            if (a['d'], k) in deja or (a['d'], a['t'].lower()) in deja_t: continue
+            t = a['t']; en = t.replace('Baseball : Orioles – ', 'Baseball: Orioles vs ')
+            pose(a['d'], a['h'], t, k, '', 0, a.get('fam', 0), a.get('type', 'spec'), a.get('fin', ''), '', en, en.replace('Baseball:', 'Honkbal:'))
+            deja.add((a['d'], k))
     for k in g['K']: pose(debut, '', k[0], k[1], k[3], k[4], k[5], k[6], k[8] or '2027-12-31', k[2])  # en continu
     for x in g['X']: pose(debut, '', x[0], x[1], '', 1 if 'gratuit' in x[0].lower() else 0, 0, 'expo', x[4] or '2027-12-31', '' if x[4] and ' · ' not in x[2] else x[2])
     ev.sort(key=lambda e: (e[0], e[1] or '99', e[2]))
