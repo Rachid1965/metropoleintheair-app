@@ -56,8 +56,7 @@ var J=null;
   var vide=window.caches?caches.open('ita-data').then(function(o){return o.keys().then(function(l){return Promise.all(l.filter(function(q){return /guide-data/.test(q.url)}).map(function(q){return o.delete(q)}))})}):Promise.resolve();
   return vide.catch(function(){}).then(function(){return Promise.all(['','-fr','-en','-nl','-de','-es'].filter(function(x){return !x||x==='-'+lg()}).map(function(x){return fetch(B+'data/guide/guide-data'+x+'.js',{cache:'reload'}).then(function(r){return r.text()})}))}).then(function(){location.reload()})
  }).catch(function(){})}catch(e){}})();
-/* annonce Gand et Anvers, jusqu'au 31/12/2026 inclus (annonce.js, 30/12/2026) */
-(function(){var s=document.createElement('script');s.src=B+'data/guide/annonce.js'+NT;s.async=true;document.head.appendChild(s)})();
+/* annonce Gand et Anvers retirée le 31/12/2026 (Christophe) */
 /* bas de page allégé : sources et mentions dans une fenêtre (pied_popup.js, 27/12/2026) */
 (function(){var s=document.createElement('script');s.src=B+'data/guide/pied_popup.js'+NT;s.async=true;document.head.appendChild(s)})();
 /* comptage anonyme des clics vers les billetteries, par ville et par site (billets.js, 27/12/2026) */

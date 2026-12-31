@@ -2,7 +2,7 @@
    Bandeau en haut de l'accueil du site et de l'appli ; un toucher ouvre le film dans la langue affichée (partage/ga/<langue>.mp4).
    S'arrête seul le 1er janvier 2027. Chargé par coeur.js. Pour l'enlever avant : retirer la ligne annonce.js de coeur.js. */
 (function(){
-if(window.itaAN||new Date()>=new Date('2027-01-01T00:00:00+01:00'))return;window.itaAN=1;
+if(true||window.itaAN||new Date()>=new Date('2027-01-01T00:00:00+01:00'))return; /* retiré le 31/12/2026 à 8 h 38 (Christophe : « supprime le bandeau ») */window.itaAN=1;
 var APP=/^app\./.test(location.hostname),B=APP?'/':'https://app.metropoleintheair.com/';
 var TX={fr:['Gand et Anvers sont ouvertes !','Voir le film','Gand','Anvers','Fermer'],en:['Ghent and Antwerp are open!','Watch the film','Ghent','Antwerp','Close'],nl:['Gent en Antwerpen zijn open!','Bekijk de film','Gent','Antwerpen','Sluiten'],de:['Gent und Antwerpen sind geöffnet!','Film ansehen','Gent','Antwerpen','Schließen'],es:['¡Gante y Amberes ya están abiertas!','Ver el vídeo','Gante','Amberes','Cerrar']};
 function lg(){var q=null;try{q=new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')}catch(e){}q=String(q||navigator.language||'fr').slice(0,2);return TX[q]?q:'fr'}
