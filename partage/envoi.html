@@ -1,4 +1,7 @@
-<!doctype html><html><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Envoi visuel</title></head><body>Envoi…<script>
-(async()=>{try{const b=await (await fetch('visuel-lancement.jpg',{cache:'no-store'})).arrayBuffer();
-if(window.opener){window.opener.postMessage({mitaImg:b},'*');document.body.textContent='ENVOYE '+b.byteLength;setTimeout(()=>window.close(),1500);}else document.body.textContent='PAS D OPENER';}catch(e){document.body.textContent='ERR '+e.message}})();
+<!doctype html><html><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Envoi</title></head><body>…<script>
+/* 31/12/2026 : renvoie un fichier de partage/ à la fenêtre qui a ouvert cette page (composeur Facebook), par postMessage. Seulement vers facebook.com et instagram.com. */
+(async()=>{const f=new URLSearchParams(location.search).get('f')||'';if(!/^[\w.-]+\.(mp4|jpg|png)$/.test(f))return;
+const b=await (await fetch(f,{cache:'no-store'})).arrayBuffer();
+for(const o of ['https://business.facebook.com','https://www.facebook.com','https://www.instagram.com']){try{window.opener&&window.opener.postMessage({mitaFile:f,buf:b},o)}catch(e){}}
+document.body.textContent='Fichier envoyé ('+b.byteLength+' octets). Vous pouvez fermer cet onglet.';setTimeout(()=>window.close(),1500)})();
 </script></body></html>
