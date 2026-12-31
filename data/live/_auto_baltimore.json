@@ -1,0 +1,27 @@
+{
+"maj": "2026-12-31T22:09+00:00",
+"events": [
+{
+"d": "2027-03-29",
+"h": "15:05",
+"t": "Baseball : Orioles – Toronto Blue Jays",
+"k": "bm_camden",
+"lieu": "Oriole Park at Camden Yards",
+"ll": null,
+"type": "sport",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-31",
+"h": "18:35",
+"t": "Baseball : Orioles – Toronto Blue Jays",
+"k": "bm_camden",
+"lieu": "Oriole Park at Camden Yards",
+"ll": null,
+"type": "sport",
+"fam": 0,
+"fin": ""
+}
+]
+}
