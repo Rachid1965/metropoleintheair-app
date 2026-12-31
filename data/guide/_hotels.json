@@ -3216,6 +3216,18 @@
      34.868125,
      -1.318767,
      ""
+    ],
+    [
+     "Four Points by Sheraton Oran",
+     "boulevard du 19-Mars, Oran",
+     "Hôtel moderne et lumineux, au calme entre le centre et le front de mer.",
+     "A bright, modern hotel, quietly placed between the centre and the seafront.",
+     "Een licht, modern hotel, rustig gelegen tussen het centrum en de zeekant.",
+     "Ein helles, modernes Hotel in ruhiger Lage zwischen Zentrum und Meer.",
+     "Un hotel moderno y luminoso, tranquilo, entre el centro y el paseo marítimo.",
+     35.716724,
+     -0.610634,
+     ""
     ]
    ],
    "kabylie": [
@@ -3255,6 +3267,30 @@
      "En el centro, a pocos minutos a pie de los puentes.",
      36.365472,
      6.608043,
+     ""
+    ],
+    [
+     "Constantine Marriott Hotel",
+     "route de l'aéroport, Constantine",
+     "Grand hôtel aux allures de palais, pratique pour l'aéroport et le Zénith.",
+     "A large palace-style hotel, handy for the airport and the Zénith.",
+     "Een groot hotel in paleisstijl, handig voor de luchthaven en de Zénith.",
+     "Ein großes Hotel im Palaststil, praktisch für Flughafen und Zénith.",
+     "Un gran hotel con aire de palacio, práctico para el aeropuerto y el Zénith.",
+     36.34796,
+     6.617149,
+     ""
+    ],
+    [
+     "Hôtel des Princes",
+     "27-29 rue Abane-Ramdane, Constantine",
+     "Hôtel simple et central, à quelques pas de la vieille ville et des ponts.",
+     "A simple, central hotel a few steps from the old town and the bridges.",
+     "Een eenvoudig, centraal hotel op een paar stappen van de oude stad en de bruggen.",
+     "Ein einfaches, zentrales Hotel wenige Schritte von Altstadt und Brücken.",
+     "Un hotel sencillo y céntrico, a pocos pasos del casco antiguo y de los puentes.",
+     36.361271,
+     6.607507,
      ""
     ]
    ],
@@ -3308,6 +3344,18 @@
      30.917061,
      -2.029475,
      ""
+    ],
+    [
+     "Résidence Loubana",
+     "vieux ksar, Taghit",
+     "Maison d'hôtes dans le vieux ksar, au pied des grandes dunes.",
+     "A guesthouse in the old ksar, at the foot of the great dunes.",
+     "Een gastenverblijf in de oude ksar, aan de voet van de grote duinen.",
+     "Ein Gästehaus im alten Ksar, am Fuß der großen Dünen.",
+     "Una casa de huéspedes en el viejo ksar, al pie de las grandes dunas.",
+     30.922654,
+     -2.031636,
+     ""
     ]
    ],
    "grandsud": [
@@ -3321,6 +3369,20 @@
      "Arquitectura sahariana, cocina tradicional; circuitos al Assekrem.",
      22.781465,
      5.58253,
+     ""
+    ]
+   ],
+   "mzab": [
+    [
+     "Hôtel Le Belvédère",
+     "El Moustajab, Bounoura (Ghardaïa)",
+     "Sur les hauteurs, avec la vue sur les ksour de la vallée du M'zab.",
+     "On the heights, with views over the ksour of the M'zab valley.",
+     "Hoog gelegen, met uitzicht op de ksour van de M'zab-vallei.",
+     "Auf der Höhe, mit Blick auf die Ksour des M'zab-Tals.",
+     "En las alturas, con vistas a los ksur del valle del M'zab.",
+     32.493885,
+     3.689997,
      ""
     ]
    ]

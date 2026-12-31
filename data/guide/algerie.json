@@ -646,6 +646,30 @@
    "alger",
    36.784149,
    3.060242
+  ],
+  "dz_tna": [
+   "Théâtre national algérien Mahieddine-Bachtarzi",
+   "alger",
+   36.781252,
+   3.060074
+  ],
+  "dz_alloula": [
+   "Théâtre régional Abdelkader-Alloula d'Oran",
+   "oranie",
+   35.70339,
+   -0.650245
+  ],
+  "dz_trc": [
+   "Théâtre régional de Constantine",
+   "est",
+   36.365179,
+   6.610728
+  ],
+  "dz_malekhaddad": [
+   "Maison de la culture Malek-Haddad, Constantine",
+   "est",
+   36.351565,
+   6.60943
   ]
  },
  "E": [
@@ -1806,6 +1830,50 @@
    "expo",
    0,
    ""
+  ],
+  [
+   "Théâtre national algérien : pièces, concerts et festivals au cœur d'Alger",
+   "dz_tna",
+   "programme et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   ""
+  ],
+  [
+   "Théâtre régional Abdelkader-Alloula : la grande scène d'Oran, place du 1er-Novembre",
+   "dz_alloula",
+   "programme et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   ""
+  ],
+  [
+   "Théâtre régional de Constantine : la salle historique de la vieille ville, scène de DimaJazz",
+   "dz_trc",
+   "programme et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   ""
+  ],
+  [
+   "Maison de la culture Malek-Haddad : expositions, concerts et rencontres à Constantine",
+   "dz_malekhaddad",
+   "programme et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   ""
   ]
  ],
  "X": [],
@@ -1824,6 +1892,13 @@
     "Poissons et fruits de mer choisis à l'entrée, salle face à la mer, à l'est d'Alger.",
     36.790624,
     3.250161
+   ],
+   [
+    "Caracoya",
+    "rue Benmessaoud-Rabia, Alger (quartier Hassiba-Ben-Bouali)",
+    "Cuisine française et belle carte de vins, une adresse élégante du centre d'Alger.",
+    36.766866,
+    3.053428
    ]
   ],
   "oranie": [
@@ -1840,6 +1915,20 @@
     "Cuisine marocaine dans un décor de grotte : pastilla et tajines.",
     34.879783,
     -1.344727
+   ],
+   [
+    "Le Corsaire",
+    "9 place de la République, Sidi El Houari, Oran",
+    "Poissons et fruits de mer dans le vieil Oran, au pied du quartier historique de Sidi El Houari.",
+    35.706191,
+    -0.652208
+   ],
+   [
+    "Le Petit Chalet",
+    "Aïn Franine, côte est d'Oran",
+    "Table de poissons face à la mer, sur la corniche à l'est d'Oran.",
+    35.781557,
+    -0.509775
    ]
   ],
   "est": [
@@ -1863,6 +1952,20 @@
     "Sur les hauteurs de l'Edough, au-dessus d'Annaba : cuisine généreuse, poisson et produits de la mer ; réservation conseillée. Fermé le mercredi.",
     36.911519,
     7.675269
+   ],
+   [
+    "Restaurant Igherssan",
+    "58 rue Larbi-Ben-M'Hidi, Constantine",
+    "Cuisine algérienne servie dans le centre de Constantine.",
+    36.366694,
+    6.614582
+   ],
+   [
+    "Kaâdat Zmen",
+    "9 rue des Frères-Neghigroud, Constantine",
+    "Les plats de la tradition constantinoise dans un cadre d'autrefois.",
+    36.36233,
+    6.604672
    ]
   ]
  },
