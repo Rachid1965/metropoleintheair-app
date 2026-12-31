@@ -14550,6 +14550,26 @@
    "score": 1.0,
    "etat": "ok",
    "sig": "La Dynamo de Banlieues Bleues|48.90336|2.39385"
+  },
+  "p_theatredeparis": {
+   "nom": "Théâtre de Paris",
+   "quartier": "opera",
+   "point": [
+    48.878671,
+    2.331518
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Théâtre de Paris",
+    48.878562,
+    2.331395,
+    "photon",
+    "Paris"
+   ],
+   "ecart_m": 15,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Théâtre de Paris|48.87867|2.33152"
   }
  },
  "strasbourg": {
