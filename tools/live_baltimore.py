@@ -88,7 +88,9 @@ try:
 except Exception as e:
     print('::warning::agenda de l\'office du tourisme non lu :', repr(e)[:200])
 # 1 bis. Agendas des lieux (module WordPress « The Events Calendar », interface publique /wp-json/tribe/events/v1/events)
-SALLES = [('https://creativealliance.org', 'Creative Alliance'), ('https://thewalters.org', 'The Walters Art Museum')]
+SALLES = [('https://creativealliance.org', 'Creative Alliance'), ('https://thewalters.org', 'The Walters Art Museum'), ('https://cylburn.org', 'Cylburn Arboretum'),
+          ('https://www.baltimoreclayworks.org', 'Baltimore Clayworks'), ('https://jewishmuseummd.org', 'Jewish Museum of Maryland'), ('https://www.lewismuseum.org', 'Reginald F. Lewis Museum'),
+          ('https://www.godowntownbaltimore.com', 'Downtown Baltimore')]
 n3 = 0
 for site, lieu in SALLES:
     try:
