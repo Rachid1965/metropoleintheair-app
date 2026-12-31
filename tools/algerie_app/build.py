@@ -33,6 +33,8 @@ def rep(s, old, new, count=1):
 
 s = rep(src, '<meta charset="utf-8">', '<meta charset="utf-8">\n' + HEAD)
 s = re.sub(r'<title>[^<]*</title>', '<title>AlgérieInTheAir – l\'air du temps en Algérie</title>', s, count=1)
+# retirer l'aperçu hérité de MetropoleInTheAir (og:* et twitter:* de index.html)
+s = re.sub(r'<meta (?:property="og:[^"]*"|name="twitter:[^"]*") content="[^"]*">\n?', '', s)
 s = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="Neuf grandes régions, de la Méditerranée au Sahara. Gratuit, sans inscription, en 5 langues.">\n' + OG, s, count=1)
 s = rep(s, '<link rel="manifest" href="manifest.json">', '<link rel="manifest" href="/algerie/manifest.json">')
 s = rep(s, 'href="favicon-32.png"', 'href="/algerie/favicon-32.png"')
