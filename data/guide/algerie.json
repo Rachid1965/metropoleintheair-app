@@ -640,7 +640,42 @@
   ]
  ],
  "X": [],
- "R": {},
+ "R": {
+  "alger": [
+   [
+    "L'Auberge du Dragonnier",
+    "Jardin d'Essai du Hamma, Alger",
+    "Restaurant au cœur du Jardin d'Essai, en terrasse sous les arbres ; ouvert en journée.",
+    36.746676,
+    3.072736
+   ],
+   [
+    "El Bahri",
+    "6 chemin du Port, Bordj El Bahri",
+    "Poissons et fruits de mer choisis à l'entrée, salle face à la mer, à l'est d'Alger.",
+    36.790624,
+    3.250161
+   ]
+  ],
+  "oran": [
+   [
+    "La Comète",
+    "1 rue de la Paix, Oran",
+    "Adresse historique du centre d'Oran : cuisine française aux accents méditerranéens et poisson frais.",
+    35.703036,
+    -0.645933
+   ]
+  ],
+  "tlemcen": [
+   [
+    "Restaurant Marrakech",
+    "78 lotissement Korso, boulevard Imama, Mansourah",
+    "Cuisine marocaine dans un décor de grotte : pastilla et tajines.",
+    34.879783,
+    -1.344727
+   ]
+  ]
+ },
  "TF": [
   [
    "kabylie",
