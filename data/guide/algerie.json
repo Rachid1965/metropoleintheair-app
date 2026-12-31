@@ -670,9 +670,49 @@
    "est",
    36.351565,
    6.60943
+  ],
+  "dz_trskikda": [
+   "Théâtre régional de Skikda",
+   "est",
+   36.881245,
+   6.906487
+  ],
+  "dz_mcsetif": [
+   "Maison de la culture Houari-Boumediene, Sétif",
+   "est",
+   36.192612,
+   5.40925
   ]
  },
  "E": [
+  [
+   "2027-01-01",
+   "10:00",
+   "Festival national du théâtre professionnel, hommage à Mohamed Adar (jusqu'au 4 janvier)",
+   "dz_tna",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "National professional theatre festival, tribute to Mohamed Adar (until 4 January)",
+   "Nationaal festival van het professionele theater, eerbetoon aan Mohamed Adar (tot 4 januari)"
+  ],
+  [
+   "2027-01-01",
+   "14:00",
+   "Vacances d'hiver : programme pour enfants au Théâtre régional de Skikda (jusqu'au 2 janvier)",
+   "dz_trskikda",
+   "",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "Winter holidays: children's programme at the Skikda regional theatre (until 2 January)",
+   "Wintervakantie: kinderprogramma in het regionale theater van Skikda (tot 2 januari)"
+  ],
   [
    "2027-01-01",
    "15:00",
@@ -856,6 +896,34 @@
    "Concert van de groep El Besta"
   ],
   [
+   "2027-01-08",
+   "10:00",
+   "Journées théâtrales arabes de Sétif (jusqu'au 12 janvier)",
+   "dz_mcsetif",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Sétif Arab theatre days (until 12 January)",
+   "Arabische theaterdagen van Sétif (tot 12 januari)"
+  ],
+  [
+   "2027-01-08",
+   "18:00",
+   "Concert du groupe El Besta (deuxième soirée)",
+   "dz_ibnkhaldoun",
+   "dès 2 800 DA",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "El Besta in concert (second night)",
+   "Concert van de groep El Besta (tweede avond)"
+  ],
+  [
    "2027-01-15",
    "15:00",
    "Lounis Aït Menguellet en concert pour Yennayer 2977",
@@ -870,6 +938,20 @@
    "Lounis Aït Menguellet in concert voor Yennayer 2977"
   ],
   [
+   "2027-01-16",
+   "18:00",
+   "« Les Mémoires d'une mandole » : concert de Mohamed Rouane",
+   "dz_ibnzeydoun",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Memoirs of a mandole”: Mohamed Rouane in concert",
+   "“Herinneringen van een mandole”: concert van Mohamed Rouane"
+  ],
+  [
    "2027-01-22",
    "17:30",
    "Concert Legends : soirée de concerts",
@@ -882,6 +964,20 @@
    "",
    "Concert Legends: an evening of concerts",
    "Concert Legends: concertavond"
+  ],
+  [
+   "2027-01-22",
+   "18:00",
+   "« Il était une fois… à Grenade » : spectacle andalou (10e anniversaire)",
+   "dz_ibnzeydoun",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“Once upon a time… in Granada”: Andalusian show (10th anniversary)",
+   "“Er was eens… in Granada”: Andalusische voorstelling (10e verjaardag)"
   ]
  ],
  "K": [
@@ -2023,6 +2119,14 @@
    "vers mi-mars 2027 (date approximative)",
    0,
    "2027-03-20"
+  ],
+  [
+   "est",
+   "Journées internationales de la marionnette et du théâtre d'objets d'Annaba",
+   "Compagnies d'Algérie et de l'étranger, spectacles pour petits et grands.",
+   "du 23 au 27 mars 2027",
+   0,
+   "2027-03-27"
   ],
   [
    "mzab",
