@@ -30081,5 +30081,593 @@
    "etat": "ok",
    "sig": "Montolieu, village du livre|43.31053|2.21449"
   }
+ },
+ "baltimore": {
+  "bm_hippodrome": {
+   "nom": "Hippodrome Theatre",
+   "quartier": "downtown",
+   "point": [
+    39.289802,
+    -76.620909
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "9 North Eutaw Street, Baltimore",
+   "sig": "Hippodrome Theatre|39.28980|-76.62091"
+  },
+  "bm_meyerhoff": {
+   "nom": "Meyerhoff Symphony Hall",
+   "quartier": "mountvernon",
+   "point": [
+    39.303876,
+    -76.618989
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Joseph Meyerhoff Symphony Hall",
+    39.303876,
+    -76.618989,
+    "photon",
+    "Baltimore"
+   ],
+   "ecart_m": 0,
+   "score": 0.75,
+   "etat": "ok",
+   "sig": "Meyerhoff Symphony Hall|39.30388|-76.61899"
+  },
+  "bm_centerstage": {
+   "nom": "Baltimore Center Stage",
+   "quartier": "mountvernon",
+   "point": [
+    39.298003,
+    -76.613255
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Center Stage",
+    39.298003,
+    -76.613255,
+    "photon",
+    "Baltimore"
+   ],
+   "ecart_m": 0,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Baltimore Center Stage|39.29800|-76.61325"
+  },
+  "bm_everyman": {
+   "nom": "Everyman Theatre",
+   "quartier": "downtown",
+   "point": [
+    39.290114,
+    -76.620419
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Everyman Theatre",
+    39.290114,
+    -76.620419,
+    "photon",
+    "Baltimore"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Everyman Theatre|39.29011|-76.62042"
+  },
+  "bm_lyric": {
+   "nom": "The Lyric",
+   "quartier": "stationnorth",
+   "point": [
+    39.305976,
+    -76.618201
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "The Patricia and Arthur Modell Performing Arts Center at the Lyric, 140 West Mount Royal Avenue, Baltimore",
+   "sig": "The Lyric|39.30598|-76.61820"
+  },
+  "bm_cfg": {
+   "nom": "CFG Bank Arena",
+   "quartier": "downtown",
+   "point": [
+    39.288604,
+    -76.618709
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "CFG Bank Arena",
+    39.288604,
+    -76.618709,
+    "photon",
+    "Baltimore"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "CFG Bank Arena|39.28860|-76.61871"
+  },
+  "bm_bma": {
+   "nom": "Baltimore Museum of Art",
+   "quartier": "charlesvillage",
+   "point": [
+    39.325818,
+    -76.619723
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Baltimore Museum of Art",
+    39.325818,
+    -76.619723,
+    "photon",
+    "Baltimore"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Baltimore Museum of Art|39.32582|-76.61972"
+  },
+  "bm_walters": {
+   "nom": "Walters Art Museum",
+   "quartier": "mountvernon",
+   "point": [
+    39.297004,
+    -76.616017
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Walters Art Museum",
+    39.297004,
+    -76.616017,
+    "photon",
+    "Baltimore"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Walters Art Museum|39.29700|-76.61602"
+  },
+  "bm_keystone": {
+   "nom": "Keystone Korner",
+   "quartier": "harboreast",
+   "point": [
+    39.282461,
+    -76.59792
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Keystone Korner Baltimore",
+    39.282461,
+    -76.59792,
+    "photon",
+    "Baltimore"
+   ],
+   "ecart_m": 0,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "Keystone Korner|39.28246|-76.59792"
+  },
+  "bm_patterson": {
+   "nom": "Patterson Park",
+   "quartier": "canton",
+   "point": [
+    39.288933,
+    -76.578805
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Patterson Park",
+    39.288933,
+    -76.578805,
+    "photon",
+    "Baltimore"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Patterson Park|39.28893|-76.57881"
+  },
+  "bm_camden": {
+   "nom": "Oriole Park at Camden Yards",
+   "quartier": "downtown",
+   "point": [
+    39.283738,
+    -76.621606
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Oriole Park at Camden Yards",
+    39.283738,
+    -76.621606,
+    "photon",
+    "Baltimore"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Oriole Park at Camden Yards|39.28374|-76.62161"
+  },
+  "bm_mtbank": {
+   "nom": "M&T Bank Stadium",
+   "quartier": "downtown",
+   "point": [
+    39.277973,
+    -76.622665
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "M&T Bank Stadium",
+    39.277973,
+    -76.622665,
+    "photon",
+    "Baltimore"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "M&T Bank Stadium|39.27797|-76.62266"
+  },
+  "bm_cityhall": {
+   "nom": "City Hall (Artscape)",
+   "quartier": "downtown",
+   "point": [
+    39.290883,
+    -76.610712
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Baltimore City Hall",
+    39.290883,
+    -76.610712,
+    "photon",
+    "Baltimore"
+   ],
+   "ecart_m": 0,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "City Hall (Artscape)|39.29088|-76.61071"
+  },
+  "bm_aquarium": {
+   "nom": "National Aquarium",
+   "quartier": "innerharbor",
+   "point": [
+    39.284758,
+    -76.60769
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "National Aquarium",
+    39.284758,
+    -76.60769,
+    "photon",
+    "Baltimore"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "National Aquarium|39.28476|-76.60769"
+  },
+  "bm_science": {
+   "nom": "Maryland Science Center",
+   "quartier": "innerharbor",
+   "point": [
+    39.281522,
+    -76.612172
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Maryland Science Center",
+    39.281522,
+    -76.612172,
+    "photon",
+    "Baltimore"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Maryland Science Center|39.28152|-76.61217"
+  },
+  "bm_mchenry": {
+   "nom": "Fort McHenry",
+   "quartier": "federalhill",
+   "point": [
+    39.26324,
+    -76.579789
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Fort McHenry",
+    39.26324,
+    -76.579789,
+    "photon",
+    "Baltimore"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Fort McHenry|39.26324|-76.57979"
+  },
+  "bm_avam": {
+   "nom": "American Visionary Art Museum",
+   "quartier": "federalhill",
+   "point": [
+    39.280055,
+    -76.606858
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "American Visionary Art Museum",
+    39.280055,
+    -76.606858,
+    "photon",
+    "Baltimore"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "American Visionary Art Museum|39.28005|-76.60686"
+  },
+  "bm_bo": {
+   "nom": "B&O Railroad Museum",
+   "quartier": "downtown",
+   "point": [
+    39.28475,
+    -76.63347
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "B&O Railroad Museum Park",
+    39.286037,
+    -76.632334,
+    "photon",
+    "Baltimore"
+   ],
+   "ecart_m": 173,
+   "score": 0.67,
+   "etat": "ok",
+   "sig": "B&O Railroad Museum|39.28475|-76.63347"
+  },
+  "bm_portdisc": {
+   "nom": "Port Discovery",
+   "quartier": "innerharbor",
+   "point": [
+    39.289037,
+    -76.606284
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Port Discovery Children's Museum",
+    39.289037,
+    -76.606284,
+    "photon",
+    "Baltimore"
+   ],
+   "ecart_m": 0,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Port Discovery|39.28904|-76.60628"
+  },
+  "bm_zoo": {
+   "nom": "Maryland Zoo",
+   "quartier": "druidhill",
+   "point": [
+    39.324453,
+    -76.648085
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "The Maryland Zoo in Baltimore",
+    39.324453,
+    -76.648085,
+    "photon",
+    "Baltimore"
+   ],
+   "ecart_m": 0,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Maryland Zoo|39.32445|-76.64808"
+  },
+  "bm_lexington": {
+   "nom": "Lexington Market",
+   "quartier": "downtown",
+   "point": [
+    39.291683,
+    -76.620704
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Lexington Market",
+    39.291683,
+    -76.620704,
+    "photon",
+    "Baltimore"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Lexington Market|39.29168|-76.62070"
+  },
+  "bm_peabody": {
+   "nom": "Peabody Institute",
+   "quartier": "mountvernon",
+   "point": [
+    39.296875,
+    -76.614732
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "The Peabody Institute of Johns Hopkins",
+    39.296875,
+    -76.614732,
+    "photon",
+    "Baltimore"
+   ],
+   "ecart_m": 0,
+   "score": 0.5,
+   "etat": "ok",
+   "sig": "Peabody Institute|39.29688|-76.61473"
+  },
+  "bm_monument": {
+   "nom": "Washington Monument",
+   "quartier": "mountvernon",
+   "point": [
+    39.297491,
+    -76.615654
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Washington Monument",
+    39.297491,
+    -76.615654,
+    "photon",
+    "Baltimore"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Washington Monument|39.29749|-76.61565"
+  },
+  "bm_constellation": {
+   "nom": "USS Constellation",
+   "quartier": "innerharbor",
+   "point": [
+    39.285544,
+    -76.611204
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "USS Constellation",
+    39.285544,
+    -76.611204,
+    "photon",
+    "Baltimore"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "USS Constellation|39.28554|-76.61120"
+  },
+  "bm_broadway": {
+   "nom": "Broadway Market",
+   "quartier": "fellspoint",
+   "point": [
+    39.284246,
+    -76.593393
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Broadway Market",
+    39.284246,
+    -76.593393,
+    "photon",
+    "Baltimore"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Broadway Market|39.28425|-76.59339"
+  },
+  "bm_crossst": {
+   "nom": "Cross Street Market",
+   "quartier": "federalhill",
+   "point": [
+    39.276809,
+    -76.61333
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Cross Street Market",
+    39.276809,
+    -76.61333,
+    "photon",
+    "Baltimore"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Cross Street Market|39.27681|-76.61333"
+  },
+  "bm_ramshead": {
+   "nom": "Rams Head Live",
+   "quartier": "innerharbor",
+   "point": [
+    39.289262,
+    -76.607192
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Rams Head Live",
+    39.289262,
+    -76.607192,
+    "photon",
+    "Baltimore"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Rams Head Live|39.28926|-76.60719"
+  },
+  "bm_druidpark": {
+   "nom": "Druid Hill Park",
+   "quartier": "druidhill",
+   "point": [
+    39.323457,
+    -76.644519
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Druid Hill Park",
+    39.323457,
+    -76.644519,
+    "photon",
+    "Baltimore"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Druid Hill Park|39.32346|-76.64452"
+  },
+  "bm_pimlico": {
+   "nom": "Pimlico Race Course",
+   "quartier": "druidhill",
+   "point": [
+    39.353492,
+    -76.672998
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Pimlico Race Course",
+    39.353492,
+    -76.672998,
+    "photon",
+    "Baltimore"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Pimlico Race Course|39.35349|-76.67300"
+  },
+  "bm_rash": {
+   "nom": "Rash Field",
+   "quartier": "innerharbor",
+   "point": [
+    39.280794,
+    -76.610205
+   ],
+   "vu": "2026-12-31",
+   "osm": [
+    "Rash Field",
+    39.280794,
+    -76.610205,
+    "photon",
+    "Baltimore"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Rash Field|39.28079|-76.61020"
+  }
  }
 }
