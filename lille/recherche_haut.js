@@ -113,9 +113,9 @@ function go(){var h=document.querySelector('header.top h1'),mets=document.getEle
   var fix=function(){var l='fr';try{l=String((typeof LANG!=='undefined'&&LANG)||new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')||document.documentElement.lang||'fr').slice(0,2)}catch(e){}var t=SH[l]||SH.fr;if(g.textContent!==t)g.textContent=t};
   fix();new MutationObserver(fix).observe(g,{childList:true,characterData:true,subtree:true})}
  // « Où ? » : première option « Toute la métropole » raccourcie en « Métropole » (Christophe, 20/12/2026)
- var fv=document.getElementById('fv');if(fv&&!fv.itaMet){fv.itaMet=1;var MT={fr:'Métropole',en:'Metro area',nl:'Metropool',de:'Metropole',es:'Metrópoli'};
-  var setm=function(){var o=fv.options[0];if(!o||o.value!=='')return;var l='fr';try{l=String((typeof LANG!=='undefined'&&LANG)||new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')||document.documentElement.lang||'fr').slice(0,2)}catch(e){}var t=MT[l]||MT.fr;if(o.text!==t)o.text=t};
-  setm();new MutationObserver(setm).observe(fv,{childList:true,subtree:true,characterData:true})}
+ var fv=document.getElementById('fv');if(fv&&!fv.itaMet){fv.itaMet=1;var MT={fr:'Métropole',en:'Metro area',nl:'Metropool',de:'Metropole',es:'Metrópoli'};var DZ={fr:"Toute l'Algérie",en:'All of Algeria',nl:'Heel Algerije',de:'Ganz Algerien',es:'Toda Argelia'}; /* Algérie (Christophe, 31/12/2026) : « Toute l'Algérie » puis les 9 régions */
+  var setm=function(){var o=fv.options[0];if(!o||o.value!=='')return;var l='fr';try{l=String((typeof LANG!=='undefined'&&LANG)||new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')||document.documentElement.lang||'fr').slice(0,2)}catch(e){}var t=MT[l]||MT.fr;var b=document.querySelector('#mets .eg button[data-m][aria-pressed=true]'),cm=b?b.dataset.m:'';if(!cm)try{cm=new URLSearchParams(location.search).get('m')||''}catch(e){}if(cm==='algerie')t=DZ[l]||DZ.fr;if(o.text!==t)o.text=t};
+  setm();new MutationObserver(setm).observe(fv,{childList:true,subtree:true,characterData:true});new MutationObserver(setm).observe(document.documentElement,{subtree:true,attributes:true,attributeFilter:['aria-pressed']})}
  // métropoles (Christophe, 20/12/2026) : celle où l'on est en grand au-dessus (toutes les infos, texte qui défile),
  // les 8 autres en petits pavés, 4 par ligne (icône, nom de la ville, nombre de rendez-vous)
  // « rendez-vous » → « événements » dans la ligne de résultats de la recherche (français ; Christophe, 20/12/2026)
