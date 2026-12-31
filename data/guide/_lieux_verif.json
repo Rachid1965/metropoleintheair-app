@@ -32441,6 +32441,32 @@
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Maison de la culture Malek Haddad, Rue Ernesto Che Guevara, Constantine",
    "sig": "Maison de la culture Malek-Haddad, Constantine|36.35157|6.60943"
+  },
+  "dz_trskikda": {
+   "nom": "Théâtre régional de Skikda",
+   "quartier": "est",
+   "point": [
+    36.881245,
+    6.906487
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Théatre Régional de Skikda, Rue Didouche Mourad, Skikda",
+   "sig": "Théâtre régional de Skikda|36.88124|6.90649"
+  },
+  "dz_mcsetif": {
+   "nom": "Maison de la culture Houari-Boumediene, Sétif",
+   "quartier": "est",
+   "point": [
+    36.192612,
+    5.40925
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Maison de la culture Houari Boumediene, Avenue de l'ALN, Sétif",
+   "sig": "Maison de la culture Houari-Boumediene, Sétif|36.19261|5.40925"
   }
  }
 }
