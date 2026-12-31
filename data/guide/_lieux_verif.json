@@ -32467,6 +32467,32 @@
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Maison de la culture Houari Boumediene, Avenue de l'ALN, Sétif",
    "sig": "Maison de la culture Houari-Boumediene, Sétif|36.19261|5.40925"
+  },
+  "dz_iforan": {
+   "nom": "Institut français d'Oran",
+   "quartier": "oranie",
+   "point": [
+    35.703561,
+    -0.63459
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Institut Français d'Algérie à Oran, 112 Rue Larbi Ben M'hidi, Oran",
+   "sig": "Institut français d'Oran|35.70356|-0.63459"
+  },
+  "dz_iftlemcen": {
+   "nom": "Institut français de Tlemcen",
+   "quartier": "oranie",
+   "point": [
+    34.882823,
+    -1.311544
+   ],
+   "vu": "2026-12-31",
+   "etat": "à vérifier",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Institut Français de Tlemcen, Rue Commandant Djaber, Tlemcen",
+   "sig": "Institut français de Tlemcen|34.88282|-1.31154"
   }
  }
 }
