@@ -1,0 +1,716 @@
+{
+ "C": {
+  "alger": [
+   "Alger",
+   36.76,
+   3.05
+  ],
+  "tipaza": [
+   "Tipasa",
+   36.592,
+   2.448
+  ],
+  "blida": [
+   "Blida, Chréa",
+   36.427,
+   2.877
+  ],
+  "oran": [
+   "Oran",
+   35.7,
+   -0.645
+  ],
+  "tlemcen": [
+   "Tlemcen",
+   34.88,
+   -1.32
+  ],
+  "constantine": [
+   "Constantine",
+   36.366,
+   6.61
+  ],
+  "annaba": [
+   "Annaba, El Kala",
+   36.89,
+   7.75
+  ],
+  "bejaia": [
+   "Béjaïa",
+   36.76,
+   5.06
+  ],
+  "kabylie": [
+   "Kabylie, Djurdjura",
+   36.6,
+   4.1
+  ],
+  "jijel": [
+   "Jijel, Taza",
+   36.7,
+   5.7
+  ],
+  "setif": [
+   "Sétif, Djémila",
+   36.25,
+   5.6
+  ],
+  "aures": [
+   "Batna, Aurès",
+   35.55,
+   6.3
+  ],
+  "ouarsenis": [
+   "Ouarsenis",
+   35.854,
+   1.973
+  ],
+  "mzab": [
+   "Ghardaïa, vallée du M'zab",
+   32.48,
+   3.68
+  ],
+  "saoura": [
+   "Taghit, Saoura",
+   30.917,
+   -2.029
+  ],
+  "tassili": [
+   "Djanet, Tassili n'Ajjer",
+   24.3,
+   9.5
+  ],
+  "hoggar": [
+   "Tamanrasset, Hoggar",
+   23.0,
+   5.58
+  ]
+ },
+ "P": {
+  "dz_opera": [
+   "Opéra d'Alger Boualem-Bessaïh",
+   "alger",
+   36.737401,
+   2.929852
+  ],
+  "dz_casbah": [
+   "Casbah d'Alger",
+   "alger",
+   36.784635,
+   3.058663
+  ],
+  "dz_jardin": [
+   "Jardin d'Essai du Hamma",
+   "alger",
+   36.746676,
+   3.072736
+  ],
+  "dz_bardo": [
+   "Musée national du Bardo",
+   "alger",
+   36.760376,
+   3.046146
+  ],
+  "dz_mama": [
+   "MAMA, musée d'art moderne et contemporain",
+   "alger",
+   36.77734,
+   3.05761
+  ],
+  "dz_maqam": [
+   "Maqam Echahid",
+   "alger",
+   36.745711,
+   3.069725
+  ],
+  "dz_notredame": [
+   "Notre-Dame d'Afrique",
+   "alger",
+   36.800965,
+   3.043277
+  ],
+  "dz_djamaa": [
+   "Djamaâ El Djazaïr",
+   "alger",
+   36.734753,
+   3.140328
+  ],
+  "dz_tipasa": [
+   "Tipasa",
+   "tipaza",
+   36.591818,
+   2.448251
+  ],
+  "dz_chrea": [
+   "Parc national de Chréa",
+   "blida",
+   36.426785,
+   2.876503
+  ],
+  "dz_santacruz": [
+   "Fort de Santa Cruz",
+   "oran",
+   35.709224,
+   -0.665046
+  ],
+  "dz_zabana": [
+   "Musée national Ahmed-Zabana",
+   "oran",
+   35.695636,
+   -0.645124
+  ],
+  "dz_frontmer": [
+   "Front de mer d'Oran",
+   "oran",
+   35.706108,
+   -0.634588
+  ],
+  "dz_sidimcid": [
+   "Pont de Sidi M'Cid",
+   "constantine",
+   36.372423,
+   6.614298
+  ],
+  "dz_palaisbey": [
+   "Palais Ahmed Bey",
+   "constantine",
+   36.367755,
+   6.611644
+  ],
+  "dz_cirta": [
+   "Musée national Cirta",
+   "constantine",
+   36.36285,
+   6.607111
+  ],
+  "dz_mansourah": [
+   "Mansourah",
+   "tlemcen",
+   34.873317,
+   -1.330265
+  ],
+  "dz_pntlemcen": [
+   "Parc national de Tlemcen",
+   "tlemcen",
+   34.828481,
+   -1.400865
+  ],
+  "dz_hippone": [
+   "Hippone",
+   "annaba",
+   36.882034,
+   7.751782
+  ],
+  "dz_elkala": [
+   "Parc national d'El Kala",
+   "annaba",
+   36.770828,
+   8.415758
+  ],
+  "dz_gouraya": [
+   "Parc national de Gouraya",
+   "bejaia",
+   36.783915,
+   5.01624
+  ],
+  "dz_capcarbon": [
+   "Cap Carbon",
+   "bejaia",
+   36.776074,
+   5.102859
+  ],
+  "dz_djurdjura": [
+   "Parc national du Djurdjura (Tikjda)",
+   "kabylie",
+   36.447799,
+   4.1259
+  ],
+  "dz_taza": [
+   "Parc national de Taza",
+   "jijel",
+   36.692246,
+   5.597892
+  ],
+  "dz_djemila": [
+   "Djémila",
+   "setif",
+   36.3209,
+   5.73679
+  ],
+  "dz_timgad": [
+   "Timgad",
+   "aures",
+   35.483633,
+   6.466812
+  ],
+  "dz_belezma": [
+   "Parc national de Belezma",
+   "aures",
+   35.604378,
+   6.084898
+  ],
+  "dz_theniet": [
+   "Parc national de Theniet El Had",
+   "ouarsenis",
+   35.853715,
+   1.973026
+  ],
+  "dz_mzab": [
+   "Vallée du M'zab (Beni Isguen)",
+   "mzab",
+   32.476644,
+   3.697238
+  ],
+  "dz_taghit": [
+   "Taghit",
+   "saoura",
+   30.917061,
+   -2.029475
+  ],
+  "dz_tassili": [
+   "Tassili n'Ajjer",
+   "tassili",
+   24.071521,
+   9.615585
+  ],
+  "dz_assekrem": [
+   "Assekrem",
+   "hoggar",
+   23.26219,
+   5.631292
+  ]
+ },
+ "E": [
+  [
+   "2027-01-01",
+   "19:30",
+   "Concert : Les valses viennoises",
+   "dz_opera",
+   "1 000 DA",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Concert: Viennese waltzes",
+   "Concert: Weense walsen"
+  ]
+ ],
+ "K": [
+  [
+   "Casbah d'Alger : la vieille ville ottomane, inscrite au patrimoine mondial de l'UNESCO",
+   "dz_casbah",
+   "accès libre",
+   "",
+   1,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Notre-Dame d'Afrique : la basilique qui domine la baie d'Alger",
+   "dz_notredame",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Maqam Echahid : le mémorial des Martyrs et sa vue sur la ville",
+   "dz_maqam",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Djamaâ El Djazaïr : la grande mosquée d'Alger et son minaret",
+   "dz_djamaa",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Jardin d'Essai du Hamma : le grand jardin botanique d'Alger",
+   "dz_jardin",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Musée national du Bardo : préhistoire et ethnographie dans une villa ottomane",
+   "dz_bardo",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "MAMA : l'art moderne et contemporain, rue Larbi-Ben-M'hidi",
+   "dz_mama",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Tipasa : ruines romaines face à la mer, patrimoine mondial de l'UNESCO",
+   "dz_tipasa",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Fort de Santa Cruz : le fort espagnol qui veille sur Oran",
+   "dz_santacruz",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Musée national Ahmed-Zabana : beaux-arts, histoire et sciences naturelles à Oran",
+   "dz_zabana",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Le front de mer d'Oran : la promenade du boulevard de l'ALN",
+   "dz_frontmer",
+   "accès libre",
+   "",
+   1,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Constantine, la ville des ponts : la passerelle de Sidi M'Cid au-dessus des gorges du Rhumel",
+   "dz_sidimcid",
+   "accès libre",
+   "",
+   1,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Palais Ahmed Bey : le palais ottoman de Constantine",
+   "dz_palaisbey",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Musée national Cirta : archéologie et beaux-arts à Constantine",
+   "dz_cirta",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Mansourah : les vestiges de la cité mérinide de Tlemcen et son minaret",
+   "dz_mansourah",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Hippone : la cité antique de saint Augustin, à Annaba",
+   "dz_hippone",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Nature et découverte : parc national du Djurdjura, montagnes de Kabylie, cèdres et villages perchés, au départ de Tikjda",
+   "dz_djurdjura",
+   "accès et conditions de visite auprès du parc ou d'une agence agréée",
+   "",
+   0,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Nature et découverte : parc national de Chréa, forêt de cèdres au-dessus de Blida, à une heure d'Alger",
+   "dz_chrea",
+   "accès et conditions de visite auprès du parc ou d'une agence agréée",
+   "",
+   0,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Nature et découverte : parc national de Gouraya, falaises sur la mer et singes magots à Béjaïa",
+   "dz_gouraya",
+   "accès et conditions de visite auprès du parc ou d'une agence agréée",
+   "",
+   0,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Nature et découverte : le cap Carbon et son phare, au bout de la presqu'île de Béjaïa",
+   "dz_capcarbon",
+   "accès et conditions de visite auprès du parc ou d'une agence agréée",
+   "",
+   0,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Nature et découverte : parc national de Taza, forêts et criques de la corniche de Jijel",
+   "dz_taza",
+   "accès et conditions de visite auprès du parc ou d'une agence agréée",
+   "",
+   0,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Nature et découverte : parc national d'El Kala, lacs, zones humides et oiseaux près de la frontière tunisienne",
+   "dz_elkala",
+   "accès et conditions de visite auprès du parc ou d'une agence agréée",
+   "",
+   0,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Nature et découverte : parc national de Belezma, cèdres de l'Atlas dans les Aurès, près de Batna",
+   "dz_belezma",
+   "accès et conditions de visite auprès du parc ou d'une agence agréée",
+   "",
+   0,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Nature et découverte : parc national de Theniet El Had, la forêt de cèdres de l'Ouarsenis",
+   "dz_theniet",
+   "accès et conditions de visite auprès du parc ou d'une agence agréée",
+   "",
+   0,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Nature et découverte : parc national de Tlemcen, cascades d'El Ourit et forêts autour de la ville",
+   "dz_pntlemcen",
+   "accès et conditions de visite auprès du parc ou d'une agence agréée",
+   "",
+   0,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Nature et découverte : Djémila, ville romaine des hauts plateaux, patrimoine mondial de l'UNESCO",
+   "dz_djemila",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Nature et découverte : Timgad, la ville romaine au plan en damier, patrimoine mondial de l'UNESCO",
+   "dz_timgad",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Nature et découverte : la vallée du M'zab et ses cinq ksour, patrimoine mondial de l'UNESCO, visite de Beni Isguen avec un guide",
+   "dz_mzab",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Nature et découverte : Taghit, son ksar et les dunes du Grand Erg occidental",
+   "dz_taghit",
+   "circuits avec une agence agréée ; consultez d'abord les conseils aux voyageurs (diplomatie.gouv.fr)",
+   "",
+   0,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Nature et découverte : Tassili n'Ajjer, plateaux de grès et peintures rupestres, patrimoine mondial de l'UNESCO",
+   "dz_tassili",
+   "circuits avec une agence agréée ; consultez d'abord les conseils aux voyageurs (diplomatie.gouv.fr)",
+   "",
+   0,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Nature et découverte : l'Assekrem, au cœur du Hoggar : lever de soleil et ermitage du père de Foucauld",
+   "dz_assekrem",
+   "circuits avec une agence agréée ; consultez d'abord les conseils aux voyageurs (diplomatie.gouv.fr)",
+   "",
+   0,
+   1,
+   "expo",
+   0,
+   ""
+  ]
+ ],
+ "X": [],
+ "R": {},
+ "TF": [
+  [
+   "kabylie",
+   "Yennayer 2977, le Nouvel An amazigh",
+   "Jour férié dans toute l'Algérie ; le grand repas se prend la veille au soir, en famille.",
+   "12 janvier 2027",
+   1,
+   "2027-01-12"
+  ],
+  [
+   "alger",
+   "Ramadan 1448",
+   "Début prévu vers le 8 février 2027 selon les calculs astronomiques, date officielle annoncée la veille ; la vie nocturne se déplace après la rupture du jeûne.",
+   "vers le 8 février – 9 mars 2027 (à confirmer)",
+   0,
+   "2027-03-10"
+  ],
+  [
+   "alger",
+   "Aïd el-Fitr",
+   "La fête de la fin du Ramadan, jour férié ; date fixée par l'observation du croissant lunaire.",
+   "9 ou 10 mars 2027",
+   0,
+   "2027-03-10"
+  ],
+  [
+   "alger",
+   "Fête de l'Indépendance",
+   "Fête nationale, jour férié, célébrée dans tout le pays.",
+   "5 juillet 2027",
+   1,
+   "2027-07-05"
+  ]
+ ],
+ "LA": [
+  18.9,
+  37.2
+ ],
+ "LO": [
+  -8.7,
+  12.0
+ ],
+ "lbl": {},
+ "txt": [
+  "L'air du temps en Algérie",
+  "",
+  "L'Algérie, de la Casbah d'Alger aux grès du Tassili",
+  "Nos adresses pour se cultiver et découvrir… d'Oran à Constantine, de la Kabylie au Hoggar",
+  "Édition en français · aussi en English et Nederlands"
+ ],
+ "lead": "Essai non public : une première sélection pour découvrir l'Algérie, ville par ville, avec une rubrique « Nature et découverte ». Prix en dinars (DA) ; heure d'Alger (la même qu'à Paris en hiver, une heure de moins en été). Avant d'aller dans le Sud ou près des frontières, consultez les conseils aux voyageurs (diplomatie.gouv.fr).",
+ "src": "Relevé le 31/12/2026 : Opéra d'Alger (operaalger.dz), UNESCO, guides de voyage (Routard, Petit Futé, Lonely Planet), Office national du tourisme ; dates de Yennayer, du Ramadan et des fêtes d'après la loi et la presse algérienne (APS, Observalgérie), sous réserve de l'annonce officielle. Coordonnées : OpenStreetMap. Vérifiez avant de vous déplacer.",
+ "note": "Édition Algérie préparée le 31/12/2026 : la sélection s'étoffera ville par ville.",
+ "dt": false,
+ "meta": {
+  "name": "Algérie",
+  "ico": "🇩🇿",
+  "sb": {
+   "fr": "Alger, Oran, Constantine, Tlemcen et tout le pays",
+   "en": "Algiers, Oran, Constantine, Tlemcen and the whole country",
+   "nl": "Algiers, Oran, Constantine, Tlemcen en het hele land",
+   "de": "Algier, Oran, Constantine, Tlemcen und das ganze Land",
+   "es": "Argel, Orán, Constantine, Tremecén y todo el país"
+  },
+  "comm": 0,
+  "city": "Alger",
+  "country": "Algérie",
+  "live": 0,
+  "from": "2099-01-01T00:00:00+01:00"
+ },
+ "n25": "Le 25 décembre n'est pas férié en Algérie : musées et sites suivent leurs horaires habituels.",
+ "nE": "Pas de rendez-vous daté retenu à ce jour : partez à la découverte des sites, des musées et de la rubrique « Nature et découverte »."
+}
