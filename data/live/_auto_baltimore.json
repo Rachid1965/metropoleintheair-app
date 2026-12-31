@@ -1,6 +1,1621 @@
 {
-"maj": "2026-12-31T22:09+00:00",
+"maj": "2026-12-31T22:12+00:00",
 "events": [
+{
+"d": "2026-12-31",
+"h": "10:00",
+"t": "Midnight Noon",
+"k": "bm_science",
+"lieu": "Maryland Science Center",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2026-12-31",
+"h": "20:00",
+"t": "NYE Live! New Year’s Eve Party",
+"k": null,
+"lieu": "Power Plant Live!",
+"ll": [
+39.289041,
+-76.607343
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2026-12-31",
+"h": "20:00",
+"t": "New Year’s Eve at Hotel Ulysses 2026",
+"k": null,
+"lieu": "Hotel Ulysses",
+"ll": [
+39.299818,
+-76.615472
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2026-12-31",
+"h": "21:00",
+"t": "Off The Record: NYE",
+"k": null,
+"lieu": "600 Water Street",
+"ll": [
+39.288782,
+-76.60774
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2026-12-31",
+"h": "21:00",
+"t": "🎉 New Year’s Eve Celebration: Trivia & DJ 🎉",
+"k": null,
+"lieu": "Hard Rock Cafe",
+"ll": [
+39.285798,
+-76.607241
+],
+"type": "fete",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2026-12-31",
+"h": "22:00",
+"t": "CLUB SLAYYY – BALTIMORE (21+)",
+"k": null,
+"lieu": "Ottobar",
+"ll": [
+39.318857,
+-76.619669
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2026-12-31",
+"h": "",
+"t": "Beneath the Bay: BROS New Year’s Eve",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2026-12-31",
+"h": "",
+"t": "NYE At Mobtown Ballroom: Heaven Can Wait",
+"k": null,
+"lieu": "Mobtown Ballroom",
+"ll": [
+39.3114,
+-76.617709
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-01",
+"h": "14:00",
+"t": "Resolution Run",
+"k": "bm_patterson",
+"lieu": "Patterson Park",
+"ll": null,
+"type": "sport",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-01",
+"h": "18:00",
+"t": "Kevin Ross",
+"k": "bm_keystone",
+"lieu": "Keystone Korner Baltimore",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-01",
+"h": "18:00",
+"t": "R&B Soul Pioneer Glenn Jones",
+"k": "bm_keystone",
+"lieu": "Keystone Korner Baltimore",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-02",
+"h": "18:00",
+"t": "Anthony David",
+"k": "bm_keystone",
+"lieu": "Keystone Korner Baltimore",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-03",
+"h": "17:00",
+"t": "Force M.D.’s",
+"k": "bm_keystone",
+"lieu": "Keystone Korner Baltimore",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-06",
+"h": "18:00",
+"t": "Profs & Pints Baltimore: Deer to Us",
+"k": null,
+"lieu": "Guilford Hall Brewery",
+"ll": [
+39.3084,
+-76.612048
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-06",
+"h": "19:00",
+"t": "Minh Vo",
+"k": "bm_keystone",
+"lieu": "Keystone Korner Baltimore",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-07",
+"h": "19:30",
+"t": "Greg Hatza ORGANization",
+"k": "bm_keystone",
+"lieu": "Keystone Korner Baltimore",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-08",
+"h": "18:00",
+"t": "Delfeayo Marsalis & The Uptown Jazz Orchestra",
+"k": "bm_keystone",
+"lieu": "Keystone Korner Baltimore",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-09",
+"h": "16:00",
+"t": "Opening Reception for Baltimore Clayworks Clay Biennial",
+"k": null,
+"lieu": "Baltimore Clayworks",
+"ll": [
+39.36817,
+-76.653273
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-09",
+"h": "17:00",
+"t": "Yellow Arrow Writers in Residence Final Reading",
+"k": null,
+"lieu": "Bird in Hand Coffee & Books",
+"ll": [
+39.327926,
+-76.616729
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-09",
+"h": "21:00",
+"t": "Ottobar-lesque – Baltimore",
+"k": null,
+"lieu": "Ottobar",
+"ll": [
+39.318857,
+-76.619669
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-09",
+"h": "",
+"t": "Baltimore Ravens vs. Pittsburgh Steelers",
+"k": "bm_mtbank",
+"lieu": "M&T Bank Stadium",
+"ll": null,
+"type": "sport",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-10",
+"h": "16:00",
+"t": "Profs & Pints Baltimore: Environmental Toxicology",
+"k": null,
+"lieu": "Guilford Hall Brewery",
+"ll": [
+39.3084,
+-76.612048
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-10",
+"h": "17:00",
+"t": "Jazzy Blu: Between the Sheets & Silly Love Songs",
+"k": "bm_keystone",
+"lieu": "Keystone Korner Baltimore",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-12",
+"h": "18:00",
+"t": "Ramsey Hanhan with Angie Alt: Palestine Bleeds for You",
+"k": null,
+"lieu": "The Ivy Bookshop",
+"ll": [
+39.369955,
+-76.649294
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-12",
+"h": "19:00",
+"t": "Celebrating the Life and Legacy of Robert Shahid",
+"k": "bm_keystone",
+"lieu": "Keystone Korner Baltimore",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-13",
+"h": "18:00",
+"t": "Profs & Pints Baltimore: Slavery and the American Revolution",
+"k": null,
+"lieu": "Guilford Hall Brewery",
+"ll": [
+39.3084,
+-76.612048
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-13",
+"h": "19:00",
+"t": "Julius Rodriguez",
+"k": "bm_keystone",
+"lieu": "Keystone Korner Baltimore",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-14",
+"h": "18:00",
+"t": "Profs & Pints Baltimore: Of Gods and Monsters",
+"k": null,
+"lieu": "Checkerspot Brewing Company",
+"ll": [
+39.275837,
+-76.627058
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-14",
+"h": "19:00",
+"t": "Noah Pierre Band: Roots",
+"k": "bm_keystone",
+"lieu": "Keystone Korner Baltimore",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-14",
+"h": "19:00",
+"t": "Swan Lake by the United European Ballet Company",
+"k": "bm_hippodrome",
+"lieu": "The Hippodrome Theatre at the France-Merrick Performing Arts Center",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-14",
+"h": "19:00",
+"t": "Swan Lake in Baltimore",
+"k": "bm_hippodrome",
+"lieu": "Hippodrome Theatre",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-15",
+"h": "18:00",
+"t": "Dwele",
+"k": "bm_keystone",
+"lieu": "Keystone Korner Baltimore",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-15",
+"h": "21:00",
+"t": "The Medium Good Show: A Live Comedy Variety Show",
+"k": null,
+"lieu": "Zissimos Bar",
+"ll": [
+39.330983,
+-76.633412
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-15",
+"h": "",
+"t": "Pendleton Whisky Velocity Tour: PBR – Professional Bull Riders",
+"k": "bm_cfg",
+"lieu": "CFG Bank Arena",
+"ll": null,
+"type": "atel",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-16",
+"h": "10:00",
+"t": "BCYF Launchpad 2: In-Person Application Support for the 2027 Grassroots Fund & Community Accountable Fund",
+"k": null,
+"lieu": "Unity Hall",
+"ll": [
+39.30595,
+-76.628049
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-16",
+"h": "14:00",
+"t": "Fundamentals of Improv Level 1: Multi-Week Class",
+"k": null,
+"lieu": "St. Mark's Lutheran Church",
+"ll": [
+39.311993,
+-76.615218
+],
+"type": "atel",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-16",
+"h": "18:00",
+"t": "Just Fine: The Ultimate Mary J. Blige Tribute",
+"k": "bm_keystone",
+"lieu": "Keystone Korner Baltimore",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-17",
+"h": "17:00",
+"t": "Emma Smith",
+"k": "bm_keystone",
+"lieu": "Keystone Korner Baltimore",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-19",
+"h": "19:00",
+"t": "Simone Green",
+"k": "bm_keystone",
+"lieu": "Keystone Korner Baltimore",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-20",
+"h": "18:00",
+"t": "Profs & Pints Baltimore: A Guide to Anesthesia",
+"k": null,
+"lieu": "Checkerspot Brewing Company",
+"ll": [
+39.275837,
+-76.627058
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-21",
+"h": "19:00",
+"t": "Cyrus Chestnut & Affirmation with Tim Green, Eric Kennedy & Obasi Akoto",
+"k": "bm_keystone",
+"lieu": "Keystone Korner Baltimore",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-21",
+"h": "20:00",
+"t": "Pink Talking Fish",
+"k": null,
+"lieu": "8X10 Club",
+"ll": [
+39.276964,
+-76.613856
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-22",
+"h": "18:30",
+"t": "Candlelight: Peaky Blinders",
+"k": "bm_bma",
+"lieu": "Baltimore Museum of Art",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-22",
+"h": "19:00",
+"t": "Grown Up Field Trip: Game On",
+"k": "bm_science",
+"lieu": "Maryland Science Center",
+"ll": null,
+"type": "sport",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-22",
+"h": "19:00",
+"t": "Vir Das: I say we RUN!",
+"k": "bm_lyric",
+"lieu": "The Lyric",
+"ll": null,
+"type": "sport",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-22",
+"h": "20:00",
+"t": "Baltimore Symphony Orchestra – Mahler’s Titan with Heyward",
+"k": "bm_meyerhoff",
+"lieu": "Meyerhoff Symphony Hall",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-22",
+"h": "",
+"t": "Baltimore Symphony Orchestra: Jonathon Heyward – Mahler’s Titan",
+"k": "bm_meyerhoff",
+"lieu": "Meyerhoff Symphony Hall",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-23",
+"h": "12:00",
+"t": "Local Charm Expo: Baltimore Actvity Fair 2027",
+"k": null,
+"lieu": "Peabody Heights Brewery",
+"ll": [
+39.324235,
+-76.610413
+],
+"type": "fete",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-23",
+"h": "18:00",
+"t": "Stella Cole",
+"k": "bm_keystone",
+"lieu": "Keystone Korner Baltimore",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-23",
+"h": "19:00",
+"t": "LORD X DOM’S 50th BIRTHDAY w/ mini sets from Pulling Teeth, End Reign, Slumlords, LVLTR,Permanent Mistakes and LANDIS LARRY HARRY at Metro Baltimore",
+"k": null,
+"lieu": "Metro Baltimore",
+"ll": [
+39.308915,
+-76.616792
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-23",
+"h": "20:00",
+"t": "Sicard Hollow",
+"k": null,
+"lieu": "8X10 Club",
+"ll": [
+39.276964,
+-76.613856
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-23",
+"h": "20:00",
+"t": "William Shakespeare’s Romeo + Juliet Film in Concert",
+"k": "bm_lyric",
+"lieu": "The Lyric",
+"ll": null,
+"type": "cine",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-24",
+"h": "13:00",
+"t": "Glass Art: Resin Snowflake",
+"k": "bm_science",
+"lieu": "Maryland Science Center",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-24",
+"h": "17:00",
+"t": "Kofi B.",
+"k": "bm_keystone",
+"lieu": "Keystone Korner Baltimore",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-26",
+"h": "19:00",
+"t": "Bright Moments Jam Session",
+"k": "bm_keystone",
+"lieu": "Keystone Korner Baltimore",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-27",
+"h": "18:30",
+"t": "In the Stacks: A Winter Journey",
+"k": "bm_peabodylib",
+"lieu": "George Peabody Library",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-27",
+"h": "19:00",
+"t": "Anna-Lisa Kirby & Friends: Songs I Love",
+"k": "bm_keystone",
+"lieu": "Keystone Korner Baltimore",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-28",
+"h": "19:00",
+"t": "Lafayette Gilchrist with Carl Filipiak",
+"k": "bm_keystone",
+"lieu": "Keystone Korner Baltimore",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-29",
+"h": "19:00",
+"t": "The Medium Good Show: A Comedy variety Show",
+"k": null,
+"lieu": "Zissimos Bar (1023 W 36th St, Baltimore, MD 21211)",
+"ll": [
+39.330983,
+-76.633412
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-29",
+"h": "20:45",
+"t": "Candlelight: The Lord of the Rings",
+"k": "bm_bma",
+"lieu": "Baltimore Museum of Art",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-30",
+"h": "10:00",
+"t": "BCYF Launchpad 3: In-Person Application Support for the 2027 Grassroots Fund & Community Accountable Fund",
+"k": null,
+"lieu": "Unity Hall 1505 Eutaw Place Baltimore, MD 21217",
+"ll": [
+39.30595,
+-76.628049
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-31",
+"h": "09:30",
+"t": "Morning Yoga: Underwater Flow",
+"k": "bm_aquarium",
+"lieu": "National Aquarium",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-31",
+"h": "17:00",
+"t": "Mike Stern Band with Dennis Chambers",
+"k": "bm_keystone",
+"lieu": "Keystone Korner Baltimore",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-31",
+"h": "19:30",
+"t": "William Shatner Live On-Stage with Star Trek II: The Wrath of Khan",
+"k": "bm_lyric",
+"lieu": "The Lyric",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-31",
+"h": "20:00",
+"t": "ANDREA BOCELLI – Baltimore, MD – Romanza 30th Anniversary World Tour",
+"k": "bm_cfg",
+"lieu": "CFG Bank Arena",
+"ll": null,
+"type": "atel",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-01",
+"h": "19:00",
+"t": "Crooked Fingers",
+"k": null,
+"lieu": "Ottobar",
+"ll": [
+39.318857,
+-76.619669
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-03",
+"h": "19:00",
+"t": "The Naptown Brass Band",
+"k": "bm_keystone",
+"lieu": "Keystone Korner Baltimore",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-03",
+"h": "",
+"t": "Baltimore Symphony Orchestra: Jiannan Cheng – Lunar New Year",
+"k": "bm_meyerhoff",
+"lieu": "Meyerhoff Symphony Hall",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-04",
+"h": "19:00",
+"t": "2-time GRAMMY® Nominated Vocalist Michael Mayo",
+"k": "bm_keystone",
+"lieu": "Keystone Korner Baltimore",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-04",
+"h": "19:00",
+"t": "Boys Go To Jupiter",
+"k": null,
+"lieu": "Ottobar",
+"ll": [
+39.318857,
+-76.619669
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-04",
+"h": "19:00",
+"t": "Nurse John",
+"k": "bm_lyric",
+"lieu": "The Lyric - Baltimore",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-05",
+"h": "18:00",
+"t": "80s R&B Queens Teena Marie/Stephanie Mills Tribute",
+"k": "bm_keystone",
+"lieu": "Keystone Korner Baltimore",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-05",
+"h": "21:00",
+"t": "Can’t Feel My Face: 2010s Dance Party",
+"k": null,
+"lieu": "Ottobar",
+"ll": [
+39.318857,
+-76.619669
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-06",
+"h": "18:00",
+"t": "GRAMMY®-Nominated Harpist Brandee Younger",
+"k": "bm_keystone",
+"lieu": "Keystone Korner Baltimore",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-06",
+"h": "19:00",
+"t": "Amelia Day",
+"k": null,
+"lieu": "8X10 Club",
+"ll": [
+39.276964,
+-76.613856
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-06",
+"h": "19:00",
+"t": "Feeble Little Horse",
+"k": null,
+"lieu": "Ottobar",
+"ll": [
+39.318857,
+-76.619669
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-06",
+"h": "",
+"t": "Baltimore Symphony Orchestra: Steve Hackman Conducts His Stravinsky x Kendrick Lamar",
+"k": "bm_meyerhoff",
+"lieu": "Meyerhoff Symphony Hall",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-07",
+"h": "14:00",
+"t": "Music at Evergreen- Empire Wild",
+"k": null,
+"lieu": "Evergreen Museum & Library",
+"ll": [
+39.349074,
+-76.620847
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-07",
+"h": "17:00",
+"t": "Goldings, Bernstein & Stewart Organ Trio",
+"k": "bm_keystone",
+"lieu": "Keystone Korner Baltimore",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-07",
+"h": "17:30",
+"t": "Midori, violin & Özgür Aydin, piano at Shriver Hall Concert Series",
+"k": null,
+"lieu": "Shriver Hall",
+"ll": [
+39.326464,
+-76.620267
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-09",
+"h": "19:00",
+"t": "Cecily “Cause I Love You”",
+"k": "bm_keystone",
+"lieu": "Keystone Korner Baltimore",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-09",
+"h": "19:30",
+"t": "Dancing with the Stars Live  Baltimore, MD – 2027 Tour",
+"k": "bm_cfg",
+"lieu": "CFG Bank Arena",
+"ll": null,
+"type": "atel",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-10",
+"h": "19:00",
+"t": "BIRCKHEAD Presents Moments in Love",
+"k": "bm_keystone",
+"lieu": "Keystone Korner Baltimore",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-11",
+"h": "19:00",
+"t": "Love & Sax ft. Isaac Parham, Eddie Baccus & more",
+"k": "bm_keystone",
+"lieu": "Keystone Korner Baltimore",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-12",
+"h": "18:00",
+"t": "DYING FETUS with Cryptopsy and Gorgasm at Metro Baltimore",
+"k": null,
+"lieu": "Metro Baltimore",
+"ll": [
+39.308915,
+-76.616792
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-12",
+"h": "19:00",
+"t": "Grown Up Field Trip: Cupid’s Lab",
+"k": "bm_science",
+"lieu": "Maryland Science Center",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-12",
+"h": "19:30",
+"t": "The Lemonheads",
+"k": null,
+"lieu": "Ottobar",
+"ll": [
+39.318857,
+-76.619669
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-12",
+"h": "20:00",
+"t": "Capyac",
+"k": null,
+"lieu": "8X10 Club",
+"ll": [
+39.276964,
+-76.613856
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-16",
+"h": "19:00",
+"t": "B. Thompson",
+"k": "bm_keystone",
+"lieu": "Keystone Korner Baltimore",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-18",
+"h": "19:30",
+"t": "Cirque Alice",
+"k": "bm_hippodrome",
+"lieu": "Hippodrome Theatre",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-18",
+"h": "20:00",
+"t": "Mike Viola",
+"k": null,
+"lieu": "8X10 Club",
+"ll": [
+39.276964,
+-76.613856
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-19",
+"h": "20:00",
+"t": "Jo Koy: Koy Meets World Tour",
+"k": "bm_lyric",
+"lieu": "The Lyric",
+"ll": null,
+"type": "atel",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-20",
+"h": "12:00",
+"t": "Jedi Academy",
+"k": "bm_science",
+"lieu": "Maryland Science Center",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-20",
+"h": "18:30",
+"t": "Onslaught",
+"k": null,
+"lieu": "Ottobar",
+"ll": [
+39.318857,
+-76.619669
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-21",
+"h": "12:30",
+"t": "Baltimore LGBTQ+ Wedding Expo",
+"k": null,
+"lieu": "Lord Baltimore Hotel",
+"ll": [
+39.289775,
+-76.616111
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-23",
+"h": "19:00",
+"t": "Ronnie Burrage & Holographic Principle",
+"k": "bm_keystone",
+"lieu": "Keystone Korner Baltimore",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-23",
+"h": "19:30",
+"t": "The Legend of Korra in Concert",
+"k": "bm_meyerhoff",
+"lieu": "Meyerhoff Symphony Hall",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-24",
+"h": "18:30",
+"t": "In the Stacks: Musica Spira",
+"k": "bm_peabodylib",
+"lieu": "George Peabody Library",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-24",
+"h": "19:30",
+"t": "Earth to Eve",
+"k": null,
+"lieu": "8X10 Club",
+"ll": [
+39.276964,
+-76.613856
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-25",
+"h": "10:00",
+"t": "Homeschool Day",
+"k": null,
+"lieu": "National Museum of Railroad History & Innovation",
+"ll": [
+39.28475,
+-76.63347
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-26",
+"h": "10:00",
+"t": "CIAA Tech Summit",
+"k": null,
+"lieu": "Baltimore Convention Center",
+"ll": [
+39.285189,
+-76.616151
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-26",
+"h": "11:00",
+"t": "CIAA Health & Wellness Summit",
+"k": null,
+"lieu": "Baltimore Convention Center",
+"ll": [
+39.285189,
+-76.616151
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-26",
+"h": "",
+"t": "Fri Nite Hip Hop & RnB Party w/ Boosie Badazz & Friends",
+"k": null,
+"lieu": "Chesapeake Employers Insurance Arena",
+"ll": [
+39.251947,
+-76.70704
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-27",
+"h": "11:00",
+"t": "CIAA Money Moves Financial Summit",
+"k": null,
+"lieu": "Baltimore Convention Center",
+"ll": [
+39.285189,
+-76.616151
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-27",
+"h": "12:00",
+"t": "Cupid’s Undie Run",
+"k": null,
+"lieu": "The Admiral's Cup ",
+"ll": [
+39.281644,
+-76.593322
+],
+"type": "sport",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-28",
+"h": "17:30",
+"t": "Trio Afiori presented by Shriver Hall Concert Series",
+"k": null,
+"lieu": "Shriver Hall",
+"ll": [
+39.326464,
+-76.620267
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-02",
+"h": "18:30",
+"t": "In the Stacks: Noelle McMurtry and Līva Blūma",
+"k": "bm_peabodylib",
+"lieu": "George Peabody Library",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-04",
+"h": "20:00",
+"t": "Don Omar – The Last King World Tour",
+"k": "bm_cfg",
+"lieu": "CFG Bank Arena",
+"ll": null,
+"type": "atel",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-06",
+"h": "18:00",
+"t": "Staind – Baltimore, MD – Break The Cycle 25th Anniversary Tour",
+"k": "bm_cfg",
+"lieu": "CFG Bank Arena",
+"ll": null,
+"type": "atel",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-06",
+"h": "20:00",
+"t": "The Wood Brothers",
+"k": "bm_lyric",
+"lieu": "The Lyric",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-07",
+"h": "14:00",
+"t": "Music at Evergreen- Clarement Trio",
+"k": null,
+"lieu": "Evergreen Museum & Library",
+"ll": [
+39.349074,
+-76.620847
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-07",
+"h": "19:00",
+"t": "Bulldozer",
+"k": null,
+"lieu": "Ottobar",
+"ll": [
+39.318857,
+-76.619669
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-09",
+"h": "18:00",
+"t": "Rev3rent",
+"k": null,
+"lieu": "Ottobar",
+"ll": [
+39.318857,
+-76.619669
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-10",
+"h": "10:30",
+"t": "School’s Out: Women’s History Tour",
+"k": null,
+"lieu": "National Museum of Railroad History & Innovation",
+"ll": [
+39.28475,
+-76.63347
+],
+"type": "atel",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-10",
+"h": "",
+"t": "Phoebe Bridgers – Baltimore, MD – The Lost Tour",
+"k": "bm_cfg",
+"lieu": "CFG Bank Arena",
+"ll": null,
+"type": "atel",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-11",
+"h": "19:00",
+"t": "MORBIKON with Ninth Realm, Necrosexual and Stellar Rot at Metro Baltimore",
+"k": null,
+"lieu": "Metro Baltimore",
+"ll": [
+39.308915,
+-76.616792
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-12",
+"h": "18:00",
+"t": "Closing Reception for Baltimore Clayworks Clay Biennial",
+"k": null,
+"lieu": "Baltimore Clayworks",
+"ll": [
+39.36817,
+-76.653273
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-13",
+"h": "19:00",
+"t": "Baltimore Symphony Orchestra: Jiannan Cheng – The Music of Joe Hisaishi",
+"k": "bm_meyerhoff",
+"lieu": "Meyerhoff Symphony Hall",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-13",
+"h": "19:30",
+"t": "Baltimore Symphony Orchestra – The Music of Joe Hisaishi",
+"k": "bm_meyerhoff",
+"lieu": "Meyerhoff Symphony Hall",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-14",
+"h": "15:00",
+"t": "The Harlem Globetrotters 2027 – Baltimore, MD – Rivalry Tour",
+"k": null,
+"lieu": "1000 Hilltop Cir",
+"ll": [
+39.252377,
+-76.708918
+],
+"type": "atel",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-14",
+"h": "17:30",
+"t": "Les Violons du Roy & Avi Avital, mandolin at Shriver Hall Concert Series",
+"k": null,
+"lieu": "Shriver Hall",
+"ll": [
+39.326464,
+-76.620267
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-16",
+"h": "19:00",
+"t": "Dayseeker with Fit For A King, Rain City Drive and Colorblind",
+"k": null,
+"lieu": "Chesapeake Employers' Insurance Arena",
+"ll": [
+39.251947,
+-76.70704
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-16",
+"h": "20:00",
+"t": "The High Kings",
+"k": "bm_lyric",
+"lieu": "The Lyric",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-17",
+"h": "18:00",
+"t": "Narrow Head",
+"k": null,
+"lieu": "Ottobar",
+"ll": [
+39.318857,
+-76.619669
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-18",
+"h": "20:00",
+"t": "Jared Benjamin",
+"k": null,
+"lieu": "8X10 Club",
+"ll": [
+39.276964,
+-76.613856
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-19",
+"h": "20:00",
+"t": "Brit Floyd – Animals 50",
+"k": "bm_lyric",
+"lieu": "The Lyric",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-20",
+"h": "19:00",
+"t": "Attack of the T!t-Eating Tassel: A Burlesque Play",
+"k": null,
+"lieu": "Motor House",
+"ll": [
+39.31134,
+-76.618902
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-20",
+"h": "19:00",
+"t": "John Cleese",
+"k": "bm_lyric",
+"lieu": "The Lyric - Baltimore",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-20",
+"h": "19:00",
+"t": "John Cleese: Still Not Dead (Yet) – Celebrating the Holy Grail at 50",
+"k": "bm_lyric",
+"lieu": "The Lyric",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-26",
+"h": "19:00",
+"t": "Katt Williams Live – Baltimore, MD",
+"k": "bm_cfg",
+"lieu": "CFG Bank Arena",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-27",
+"h": "18:30",
+"t": "The Simon & Garfunkel Story – Baltimore, MD",
+"k": "bm_meyerhoff",
+"lieu": "Meyerhoff Symphony Hall",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
 {
 "d": "2027-03-29",
 "h": "15:05",
@@ -20,6 +1635,20 @@
 "lieu": "Oriole Park at Camden Yards",
 "ll": null,
 "type": "sport",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-31",
+"h": "19:30",
+"t": "Olive Klug",
+"k": null,
+"lieu": "8X10 Club",
+"ll": [
+39.276964,
+-76.613856
+],
+"type": "spec",
 "fam": 0,
 "fin": ""
 }
