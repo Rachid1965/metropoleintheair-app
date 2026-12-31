@@ -236,6 +236,18 @@
    "innerharbor",
    39.280794,
    -76.610205
+  ],
+  "bm_harborpoint": [
+   "Harbor Point, Central Plaza",
+   "harboreast",
+   39.280491,
+   -76.597604
+  ],
+  "bm_peabodylib": [
+   "George Peabody Library",
+   "mountvernon",
+   39.297202,
+   -76.615048
   ]
  },
  "E": [
@@ -380,6 +392,20 @@
    "Symfonisch concert: Grieg en Moessorgski (dir. Jonathon Heyward, met Jan Lisiecki)"
   ],
   [
+   "2027-01-14",
+   "19:00",
+   "Ballet : Le Lac des cygnes",
+   "bm_hippodrome",
+   "",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "Ballet: Swan Lake",
+   "Ballet: Het Zwanenmeer"
+  ],
+  [
    "2027-01-15",
    "19:30",
    "Théâtre : Palmer Williams Jr., « Get Your House In Order »",
@@ -394,6 +420,48 @@
    "Theater: Palmer Williams Jr., \"Get Your House In Order\""
   ],
   [
+   "2027-01-15",
+   "20:00",
+   "Rodéo : PBR Velocity Tour",
+   "bm_cfg",
+   "",
+   0,
+   1,
+   "sport",
+   0,
+   "2027-01-16",
+   "Rodeo: PBR Velocity Tour",
+   "Rodeo: PBR Velocity Tour"
+  ],
+  [
+   "2027-01-15",
+   "",
+   "Concert symphonique : Women Rock",
+   "bm_meyerhoff",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-01-17",
+   "Symphony concert: Women Rock",
+   "Symfonisch concert: Women Rock"
+  ],
+  [
+   "2027-01-16",
+   "10:00",
+   "Concert pour les tout-petits : « Blast Off to the Moon » (aussi à 11 h 30)",
+   "bm_meyerhoff",
+   "",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "Concert for little ones: “Blast Off to the Moon” (also at 11:30 am)",
+   "Concert voor de allerkleinsten: “Blast Off to the Moon” (ook om 11.30 uur)"
+  ],
+  [
    "2027-01-16",
    "",
    "Théâtre : Liberation",
@@ -406,6 +474,34 @@
    "2027-02-07",
    "Theatre: Liberation",
    "Theater: Liberation"
+  ],
+  [
+   "2027-01-18",
+   "19:00",
+   "Concert en hommage à Martin Luther King : « Symphony in the City »",
+   "bm_meyerhoff",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "Martin Luther King tribute concert: “Symphony in the City”",
+   "Concert ter ere van Martin Luther King: “Symphony in the City”"
+  ],
+  [
+   "2027-01-22",
+   "19:00",
+   "Soirée pour adultes au musée des sciences : « Game On »",
+   "bm_science",
+   "",
+   0,
+   0,
+   "atel",
+   0,
+   "",
+   "Grown-ups' night at the science center: “Game On”",
+   "Avond voor volwassenen in het wetenschapsmuseum: “Game On”"
   ],
   [
    "2027-01-22",
@@ -465,6 +561,20 @@
   ],
   [
    "2027-01-23",
+   "11:00",
+   "Festival de sculptures sur glace de Harbor Point (jusqu'à 17 h)",
+   "bm_harborpoint",
+   "",
+   1,
+   1,
+   "fete",
+   0,
+   "",
+   "Harbor Point Ice Festival: ice carving (until 5 pm)",
+   "IJssculpturenfestival van Harbor Point (tot 17 uur)"
+  ],
+  [
+   "2027-01-23",
    "20:00",
    "Ciné-concert : Romeo + Juliet",
    "bm_lyric",
@@ -476,6 +586,48 @@
    "",
    "Film in concert: Romeo + Juliet",
    "Filmconcert: Romeo + Juliet"
+  ],
+  [
+   "2027-01-23",
+   "",
+   "Théâtre : Clue",
+   "bm_hippodrome",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "2027-01-24",
+   "Theater: Clue",
+   "Theater: Clue"
+  ],
+  [
+   "2027-01-24",
+   "14:00",
+   "Spectacle pour enfants : Sesame Street Live!",
+   "bm_lyric",
+   "",
+   0,
+   1,
+   "spec",
+   0,
+   "",
+   "Children's show: Sesame Street Live!",
+   "Kindervoorstelling: Sesame Street Live!"
+  ],
+  [
+   "2027-01-27",
+   "18:30",
+   "« In the Stacks: A Winter Journey » à la bibliothèque George Peabody",
+   "bm_peabodylib",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "“In the Stacks: A Winter Journey” at the George Peabody Library",
+   "“In the Stacks: A Winter Journey” in de George Peabody Library"
   ],
   [
    "2027-01-28",
@@ -504,6 +656,20 @@
    "",
    "Symphony concert: Elgar, Tchaikovsky & Strauss (cond. Daniele Rustioni)",
    "Symfonisch concert: Elgar, Tsjaikovski en Strauss (dir. Daniele Rustioni)"
+  ],
+  [
+   "2027-01-31",
+   "19:30",
+   "William Shatner sur scène, avec la projection de « Star Trek II : La Colère de Khan »",
+   "bm_lyric",
+   "",
+   0,
+   0,
+   "spec",
+   0,
+   "",
+   "William Shatner live on stage, with a screening of “Star Trek II: The Wrath of Khan”",
+   "William Shatner live op het podium, met de vertoning van “Star Trek II: The Wrath of Khan”"
   ],
   [
    "2027-01-31",
@@ -1463,6 +1629,14 @@
    "30 mai 2027",
    0,
    "2027-05-30"
+  ],
+  [
+   "downtown",
+   "Downtown Discovery Days",
+   "Dix jours d'entrées à prix réduit dans les grands musées et lieux culturels du centre.",
+   "du 22 janvier 2027 au 31 janvier 2027",
+   0,
+   "2027-01-31"
   ]
  ],
  "LA": [
