@@ -238,6 +238,336 @@
    "grandsud",
    23.26219,
    5.631292
+  ],
+  "dz_rais": [
+   "Palais des Raïs (Bastion 23)",
+   "alger",
+   36.788287,
+   3.064063
+  ],
+  "dz_beauxarts": [
+   "Musée national des Beaux-Arts d'Alger",
+   "alger",
+   36.746018,
+   3.072404
+  ],
+  "dz_ketchaoua": [
+   "Mosquée Ketchaoua",
+   "alger",
+   36.785095,
+   3.060743
+  ],
+  "dz_grandeposte": [
+   "Grande Poste d'Alger",
+   "alger",
+   36.772712,
+   3.060789
+  ],
+  "dz_antiquites": [
+   "Musée national des Antiquités et des Arts islamiques",
+   "alger",
+   36.76169,
+   3.045958
+  ],
+  "dz_tombeau": [
+   "Mausolée royal de Maurétanie (Tombeau de la Chrétienne)",
+   "alger",
+   36.574956,
+   2.552793
+  ],
+  "dz_cherchell": [
+   "Cherchell",
+   "alger",
+   36.607502,
+   2.190198
+  ],
+  "dz_palaisoran": [
+   "Palais du Bey d'Oran",
+   "oranie",
+   35.705635,
+   -0.648875
+  ],
+  "dz_andalouses": [
+   "Les Andalouses",
+   "oranie",
+   35.705067,
+   -0.896909
+  ],
+  "dz_boumediene": [
+   "Sidi Boumediene (El Eubbad)",
+   "oranie",
+   34.879463,
+   -1.289395
+  ],
+  "dz_mechouar": [
+   "Le Méchouar de Tlemcen",
+   "oranie",
+   34.880497,
+   -1.309438
+  ],
+  "dz_beniadd": [
+   "Grottes de Beni Add",
+   "oranie",
+   34.885467,
+   -1.203359
+  ],
+  "dz_lallasetti": [
+   "Plateau de Lalla Setti",
+   "oranie",
+   34.868125,
+   -1.318767
+  ],
+  "dz_nedroma": [
+   "Nedroma",
+   "oranie",
+   35.01076,
+   -1.74805
+  ],
+  "dz_mosta": [
+   "Mostaganem",
+   "oranie",
+   35.928808,
+   0.089978
+  ],
+  "dz_casbahbejaia": [
+   "Casbah de Béjaïa",
+   "kabylie",
+   36.751322,
+   5.083797
+  ],
+  "dz_kherrata": [
+   "Gorges de Kherrata",
+   "kabylie",
+   36.493626,
+   5.277104
+  ],
+  "dz_grottesjijel": [
+   "Grottes merveilleuses de Jijel",
+   "kabylie",
+   36.69309,
+   5.523605
+  ],
+  "dz_tigzirt": [
+   "Tigzirt",
+   "kabylie",
+   36.892661,
+   4.126179
+  ],
+  "dz_azeffoun": [
+   "Azeffoun",
+   "kabylie",
+   36.893073,
+   4.420392
+  ],
+  "dz_athyenni": [
+   "Ath Yenni",
+   "kabylie",
+   36.582945,
+   4.196474
+  ],
+  "dz_tikjda": [
+   "Tikjda",
+   "kabylie",
+   36.447799,
+   4.1259
+  ],
+  "dz_sidirached": [
+   "Pont Sidi Rached",
+   "est",
+   36.363156,
+   6.612256
+  ],
+  "dz_emir": [
+   "Mosquée Émir-Abdelkader",
+   "est",
+   36.346841,
+   6.603319
+  ],
+  "dz_tiddis": [
+   "Tiddis",
+   "est",
+   36.475502,
+   6.496201
+  ],
+  "dz_augustin": [
+   "Basilique Saint-Augustin",
+   "est",
+   36.881923,
+   7.744737
+  ],
+  "dz_guelma": [
+   "Théâtre romain de Guelma",
+   "est",
+   36.467211,
+   7.430192
+  ],
+  "dz_maskhoutine": [
+   "Hammam Debagh (Maskhoutine)",
+   "est",
+   36.460265,
+   7.267695
+  ],
+  "dz_madaure": [
+   "Madaure (M'Daourouch)",
+   "est",
+   36.077309,
+   7.821238
+  ],
+  "dz_khamissa": [
+   "Khamissa",
+   "est",
+   36.193689,
+   7.655956
+  ],
+  "dz_ghoufi": [
+   "Balcons de Ghoufi",
+   "aures",
+   35.059359,
+   6.168087
+  ],
+  "dz_medghassen": [
+   "Medracen (Imedghassen)",
+   "aures",
+   35.707062,
+   6.433734
+  ],
+  "dz_lambese": [
+   "Lambèse (Tazoult)",
+   "aures",
+   35.486009,
+   6.25361
+  ],
+  "dz_kantara": [
+   "El Kantara",
+   "aures",
+   35.225678,
+   5.710295
+  ],
+  "dz_biskra": [
+   "Biskra et ses palmeraies",
+   "aures",
+   34.850882,
+   5.729074
+  ],
+  "dz_sidiokba": [
+   "Mosquée de Sidi Okba",
+   "aures",
+   34.749761,
+   5.910785
+  ],
+  "dz_ainfouara": [
+   "Aïn El Fouara (Sétif)",
+   "hautsplateaux",
+   36.189391,
+   5.404881
+  ],
+  "dz_boussaada": [
+   "Bou Saâda",
+   "hautsplateaux",
+   35.213312,
+   4.18097
+  ],
+  "dz_dinet": [
+   "Musée national Nasr-Eddine-Dinet",
+   "hautsplateaux",
+   35.21618,
+   4.18118
+  ],
+  "dz_djeddars": [
+   "Djeddars de Frenda",
+   "hautsplateaux",
+   35.063741,
+   1.05786
+  ],
+  "dz_tiaret": [
+   "Tiaret (Tihert)",
+   "hautsplateaux",
+   35.366145,
+   1.319469
+  ],
+  "dz_laghouat": [
+   "Laghouat",
+   "hautsplateaux",
+   33.806345,
+   2.880263
+  ],
+  "dz_atteuf": [
+   "El Atteuf",
+   "mzab",
+   32.476746,
+   3.747124
+  ],
+  "dz_ghardaia": [
+   "Ghardaïa, la place du marché",
+   "mzab",
+   32.485588,
+   3.67715
+  ],
+  "dz_menia": [
+   "El Menia (El Goléa)",
+   "mzab",
+   30.583668,
+   2.883089
+  ],
+  "dz_ouargla": [
+   "Ksar de Ouargla",
+   "mzab",
+   31.9445,
+   5.321781
+  ],
+  "dz_metlili": [
+   "Metlili",
+   "mzab",
+   32.260517,
+   3.625912
+  ],
+  "dz_beniabbes": [
+   "Béni Abbès",
+   "saoura",
+   30.131743,
+   -2.169031
+  ],
+  "dz_timimoun": [
+   "Timimoun, l'oasis rouge",
+   "saoura",
+   29.260512,
+   0.228592
+  ],
+  "dz_kenadsa": [
+   "Kenadsa",
+   "saoura",
+   31.554532,
+   -2.432661
+  ],
+  "dz_adrar": [
+   "Adrar et ses foggaras",
+   "saoura",
+   27.873203,
+   -0.287602
+  ],
+  "dz_djanet": [
+   "Djanet",
+   "grandsud",
+   24.553885,
+   9.484194
+  ],
+  "dz_tadrart": [
+   "Tadrart Rouge",
+   "grandsud",
+   24.114114,
+   10.887183
+  ],
+  "dz_ihrir": [
+   "Iherir",
+   "grandsud",
+   25.396778,
+   8.403896
+  ],
+  "dz_tamanrasset": [
+   "Tamanrasset",
+   "grandsud",
+   22.785937,
+   5.52914
   ]
  },
  "E": [
@@ -597,6 +927,611 @@
    "expo",
    0,
    ""
+  ],
+  [
+   "Palais des Raïs (Bastion 23) : palais ottomans au bord de la mer, au pied de la Casbah",
+   "dz_rais",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Musée national des Beaux-Arts d'Alger : peinture et sculpture face au Jardin d'Essai",
+   "dz_beauxarts",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Mosquée Ketchaoua : l'histoire d'Alger dans un seul monument, au pied de la Casbah",
+   "dz_ketchaoua",
+   "accès libre",
+   "",
+   1,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "La Grande Poste : le bâtiment néo-mauresque emblème du centre d'Alger",
+   "dz_grandeposte",
+   "accès libre",
+   "",
+   1,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Musée national des Antiquités et des Arts islamiques : mosaïques, bronzes et objets d'art, parc de la Liberté",
+   "dz_antiquites",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Mausolée royal de Maurétanie, dit Tombeau de la Chrétienne : le grand monument numide entre Alger et Tipasa",
+   "dz_tombeau",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Cherchell, l'antique Césarée : musée des statues romaines et port de pêche",
+   "dz_cherchell",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Palais du Bey d'Oran : la résidence ottomane au-dessus de la vieille ville",
+   "dz_palaisoran",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Nature et découverte : Les Andalouses : la grande plage à l'ouest d'Oran",
+   "dz_andalouses",
+   "accès libre",
+   "",
+   1,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Sidi Boumediene (El Eubbad) : mosquée, mausolée et médersa mérinides au-dessus de Tlemcen",
+   "dz_boumediene",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Le Méchouar de Tlemcen : la citadelle et le palais des Zianides",
+   "dz_mechouar",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Nature et découverte : grottes de Beni Add, salles de stalactites à Aïn Fezza, près de Tlemcen",
+   "dz_beniadd",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Nature et découverte : le plateau de Lalla Setti, forêt, promenade et vue sur Tlemcen",
+   "dz_lallasetti",
+   "accès libre",
+   "",
+   1,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Nedroma : médina ancienne et grande mosquée almoravide, entre Tlemcen et la mer",
+   "dz_nedroma",
+   "accès libre",
+   "",
+   1,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Mostaganem : le vieux quartier de Tijditt et les plages de la corniche",
+   "dz_mosta",
+   "accès libre",
+   "",
+   1,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Casbah de Béjaïa : la citadelle au-dessus du port, ancienne capitale hammadide",
+   "dz_casbahbejaia",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Nature et découverte : les gorges de Kherrata (Chabet El Akra), falaises vertigineuses sur la route de Béjaïa à Sétif",
+   "dz_kherrata",
+   "accès libre",
+   "",
+   1,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Nature et découverte : les grottes merveilleuses de Jijel, stalactites au bord de la corniche",
+   "dz_grottesjijel",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Tigzirt : vestiges romains face à la mer, sur la côte kabyle",
+   "dz_tigzirt",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Nature et découverte : Azeffoun : village de pêcheurs et criques de la côte kabyle",
+   "dz_azeffoun",
+   "accès libre",
+   "",
+   1,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Ath Yenni : villages perchés de Kabylie et bijoux en argent émaillé",
+   "dz_athyenni",
+   "accès libre",
+   "",
+   1,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Nature et découverte : Tikjda, station de montagne du Djurdjura : randonnée, et neige en hiver",
+   "dz_tikjda",
+   "accès et conditions de visite auprès du parc ou d'une agence agréée",
+   "",
+   0,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Pont Sidi Rached : le grand viaduc de pierre de Constantine au-dessus du Rhumel",
+   "dz_sidirached",
+   "accès libre",
+   "",
+   1,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Mosquée Émir-Abdelkader de Constantine : coupole et minarets de 107 mètres",
+   "dz_emir",
+   "accès libre",
+   "",
+   1,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Tiddis : la cité antique accrochée à la falaise, près de Constantine",
+   "dz_tiddis",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Basilique Saint-Augustin d'Annaba, sur la colline d'Hippone",
+   "dz_augustin",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Théâtre romain de Guelma, l'antique Calama",
+   "dz_guelma",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Nature et découverte : Hammam Debagh (Maskhoutine), cascades d'eau chaude et concrétions calcaires près de Guelma",
+   "dz_maskhoutine",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Madaure (M'Daourouch) : la cité antique où étudia saint Augustin",
+   "dz_madaure",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Khamissa, l'antique Thubursicum, dans les collines de Souk Ahras",
+   "dz_khamissa",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Nature et découverte : les balcons de Ghoufi, canyon et villages de pierre au-dessus de l'oued Abiod",
+   "dz_ghoufi",
+   "accès libre",
+   "",
+   1,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Medracen (Imedghassen) : le mausolée royal numide, parmi les plus anciens du Maghreb",
+   "dz_medghassen",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Lambèse (Tazoult) : le camp de la IIIe légion Auguste et son prétoire",
+   "dz_lambese",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Nature et découverte : El Kantara, « la bouche du Sahara » : gorges, palmeraie et pont romain",
+   "dz_kantara",
+   "accès libre",
+   "",
+   1,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Nature et découverte : Biskra, la reine des Zibans : palmeraies et dattes deglet nour",
+   "dz_biskra",
+   "accès libre",
+   "",
+   1,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Mosquée de Sidi Okba, l'une des plus anciennes du Maghreb, près de Biskra",
+   "dz_sidiokba",
+   "accès libre",
+   "",
+   1,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Aïn El Fouara : la fontaine emblème de Sétif, au cœur de la ville",
+   "dz_ainfouara",
+   "accès libre",
+   "",
+   1,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Nature et découverte : Bou Saâda, « la cité du bonheur » : oasis, vieux ksar et moulin Ferrero",
+   "dz_boussaada",
+   "accès libre",
+   "",
+   1,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Musée national Nasr-Eddine-Dinet à Bou Saâda : la maison et la peinture d'Étienne Dinet",
+   "dz_dinet",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "les Djeddars de Frenda : monuments funéraires berbères de l'Antiquité tardive",
+   "dz_djeddars",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Tiaret, l'antique Tihert des Rostémides, et ses haras de chevaux barbes",
+   "dz_tiaret",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Laghouat : la porte du désert, palmeraie et vieux quartiers",
+   "dz_laghouat",
+   "accès libre",
+   "",
+   1,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "El Atteuf, le plus ancien ksar du M'zab, et la mosquée Sidi-Brahim qui inspira Le Corbusier (visite avec un guide)",
+   "dz_atteuf",
+   "heures et tarifs sur place ou sur le site du lieu",
+   "",
+   0,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Ghardaïa : la place du marché et les tapis du M'zab",
+   "dz_ghardaia",
+   "accès libre",
+   "",
+   1,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Nature et découverte : El Menia (El Goléa) : le ksar sur son rocher, le lac et la palmeraie",
+   "dz_menia",
+   "accès libre",
+   "",
+   1,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Ouargla : le vieux ksar et ses ruelles couvertes",
+   "dz_ouargla",
+   "accès libre",
+   "",
+   1,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Nature et découverte : Metlili des Chaâmba, palmeraie et ksar au sud de Ghardaïa",
+   "dz_metlili",
+   "accès libre",
+   "",
+   1,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Nature et découverte : Béni Abbès, la perle de la Saoura : ksar, palmeraie et dunes du Grand Erg occidental",
+   "dz_beniabbes",
+   "circuits avec une agence agréée ; consultez d'abord les conseils aux voyageurs (diplomatie.gouv.fr)",
+   "",
+   0,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Nature et découverte : Timimoun, l'oasis rouge du Gourara : ksour d'argile, sebkha et chants de l'ahellil",
+   "dz_timimoun",
+   "circuits avec une agence agréée ; consultez d'abord les conseils aux voyageurs (diplomatie.gouv.fr)",
+   "",
+   0,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Kenadsa, le ksar et la zaouïa près de Béchar",
+   "dz_kenadsa",
+   "accès libre",
+   "",
+   1,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Nature et découverte : Adrar et le Touat : ksour et foggaras, les galeries d'irrigation millénaires",
+   "dz_adrar",
+   "circuits avec une agence agréée ; consultez d'abord les conseils aux voyageurs (diplomatie.gouv.fr)",
+   "",
+   0,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Nature et découverte : Djanet, oasis du Tassili : ksour d'El Mihan et de Zelouaz, point de départ des circuits",
+   "dz_djanet",
+   "circuits avec une agence agréée ; consultez d'abord les conseils aux voyageurs (diplomatie.gouv.fr)",
+   "",
+   0,
+   1,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Nature et découverte : Tadrart Rouge, dunes orange et arches de grès, avec gravures rupestres",
+   "dz_tadrart",
+   "circuits avec une agence agréée ; consultez d'abord les conseils aux voyageurs (diplomatie.gouv.fr)",
+   "",
+   0,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Nature et découverte : Iherir, guelta et village dans un canyon du Tassili",
+   "dz_ihrir",
+   "circuits avec une agence agréée ; consultez d'abord les conseils aux voyageurs (diplomatie.gouv.fr)",
+   "",
+   0,
+   0,
+   "expo",
+   0,
+   ""
+  ],
+  [
+   "Nature et découverte : Tamanrasset, capitale du Hoggar : marché, artisanat touareg et départ vers l'Assekrem",
+   "dz_tamanrasset",
+   "circuits avec une agence agréée ; consultez d'abord les conseils aux voyageurs (diplomatie.gouv.fr)",
+   "",
+   0,
+   1,
+   "expo",
+   0,
+   ""
   ]
  ],
  "X": [],
@@ -666,6 +1601,54 @@
    "5 juillet 2027",
    1,
    "2027-07-05"
+  ],
+  [
+   "saoura",
+   "Festival culturel national d'Ahellil à Timimoun",
+   "18e édition ouverte le 26 décembre 2026 : plus de 40 troupes d'ahellil, le chant du Gourara inscrit au patrimoine immatériel de l'UNESCO.",
+   "depuis le 26 décembre 2026 · date de clôture non publiée",
+   1,
+   "2027-01-03"
+  ],
+  [
+   "mzab",
+   "Fête nationale du tapis de Ghardaïa",
+   "Défilé de chars ornés de tapis, fantasia, exposition-vente des tisserandes du M'zab et des autres régions.",
+   "en mars, chaque année (dates 2027 à confirmer)",
+   1,
+   "2027-03-31"
+  ],
+  [
+   "grandsud",
+   "La Sbeïba de Djanet",
+   "La danse des épées des ksour d'El Mihan et de Zelouaz, pour l'Achoura, inscrite au patrimoine immatériel de l'UNESCO ; en 2026, festival du 22 au 26 juin.",
+   "autour de l'Achoura, vers le 15 juin 2027 (à confirmer)",
+   1,
+   "2027-06-20"
+  ],
+  [
+   "aures",
+   "Festival international de Timgad",
+   "Concerts d'été au théâtre de plein air voisin de la cité romaine ; la 43e édition s'est tenue du 9 au 13 juillet 2026.",
+   "en juillet (dates 2027 à confirmer)",
+   0,
+   "2027-07-31"
+  ],
+  [
+   "alger",
+   "FIBDA, Festival international de la bande dessinée d'Alger",
+   "Expositions, rencontres et dédicaces sur l'esplanade de Riadh El Feth ; en 2026, du 1er au 5 octobre.",
+   "début octobre (dates 2027 à confirmer)",
+   1,
+   "2027-10-10"
+  ],
+  [
+   "alger",
+   "SILA, Salon international du livre d'Alger",
+   "Le grand salon du livre du Maghreb, au Palais des expositions des Pins maritimes ; en 2026, du 28 octobre au 7 novembre.",
+   "fin octobre – début novembre (dates 2027 à confirmer)",
+   0,
+   "2027-11-15"
   ]
  ],
  "LA": [
@@ -685,7 +1668,7 @@
   "Édition en français · aussi en English et Nederlands"
  ],
  "lead": "Essai non public : une première sélection pour découvrir l'Algérie, par grandes régions touristiques, avec une rubrique « Nature et découverte ». Prix en dinars (DA) ; heure d'Alger (la même qu'à Paris en hiver, une heure de moins en été). Avant d'aller dans le Sud ou près des frontières, consultez les conseils aux voyageurs (diplomatie.gouv.fr).",
- "src": "Relevé le 31/12/2026 : Opéra d'Alger (operaalger.dz), UNESCO, guides de voyage (Routard, Petit Futé, Lonely Planet), Office national du tourisme ; dates de Yennayer, du Ramadan et des fêtes d'après la loi et la presse algérienne (APS, Observalgérie), sous réserve de l'annonce officielle. Coordonnées : OpenStreetMap. Vérifiez avant de vous déplacer.",
+ "src": "Relevé le 31/12/2026 : Opéra d'Alger (operaalger.dz), UNESCO, guides de voyage (Routard, Petit Futé, Lonely Planet), Office national du tourisme ; dates de Yennayer, du Ramadan et des fêtes d'après la loi et la presse algérienne (APS, Observalgérie), sous réserve de l'annonce officielle. Coordonnées : OpenStreetMap. Vérifiez avant de vous déplacer. Compléments du 31/12/2026 : APS, Radio algérienne, Opéra d'Alger, UNESCO (patrimoine immatériel).",
  "note": "Édition Algérie préparée le 31/12/2026, par grandes régions touristiques : la sélection s'étoffera.",
  "dt": false,
  "meta": {
