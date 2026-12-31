@@ -6,6 +6,13 @@
 if(window.itaPied)return;window.itaPied=1;
 var TX={fr:['Sources, données et mentions légales','Fermer'],en:['Sources, data and legal notice','Close'],nl:['Bronnen, gegevens en juridische vermeldingen','Sluiten'],de:['Quellen, Daten und Impressum','Schließen'],es:['Fuentes, datos y aviso legal','Cerrar']};
 var IDS=['ftsrc','ftdt','ftqf','ftnote'];
+/* 31/12/2026 (Christophe) : texte réduit au strict minimum, sans détailler nos sources ni notre méthode ; attributions exigées par les licences conservées */
+var MIN={fr:["Informations relevées auprès des organisateurs et de sources publiques ouvertes : DATAtourisme (Licence Ouverte Etalab 2.0), OpenAgenda, données ouvertes des villes (ODbL), carte © contributeurs OpenStreetMap. Vérifiez auprès de l'organisateur avant de vous déplacer.","Mentions légales"],
+en:["Information gathered from organisers and open public sources: DATAtourisme (Etalab Open Licence 2.0), OpenAgenda, cities' open data (ODbL), map © OpenStreetMap contributors. Please check with the organiser before you go.","Legal notice"],
+nl:["Informatie verzameld bij organisatoren en open publieke bronnen: DATAtourisme (Licence Ouverte Etalab 2.0), OpenAgenda, open data van steden (ODbL), kaart © OpenStreetMap-bijdragers. Controleer bij de organisator voordat je gaat.","Wettelijke vermeldingen"],
+de:["Angaben von Veranstaltern und offenen öffentlichen Quellen: DATAtourisme (Licence Ouverte Etalab 2.0), OpenAgenda, offene Daten der Städte (ODbL), Karte © OpenStreetMap-Mitwirkende. Bitte prüfen Sie vor dem Besuch beim Veranstalter.","Impressum"],
+es:["Información recogida de los organizadores y de fuentes públicas abiertas: DATAtourisme (Licence Ouverte Etalab 2.0), OpenAgenda, datos abiertos de las ciudades (ODbL), mapa © colaboradores de OpenStreetMap. Compruébelo con el organizador antes de ir.","Aviso legal"]};
+
 function lang(){var l=(document.documentElement.lang||'fr').slice(0,2).toLowerCase();return TX[l]?l:'fr'}
 var CSS='#ftsrc,#ftdt,#ftqf,#ftnote{display:none!important}footer.ft{padding:6px 0!important}footer.ft .w p{margin:1px 0!important}'+
  '#itaAaF.ftIn{display:inline!important;margin:0!important;min-height:0!important;font-size:inherit!important;line-height:inherit!important}'+
@@ -16,7 +23,7 @@ var CSS='#ftsrc,#ftdt,#ftqf,#ftnote{display:none!important}footer.ft{padding:6px
  '#ftPop .x{float:right;margin:0 0 8px 10px;background:#c9a24a;color:#0f1d3a;border:0;border-radius:20px;padding:5px 14px;font-weight:600;cursor:pointer}';
 function open(){var t=TX[lang()],o=document.createElement('div');o.id='ftPop';o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');o.setAttribute('aria-label',t[0]);
  var h='<div class="bx"><button class="x" type="button">'+t[1]+' ✕</button><h3>'+t[0]+'</h3>';
- IDS.forEach(function(id){var p=document.getElementById(id);if(p&&p.innerHTML.trim())h+='<p>'+p.innerHTML+'</p>'});
+ h+='<p>'+(MIN[lang()]||MIN.fr)[0]+' <a href="/mentions-legales">'+(MIN[lang()]||MIN.fr)[1]+'</a></p>';
  o.innerHTML=h+'</div>';document.body.appendChild(o);
  var close=function(){o.remove();document.removeEventListener('keydown',k);var b=document.getElementById('ftPlus');if(b)b.focus()};
  var k=function(e){if(e.key==='Escape')close()};
