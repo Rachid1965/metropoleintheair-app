@@ -26305,8 +26305,8 @@
    ],
    "ecart_m": 2015,
    "score": 1.0,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (31/12/2026) : Paseo del Embarcadero s/n, 28011 Madrid (diario.madrid.es, page Contacto) ; point identique à celui publié par l'agenda open data de la Ville de Madrid",
    "sig": "Casa de Campo (centre d'information et d'éducation à l'environnement)|40.41790|-3.73094"
   },
   "md_imprenta": {
@@ -29763,7 +29763,8 @@
    "score": 1.0,
    "etat": "à vérifier",
    "raison": "plusieurs lieux possibles",
-   "sig": "De Schorre (Boom)|51.08978|4.38430"
+   "sig": "De Schorre (Boom)|51.08978|4.38430",
+   "note": "31/12/2026 : adresse Schommelei 1/1, 2850 Boom (openingsuren.vlaanderen), mais aucun point GPS publié ; domaine étendu, point actuel et point OSM (590 m) tous deux dans le parc : non modifié"
   },
   "an_scheldekaaien": {
    "nom": "Quais de l'Escaut – Sint-Michielskaai",
