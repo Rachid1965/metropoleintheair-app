@@ -9774,8 +9774,8 @@
    ],
    "ecart_m": 2282,
    "score": 0.5,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (2026-12-31) : 2 rue Louis Carrand, 69005 Lyon (lyon.fr ; Base Adresse Nationale, point identique). Le « Théâtre de Guignol » d'OpenStreetMap est un autre lieu.",
    "sig": "Théâtre Le Guignol de Lyon|45.76554|4.82859"
   }
  },
@@ -15794,7 +15794,8 @@
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "8 Rue de la Marne, Bischheim",
-   "sig": "Place centrale du Marais, Schiltigheim|48.61400|7.75600"
+   "sig": "Place centrale du Marais, Schiltigheim|48.61400|7.75600",
+   "note": "31/12/2026 : « place du Marais » introuvable dans la Base Adresse Nationale (seule la rue du Marais, 48.61505, 7.76823, à ~900 m du point actuel) ; aucune source officielle lue ne donne l'adresse : point non modifié, à reprendre."
   },
   "s_quaiscene": {
    "nom": "Quai de Scène",
@@ -21965,8 +21966,8 @@
    ],
    "ecart_m": 2449,
    "score": 0.5,
-   "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "etat": "ok",
+   "raison": "vérifié à la main (2026-12-31) : 47 boulevard Perrin, 13013 Marseille (marseille-tourisme.com ; Base Adresse Nationale à 25 m). « Le Moulin de Mai » d'OpenStreetMap est un autre lieu.",
    "sig": "Le Moulin|43.31943|5.40765"
   },
   "ma_estaque": {
