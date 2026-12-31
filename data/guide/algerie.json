@@ -1567,6 +1567,29 @@
     34.879783,
     -1.344727
    ]
+  ],
+  "est": [
+   [
+    "Restaurant La Concorde",
+    "rue Abane-Ramdane, Constantine",
+    "Petite entrée, grande salle à l'étage : chorba, couscous, tlitli et grillades, une adresse simple et populaire du centre. Fermé le vendredi.",
+    36.361824,
+    6.6077
+   ],
+   [
+    "Restaurant La Caravelle",
+    "rue des Frères-Saadane, Annaba",
+    "Poissons et fruits de mer face à la mer, à Annaba. Fermé le vendredi.",
+    36.907951,
+    7.775042
+   ],
+   [
+    "Restaurant Castanea",
+    "3 rue Alali, Séraïdi",
+    "Sur les hauteurs de l'Edough, au-dessus d'Annaba : cuisine généreuse, poisson et produits de la mer ; réservation conseillée. Fermé le mercredi.",
+    36.911519,
+    7.675269
+   ]
   ]
  },
  "TF": [
