@@ -28,6 +28,7 @@ SOURCES['madrid'] = {'urls': ['https://datos.madrid.es/egob/catalogo/206974-0-ag
                        'label': 'Ayuntamiento de Madrid – datos.madrid.es (agenda open data, réutilisation avec mention de la source)'}  # 27/12/2026, édition cachée
 SOURCES['barcelone'] = {'url': 'https://analisi.transparenciacatalunya.cat/resource/rhpv-yr4f.json',
                           'label': "Generalitat de Catalunya – Agenda cultural (dades obertes, analisi.transparenciacatalunya.cat)"}  # 27/12/2026, édition cachée ; Open Data BCN refuse les robots GitHub (403)
+SOURCES['strasbourg'] = {'label': "Agendas des salles (Zénith de Strasbourg, Le Point d'Eau, Ville d'Illkirch-Graffenstaden)"}  # 1/01/2027, accord de Christophe
 SOURCES['nantesv'] = SOURCES['nantes']
 SOURCES['bordeauxv'] = SOURCES['bordeaux']  # appli BordeauxInTheAir (23/12/2026)  # appli NantesInTheAir (22/12/2026)
 SKIP = re.compile(r'\bmesses?\b|pri[eè]re|\bcours de\b|cours hebdo|permanence|r[ée]union d.information|conseil (municipal|m[ée]tropolitain)|'
@@ -181,6 +182,9 @@ def rows(slug, m, events, places, seen_t, stats, today, horizon, zone_of, norm, 
                  'Bordeaux Métropole' + (' – ' + _s(r['originagenda_title']) if r.get('originagenda_title') else ''))
     elif slug == 'nice':
         _nice(src, m, events, places, seen_t, stats, today, horizon, zone_of, norm)
+        _salles_fr(slug, m, events, places, seen_t, stats, today, horizon, zone_of, norm, tz)
+    elif slug == 'strasbourg':
+        _salles_fr(slug, m, events, places, seen_t, stats, today, horizon, zone_of, norm, tz)
     elif slug == 'barcelone':
         _catalunya(src, m, events, places, seen_t, stats, today, horizon, zone_of, norm)
     elif slug == 'madrid':
@@ -693,3 +697,110 @@ def _salles(slug, m, events, places, seen_t, stats, today, horizon, zone_of, nor
         print('  salle', s['nom'], len(liens), 'fiches,', n_salle, 'rendez-vous')
     cache = {k: v for k, v in cache.items() if now - v.get('t', 0) < 30 * 86400}
     json.dump(cache, open(cpath, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+
+
+# 1/01/2027 (accord de Christophe : « oui ») : agendas publiés par les salles elles-mêmes (interfaces WordPress publiques, flux iCal).
+# Nice : Opéra de Nice. Strasbourg : Zénith (Eckbolsheim), Le Point d'Eau (Ostwald), Ville d'Illkirch-Graffenstaden.
+# Coordonnées des salles vérifiées le 1/01/2027 (Base Adresse Nationale et OpenStreetMap) ; lieux d'Illkirch par la Base Adresse Nationale.
+SALLES_FR = {
+    'nice': [('wp_opera', 'https://www.opera-nice.org/wp-json/wp/v2/events', 'Opéra de Nice', 'Nice', 43.695424, 7.272499)],
+    'strasbourg': [('wp_zenith', 'https://www.zenith-strasbourg.fr/wp-json/wp/v2/event', 'Zénith de Strasbourg', 'Eckbolsheim', 48.594394, 7.689215),
+                   ('tribe', 'https://www.lepointdeau.com', "Le Point d'Eau", 'Ostwald', 48.55292, 7.708628),
+                   ('ical', 'https://www.illkirch.eu/events/?ical=1', '', 'Illkirch-Graffenstaden', None, None)],
+}
+
+
+def _salles_fr(slug, m, events, places, seen_t, stats, today, horizon, zone_of, norm, tz):
+    zone_large = zone_of  # le Zénith (Eckbolsheim) est à 4 km du quartier le plus proche : rayon élargi pour lui seul, comme dans le guide (quartier Petite France – Gare)
+    zone_of_z = lambda m_, la_, lo_, t_: zone_large(dict(m_, maxd=max(m_.get('maxd', 3500), 6000)), la_, lo_, t_)
+    for kind, url, nom, ville, la, lo in SALLES_FR.get(slug, []):
+        zone_of = zone_of_z if kind == 'wp_zenith' else zone_large
+        n0 = len(events)
+        try:
+            if kind == 'wp_opera':
+                for page in range(1, 6):
+                    data = _get(url + '?per_page=100&page=%d' % page)
+                    if not data:
+                        break
+                    for e in data:
+                        title = _txt((e.get('title') or {}).get('rendered', '')).strip()
+                        dates = ((e.get('acf') or {}).get('event_dates') or [])
+                        out = []
+                        for x in dates:
+                            d = str(x.get('start_date') or '')
+                            if len(d) != 8:
+                                continue
+                            d = d[:4] + '-' + d[4:6] + '-' + d[6:]
+                            if today.isoformat() <= d <= horizon.isoformat() and not re.search(r'annul|complet', str(x.get('status') or ''), re.I):
+                                out.append((d, (x.get('start_time') or '')[:5], ''))
+                        if title and out and not SKIP.search(title):
+                            free = bool(re.search(r'gratuit', title, re.I))
+                            _add(events, places, seen_t, stats, m, zone_of, norm, title, la, lo, nom, ville, out[:40], 'gratuit' if free else '', 1 if free else 0,
+                                 1 if re.search(r'enfant|famil|jeune public', title, re.I) else 0, _kind('', title), nom)
+                    if len(data) < 100:
+                        break
+            elif kind == 'wp_zenith':
+                for page in range(1, 6):
+                    data = _get(url + '?per_page=100&page=%d' % page)
+                    if not data:
+                        break
+                    for e in data:
+                        title = _txt((e.get('title') or {}).get('rendered', '')).strip()
+                        out = []
+                        for x in ((e.get('acf') or {}).get('sessions') or []):
+                            sd = str(x.get('session_date') or '')
+                            if re.search(r'cancel|annul|postpon|report', str(x.get('status_event') or ''), re.I):
+                                continue
+                            if today.isoformat() <= sd[:10] <= horizon.isoformat():
+                                out.append((sd[:10], '' if sd[11:16] in ('', '00:00') else sd[11:16], ''))
+                        if title and out and not SKIP.search(title):
+                            _add(events, places, seen_t, stats, m, zone_of, norm, title, la, lo, nom, ville, out[:20], '', 0, 0, _kind('', title), nom)
+                    if len(data) < 100:
+                        break
+            elif kind == 'tribe':
+                u = url + '/wp-json/tribe/events/v1/events?per_page=50&start_date=%s&end_date=%s' % (today.isoformat(), horizon.isoformat())
+                for _ in range(10):
+                    J = _get(u)
+                    for e in J.get('events', []):
+                        title = _txt(e.get('title') or '').strip()
+                        d0, h0, d1 = e['start_date'][:10], e['start_date'][11:16], e['end_date'][:10]
+                        if e.get('all_day') or h0 == '00:00':
+                            h0 = ''
+                        if title and not SKIP.search(title):
+                            cost = str(e.get('cost') or '')
+                            free = bool(re.search(r'gratuit|free', cost, re.I))
+                            _add(events, places, seen_t, stats, m, zone_of, norm, title, la, lo, nom, ville, [(d0, h0, d1 if d1 > d0 else '')],
+                                 'gratuit' if free else cost[:30], 1 if free else 0, 1 if re.search(r'enfant|famil|jeune public', title, re.I) else 0, _kind('', title), nom)
+                    u = J.get('next_rest_url')
+                    if not u:
+                        break
+            elif kind == 'ical':
+                req = urllib.request.Request(url, headers={'User-Agent': 'MetropoleInTheAir (contact@metropoleintheair.com)'})
+                txt = re.sub(r'\r?\n[ \t]', '', urllib.request.urlopen(req, timeout=60).read().decode('utf-8', 'replace'))
+                for b in txt.split('BEGIN:VEVENT')[1:]:
+                    f = {}
+                    for l in b.splitlines():
+                        if ':' in l:
+                            k, v = l.split(':', 1)
+                            f.setdefault(k.split(';')[0].strip(), v.strip())
+                    v = f.get('DTSTART', '')
+                    if len(v) < 8:
+                        continue
+                    d = v[:4] + '-' + v[4:6] + '-' + v[6:8]
+                    h = (v[9:11] + ':' + v[11:13]) if 'T' in v and not v.endswith('Z') else ''
+                    if not (today.isoformat() <= d <= horizon.isoformat()):
+                        continue
+                    title = html.unescape(f.get('SUMMARY', '').replace('\\,', ',')).strip()
+                    loc = html.unescape(f.get('LOCATION', '').replace('\\,', ',')).strip()
+                    if not title or not loc or SKIP.search(title):
+                        continue
+                    g = _get('https://api-adresse.data.gouv.fr/search/?limit=1&q=' + urllib.parse.quote(loc + ' ' + ville))
+                    ft = (g.get('features') or [None])[0]
+                    if not ft or ft['properties'].get('score', 0) < 0.5 or ville.split('-')[0].lower() not in ft['properties'].get('city', '').lower():
+                        continue
+                    lo2, la2 = ft['geometry']['coordinates']
+                    _add(events, places, seen_t, stats, m, zone_of, norm, title, la2, lo2, loc.split(',')[0][:80], ville, [(d, '' if h == '00:00' else h, '')],
+                         '', 0, 1 if re.search(r'enfant|famil|jeune public', title, re.I) else 0, _kind('', title), 'Ville d\'Illkirch-Graffenstaden')
+        except Exception as e:  # noqa: BLE001
+            print('  salle ÉCHEC', nom or url, repr(e)[:200])
+        print('  salle', nom or ville, ':', len(events) - n0, 'rendez-vous')
