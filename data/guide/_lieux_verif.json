@@ -3348,8 +3348,8 @@
     3.10682
    ],
    "vu": "2026-12-31",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (2026-12-31) : 35 rue de l'Herrengrie, Marcq-en-Barœul (guide des associations de la Ville de Marcq-en-Barœul) ; point à cette adresse",
    "au_point": "35 Rue de l'Herrengrie, Marcq-en-Barœul",
    "sig": "Danse Création|50.66681|3.10682"
   },
