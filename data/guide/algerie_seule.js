@@ -140,9 +140,9 @@ function grp(on){if(!on)return;
  var names=Object.keys(DZK).sort(function(a,b){return b.length-a.length});if(!names.length)return;var L=GL[lg()]||GL.fr;
  document.querySelectorAll('ul.res').forEach(function(u){var lis=[].filter.call(u.children,function(x){return x.tagName==='LI'&&!x.classList.contains('dzGh')});
   if(lis.length<6){u.querySelectorAll(':scope>li.dzGh').forEach(function(h){h.remove()});return}
-  var seen={};lis.forEach(function(li,i){var g=li.dataset.dzg;if(g===undefined){var m=li.querySelector('.m'),b=li.querySelector('b'),ts=[m?m.textContent.trim():'',b?b.textContent.trim():'',li.textContent.trim()],k=null;
-    for(var n=0;n<names.length&&!k;n++)for(var z=0;z<3;z++)if(ts[z].indexOf(names[n])===0){k=DZK[names[n]];break}
-    var dated=b&&/\d{1,2}[:h]\d{2}|^(lun|mar|mer|jeu|ven|sam|dim|mon|tue|wed|thu|fri|sat|sun)/i.test(b.textContent.trim())&&!/^(En continu|Ongoing|Doorlopend|Fortlaufend|En curso)/i.test(b.textContent.trim());
+  var seen={};lis.forEach(function(li,i){var g=li.dataset.dzg;if(g===undefined){var m=li.querySelector('.m'),b=li.querySelector('b'),ts=[m?m.textContent.trim():'',b?b.textContent.trim():'',li.textContent.trim()],k=null;ts.push(ts[1].replace(/^[^·]{1,25}·\s*/,''));
+    for(var n=0;n<names.length&&!k;n++)for(var z=0;z<4;z++)if(ts[z].indexOf(names[n])===0){k=DZK[names[n]];break}
+    var dated=/^(Temps fort|Highlight|Hoogtepunt|Höhepunkt|Momento)/i.test(ts[1])||b&&/\d{1,2}[:h]\d{2}|^(lun|mar|mer|jeu|ven|sam|dim|mon|tue|wed|thu|fri|sat|sun)/i.test(b.textContent.trim())&&!/^(En continu|Ongoing|Doorlopend|Fortlaufend|En curso)/i.test(b.textContent.trim());
     g=String(!dated&&k&&DZG[k]?DZG[k]:0);li.dataset.dzg=g}
    seen[g]=1;var o=String(+g*1000+i+1);if(li.style.order!==o)li.style.order=o});
   var gs=Object.keys(seen);if(gs.length<2){u.querySelectorAll(':scope>li.dzGh').forEach(function(h){h.remove()});return}
