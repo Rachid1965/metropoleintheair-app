@@ -3138,5 +3138,192 @@
     ]
    ]
   }
+ },
+ "algerie": {
+  "mois": "2026-12",
+  "C": {
+   "alger": [
+    [
+     "Hôtel El Djazaïr",
+     "24 avenue Souidani-Boudjemâa, El Mouradia",
+     "L'ancien hôtel Saint-George (1889), ses jardins et son décor mauresque, sur les hauteurs d'Alger.",
+     "The former Hotel Saint-George (1889), with its gardens and Moorish décor, on the heights of Algiers.",
+     "Het voormalige Hotel Saint-George (1889), met tuinen en Moors decor, hoog boven Algiers.",
+     "Das ehemalige Hotel Saint-George (1889) mit Gärten und maurischem Dekor auf den Höhen von Algier.",
+     "El antiguo hotel Saint-George (1889), con sus jardines y su decoración morisca, en las alturas de Argel.",
+     36.754537,
+     3.046144,
+     ""
+    ],
+    [
+     "El Aurassi",
+     "2 boulevard Frantz-Fanon, Alger-Centre",
+     "Le grand hôtel qui domine la baie, vue sur toute la ville.",
+     "The big hotel overlooking the bay, with views over the whole city.",
+     "Het grote hotel boven de baai, met uitzicht over de hele stad.",
+     "Das große Hotel über der Bucht, mit Blick über die ganze Stadt.",
+     "El gran hotel que domina la bahía, con vistas a toda la ciudad.",
+     36.776265,
+     3.051029,
+     ""
+    ],
+    [
+     "Hilton Alger",
+     "Pins Maritimes, Mohammadia",
+     "Face à la mer, à côté du Palais des expositions (SILA, foires).",
+     "Facing the sea, next to the exhibition centre (SILA, fairs).",
+     "Aan zee, naast het beurscomplex (SILA, beurzen).",
+     "Am Meer, neben dem Messegelände (SILA, Messen).",
+     "Frente al mar, junto al Palacio de Exposiciones (SILA, ferias).",
+     36.738302,
+     3.156364,
+     ""
+    ]
+   ],
+   "oranie": [
+    [
+     "Royal Hotel Oran – MGallery",
+     "1 boulevard de la Soummam, Oran",
+     "Hôtel historique du centre d'Oran, architecture des années 1920 et hammam.",
+     "Historic hotel in central Oran, 1920s architecture and a hammam.",
+     "Historisch hotel in het centrum van Oran, architectuur uit de jaren 1920 en hamam.",
+     "Historisches Hotel im Zentrum von Oran, Architektur der 1920er-Jahre und Hammam.",
+     "Hotel histórico del centro de Orán, arquitectura de los años veinte y hammam.",
+     35.703514,
+     -0.647655,
+     ""
+    ],
+    [
+     "Le Méridien Oran",
+     "Les Genêts, front de mer, Oran",
+     "Grande tour sur le front de mer, chambres avec vue sur la Méditerranée.",
+     "A tall tower on the seafront, rooms with Mediterranean views.",
+     "Hoge toren aan de zeekant, kamers met uitzicht op de Middellandse Zee.",
+     "Hoher Turm an der Uferfront, Zimmer mit Mittelmeerblick.",
+     "Gran torre en el paseo marítimo, habitaciones con vistas al Mediterráneo.",
+     35.726689,
+     -0.593468,
+     ""
+    ],
+    [
+     "Hôtel Alcazar (ex-Renaissance)",
+     "boulevard de Lalla-Setti, Tlemcen",
+     "Sur le plateau de Lalla Setti, vue sur Tlemcen, spa.",
+     "On the Lalla Setti plateau, with a view over Tlemcen and a spa.",
+     "Op het plateau van Lalla Setti, uitzicht op Tlemcen, spa.",
+     "Auf dem Plateau von Lalla Setti, Blick auf Tlemcen, Spa.",
+     "En la meseta de Lalla Setti, vistas a Tlemcen y spa.",
+     34.868125,
+     -1.318767,
+     ""
+    ]
+   ],
+   "kabylie": [
+    [
+     "Hôtel du Lac",
+     "route de la Briqueterie, Béjaïa",
+     "Grandes chambres et petit-déjeuner, base pratique pour Gouraya et le cap Carbon.",
+     "Large rooms and breakfast, a handy base for Gouraya and Cape Carbon.",
+     "Ruime kamers en ontbijt, handige uitvalsbasis voor Gouraya en Kaap Carbon.",
+     "Große Zimmer und Frühstück, praktischer Ausgangspunkt für Gouraya und Kap Carbon.",
+     "Habitaciones amplias y desayuno, buena base para Gouraya y el cabo Carbon.",
+     36.751521,
+     5.050142,
+     ""
+    ]
+   ],
+   "est": [
+    [
+     "Grand Hôtel Cirta",
+     "1 avenue Achour-Rahmani, Constantine",
+     "L'hôtel historique de Constantine, décor arabo-andalou, au centre-ville.",
+     "Constantine's historic hotel, Arab-Andalusian décor, in the city centre.",
+     "Het historische hotel van Constantine, Arabisch-Andalusisch decor, in het centrum.",
+     "Das historische Hotel von Constantine, arabisch-andalusisches Dekor, im Zentrum.",
+     "El hotel histórico de Constantina, decoración árabe-andalusí, en el centro.",
+     36.36318,
+     6.609238,
+     ""
+    ],
+    [
+     "Novotel Constantine",
+     "1 square Hadj-Ali, Constantine",
+     "Au centre, à quelques minutes à pied des ponts.",
+     "Central, a few minutes' walk from the bridges.",
+     "Centraal, op enkele minuten lopen van de bruggen.",
+     "Zentral, wenige Gehminuten von den Brücken.",
+     "En el centro, a pocos minutos a pie de los puentes.",
+     36.365472,
+     6.608043,
+     ""
+    ]
+   ],
+   "hautsplateaux": [
+    [
+     "Hôtel Kerdada",
+     "avenue de la République, Bou Saâda",
+     "Hôtel de 1912 et son grand jardin avec piscine, au cœur de Bou Saâda.",
+     "A 1912 hotel with a large garden and pool, in the heart of Bou Saâda.",
+     "Hotel uit 1912 met grote tuin en zwembad, in het hart van Bou Saâda.",
+     "Hotel von 1912 mit großem Garten und Pool im Herzen von Bou Saâda.",
+     "Hotel de 1912 con gran jardín y piscina, en el corazón de Bou Saâda.",
+     35.211183,
+     4.18399,
+     ""
+    ]
+   ],
+   "saoura": [
+    [
+     "Dar Sanasa",
+     "ksar Ouaamatent, Timimoun",
+     "Maison d'hôtes en terre, vue sur la palmeraie et les dunes ; repas sur place.",
+     "Earthen guest house with views over the palm grove and dunes; meals on site.",
+     "Gastenverblijf van leem met uitzicht op palmbos en duinen; maaltijden ter plaatse.",
+     "Gästehaus aus Lehm mit Blick auf Palmenhain und Dünen; Mahlzeiten vor Ort.",
+     "Casa de huéspedes de barro con vistas al palmeral y las dunas; comidas en el lugar.",
+     29.260512,
+     0.228592,
+     ""
+    ],
+    [
+     "Dar La Taghitoiz",
+     "22 vieux ksar, Taghit",
+     "Maison restaurée du vieux ksar, au pied des dunes ; sorties organisées par les hôtes.",
+     "A restored house in the old ksar at the foot of the dunes; outings arranged by the hosts.",
+     "Gerestaureerd huis in de oude ksar, aan de voet van de duinen; uitstapjes via de gastheren.",
+     "Restauriertes Haus im alten Ksar am Fuß der Dünen; Ausflüge mit den Gastgebern.",
+     "Casa restaurada del viejo ksar, al pie de las dunas; salidas organizadas por los anfitriones.",
+     30.917061,
+     -2.029475,
+     ""
+    ],
+    [
+     "Jnane Sidi Habri",
+     "la palmeraie, Taghit",
+     "Gîte simple dans la palmeraie, tente bédouine et cuisine locale.",
+     "Simple guest house in the palm grove, Bedouin tent and local cooking.",
+     "Eenvoudig gastenverblijf in het palmbos, bedoeïenentent en lokale keuken.",
+     "Einfache Unterkunft im Palmenhain, Beduinenzelt und lokale Küche.",
+     "Alojamiento sencillo en el palmeral, jaima beduina y cocina local.",
+     30.917061,
+     -2.029475,
+     ""
+    ]
+   ],
+   "grandsud": [
+    [
+     "Hôtel Caravansérail",
+     "route de l'Adriane, Tamanrasset",
+     "Architecture saharienne, cuisine traditionnelle ; circuits vers l'Assekrem.",
+     "Saharan architecture, traditional cooking; tours to the Assekrem.",
+     "Saharaanse architectuur, traditionele keuken; tochten naar de Assekrem.",
+     "Sahara-Architektur, traditionelle Küche; Touren zum Assekrem.",
+     "Arquitectura sahariana, cocina tradicional; circuitos al Assekrem.",
+     22.781465,
+     5.58253,
+     ""
+    ]
+   ]
+  }
  }
 }
