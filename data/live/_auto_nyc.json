@@ -1,5 +1,5 @@
 {
-"maj": "2026-12-31T23:12+00:00",
+"maj": "2026-12-31T23:16+00:00",
 "events": [
 {
 "d": "2026-12-31",
@@ -3068,6 +3068,18 @@
 "g": 0
 },
 {
+"d": "2027-05-15",
+"h": "19:00",
+"t": "Angus & Julia Stone",
+"k": "ny_cpark",
+"lieu": "Central Park SummerStage",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
 "d": "2027-05-16",
 "h": "13:35",
 "t": "Baseball : Yankees – Philadelphia Phillies",
@@ -3215,6 +3227,18 @@
 "g": 0
 },
 {
+"d": "2027-05-22",
+"h": "19:00",
+"t": "Madness / Mighty Mighty Bosstones",
+"k": "ny_cpark",
+"lieu": "Central Park SummerStage",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
 "d": "2027-05-23",
 "h": "13:35",
 "t": "Baseball : Yankees – San Francisco Giants",
@@ -3355,6 +3379,18 @@
 "t": "Baseball : Mets – New York Yankees",
 "k": "ny_citi",
 "lieu": "Citi Field",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-05-29",
+"h": "17:30",
+"t": "Odd Mob",
+"k": "ny_cpark",
+"lieu": "Central Park SummerStage",
 "ll": null,
 "type": "spec",
 "fam": 0,
