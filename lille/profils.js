@@ -30,7 +30,7 @@ var CACHE={habitant:[],touriste:['durable-w','sport','sport-w'],noctambule:['mav
 var SUB={fr:['Services, démarches, métro et bus en direct','Air, déchets, vélos, rénovation'],en:['Services, procedures, live metro and bus','Air, waste, bikes, renovation'],nl:['Diensten, aanvragen, metro en bus live','Lucht, afval, fietsen, renovatie'],de:['Dienste, Anträge, Metro und Bus live','Luft, Abfall, Räder, Sanierung'],es:['Servicios, trámites, metro y bus en directo','Aire, residuos, bicis, renovación']};
 var ICO={'maville-w':'🏛️','durable-w':'🌿'};
 function carte(id,k){var x=$(id);if(!x||x.dataset.carte)return x;var h=x.querySelector('h2');if(!h)return x;x.dataset.carte='1';x.classList.add('alg');
- var b=document.createElement('button');b.type='button';b.setAttribute('aria-expanded','false');b.innerHTML='<span>✦</span><span class="jvI" aria-hidden="true">'+ICO[id]+'</span> <b class="crT" style="color:inherit;font:inherit"></b>';h.innerHTML='';h.appendChild(b);
+ var b=document.createElement('button');b.type='button';b.setAttribute('aria-expanded','false');b.innerHTML='<span>✦</span><span class="jvI" aria-hidden="true">'+ICO[id]+'</span> <b class="crT" style="color:inherit;font:inherit"></b>';h.innerHTML='';h.appendChild(b);[h,b].forEach(function(e){e.style.setProperty('color','#f5ecd6','important');e.style.setProperty('-webkit-text-fill-color','#f5ecd6','important')});
  var d=x.querySelector('details');b.addEventListener('click',function(){var o=x.classList.toggle('ouv');b.setAttribute('aria-expanded',o);if(d&&o&&!d.open){var sm=d.querySelector('summary');if(sm)sm.click();else d.open=true}});
  titres();return x}
 function titres(){var l=lg(),c=get(KC),n=c&&get()==='habitant'?nomC(c):'';
