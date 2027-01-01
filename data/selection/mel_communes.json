@@ -103,10 +103,24 @@
     "de": "Trattoria: Pizza, Pasta und italienische Cocktails, nahe Stade Pierre-Mauroy und Metro Lezennes.",
     "es": "Trattoria: pizzas, pasta y cócteles italianos, junto al estadio Pierre-Mauroy y el metro Lezennes."
    }
+  ],
+  "capinghem": [
+   {
+    "type": "resto",
+    "n": "La Marmite de Pierrot",
+    "a": "93 rue Poincaré",
+    "lat": 50.644744,
+    "lon": 2.967476,
+    "fr": "Institution du Nord : potjevleesch, andouillette, filet au maroilles, tarte au maroilles. Saluée par le Gault&Millau.",
+    "en": "A Nord institution: potjevleesch, andouillette, beef fillet with maroilles, maroilles tart. Praised by Gault&Millau.",
+    "nl": "Een instituut in het Noorden: potjevleesch, andouillette, ossenhaas met maroilles, maroillestaart. Geprezen door Gault&Millau.",
+    "de": "Eine Institution im Norden: Potjevleesch, Andouillette, Rinderfilet mit Maroilles, Maroilles-Tarte. Von Gault&Millau gelobt.",
+    "es": "Una institución del Norte: potjevleesch, andouillette, solomillo al maroilles, tarta de maroilles. Elogiado por Gault&Millau."
+   }
   ]
  },
  "communes_sans_adresse": {
-  "labassee": "aucune adresse qui atteint 4,3/5 (2/01/2027) : communes voisines",
+  "labassee": "aucune adresse au seuil (2/01/2027) : communes voisines",
   "haubourdin": "meilleure adresse trouvée ≈ 4,2/5 (La P'tite Auberge, 8,4/10 sur 313 avis) : sous le seuil, communes voisines ; à revoir"
  }
 }
