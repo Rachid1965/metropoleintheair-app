@@ -25939,8 +25939,8 @@
     -3.688197
    ],
    "vu": "2027-01-01",
-   "etat": "à vérifier",
-   "raison": "introuvable dans OpenStreetMap",
+   "etat": "ok",
+   "raison": "vérifié à la main (2027-01-01) : départ calle de Concha Espina, à côté du stade Santiago Bernabéu (esmadrid.com) ; point au bord du stade",
    "au_point": "Bernabéu, Acceso Parking, Madrid",
    "sig": "Départ de la San Silvestre Vallecana (calle de Concha Espina, près du Bernabéu)|40.45304|-3.68820"
   },
