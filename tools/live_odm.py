@@ -27,7 +27,7 @@ SOURCES['madrid'] = {'urls': ['https://datos.madrid.es/egob/catalogo/206974-0-ag
                                 'https://datos.madrid.es/egob/catalogo/300107-0-agenda-actividades-eventos.json'],
                        'label': 'Ayuntamiento de Madrid – datos.madrid.es (agenda open data, réutilisation avec mention de la source)'}  # 27/12/2026, édition cachée
 SOURCES['barcelone'] = {'url': 'https://analisi.transparenciacatalunya.cat/resource/rhpv-yr4f.json',
-                          'label': "Generalitat de Catalunya – Agenda cultural (dades obertes, analisi.transparenciacatalunya.cat)"}  # 27/12/2026, édition cachée ; Open Data BCN refuse les robots GitHub (403)
+                          'label': "Generalitat de Catalunya – Agenda cultural (dades obertes, analisi.transparenciacatalunya.cat) ; agenda du Jamboree"}  # 27/12/2026, édition cachée ; Open Data BCN refuse les robots GitHub (403)
 SOURCES['strasbourg'] = {'label': "Agendas des salles (Zénith de Strasbourg, Le Point d'Eau, Ville d'Illkirch-Graffenstaden)"}  # 1/01/2027, accord de Christophe
 SOURCES['montpellier'] = {'label': "Agenda de l'Opéra Orchestre national Montpellier"}  # 1/01/2027, accord de Christophe
 SOURCES['toulouse'] = {'label': 'Agenda du Théâtre Sorano'}  # 1/01/2027, accord de Christophe
@@ -196,6 +196,7 @@ def rows(slug, m, events, places, seen_t, stats, today, horizon, zone_of, norm, 
         _salles_fr(slug, m, events, places, seen_t, stats, today, horizon, zone_of, norm, tz)
     elif slug == 'barcelone':
         _catalunya(src, m, events, places, seen_t, stats, today, horizon, zone_of, norm)
+        _salles_fr(slug, m, events, places, seen_t, stats, today, horizon, zone_of, norm, tz)
     elif slug == 'madrid':
         _madrid(src, m, events, places, seen_t, stats, today, horizon, zone_of, norm)
     elif slug in ('gand', 'anvers'):
@@ -732,8 +733,9 @@ SALLES_FR['nantes'] = [('tribe', 'https://www.theatre100noms.com', 'Théâtre 10
 SALLES_FR['nantesv'] = SALLES_FR['nantes']
 SALLES_FR['bordeaux'] = [('ical', 'https://www.mairie-begles.fr/events.ics', '', 'Bègles', None, None)]
 SALLES_FR['bordeauxv'] = SALLES_FR['bordeaux']
+SALLES_FR['barcelone'] = [('tribe', 'https://www.jamboreejazz.com', 'Jamboree', 'Barcelona', 41.379722, 2.175242)]  # coordonnées OpenStreetMap (Nominatim, 17 Plaça Reial)
 # 1/01/2027 (tâche planifiée de recherche des sources, Christophe) : concerts donnés ailleurs que dans la salle écartés (adresse du lieu de l'événement)
-TRIBE_ADR = {'https://www.sunset-sunside.com': r'lombards|sunset|sunside', 'https://www.lanouvelleseine.com': r'montebello|nouvelle seine|salle non nomm'}
+TRIBE_ADR = {'https://www.jamboreejazz.com': r'jamboree|pla[cç]a reial', 'https://www.sunset-sunside.com': r'lombards|sunset|sunside', 'https://www.lanouvelleseine.com': r'montebello|nouvelle seine|salle non nomm'}
 ICAL_WHO = {'https://www.mairie-begles.fr/events.ics': 'Ville de Bègles'}
 # Opéra Orchestre national Montpellier : salle déduite du texte de la fiche ; fiche sans salle reconnue (concerts hors les murs) laissée de côté.
 OONM_SALLES = [(r'corum|salle pasteur|op[ée]ra berlioz', 'Le Corum (Opéra Berlioz)', 43.613174, 3.882159),
@@ -794,7 +796,7 @@ def _salles_fr(slug, m, events, places, seen_t, stats, today, horizon, zone_of, 
                     for e in J.get('events', []):
                         title = _txt(e.get('title') or '').strip()
                         v = e.get('venue') if isinstance(e.get('venue'), dict) else {}
-                        if TRIBE_ADR.get(url) and v.get('address') and not re.search(TRIBE_ADR[url], _s(v.get('address')) + ' ' + _s(v.get('venue')), re.I):
+                        if TRIBE_ADR.get(url) and (v.get('address') or v.get('venue')) and not re.search(TRIBE_ADR[url], _s(v.get('address')) + ' ' + _s(v.get('venue')), re.I):
                             continue  # concert donné dans une autre salle : laissé de côté
                         d0, h0, d1 = e['start_date'][:10], e['start_date'][11:16], e['end_date'][:10]
                         if e.get('all_day') or h0 == '00:00':
