@@ -347,6 +347,84 @@
     "de": "Familienpizzeria, bei Einheimischen beliebt: großzügige Pizzen, herzlicher Empfang.",
     "es": "Pizzería familiar apreciada por los vecinos: pizzas generosas, trato cálido."
    }
+  ],
+  "hem": [
+   {
+    "type": "resto",
+    "n": "L'Étable de Hem",
+    "a": "36 rue Braquaval",
+    "lat": 50.661511,
+    "lon": 3.20388,
+    "fr": "Estaminet 100 % fait maison dans l'ancienne étable d'une ferme : carbonnade, welsh, frites maison. Réservation conseillée.",
+    "en": "100% home-made estaminet in a former farm stable: carbonnade, welsh rarebit, home-made fries. Booking advised.",
+    "nl": "Estaminet, volledig huisgemaakt, in een oude boerderijstal: stoofvlees, welsh, huisgemaakte frieten. Reserveren aanbevolen.",
+    "de": "Estaminet, komplett hausgemacht, in einem alten Bauernhofstall: Carbonnade, Welsh, hausgemachte Pommes. Reservierung empfohlen.",
+    "es": "Estaminet 100 % casero en el antiguo establo de una granja: carbonada, welsh, patatas caseras. Se aconseja reservar."
+   },
+   {
+    "type": "resto",
+    "n": "Les Cancans",
+    "a": "3 rue du Général-Leclerc",
+    "lat": 50.652931,
+    "lon": 3.186322,
+    "fr": "Restaurant et bar convivial : cuisine française traditionnelle, en famille ou entre amis.",
+    "en": "Friendly restaurant and bar: traditional French cooking, for families or friends.",
+    "nl": "Gezellig restaurant en bar: traditionele Franse keuken, met familie of vrienden.",
+    "de": "Geselliges Restaurant mit Bar: traditionelle französische Küche, für Familien oder Freunde.",
+    "es": "Restaurante y bar acogedor: cocina francesa tradicional, en familia o con amigos."
+   },
+   {
+    "type": "resto",
+    "n": "L'Auberge d'Hempempont",
+    "a": "5 rue de Croix",
+    "lat": 50.654757,
+    "lon": 3.17287,
+    "fr": "Auberge traditionnelle avec terrasse ombragée : moules, plats de bistrot. Réservation conseillée.",
+    "en": "Traditional inn with a shaded terrace: mussels, bistro dishes. Booking advised.",
+    "nl": "Traditionele herberg met beschaduwd terras: mosselen, bistrogerechten. Reserveren aanbevolen.",
+    "de": "Traditionelles Gasthaus mit schattiger Terrasse: Muscheln, Bistrogerichte. Reservierung empfohlen.",
+    "es": "Posada tradicional con terraza a la sombra: mejillones, platos de bistró. Se aconseja reservar."
+   }
+  ],
+  "halluin": [
+   {
+    "type": "resto",
+    "n": "Le Hurlevent",
+    "a": "812 route de Linselles",
+    "lat": 50.768153,
+    "lon": 3.102985,
+    "fr": "Table de campagne renommée : cuisine de marché renouvelée chaque jour, foie gras maison, gibier en saison, terrasse.",
+    "en": "Renowned country restaurant: market cooking changing daily, home-made foie gras, game in season, terrace.",
+    "nl": "Bekend landelijk restaurant: dagelijks wisselende marktkeuken, huisgemaakte foie gras, wild in het seizoen, terras.",
+    "de": "Bekanntes Landrestaurant: täglich wechselnde Marktküche, hausgemachte Foie gras, Wild in der Saison, Terrasse.",
+    "es": "Reconocido restaurante de campo: cocina de mercado que cambia cada día, foie gras casero, caza en temporada, terraza."
+   },
+   {
+    "type": "resto",
+    "n": "L'Estaminet de la Ferme du Mont Saint-Jean",
+    "a": "7 chemin d'Eau",
+    "lat": 50.773303,
+    "lon": 3.101355,
+    "fr": "Estaminet flamand dans une ferme à cour carrée : plats du terroir, terrasse ombragée, parc animalier à côté.",
+    "en": "Flemish estaminet in a square-courtyard farm: local dishes, shaded terrace, animal park next door.",
+    "nl": "Vlaams estaminet in een vierkantshoeve: streekgerechten, beschaduwd terras, dierenpark ernaast.",
+    "de": "Flämisches Estaminet in einem Vierkanthof: regionale Gerichte, schattige Terrasse, Tierpark nebenan.",
+    "es": "Estaminet flamenco en una granja de patio cuadrado: platos del terruño, terraza a la sombra, parque de animales al lado."
+   }
+  ],
+  "ronchin": [
+   {
+    "type": "resto",
+    "n": "Leocorno",
+    "a": "1 rue Jules-Verne",
+    "lat": 50.60968,
+    "lon": 3.107773,
+    "fr": "Restaurant italien familial : pâtes, pizzas, polpette et tiramisu maison.",
+    "en": "Family-run Italian restaurant: pasta, pizza, home-made polpette and tiramisu.",
+    "nl": "Italiaans familierestaurant: pasta, pizza, huisgemaakte polpette en tiramisu.",
+    "de": "Italienisches Familienrestaurant: Pasta, Pizza, hausgemachte Polpette und Tiramisu.",
+    "es": "Restaurante italiano familiar: pasta, pizzas, polpette y tiramisú caseros."
+   }
   ]
  },
  "communes_sans_adresse": {
