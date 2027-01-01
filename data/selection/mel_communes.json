@@ -425,6 +425,34 @@
     "de": "Italienisches Familienrestaurant: Pasta, Pizza, hausgemachte Polpette und Tiramisu.",
     "es": "Restaurante italiano familiar: pasta, pizzas, polpette y tiramisú caseros."
    }
+  ],
+  "wasquehal": [
+   {
+    "type": "resto",
+    "n": "Bienheureux",
+    "a": "35 avenue de la Marne",
+    "lat": 50.689072,
+    "lon": 3.124966,
+    "fr": "Cuisine moderne sélectionnée au Guide Michelin : menu plus simple le midi, menu dégustation le soir.",
+    "en": "Modern cooking listed in the Michelin Guide: simpler lunch menu, tasting menu in the evening.",
+    "nl": "Moderne keuken, opgenomen in de Michelingids: eenvoudiger lunchmenu, proefmenu 's avonds.",
+    "de": "Moderne Küche, im Guide Michelin gelistet: einfacheres Mittagsmenü, Degustationsmenü am Abend.",
+    "es": "Cocina moderna seleccionada en la Guía Michelin: menú más sencillo a mediodía, menú degustación por la noche."
+   }
+  ],
+  "monsenbaroeul": [
+   {
+    "type": "resto",
+    "n": "Le Méditerranéen",
+    "a": "56 bis avenue Robert-Schuman",
+    "lat": 50.641917,
+    "lon": 3.108583,
+    "fr": "Restaurant de cuisine méditerranéenne très apprécié des Monsois, accueil chaleureux.",
+    "en": "Mediterranean restaurant much loved by locals, warm welcome.",
+    "nl": "Mediterraans restaurant, geliefd bij de inwoners, hartelijk onthaal.",
+    "de": "Mediterranes Restaurant, bei Einheimischen sehr beliebt, herzlicher Empfang.",
+    "es": "Restaurante mediterráneo muy apreciado por los vecinos, trato cálido."
+   }
   ]
  },
  "communes_sans_adresse": {
