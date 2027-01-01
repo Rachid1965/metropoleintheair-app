@@ -11,7 +11,7 @@ def sonde(s):
     if s.startswith('ics:'):  # 1/01/2027 : événements à venir d'un flux iCal (date, titre, LOCATION)
         import re
         try:
-            st, ct, b = get(s[4:])
+            with urllib.request.urlopen(urllib.request.Request(s[4:], headers=UA), timeout=90) as r: b = r.read().decode('utf-8', 'replace')
             b = re.sub(r'\r?\n[ \t]', '', b); n = 0
             for v in b.split('BEGIN:VEVENT')[1:]:
                 f = {}
