@@ -1039,6 +1039,48 @@
     "de": "Französisches Bistro mit hausgemachten saisonalen Gerichten.",
     "es": "Bistró francés con platos caseros de temporada."
    }
+  ],
+  "premesques": [
+   {
+    "type": "resto",
+    "n": "La Terrasse de Prémesques",
+    "a": "rue de Prémesques",
+    "lat": 50.649562,
+    "lon": 2.946337,
+    "fr": "Brasserie : cuisine française traditionnelle et généreuse.",
+    "en": "Brasserie: generous traditional French cooking.",
+    "nl": "Brasserie: royale traditionele Franse keuken.",
+    "de": "Brasserie: großzügige traditionelle französische Küche.",
+    "es": "Brasserie: cocina francesa tradicional y generosa."
+   }
+  ],
+  "sainghinenweppes": [
+   {
+    "type": "resto",
+    "n": "Les Trois Toqués",
+    "a": "45 rue du Capitaine-Lheureux",
+    "lat": 50.56099,
+    "lon": 2.901501,
+    "fr": "Bistrot de cuisine française, plats de saison faits maison.",
+    "en": "French bistro with home-made seasonal dishes.",
+    "nl": "Franse bistro met huisgemaakte seizoensgerechten.",
+    "de": "Französisches Bistro mit hausgemachten saisonalen Gerichten.",
+    "es": "Bistró francés con platos caseros de temporada."
+   }
+  ],
+  "fromelles": [
+   {
+    "type": "resto",
+    "n": "Le Bistrot Dit Vin",
+    "a": "24 rue de l'Église",
+    "lat": 50.607618,
+    "lon": 2.853811,
+    "fr": "Bistrot de cuisine française, plats de saison faits maison.",
+    "en": "French bistro with home-made seasonal dishes.",
+    "nl": "Franse bistro met huisgemaakte seizoensgerechten.",
+    "de": "Französisches Bistro mit hausgemachten saisonalen Gerichten.",
+    "es": "Bistró francés con platos caseros de temporada."
+   }
   ]
  },
  "communes_sans_adresse": {
@@ -1052,6 +1094,15 @@
   "sainghinenmelantois": "aucune adresse au seuil (2/01/2027) : communes voisines",
   "forestsurmarque": "aucune adresse au seuil (2/01/2027) : communes voisines",
   "templemars": "aucune adresse au seuil (2/01/2027) : communes voisines",
-  "anstaing": "aucune adresse au seuil (2/01/2027) : communes voisines"
+  "anstaing": "aucune adresse au seuil (2/01/2027) : communes voisines",
+  "tressin": "aucune adresse au seuil (2/01/2027) : communes voisines",
+  "frelinghien": "aucune adresse au seuil (2/01/2027) : communes voisines",
+  "bousbecque": "aucune adresse au seuil (2/01/2027) : communes voisines",
+  "wervicqsud": "aucune adresse au seuil (2/01/2027) : communes voisines",
+  "chereng": "aucune adresse au seuil (2/01/2027) : communes voisines",
+  "toufflers": "aucune adresse au seuil (2/01/2027) : communes voisines",
+  "willems": "aucune adresse au seuil (2/01/2027) : communes voisines",
+  "lannoy": "aucune adresse au seuil (2/01/2027) : communes voisines",
+  "marquillies": "aucune adresse au seuil (2/01/2027) : communes voisines"
  }
 }
