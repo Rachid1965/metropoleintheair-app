@@ -1,0 +1,24 @@
+{
+ "plafond_usd": 105,
+ "difficulte": 16,
+ "longueur_max": 600,
+ "par_heure": 20,
+ "par_jour": 60,
+ "total_par_jour": 3000,
+ "modeles": {
+  "simple":   {"id": "claude-haiku-5-5",  "max_tokens": 500,  "prix_entree": 0.10, "prix_sortie": 0.50},
+  "complexe": {"id": "claude-sonnet-5-5", "max_tokens": 1400, "prix_entree": 2.0,  "prix_sortie": 10.0}
+ },
+ "villes": {
+  "dunkerque": {
+   "actif": true,
+   "nom": "Dunkerque",
+   "app": "DunkerqueInTheAir",
+   "agenda": "https://app.metropoleintheair.com/data/live/dunkerque.json",
+   "selection": "https://app.metropoleintheair.com/data/selection/dunkerque.json",
+   "exclure": "aide aux devoirs|formation professionnelle|conseil municipal|don du sang|\\bG ?I\\W*$",
+   "jours": 10,
+   "max_evenements": 220
+  }
+ }
+}
