@@ -294,6 +294,18 @@
     "nl": "Franse keuken van chef Christophe Scherpereel, aan de Deûle. Geprezen door Gault&Millau.",
     "de": "Französische Küche von Küchenchef Christophe Scherpereel an der Deûle. Von Gault&Millau gelobt.",
     "es": "Cocina francesa del chef Christophe Scherpereel, a orillas del Deûle. Elogiado por Gault&Millau."
+   },
+   {
+    "type": "resto",
+    "n": "La Table du Colysée",
+    "a": "201 avenue du Colysée",
+    "lat": 50.6391714,
+    "lon": 3.0352272,
+    "fr": "Cuisine française traditionnelle dans un cadre élégant, saluée par le Gault&Millau.",
+    "en": "Traditional French cooking in an elegant setting, praised by Gault&Millau.",
+    "nl": "Traditionele Franse keuken in een elegant kader, geprezen door Gault&Millau.",
+    "de": "Traditionelle französische Küche in elegantem Rahmen, von Gault&Millau gelobt.",
+    "es": "Cocina francesa tradicional en un entorno elegante, elogiada por Gault&Millau."
    }
   ],
   "armentieres": [
