@@ -43,7 +43,7 @@ function ranger(p){
  (CACHE[p]||[]).forEach(function(id){var e=$(id);if(e)e.classList.add('ptHide')});
  var g=$('itaBas'),mv=carte('maville-w'),du=carte('durable-w');if(!g||!mv||!du)return;
  if(p==='habitant'){g.insertBefore(du,g.firstChild);g.insertBefore(mv,g.firstChild)}else{g.appendChild(mv);g.appendChild(du)}}
-function mode(m){var b=document.querySelector('#jn .t[data-v="'+m+'"]');if(!b)return false;if(b.getAttribute('aria-pressed')!=='true')b.click();return true}
+function mode(m){var b=document.querySelector('#jn .t[data-v="'+m+'"]');if(!b)return false;if(b.getAttribute('aria-pressed')!=='true'){var j=$('jn'),st=function(e){e.stopPropagation()};/* le clic ne doit pas remonter jusqu'au choix de métropole (#mets), qui masquerait toutes les rubriques */if(j)j.addEventListener('click',st);b.click();if(j)j.removeEventListener('click',st)}return true}
 function nomMaVille(){titres()}
 function commune(c){var b=document.querySelector('#cities button[data-c="'+c+'"]');if(b&&b.getAttribute('aria-pressed')!=='true')b.click()}
 function appliquer(p,choix){var n=0;(function t(){if((!mode(p==='noctambule'?'nuit':'jour')||!$('itaBas'))&&n++<30)return setTimeout(t,200);ranger(p);nomMaVille();
