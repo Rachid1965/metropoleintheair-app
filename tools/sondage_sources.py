@@ -35,6 +35,13 @@ def sonde(s):
         except Exception as e:
             print('LD', s[3:], '| ERREUR', repr(e)[:200], flush=True)
         return
+    if s.startswith('head:'):  # 1/01/2027 : en-têtes d'une adresse (droit d'affichage dans un cadre, etc.)
+        try:
+            with urllib.request.urlopen(urllib.request.Request(s[5:], headers=UA), timeout=15) as r:
+                print('HEAD', s[5:], '|', r.status, '|', ' ; '.join(k + '=' + v[:300] for k, v in r.headers.items()), flush=True)
+        except Exception as e:
+            print('HEAD', s[5:], '| ERREUR', repr(e)[:200], flush=True)
+        return
     if s.startswith('dump:'):  # 1/01/2027 : affiche le début de la réponse d'une adresse précise (inspection d'une piste)
         try:
             st, ct, b = get(s[5:])
