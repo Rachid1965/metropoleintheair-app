@@ -321,6 +321,32 @@
     "de": "Traditionelles Bistro am Hauptplatz, neu interpretierte Familienrezepte. Bib Gourmand im Guide Michelin.",
     "es": "Bistró tradicional en la plaza mayor, recetas familiares revisitadas. Bib Gourmand en la Guía Michelin."
    }
+  ],
+  "wattrelos": [
+   {
+    "type": "resto",
+    "n": "Chez LuGianni",
+    "a": "161 rue Carnot",
+    "lat": 50.697672,
+    "lon": 3.206204,
+    "fr": "Pizzeria de quartier : pizzas artisanales, sur place ou à emporter.",
+    "en": "Neighbourhood pizzeria: handmade pizzas, eat in or take away.",
+    "nl": "Buurtpizzeria: ambachtelijke pizza's, ter plaatse of om mee te nemen.",
+    "de": "Pizzeria im Viertel: handgemachte Pizzen, vor Ort oder zum Mitnehmen.",
+    "es": "Pizzería de barrio: pizzas artesanas, para tomar allí o para llevar."
+   },
+   {
+    "type": "resto",
+    "n": "El Pino",
+    "a": "265 rue Jules-Guesde",
+    "lat": 50.711841,
+    "lon": 3.234214,
+    "fr": "Pizzeria familiale appréciée des Wattrelosiens : pizzas généreuses, accueil chaleureux.",
+    "en": "Family pizzeria popular with locals: generous pizzas, warm welcome.",
+    "nl": "Familiepizzeria geliefd bij de inwoners: royale pizza's, hartelijk onthaal.",
+    "de": "Familienpizzeria, bei Einheimischen beliebt: großzügige Pizzen, herzlicher Empfang.",
+    "es": "Pizzería familiar apreciada por los vecinos: pizzas generosas, trato cálido."
+   }
   ]
  },
  "communes_sans_adresse": {
