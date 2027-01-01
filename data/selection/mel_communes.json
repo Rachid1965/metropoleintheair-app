@@ -464,6 +464,18 @@
     "nl": "Mediterraans restaurant, geliefd bij de inwoners, hartelijk onthaal.",
     "de": "Mediterranes Restaurant, bei Einheimischen sehr beliebt, herzlicher Empfang.",
     "es": "Restaurante mediterráneo muy apreciado por los vecinos, trato cálido."
+   },
+   {
+    "type": "resto",
+    "n": "Le Fort de Mons",
+    "a": "4 rue de Normandie",
+    "lat": 50.644535,
+    "lon": 3.1195419,
+    "fr": "Restaurant installé dans l'ancien fort militaire de Mons-en-Barœul, cadre calme et original, à deux pas du métro Fort de Mons.",
+    "en": "Restaurant set in the former military fort of Mons-en-Barœul, a quiet and unusual setting near Fort de Mons metro.",
+    "nl": "Restaurant in het voormalige militaire fort van Mons-en-Barœul, rustig en origineel kader, vlak bij metro Fort de Mons.",
+    "de": "Restaurant im ehemaligen Militärfort von Mons-en-Barœul, ruhiger und origineller Rahmen, nahe der Metro Fort de Mons.",
+    "es": "Restaurante en el antiguo fuerte militar de Mons-en-Barœul, entorno tranquilo y original, junto al metro Fort de Mons."
    }
   ],
   "wattignies": [
