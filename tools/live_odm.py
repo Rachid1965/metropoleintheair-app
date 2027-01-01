@@ -32,6 +32,10 @@ SOURCES['strasbourg'] = {'label': "Agendas des salles (Zénith de Strasbourg, Le
 SOURCES['montpellier'] = {'label': "Agenda de l'Opéra Orchestre national Montpellier"}  # 1/01/2027, accord de Christophe
 SOURCES['toulouse'] = {'label': 'Agenda du Théâtre Sorano'}  # 1/01/2027, accord de Christophe
 SOURCES['marseille'] = {'label': 'Agenda du Molotov'}  # 1/01/2027, accord de Christophe
+SOURCES['lille'] = {'label': 'Agenda du Théâtre Sébastopol'}  # 1/01/2027, tâche planifiée (demande de Christophe)
+SOURCES['mel'] = SOURCES['lille']
+SOURCES['paris'] = {'label': 'Agendas des salles (Sunset-Sunside, La Nouvelle Seine, Badaboum)'}  # 1/01/2027
+SOURCES['parisv'] = SOURCES['paris']
 SOURCES['nantesv'] = SOURCES['nantes']
 SOURCES['bordeauxv'] = SOURCES['bordeaux']  # appli BordeauxInTheAir (23/12/2026)  # appli NantesInTheAir (22/12/2026)
 SKIP = re.compile(r'\bmesses?\b|pri[eè]re|\bcours de\b|cours hebdo|permanence|r[ée]union d.information|conseil (municipal|m[ée]tropolitain)|'
@@ -183,7 +187,9 @@ def rows(slug, m, events, places, seen_t, stats, today, horizon, zone_of, norm, 
             _add(events, places, seen_t, stats, m, zone_of, norm, title, float(ll['lat']), float(ll['lon']),
                  r.get('location_name') or '', r.get('location_city') or 'Bordeaux', out, price, fr, fam, _kind(kw, title),
                  'Bordeaux Métropole' + (' – ' + _s(r['originagenda_title']) if r.get('originagenda_title') else ''))
-    elif slug == 'nice':
+    if slug in ('nantes', 'nantesv', 'bordeaux', 'bordeauxv', 'lille', 'mel', 'paris', 'parisv'):
+        _salles_fr(slug, m, events, places, seen_t, stats, today, horizon, zone_of, norm, tz)
+    if slug == 'nice':
         _nice(src, m, events, places, seen_t, stats, today, horizon, zone_of, norm)
         _salles_fr(slug, m, events, places, seen_t, stats, today, horizon, zone_of, norm, tz)
     elif slug in ('strasbourg', 'montpellier', 'toulouse', 'marseille'):
@@ -714,6 +720,21 @@ SALLES_FR = {
     'toulouse': [('ical_salle', 'https://www.theatre-sorano.fr/?ical=1', 'Théâtre Sorano', 'Toulouse', 43.593792, 1.449159)],
     'marseille': [('ical_salle', 'https://www.lemolotov.com/?ical=1', 'Le Molotov', 'Marseille', 43.292708, 5.383167)],
 }
+# 1/01/2027 vers 2 h (tâche planifiée de recherche des sources automatiques, demande de Christophe) ; coordonnées par la Base Adresse Nationale
+# (geocode.yml, contrôlées avec OpenStreetMap). Théâtre Sébastopol et Badaboum : dates lues dans les fiches schema.org de chaque spectacle.
+SALLES_FR['lille'] = [('wp_ld', 'https://www.theatre-sebastopol.fr/wp-json/wp/v2/event_listing', 'Théâtre Sébastopol', 'Lille', 50.628856, 3.058945)]
+SALLES_FR['mel'] = SALLES_FR['lille']
+SALLES_FR['paris'] = [('tribe', 'https://www.sunset-sunside.com', 'Sunset-Sunside', 'Paris', 48.859865, 2.347731),
+                      ('tribe', 'https://www.lanouvelleseine.com', 'La Nouvelle Seine', 'Paris', 48.851482, 2.349954),
+                      ('wp_ld', 'https://www.badaboum.paris/wp-json/wp/v2/evenement', 'Badaboum', 'Paris', 48.853582, 2.375688)]
+SALLES_FR['parisv'] = SALLES_FR['paris']
+SALLES_FR['nantes'] = [('tribe', 'https://www.theatre100noms.com', 'Théâtre 100 Noms', 'Nantes', 47.200629, -1.573706)]
+SALLES_FR['nantesv'] = SALLES_FR['nantes']
+SALLES_FR['bordeaux'] = [('ical', 'https://www.mairie-begles.fr/events.ics', '', 'Bègles', None, None)]
+SALLES_FR['bordeauxv'] = SALLES_FR['bordeaux']
+# 1/01/2027 (tâche planifiée de recherche des sources, Christophe) : concerts donnés ailleurs que dans la salle écartés (adresse du lieu de l'événement)
+TRIBE_ADR = {'https://www.sunset-sunside.com': r'lombards|sunset|sunside', 'https://www.lanouvelleseine.com': r'montebello|nouvelle seine|salle non nomm'}
+ICAL_WHO = {'https://www.mairie-begles.fr/events.ics': 'Ville de Bègles'}
 # Opéra Orchestre national Montpellier : salle déduite du texte de la fiche ; fiche sans salle reconnue (concerts hors les murs) laissée de côté.
 OONM_SALLES = [(r'corum|salle pasteur|op[ée]ra berlioz', 'Le Corum (Opéra Berlioz)', 43.613174, 3.882159),
                (r'op[ée]ra com[ée]die|salle moli[èe]re', 'Opéra Comédie', 43.607846, 3.878727)]
@@ -772,6 +793,9 @@ def _salles_fr(slug, m, events, places, seen_t, stats, today, horizon, zone_of, 
                     J = _get(u)
                     for e in J.get('events', []):
                         title = _txt(e.get('title') or '').strip()
+                        v = e.get('venue') if isinstance(e.get('venue'), dict) else {}
+                        if TRIBE_ADR.get(url) and v.get('address') and not re.search(TRIBE_ADR[url], _s(v.get('address')) + ' ' + _s(v.get('venue')), re.I):
+                            continue  # concert donné dans une autre salle : laissé de côté
                         d0, h0, d1 = e['start_date'][:10], e['start_date'][11:16], e['end_date'][:10]
                         if e.get('all_day') or h0 == '00:00':
                             h0 = ''
@@ -807,6 +831,42 @@ def _salles_fr(slug, m, events, places, seen_t, stats, today, horizon, zone_of, 
                                  1 if re.search(r'enfant|famil|jeune public|junior', title, re.I) else 0, _kind('', title), 'Opéra Orchestre national Montpellier')
                     if len(data) < 100:
                         break
+            elif kind == 'wp_ld':
+                import os
+                cpath = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data', 'live', '_salles_cache.json')
+                try:
+                    cache = json.load(open(cpath, encoding='utf-8'))
+                except Exception:  # noqa: BLE001
+                    cache = {}
+                now = time.time()
+                liens = []
+                for page in range(1, 4):
+                    data = _get(url + ('&' if '?' in url else '?') + 'per_page=100&_fields=link&page=%d' % page)
+                    if not data:
+                        break
+                    liens += [x['link'] for x in data if x.get('link')]
+                    if len(data) < 100:
+                        break
+                for u in liens[:200]:
+                    c = cache.get(u)
+                    if not c or now - c.get('t', 0) > 3 * 86400:
+                        try:
+                            c = {'t': now, 'rows': [{'name': o.get('name'), 'startDate': o.get('startDate'), 'status': o.get('eventStatus', '')} for o in _ld_events(_html(u))]}
+                        except Exception as e:  # noqa: BLE001
+                            print('  fiche', u, repr(e)[:120])
+                            c = c or {'t': now, 'rows': []}
+                        cache[u] = c
+                    for o in c['rows']:
+                        title = _txt(html.unescape(str(o.get('name') or ''))).strip()
+                        sd = str(o.get('startDate') or '')
+                        if not title or SKIP.search(title) or re.search(r'Cancel|Postpon|Rescheduled', str(o.get('status'))) or not re.match(r'\d{4}-\d\d-\d\d', sd):
+                            continue
+                        if today.isoformat() <= sd[:10] <= horizon.isoformat():
+                            hm = sd[11:16] if re.match(r'\d\d:\d\d', sd[11:16]) else ''
+                            _add(events, places, seen_t, stats, m, zone_of, norm, title, la, lo, nom, ville, [(sd[:10], '' if hm == '00:00' else hm, '')], '', 0,
+                                 1 if re.search(r'enfant|famil|jeune public', title, re.I) else 0, _kind('', title), nom)
+                cache = {k: v for k, v in cache.items() if now - v.get('t', 0) < 30 * 86400}
+                json.dump(cache, open(cpath, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
             elif kind == 'ical_salle':
                 req = urllib.request.Request(url, headers={'User-Agent': 'MetropoleInTheAir (contact@metropoleintheair.com)'})
                 txt = re.sub(r'\r?\n[ \t]', '', urllib.request.urlopen(req, timeout=60).read().decode('utf-8', 'replace'))
@@ -851,7 +911,7 @@ def _salles_fr(slug, m, events, places, seen_t, stats, today, horizon, zone_of, 
                         continue
                     lo2, la2 = ft['geometry']['coordinates']
                     _add(events, places, seen_t, stats, m, zone_of, norm, title, la2, lo2, loc.split(',')[0][:80], ville, [(d, '' if h == '00:00' else h, '')],
-                         '', 0, 1 if re.search(r'enfant|famil|jeune public', title, re.I) else 0, _kind('', title), 'Ville d\'Illkirch-Graffenstaden')
+                         '', 0, 1 if re.search(r'enfant|famil|jeune public', title, re.I) else 0, _kind('', title), ICAL_WHO.get(url, 'Ville d\'Illkirch-Graffenstaden'))
         except Exception as e:  # noqa: BLE001
             print('  salle ÉCHEC', nom or url, repr(e)[:200])
         print('  salle', nom or ville, ':', len(events) - n0, 'rendez-vous')
