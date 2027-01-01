@@ -8,6 +8,23 @@ def get(u):
     with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=8) as r: return r.status, r.headers.get('content-type', ''), r.read(400000).decode('utf-8', 'replace')
 SITES = [x.strip() for x in os.environ.get('SITES', '').split(',') if x.strip()]
 def sonde(s):
+    if s.startswith('ics:'):  # 1/01/2027 : événements à venir d'un flux iCal (date, titre, LOCATION)
+        import re
+        try:
+            st, ct, b = get(s[4:])
+            b = re.sub(r'\r?\n[ \t]', '', b); n = 0
+            for v in b.split('BEGIN:VEVENT')[1:]:
+                f = {}
+                for l in v.splitlines():
+                    if ':' in l: k, x = l.split(':', 1); f.setdefault(k.split(';')[0], x)
+                d = f.get('DTSTART', '')[:8]
+                if d >= AUJ.replace('-', ''):
+                    n += 1
+                    if n <= 12: print('ICS', d, '|', f.get('SUMMARY', '')[:60], '|', f.get('LOCATION', '')[:80], '|', f.get('X-APPLE-STRUCTURED-LOCATION', '')[:60], flush=True)
+            print('ICS', s[4:], '| à venir :', n, flush=True)
+        except Exception as e:
+            print('ICS', s[4:], '| ERREUR', repr(e)[:200], flush=True)
+        return
     if s.startswith('ld:'):  # 1/01/2027 : événements schema.org (JSON-LD) d'une page
         import re
         try:
