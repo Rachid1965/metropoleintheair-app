@@ -1,0 +1,97 @@
+{
+ "cle": "mel",
+ "insee": "59350",
+ "dep": "59",
+ "services": "mel",
+ "centre": [
+  50.6369,
+  3.0635
+ ],
+ "nb_decheteries": 3,
+ "velos": true,
+ "lieux_exclus": "",
+ "maj": "2027-01-01",
+ "dechets": [
+  [
+   "🗓️",
+   {
+    "fr": "Jours et heures de ramassage de mes bacs, à mon adresse (MEL)",
+    "en": "Bin collection days and times at my address (MEL)",
+    "nl": "Ophaaldagen en -uren van mijn containers op mijn adres (MEL)",
+    "de": "Abholtage und -zeiten meiner Tonnen an meiner Adresse (MEL)",
+    "es": "Días y horas de recogida de mis cubos en mi dirección (MEL)"
+   },
+   "https://lillemetropole.fr/ramassage-jours-heures-bacs-poubelles"
+  ],
+  [
+   "🛋️",
+   {
+    "fr": "Encombrants : prendre rendez-vous pour un enlèvement à domicile (MEL)",
+    "en": "Bulky waste: book a home collection (MEL)",
+    "nl": "Grofvuil: een ophaalafspraak maken (MEL)",
+    "de": "Sperrmüll: Abholtermin vereinbaren (MEL)",
+    "es": "Voluminosos: pedir cita para la recogida (MEL)"
+   },
+   "https://www.lillemetropole.fr/encombrantssurrendez-vous"
+  ],
+  [
+   "🔎",
+   {
+    "fr": "Bien trier ses déchets",
+    "en": "Sorting waste properly",
+    "nl": "Afval goed sorteren",
+    "de": "Richtig trennen",
+    "es": "Separar bien los residuos"
+   },
+   "https://www.lillemetropole.fr/trier-mes-dechets"
+  ],
+  [
+   "🪱",
+   {
+    "fr": "Composter et broyer ses déchets de jardin (MEL)",
+    "en": "Composting and shredding garden waste (MEL)",
+    "nl": "Tuinafval composteren en versnipperen (MEL)",
+    "de": "Gartenabfälle kompostieren und häckseln (MEL)",
+    "es": "Compostar y triturar los restos de jardín (MEL)"
+   },
+   "https://www.lillemetropole.fr/composterbroyer"
+  ],
+  [
+   "💳",
+   {
+    "fr": "Déchèteries : horaires et carte gratuite (MEL)",
+    "en": "Recycling centres: opening times and free card (MEL)",
+    "nl": "Recyclageparken: openingsuren en gratis kaart (MEL)",
+    "de": "Wertstoffhöfe: Öffnungszeiten und kostenlose Karte (MEL)",
+    "es": "Puntos limpios: horarios y tarjeta gratuita (MEL)"
+   },
+   "https://www.lillemetropole.fr/votre-quotidien/vivre-la-mel/gestion-des-dechets/les-decheteries"
+  ]
+ ],
+ "mobilite": [
+  [
+   "🚇",
+   {
+    "fr": "Métro, tram, bus et V'Lille : horaires et itinéraires (ilévia)",
+    "en": "Metro, tram, bus and V'Lille: timetables and journeys (ilévia)",
+    "nl": "Metro, tram, bus en V'Lille: dienstregeling en routes (ilévia)",
+    "de": "Metro, Tram, Bus und V'Lille: Fahrpläne und Routen (ilévia)",
+    "es": "Metro, tranvía, autobús y V'Lille: horarios e itinerarios (ilévia)"
+   },
+   "https://www.ilevia.fr/"
+  ]
+ ],
+ "energie": [
+  [
+   "🏠",
+   {
+    "fr": "Rénover son logement : conseils gratuits et aides (AMELIO, service public de la MEL)",
+    "en": "Renovating your home: free advice and grants (AMELIO, MEL public service)",
+    "nl": "Uw woning renoveren: gratis advies en premies (AMELIO, MEL)",
+    "de": "Wohnung renovieren: kostenlose Beratung und Zuschüsse (AMELIO, MEL)",
+    "es": "Renovar su vivienda: asesoramiento gratuito y ayudas (AMELIO, MEL)"
+   },
+   "https://ameliohabitat.fr/"
+  ]
+ ]
+}

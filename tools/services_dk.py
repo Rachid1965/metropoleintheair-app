@@ -4,7 +4,7 @@ OVERPASS = ('https://overpass-api.de/api/interpreter', 'https://overpass.kumi.sy
             'https://maps.mail.ru/osm/tools/overpass/api/interpreter', 'https://overpass.private.coffee/api/interpreter')
 import sys
 CLE = sys.argv[1] if len(sys.argv) > 1 else 'dunkerque'
-BBOX = {'dunkerque': '50.93,2.05,51.10,2.62', 'annoeullin': '50.475,2.86,50.585,3.02'}[CLE]
+BBOX = {'dunkerque': '50.93,2.05,51.10,2.62', 'annoeullin': '50.475,2.86,50.585,3.02', 'mel': '50.50,2.79,50.80,3.28'}[CLE]
 B = [float(x) for x in BBOX.split(',')]
 CATS = {
  'mairie':      '["amenity"="townhall"]',
