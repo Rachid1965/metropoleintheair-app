@@ -42,7 +42,7 @@ function appliquer(p,choix){var n=0;(function t(){if(!mode(p==='noctambule'?'nui
   if(choix&&p==='habitant'&&get(KC))setTimeout(function(){commune(get(KC))},300);
   document.documentElement.setAttribute('data-pt',p);window.scrollTo(0,0)})();chip()}
 function chip(){var p=get();if(!p||!TX.fr.p[p]){chipB.hidden=true;return}var x=TX[lg()],c=p==='habitant'&&get(KC)?' '+nomC(get(KC)):'';chipB.textContent=x.p[p][0]+' '+x.p[p][1]+c+' · '+x.c;chipB.hidden=false}
-function fin(p){var om=get('mv_mode'),nm=p==='habitant'?'habitant':'visiteur';put(K,p);put('mv_mode',nm);ov.hidden=true;
+function fin(p){var om=get('mv_mode'),nm=p==='habitant'?'habitant':'visiteur';put(K,p);put('mv_mode',nm);ov.hidden=true;try{document.dispatchEvent(new Event('melprofil'))}catch(e){}
  if(om!==nm&&$('maville')){try{sessionStorage.setItem('mel-pt-choix','1')}catch(e){}location.reload();return}appliquer(p,true)}
 function choixCommune(){var x=TX[lg()],c=get(KC)||'';$('ptT').textContent=x.q;$('ptS').textContent='';
  $('ptB').innerHTML='<select id="ptC" aria-label="'+esc(x.q)+'"><option value="">—</option>'+COM.map(function(v){return '<option value="'+v[0]+'"'+(v[0]===c?' selected':'')+'>'+esc(v[1])+'</option>'}).join('')+'</select><button type="button" class="ok" id="ptOk">'+esc(x.ok)+'</button><button type="button" class="sk" id="ptSk">'+esc(x.sk)+'</button>';

@@ -79,6 +79,13 @@ for e in data['elements']:
     out.append([c, t.get('name') or t.get('operator') or '', round(lat, 6), round(lon, 6), adr, t.get('addr:city', ''),
                 t.get('opening_hours', ''), t.get('phone') or t.get('contact:phone', ''), t.get('website') or t.get('contact:website', ''),
                 t.get('capacity', ''), t.get('fee', ''), commune(lat, lon)])
+if CLE == 'mel':  # seulement les 95 communes de la MEL (pas la Belgique ni les communes voisines)
+    try:
+        u = 'https://geo.api.gouv.fr/communes?codeEpci=200093201&fields=nom'
+        MEL = {c['nom'] for c in json.load(urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'InTheAir'}), timeout=60))}
+        if len(MEL) > 80: out = [x for x in out if x[11] in MEL]
+        print('MEL :', len(MEL), 'communes,', len(out), 'lieux gardés')
+    except Exception as e: print('MEL', e)
 os.makedirs('data/services', exist_ok=True)
 json.dump({'maj': datetime.date.today().isoformat(), 'source': '© contributeurs OpenStreetMap (ODbL)', 'lieux': out},
           open('data/services/' + CLE + '.json', 'w'), ensure_ascii=False, separators=(',', ':'))
