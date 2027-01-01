@@ -44,8 +44,11 @@ try:
     SEL = json.loads(lire('data/selection/mel_communes.json'))['communes']
     for k, L in SEL.items():
         rs = [r for r in L if r.get('type', 'resto') == 'resto' and r.get('lat') and r.get('lon')]
-        if k in G['C'] and rs and k not in G['R']:
-            G['R'][k] = [[r['n'], r['a'], r['fr'], r['lat'], r['lon']] for r in rs]
+        if k in G['C'] and rs:
+            # 2/01/2027 : les communes qui ont déjà une liste du guide (Lille, VdA, Croix…) la gardent en tête et sont complétées
+            deja = {x[0].lower() for x in G['R'].get(k, [])}
+            rs = [r for r in rs if r['n'].lower() not in deja]
+            G['R'][k] = G['R'].get(k, []) + [[r['n'], r['a'], r['fr'], r['lat'], r['lon']] for r in rs]
             for r in rs:
                 for l in G['TRAD']:
                     if r.get(l): G['TRAD'][l][r['fr']] = r[l]

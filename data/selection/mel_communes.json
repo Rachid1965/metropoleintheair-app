@@ -703,6 +703,204 @@
     "de": "Gourmetrestaurant, von den Führern gelobt, kreative saisonale Küche. Reservierung empfohlen.",
     "es": "Restaurante gastronómico elogiado por las guías, cocina creativa de temporada. Se aconseja reservar."
    }
+  ],
+  "deulemont": [
+   {
+    "type": "resto",
+    "n": "Auberge des Roloirs",
+    "a": "place Louis-Claro",
+    "lat": 50.734701,
+    "lon": 2.945807,
+    "fr": "Cuisine du Nord : plats du terroir, estaminet convivial.",
+    "en": "Nord regional cooking in a friendly estaminet.",
+    "nl": "Noordelijke streekkeuken in een gezellig estaminet.",
+    "de": "Regionale Küche des Nordens in einem geselligen Estaminet.",
+    "es": "Cocina regional del Norte en un estaminet acogedor."
+   }
+  ],
+  "lille": [
+   {
+    "type": "resto",
+    "n": "Pulpe",
+    "a": "7 rue Saint-André",
+    "lat": 50.643167,
+    "lon": 3.059451,
+    "fr": "Bistrot de cuisine française, plats de saison faits maison.",
+    "en": "French bistro with home-made seasonal dishes.",
+    "nl": "Franse bistro met huisgemaakte seizoensgerechten.",
+    "de": "Französisches Bistro mit hausgemachten saisonalen Gerichten.",
+    "es": "Bistró francés con platos caseros de temporada."
+   },
+   {
+    "type": "resto",
+    "n": "Le Cerisier",
+    "a": "avenue du Peuple-Belge",
+    "lat": 50.642015,
+    "lon": 3.064337,
+    "fr": "Table gastronomique saluée par les guides, cuisine créative de saison. Réservation conseillée.",
+    "en": "Fine dining praised by the guides, creative seasonal cooking. Booking advised.",
+    "nl": "Gastronomisch restaurant geprezen door de gidsen, creatieve seizoenskeuken. Reserveren aanbevolen.",
+    "de": "Gourmetrestaurant, von den Führern gelobt, kreative saisonale Küche. Reservierung empfohlen.",
+    "es": "Restaurante gastronómico elogiado por las guías, cocina creativa de temporada. Se aconseja reservar."
+   },
+   {
+    "type": "resto",
+    "n": "Pureté",
+    "a": "rue de la Monnaie",
+    "lat": 50.641521,
+    "lon": 3.061824,
+    "fr": "Table gastronomique saluée par les guides, cuisine créative de saison. Réservation conseillée.",
+    "en": "Fine dining praised by the guides, creative seasonal cooking. Booking advised.",
+    "nl": "Gastronomisch restaurant geprezen door de gidsen, creatieve seizoenskeuken. Reserveren aanbevolen.",
+    "de": "Gourmetrestaurant, von den Führern gelobt, kreative saisonale Küche. Reservierung empfohlen.",
+    "es": "Restaurante gastronómico elogiado por las guías, cocina creativa de temporada. Se aconseja reservar."
+   },
+   {
+    "type": "resto",
+    "n": "Le Braque",
+    "a": "rue de la Monnaie",
+    "lat": 50.641041,
+    "lon": 3.062696,
+    "fr": "Table gastronomique saluée par les guides, cuisine créative de saison. Réservation conseillée.",
+    "en": "Fine dining praised by the guides, creative seasonal cooking. Booking advised.",
+    "nl": "Gastronomisch restaurant geprezen door de gidsen, creatieve seizoenskeuken. Reserveren aanbevolen.",
+    "de": "Gourmetrestaurant, von den Führern gelobt, kreative saisonale Küche. Reservierung empfohlen.",
+    "es": "Restaurante gastronómico elogiado por las guías, cocina creativa de temporada. Se aconseja reservar."
+   },
+   {
+    "type": "resto",
+    "n": "Rouge Barre",
+    "a": "rue de la Halle",
+    "lat": 50.644366,
+    "lon": 3.059405,
+    "fr": "Table gastronomique saluée par les guides, cuisine créative de saison. Réservation conseillée.",
+    "en": "Fine dining praised by the guides, creative seasonal cooking. Booking advised.",
+    "nl": "Gastronomisch restaurant geprezen door de gidsen, creatieve seizoenskeuken. Reserveren aanbevolen.",
+    "de": "Gourmetrestaurant, von den Führern gelobt, kreative saisonale Küche. Reservierung empfohlen.",
+    "es": "Restaurante gastronómico elogiado por las guías, cocina creativa de temporada. Se aconseja reservar."
+   },
+   {
+    "type": "resto",
+    "n": "Suzanne",
+    "a": "place Philippe-Lebon",
+    "lat": 50.628289,
+    "lon": 3.060978,
+    "fr": "Table gastronomique saluée par les guides, cuisine créative de saison. Réservation conseillée.",
+    "en": "Fine dining praised by the guides, creative seasonal cooking. Booking advised.",
+    "nl": "Gastronomisch restaurant geprezen door de gidsen, creatieve seizoenskeuken. Reserveren aanbevolen.",
+    "de": "Gourmetrestaurant, von den Führern gelobt, kreative saisonale Küche. Reservierung empfohlen.",
+    "es": "Restaurante gastronómico elogiado por las guías, cocina creativa de temporada. Se aconseja reservar."
+   },
+   {
+    "type": "resto",
+    "n": "Bloempot",
+    "a": "cour Notre-Dame",
+    "lat": 50.638083,
+    "lon": 3.05814,
+    "fr": "Cuisine du Nord : plats du terroir, estaminet convivial.",
+    "en": "Nord regional cooking in a friendly estaminet.",
+    "nl": "Noordelijke streekkeuken in een gezellig estaminet.",
+    "de": "Regionale Küche des Nordens in einem geselligen Estaminet.",
+    "es": "Cocina regional del Norte en un estaminet acogedor."
+   },
+   {
+    "type": "resto",
+    "n": "La Ch'tite Brigitte",
+    "a": "rue des Bouchers",
+    "lat": 50.638365,
+    "lon": 3.058463,
+    "fr": "Cuisine du Nord : plats du terroir, estaminet convivial.",
+    "en": "Nord regional cooking in a friendly estaminet.",
+    "nl": "Noordelijke streekkeuken in een gezellig estaminet.",
+    "de": "Regionale Küche des Nordens in einem geselligen Estaminet.",
+    "es": "Cocina regional del Norte en un estaminet acogedor."
+   },
+   {
+    "type": "resto",
+    "n": "Bistrot Franquette",
+    "a": "rue du Vert-Bois",
+    "lat": 50.635948,
+    "lon": 3.058539,
+    "fr": "Bistrot de cuisine française, plats de saison faits maison.",
+    "en": "French bistro with home-made seasonal dishes.",
+    "nl": "Franse bistro met huisgemaakte seizoensgerechten.",
+    "de": "Französisches Bistro mit hausgemachten saisonalen Gerichten.",
+    "es": "Bistró francés con platos caseros de temporada."
+   },
+   {
+    "type": "resto",
+    "n": "Le Chantecler",
+    "a": "rue Nicolas-Leblanc",
+    "lat": 50.629579,
+    "lon": 3.061187,
+    "fr": "Bistrot de cuisine française, plats de saison faits maison.",
+    "en": "French bistro with home-made seasonal dishes.",
+    "nl": "Franse bistro met huisgemaakte seizoensgerechten.",
+    "de": "Französisches Bistro mit hausgemachten saisonalen Gerichten.",
+    "es": "Bistró francés con platos caseros de temporada."
+   },
+   {
+    "type": "resto",
+    "n": "Mezzé Royal",
+    "a": "rue Léon-Gambetta",
+    "lat": 50.629376,
+    "lon": 3.054731,
+    "fr": "Restaurant convivial aux saveurs du monde, cuisine maison.",
+    "en": "Friendly restaurant with world flavours, home cooking.",
+    "nl": "Gezellig restaurant met smaken uit de hele wereld, huisgemaakt.",
+    "de": "Geselliges Restaurant mit Aromen aus aller Welt, hausgemacht.",
+    "es": "Restaurante acogedor con sabores del mundo, cocina casera."
+   }
+  ],
+  "vda": [
+   {
+    "type": "resto",
+    "n": "Estaminet du Bourg",
+    "a": "place de la Liberté",
+    "lat": 50.636564,
+    "lon": 3.128214,
+    "fr": "Cuisine du Nord : plats du terroir, estaminet convivial.",
+    "en": "Nord regional cooking in a friendly estaminet.",
+    "nl": "Noordelijke streekkeuken in een gezellig estaminet.",
+    "de": "Regionale Küche des Nordens in einem geselligen Estaminet.",
+    "es": "Cocina regional del Norte en un estaminet acogedor."
+   },
+   {
+    "type": "resto",
+    "n": "Restaurant Le Sart",
+    "a": "rue Jean-Jaurès",
+    "lat": 50.656739,
+    "lon": 3.132,
+    "fr": "Table gastronomique saluée par les guides, cuisine créative de saison. Réservation conseillée.",
+    "en": "Fine dining praised by the guides, creative seasonal cooking. Booking advised.",
+    "nl": "Gastronomisch restaurant geprezen door de gidsen, creatieve seizoenskeuken. Reserveren aanbevolen.",
+    "de": "Gourmetrestaurant, von den Führern gelobt, kreative saisonale Küche. Reservierung empfohlen.",
+    "es": "Restaurante gastronómico elogiado por las guías, cocina creativa de temporada. Se aconseja reservar."
+   },
+   {
+    "type": "resto",
+    "n": "Tartin'Ascq",
+    "a": "sentier du Rossignol",
+    "lat": 50.6188,
+    "lon": 3.159331,
+    "fr": "Bistrot-café convivial : brunch, cuisine maison, produits locaux.",
+    "en": "Friendly bistro-café: brunch, home cooking, local produce.",
+    "nl": "Gezellig bistrocafé: brunch, huisgemaakte keuken, lokale producten.",
+    "de": "Geselliges Bistro-Café: Brunch, Hausmannskost, regionale Produkte.",
+    "es": "Bistró-café acogedor: brunch, cocina casera, producto local."
+   },
+   {
+    "type": "resto",
+    "n": "La Fiancée du Pirate",
+    "a": "54 rue du Commerce",
+    "lat": 50.639255,
+    "lon": 3.155529,
+    "fr": "Cuisine du Nord : plats du terroir, estaminet convivial.",
+    "en": "Nord regional cooking in a friendly estaminet.",
+    "nl": "Noordelijke streekkeuken in een gezellig estaminet.",
+    "de": "Regionale Küche des Nordens in einem geselligen Estaminet.",
+    "es": "Cocina regional del Norte en un estaminet acogedor."
+   }
   ]
  },
  "communes_sans_adresse": {
