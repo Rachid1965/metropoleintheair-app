@@ -1,140 +1,6 @@
 {
-"maj": "2026-12-31T22:46+00:00",
+"maj": "2027-01-01T07:47+00:00",
 "events": [
-{
-"d": "2026-12-31",
-"h": "10:00",
-"t": "Midnight Noon",
-"k": "bm_science",
-"lieu": "Maryland Science Center",
-"ll": null,
-"type": "spec",
-"fam": 0,
-"fin": ""
-},
-{
-"d": "2026-12-31",
-"h": "13:00",
-"t": "Winter Art Break",
-"k": "bm_walters",
-"lieu": "The Walters Art Museum",
-"ll": null,
-"type": "spec",
-"fam": 0,
-"fin": ""
-},
-{
-"d": "2026-12-31",
-"h": "20:00",
-"t": "Baltimore Rock Opera Society Presents: Beneath the Bay",
-"k": null,
-"lieu": "Creative Alliance",
-"ll": [
-39.286757,
--76.571794
-],
-"type": "spec",
-"fam": 0,
-"fin": "2027-01-01"
-},
-{
-"d": "2026-12-31",
-"h": "20:00",
-"t": "NYE Live! New Year’s Eve Party",
-"k": null,
-"lieu": "Power Plant Live!",
-"ll": [
-39.289041,
--76.607343
-],
-"type": "spec",
-"fam": 0,
-"fin": ""
-},
-{
-"d": "2026-12-31",
-"h": "20:00",
-"t": "New Year’s Eve at Hotel Ulysses 2026",
-"k": null,
-"lieu": "Hotel Ulysses",
-"ll": [
-39.299818,
--76.615472
-],
-"type": "spec",
-"fam": 0,
-"fin": ""
-},
-{
-"d": "2026-12-31",
-"h": "21:00",
-"t": "Off The Record: NYE",
-"k": null,
-"lieu": "600 Water Street",
-"ll": [
-39.288782,
--76.60774
-],
-"type": "spec",
-"fam": 0,
-"fin": ""
-},
-{
-"d": "2026-12-31",
-"h": "21:00",
-"t": "🎉 New Year’s Eve Celebration: Trivia & DJ 🎉",
-"k": null,
-"lieu": "Hard Rock Cafe",
-"ll": [
-39.285798,
--76.607241
-],
-"type": "fete",
-"fam": 0,
-"fin": ""
-},
-{
-"d": "2026-12-31",
-"h": "22:00",
-"t": "CLUB SLAYYY – BALTIMORE (21+)",
-"k": null,
-"lieu": "Ottobar",
-"ll": [
-39.318857,
--76.619669
-],
-"type": "spec",
-"fam": 0,
-"fin": ""
-},
-{
-"d": "2026-12-31",
-"h": "",
-"t": "Beneath the Bay: BROS New Year’s Eve",
-"k": null,
-"lieu": "Creative Alliance",
-"ll": [
-39.286757,
--76.571794
-],
-"type": "spec",
-"fam": 0,
-"fin": ""
-},
-{
-"d": "2026-12-31",
-"h": "",
-"t": "NYE At Mobtown Ballroom: Heaven Can Wait",
-"k": null,
-"lieu": "Mobtown Ballroom",
-"ll": [
-39.3114,
--76.617709
-],
-"type": "spec",
-"fam": 0,
-"fin": ""
-},
 {
 "d": "2027-01-01",
 "h": "14:00",
@@ -3889,6 +3755,92 @@
 "ll": [
 39.276964,
 -76.613856
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-04-01",
+"h": "08:30",
+"t": "Spring Break Camp 2027",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-04-01",
+"h": "13:35",
+"t": "Baseball : Orioles – Toronto Blue Jays",
+"k": "bm_camden",
+"lieu": "Oriole Park at Camden Yards",
+"ll": null,
+"type": "sport",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-04-01",
+"h": "16:00",
+"t": "Teen Lab: Shaping Clay",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-04-01",
+"h": "18:00",
+"t": "Make and Mingle: Tiny Vases",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-04-01",
+"h": "18:30",
+"t": "Belly Dance with Naimah Dances: Spring Series | APR – MAY",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-04-01",
+"h": "18:30",
+"t": "Wild Kratts Live 2.0: Activate Creature Power!",
+"k": "bm_lyric",
+"lieu": "The Lyric",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-04-01",
+"h": "19:00",
+"t": "My New Band Believe",
+"k": null,
+"lieu": "Ottobar",
+"ll": [
+39.318857,
+-76.619669
 ],
 "type": "spec",
 "fam": 0,
