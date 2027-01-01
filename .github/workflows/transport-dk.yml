@@ -10,13 +10,14 @@ permissions:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
       - run: python3 tools/transport_dk.py
       - run: python3 tools/transport_dk.py annoeullin || echo "::warning::Annœullin non mis à jour"
+      - run: python3 tools/transport_dk.py mel && du -sh data/transport/mel || echo "::warning::MEL non mis à jour"
       - run: |
           git config user.name "InTheAir bot"; git config user.email "bot@metropoleintheair.com"
           git add -A data/transport

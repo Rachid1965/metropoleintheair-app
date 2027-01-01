@@ -1,17 +1,17 @@
 /* « Ma ville » – MetropoleInTheAir-Lille (métropole lilloise), adapté de Dunkerque (alertes, bus en temps réel, signalements, actualités, démarches, autres applis) */
 (function(){
 'use strict';
-var HUB='https://app.metropoleintheair.com',TR=HUB+'/data/transport/mel',RT='',ANN=HUB+'/data/annonces/mel.json?t='+Date.now();
+var HUB='https://app.metropoleintheair.com',TR=HUB+'/data/transport/mel',RT='https://proxy.transport.data.gouv.fr/resource/ilevia-lille-gtfs-rt',ANN=HUB+'/data/annonces/mel.json?t='+Date.now();
 var GAS='';/* appli publique : aucun envoi (signalements, sondages) tant que la mairie n'a pas validé le service *//* web app Google Apps Script : annonces de la mairie + signalements avec photo */
 function lg(){return String(document.documentElement.lang||'fr').slice(0,2)}
 var D={
- lbq:['Chercher un arrêt de bus','Find a bus stop','Een bushalte zoeken','Eine Bushaltestelle suchen','Buscar una parada de autobús'],
+ lbq:['Chercher une station ou un arrêt','Find a station or stop','Een station of halte zoeken','Eine Station oder Haltestelle suchen','Buscar una estación o parada'],
  lbm:['Votre e-mail (facultatif)','Your e-mail (optional)','Uw e-mailadres (optioneel)','Ihre E-Mail-Adresse (optional)','Su correo electrónico (opcional)'],
  oblig:['Les champs marqués d’un astérisque (*) sont obligatoires.','Fields marked with an asterisk (*) are required.','Velden met een sterretje (*) zijn verplicht.','Mit einem Sternchen (*) markierte Felder sind Pflichtfelder.','Los campos marcados con un asterisco (*) son obligatorios.'],
  apercu:['Aperçu de la photo jointe','Preview of the attached photo','Voorbeeld van de bijgevoegde foto','Vorschau des angehängten Fotos','Vista previa de la foto adjunta'],
  titre:['Ma ville','My city','Mijn stad','Meine Stadt','Mi ciudad'],
  intro:['Les services de la ville, au même endroit que vos sorties.','City services, in the same place as your outings.','De diensten van de stad, op dezelfde plek als uw uitjes.','Die Dienste der Stadt, am selben Ort wie Ihre Ausflüge.','Los servicios de la ciudad, en el mismo lugar que sus salidas.'],
- bus:['Bus en temps réel','Live buses','Bussen live','Busse in Echtzeit','Autobuses en tiempo real'],
+ bus:['Métro, tram et bus en temps réel','Live metro, tram and bus','Metro, tram en bus live','Metro, Tram und Bus in Echtzeit','Metro, tranvía y autobús en tiempo real'],
  sig:['Signaler un problème','Report a problem','Een probleem melden','Ein Problem melden','Señalar un problema'],
  act:['Actualités','News','Nieuws','Aktuelles','Noticias'],
  dec:['Déchets','Waste collection','Afvalophaling','Müllabfuhr','Recogida de basura'],
@@ -19,8 +19,8 @@ var D={
  decouv:['Ouvrir en plein écran','Open full screen','Volledig scherm openen','Im Vollbild öffnen','Abrir en pantalla completa'],
  dem:['Démarches','Online services','Online diensten','Online-Dienste','Trámites'],
  app:['Autres applis','Other apps','Andere apps','Andere Apps','Otras apps'],
- gratuit:["Bus gratuits 7 j/7 sur tout le réseau DK'BUS.","Buses are free 7 days a week on the whole DK'BUS network.","Bussen zijn 7 dagen per week gratis op het hele DK'BUS-net.","Busse sind auf dem ganzen DK'BUS-Netz 7 Tage die Woche kostenlos.","Autobuses gratuitos 7 días a la semana en toda la red DK'BUS."],
- cherche:['Nom de l\'arrêt (ex. : Gare, Malo…)','Stop name (e.g. Gare, Malo…)','Naam van de halte (bv. Gare, Malo…)','Haltestelle (z. B. Gare, Malo…)','Nombre de la parada (p. ej. Gare, Malo…)'],
+ gratuit:['Métro, tram et bus ilévia : prochains passages à votre arrêt.','ilévia metro, tram and bus: next departures at your stop.','Metro, tram en bus van ilévia: volgende vertrekken aan uw halte.','ilévia-Metro, -Tram und -Bus: nächste Abfahrten an Ihrer Haltestelle.','Metro, tranvía y autobús ilévia: próximas salidas en su parada.'],
+ cherche:['Nom de la station (ex. : Gare Lille Flandres, République…)','Station name (e.g. Gare Lille Flandres, République…)','Naam van het station (bv. Gare Lille Flandres…)','Station (z. B. Gare Lille Flandres…)','Estación (p. ej. Gare Lille Flandres…)'],
  autour:['📍 Arrêts autour de moi','📍 Stops near me','📍 Haltes in de buurt','📍 Haltestellen in meiner Nähe','📍 Paradas cerca de mí'],
  prochains:['Prochains passages','Next departures','Volgende vertrekken','Nächste Abfahrten','Próximas salidas'],
  direct:['en direct','live','live','live','en directo'],
@@ -29,7 +29,7 @@ var D={
  aucun:['Aucun passage prévu.','No departure scheduled.','Geen vertrek gepland.','Keine Abfahrt geplant.','Ninguna salida prevista.'],
  mnt:['maintenant','now','nu','jetzt','ahora'],
  demain:['demain','tomorrow','morgen','morgen','mañana'],
- src:["Horaires : DK'BUS – CUD (ODbL) ; temps réel : Bus Tracker.","Timetables: DK'BUS – CUD (ODbL); live data: Bus Tracker.","Dienstregeling: DK'BUS – CUD (ODbL); live: Bus Tracker.","Fahrpläne: DK'BUS – CUD (ODbL); Echtzeit: Bus Tracker.","Horarios: DK'BUS – CUD (ODbL); tiempo real: Bus Tracker."],
+ src:['Horaires : ilévia – Métropole européenne de Lille (transport.data.gouv.fr) ; temps réel : ilévia.','Timetables: ilévia – Métropole européenne de Lille (transport.data.gouv.fr); live data: ilévia.','Dienstregeling: ilévia – MEL (transport.data.gouv.fr); live: ilévia.','Fahrpläne: ilévia – MEL (transport.data.gouv.fr); Echtzeit: ilévia.','Horarios: ilévia – MEL (transport.data.gouv.fr); tiempo real: ilévia.'],
  theme:['Thème','Topic','Onderwerp','Thema','Tema'],
  desc:['Décrivez le problème','Describe the problem','Beschrijf het probleem','Beschreiben Sie das Problem','Describa el problema'],
  pos:['📍 Ajouter ma position','📍 Add my location','📍 Mijn locatie toevoegen','📍 Meinen Standort hinzufügen','📍 Añadir mi ubicación'],
@@ -112,7 +112,7 @@ if(FORM==='ville'){var hs=document.createElement('style');hs.textContent='.hero 
 var ANNS=null,STOPS=null,ROUTES=null,RTD=null,cur='',curStop=null;
 function draw(){
  var i=ix();
- var vis=MODE==='visiteur',ask=!MODE&&FORM!=='ville',TL=vis?[['srv','📍'],['app','📲']]:[['srv','📍'],['sig','🛠️'],['act','📰'],['son','🗳️'],['dem','📋'],['dec','🗑️'],['app','📲']];
+ var vis=MODE==='visiteur',ask=!MODE&&FORM!=='ville',TL=vis?[['bus','🚇'],['srv','📍'],['app','📲']]:[['bus','🚇'],['srv','📍'],['sig','🛠️'],['act','📰'],['son','🗳️'],['dem','📋'],['dec','🗑️'],['app','📲']];
  if(vis&&['sig','act','son','dem','dec'].indexOf(cur)>=0)cur='';
  sec.innerHTML='<summary><span class="ic">'+(vis?'🧭':'🏛️')+'</span><span class="h">'+t(vis?'pratique':'titre')+'</span><span class="c"></span></summary><div class="body">'+
  (ask?'<div class="mvQ"><b>'+t('qui')+'</b><div><button type="button" class="mvB" data-m="habitant">'+t('hab')+'</button><button type="button" class="mvB l" data-m="visiteur">'+t('vis')+'</button></div></div>':'')+

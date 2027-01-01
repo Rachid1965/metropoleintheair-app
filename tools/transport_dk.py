@@ -5,11 +5,12 @@ import csv, io, json, os, sys, urllib.request, zipfile, datetime, collections, s
 RESEAUX = {  # clé : (GTFS, cadre sud/ouest/nord/est ou None, source affichée)
  'dunkerque': ('https://www.data.gouv.fr/api/1/datasets/r/f51fabfb-9d7a-44b7-bd03-d1032337fb80', None, "DK'BUS – Communauté urbaine de Dunkerque, transport.data.gouv.fr (ODbL)"),
  'annoeullin': ('https://media.ilevia.fr/opendata/gtfs.zip', (50.46, 2.83, 50.60, 3.05), 'ilévia – Métropole européenne de Lille, transport.data.gouv.fr'),
+ 'mel': ('https://media.ilevia.fr/opendata/gtfs.zip', (50.50, 2.79, 50.80, 3.28), 'ilévia – Métropole européenne de Lille, transport.data.gouv.fr'),
 }
 CLE = sys.argv[1] if len(sys.argv) > 1 else 'dunkerque'
 URL, CADRE, SOURCE = RESEAUX[CLE]
 OUT = 'data/transport/' + CLE
-JOURS = 3
+JOURS = 2 if CLE == 'mel' else 3  # métropole : beaucoup d'arrêts, 2 jours suffisent
 z = zipfile.ZipFile(io.BytesIO(urllib.request.urlopen(urllib.request.Request(URL, headers={'User-Agent': 'InTheAir'}), timeout=120).read()))
 def rd(n):
     if n not in z.namelist(): return []
@@ -30,7 +31,15 @@ def actif(sid, d):
     if e == '2': return False
     c = cal.get(sid)
     return bool(c) and c['start_date'] <= ds <= c['end_date'] and c[W[d.weekday()]] == '1'
-act = {d.isoformat(): {sid for sid in set(t[1] for t in trips.values()) if actif(sid, d)} for d in days}
+SIDS = set(t[1] for t in trips.values())
+act = {d.isoformat(): {sid for sid in SIDS if actif(sid, d)} for d in days}
+# Fichier du réseau périmé (ex. DK'BUS valable jusqu'au 31/12 et pas encore republié) : on reprend les horaires théoriques du même jour de semaine
+PROLONGE = []
+for d in days:
+    if not act[d.isoformat()]:
+        act[d.isoformat()] = {sid for sid in SIDS if sid in cal and cal[sid][W[d.weekday()]] == '1'}
+        if act[d.isoformat()]: PROLONGE.append(d.isoformat())
+
 stops = {s['stop_id']: s for s in rd('stops.txt') if (s.get('location_type') or '0') == '0' and (not CADRE or (CADRE[0] <= float(s['stop_lat']) <= CADRE[2] and CADRE[1] <= float(s['stop_lon']) <= CADRE[3]))}
 dep = collections.defaultdict(lambda: collections.defaultdict(list)); lignes = collections.defaultdict(set)
 def mn(h):
@@ -56,7 +65,7 @@ if CADRE:  # commune ajoutée au nom de l'arrêt (plusieurs « Mairie » dans le
         return c
     COM = []
     try:
-        for dep_ in ('59', '62'):
+        for dep_ in (('59',) if CLE == 'mel' else ('59', '62')):
             u = 'https://geo.api.gouv.fr/communes?codeDepartement=' + dep_ + '&fields=nom&format=geojson&geometry=contour'
             for f in json.load(urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'InTheAir'}), timeout=120))['features']:
                 g = f['geometry']; COM.append((f['properties']['nom'], [q[0] for q in (g['coordinates'] if g['type'] == 'MultiPolygon' else [g['coordinates']])]))
@@ -74,7 +83,7 @@ for sid, s in stops.items():
 json.dump(L, open(OUT + '/stops.json', 'w'), ensure_ascii=False, separators=(',', ':'))
 fin = max((c['end_date'] for c in cal.values()), default='')
 json.dump({'maj': datetime.datetime.now(tz).isoformat(timespec='minutes'), 'jours': [d.isoformat() for d in days], 'fin_validite': fin,
-           'arrets': len(L), 'avec_passages': len(dep), 'source': SOURCE},
+           'arrets': len(L), 'avec_passages': sum(1 for v in dep.values() if any(v.values())), 'source': SOURCE, 'prolonge': PROLONGE},
           open(OUT + '/meta.json', 'w'), ensure_ascii=False)
 if CADRE:  # lignes du secteur seulement
     u = {r for x in L for r in x[4]}; json.dump({k: v for k, v in routes.items() if k in u}, open(OUT + '/routes.json', 'w'), ensure_ascii=False, separators=(',', ':'))
