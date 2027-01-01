@@ -32,6 +32,19 @@
    "ajouts": "https://app.metropoleintheair.com/data/ajouts/dunkerque.json",
    "nuit": "https://app.metropoleintheair.com/data/guide/nuit-dunkerque.js",
    "sortir": "https://app.metropoleintheair.com/data/sortir/dunkerque.json"
+  },
+  "lille": {
+   "actif": true,
+   "nom": "la métropole lilloise",
+   "app": "MetropoleInTheAir-Lille",
+   "agenda": "https://app.metropoleintheair.com/data/live/mel.json",
+   "selection": "https://app.metropoleintheair.com/data/selection/lille.json",
+   "exclure": "aide aux devoirs|formation professionnelle|conseil municipal|don du sang|\\bG ?I\\W*$",
+   "jours": 30,
+   "max_evenements": 300,
+   "ajouts": "https://app.metropoleintheair.com/data/ajouts/mel.json",
+   "nuit": "https://app.metropoleintheair.com/data/guide/nuit-lille.js",
+   "sortir": "https://app.metropoleintheair.com/data/sortir/lille.json"
   }
  }
 }

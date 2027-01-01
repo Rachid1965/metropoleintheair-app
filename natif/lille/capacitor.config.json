@@ -1,0 +1,29 @@
+{
+  "appId": "com.metropoleintheair.lille",
+  "appName": "InTheAir Lille",
+  "webDir": "www",
+  "backgroundColor": "#0b1d3a",
+  "android": {
+    "backgroundColor": "#0b1d3a"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1200,
+      "backgroundColor": "#0b1d3a",
+      "showSpinner": false
+    },
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_ita",
+      "iconColor": "#7A1633"
+    },
+    "StatusBar": {
+      "backgroundColor": "#0b1d3a",
+      "style": "DARK",
+      "overlaysWebView": false
+    }
+  },
+  "server": {
+    "url": "https://app.metropoleintheair.com/lille/?source=android",
+    "errorPath": "index.html"
+  }
+}
