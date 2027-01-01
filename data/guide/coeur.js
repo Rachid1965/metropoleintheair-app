@@ -59,6 +59,8 @@ var J=null;
   return vide.catch(function(){}).then(function(){return Promise.all(['','-fr','-en','-nl','-de','-es'].filter(function(x){return !x||x==='-'+lg()}).map(function(x){return fetch(B+'data/guide/guide-data'+x+'.js',{cache:'reload'}).then(function(r){return r.text()})}))}).then(function(){location.reload()})
  }).catch(function(){})}catch(e){}})();
 /* annonce Gand et Anvers retirée le 31/12/2026 (Christophe) */
+/* vœux 2027, jusqu'au dimanche 3/01/2027 inclus (voeux.js, 1/01/2027) */
+(function(){if(new Date()>=new Date('2027-01-04T00:00:00+01:00'))return;var s=document.createElement('script');s.src=B+'data/guide/voeux.js'+NT;s.async=true;document.head.appendChild(s)})();
 /* bas de page allégé : sources et mentions dans une fenêtre (pied_popup.js, 27/12/2026) */
 (function(){var s=document.createElement('script');s.src=B+'data/guide/pied_popup.js'+NT;s.async=true;document.head.appendChild(s)})();
 /* comptage anonyme des clics vers les billetteries, par ville et par site (billets.js, 27/12/2026) */
