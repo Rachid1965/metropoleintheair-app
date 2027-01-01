@@ -35,7 +35,8 @@
    },
    {
     "sem": [
-     "2026-12-21"
+     "2026-12-21",
+     "2027-01-04"
     ],
     "r": [
      "Pulpe",
@@ -101,7 +102,8 @@
   "roubaix": [
    {
     "sem": [
-     "2026-12-21"
+     "2026-12-21",
+     "2027-01-04"
     ],
     "r": [
      "Au Café Jean",
@@ -117,7 +119,8 @@
    },
    {
     "sem": [
-     "2026-12-21"
+     "2026-12-21",
+     "2027-01-04"
     ],
     "r": [
      "La Baraka",
@@ -167,7 +170,8 @@
   "tourcoing": [
    {
     "sem": [
-     "2026-12-21"
+     "2026-12-21",
+     "2027-01-04"
     ],
     "r": [
      "La Baratte",
@@ -228,6 +232,22 @@
      null,
      null
     ]
+   },
+   {
+    "sem": [
+     "2027-01-04"
+    ],
+    "r": [
+     "Gabo",
+     "99 A boulevard Constantin-Descat (La Plaine Images)",
+     "Cuisine moderne d’un jeune chef à la Plaine Images : menu du midi abordable, menu dégustation le soir. Sélection du Guide Michelin.",
+     "Modern cooking by a young chef at La Plaine Images: affordable set lunch, tasting menu in the evening. Michelin Guide selection.",
+     "Moderne keuken van een jonge chef in La Plaine Images: betaalbaar lunchmenu, ’s avonds een degustatiemenu. Selectie van de Michelingids.",
+     "Moderne Küche eines jungen Kochs in La Plaine Images: günstiges Mittagsmenü, abends Degustationsmenü. Auswahl des Guide Michelin.",
+     "Cocina moderna de un joven chef en La Plaine Images: menú de mediodía asequible y menú degustación por la noche. Selección de la Guía Michelin.",
+     null,
+     null
+    ]
    }
   ],
   "vda": [
@@ -249,7 +269,8 @@
    },
    {
     "sem": [
-     "2026-12-21"
+     "2026-12-21",
+     "2027-01-04"
     ],
     "r": [
      "L’Instant Présent",
@@ -364,7 +385,8 @@
    },
    {
     "sem": [
-     "2026-12-21"
+     "2026-12-21",
+     "2027-01-04"
     ],
     "r": [
      "Au 52",
@@ -382,7 +404,8 @@
   "marcq": [
    {
     "sem": [
-     "2026-12-21"
+     "2026-12-21",
+     "2027-01-04"
     ],
     "r": [
      "Rēpu",
@@ -414,7 +437,8 @@
    },
    {
     "sem": [
-     "2026-12-21"
+     "2026-12-21",
+     "2027-01-04"
     ],
     "r": [
      "Rozó",
@@ -466,18 +490,19 @@
   "lambersart": [
    {
     "sem": [
-     "2026-12-21"
+     "2026-12-21",
+     "2027-01-04"
     ],
     "r": [
      "La Laiterie",
      "138 avenue de l’Hippodrome",
-     "Cuisine moderne, près de la Citadelle. Sélection du Guide Michelin. Fermé lundi et mardi.",
-     "Modern cooking near the Citadel. Michelin Guide selection. Closed Monday and Tuesday.",
-     "Moderne keuken bij de Citadel. Selectie van de Michelingids. Gesloten op maandag en dinsdag.",
-     "Moderne Küche nahe der Zitadelle. Auswahl des Guide Michelin. Montag und Dienstag geschlossen.",
-     "Cocina moderna cerca de la Ciudadela. Selección de la Guía Michelin. Cerrado lunes y martes.",
-     50.63986,
-     3.0329
+     "Cuisine moderne, près de la Citadelle. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+     "Modern cooking near the Citadel. Michelin Guide selection. Closed Sunday and Monday.",
+     "Moderne keuken bij de Citadel. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+     "Moderne Küche nahe der Zitadelle. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+     "Cocina moderna cerca de la Ciudadela. Selección de la Guía Michelin. Cierra domingo y lunes.",
+     50.6401114,
+     3.0332446
     ]
    },
    {
