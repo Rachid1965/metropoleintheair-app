@@ -118,6 +118,8 @@ p = rep(p, '<div class="eat" id="eat"></div>\n</section>\n', '<div class="eat" i
   f'<script src="evs.js?v={vf("evs.js")}" defer></script><script>window.ITA_DURABLE={{key:\'mel\'}}</script><script src="https://app.metropoleintheair.com/data/durable/durable.js?v=3" defer></script>\n')
 # règle « environnement de la commune » (Christophe, 1/01/2027) : pas de restaurant retenu dans la commune ou le secteur -> les communes les plus proches
 p = rep(p, "function renderEat(){document.getElementById('eat').innerHTML=Object.keys(R).filter(k=>!city||IN(k,city)).map(", "function renderEat(){document.getElementById('eat').innerHTML=(window.melProches||(a=>a))(Object.keys(R).filter(k=>!city||IN(k,city)),Object.keys(R),city).map(")
+# 2/01/2027 (Christophe) : le drapeau change seulement la langue ; l'écran « Bienvenue » ne revient plus si on l'a déjà vu (passé ou rempli)
+p = rep(p, 'if((!prof&&!seen)||(QL&&!prof))setTimeout(()=>openOB(0),500);', 'if(!prof&&!seen)setTimeout(()=>openOB(0),500);')
 p = rep(p, '<script src="natif.js" defer></script>', f'<script src="natif.js?v={vf("natif.js")}" defer></script>')
 p = rep(p, '</body>', '<script src="https://app.metropoleintheair.com/data/tchat/tchat.js?v=6" data-ville="lille" data-nom="la métropole lilloise" defer></script></body>')
 for f in ('guide-data.js', 'haut.js', 'recherche_haut.js', 'recherche_tout.js', 'jour_nuit.js', 'jour_ville.js'):  # numéro de version : un fichier modifié n'est jamais repris du cache
