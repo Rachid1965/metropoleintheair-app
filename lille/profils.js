@@ -22,23 +22,28 @@ var st=document.createElement('style');st.textContent=
 '#ptOv button.ch .i{font-size:30px}#ptOv button.ch b{display:block;font-size:18px}#ptOv button.ch small{font-size:13.5px;opacity:.75}'+
 '#ptOv select{width:100%;padding:12px;border-radius:12px;border:0;font-size:16px;margin:0 0 12px;color:#14223b}#ptOv .ok{width:100%;padding:12px;border:0;border-radius:14px;background:#e9c46a;color:#0b1d3a;font:700 16px system-ui;cursor:pointer;margin-bottom:10px}#ptOv .sk{background:none;border:0;color:#fff;text-decoration:underline;font-size:14px;cursor:pointer}'+
 '#ptChip{position:fixed;right:12px;bottom:14px;z-index:9000;border:0;border-radius:22px;padding:9px 14px;font:600 14px system-ui,sans-serif;background:#7a1633;color:#fff;box-shadow:0 3px 12px rgba(0,0,0,.25);cursor:pointer}'+
-'.ptHide{display:none!important}';
+'.ptHide{display:none!important}#maville>summary,#durable>summary{display:none!important}#maville,#durable{border:0!important;background:none!important;padding:0!important;margin:0!important}#durable-w>.lead{display:none}';
 document.head.appendChild(st);
 var ov=document.createElement('div');ov.id='ptOv';ov.hidden=true;ov.innerHTML='<div class="bx"><h2 id="ptT"></h2><p id="ptS"></p><div id="ptB"></div></div>';document.body.appendChild(ov);
 var chipB=document.createElement('button');chipB.type='button';chipB.id='ptChip';chipB.hidden=true;document.body.appendChild(chipB);
 var CACHE={habitant:[],touriste:['durable-w','sport','sport-w'],noctambule:['maville-w','durable-w','sport','sport-w','expos','pour-vous']};
+var SUB={fr:['Services, démarches, métro et bus en direct','Air, déchets, vélos, rénovation'],en:['Services, procedures, live metro and bus','Air, waste, bikes, renovation'],nl:['Diensten, aanvragen, metro en bus live','Lucht, afval, fietsen, renovatie'],de:['Dienste, Anträge, Metro und Bus live','Luft, Abfall, Räder, Sanierung'],es:['Servicios, trámites, metro y bus en directo','Aire, residuos, bicis, renovación']};
+var ICO={'maville-w':'🏛️','durable-w':'🌿'};
+function carte(id,k){var x=$(id);if(!x||x.dataset.carte)return x;var h=x.querySelector('h2');if(!h)return x;x.dataset.carte='1';x.classList.add('alg');
+ var b=document.createElement('button');b.type='button';b.setAttribute('aria-expanded','false');b.innerHTML='<span>✦</span><span class="jvI" aria-hidden="true">'+ICO[id]+'</span> <b class="crT" style="color:inherit;font:inherit"></b>';h.innerHTML='';h.appendChild(b);
+ var d=x.querySelector('details');b.addEventListener('click',function(){var o=x.classList.toggle('ouv');b.setAttribute('aria-expanded',o);if(d&&o&&!d.open){var sm=d.querySelector('summary');if(sm)sm.click();else d.open=true}});
+ titres();return x}
+function titres(){var l=lg(),c=get(KC),n=c&&get()==='habitant'?nomC(c):'';
+ [['maville-w',TX[l].mv+(n?' · '+n:''),0],['durable-w',{fr:'Ma métropole durable',en:'My sustainable metropolis',nl:'Mijn duurzame metropool',de:'Meine nachhaltige Metropole',es:'Mi metrópoli sostenible'}[l],1]].forEach(function(a){var x=$(a[0]);if(!x)return;var t=x.querySelector('.crT'),b=x.querySelector('h2 button');if(t&&t.textContent!==a[1])t.textContent=a[1];if(b&&b.getAttribute('data-bs')!==SUB[l][a[2]])b.setAttribute('data-bs',SUB[l][a[2]])})}
 function ranger(p){
  [].forEach.call(document.querySelectorAll('.ptHide'),function(e){e.classList.remove('ptHide')});
  (CACHE[p]||[]).forEach(function(id){var e=$(id);if(e)e.classList.add('ptHide')});
- var mv=$('maville-w'),du=$('durable-w'),ref=$('temps-forts')||$('itaBas');
- if(mv&&du&&ref&&ref.parentNode===mv.parentNode){
-  if(p==='habitant'){ref.parentNode.insertBefore(mv,ref);ref.parentNode.insertBefore(du,ref)}
-  else{var b=$('itaBas');if(b&&b.parentNode===mv.parentNode){b.parentNode.insertBefore(du,b.nextSibling);b.parentNode.insertBefore(mv,b.nextSibling)}}
- }}
+ var g=$('itaBas'),mv=carte('maville-w'),du=carte('durable-w');if(!g||!mv||!du)return;
+ if(p==='habitant'){g.insertBefore(du,g.firstChild);g.insertBefore(mv,g.firstChild)}else{g.appendChild(mv);g.appendChild(du)}}
 function mode(m){var b=document.querySelector('#jn .t[data-v="'+m+'"]');if(!b)return false;if(b.getAttribute('aria-pressed')!=='true')b.click();return true}
-function nomMaVille(){var c=get(KC),n=c&&get()==='habitant'?nomC(c):'';var h=document.querySelector('#maville-w h2');if(h){var w=TX[lg()].mv+(n?' · '+n:'');if(h.dataset.w!==w){h.dataset.w=w;h.innerHTML='<span>✦</span> '+esc(w)}}}
+function nomMaVille(){titres()}
 function commune(c){var b=document.querySelector('#cities button[data-c="'+c+'"]');if(b&&b.getAttribute('aria-pressed')!=='true')b.click()}
-function appliquer(p,choix){var n=0;(function t(){if(!mode(p==='noctambule'?'nuit':'jour')&&n++<30)return setTimeout(t,200);ranger(p);nomMaVille();
+function appliquer(p,choix){var n=0;(function t(){if((!mode(p==='noctambule'?'nuit':'jour')||!$('itaBas'))&&n++<30)return setTimeout(t,200);ranger(p);nomMaVille();
   if(choix&&p==='habitant'&&get(KC))setTimeout(function(){commune(get(KC))},300);
   document.documentElement.setAttribute('data-pt',p);window.scrollTo(0,0)})();chip()}
 function chip(){var p=get();if(!p||!TX.fr.p[p]){chipB.hidden=true;return}var x=TX[lg()],c=p==='habitant'&&get(KC)?' '+nomC(get(KC)):'';chipB.textContent=x.p[p][0]+' '+x.p[p][1]+c+' · '+x.c;chipB.hidden=false}
@@ -53,6 +58,6 @@ function porte(){var x=TX[lg()];$('ptT').textContent=x.t;$('ptS').textContent=x.
  ov.hidden=false}
 chipB.onclick=porte;
 var mo;try{new MutationObserver(function(){clearTimeout(mo);mo=setTimeout(function(){nomMaVille();chip()},120)}).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['lang']})}catch(e){}
-function go(){var p=get(),ch=false;try{ch=sessionStorage.getItem('mel-pt-choix')==='1';sessionStorage.removeItem('mel-pt-choix')}catch(e){}if(p&&TX.fr.p[p])appliquer(p,ch);else porte()}
+function go(){var p=get(),ch=false;try{ch=sessionStorage.getItem('mel-pt-choix')==='1';sessionStorage.removeItem('mel-pt-choix')}catch(e){}if(p&&TX.fr.p[p])appliquer(p,ch);else{porte();var n=0;(function w(){if(!$('itaBas')&&n++<30)return setTimeout(w,200);ranger('')})()}}
 if(document.readyState==='complete')setTimeout(go,400);else window.addEventListener('load',function(){setTimeout(go,400)});
 })();
