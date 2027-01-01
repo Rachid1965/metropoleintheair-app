@@ -1,0 +1,26 @@
+{
+ "regle": "Restaurants, bars et pubs des 95 communes de la MEL (décision de Christophe, 2/01/2027). Au moins 4,5/5 avec 30 avis, jusqu'à 4,3 s'il en manque, jamais plus bas ; guides d'abord (Michelin, Gault&Millau, Petit Futé), notes pour recouper ; aucune note affichée. Coordonnées : Géoplateforme (adresse officielle). Une commune déjà servie par le guide (Lille, Roubaix, Croix, Villeneuve-d'Ascq) garde sa liste.",
+ "maj": "2027-01-02",
+ "communes": {
+  "lamadeleine": [
+   {"type": "resto", "n": "Saisons – Cave à manger", "a": "2 place Massenet", "lat": 50.649728, "lon": 3.077146,
+    "fr": "Cuisine de saison et produits locaux, avec une belle cave à vins. Recommandé par le Guide Michelin.",
+    "en": "Seasonal cooking and local produce, with a fine wine list. Recommended by the Michelin Guide.",
+    "nl": "Seizoenskeuken en lokale producten, met een mooie wijnkaart. Aanbevolen door de Michelingids.",
+    "de": "Saisonale Küche mit regionalen Produkten und schöner Weinauswahl. Vom Guide Michelin empfohlen.",
+    "es": "Cocina de temporada y producto local, con una buena bodega. Recomendado por la Guía Michelin."},
+   {"type": "resto", "n": "La Maniguette", "a": "233 rue du Général-de-Gaulle", "lat": 50.657651, "lon": 3.073663,
+    "fr": "Cuisine du marché relevée d'épices, légumes du potager de la maison. Saluée par le Gault&Millau.",
+    "en": "Market cooking lifted with spices, vegetables from the restaurant's own garden. Praised by Gault&Millau.",
+    "nl": "Marktkeuken met specerijen en groenten uit de eigen moestuin. Geprezen door Gault&Millau.",
+    "de": "Marktküche mit Gewürzen und Gemüse aus dem eigenen Garten. Von Gault&Millau gelobt.",
+    "es": "Cocina de mercado con especias y verduras de su propio huerto. Elogiado por Gault&Millau."},
+   {"type": "resto", "n": "Il Piccolo Mulino", "a": "128 avenue de la République", "lat": 50.646585, "lon": 3.076516,
+    "fr": "Trattoria italienne : pizzas à la pâte bien levée et produits importés d'Italie.",
+    "en": "Italian trattoria: well-risen pizza dough and produce imported from Italy.",
+    "nl": "Italiaanse trattoria: goed gerezen pizzadeeg en producten uit Italië.",
+    "de": "Italienische Trattoria: gut gegangener Pizzateig und Produkte aus Italien.",
+    "es": "Trattoria italiana: masa de pizza bien fermentada y productos importados de Italia."}
+  ]
+ }
+}
