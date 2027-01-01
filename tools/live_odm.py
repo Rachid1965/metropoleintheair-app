@@ -742,6 +742,17 @@ OONM_SALLES = [(r'corum|salle pasteur|op[ée]ra berlioz', 'Le Corum (Opéra Berl
                (r'op[ée]ra com[ée]die|salle moli[èe]re', 'Opéra Comédie', 43.607846, 3.878727)]
 
 
+def _get_salle(url):  # 1/01/2027 : agendas des salles, délai court (une salle muette ne doit pas retarder tout le passage)
+    req = urllib.request.Request(url, headers={'Accept': 'application/json,*/*', 'User-Agent': 'MetropoleInTheAir (contact@metropoleintheair.com)'})
+    for i in range(3):
+        try:
+            return json.load(urllib.request.urlopen(req, timeout=40))
+        except Exception as e:  # noqa: BLE001
+            print('  salle essai', i + 1, url[:80], e)
+            time.sleep(10 * (i + 1))
+    raise RuntimeError('salle injoignable')
+
+
 def _salles_fr(slug, m, events, places, seen_t, stats, today, horizon, zone_of, norm, tz):
     zone_large = zone_of  # le Zénith (Eckbolsheim) est à 4 km du quartier le plus proche : rayon élargi pour lui seul, comme dans le guide (quartier Petite France – Gare)
     zone_of_z = lambda m_, la_, lo_, t_: zone_large(dict(m_, maxd=max(m_.get('maxd', 3500), 6000)), la_, lo_, t_)
@@ -792,7 +803,7 @@ def _salles_fr(slug, m, events, places, seen_t, stats, today, horizon, zone_of, 
             elif kind == 'tribe':
                 u = url + '/wp-json/tribe/events/v1/events?per_page=50&start_date=%s&end_date=%s' % (today.isoformat(), horizon.isoformat())
                 for _ in range(10):
-                    J = _get(u)
+                    J = _get_salle(u)
                     for e in J.get('events', []):
                         title = _txt(e.get('title') or '').strip()
                         v = e.get('venue') if isinstance(e.get('venue'), dict) else {}
@@ -843,7 +854,7 @@ def _salles_fr(slug, m, events, places, seen_t, stats, today, horizon, zone_of, 
                 now = time.time()
                 liens = []
                 for page in range(1, 4):
-                    data = _get(url + ('&' if '?' in url else '?') + 'per_page=100&_fields=link&page=%d' % page)
+                    data = _get_salle(url + ('&' if '?' in url else '?') + 'per_page=100&_fields=link&page=%d' % page)
                     if not data:
                         break
                     liens += [x['link'] for x in data if x.get('link')]
