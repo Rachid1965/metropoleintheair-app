@@ -1837,7 +1837,7 @@
   }
  },
  "nantes": {
-  "mois": "2026-12",
+  "mois": "2027-01",
   "C": {
    "centre": [
     [
@@ -1927,18 +1927,6 @@
      47.204148,
      -1.564819,
      "https://www.eklohotels.com/nantes"
-    ],
-    [
-     "Seven Urban Suites Nantes Centre",
-     "10 rue Konrad Adenauer",
-     "Appart’hôtel quatre étoiles avec kitchenettes, bar et terrasse. Parking couvert payant.",
-     "Four-star aparthotel with kitchenettes, a bar and a terrace. Covered car park at extra charge.",
-     "Viersterrenaparthotel met kitchenettes, bar en terras. Overdekte parking tegen betaling.",
-     "Vier-Sterne-Aparthotel mit Kitchenettes, Bar und Terrasse. Überdachter Parkplatz gegen Gebühr.",
-     "Apartahotel de cuatro estrellas con cocina pequeña, bar y terraza. Aparcamiento cubierto de pago.",
-     47.207814,
-     -1.539544,
-     ""
     ]
    ],
    "erdre": [
@@ -1998,15 +1986,15 @@
    "reze": [
     [
      "Akena Nantes Rezé Aéroport",
-     "Rue des Bruyères",
+     "12 rue des Bruyères",
      "Trois étoiles construit en 2021, 79 chambres climatisées, bar et terrasse. Parking gratuit.",
      "Three-star hotel built in 2021, with 79 air-conditioned rooms, a bar and a terrace. Free parking.",
      "Driesterrenhotel uit 2021 met 79 kamers met airconditioning, bar en terras. Gratis parking.",
      "2021 erbautes Drei-Sterne-Hotel mit 79 klimatisierten Zimmern, Bar und Terrasse. Kostenloser Parkplatz.",
      "Hotel de tres estrellas construido en 2021, con 79 habitaciones climatizadas, bar y terraza. Aparcamiento gratuito.",
-     47.160135,
-     -1.540852,
-     ""
+     47.1602852,
+     -1.5412571,
+     "https://www.hotel-akena-nantes-aeroport.com/"
     ],
     [
      "ibis budget Nantes Rezé Aéroport",
