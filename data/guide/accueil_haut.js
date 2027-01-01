@@ -4,7 +4,7 @@
 (function(){
 if(window.itaAH)return;window.itaAH=1;
 var TX={fr:['Choisissez votre ville','Votre langue','Les villes de la métropole de Lille'],en:['Choose your city','Your language','Towns in the Lille metropolis'],nl:['Kies uw stad','Uw taal','De steden van de metropool Rijsel'],de:['Wählen Sie Ihre Stadt','Ihre Sprache','Die Städte der Metropole Lille'],es:['Elija su ciudad','Su idioma','Las ciudades de la metrópolis de Lille']};
-var NA={fr:'Gratuit · Sans pub · Sans inscription · Sélection indépendante',en:'Free · No ads · No sign-up · Independent selection',nl:'Gratis · Zonder reclame · Zonder registratie · Onafhankelijke selectie',de:'Kostenlos · Ohne Werbung · Ohne Anmeldung · Unabhängige Auswahl',es:'Gratis · Sin publicidad · Sin registro · Selección independiente'};/* 1/01/2027, demande de Christophe : ligne « sans pub » sous la phrase d'accueil */
+var NA={fr:'Gratuit · Sans inscription · Sélection indépendante · Mise à jour tous les jours · Sans pub',en:'Free · No sign-up · Independent selection · Updated every day · No ads',nl:'Gratis · Zonder registratie · Onafhankelijke selectie · Elke dag bijgewerkt · Zonder reclame',de:'Kostenlos · Ohne Anmeldung · Unabhängige Auswahl · Täglich aktualisiert · Ohne Werbung',es:'Gratis · Sin registro · Selección independiente · Actualizado cada día · Sin publicidad'};/* 1/01/2027, demande de Christophe : ligne « sans pub » sous la phrase d'accueil */
 var CSS='.mita .hero.itaH .itaNoAd{margin:8px 0 0;font:600 clamp(11px,1.4vw,14px)/1.4 system-ui,sans-serif;letter-spacing:.06em;color:#e9c46a}'+
 '.mita .hero.itaH{padding:clamp(14px,2.2vw,26px) clamp(14px,4vw,44px) clamp(18px,3vw,36px)}'+
 '.mita .hero.itaH .itaLg{margin:0 0 14px;padding:0;border:0;background:none;max-width:none}'+
