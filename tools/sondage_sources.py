@@ -8,6 +8,16 @@ def get(u):
     with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=8) as r: return r.status, r.headers.get('content-type', ''), r.read(400000).decode('utf-8', 'replace')
 SITES = [x.strip() for x in os.environ.get('SITES', '').split(',') if x.strip()]
 def sonde(s):
+    if s.startswith('ld:'):  # 1/01/2027 : événements schema.org (JSON-LD) d'une page
+        import re
+        try:
+            st, ct, b = get(s[3:])
+            for x in re.findall(r'<script[^>]+application/ld\+json[^>]*>(.*?)</script>', b, re.S):
+                if 'Event' in x: print('LD', s[3:], '|', ' '.join(x.split())[:1500], flush=True)
+            print('LD', s[3:], '| fin, scripts=', b.count('application/ld+json'), flush=True)
+        except Exception as e:
+            print('LD', s[3:], '| ERREUR', repr(e)[:200], flush=True)
+        return
     if s.startswith('dump:'):  # 1/01/2027 : affiche le début de la réponse d'une adresse précise (inspection d'une piste)
         try:
             st, ct, b = get(s[5:])
