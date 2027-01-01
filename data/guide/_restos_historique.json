@@ -543,7 +543,8 @@
   "centre": [
    {
     "sem": [
-     "2026-12-21"
+     "2026-12-21",
+     "2027-01-04"
     ],
     "r": [
      "Mắm From Hanoï",
@@ -609,7 +610,8 @@
   "marais": [
    {
     "sem": [
-     "2026-12-21"
+     "2026-12-21",
+     "2027-01-04"
     ],
     "r": [
      "Jip",
@@ -625,7 +627,8 @@
    },
    {
     "sem": [
-     "2026-12-21"
+     "2026-12-21",
+     "2027-01-04"
     ],
     "r": [
      "Lissit",
@@ -654,6 +657,22 @@
      48.8536111,
      2.3806195
     ]
+   },
+   {
+    "sem": [
+     "2027-01-04"
+    ],
+    "r": [
+     "Épopée",
+     "52 rue Léon-Frot",
+     "Cuisine de saison et produits locaux, signée par une cheffe japonaise, avec des vins nature. Bib Gourmand du Guide Michelin, fermé dimanche et lundi.",
+     "Seasonal cooking with local produce by a Japanese chef, paired with natural wines. Bib Gourmand in the Michelin Guide, closed Sunday and Monday.",
+     "Seizoenskeuken met lokale producten van een Japanse chef, met natuurwijnen. Bib Gourmand in de Michelingids, gesloten op zondag en maandag.",
+     "Saisonale Küche mit regionalen Produkten von einer japanischen Köchin, dazu Naturweine. Bib Gourmand im Guide Michelin, Sonntag und Montag geschlossen.",
+     "Cocina de temporada con producto local, de una chef japonesa, con vinos naturales. Bib Gourmand de la Guía Michelin, cierra domingo y lunes.",
+     48.8561516,
+     2.3861883
+    ]
    }
   ],
   "rivegauche": [
@@ -675,7 +694,8 @@
    },
    {
     "sem": [
-     "2026-12-21"
+     "2026-12-21",
+     "2027-01-04"
     ],
     "r": [
      "Kodawari Ramen – Yokochō",
@@ -691,7 +711,8 @@
    },
    {
     "sem": [
-     "2026-12-21"
+     "2026-12-21",
+     "2027-01-04"
     ],
     "r": [
      "Capsule",
@@ -757,7 +778,8 @@
   "opera": [
    {
     "sem": [
-     "2026-12-21"
+     "2026-12-21",
+     "2027-01-04"
     ],
     "r": [
      "Mandoobar",
@@ -789,7 +811,8 @@
    },
    {
     "sem": [
-     "2026-12-21"
+     "2026-12-21",
+     "2027-01-04"
     ],
     "r": [
      "Le Savarin",
@@ -799,8 +822,8 @@
      "Klassieke Franse bistro met enkele inventieve accenten. Bib Gourmand in de Michelingids.",
      "Klassisches französisches Bistro mit einigen kreativen Akzenten. Bib Gourmand im Guide Michelin.",
      "Bistró francés clásico con algunos toques creativos. Bib Gourmand de la Guía Michelin.",
-     null,
-     null
+     48.8795859,
+     2.3396022
     ]
    },
    {
@@ -823,7 +846,8 @@
   "eiffel": [
    {
     "sem": [
-     "2026-12-21"
+     "2026-12-21",
+     "2027-01-04"
     ],
     "r": [
      "20 Eiffel",
@@ -839,7 +863,8 @@
    },
    {
     "sem": [
-     "2026-12-21"
+     "2026-12-21",
+     "2027-01-04"
     ],
     "r": [
      "Le CasseNoix",
@@ -884,12 +909,45 @@
      48.8463108,
      2.3078408
     ]
+   },
+   {
+    "sem": [
+     "2027-01-04"
+    ],
+    "r": [
+     "Rosemarie",
+     "149 rue de l’Université",
+     "Bistrot de plats traditionnels et de saison, près du pont de l’Alma. Bib Gourmand du Guide Michelin, fermé samedi et dimanche.",
+     "Bistro serving traditional, seasonal dishes near the Pont de l’Alma. Bib Gourmand in the Michelin Guide, closed Saturday and Sunday.",
+     "Bistro met traditionele seizoensgerechten, vlak bij de Pont de l’Alma. Bib Gourmand in de Michelingids, gesloten op zaterdag en zondag.",
+     "Bistro mit traditionellen, saisonalen Gerichten nahe dem Pont de l’Alma. Bib Gourmand im Guide Michelin, Samstag und Sonntag geschlossen.",
+     "Bistró de platos tradicionales y de temporada, cerca del puente del Alma. Bib Gourmand de la Guía Michelin, cierra sábado y domingo.",
+     48.8611264,
+     2.3055501
+    ]
+   },
+   {
+    "sem": [
+     "2027-01-04"
+    ],
+    "r": [
+     "L’Antre Amis",
+     "9 rue Bouchut",
+     "Carte courte et de saison, entre classiques et petites assiettes, vers Ségur. Bib Gourmand du Guide Michelin, fermé samedi et dimanche.",
+     "Short seasonal menu mixing classics and small plates, near Ségur. Bib Gourmand in the Michelin Guide, closed Saturday and Sunday.",
+     "Korte seizoenskaart met klassiekers en kleine gerechtjes, bij Ségur. Bib Gourmand in de Michelingids, gesloten op zaterdag en zondag.",
+     "Kurze saisonale Karte mit Klassikern und kleinen Tellern, nahe Ségur. Bib Gourmand im Guide Michelin, Samstag und Sonntag geschlossen.",
+     "Carta corta y de temporada, entre clásicos y platillos, cerca de Ségur. Bib Gourmand de la Guía Michelin, cierra sábado y domingo.",
+     48.8468197,
+     2.310224
+    ]
    }
   ],
   "montmartre": [
    {
     "sem": [
-     "2026-12-21"
+     "2026-12-21",
+     "2027-01-04"
     ],
     "r": [
      "Fana",
@@ -905,7 +963,8 @@
    },
    {
     "sem": [
-     "2026-12-21"
+     "2026-12-21",
+     "2027-01-04"
     ],
     "r": [
      "Ose",
@@ -1003,7 +1062,8 @@
   "est": [
    {
     "sem": [
-     "2026-12-21"
+     "2026-12-21",
+     "2027-01-04"
     ],
     "r": [
      "Lao Siam",
@@ -1053,7 +1113,8 @@
   "bercy": [
    {
     "sem": [
-     "2026-12-21"
+     "2026-12-21",
+     "2027-01-04"
     ],
     "r": [
      "Impérial Choisy",
@@ -1087,7 +1148,8 @@
   "ouest": [
    {
     "sem": [
-     "2026-12-21"
+     "2026-12-21",
+     "2027-01-04"
     ],
     "r": [
      "Baca’v – Boulogne",
@@ -1153,7 +1215,8 @@
   "saintdenis": [
    {
     "sem": [
-     "2026-12-21"
+     "2026-12-21",
+     "2027-01-04"
     ],
     "r": [
      "O’Grand Breton",
@@ -1203,7 +1266,8 @@
   "defense": [
    {
     "sem": [
-     "2026-12-21"
+     "2026-12-21",
+     "2027-01-04"
     ],
     "r": [
      "Cabane",
