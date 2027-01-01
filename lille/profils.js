@@ -35,7 +35,7 @@ function carte(id,k){var x=$(id);if(!x||x.dataset.carte)return x;var h=x.querySe
  titres();return x}
 function ouCle(){var b=document.querySelector('#cities button[aria-pressed=true]');var c=b&&b.dataset.c;return c&&c.indexOf('t_')!==0?c:''}
 function titres(){var l=lg(),o=ouCle(),c=o||(get()==='habitant'?get(KC):''),n=c?nomC(c):'';try{if(o)localStorage.setItem('mel-ou',o);else localStorage.removeItem('mel-ou')}catch(e){}
- [['maville-w',TX[l].mv+(n?' · '+n:''),0],['durable-w',{fr:'Ma métropole durable',en:'My sustainable metropolis',nl:'Mijn duurzame metropool',de:'Meine nachhaltige Metropole',es:'Mi metrópoli sostenible'}[l],1]].forEach(function(a){var x=$(a[0]);if(!x)return;var t=x.querySelector('.crT'),b=x.querySelector('h2 button');if(t&&t.textContent!==a[1])t.textContent=a[1];if(b&&b.getAttribute('data-bs')!==SUB[l][a[2]])b.setAttribute('data-bs',SUB[l][a[2]])})}
+ [['maville-w',TX[l].mv+(n?' · '+n:''),0],['durable-w',n?{fr:'Ma ville durable',en:'My sustainable town',nl:'Mijn duurzame stad',de:'Meine nachhaltige Stadt',es:'Mi ciudad sostenible'}[l]+' · '+n:{fr:'Ma métropole durable',en:'My sustainable metropolis',nl:'Mijn duurzame metropool',de:'Meine nachhaltige Metropole',es:'Mi metrópoli sostenible'}[l],1]].forEach(function(a){var x=$(a[0]);if(!x)return;var t=x.querySelector('.crT'),b=x.querySelector('h2 button');if(t&&t.textContent!==a[1])t.textContent=a[1];if(b&&b.getAttribute('data-bs')!==SUB[l][a[2]])b.setAttribute('data-bs',SUB[l][a[2]])})}
 function ranger(p){
  [].forEach.call(document.querySelectorAll('.ptHide'),function(e){e.classList.remove('ptHide')});
  (CACHE[p]||[]).forEach(function(id){var e=$(id);if(e)e.classList.add('ptHide')});
