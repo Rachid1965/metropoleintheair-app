@@ -29,6 +29,8 @@ SOURCES['madrid'] = {'urls': ['https://datos.madrid.es/egob/catalogo/206974-0-ag
 SOURCES['barcelone'] = {'url': 'https://analisi.transparenciacatalunya.cat/resource/rhpv-yr4f.json',
                           'label': "Generalitat de Catalunya – Agenda cultural (dades obertes, analisi.transparenciacatalunya.cat)"}  # 27/12/2026, édition cachée ; Open Data BCN refuse les robots GitHub (403)
 SOURCES['strasbourg'] = {'label': "Agendas des salles (Zénith de Strasbourg, Le Point d'Eau, Ville d'Illkirch-Graffenstaden)"}  # 1/01/2027, accord de Christophe
+SOURCES['montpellier'] = {'label': "Agenda de l'Opéra Orchestre national Montpellier"}  # 1/01/2027, accord de Christophe
+SOURCES['toulouse'] = {'label': 'Agenda du Théâtre Sorano'}  # 1/01/2027, accord de Christophe
 SOURCES['nantesv'] = SOURCES['nantes']
 SOURCES['bordeauxv'] = SOURCES['bordeaux']  # appli BordeauxInTheAir (23/12/2026)  # appli NantesInTheAir (22/12/2026)
 SKIP = re.compile(r'\bmesses?\b|pri[eè]re|\bcours de\b|cours hebdo|permanence|r[ée]union d.information|conseil (municipal|m[ée]tropolitain)|'
@@ -183,7 +185,7 @@ def rows(slug, m, events, places, seen_t, stats, today, horizon, zone_of, norm, 
     elif slug == 'nice':
         _nice(src, m, events, places, seen_t, stats, today, horizon, zone_of, norm)
         _salles_fr(slug, m, events, places, seen_t, stats, today, horizon, zone_of, norm, tz)
-    elif slug == 'strasbourg':
+    elif slug in ('strasbourg', 'montpellier', 'toulouse'):
         _salles_fr(slug, m, events, places, seen_t, stats, today, horizon, zone_of, norm, tz)
     elif slug == 'barcelone':
         _catalunya(src, m, events, places, seen_t, stats, today, horizon, zone_of, norm)
@@ -707,7 +709,12 @@ SALLES_FR = {
     'strasbourg': [('wp_zenith', 'https://www.zenith-strasbourg.fr/wp-json/wp/v2/event', 'Zénith de Strasbourg', 'Eckbolsheim', 48.594394, 7.689215),
                    ('tribe', 'https://www.lepointdeau.com', "Le Point d'Eau", 'Ostwald', 48.55292, 7.708628),
                    ('ical', 'https://www.illkirch.eu/events/?ical=1', '', 'Illkirch-Graffenstaden', None, None)],
+    'montpellier': [('wp_oonm', 'https://www.opera-orchestre-montpellier.fr/wp-json/wp/v2/spectacle', '', 'Montpellier', None, None)],
+    'toulouse': [('ical_salle', 'https://www.theatre-sorano.fr/?ical=1', 'Théâtre Sorano', 'Toulouse', 43.593792, 1.449159)],
 }
+# Opéra Orchestre national Montpellier : salle déduite du texte de la fiche ; fiche sans salle reconnue (concerts hors les murs) laissée de côté.
+OONM_SALLES = [(r'corum|salle pasteur|op[ée]ra berlioz', 'Le Corum (Opéra Berlioz)', 43.613174, 3.882159),
+               (r'op[ée]ra com[ée]die|salle moli[èe]re', 'Opéra Comédie', 43.607846, 3.878727)]
 
 
 def _salles_fr(slug, m, events, places, seen_t, stats, today, horizon, zone_of, norm, tz):
@@ -774,6 +781,48 @@ def _salles_fr(slug, m, events, places, seen_t, stats, today, horizon, zone_of, 
                     u = J.get('next_rest_url')
                     if not u:
                         break
+            elif kind == 'wp_oonm':
+                for page in range(1, 6):
+                    data = _get(url + '?per_page=100&page=%d' % page)
+                    if not data:
+                        break
+                    for e in data:
+                        title = _txt((e.get('title') or {}).get('rendered', '')).strip()
+                        acf = e.get('acf') or {}
+                        blob = json.dumps(acf, ensure_ascii=False)
+                        salle = next((x for x in OONM_SALLES if re.search(x[0], blob, re.I)), None)
+                        if not title or not salle or SKIP.search(title):
+                            continue
+                        out = []
+                        for x in ((acf.get('colonne_de_droite') or {}).get('dates') or []):
+                            sd = str(x.get('date') or '')
+                            if x.get('annule') or x.get('report'):
+                                continue
+                            if today.isoformat() <= sd[:10] <= horizon.isoformat():
+                                out.append((sd[:10], '' if sd[11:16] in ('', '00:00') else sd[11:16], ''))
+                        if out:
+                            _add(events, places, seen_t, stats, m, zone_of, norm, title, salle[2], salle[3], salle[1], ville, out[:20], '', 0,
+                                 1 if re.search(r'enfant|famil|jeune public|junior', title, re.I) else 0, _kind('', title), 'Opéra Orchestre national Montpellier')
+                    if len(data) < 100:
+                        break
+            elif kind == 'ical_salle':
+                req = urllib.request.Request(url, headers={'User-Agent': 'MetropoleInTheAir (contact@metropoleintheair.com)'})
+                txt = re.sub(r'\r?\n[ \t]', '', urllib.request.urlopen(req, timeout=60).read().decode('utf-8', 'replace'))
+                for b in txt.split('BEGIN:VEVENT')[1:]:
+                    f = {}
+                    for l in b.splitlines():
+                        if ':' in l:
+                            k, v = l.split(':', 1)
+                            f.setdefault(k.split(';')[0].strip(), v.strip())
+                    v = f.get('DTSTART', '')
+                    if len(v) < 8:
+                        continue
+                    d = v[:4] + '-' + v[4:6] + '-' + v[6:8]
+                    h = (v[9:11] + ':' + v[11:13]) if 'T' in v and not v.endswith('Z') else ''
+                    title = html.unescape(f.get('SUMMARY', '').replace('\\,', ',')).strip()
+                    if title and today.isoformat() <= d <= horizon.isoformat() and not SKIP.search(title):
+                        _add(events, places, seen_t, stats, m, zone_of, norm, title, la, lo, nom, ville, [(d, '' if h == '00:00' else h, '')], '', 0,
+                             1 if re.search(r'enfant|famil|jeune public', title, re.I) else 0, _kind('', title), nom)
             elif kind == 'ical':
                 req = urllib.request.Request(url, headers={'User-Agent': 'MetropoleInTheAir (contact@metropoleintheair.com)'})
                 txt = re.sub(r'\r?\n[ \t]', '', urllib.request.urlopen(req, timeout=60).read().decode('utf-8', 'replace'))
