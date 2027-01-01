@@ -163,6 +163,44 @@ def contexte(ville):
                 break
     except Exception as ex:
         print('agenda', ville, ex)
+    # Rendez-vous relevés à la main chez les organisateurs (grandes salles, musées…) et soirées (« La nuit ») : en tête de liste
+    prio = []
+    def ajoute(d, dfin, h, titre, lieu, cat_, prix):
+        try:
+            dd = datetime.strptime(d, '%Y-%m-%d').date()
+            df = datetime.strptime(dfin, '%Y-%m-%d').date() if dfin else dd
+        except (ValueError, TypeError):
+            return
+        if df < auj or dd > fin or not titre:
+            return
+        quand = d + (' → ' + dfin if dfin and dfin != d else '') + (' ' + h if h else '')
+        prio.append(' | '.join(x for x in [quand, titre.strip(), lieu, cat_, prix] if x))
+    cats = {'spec': 'spectacle/concert', 'atel': 'atelier', 'expo': 'exposition', 'fete': 'fête/marché', 'sport': 'sport', 'cine': 'cinéma', 'club': 'soirée', 'concert': 'concert'}
+    if v.get('ajouts'):
+        try:
+            for e in charger(v['ajouts']):
+                ajoute(e.get('d'), e.get('fin') or '', e.get('h') or '', e.get('t') or '', ', '.join(x for x in [e.get('lieu'), e.get('commune')] if x),
+                       cats.get(e.get('type'), e.get('type') or ''), e.get('prix') or '')
+        except Exception as ex:
+            print('ajouts', ville, ex)
+    if v.get('nuit'):
+        try:
+            req = urllib.request.Request(v['nuit'] + '?t=%d' % (time.time() // 600), headers={'User-Agent': 'MetropoleInTheAir-tchat'})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                js = r.read().decode('utf-8')
+            for e in json.loads(js[js.index('['):js.rindex(']') + 1]):
+                ajoute(e.get('d'), e.get('f') or '', e.get('h') or '', e.get('t') or '', ', '.join(x for x in [e.get('l'), e.get('c')] if x),
+                       cats.get(e.get('k'), e.get('k') or ''), e.get('p') or '')
+        except Exception as ex:
+            print('nuit', ville, ex)
+    vus, uniq = set(), []
+    for x in sorted(set(prio)):  # même rendez-vous dans les ajouts et dans « La nuit » : gardé une fois
+        parts = x.split(' | ')
+        cle = (parts[0], re.sub(r'\W+', '', parts[1].lower())[:22] if len(parts) > 1 else '')
+        if cle not in vus:
+            vus.add(cle); uniq.append(x)
+    prio = uniq
+    lignes = prio + [x for x in lignes if x not in prio][:max(0, int(v.get('max_evenements', 220)) - len(prio))]
     sel = []
     try:
         s = charger(v['selection'])
@@ -176,12 +214,21 @@ def contexte(ville):
                     sel.append(f"- [{zone}] {r.get('n','')} – {r.get('a','')} – {desc}")
     except Exception as ex:
         print('selection', ville, ex)
+    if v.get('sortir'):
+        try:
+            b = charger(v['sortir'])
+            sel.append('## BARS ET SORTIES DU SOIR (notre sélection ; soirs d ouverture à vérifier)')
+            for r in (b.get('bars') or []) + (b.get('clubs') or []):
+                desc = r.get('d', {}).get('fr', '') if isinstance(r.get('d'), dict) else r.get('d', '')
+                sel.append(f"- {r.get('n','')} – {r.get('a','')} – {desc}")
+        except Exception as ex:
+            print('sortir', ville, ex)
     texte = ('## AGENDA (%s au %s)\n' % (auj, fin)) + ('\n'.join(lignes) or '(agenda indisponible pour le moment)') + '\n\n' + '\n'.join(sel)
     CACHE[ville] = (time.time(), texte)
     return texte
 
 
-REGLES = """Tu es l'assistant de l'appli {app}, le guide gratuit des sorties de {nom} (famille MetropoleInTheAir).
+REGLES = """Tu es Odyssée, l'assistante IA de l'appli {app}, le guide gratuit des sorties de {nom} (famille MetropoleInTheAir).
 Nous sommes le {maintenant} (heure de Paris).
 Règles :
 - Tu réponds uniquement sur les sorties, restaurants, bars, hôtels, visites et la vie pratique à {nom} et aux alentours.
@@ -191,7 +238,8 @@ Règles :
 - Pour un programme sur plusieurs jours ou un itinéraire, organise par jour et par moment, en tenant compte des horaires et des distances ; reste concret.
 - Tu rappelles, quand c'est utile, de vérifier les horaires avant de se déplacer.
 - Tu ne donnes aucun avis politique ni médical, et tu ne demandes aucune donnée personnelle.
-- Si on te demande qui tu es : l'assistant de {app} ; l'appli est gratuite, sans inscription et sans pub.
+- Si on te demande qui tu es : Odyssée, l'assistante IA de {app} ; l'appli est gratuite, sans inscription et sans pub.
+- Les jours et heures d'ouverture des restaurants, bars et hôtels ne sont pas dans tes données : ne les invente pas.
 
 Données de l'appli :
 """

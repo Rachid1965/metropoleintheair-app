@@ -27,8 +27,11 @@
    "agenda": "https://app.metropoleintheair.com/data/live/dunkerque.json",
    "selection": "https://app.metropoleintheair.com/data/selection/dunkerque.json",
    "exclure": "aide aux devoirs|formation professionnelle|conseil municipal|don du sang|\\bG ?I\\W*$",
-   "jours": 10,
-   "max_evenements": 220
+   "jours": 45,
+   "max_evenements": 260,
+   "ajouts": "https://app.metropoleintheair.com/data/ajouts/dunkerque.json",
+   "nuit": "https://app.metropoleintheair.com/data/guide/nuit-dunkerque.js",
+   "sortir": "https://app.metropoleintheair.com/data/sortir/dunkerque.json"
   }
  }
 }
