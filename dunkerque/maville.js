@@ -14,6 +14,9 @@ var D={
  bus:['Bus en temps réel','Live buses','Bussen live','Busse in Echtzeit','Autobuses en tiempo real'],
  sig:['Signaler un problème','Report a problem','Een probleem melden','Ein Problem melden','Señalar un problema'],
  act:['Actualités','News','Nieuws','Aktuelles','Noticias'],
+ dec:['Déchets','Waste collection','Afvalophaling','Müllabfuhr','Recogida de basura'],
+ decn:['Vos jours de collecte : tapez votre adresse. Calendrier officiel de la Communauté urbaine de Dunkerque. Bientôt connecté directement à l’appli.','Your collection days: type your address. Official calendar of the Communauté urbaine de Dunkerque. Soon connected directly to the app.','Uw ophaaldagen: typ uw adres. Officiële kalender van de Communauté urbaine de Dunkerque. Binnenkort rechtstreeks in de app.','Ihre Abholtage: Adresse eingeben. Offizieller Kalender der Communauté urbaine de Dunkerque. Bald direkt in der App.','Sus días de recogida: escriba su dirección. Calendario oficial de la Communauté urbaine de Dunkerque. Pronto conectado directamente a la app.'],
+ decouv:['Ouvrir en plein écran','Open full screen','Volledig scherm openen','Im Vollbild öffnen','Abrir en pantalla completa'],
  dem:['Démarches','Online services','Online diensten','Online-Dienste','Trámites'],
  app:['Autres applis','Other apps','Andere apps','Andere Apps','Otras apps'],
  gratuit:["Bus gratuits 7 j/7 sur tout le réseau DK'BUS.","Buses are free 7 days a week on the whole DK'BUS network.","Bussen zijn 7 dagen per week gratis op het hele DK'BUS-net.","Busse sind auf dem ganzen DK'BUS-Netz 7 Tage die Woche kostenlos.","Autobuses gratuitos 7 días a la semana en toda la red DK'BUS."],
@@ -109,8 +112,8 @@ if(FORM==='ville'){var hs=document.createElement('style');hs.textContent='.hero 
 var ANNS=null,STOPS=null,ROUTES=null,RTD=null,cur='',curStop=null;
 function draw(){
  var i=ix();
- var vis=MODE==='visiteur',ask=!MODE&&FORM!=='ville',TL=vis?[['bus','🚌'],['srv','📍'],['app','📲']]:[['bus','🚌'],['srv','📍'],['sig','🛠️'],['act','📰'],['son','🗳️'],['dem','📋'],['app','📲']];
- if(vis&&['sig','act','son','dem'].indexOf(cur)>=0)cur='';
+ var vis=MODE==='visiteur',ask=!MODE&&FORM!=='ville',TL=vis?[['bus','🚌'],['srv','📍'],['app','📲']]:[['bus','🚌'],['srv','📍'],['sig','🛠️'],['act','📰'],['son','🗳️'],['dem','📋'],['dec','🗑️'],['app','📲']];
+ if(vis&&['sig','act','son','dem','dec'].indexOf(cur)>=0)cur='';
  sec.innerHTML='<summary><span class="ic">'+(vis?'🧭':'🏛️')+'</span><span class="h">'+t(vis?'pratique':'titre')+'</span><span class="c"></span></summary><div class="body">'+
  (ask?'<div class="mvQ"><b>'+t('qui')+'</b><div><button type="button" class="mvB" data-m="habitant">'+t('hab')+'</button><button type="button" class="mvB l" data-m="visiteur">'+t('vis')+'</button></div></div>':'')+
  '<p class="intro">'+t(FORM==='ville'?'intro3':vis?'intro2':'intro')+(FORM!=='ville'&&MODE?' <a href="#" class="mvChg">'+(vis?t('hab'):t('vis'))+'</a>':'')+'</p><div class="mvT">'+
@@ -121,10 +124,12 @@ function draw(){
  '<div class="mvP" id="mvP_act"><h3>📰 '+t('act')+'</h3><div id="mvAct"></div></div>'+
  '<div class="mvP" id="mvP_son"><h3>🗳️ '+t('son')+'</h3><div id="mvSon"></div><div class="n">'+t('sondn')+'</div></div>'+
  '<div class="mvP mvL" id="mvP_dem"><h3>📋 '+t('dem')+'</h3>'+'<label for="mvDemS" style="display:block;margin:10px 0 4px;font-size:14px;font-weight:600">'+t('choisirdem')+'</label><select id="mvDemS" style="width:100%;padding:10px;border:1px solid var(--line);border-radius:10px;font-size:15px;background:#fff;color:var(--ink)">'+DEM.map(function(x,k){return '<option value="'+k+'">'+x[0]+' '+esc(x[1])+'</option>'}).join('')+'</select><div id="mvDemD" aria-live="polite"></div></div>'+
+ '<div class="mvP mvL" id="mvP_dec"><h3>🗑️ '+t('dec')+'</h3><div class="n">'+t('decn')+'</div><iframe id="mvDecF" title="'+esc(t('dec'))+'" data-src="https://mesinfosdechets.cud.fr/" style="width:100%;height:560px;border:1px solid var(--line);border-radius:12px;margin:8px 0;background:#fff" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe><a class="mvB l" href="https://mesinfosdechets.cud.fr/" target="_blank" rel="noopener">'+t('decouv')+'</a></div>'+
  '<div class="mvP mvL" id="mvP_app"><h3>📲 '+t('app')+'</h3>'+'<label for="mvAppS" style="display:block;margin:10px 0 4px;font-size:14px;font-weight:600">'+t('choisirapp')+'</label><select id="mvAppS" style="width:100%;padding:10px;border:1px solid var(--line);border-radius:10px;font-size:15px;background:#fff;color:var(--ink)">'+APPS.map(function(x,k){return '<option value="'+k+'">'+x[0]+' '+esc(x[1])+'</option>'}).join('')+'</select><div id="mvAppD" aria-live="polite"></div></div></div>';
  sec.querySelectorAll('.mvQ button').forEach(function(b){b.onclick=function(){setMode(b.dataset.m)}});var cg=sec.querySelector('.mvChg');if(cg)cg.onclick=function(e){e.preventDefault();setMode(MODE==='visiteur'?'habitant':'visiteur')};
- sec.querySelectorAll('.mvT button').forEach(function(b){b.onclick=function(){cur=cur===b.dataset.p?'':b.dataset.p;show();if(cur==='bus')loadStops();if(cur==='act')drawAct();if(cur==='son')drawSon();if(cur==='srv')loadSrv()}});
- show();bindBus();bindSig();bindDem();bindApp();if(cur==='srv')loadSrv();if(cur==='act')drawAct();if(cur==='son')drawSon();if(curStop)openStop(curStop);
+ sec.querySelectorAll('.mvT button').forEach(function(b){b.onclick=function(){cur=cur===b.dataset.p?'':b.dataset.p;show();if(cur==='bus')loadStops();if(cur==='act')drawAct();if(cur==='son')drawSon();if(cur==='srv')loadSrv();if(cur==='dec')loadDec()}});
+ function loadDec(){var f=document.getElementById('mvDecF');if(f&&!f.src)f.src=f.dataset.src}
+ show();if(cur==='dec')loadDec();bindBus();bindSig();bindDem();bindApp();if(cur==='srv')loadSrv();if(cur==='act')drawAct();if(cur==='son')drawSon();if(curStop)openStop(curStop);
 }
 function show(){sec.querySelectorAll('.mvT button').forEach(function(b){b.classList.toggle('on',b.dataset.p===cur)});sec.querySelectorAll('.mvP').forEach(function(p){p.classList.toggle('on',p.id==='mvP_'+cur)})}
 /* ---------- alertes et actualités ---------- */

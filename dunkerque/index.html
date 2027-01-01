@@ -545,7 +545,7 @@ function go(){var w=document.querySelector('.langs');if(!w){setTimeout(go,300);r
   else if(navigator.clipboard){navigator.clipboard.writeText(u).then(function(){b.textContent=TX[l][1];setTimeout(lab,2000)},function(){prompt('',u)})}else prompt('',u)})}
 if(document.readyState!=='loading')go();else document.addEventListener('DOMContentLoaded',go)})();</script>
 <!-- /PARTAGE -->
-<script src="natif.js" defer></script><script src="https://app.metropoleintheair.com/data/sport/sport.js" defer></script><script src="https://app.metropoleintheair.com/data/durable/durable.js" defer></script><script src="maville.js?v=3" defer></script>
+<script src="natif.js" defer></script><script src="https://app.metropoleintheair.com/data/sport/sport.js" defer></script><script src="https://app.metropoleintheair.com/data/durable/durable.js" defer></script><script src="maville.js?v=4" defer></script>
 <script>window.ITA_A11Y={app:"dunkerque",nom:"DunkerqueInTheAir"}</script>
 <script src="https://app.metropoleintheair.com/data/a11y/a11y.js?v=1" defer></script>
 <script>/* Mentions légales : « Vos données » (ajouté par mesure.js) rangé dans la fenêtre des mentions */(function(){var n=0;function range(){var b=document.getElementById('itaDn'),d=document.getElementById('ftDlg');if(!b||!d)return false;if(d.contains(b))return true;var p=b.previousSibling;if(p&&p.nodeType===3&&/·/.test(p.textContent))p.remove();var w=document.createElement('div');w.id='ftDn';w.style.margin='8px 0';var dr=document.getElementById('droits');dr?d.insertBefore(w,dr):d.appendChild(w);w.appendChild(b);var f=document.getElementById('ftLiens');if(f)[].slice.call(f.childNodes).forEach(function(x){if(x.nodeType===3&&/^\s*·\s*$/.test(x.textContent)&&(!x.nextSibling||x.nextSibling.nodeName==='DIV'))x.remove()});return true}
@@ -596,7 +596,7 @@ function porte(){var x=TX[lg()];$('ptT').textContent=x.t;$('ptS').textContent=x.
  $('ptOv').hidden=false}
 
 
-function mvOrdre(){if(get()!=='habitant')return;var t=document.querySelector('#maville .mvT');if(!t)return;var O=['act','sig','dem','son','bus','srv','app'],b=[].slice.call(t.querySelectorAll(':scope>button[data-p]'));if(!b.length)return;
+function mvOrdre(){if(get()!=='habitant')return;var t=document.querySelector('#maville .mvT');if(!t)return;var O=['act','sig','dem','dec','son','bus','srv','app'],b=[].slice.call(t.querySelectorAll(':scope>button[data-p]'));if(!b.length)return;
  var w=b.slice().sort(function(x,y){var i=O.indexOf(x.dataset.p),j=O.indexOf(y.dataset.p);return (i<0?99:i)-(j<0?99:j)});if(w.every(function(x,i){return x===b[i]}))return;w.forEach(function(x){t.appendChild(x)})}
 function soirFiltre(){var on=get()==='noctambule',ag=$('agenda');if(!ag)return;
  [].forEach.call(ag.querySelectorAll('.card'),function(c){var m=c.querySelector('.m'),t=m?m.textContent:'',h=t.match(/(^|\D)(\d{1,2})\s?h/),soir=h&&(+h[2]>=18||+h[2]<5);c.classList.toggle('ptHide',on&&!soir)});
