@@ -901,6 +901,62 @@
     "de": "Regionale Küche des Nordens in einem geselligen Estaminet.",
     "es": "Cocina regional del Norte en un estaminet acogedor."
    }
+  ],
+  "vendeville": [
+   {
+    "type": "resto",
+    "n": "Le Potager des Demoiselles",
+    "a": "73 rue de Seclin",
+    "lat": 50.575235,
+    "lon": 3.078577,
+    "fr": "Bistrot de cuisine française, plats de saison faits maison.",
+    "en": "French bistro with home-made seasonal dishes.",
+    "nl": "Franse bistro met huisgemaakte seizoensgerechten.",
+    "de": "Französisches Bistro mit hausgemachten saisonalen Gerichten.",
+    "es": "Bistró francés con platos caseros de temporada."
+   }
+  ],
+  "baisieux": [
+   {
+    "type": "resto",
+    "n": "Le Trou Normand",
+    "a": "130 rue de Tournai",
+    "lat": 50.606754,
+    "lon": 3.256839,
+    "fr": "Bistrot de cuisine française, plats de saison faits maison.",
+    "en": "French bistro with home-made seasonal dishes.",
+    "nl": "Franse bistro met huisgemaakte seizoensgerechten.",
+    "de": "Französisches Bistro mit hausgemachten saisonalen Gerichten.",
+    "es": "Bistró francés con platos caseros de temporada."
+   }
+  ],
+  "fretin": [
+   {
+    "type": "resto",
+    "n": "Le Moulin de Fretin",
+    "a": "33 rue Pasteur",
+    "lat": 50.557627,
+    "lon": 3.133494,
+    "fr": "Cuisine du Nord : plats du terroir, estaminet convivial.",
+    "en": "Nord regional cooking in a friendly estaminet.",
+    "nl": "Noordelijke streekkeuken in een gezellig estaminet.",
+    "de": "Regionale Küche des Nordens in einem geselligen Estaminet.",
+    "es": "Cocina regional del Norte en un estaminet acogedor."
+   }
+  ],
+  "santes": [
+   {
+    "type": "resto",
+    "n": "De Bouche à Oreille",
+    "a": "rue Clemenceau",
+    "lat": 50.59703,
+    "lon": 2.953848,
+    "fr": "Cuisine du Nord : plats du terroir, estaminet convivial.",
+    "en": "Nord regional cooking in a friendly estaminet.",
+    "nl": "Noordelijke streekkeuken in een gezellig estaminet.",
+    "de": "Regionale Küche des Nordens in einem geselligen Estaminet.",
+    "es": "Cocina regional del Norte en un estaminet acogedor."
+   }
   ]
  },
  "communes_sans_adresse": {
