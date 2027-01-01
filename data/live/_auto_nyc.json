@@ -1,66 +1,6 @@
 {
-"maj": "2027-01-01T01:19+00:00",
+"maj": "2027-01-01T07:48+00:00",
 "events": [
-{
-"d": "2026-12-31",
-"h": "10:00",
-"t": "Sexual Health Mobile Medical Unit",
-"k": null,
-"lieu": "Prospect Park",
-"ll": [
-40.661774,
--73.97109
-],
-"type": "spec",
-"fam": 0,
-"fin": "",
-"g": 1
-},
-{
-"d": "2026-12-31",
-"h": "10:00",
-"t": "Winter Corps",
-"k": null,
-"lieu": "Prospect Park",
-"ll": [
-40.661774,
--73.97109
-],
-"type": "spec",
-"fam": 0,
-"fin": "",
-"g": 1
-},
-{
-"d": "2026-12-31",
-"h": "12:00",
-"t": "Winter Recess in Prospect Park",
-"k": null,
-"lieu": "Prospect Park",
-"ll": [
-40.661774,
--73.97109
-],
-"type": "spec",
-"fam": 0,
-"fin": "",
-"g": 1
-},
-{
-"d": "2026-12-31",
-"h": "22:00",
-"t": "New Year’s Eve Celebration in Prospect Park",
-"k": null,
-"lieu": "Prospect Park",
-"ll": [
-40.661774,
--73.97109
-],
-"type": "fete",
-"fam": 0,
-"fin": "",
-"g": 1
-},
 {
 "d": "2027-01-01",
 "h": "12:00",
@@ -3403,6 +3343,33 @@
 "t": "Baseball : Mets – New York Yankees",
 "k": "ny_citi",
 "lieu": "Citi Field",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-05-31",
+"h": "10:00",
+"t": "Sexual Health Mobile Medical Unit",
+"k": null,
+"lieu": "Prospect Park",
+"ll": [
+40.661774,
+-73.97109
+],
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 1
+},
+{
+"d": "2027-05-31",
+"h": "13:35",
+"t": "Baseball : Yankees – Kansas City Royals",
+"k": "ny_yankee",
+"lieu": "Yankee Stadium",
 "ll": null,
 "type": "spec",
 "fam": 0,
