@@ -189,14 +189,15 @@ function openStop(s){curStop=s;var box=document.getElementById('mvDep');if(!box)
 var SRV=null,SCAT='',SPOS=null,SN=15,MAP=null,LAY=null;
 function loadSrv(){if(SRV){drawSrv();return}fetch(HUB+'/data/services/mel.json').then(function(r){return r.ok?r.json():{lieux:[]}}).then(function(j){SRV=j.lieux||[];drawSrv()}).catch(function(){SRV=[];drawSrv()})}
 function keyOf(nom){try{if(!nom)return '';var n=norm(nom);for(var k in COMM)if(norm(COMM[k])===n)return k}catch(e){}return '?'}
-function okSrv(){return function(x){if(typeof window.itaOK!=='function')return true;if(window.itaOK('__test__'))return true;var k=keyOf(x[11]);return !!k&&k!=='?'&&window.itaOK(k)}}
+var SALL=false;function melLock(){try{var o=localStorage.getItem('mel-ou')||(localStorage.getItem('mel-profil')==='habitant'?localStorage.getItem('mel-commune'):'');return o&&MVM[o]?MVM[o]:null}catch(e){return null}}
+function okSrv(){var LK=SALL?null:melLock();return function(x){if(LK&&dist(LK[0],LK[1],x[2],x[3])>6)return false;if(typeof window.itaOK!=='function')return true;if(window.itaOK('__test__'))return true;var k=keyOf(x[11]);return !!k&&k!=='?'&&window.itaOK(k)}}
 function ctr(l){if(!l.length||!window.itaOK||window.itaOK('__test__'))return null;var a=0,b=0;l.forEach(function(x){a+=x[2];b+=x[3]});return [a/l.length,b/l.length]}
 function dist(a,b,c,d){var dx=(d-b)*111320*Math.cos(a*Math.PI/180),dy=(c-a)*110540;return Math.sqrt(dx*dx+dy*dy)}
 function oh(h){var i=ix(),D={Mo:['lun','Mon','ma','Mo','lun'],Tu:['mar','Tue','di','Di','mar'],We:['mer','Wed','wo','Mi','mié'],Th:['jeu','Thu','do','Do','jue'],Fr:['ven','Fri','vr','Fr','vie'],Sa:['sam','Sat','za','Sa','sáb'],Su:['dim','Sun','zo','So','dom'],PH:['fériés','holidays','feestdagen','Feiertage','festivos']};return String(h).replace(/\b(Mo|Tu|We|Th|Fr|Sa|Su|PH)\b/g,function(m){return D[m][i]}).replace(/\boff\b/g,['fermé','closed','gesloten','geschlossen','cerrado'][i]).replace(/24\/7/,['24 h/24','24/7','24/7','24/7','24 h'][i]).replace(/;\s*/g,' · ')}
 function fd(m){return m<1000?Math.round(m/10)*10+' m':(m/1000).toFixed(1).replace('.',',')+' km'}
 function drawSrv(){var c=document.getElementById('mvSc');if(!c||!SRV)return;var i=ix(),n={},BASE=SRV.filter(okSrv());BASE.forEach(function(x){n[x[0]]=(n[x[0]]||0)+1});
  c.innerHTML='<button type="button" data-c="" class="'+(SCAT===''?'on':'')+'">'+t('tous')+' '+BASE.length+'</button>'+Object.keys(SC).filter(function(k){return n[k]}).map(function(k){return '<button type="button" data-c="'+k+'" class="'+(SCAT===k?'on':'')+'">'+SC[k][0]+' '+esc(SC[k][1+i])+' '+n[k]+'</button>'}).join('');
- c.querySelectorAll('button').forEach(function(b){b.onclick=function(){SCAT=b.dataset.c;SN=15;drawSrv()}});
+ if(melLock())c.innerHTML+='<button type="button" id="mvAll" class="'+(SALL?'on':'')+'">'+(SALL?'📍 Autour de ma commune':'🌍 Toute la métropole')+'</button>';c.querySelectorAll('button[data-c]').forEach(function(b){b.onclick=function(){SCAT=b.dataset.c;SN=15;drawSrv()}});var ab=document.getElementById('mvAll');if(ab)ab.onclick=function(){SALL=!SALL;SN=15;drawSrv()};
  document.getElementById('mvSg').onclick=function(){navigator.geolocation&&navigator.geolocation.getCurrentPosition(function(p){SPOS=[p.coords.latitude,p.coords.longitude];SN=15;drawSrv()},function(){},{enableHighAccuracy:true,timeout:10000})};
  var K=okSrv(),base=SRV.filter(K),o=SPOS||ctr(base)||MVC(),L=base.filter(function(x){return !SCAT||x[0]===SCAT}).map(function(x){return {x:x,d:dist(o[0],o[1],x[2],x[3])}}).sort(function(a,b){return a.d-b.d});
  var v=document.getElementById('mvSv');

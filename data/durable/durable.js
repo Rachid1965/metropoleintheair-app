@@ -62,6 +62,7 @@ function place(){var ex=document.getElementById('durable');if(ex){ecoute(ex);ret
 /* ---------- données ---------- */
 function j(u){return fetch(u,{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).catch(function(){return null})}
 function loadAll(){
+ try{var LC=window.ITA_DURABLE&&typeof window.ITA_DURABLE.local==='function'&&window.ITA_DURABLE.local();if(R&&LC&&LC.insee&&LC.insee!==R.insee){R.insee=LC.insee;R.centre=LC.centre||R.centre;AIR=null;ALR=null}}catch(e){} /* 1/01/2027 : commune choisie (Lille) */
  if(R&&R.insee&&AIR===null){AIR=0;
   j(ATMO+'ind_hdf_3j/FeatureServer/0/query?where='+encodeURIComponent("code_zone='"+R.insee+"'")+'&outFields=date_ech,code_qual,coul_qual,code_no2,code_so2,code_o3,code_pm10,code_pm25&returnGeometry=false&orderByFields=date_ech&f=json')
    .then(function(x){AIR=(x&&x.features||[]).map(function(f){return f.attributes});draw()});
