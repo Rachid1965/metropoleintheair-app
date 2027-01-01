@@ -31,6 +31,7 @@ SOURCES['barcelone'] = {'url': 'https://analisi.transparenciacatalunya.cat/resou
 SOURCES['strasbourg'] = {'label': "Agendas des salles (Zénith de Strasbourg, Le Point d'Eau, Ville d'Illkirch-Graffenstaden)"}  # 1/01/2027, accord de Christophe
 SOURCES['montpellier'] = {'label': "Agenda de l'Opéra Orchestre national Montpellier"}  # 1/01/2027, accord de Christophe
 SOURCES['toulouse'] = {'label': 'Agenda du Théâtre Sorano'}  # 1/01/2027, accord de Christophe
+SOURCES['marseille'] = {'label': 'Agenda du Molotov'}  # 1/01/2027, accord de Christophe
 SOURCES['nantesv'] = SOURCES['nantes']
 SOURCES['bordeauxv'] = SOURCES['bordeaux']  # appli BordeauxInTheAir (23/12/2026)  # appli NantesInTheAir (22/12/2026)
 SKIP = re.compile(r'\bmesses?\b|pri[eè]re|\bcours de\b|cours hebdo|permanence|r[ée]union d.information|conseil (municipal|m[ée]tropolitain)|'
@@ -185,7 +186,7 @@ def rows(slug, m, events, places, seen_t, stats, today, horizon, zone_of, norm, 
     elif slug == 'nice':
         _nice(src, m, events, places, seen_t, stats, today, horizon, zone_of, norm)
         _salles_fr(slug, m, events, places, seen_t, stats, today, horizon, zone_of, norm, tz)
-    elif slug in ('strasbourg', 'montpellier', 'toulouse'):
+    elif slug in ('strasbourg', 'montpellier', 'toulouse', 'marseille'):
         _salles_fr(slug, m, events, places, seen_t, stats, today, horizon, zone_of, norm, tz)
     elif slug == 'barcelone':
         _catalunya(src, m, events, places, seen_t, stats, today, horizon, zone_of, norm)
@@ -711,6 +712,7 @@ SALLES_FR = {
                    ('ical', 'https://www.illkirch.eu/events/?ical=1', '', 'Illkirch-Graffenstaden', None, None)],
     'montpellier': [('wp_oonm', 'https://www.opera-orchestre-montpellier.fr/wp-json/wp/v2/spectacle', '', 'Montpellier', None, None)],
     'toulouse': [('ical_salle', 'https://www.theatre-sorano.fr/?ical=1', 'Théâtre Sorano', 'Toulouse', 43.593792, 1.449159)],
+    'marseille': [('ical_salle', 'https://www.lemolotov.com/?ical=1', 'Le Molotov', 'Marseille', 43.292708, 5.383167)],
 }
 # Opéra Orchestre national Montpellier : salle déduite du texte de la fiche ; fiche sans salle reconnue (concerts hors les murs) laissée de côté.
 OONM_SALLES = [(r'corum|salle pasteur|op[ée]ra berlioz', 'Le Corum (Opéra Berlioz)', 43.613174, 3.882159),
