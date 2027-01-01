@@ -2844,5 +2844,24 @@
   "prix": "de 10 à 55 €",
   "enfants": true,
   "source": "palaisdesfestivals.com (brochure 2026-2027), cotedazurfrance.fr"
+ },
+ {
+  "d": "2027-01-02",
+  "h": "10:00",
+  "t": "Exposition « Bonnard, les collections – Les couleurs de la mémoire »",
+  "en": "Exhibition “Bonnard, the collections – The colours of memory”",
+  "nl": "Tentoonstelling „Bonnard, de collecties – De kleuren van het geheugen”",
+  "de": "Ausstellung „Bonnard, die Sammlungen – Die Farben der Erinnerung“",
+  "es": "Exposición «Bonnard, las colecciones – Los colores de la memoria»",
+  "lieu": "Musée Bonnard, 16 boulevard Sadi-Carnot",
+  "commune": "Le Cannet",
+  "key": "lecannet",
+  "lat": 43.576273,
+  "lng": 7.019853,
+  "type": "expo",
+  "prix": "8 € (réduit 5 €)",
+  "enfants": false,
+  "fin": "2027-05-23",
+  "source": "cotedazurfrance.fr (Côte d'Azur France Tourisme)"
  }
 ]
