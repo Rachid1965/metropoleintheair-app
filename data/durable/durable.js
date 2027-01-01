@@ -51,12 +51,13 @@ var R=null,AIR=null,ALR=null,SRV=null,open=false;
 var st=document.createElement('style');
 st.textContent='#durable .du{border:1px solid var(--line,#ddd);border-radius:12px;padding:10px 12px;margin:10px 0;background:var(--card,#fff)}#durable h4{margin:0 0 6px;font-size:15px}#durable .dq{display:flex;gap:8px;flex-wrap:wrap}#durable .dq div{flex:1;min-width:120px;border-radius:10px;padding:8px 10px;color:#123}#durable .dq b{display:block;font-size:17px}#durable .dq small{font-size:12px;opacity:.85}#durable .n{font-size:12px;opacity:.75;margin-top:6px}#durable .al{background:#fff1e6;border:1px solid #f3a35c;border-radius:10px;padding:8px 10px;margin:8px 0;font-size:13.5px}#durable .dl a,#durable .dl span.x{display:flex;gap:8px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--line,#eee);text-decoration:none;color:inherit;font-size:14px}#durable .dl a:first-child{border-top:0}#durable .dl a i{font-style:normal;flex:none;width:22px;text-align:center}#durable .dl a em{font-style:normal;margin-left:auto;opacity:.6;flex:none}#durable .dv{border-top:1px solid var(--line,#eee);padding:8px 0;font-size:13.5px}#durable .dv:first-of-type{border-top:0}#durable .dv small{display:block;opacity:.75;font-size:12px}#durable .dv a{font-size:12.5px;margin-right:12px}#durable .ev{border-top:1px solid var(--line,#eee);padding:7px 0;font-size:13.5px}#durable .ev small{display:block;opacity:.7;font-size:12px}';
 document.head.appendChild(st);
-function place(){var ex=document.getElementById('durable');if(ex)return ex;
+function ecoute(d){if(d.__du)return;d.__du=1;d.addEventListener('toggle',function(){open=d.open;if(open){loadAll();draw()}try{if(open&&window.goatcounter)goatcounter.count({path:'durable-'+K,event:true})}catch(e){}})}
+function place(){var ex=document.getElementById('durable');if(ex){ecoute(ex);return ex}/* 1/01/2027 : bloc déjà posé par la page (Lille) */
  var d=document.createElement('details');d.className='sec';d.id='durable';d.setAttribute('translate','no');
  d.innerHTML='<summary><span class="ic">🌿</span><span class="h" id="duH"></span><span class="c" id="duN"></span></summary><div class="body"><p class="intro" id="duI"></p><div id="duB"></div></div>';
  var ref=document.getElementById('sport')||document.getElementById('manger')||document.querySelector('footer');
  if(ref&&ref.parentNode)ref.parentNode.insertBefore(d,ref);else (document.querySelector('main')||document.body).appendChild(d);
- d.addEventListener('toggle',function(){open=d.open;if(open){loadAll();draw()}try{if(open&&window.goatcounter)goatcounter.count({path:'durable-'+K,event:true})}catch(e){}});
+ ecoute(d);
  return d}
 /* ---------- données ---------- */
 function j(u){return fetch(u,{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).catch(function(){return null})}
