@@ -7,30 +7,30 @@
   var API = 'https://api.metropoleintheair.com/tchat';
   var FORCE = /[?&]tchat=1\b/.test(location.search);
   var T = {
-    fr: {b: 'Une question ?', t: 'Demandez-moi', ph: 'Où manger ce soir ? Que faire ce week-end ?', env: 'Envoyer', fer: 'Fermer',
+    fr: {ment: "Tchat : réponses automatiques de l'intelligence artificielle Claude (Anthropic). Vos questions lui sont transmises pour y répondre ; nous ne les conservons pas. Destiné aux adultes.", b: 'Une question ?', t: 'Demandez-moi', ph: 'Où manger ce soir ? Que faire ce week-end ?', env: 'Envoyer', fer: 'Fermer',
       bon: "Bonjour ! Je connais l'agenda de " + NOM + " et notre sélection de restaurants et d'hôtels. Que cherchez-vous ?",
       att: 'Je réfléchis…', mic: 'Poser la question à voix haute', ec: 'Écouter la réponse', ecm: 'Je vous écoute…',
-      note: "Réponses automatiques tirées de l'agenda de l'appli : vérifiez les horaires avant de vous déplacer. Nous ne conservons pas vos questions.",
+      note: "Réponses automatiques de Claude (Anthropic) tirées de l'agenda de l'appli : vérifiez les horaires avant de vous déplacer. Nous ne conservons pas vos questions.",
       err: 'Connexion impossible. Réessayez dans un instant.', ex: ['Où manger ce soir ?', 'Que faire ce week-end ?', 'Un programme pour 2 jours']},
-    en: {b: 'Any questions?', t: 'Ask me', ph: 'Where to eat tonight? What to do this weekend?', env: 'Send', fer: 'Close',
+    en: {ment: 'Chat: automatic answers by the Claude artificial intelligence (Anthropic). Your questions are sent to it to be answered; we do not keep them. Intended for adults.', b: 'Any questions?', t: 'Ask me', ph: 'Where to eat tonight? What to do this weekend?', env: 'Send', fer: 'Close',
       bon: "Hello! I know the " + NOM + " events calendar and our pick of restaurants and hotels. What are you looking for?",
       att: 'Thinking…', mic: 'Ask out loud', ec: 'Listen to the answer', ecm: 'Listening…',
-      note: "Automatic answers based on the app's calendar: check times before you go. We don't keep your questions.",
+      note: "Automatic answers by Claude (Anthropic) based on the app's calendar: check times before you go. We don't keep your questions.",
       err: 'Connection failed. Please try again in a moment.', ex: ['Where to eat tonight?', 'What to do this weekend?', 'A 2-day plan']},
-    nl: {b: 'Een vraag?', t: 'Vraag het mij', ph: 'Waar vanavond eten? Wat te doen dit weekend?', env: 'Verzenden', fer: 'Sluiten',
+    nl: {ment: 'Chat: automatische antwoorden van de kunstmatige intelligentie Claude (Anthropic). Uw vragen worden daarheen gestuurd om te antwoorden; wij bewaren ze niet. Bedoeld voor volwassenen.', b: 'Een vraag?', t: 'Vraag het mij', ph: 'Waar vanavond eten? Wat te doen dit weekend?', env: 'Verzenden', fer: 'Sluiten',
       bon: "Hallo! Ik ken de agenda van " + NOM + " en onze selectie restaurants en hotels. Wat zoekt u?",
       att: 'Even denken…', mic: 'Stel uw vraag hardop', ec: 'Antwoord beluisteren', ecm: 'Ik luister…',
-      note: 'Automatische antwoorden op basis van de agenda van de app: controleer de tijden. Wij bewaren uw vragen niet.',
+      note: 'Automatische antwoorden van Claude (Anthropic) op basis van de agenda van de app: controleer de tijden. Wij bewaren uw vragen niet.',
       err: 'Geen verbinding. Probeer het zo opnieuw.', ex: ['Waar vanavond eten?', 'Wat te doen dit weekend?', 'Een plan voor 2 dagen']},
-    de: {b: 'Eine Frage?', t: 'Fragen Sie mich', ph: 'Wo heute Abend essen? Was am Wochenende tun?', env: 'Senden', fer: 'Schließen',
+    de: {ment: 'Chat: automatische Antworten der künstlichen Intelligenz Claude (Anthropic). Ihre Fragen werden dorthin übermittelt; wir speichern sie nicht. Für Erwachsene bestimmt.', b: 'Eine Frage?', t: 'Fragen Sie mich', ph: 'Wo heute Abend essen? Was am Wochenende tun?', env: 'Senden', fer: 'Schließen',
       bon: "Hallo! Ich kenne den Veranstaltungskalender von " + NOM + " und unsere Auswahl an Restaurants und Hotels. Was suchen Sie?",
       att: 'Einen Moment…', mic: 'Frage laut stellen', ec: 'Antwort anhören', ecm: 'Ich höre zu…',
-      note: 'Automatische Antworten auf Basis des App-Kalenders: Zeiten bitte vorher prüfen. Wir speichern Ihre Fragen nicht.',
+      note: 'Automatische Antworten von Claude (Anthropic) auf Basis des App-Kalenders: Zeiten bitte vorher prüfen. Wir speichern Ihre Fragen nicht.',
       err: 'Keine Verbindung. Bitte gleich erneut versuchen.', ex: ['Wo heute Abend essen?', 'Was am Wochenende tun?', 'Ein Plan für 2 Tage']},
-    es: {b: '¿Una pregunta?', t: 'Pregúnteme', ph: '¿Dónde cenar esta noche? ¿Qué hacer este fin de semana?', env: 'Enviar', fer: 'Cerrar',
+    es: {ment: 'Chat: respuestas automáticas de la inteligencia artificial Claude (Anthropic). Sus preguntas se le envían para responderlas; no las guardamos. Destinado a adultos.', b: '¿Una pregunta?', t: 'Pregúnteme', ph: '¿Dónde cenar esta noche? ¿Qué hacer este fin de semana?', env: 'Enviar', fer: 'Cerrar',
       bon: "¡Hola! Conozco la agenda de " + NOM + " y nuestra selección de restaurantes y hoteles. ¿Qué busca?",
       att: 'Pensando…', mic: 'Preguntar en voz alta', ec: 'Escuchar la respuesta', ecm: 'Le escucho…',
-      note: 'Respuestas automáticas basadas en la agenda de la app: compruebe los horarios. No guardamos sus preguntas.',
+      note: 'Respuestas automáticas de Claude (Anthropic) basadas en la agenda de la app: compruebe los horarios. No guardamos sus preguntas.',
       err: 'Sin conexión. Inténtelo de nuevo en un momento.', ex: ['¿Dónde cenar esta noche?', '¿Qué hacer este fin de semana?', 'Un plan para 2 días']}
   };
   var VOIX = {fr: 'fr-FR', en: 'en-GB', nl: 'nl-NL', de: 'de-DE', es: 'es-ES'};
@@ -152,7 +152,11 @@
         r.onend = r.onerror = function () { micB.classList.remove('on'); inp.placeholder = t('ph') };
         r.start() } catch (e) { micB.classList.remove('on') } };
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && box.classList.contains('on')) box.querySelector('.x').click() });
-    new MutationObserver(function () { textes() }).observe(document.documentElement, {attributes: true, attributeFilter: ['lang']});
+    var dlg = document.getElementById('ftDlg'), men = null;
+    if (dlg) { men = document.createElement('div'); men.id = 'itcMent'; var dr = document.getElementById('droits'); dr ? dlg.insertBefore(men, dr) : dlg.appendChild(men) }
+    function mention() { if (men) men.textContent = t('ment') }
+    mention();
+    new MutationObserver(function () { textes(); mention() }).observe(document.documentElement, {attributes: true, attributeFilter: ['lang']});
   }
 
   function go() {
