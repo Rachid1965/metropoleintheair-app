@@ -453,6 +453,174 @@
     "de": "Mediterranes Restaurant, bei Einheimischen sehr beliebt, herzlicher Empfang.",
     "es": "Restaurante mediterráneo muy apreciado por los vecinos, trato cálido."
    }
+  ],
+  "wattignies": [
+   {
+    "type": "resto",
+    "n": "L'Incontournable",
+    "a": "rue Faidherbe",
+    "lat": 50.582363,
+    "lon": 3.046312,
+    "fr": "Cuisine du Nord : plats du terroir, estaminet convivial.",
+    "en": "Nord regional cooking in a friendly estaminet.",
+    "nl": "Noordelijke streekkeuken in een gezellig estaminet.",
+    "de": "Regionale Küche des Nordens in einem geselligen Estaminet.",
+    "es": "Cocina regional del Norte en un estaminet acogedor."
+   }
+  ],
+  "mouvaux": [
+   {
+    "type": "resto",
+    "n": "Dolce Ristorante",
+    "a": "rue Franklin-Roosevelt",
+    "lat": 50.701688,
+    "lon": 3.134966,
+    "fr": "Restaurant italien : pâtes, pizzas et spécialités de la Botte.",
+    "en": "Italian restaurant: pasta, pizza and Italian specialities.",
+    "nl": "Italiaans restaurant: pasta, pizza en Italiaanse specialiteiten.",
+    "de": "Italienisches Restaurant: Pasta, Pizza und italienische Spezialitäten.",
+    "es": "Restaurante italiano: pasta, pizzas y especialidades italianas."
+   }
+  ],
+  "seclin": [
+   {
+    "type": "resto",
+    "n": "À l'Ardoise",
+    "a": "rue Maurice-Bouchery",
+    "lat": 50.55428,
+    "lon": 3.028244,
+    "fr": "Bistrot de cuisine française, plats de saison faits maison.",
+    "en": "French bistro with home-made seasonal dishes.",
+    "nl": "Franse bistro met huisgemaakte seizoensgerechten.",
+    "de": "Französisches Bistro mit hausgemachten saisonalen Gerichten.",
+    "es": "Bistró francés con platos caseros de temporada."
+   },
+   {
+    "type": "resto",
+    "n": "Maong Baï",
+    "a": "204 rue de Burgault",
+    "lat": 50.544787,
+    "lon": 3.044652,
+    "fr": "Cuisine d'Asie du Sud-Est : plats thaïs et cambodgiens parfumés.",
+    "en": "Southeast Asian cooking: fragrant Thai and Cambodian dishes.",
+    "nl": "Zuidoost-Aziatische keuken: geurige Thaise en Cambodjaanse gerechten.",
+    "de": "Südostasiatische Küche: aromatische thailändische und kambodschanische Gerichte.",
+    "es": "Cocina del sudeste asiático: platos tailandeses y camboyanos aromáticos."
+   },
+   {
+    "type": "resto",
+    "n": "La Palanquée",
+    "a": "rue Maurice-Bouchery",
+    "lat": 50.55129,
+    "lon": 3.029374,
+    "fr": "Brasserie : cuisine française traditionnelle et généreuse.",
+    "en": "Brasserie: generous traditional French cooking.",
+    "nl": "Brasserie: royale traditionele Franse keuken.",
+    "de": "Brasserie: großzügige traditionelle französische Küche.",
+    "es": "Brasserie: cocina francesa tradicional y generosa."
+   },
+   {
+    "type": "resto",
+    "n": "Le Sabot Vert",
+    "a": "rue de Burgault",
+    "lat": 50.546017,
+    "lon": 3.044277,
+    "fr": "Bistrot de cuisine française, plats de saison faits maison.",
+    "en": "French bistro with home-made seasonal dishes.",
+    "nl": "Franse bistro met huisgemaakte seizoensgerechten.",
+    "de": "Französisches Bistro mit hausgemachten saisonalen Gerichten.",
+    "es": "Bistró francés con platos caseros de temporada."
+   }
+  ],
+  "saintandrelezlille": [
+   {
+    "type": "resto",
+    "n": "Sam & Lie",
+    "a": "avenue du Maréchal-de-Lattre-de-Tassigny",
+    "lat": 50.666095,
+    "lon": 3.029978,
+    "fr": "Cuisine thaïlandaise raffinée, saluée par le Gault&Millau.",
+    "en": "Refined Thai cooking, praised by Gault&Millau.",
+    "nl": "Verfijnde Thaise keuken, geprezen door Gault&Millau.",
+    "de": "Feine thailändische Küche, von Gault&Millau gelobt.",
+    "es": "Cocina tailandesa refinada, elogiada por Gault&Millau."
+   },
+   {
+    "type": "resto",
+    "n": "Wilder",
+    "a": "26 rue Félix-Faure",
+    "lat": 50.664107,
+    "lon": 3.056335,
+    "fr": "Bistrot-café convivial : brunch, cuisine maison, produits locaux.",
+    "en": "Friendly bistro-café: brunch, home cooking, local produce.",
+    "nl": "Gezellig bistrocafé: brunch, huisgemaakte keuken, lokale producten.",
+    "de": "Geselliges Bistro-Café: Brunch, Hausmannskost, regionale Produkte.",
+    "es": "Bistró-café acogedor: brunch, cocina casera, producto local."
+   },
+   {
+    "type": "resto",
+    "n": "L'Industrie",
+    "a": "rue Félix-Faure",
+    "lat": 50.667561,
+    "lon": 3.057015,
+    "fr": "Brasserie : cuisine française traditionnelle et généreuse.",
+    "en": "Brasserie: generous traditional French cooking.",
+    "nl": "Brasserie: royale traditionele Franse keuken.",
+    "de": "Brasserie: großzügige traditionelle französische Küche.",
+    "es": "Brasserie: cocina francesa tradicional y generosa."
+   }
+  ],
+  "comines": [
+   {
+    "type": "resto",
+    "n": "Auberge Saint-Valentin",
+    "a": "rue de Lille",
+    "lat": 50.740927,
+    "lon": 3.012524,
+    "fr": "Cuisine du Nord : plats du terroir, estaminet convivial.",
+    "en": "Nord regional cooking in a friendly estaminet.",
+    "nl": "Noordelijke streekkeuken in een gezellig estaminet.",
+    "de": "Regionale Küche des Nordens in einem geselligen Estaminet.",
+    "es": "Cocina regional del Norte en un estaminet acogedor."
+   },
+   {
+    "type": "resto",
+    "n": "La Taverne Sainte-Marguerite",
+    "a": "rue de Lille",
+    "lat": 50.740244,
+    "lon": 3.013334,
+    "fr": "Cuisine du Nord : plats du terroir, estaminet convivial.",
+    "en": "Nord regional cooking in a friendly estaminet.",
+    "nl": "Noordelijke streekkeuken in een gezellig estaminet.",
+    "de": "Regionale Küche des Nordens in einem geselligen Estaminet.",
+    "es": "Cocina regional del Norte en un estaminet acogedor."
+   }
+  ],
+  "wambrechies": [
+   {
+    "type": "resto",
+    "n": "Le Borsalino",
+    "a": "rue Séré-de-Rivières",
+    "lat": 50.693079,
+    "lon": 3.052736,
+    "fr": "Restaurant italien : pâtes, pizzas et spécialités de la Botte.",
+    "en": "Italian restaurant: pasta, pizza and Italian specialities.",
+    "nl": "Italiaans restaurant: pasta, pizza en Italiaanse specialiteiten.",
+    "de": "Italienisches Restaurant: Pasta, Pizza und italienische Spezialitäten.",
+    "es": "Restaurante italiano: pasta, pizzas y especialidades italianas."
+   },
+   {
+    "type": "resto",
+    "n": "La Ferme des 3 Louches",
+    "a": "route de Comines",
+    "lat": 50.699479,
+    "lon": 3.036259,
+    "fr": "Ferme-auberge : cuisine du terroir et du Nord dans un cadre champêtre.",
+    "en": "Farm inn: local Nord cooking in a country setting.",
+    "nl": "Boerderijherberg: streekkeuken uit het Noorden in een landelijk kader.",
+    "de": "Bauernhof-Gasthaus: regionale Küche des Nordens in ländlichem Rahmen.",
+    "es": "Granja-posada: cocina del terruño del Norte en un entorno campestre."
+   }
   ]
  },
  "communes_sans_adresse": {
@@ -460,6 +628,7 @@
   "haubourdin": "meilleure adresse trouvée ≈ 4,2/5 (La P'tite Auberge, 8,4/10 sur 313 avis) : sous le seuil, communes voisines ; à revoir",
   "erquinghemlys": "aucune note disponible (2/01/2027) : communes voisines",
   "lompret": "seule adresse sous le seuil (2/01/2027) : communes voisines",
-  "boisgrenier": "aucune adresse au seuil (2/01/2027) : communes voisines"
+  "boisgrenier": "aucune adresse au seuil (2/01/2027) : communes voisines",
+  "roncq": "seule adresse notée : une chaîne (2/01/2027) : communes voisines"
  }
 }
