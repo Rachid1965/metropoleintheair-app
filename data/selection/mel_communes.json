@@ -621,6 +621,88 @@
     "de": "Bauernhof-Gasthaus: regionale Küche des Nordens in ländlichem Rahmen.",
     "es": "Granja-posada: cocina del terruño del Norte en un entorno campestre."
    }
+  ],
+  "neuvilleenferrain": [
+   {
+    "type": "resto",
+    "n": "Les Grillons",
+    "a": "rue de Tourcoing",
+    "lat": 50.743594,
+    "lon": 3.162319,
+    "fr": "Bistrot de cuisine française, plats de saison faits maison.",
+    "en": "French bistro with home-made seasonal dishes.",
+    "nl": "Franse bistro met huisgemaakte seizoensgerechten.",
+    "de": "Französisches Bistro mit hausgemachten saisonalen Gerichten.",
+    "es": "Bistró francés con platos caseros de temporada."
+   }
+  ],
+  "lesquin": [
+   {
+    "type": "resto",
+    "n": "La Fossetta",
+    "a": "rue du Pic-au-Vent",
+    "lat": 50.582311,
+    "lon": 3.110706,
+    "fr": "Restaurant italien : pâtes, pizzas et spécialités de la Botte.",
+    "en": "Italian restaurant: pasta, pizza and Italian specialities.",
+    "nl": "Italiaans restaurant: pasta, pizza en Italiaanse specialiteiten.",
+    "de": "Italienisches Restaurant: Pasta, Pizza und italienische Spezialitäten.",
+    "es": "Restaurante italiano: pasta, pizzas y especialidades italianas."
+   },
+   {
+    "type": "resto",
+    "n": "Opa",
+    "a": "1 rue des Peupliers",
+    "lat": 50.596066,
+    "lon": 3.130509,
+    "fr": "Bistrot de cuisine française, plats de saison faits maison.",
+    "en": "French bistro with home-made seasonal dishes.",
+    "nl": "Franse bistro met huisgemaakte seizoensgerechten.",
+    "de": "Französisches Bistro mit hausgemachten saisonalen Gerichten.",
+    "es": "Bistró francés con platos caseros de temporada."
+   }
+  ],
+  "leers": [
+   {
+    "type": "resto",
+    "n": "Il Gattopardo",
+    "a": "rue Joseph-Leroy",
+    "lat": 50.678937,
+    "lon": 3.245696,
+    "fr": "Pizzeria appréciée du quartier : pizzas généreuses, sur place ou à emporter.",
+    "en": "Popular local pizzeria: generous pizzas, eat in or take away.",
+    "nl": "Geliefde buurtpizzeria: royale pizza's, ter plaatse of om mee te nemen.",
+    "de": "Beliebte Pizzeria im Viertel: großzügige Pizzen, vor Ort oder zum Mitnehmen.",
+    "es": "Pizzería de barrio apreciada: pizzas generosas, para tomar allí o llevar."
+   }
+  ],
+  "linselles": [
+   {
+    "type": "resto",
+    "n": "Comme à la maison",
+    "a": "rue Georges-Clemenceau",
+    "lat": 50.73849,
+    "lon": 3.080382,
+    "fr": "Cuisine du Nord : plats du terroir, estaminet convivial.",
+    "en": "Nord regional cooking in a friendly estaminet.",
+    "nl": "Noordelijke streekkeuken in een gezellig estaminet.",
+    "de": "Regionale Küche des Nordens in einem geselligen Estaminet.",
+    "es": "Cocina regional del Norte en un estaminet acogedor."
+   }
+  ],
+  "bondues": [
+   {
+    "type": "resto",
+    "n": "Le Val d'Auge",
+    "a": "avenue du Général-de-Gaulle",
+    "lat": 50.700094,
+    "lon": 3.094169,
+    "fr": "Table gastronomique saluée par les guides, cuisine créative de saison. Réservation conseillée.",
+    "en": "Fine dining praised by the guides, creative seasonal cooking. Booking advised.",
+    "nl": "Gastronomisch restaurant geprezen door de gidsen, creatieve seizoenskeuken. Reserveren aanbevolen.",
+    "de": "Gourmetrestaurant, von den Führern gelobt, kreative saisonale Küche. Reservierung empfohlen.",
+    "es": "Restaurante gastronómico elogiado por las guías, cocina creativa de temporada. Se aconseja reservar."
+   }
   ]
  },
  "communes_sans_adresse": {
