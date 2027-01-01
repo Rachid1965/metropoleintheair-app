@@ -8,6 +8,8 @@
   if (window.itaA11y) return; window.itaA11y = 1;
   if (window.__itaA11y) return; window.__itaA11y = 1;
   var HUB = 'https://app.metropoleintheair.com';
+  /* vœux 2027 dans les applis de ville, jusqu'au dimanche 3/01/2027 inclus (data/apps/voeux.js, Christophe, 1/01/2027) */
+  try { if (new Date() < new Date('2027-01-04T00:00:00+01:00')) { var vx = document.createElement('script'); vx.src = HUB + '/data/apps/voeux.js?t=' + Math.floor(Date.now() / 3e5); vx.async = true; document.head.appendChild(vx); } } catch (e) {}
   var CFG = window.ITA_A11Y || {};
   var TX = {
     fr: ['Accessibilité : taille du texte et contraste', 'Taille du texte', 'Normale', 'Grande', 'Très grande', 'Contraste renforcé', 'Déclaration d’accessibilité', 'Fermer', 'Alerte de la ville', 'Accessibilité'],
