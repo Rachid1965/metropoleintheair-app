@@ -8,6 +8,13 @@ def get(u):
     with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=8) as r: return r.status, r.headers.get('content-type', ''), r.read(400000).decode('utf-8', 'replace')
 SITES = [x.strip() for x in os.environ.get('SITES', '').split(',') if x.strip()]
 def sonde(s):
+    if s.startswith('dump:'):  # 1/01/2027 : affiche le début de la réponse d'une adresse précise (inspection d'une piste)
+        try:
+            st, ct, b = get(s[5:])
+            print('DUMP', s[5:], '|', st, ct, '|', ' '.join(b[:6000].split()), flush=True)
+        except Exception as e:
+            print('DUMP', s[5:], '| ERREUR', repr(e)[:200], flush=True)
+        return
     base = s if s.startswith('http') else 'https://' + s
     res = []
     try:
