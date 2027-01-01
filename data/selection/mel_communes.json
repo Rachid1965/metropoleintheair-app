@@ -957,6 +957,88 @@
     "de": "Regionale Küche des Nordens in einem geselligen Estaminet.",
     "es": "Cocina regional del Norte en un estaminet acogedor."
    }
+  ],
+  "fournesenweppes": [
+   {
+    "type": "resto",
+    "n": "L'Art des Mets",
+    "a": "rue Faidherbe",
+    "lat": 50.584047,
+    "lon": 2.884378,
+    "fr": "Bistrot de cuisine française, plats de saison faits maison.",
+    "en": "French bistro with home-made seasonal dishes.",
+    "nl": "Franse bistro met huisgemaakte seizoensgerechten.",
+    "de": "Französisches Bistro mit hausgemachten saisonalen Gerichten.",
+    "es": "Bistró francés con platos caseros de temporada."
+   }
+  ],
+  "hallenneslezhaubourdin": [
+   {
+    "type": "resto",
+    "n": "Estaminet Le Terrier",
+    "a": "43 rue Pasteur",
+    "lat": 50.615654,
+    "lon": 2.960612,
+    "fr": "Cuisine du Nord : plats du terroir, estaminet convivial.",
+    "en": "Nord regional cooking in a friendly estaminet.",
+    "nl": "Noordelijke streekkeuken in een gezellig estaminet.",
+    "de": "Regionale Küche des Nordens in einem geselligen Estaminet.",
+    "es": "Cocina regional del Norte en un estaminet acogedor."
+   }
+  ],
+  "aubers": [
+   {
+    "type": "resto",
+    "n": "L'Auberg'in",
+    "a": "rue Neuve",
+    "lat": 50.598933,
+    "lon": 2.811438,
+    "fr": "Cuisine du Nord : plats du terroir, estaminet convivial.",
+    "en": "Nord regional cooking in a friendly estaminet.",
+    "nl": "Noordelijke streekkeuken in een gezellig estaminet.",
+    "de": "Regionale Küche des Nordens in einem geselligen Estaminet.",
+    "es": "Cocina regional del Norte en un estaminet acogedor."
+   }
+  ],
+  "lemaisnil": [
+   {
+    "type": "resto",
+    "n": "Le Maisnil Mon Temps",
+    "a": "50 rue du Haut-Quesnoy",
+    "lat": 50.611114,
+    "lon": 2.878368,
+    "fr": "Cuisine du Nord : plats du terroir, estaminet convivial.",
+    "en": "Nord regional cooking in a friendly estaminet.",
+    "nl": "Noordelijke streekkeuken in een gezellig estaminet.",
+    "de": "Regionale Küche des Nordens in einem geselligen Estaminet.",
+    "es": "Cocina regional del Norte en un estaminet acogedor."
+   }
+  ],
+  "herlies": [
+   {
+    "type": "resto",
+    "n": "Aux Quatre Chemins",
+    "a": "1 rue du Pilly",
+    "lat": 50.579572,
+    "lon": 2.874245,
+    "fr": "Cuisine du Nord : plats du terroir, estaminet convivial.",
+    "en": "Nord regional cooking in a friendly estaminet.",
+    "nl": "Noordelijke streekkeuken in een gezellig estaminet.",
+    "de": "Regionale Küche des Nordens in einem geselligen Estaminet.",
+    "es": "Cocina regional del Norte en un estaminet acogedor."
+   },
+   {
+    "type": "resto",
+    "n": "Le Tourne Bride",
+    "a": "21 rue de la Croix",
+    "lat": 50.57534,
+    "lon": 2.852051,
+    "fr": "Bistrot de cuisine française, plats de saison faits maison.",
+    "en": "French bistro with home-made seasonal dishes.",
+    "nl": "Franse bistro met huisgemaakte seizoensgerechten.",
+    "de": "Französisches Bistro mit hausgemachten saisonalen Gerichten.",
+    "es": "Bistró francés con platos caseros de temporada."
+   }
   ]
  },
  "communes_sans_adresse": {
@@ -965,6 +1047,11 @@
   "erquinghemlys": "aucune note disponible (2/01/2027) : communes voisines",
   "lompret": "seule adresse sous le seuil (2/01/2027) : communes voisines",
   "boisgrenier": "aucune adresse au seuil (2/01/2027) : communes voisines",
-  "roncq": "seule adresse notée : une chaîne (2/01/2027) : communes voisines"
+  "roncq": "seule adresse notée : une chaîne (2/01/2027) : communes voisines",
+  "peronneenmelantois": "aucune adresse au seuil (2/01/2027) : communes voisines",
+  "sainghinenmelantois": "aucune adresse au seuil (2/01/2027) : communes voisines",
+  "forestsurmarque": "aucune adresse au seuil (2/01/2027) : communes voisines",
+  "templemars": "aucune adresse au seuil (2/01/2027) : communes voisines",
+  "anstaing": "aucune adresse au seuil (2/01/2027) : communes voisines"
  }
 }
