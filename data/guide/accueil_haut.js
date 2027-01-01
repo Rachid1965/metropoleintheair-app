@@ -4,7 +4,9 @@
 (function(){
 if(window.itaAH)return;window.itaAH=1;
 var TX={fr:['Choisissez votre ville','Votre langue','Les villes de la métropole de Lille'],en:['Choose your city','Your language','Towns in the Lille metropolis'],nl:['Kies uw stad','Uw taal','De steden van de metropool Rijsel'],de:['Wählen Sie Ihre Stadt','Ihre Sprache','Die Städte der Metropole Lille'],es:['Elija su ciudad','Su idioma','Las ciudades de la metrópolis de Lille']};
-var CSS='.mita .hero.itaH{padding:clamp(14px,2.2vw,26px) clamp(14px,4vw,44px) clamp(18px,3vw,36px)}'+
+var NA={fr:'Gratuit · Sans pub · Sans inscription · Sélection indépendante',en:'Free · No ads · No sign-up · Independent selection',nl:'Gratis · Zonder reclame · Zonder registratie · Onafhankelijke selectie',de:'Kostenlos · Ohne Werbung · Ohne Anmeldung · Unabhängige Auswahl',es:'Gratis · Sin publicidad · Sin registro · Selección independiente'};/* 1/01/2027, demande de Christophe : ligne « sans pub » sous la phrase d'accueil */
+var CSS='.mita .hero.itaH .itaNoAd{margin:8px 0 0;font:600 clamp(11px,1.4vw,14px)/1.4 system-ui,sans-serif;letter-spacing:.06em;color:#e9c46a}'+
+'.mita .hero.itaH{padding:clamp(14px,2.2vw,26px) clamp(14px,4vw,44px) clamp(18px,3vw,36px)}'+
 '.mita .hero.itaH .itaLg{margin:0 0 14px;padding:0;border:0;background:none;max-width:none}'+
 '.mita .hero.itaH .itaLg .pf{flex-wrap:nowrap;justify-content:flex-end;margin:0;gap:8px}'+
 '.mita .hero.itaH .itaLg .pf a span{white-space:nowrap;min-height:34px;box-sizing:border-box}.mita .hero.itaH .itaLg .pf a i{display:none;font-style:normal}'+
@@ -19,6 +21,7 @@ function go(){
  var e=document.querySelector('.mita .hero .edx');if(!e)return;var h=e.closest('.hero');if(h.classList.contains('itaH'))return;
  var f=h.querySelector('form.pick'),p=f&&f.querySelector('.pf'),on=p&&p.querySelector('a.on'),L=(on&&on.getAttribute('lang'))||'fr',t=TX[L]||TX.fr;
  var s=document.createElement('style');s.textContent=CSS;document.head.appendChild(s);h.classList.add('itaH');
+ var ld=h.querySelector('.lead');if(ld&&!h.querySelector('.itaNoAd')){var na=document.createElement('p');na.className='itaNoAd';na.textContent=NA[L]||NA.fr;ld.parentNode.insertBefore(na,ld.nextSibling)}
  /* New York ouverte le 26/12/2026 (accord de Christophe) : tuile ajoutée ici tant qu'elle n'est pas dans l'accueil de Squarespace */
  var nyG=e.querySelector('.eg'),nyB=nyG&&nyG.querySelector('a[href*="m=bruxelles"]');
  if(nyB&&!nyG.querySelector('a[href*="m=newyork"]')){var ny=nyB.cloneNode(true);ny.setAttribute('href',nyB.getAttribute('href').replace('m=bruxelles','m=newyork'));
