@@ -4346,12 +4346,11 @@
     50.72,
     3.15
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "1 2 3 soleil, Rue d'Austerlitz, Tourcoing",
-   "sig": "Matériaux Authentiques|50.72000|3.15000",
-   "note": "31/12/2026 : adresses contradictoires (13 rue Michel Raillard chez Opalis ; 212 rue du Flocon, 50.71161, 3.14705, chez Mapstr) ; point approximatif non modifié, à trancher sur le site de l'entreprise."
+   "sig": "Matériaux Authentiques|50.72000|3.15000"
   },
   "bulle": {
    "nom": "La Bulle Café",
@@ -15837,12 +15836,11 @@
     48.614,
     7.756
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "8 Rue de la Marne, Bischheim",
-   "sig": "Place centrale du Marais, Schiltigheim|48.61400|7.75600",
-   "note": "31/12/2026 : « place du Marais » introuvable dans la Base Adresse Nationale (seule la rue du Marais, 48.61505, 7.76823, à ~900 m du point actuel) ; aucune source officielle lue ne donne l'adresse : point non modifié, à reprendre."
+   "sig": "Place centrale du Marais, Schiltigheim|48.61400|7.75600"
   },
   "s_quaiscene": {
    "nom": "Quai de Scène",
@@ -17472,12 +17470,11 @@
     43.621,
     1.48
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Allée Suzanne Deilhes-Sorano, Toulouse",
-   "sig": "O Club by Charleston|43.62100|1.48000",
-   "note": "31/12/2026 : aucune adresse postale trouvée (Xceed, Nightflow : « près du métro » seulement) ; point non modifié."
+   "sig": "O Club by Charleston|43.62100|1.48000"
   },
   "t_downtown": {
    "nom": "Downtown Factory",
@@ -21546,7 +21543,7 @@
     43.3115,
     5.3905
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "19 Rue François Simon, Marseille",
@@ -21745,12 +21742,11 @@
     43.27,
     5.396
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "CEPAC Vélodrome, 3 Boulevard Michelet, Marseille",
-   "sig": "Big Top Village (Prado)|43.27000|5.39600",
-   "note": "31/12/2026 : fiche BIAC 2027 de l'office de tourisme sans adresse du village de chapiteaux (« différents lieux, 13008 ») ; plages du Prado seulement pour une édition antérieure. Point non changé."
+   "sig": "Big Top Village (Prado)|43.27000|5.39600"
   },
   "ma_citeradieuse": {
    "nom": "Cité radieuse Le Corbusier",
@@ -25941,7 +25937,7 @@
     40.453044,
     -3.688197
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Bernabéu, Acceso Parking, Madrid",
@@ -28435,12 +28431,11 @@
     51.0543,
     3.725
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Botermarkt, Gand",
-   "sig": "Musées de Gand (plusieurs lieux)|51.05430|3.72500",
-   "note": "31/12/2026 : lieu générique (Late Thursday dans plusieurs musées), pas d'adresse unique ; point au centre gardé."
+   "sig": "Musées de Gand (plusieurs lieux)|51.05430|3.72500"
   },
   "ga_minard": {
    "nom": "Minardschouwburg",
@@ -29710,7 +29705,7 @@
     51.235246,
     4.39411
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "osm": [
     "Sint-Anna-Linkeroever",
     51.223661,
@@ -29751,7 +29746,7 @@
     51.089778,
     4.384297
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "osm": [
     "Boom De Schorre",
     51.089686,
@@ -29763,8 +29758,7 @@
    "score": 1.0,
    "etat": "à vérifier",
    "raison": "plusieurs lieux possibles",
-   "sig": "De Schorre (Boom)|51.08978|4.38430",
-   "note": "31/12/2026 : adresse Schommelei 1/1, 2850 Boom (openingsuren.vlaanderen), mais aucun point GPS publié ; domaine étendu, point actuel et point OSM (590 m) tous deux dans le parc : non modifié"
+   "sig": "De Schorre (Boom)|51.08978|4.38430"
   },
   "an_scheldekaaien": {
    "nom": "Quais de l'Escaut – Sint-Michielskaai",
@@ -30811,7 +30805,7 @@
     36.737401,
     2.929852
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Opéra d'Alger, Autoroute de Bouchaoui, Ouled Fayet",
@@ -30844,7 +30838,7 @@
     36.746676,
     3.072736
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "osm": [
     "Jardin d'essai d'El Hamma",
     36.748552,
@@ -30905,7 +30899,7 @@
     36.745711,
     3.069725
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Makam E'chahid, Chemin Kechkar Omar, Alger",
@@ -30938,7 +30932,7 @@
     36.734753,
     3.140328
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "osm": [
     "Park Djamaâ El-Djazaïr",
     36.738813,
@@ -30954,12 +30948,12 @@
   },
   "dz_tipasa": {
    "nom": "Tipasa",
-   "quartier": "tipaza",
+   "quartier": "alger",
    "point": [
     36.591818,
     2.448251
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Tipaza, Daïra Tipaza",
@@ -30967,23 +30961,15 @@
   },
   "dz_chrea": {
    "nom": "Parc national de Chréa",
-   "quartier": "blida",
+   "quartier": "alger",
    "point": [
     36.426785,
     2.876503
    ],
-   "vu": "2026-12-31",
-   "osm": [
-    "Parc National de Chréa",
-    36.405827,
-    2.86459,
-    "photon",
-    "Daïra Ouled Yaïch"
-   ],
-   "ecart_m": 2563,
-   "score": 1.0,
+   "vu": "2027-01-01",
    "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Chréa, Daïra Ouled Yaïch",
    "sig": "Parc national de Chréa|36.42679|2.87650"
   },
   "dz_santacruz": {
@@ -31028,23 +31014,15 @@
   },
   "dz_frontmer": {
    "nom": "Front de mer d'Oran",
-   "quartier": "oran",
+   "quartier": "oranie",
    "point": [
     35.706108,
     -0.634588
    ],
-   "vu": "2026-12-31",
-   "osm": [
-    "Polyclinique Front de mer",
-    35.705234,
-    -0.640467,
-    "photon",
-    "Oran"
-   ],
-   "ecart_m": 540,
-   "score": 0.67,
+   "vu": "2027-01-01",
    "etat": "à vérifier",
-   "raison": "plusieurs lieux possibles",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Boulevard de l'ALN, Oran",
    "sig": "Front de mer d'Oran|35.70611|-0.63459"
   },
   "dz_sidimcid": {
@@ -31069,12 +31047,12 @@
   },
   "dz_palaisbey": {
    "nom": "Palais Ahmed Bey",
-   "quartier": "constantine",
+   "quartier": "est",
    "point": [
     36.367755,
     6.611644
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Palais du Bey, Rue BOULAKLAB Mostapha, Constantine",
@@ -31142,33 +31120,25 @@
   },
   "dz_hippone": {
    "nom": "Hippone",
-   "quartier": "annaba",
+   "quartier": "est",
    "point": [
     36.882034,
     7.751782
    ],
-   "vu": "2026-12-31",
-   "osm": [
-    "Collège hippone",
-    36.891176,
-    7.749723,
-    "photon",
-    "Annaba"
-   ],
-   "ecart_m": 1033,
-   "score": 0.5,
+   "vu": "2027-01-01",
    "etat": "à vérifier",
-   "raison": "nom approchant seulement",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Musée des Ruines d'Hippone, Route de la musée d'Hipone, Annaba",
    "sig": "Hippone|36.88203|7.75178"
   },
   "dz_elkala": {
    "nom": "Parc national d'El Kala",
-   "quartier": "annaba",
+   "quartier": "est",
    "point": [
     36.770828,
     8.415758
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Parc National d'El Kala, Daïra El Tarf",
@@ -31221,18 +31191,10 @@
     36.447799,
     4.1259
    ],
-   "vu": "2026-12-31",
-   "osm": [
-    "Parc national du Djurdjura",
-    36.464622,
-    4.154204,
-    "photon",
-    "Daïra Bechloul"
-   ],
-   "ecart_m": 3148,
-   "score": 0.75,
+   "vu": "2027-01-01",
    "etat": "à vérifier",
-   "raison": "écart de plus de 3 km",
+   "raison": "introuvable dans OpenStreetMap",
+   "au_point": "Tikjda, El Asnam",
    "sig": "Parc national du Djurdjura (Tikjda)|36.44780|4.12590"
   },
   "dz_taza": {
@@ -31346,7 +31308,7 @@
     32.476644,
     3.697238
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Beni Isguen, Bounoura",
@@ -31374,12 +31336,12 @@
   },
   "dz_tassili": {
    "nom": "Tassili n'Ajjer",
-   "quartier": "tassili",
+   "quartier": "grandsud",
    "point": [
     24.071521,
     9.615585
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Djanet",
@@ -31387,12 +31349,12 @@
   },
   "dz_assekrem": {
    "nom": "Assekrem",
-   "quartier": "hoggar",
+   "quartier": "grandsud",
    "point": [
     23.26219,
     5.631292
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Assekrem, Tamanrasset",
@@ -31505,7 +31467,7 @@
     36.574956,
     2.552793
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Mausolée Royal de Maurétanie, Route de la mausolée, Sidi Rached",
@@ -31518,7 +31480,7 @@
     36.607502,
     2.190198
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Cherchell, Daïra Cherchell",
@@ -31531,7 +31493,7 @@
     35.705635,
     -0.648875
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Palais du Bey, Rue Meftah Kouider, Oran",
@@ -31544,7 +31506,7 @@
     35.705067,
     -0.896909
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Les Andalouses, El Ançor",
@@ -31557,7 +31519,7 @@
     34.879463,
     -1.289395
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "osm": [
     "Sidi Boumediene",
     35.338469,
@@ -31578,7 +31540,7 @@
     34.880497,
     -1.309438
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Mosquée d'El Mechouar, Rue Commandant Ferradj, Tlemcen",
@@ -31591,7 +31553,7 @@
     34.885467,
     -1.203359
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Aïn Fezza, Daïra Chetouane",
@@ -31604,7 +31566,7 @@
     34.868125,
     -1.318767
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Plateau de Lalla Setti, Tlemcen",
@@ -31617,7 +31579,7 @@
     35.01076,
     -1.74805
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Nedroma, Daïra Nedroma",
@@ -31630,7 +31592,7 @@
     35.928808,
     0.089978
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Mostaganem, Daïra Mostaganem",
@@ -31663,7 +31625,7 @@
     36.493626,
     5.277104
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Kherrata, Daïra Kherrata",
@@ -31676,7 +31638,7 @@
     36.69309,
     5.523605
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "La Grotte Merveilleuse, Ziama Mansouriah",
@@ -31689,7 +31651,7 @@
     36.892661,
     4.126179
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Tigzirt, Daïra Tigzirt",
@@ -31702,7 +31664,7 @@
     36.893073,
     4.420392
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Azeffoun, Daïra Azeffoun",
@@ -31715,7 +31677,7 @@
     36.582945,
     4.196474
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Aït Yenni, Daïra Beni Yenni",
@@ -31728,7 +31690,7 @@
     36.447799,
     4.1259
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Tikjda, El Asnam",
@@ -31741,7 +31703,7 @@
     36.363156,
     6.612256
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Pont de Sidi Rached, Avenue Zaabane, Constantine",
@@ -31754,7 +31716,7 @@
     36.346841,
     6.603319
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Mosquée Emir Abdelkader, Rue Ernesto Che Guevara, Constantine",
@@ -31767,7 +31729,7 @@
     36.475502,
     6.496201
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Tiddis, Beni Hamidene",
@@ -31780,7 +31742,7 @@
     36.881923,
     7.744737
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Basilique Saint-Augustin, Route de la maison des personne âgées et de la basilique Saint-Augustin, Annaba",
@@ -31793,7 +31755,7 @@
     36.467211,
     7.430192
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Théatre Romain, Rue Mouhamed Debabi, Guelma",
@@ -31806,7 +31768,7 @@
     36.460265,
     7.267695
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "osm": [
     "Daïra Hammam Debagh",
     36.532305,
@@ -31827,7 +31789,7 @@
     36.077309,
     7.821238
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "M'Daourouch, daïra M'Daourouch",
@@ -31840,7 +31802,7 @@
     36.193689,
     7.655956
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Ancient Roman theater in Khamissa, Hanancha",
@@ -31853,7 +31815,7 @@
     35.059359,
     6.168087
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Ghoufi, Ghassira",
@@ -31906,7 +31868,7 @@
     35.225678,
     5.710295
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "EL KANTARA, El Kantara",
@@ -31919,7 +31881,7 @@
     34.850882,
     5.729074
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Biskra, Daïra Biskra",
@@ -31932,7 +31894,7 @@
     34.749761,
     5.910785
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Sidi Okba, Daïra Sidi Okba",
@@ -31945,7 +31907,7 @@
     36.189391,
     5.404881
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Fontaine d'Aïn El Fouara, Rue Abane Remdane, Sétif",
@@ -31958,7 +31920,7 @@
     35.213312,
     4.18097
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Bou Saâda, Daïra Bou Sâada",
@@ -31971,7 +31933,7 @@
     35.21618,
     4.18118
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "musée étienne dinet, Rue Nacereddine Dinet, Bou Saâda",
@@ -31984,7 +31946,7 @@
     35.063741,
     1.05786
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Inspection des impôts, Frenda",
@@ -31997,7 +31959,7 @@
     35.366145,
     1.319469
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Tiaret, Daïra Tiaret",
@@ -32010,7 +31972,7 @@
     33.806345,
     2.880263
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Laghouat, Daïra Laghouat",
@@ -32063,7 +32025,7 @@
     30.583668,
     2.883089
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "El Menia, Daïra El Menia",
@@ -32076,7 +32038,7 @@
     31.9445,
     5.321781
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Ouargla, Daïra Ouargla",
@@ -32089,7 +32051,7 @@
     32.260517,
     3.625912
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "osm": [
     "METLILI",
     32.268596,
@@ -32110,7 +32072,7 @@
     30.131743,
     -2.169031
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Béni Abbès, Daïra Béni Abbès",
@@ -32123,7 +32085,7 @@
     29.260512,
     0.228592
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Timimoun, Daïra Timimoun",
@@ -32136,7 +32098,7 @@
     31.554532,
     -2.432661
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Kenadsa, Daïra de Kenadsa",
@@ -32149,7 +32111,7 @@
     27.873203,
     -0.287602
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Adrar, Daïra d'Adrar",
@@ -32162,7 +32124,7 @@
     24.553885,
     9.484194
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Djanet, Daïra de Djanet",
@@ -32175,7 +32137,7 @@
     24.114114,
     10.887183
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Tadrart Rouge",
@@ -32188,7 +32150,7 @@
     25.396778,
     8.403896
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Ihrir, Bordj El Haouas",
@@ -32201,7 +32163,7 @@
     22.785937,
     5.52914
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Tamanrasset, Daïra de Tamanrasset",
@@ -32298,7 +32260,7 @@
     36.9027,
     7.757135
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Palais de la Culture Mohamed Boudiaf, Rue du 17 Octobre, Annaba",
@@ -32311,7 +32273,7 @@
     36.29508,
     6.623562
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Zénith de Constantine, Autoroute Est-Ouest, Constantine",
@@ -32324,7 +32286,7 @@
     36.469728,
     2.828154
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Théâtre Mohamed El Touri, Boulevard Mahdjoub Boualem, Blida",
@@ -32357,7 +32319,7 @@
     35.19074,
     -0.634115
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Sidi Bel Abbès, Daïra Sidi Bel Abbès",
@@ -32370,7 +32332,7 @@
     34.881789,
     -1.316699
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Tlemcen, Daïra Tlemcen",
@@ -32383,7 +32345,7 @@
     35.702605,
     -0.641867
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Cinéma Es Saada, Rue Bendjahtet Hadj, Oran",
@@ -32396,7 +32358,7 @@
     35.700334,
     -0.647784
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Palais de la Culture et des arts d'Oran, Boulevard Commandant Abderrahmane Mira, Oran",
@@ -32409,7 +32371,7 @@
     36.784149,
     3.060242
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "osm": [
     "Dar El Beida",
     36.714977,
@@ -32450,7 +32412,7 @@
     35.70339,
     -0.650245
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Théâtre Régional Abdelkader Alloula, Place 1er Novembre, Oran",
@@ -32463,7 +32425,7 @@
     36.365179,
     6.610728
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Théâtre Régional - Constantine, 1 Rue Bounab Ali, Constantine",
@@ -32476,7 +32438,7 @@
     36.351565,
     6.60943
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Maison de la culture Malek Haddad, Rue Ernesto Che Guevara, Constantine",
@@ -32489,7 +32451,7 @@
     36.881245,
     6.906487
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Théatre Régional de Skikda, Rue Didouche Mourad, Skikda",
@@ -32502,7 +32464,7 @@
     36.192612,
     5.40925
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Maison de la culture Houari Boumediene, Avenue de l'ALN, Sétif",
@@ -32515,7 +32477,7 @@
     35.703561,
     -0.63459
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Institut Français d'Algérie à Oran, 112 Rue Larbi Ben M'hidi, Oran",
@@ -32528,7 +32490,7 @@
     34.882823,
     -1.311544
    ],
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "Institut Français de Tlemcen, Rue Commandant Djaber, Tlemcen",
