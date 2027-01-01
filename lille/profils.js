@@ -37,7 +37,7 @@ function carte(id,k){var x=$(id);if(!x||x.dataset.carte)return x;var h=x.querySe
 function ouCle(){var b=document.querySelector('#cities button[aria-pressed=true]');return (b&&b.dataset.c)||''}
 function ouNom(c){if(!c)return '';if(c.indexOf('t_')===0){var b=document.querySelector('#cities button[data-c="'+c+'"]');return b?(b.querySelector('.nm')||b).textContent.trim():''}return nomC(c)}
 function titres(){var l=lg(),o=ouCle(),c=o||(get()==='habitant'?get(KC):''),n=ouNom(c);try{if(o)localStorage.setItem('mel-ou',o);else localStorage.removeItem('mel-ou')}catch(e){}
- [['maville-w',TX[l].mv+(n?' · '+n:''),0],['durable-w',n?{fr:'Ma ville durable',en:'My sustainable town',nl:'Mijn duurzame stad',de:'Meine nachhaltige Stadt',es:'Mi ciudad sostenible'}[l]+' · '+n:{fr:'Ma métropole durable',en:'My sustainable metropolis',nl:'Mijn duurzame metropool',de:'Meine nachhaltige Metropole',es:'Mi metrópoli sostenible'}[l],1]].forEach(function(a){var x=$(a[0]);if(!x)return;var t=x.querySelector('.crT'),b=x.querySelector('h2 button');if(t&&t.textContent!==a[1])t.textContent=a[1];if(b&&b.getAttribute('data-bs')!==SUB[l][a[2]])b.setAttribute('data-bs',SUB[l][a[2]])})}
+ [['maville-w',TX[l].mv+(n?' · '+n:''),0],['durable-w',{fr:'Environnement',en:'Environment',nl:'Milieu',de:'Umwelt',es:'Medio ambiente'}[l]+(n?' · '+n:''),1]].forEach(function(a){var x=$(a[0]);if(!x)return;var t=x.querySelector('.crT'),b=x.querySelector('h2 button');if(t&&t.textContent!==a[1])t.textContent=a[1];if(b&&b.getAttribute('data-bs')!==SUB[l][a[2]])b.setAttribute('data-bs',SUB[l][a[2]])})}
 function ranger(p){
  [].forEach.call(document.querySelectorAll('.ptHide'),function(e){e.classList.remove('ptHide')});
  (CACHE[p]||[]).forEach(function(id){var e=$(id);if(e)e.classList.add('ptHide')});
@@ -63,6 +63,12 @@ function porte(){var x=TX[lg()];$('ptT').textContent=x.t;$('ptS').textContent=x.
 /* règle « environnement de la commune » : rien dans la commune (ou le secteur) -> les 3 communes les plus proches qui ont quelque chose */
 window.melProches=function(l,tous,c){if(l.length||!c)return l;try{var C=(window.ITA_G||{}).C||{},T=(window.itaTER||{})[c],cc=T?(C[c.slice(2)]?c.slice(2):T.k[0]):c,o=C[cc];if(!o)return l;
  return tous.filter(function(k){return C[k]}).map(function(k){var a=C[k],dx=(a[2]-o[2])*Math.cos(o[1]*Math.PI/180),dy=a[1]-o[1];return {k:k,d:dx*dx+dy*dy}}).sort(function(a,b){return a.d-b.d}).slice(0,3).map(function(e){return e.k})}catch(e){return l}};
+/* encart de la commune (blason + petit texte) : entier à l'arrivée, puis sur une ligne dès qu'on touche l'écran ; on le touche pour relire */
+(function(){var st2=document.createElement('style');st2.textContent='#cintro.ciMini{padding:6px 12px!important;margin:8px 0 4px!important;cursor:pointer}#cintro.ciMini svg,#cintro.ciMini img{width:22px!important;height:26px!important;flex:none}#cintro.ciMini>:not(svg):not(img){white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:1}';document.head.appendChild(st2);
+ var vu='',arme=false;function reduire(){var c=$('cintro');if(c&&arme){c.classList.add('ciMini');arme=false}}
+ setInterval(function(){var c=$('cintro');if(!c)return;if(!c.dataset.ci){c.dataset.ci='1';c.addEventListener('click',function(e){if(c.classList.contains('ciMini')){c.classList.remove('ciMini');e.stopPropagation()}else c.classList.add('ciMini')})}
+  var t=c.textContent.slice(0,60);if(t!==vu){vu=t;c.classList.remove('ciMini');setTimeout(function(){arme=true},1200)}},500);
+ ['pointerdown','scroll','touchmove'].forEach(function(ev){window.addEventListener(ev,function(e){if(e.target&&e.target.closest&&e.target.closest('#cintro'))return;reduire()},{passive:true,capture:true})})})();
 chipB.onclick=porte;
 document.addEventListener('click',function(e){if(e.isTrusted&&e.target.closest&&e.target.closest('#cities button')){try{sessionStorage.setItem('mel-ou-man','1')}catch(z){}setTimeout(titres,300)}},true);
 var mo;try{new MutationObserver(function(){clearTimeout(mo);mo=setTimeout(function(){nomMaVille();chip()},120)}).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['lang']})}catch(e){}
