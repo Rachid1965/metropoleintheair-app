@@ -75,7 +75,7 @@
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c] }) }
   function mise(s) {
     var h = esc(s).replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>').split(/\n/), out = '', ul = false;
-    h.forEach(function (l) { var m = l.match(/^\s*[-•*]\s+(.*)/);
+    h.forEach(function (l) { l = l.replace(/^\s*#{1,4}\s+(.*)$/, '<b>$1</b>'); var m = l.match(/^\s*[-•*]\s+(.*)/);
       if (m) { if (!ul) { out += '<ul>'; ul = true } out += '<li>' + m[1] + '</li>' }
       else { if (ul) { out += '</ul>'; ul = false } if (l.trim()) out += '<p>' + l + '</p>' } });
     return out + (ul ? '</ul>' : '') }
