@@ -60,6 +60,9 @@ function porte(){var x=TX[lg()];$('ptT').textContent=x.t;$('ptS').textContent=x.
  $('ptB').innerHTML=['habitant','touriste','noctambule'].map(function(k){var v=x.p[k];return '<button type="button" class="ch" data-p="'+k+'"><span class="i">'+v[0]+'</span><span><b>'+v[1]+'</b><small>'+v[2]+'</small></span></button>'}).join('');
  [].forEach.call($('ptB').querySelectorAll('button'),function(b){b.onclick=function(){var p=b.dataset.p;if(p==='habitant')choixCommune();else fin(p)}});
  ov.hidden=false}
+/* règle « environnement de la commune » : rien dans la commune (ou le secteur) -> les 3 communes les plus proches qui ont quelque chose */
+window.melProches=function(l,tous,c){if(l.length||!c)return l;try{var C=(window.ITA_G||{}).C||{},T=(window.itaTER||{})[c],cc=T?(C[c.slice(2)]?c.slice(2):T.k[0]):c,o=C[cc];if(!o)return l;
+ return tous.filter(function(k){return C[k]}).map(function(k){var a=C[k],dx=(a[2]-o[2])*Math.cos(o[1]*Math.PI/180),dy=a[1]-o[1];return {k:k,d:dx*dx+dy*dy}}).sort(function(a,b){return a.d-b.d}).slice(0,3).map(function(e){return e.k})}catch(e){return l}};
 chipB.onclick=porte;
 document.addEventListener('click',function(e){if(e.isTrusted&&e.target.closest&&e.target.closest('#cities button')){try{sessionStorage.setItem('mel-ou-man','1')}catch(z){}setTimeout(titres,300)}},true);
 var mo;try{new MutationObserver(function(){clearTimeout(mo);mo=setTimeout(function(){nomMaVille();chip()},120)}).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['lang']})}catch(e){}

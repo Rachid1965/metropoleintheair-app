@@ -107,6 +107,19 @@ p = rep(p, '</head>', '<script>(function(){if(window.__itaTop)return;window.__it
 p = rep(p, 'r[7],r[8]||1,', 'r[7],r[8]===0?0:(r[8]||1),')  # ajouts vérifiés à la main : pas de mention DATAtourisme
 # doublons : même règle que le guide (même commune, ou à moins de 1,5 km) ; en plus, deux ajouts vérifiés à la main à des heures différentes sont deux séances
 p = rep(p, "&&(pr(t)||r[7]!=='cine'&&MT2(t,r)))", "&&(pr(t)||r[7]!=='cine'&&MT2(t,r))&&!(t[3]===0&&r[8]===0&&t[2]!==r[1]))")
+# 1/01/2027 (Christophe : « au niveau de Dunkerque ») : Ma ville, Ma ville durable, profils Habitant / Touriste / Noctambule, Odyssée, notifications Android.
+# Fichiers propres à lille/ (maville.js, profils.js, evs.js, natif.js), gardés tels quels ; ce script ne fait que les brancher dans la page.
+vf = lambda f: hashlib.sha1((O / f).read_bytes()).hexdigest()[:8]
+p = rep(p, '<div class="eat" id="eat"></div>\n</section>\n', '<div class="eat" id="eat"></div>\n</section>\n'
+  '<section class="sec w" id="maville-w">\n<h2><span>✦</span> Ma ville</h2>\n<div id="mv-slot"></div>\n</section>\n'
+  f'<script src="maville.js?v={vf("maville.js")}" defer></script><script src="profils.js?v={vf("profils.js")}" defer></script>\n'
+  '<section class="sec w" id="durable-w">\n<h2><span>✦</span> Ma métropole durable</h2>\n<p class="lead">Qualité de l\'air du jour, déchets et déchèteries, se déplacer autrement.</p>\n'
+  '<details id="durable" translate="no"><summary><span class="ic">🌿</span> <span class="h" id="duH"></span> <span class="c" id="duN"></span></summary><div class="body"><p class="intro" id="duI"></p><div id="duB"></div></div></details>\n</section>\n'
+  f'<script src="evs.js?v={vf("evs.js")}" defer></script><script>window.ITA_DURABLE={{key:\'mel\'}}</script><script src="https://app.metropoleintheair.com/data/durable/durable.js?v=3" defer></script>\n')
+# règle « environnement de la commune » (Christophe, 1/01/2027) : pas de restaurant retenu dans la commune ou le secteur -> les communes les plus proches
+p = rep(p, "function renderEat(){document.getElementById('eat').innerHTML=Object.keys(R).filter(k=>!city||IN(k,city)).map(", "function renderEat(){document.getElementById('eat').innerHTML=(window.melProches||(a=>a))(Object.keys(R).filter(k=>!city||IN(k,city)),Object.keys(R),city).map(")
+p = rep(p, '<script src="natif.js" defer></script>', f'<script src="natif.js?v={vf("natif.js")}" defer></script>')
+p = rep(p, '</body>', '<script src="https://app.metropoleintheair.com/data/tchat/tchat.js?v=6" data-ville="lille" data-nom="la métropole lilloise" defer></script></body>')
 for f in ('guide-data.js', 'haut.js', 'recherche_haut.js', 'recherche_tout.js', 'jour_nuit.js', 'jour_ville.js'):  # numéro de version : un fichier modifié n'est jamais repris du cache
     p = rep(p, f'src="{f}"', f'src="{f}?v={hashlib.sha1((O / f).read_bytes()).hexdigest()[:8]}"')
 p = rep(p, 'data-site="2" data-nom="metropole" data-guide="villes"', 'data-site="3" data-nom="lille" data-guide="lille"')  # mesure Matomo : site propre à Lille

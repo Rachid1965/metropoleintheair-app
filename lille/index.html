@@ -342,18 +342,17 @@ var b=navigator.sendBeacon.bind(navigator);navigator.sendBeacon=function(u,d){tr
 <p class="lead">Estaminets, brasseries et bonnes tables, sélectionnés à la main.</p>
 <div class="eat" id="eat"></div>
 </section>
-
 <section class="sec w" id="maville-w">
 <h2><span>✦</span> Ma ville</h2>
 <div id="mv-slot"></div>
 </section>
-<script src="maville.js?v=8" defer></script><script src="profils.js?v=13" defer></script>
+<script src="maville.js?v=ba95a189" defer></script><script src="profils.js?v=e2093374" defer></script>
 <section class="sec w" id="durable-w">
 <h2><span>✦</span> Ma métropole durable</h2>
 <p class="lead">Qualité de l'air du jour, déchets et déchèteries, se déplacer autrement.</p>
 <details id="durable" translate="no"><summary><span class="ic">🌿</span> <span class="h" id="duH"></span> <span class="c" id="duN"></span></summary><div class="body"><p class="intro" id="duI"></p><div id="duB"></div></div></details>
 </section>
-<script src="evs.js?v=1" defer></script><script>window.ITA_DURABLE={key:'mel'}</script><script src="https://app.metropoleintheair.com/data/durable/durable.js?v=3" defer></script>
+<script src="evs.js?v=1b56a6a8" defer></script><script>window.ITA_DURABLE={key:'mel'}</script><script src="https://app.metropoleintheair.com/data/durable/durable.js?v=3" defer></script>
 
 <style>
 .ft{background:var(--navy);color:var(--cream);margin-top:44px;padding:28px 0}
@@ -495,7 +494,7 @@ const byM={};later.forEach(e=>{const m=ND(e[0]).slice(0,7);(byM[m]=byM[m]||[]).p
 const yH=Object.keys(byM).sort().map(m=>`<details class="ymo"><summary>${esc(mlab(m))} <span class="ycnt">· ${byM[m].length} ${T(byM[m].length>1?'rendez-vous':'rendez-vous')}</span></summary><ul>${byM[m].map(e=>`<li data-ty="${e[7]}"><span class="h">${esc(sl(e[0]))}${e[9]?' → '+esc(sl(e[9])):''}</span><span>${e[1]?esc(hf(e[1]))+' · ':''}${esc(e[2])} <span class="c">${esc(C[cityOf(e[3])][0])}</span><br><span class="v">${esc(pname(e[3]))}${GO(e[3])}${e[4]?' · '+esc(e[4]):''}</span></span></li>`).join('')}</ul></details>`).join('');
 document.getElementById('days').innerHTML=dayH.slice(0,7).join('')+(dayH.length>7?`<details class="dmore"><summary>${esc(T('Voir les jours suivants'))} (${esc(sl(D[7]))} → ${esc(sl(DEND))})</summary>${dayH.slice(7).join('')}</details>`:'')+(yH?`<h3 class="yhead">✦ ${esc(T('Plus loin dans l\'année'))}</h3><p class="v">${esc(T('Les grands rendez-vous déjà annoncés, mois par mois. Les autres s\'ajoutent au fil des jours.'))}</p>${yH}`:'')}
 function renderEx(){document.getElementById('ex').innerHTML=X.filter(x=>!city||IN(cityOf(x[1]),city)).map(x=>`<div data-ty="${cityOf(x[1])}" data-tl="${esc(C[cityOf(x[1])][0])}"><b>${esc(x[0])}</b>${esc(pname(x[1]))}${GO(x[1])}, ${esc(C[cityOf(x[1])][0])}<div class="v">${esc(x[2])}${dts(x[3])}</div></div>`).join('')||'<p>'+T('Pas d\'exposition retenue pour cette ville.')+'</p>'}
-function renderEat(){document.getElementById('eat').innerHTML=Object.keys(R).filter(k=>!city||IN(k,city)).map(k=>`<div><h3>${esc(C[k][0])}</h3>${R[k].map((r,ri)=>`<p><b>${esc(r[0])}</b> – ${esc(r[1])}. ${esc(r[2])}${GOR(k,ri)}</p>`).join('')}</div>`).join('')||'<p>'+T('Adresses à venir pour cette ville dans les prochains numéros.')+'</p>'}
+function renderEat(){document.getElementById('eat').innerHTML=(window.melProches||(a=>a))(Object.keys(R).filter(k=>!city||IN(k,city)),Object.keys(R),city).map(k=>`<div><h3>${esc(C[k][0])}</h3>${R[k].map((r,ri)=>`<p><b>${esc(r[0])}</b> – ${esc(r[1])}. ${esc(r[2])}${GOR(k,ri)}</p>`).join('')}</div>`).join('')||'<p>'+T('Adresses à venir pour cette ville dans les prochains numéros.')+'</p>'}
 // plan SVG
 const svg=document.getElementById('map');let LA=[50.605,50.748],LO=[3.0,3.24],LBL={croix:[-44,6,'end']};const W=640,H=470;
 const px=(la,lo)=>[(lo-LO[0])/(LO[1]-LO[0])*W,(LA[1]-la)/(LA[1]-LA[0])*H];
@@ -875,7 +874,7 @@ L.forEach(function(t){var parts=t.nodeValue.split(/([A-Za-zÀ-ÿ]+InTheAir)/),f=
 function go(){prot(document.body);new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(x){if(x.nodeType===1)prot(x);else if(x.nodeType===3&&x.parentNode)prot(x.parentNode)})})}).observe(document.body,{childList:true,subtree:true})}
 if(document.readyState!=='loading')go();else document.addEventListener('DOMContentLoaded',go);
 })();</script>
-<script src="natif.js?v=2" defer></script><script defer src="https://app.metropoleintheair.com/data/mesure.js?v=10" data-site="3" data-nom="lille" data-guide="lille" data-circuit></script><script>window.ITA_SPORT={key:"lille",home:[50.6369,3.0635],commune:"Lille"}</script><script src="/data/sport/sport.js?v=9" defer></script><script>window.ITA_METRO="lille"</script><script src="/data/guide/contacts.js?v=1" defer></script>
+<script src="natif.js?v=4836c141" defer></script><script defer src="https://app.metropoleintheair.com/data/mesure.js?v=10" data-site="3" data-nom="lille" data-guide="lille" data-circuit></script><script>window.ITA_SPORT={key:"lille",home:[50.6369,3.0635],commune:"Lille"}</script><script src="/data/sport/sport.js?v=9" defer></script><script>window.ITA_METRO="lille"</script><script src="/data/guide/contacts.js?v=1" defer></script>
 <script src="jour_nuit.js?v=cc6dcf04"></script><script src="jour_ville.js?v=843b6a05"></script><script src="/data/apps/modele-nuit.js?v=9"></script>
 <script src="/data/apps/ailleurs.js?v=1" defer></script><script src="https://app.metropoleintheair.com/data/tchat/tchat.js?v=6" data-ville="lille" data-nom="la métropole lilloise" defer></script></body>
 </html>
