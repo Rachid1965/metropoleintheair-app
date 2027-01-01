@@ -3,24 +3,92 @@
  "maj": "2027-01-02",
  "communes": {
   "lamadeleine": [
-   {"type": "resto", "n": "Saisons – Cave à manger", "a": "2 place Massenet", "lat": 50.649728, "lon": 3.077146,
+   {
+    "type": "resto",
+    "n": "Saisons – Cave à manger",
+    "a": "2 place Massenet",
+    "lat": 50.649728,
+    "lon": 3.077146,
     "fr": "Cuisine de saison et produits locaux, avec une belle cave à vins. Recommandé par le Guide Michelin.",
     "en": "Seasonal cooking and local produce, with a fine wine list. Recommended by the Michelin Guide.",
     "nl": "Seizoenskeuken en lokale producten, met een mooie wijnkaart. Aanbevolen door de Michelingids.",
     "de": "Saisonale Küche mit regionalen Produkten und schöner Weinauswahl. Vom Guide Michelin empfohlen.",
-    "es": "Cocina de temporada y producto local, con una buena bodega. Recomendado por la Guía Michelin."},
-   {"type": "resto", "n": "La Maniguette", "a": "233 rue du Général-de-Gaulle", "lat": 50.657651, "lon": 3.073663,
+    "es": "Cocina de temporada y producto local, con una buena bodega. Recomendado por la Guía Michelin."
+   },
+   {
+    "type": "resto",
+    "n": "La Maniguette",
+    "a": "233 rue du Général-de-Gaulle",
+    "lat": 50.657651,
+    "lon": 3.073663,
     "fr": "Cuisine du marché relevée d'épices, légumes du potager de la maison. Saluée par le Gault&Millau.",
     "en": "Market cooking lifted with spices, vegetables from the restaurant's own garden. Praised by Gault&Millau.",
     "nl": "Marktkeuken met specerijen en groenten uit de eigen moestuin. Geprezen door Gault&Millau.",
     "de": "Marktküche mit Gewürzen und Gemüse aus dem eigenen Garten. Von Gault&Millau gelobt.",
-    "es": "Cocina de mercado con especias y verduras de su propio huerto. Elogiado por Gault&Millau."},
-   {"type": "resto", "n": "Il Piccolo Mulino", "a": "128 avenue de la République", "lat": 50.646585, "lon": 3.076516,
+    "es": "Cocina de mercado con especias y verduras de su propio huerto. Elogiado por Gault&Millau."
+   },
+   {
+    "type": "resto",
+    "n": "Il Piccolo Mulino",
+    "a": "128 avenue de la République",
+    "lat": 50.646585,
+    "lon": 3.076516,
     "fr": "Trattoria italienne : pizzas à la pâte bien levée et produits importés d'Italie.",
     "en": "Italian trattoria: well-risen pizza dough and produce imported from Italy.",
     "nl": "Italiaanse trattoria: goed gerezen pizzadeeg en producten uit Italië.",
     "de": "Italienische Trattoria: gut gegangener Pizzateig und Produkte aus Italien.",
-    "es": "Trattoria italiana: masa de pizza bien fermentada y productos importados de Italia."}
+    "es": "Trattoria italiana: masa de pizza bien fermentada y productos importados de Italia."
+   }
+  ],
+  "marquettelezlille": [
+   {
+    "type": "resto",
+    "n": "Aux Enfants Terribles",
+    "a": "14 chemin de Wervicq",
+    "lat": 50.679861,
+    "lon": 3.074677,
+    "fr": "Ancienne ferme de 1876 au bord de l'eau : cuisine maison de produits locaux, bière brassée sur place, spectacles.",
+    "en": "An 1876 farmhouse by the water: home cooking with local produce, beer brewed on site, shows.",
+    "nl": "Boerderij uit 1876 aan het water: huisgemaakte keuken met lokale producten, eigen bier, voorstellingen.",
+    "de": "Bauernhof von 1876 am Wasser: hausgemachte Küche mit regionalen Produkten, eigenes Bier, Aufführungen.",
+    "es": "Granja de 1876 junto al agua: cocina casera de producto local, cerveza propia, espectáculos."
+   },
+   {
+    "type": "resto",
+    "n": "Un Air de Famille",
+    "a": "178 rue Pasteur",
+    "lat": 50.673289,
+    "lon": 3.054397,
+    "fr": "Estaminet du Nord : potjevleesch, tarte au maroilles et ambiance de bistrot chiné. Réservation conseillée.",
+    "en": "Northern estaminet: potjevleesch, maroilles tart and a vintage bistro feel. Booking advised.",
+    "nl": "Noordelijk estaminet: potjevleesch, maroillestaart en een sfeer van oude bistro. Reserveren aanbevolen.",
+    "de": "Nordfranzösisches Estaminet: Potjevleesch, Maroilles-Tarte und Bistro-Flair. Reservierung empfohlen.",
+    "es": "Estaminet del Norte: potjevleesch, tarta de maroilles y ambiente de bistró antiguo. Se aconseja reservar."
+   },
+   {
+    "type": "resto",
+    "n": "Carpe Diem",
+    "a": "12 avenue Industrielle",
+    "lat": 50.678046,
+    "lon": 3.055292,
+    "fr": "Bistronomie : cuisine française de saison, midi et soir. Réservation conseillée.",
+    "en": "Bistronomy: seasonal French cooking, lunch and dinner. Booking advised.",
+    "nl": "Bistronomie: Franse seizoenskeuken, 's middags en 's avonds. Reserveren aanbevolen.",
+    "de": "Bistronomie: saisonale französische Küche, mittags und abends. Reservierung empfohlen.",
+    "es": "Bistronomía: cocina francesa de temporada, mediodía y noche. Se aconseja reservar."
+   },
+   {
+    "type": "resto",
+    "n": "Tiflis",
+    "a": "35 rue de Wambrechies",
+    "lat": 50.678517,
+    "lon": 3.06375,
+    "fr": "Cuisine géorgienne : khachapouri au fromage, khinkali et grillades.",
+    "en": "Georgian cooking: cheese khachapuri, khinkali dumplings and grills.",
+    "nl": "Georgische keuken: khachapuri met kaas, khinkali en grillgerechten.",
+    "de": "Georgische Küche: Käse-Khachapuri, Khinkali und Gegrilltes.",
+    "es": "Cocina georgiana: khachapuri de queso, khinkali y parrilla."
+   }
   ]
  }
 }
