@@ -4350,7 +4350,8 @@
    "etat": "à vérifier",
    "raison": "introuvable dans OpenStreetMap",
    "au_point": "1 2 3 soleil, Rue d'Austerlitz, Tourcoing",
-   "sig": "Matériaux Authentiques|50.72000|3.15000"
+   "sig": "Matériaux Authentiques|50.72000|3.15000",
+   "note": "1/01/2027 : adresse officielle 13 rue Michel Raillard, 59200 Tourcoing (opalis.eu) ; aucun point GPS publié, point actuel (Rue d'Austerlitz) non corrigé faute de source de coordonnées"
   },
   "bulle": {
    "nom": "La Bulle Café",
