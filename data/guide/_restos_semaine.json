@@ -2824,313 +2824,245 @@
   }
  },
  "nantes": {
-  "du": "2026-12-21",
-  "au": "2026-12-27",
+  "du": "2026-12-28",
+  "au": "2027-01-03",
   "C": {
    "centre": [
     [
-     "OBBO",
-     "10 allée des Tanneurs",
-     "Cave à manger où un ancien pâtissier cuisine local, avec des desserts soignés. Bib Gourmand du Guide Michelin. Fermé dimanche et lundi. Congés dès le 24 décembre.",
-     "Wine bar and restaurant where a former pastry chef cooks local produce, with carefully made desserts. Michelin Guide Bib Gourmand. Closed Sunday and Monday. On holiday from 24 December.",
-     "Wijnkelder en restaurant waar een voormalige patissier met lokale producten kookt, met verzorgde desserts. Bib Gourmand in de Michelingids. Gesloten op zondag en maandag. Met vakantie vanaf 24 december.",
-     "Weinkeller mit Küche: Ein früherer Patissier kocht regional und verwöhnt mit feinen Desserts. Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen. Betriebsferien ab 24. Dezember.",
-     "Vinoteca con cocina donde un antiguo pastelero trabaja el producto local, con postres muy cuidados. Bib Gourmand de la Guía Michelin. Cierra domingo y lunes. De vacaciones desde el 24 de diciembre.",
-     47.2192044,
-     -1.5571918
-    ],
-    [
-     "Song, Saveurs & Sens",
-     "5 rue Santeuil",
-     "Cuisine d’Asie du Sud-Est aux accents français, servie seulement le midi. Sélection du Guide Michelin. Fermé dimanche et lundi.",
-     "South-East Asian cooking with a French accent, served at lunchtime only. Michelin Guide selection. Closed Sunday and Monday.",
-     "Zuidoost-Aziatische keuken met een Franse toets, enkel ’s middags. Selectie van de Michelingids. Gesloten op zondag en maandag.",
-     "Südostasiatische Küche mit französischem Einschlag, nur mittags. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
-     "Cocina del sudeste asiático con acento francés, solo al mediodía. Selección de la Guía Michelin. Cierra domingo y lunes.",
-     47.2132855,
-     -1.5603502
-    ],
-    [
-     "Le Coin des Crêpes",
-     "2 rue Armand-Brossard",
-     "Crêperie au décor scandinave : galettes de sarrasin, crêpes maison et cidres. Adresse abordable, fermée le 25 décembre.",
-     "Crêperie with Scandinavian-style décor: buckwheat galettes, homemade crêpes and ciders. Affordable; closed on 25 December.",
-     "Crêperie met Scandinavisch interieur: boekweitgaletten, huisgemaakte pannenkoeken en ciders. Betaalbaar, gesloten op 25 december.",
-     "Crêperie in skandinavischem Stil: Buchweizengalettes, hausgemachte Crêpes und Cidre. Preiswert, am 25. Dezember geschlossen.",
-     "Crepería de estilo escandinavo: galettes de trigo sarraceno, crepes caseras y sidras. Asequible; cierra el 25 de diciembre.",
-     47.216599,
-     -1.556293
+     "Melon",
+     "6 rue Copernic",
+     "Bistrot de cuisine moderne à deux pas de Graslin. Sélection du Guide Michelin, recommandé par Les Tables de Nantes.",
+     "Modern bistro cooking a stone’s throw from Place Graslin. Selected by the Michelin Guide and recommended by Les Tables de Nantes.",
+     "Bistro met moderne keuken vlak bij Place Graslin. Selectie van de Michelingids, aanbevolen door Les Tables de Nantes.",
+     "Bistro mit moderner Küche nahe der Place Graslin. Auswahl des Guide Michelin, empfohlen von Les Tables de Nantes.",
+     "Bistró de cocina moderna a dos pasos de la plaza Graslin. Selección de la Guía Michelin, recomendado por Les Tables de Nantes.",
+     47.2150246,
+     -1.5647445
     ]
    ],
    "chateau": [
     [
-     "P’tite Pomme",
-     "18 rue de Mayence",
-     "Néobistrot près de la Cité des Congrès, cuisine de saison et produits locaux. Bib Gourmand du Guide Michelin. Fermé dimanche et lundi.",
-     "Neo-bistro near the Cité des Congrès, with seasonal cooking and local produce. Michelin Guide Bib Gourmand. Closed Sunday and Monday.",
-     "Neobistro vlak bij de Cité des Congrès, seizoenskeuken met lokale producten. Bib Gourmand in de Michelingids. Gesloten op zondag en maandag.",
-     "Neo-Bistro nahe der Cité des Congrès, saisonale Küche mit regionalen Produkten. Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen.",
-     "Neobistró cerca de la Cité des Congrès, cocina de temporada y producto local. Bib Gourmand de la Guía Michelin. Cierra domingo y lunes.",
-     47.211325,
-     -1.545328
+     "Bairoz",
+     "40 bis rue Fouré",
+     "Cuisine moderne à deux pas de la Cité des Congrès. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+     "Modern cooking just round the corner from the Cité des Congrès. Selected by the Michelin Guide. Closed Sunday and Monday.",
+     "Moderne keuken vlak bij de Cité des Congrès. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+     "Moderne Küche gleich bei der Cité des Congrès. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+     "Cocina moderna junto a la Cité des Congrès. Selección de la Guía Michelin. Cierra domingo y lunes.",
+     47.2112218,
+     -1.5470368
     ],
     [
-     "Reminis",
-     "10 rue Crucy",
-     "Petit bistrot à cuisine ouverte, plats de saison renouvelés toutes les deux semaines. Sélection du Guide Michelin.",
-     "Small open-kitchen bistro with seasonal dishes that change every fortnight. Michelin Guide selection.",
-     "Kleine bistro met open keuken en seizoensgerechten die om de twee weken wisselen. Selectie van de Michelingids.",
-     "Kleines Bistro mit offener Küche, die saisonalen Gerichte wechseln alle zwei Wochen. Auswahl des Guide Michelin.",
-     "Pequeño bistró de cocina abierta, con platos de temporada que cambian cada dos semanas. Selección de la Guía Michelin.",
-     47.214293,
-     -1.547818
-    ],
-    [
-     "Sources",
-     "22 rue de Verdun",
-     "À deux pas du château, cuisine moderne de saison et menu du midi à prix doux. Service le midi uniquement. Sélection du Guide Michelin. Fermé dimanche et lundi.",
-     "A short walk from the castle, modern seasonal cooking and a gently priced set lunch. Lunch only. Michelin Guide selection. Closed Sunday and Monday.",
-     "Op een steenworp van het kasteel: moderne seizoenskeuken en een zacht geprijsd lunchmenu. Enkel ’s middags. Selectie van de Michelingids. Gesloten op zondag en maandag.",
-     "Nur wenige Schritte vom Schloss: moderne Saisonküche und günstiges Mittagsmenü. Nur mittags geöffnet. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
-     "A dos pasos del castillo, cocina moderna de temporada y menú de mediodía a buen precio. Solo al mediodía. Selección de la Guía Michelin. Cierra domingo y lunes.",
-     47.2169062,
-     -1.5526212
+     "Les Chants d’Avril",
+     "2 rue Laennec",
+     "Cuisine du marché entre la gare et la Cité des Congrès. Sélection du Guide Michelin. Fermé le week-end, dîner seulement jeudi et vendredi.",
+     "Market-led cooking between the station and the Cité des Congrès. Selected by the Michelin Guide. Closed at weekends; dinner Thursday and Friday only.",
+     "Marktkeuken tussen het station en de Cité des Congrès. Selectie van de Michelingids. Gesloten in het weekend, diner enkel donderdag en vrijdag.",
+     "Marktküche zwischen Bahnhof und Cité des Congrès. Auswahl des Guide Michelin. Am Wochenende geschlossen, Abendessen nur Do. und Fr.",
+     "Cocina de mercado entre la estación y la Cité des Congrès. Selección de la Guía Michelin. Cierra el fin de semana; cenas solo jueves y viernes.",
+     47.2124647,
+     -1.5481205
     ]
    ],
    "ile": [
     [
-     "Lulu le Bistrot",
-     "6 mail du Front-Populaire",
-     "Bistrot traditionnel près des Machines de l’île : œuf mayonnaise, steak au poivre, mousse au chocolat. Sélection du Guide Michelin. Fermé dimanche et lundi.",
-     "Traditional bistro near the Machines de l’Île: egg mayonnaise, pepper steak, chocolate mousse. Michelin Guide selection. Closed Sunday and Monday.",
-     "Traditionele bistro vlak bij de Machines de l’Île: ei met mayonaise, pepersteak, chocolademousse. Selectie van de Michelingids. Gesloten op zondag en maandag.",
-     "Traditionelles Bistro nahe den Machines de l’Île: Eier mit Mayonnaise, Pfeffersteak, Mousse au Chocolat. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
-     "Bistró tradicional cerca de las Machines de l’Île: huevo con mayonesa, filete a la pimienta, mousse de chocolate. Selección de la Guía Michelin. Cierra domingo y lunes.",
-     47.2064307,
-     -1.5630505
-    ],
-    [
-     "Le Petit Nakama",
-     "2 place François-II",
-     "Esprit izakaya et vins nature : cuisine franco-asiatique le midi, petits plats japonais à partager le soir.",
-     "Izakaya spirit and natural wines: French-Asian cooking at lunch, Japanese small plates to share in the evening.",
-     "Izakayasfeer en natuurwijnen: Frans-Aziatisch ’s middags, Japanse gerechtjes om te delen ’s avonds.",
-     "Izakaya-Stimmung und Naturweine: mittags französisch-asiatisch, abends japanische Kleinigkeiten zum Teilen.",
-     "Espíritu izakaya y vinos naturales: cocina franco-asiática al mediodía y platillos japoneses para compartir por la noche.",
-     47.2065331,
-     -1.5563713
-    ],
-    [
-     "Bibou",
-     "4 quai Hoche",
-     "Café-restaurant avec terrasse : ardoise de saison qui change chaque jour, assiettes à partager et vins locaux. Adresse abordable.",
-     "Café-restaurant with a terrace: a seasonal board that changes daily, sharing plates and local wines. Affordable.",
-     "Café-restaurant met terras: dagelijks wisselende seizoenskaart, gerechtjes om te delen en lokale wijnen. Betaalbaar.",
-     "Café-Restaurant mit Terrasse: täglich wechselnde Saisonkarte, Teller zum Teilen und Weine aus der Region. Preiswert.",
-     "Café-restaurante con terraza: pizarra de temporada que cambia a diario, platos para compartir y vinos locales. Asequible.",
-     47.206792,
-     -1.550381
+     "Le 1",
+     "1 rue Olympe de Gouges",
+     "Brasserie contemporaine avec vue sur la Loire et terrasse, formules à prix raisonnables. Recommandé par Gault&Millau et par Les Tables de Nantes.",
+     "Contemporary brasserie with Loire views and a terrace, plus reasonably priced set menus. Recommended by Gault&Millau and Les Tables de Nantes.",
+     "Eigentijdse brasserie met zicht op de Loire en terras, betaalbare formules. Aanbevolen door Gault&Millau en Les Tables de Nantes.",
+     "Moderne Brasserie mit Loireblick und Terrasse, preiswerte Menüs. Empfohlen von Gault&Millau und Les Tables de Nantes.",
+     "Brasserie contemporánea con vistas al Loira y terraza, menús a precio razonable. Recomendado por Gault&Millau y Les Tables de Nantes.",
+     47.208031,
+     -1.560439
     ]
    ],
    "erdre": [
     [
-     "Sauge",
-     "70 rue Desaix",
-     "Côté Saint-Donatien, cuisine moderne de saison préparée sous vos yeux, menu du midi renouvelé chaque semaine. Sélection du Guide Michelin.",
-     "In the Saint-Donatien area, modern seasonal cooking prepared in front of you, with a weekly set lunch. Michelin Guide selection.",
-     "In de wijk Saint-Donatien: moderne seizoenskeuken, voor uw ogen bereid, met een wekelijks lunchmenu. Selectie van de Michelingids.",
-     "Im Viertel Saint-Donatien: moderne Saisonküche, vor Ihren Augen zubereitet, mit wöchentlichem Mittagsmenü. Auswahl des Guide Michelin.",
-     "En la zona de Saint-Donatien, cocina moderna de temporada preparada a la vista, con menú de mediodía semanal. Selección de la Guía Michelin.",
-     47.2279337,
-     -1.5486765
-    ],
-    [
-     "Les Filles de la Côte",
-     "13 place Victor-Richard",
-     "Bistrot de quartier avec terrasse : plats frais le midi, tapas le soir. Adresse abordable. Congés dès le 24 décembre.",
-     "Neighbourhood bistro with a terrace: fresh dishes at lunch, tapas in the evening. Affordable. On holiday from 24 December.",
-     "Buurtbistro met terras: verse gerechten ’s middags, tapas ’s avonds. Betaalbaar. Met vakantie vanaf 24 december.",
-     "Nachbarschaftsbistro mit Terrasse: mittags frische Gerichte, abends Tapas. Preiswert. Betriebsferien ab 24. Dezember.",
-     "Bistró de barrio con terraza: platos frescos al mediodía, tapas por la noche. Asequible. De vacaciones desde el 24 de diciembre.",
-     47.2287649,
-     -1.5333762
+     "Les Bouteilles",
+     "11 rue de Bel-Air",
+     "Cuisine traditionnelle et produits locaux près du marché de Talensac. Sélection du Guide Michelin. Fermé dimanche, lundi et mardi.",
+     "Traditional cooking with local produce near Talensac market. Selected by the Michelin Guide. Closed Sunday, Monday and Tuesday.",
+     "Traditionele keuken met lokale producten vlak bij de markt van Talensac. Selectie van de Michelingids. Gesloten op zondag, maandag en dinsdag.",
+     "Traditionelle Küche mit regionalen Produkten nahe dem Talensac-Markt. Auswahl des Guide Michelin. So., Mo. und Di. geschlossen.",
+     "Cocina tradicional con producto local junto al mercado de Talensac. Selección de la Guía Michelin. Cierra domingo, lunes y martes.",
+     47.2210539,
+     -1.5591412
     ]
    ],
    "chantenay": [
     [
-     "Les Lapins de la Butte",
-     "2 rue des Garennes",
-     "Ancien bar PMU devenu bistrot : pâté en croûte, joue de bœuf, tarte au chocolat. Fermé les 24 et 25 décembre.",
-     "Former betting bar turned bistro: pâté en croûte, beef cheek, chocolate tart. Closed on 24 and 25 December.",
-     "Vroeger een gokcafé, nu een bistro: paté in korstdeeg, runderwang, chocoladetaart. Gesloten op 24 en 25 december.",
-     "Früher Wettbar, heute Bistro: Pastete im Teigmantel, Rinderbacke, Schokoladentarte. Am 24. und 25. Dezember geschlossen.",
-     "Antiguo bar de apuestas convertido en bistró: paté en costra, carrillera de ternera, tarta de chocolate. Cierra el 24 y 25 de diciembre.",
-     47.2021219,
-     -1.5789115
-    ],
-    [
-     "Bistrot de la Comédie",
-     "36 boulevard de Launay",
-     "Cuisine bistrot à la française, sauces soignées et belle carte des vins, petite terrasse à l’étage.",
-     "French bistro cooking with well-made sauces, a fine wine list and a small first-floor terrace.",
-     "Franse bistrokeuken met verzorgde sauzen, een mooie wijnkaart en een klein terras op de eerste verdieping.",
-     "Französische Bistroküche mit feinen Saucen, schöner Weinkarte und kleiner Terrasse im ersten Stock.",
-     "Cocina de bistró francesa, salsas cuidadas, buena carta de vinos y pequeña terraza en la primera planta.",
-     47.2112665,
-     -1.5756544
-    ],
-    [
-     "Le Bistrot LAB",
-     "1 place Catinat",
-     "Bistrot de quartier près de la Gare maritime, cuisine française généreuse et grand comptoir. Formule du midi abordable.",
-     "Neighbourhood bistro near the Gare Maritime, with hearty French cooking and a big counter. Affordable set lunch.",
-     "Buurtbistro vlak bij de Gare Maritime, met gulle Franse keuken en een grote toog. Betaalbare lunchformule.",
-     "Nachbarschaftsbistro nahe der Gare Maritime, herzhafte französische Küche und große Theke. Preiswertes Mittagsmenü.",
-     "Bistró de barrio cerca de la Gare Maritime, cocina francesa generosa y gran barra. Menú de mediodía asequible.",
-     47.2121344,
-     -1.5728534
-    ]
-   ],
-   "beaujoire": [
-    [
-     "Le Manoir de la Régate",
-     "155 route de Gachet",
-     "Près de l’Erdre, cuisine créative de légumes et de poissons d’eau douce. Une étoile au Guide Michelin. Fermé dimanche et lundi.",
-     "Near the Erdre, creative cooking based on vegetables and freshwater fish. One Michelin star. Closed Sunday and Monday.",
-     "Vlak bij de Erdre: creatieve keuken met groenten en zoetwatervis. Eén ster in de Michelingids. Gesloten op zondag en maandag.",
-     "Nahe der Erdre: kreative Küche mit Gemüse und Süßwasserfisch. Ein Stern im Guide Michelin. Sonntag und Montag geschlossen.",
-     "Cerca del Erdre, cocina creativa de verduras y pescado de agua dulce. Una estrella en la Guía Michelin. Cierra domingo y lunes.",
-     47.293636,
-     -1.5265172
-    ],
-    [
-     "Restaurant BON",
-     "19 avenue du Marché-Commun",
-     "Cantine bio dans un magasin Biocoop : plat du jour avec viande ou végétarien, galettes. Le midi, du lundi au vendredi, à prix doux.",
-     "Organic canteen inside a Biocoop shop: daily meat or vegetarian dish, plus galettes. Weekday lunches at gentle prices.",
-     "Biokantine in een Biocoop-winkel: dagschotel met vlees of vegetarisch, en galettes. ’s Middags van maandag tot vrijdag, zacht geprijsd.",
-     "Bio-Kantine in einem Biocoop-Markt: Tagesgericht mit Fleisch oder vegetarisch, dazu Galettes. Montag bis Freitag mittags, günstig.",
-     "Comedor ecológico dentro de una tienda Biocoop: plato del día con carne o vegetariano, y galettes. De lunes a viernes al mediodía, a buen precio.",
-     47.258939,
-     -1.500746
-    ]
-   ],
-   "saintherblain": [
-    [
-     "Les Caudalies",
-     "229 route de Vannes",
-     "Cuisine française raffinée de produits frais, avec plus de trois cents bouteilles en cave.",
-     "Refined French cooking with fresh produce and a cellar of over three hundred bottles.",
-     "Verfijnde Franse keuken met verse producten en meer dan driehonderd flessen in de kelder.",
-     "Feine französische Küche mit frischen Produkten und über dreihundert Flaschen im Keller.",
-     "Cocina francesa refinada con producto fresco y más de trescientas botellas en bodega.",
-     47.242162,
-     -1.595495
-    ],
-    [
-     "Les Pieds Sous la Table",
-     "12 place de la Révolution-Française",
-     "Restaurant de cuisine française, place de la Révolution-Française.",
-     "French cooking, on Place de la Révolution-Française.",
-     "Restaurant met Franse keuken, aan de Place de la Révolution-Française.",
-     "Restaurant mit französischer Küche an der Place de la Révolution-Française.",
-     "Restaurante de cocina francesa, en la Place de la Révolution-Française.",
-     47.228924,
-     -1.605724
-    ]
-   ],
-   "reze": [
-    [
-     "Café du Vélo",
-     "7 place Pierre-Sémard",
-     "Café-restaurant de cuisine française, avec terrasse.",
-     "Café-restaurant serving French food, with a terrace.",
-     "Café-restaurant met Franse keuken en terras.",
-     "Café-Restaurant mit französischer Küche und Terrasse.",
-     "Café-restaurante de cocina francesa, con terraza.",
-     47.189986,
-     -1.547261
+     "Jaleo",
+     "33 place Jean Macé",
+     "Tapas, paella et tortilla à partager dans un esprit bar espagnol. Recommandé par Les Tables de Nantes.",
+     "Spanish-style bar serving tapas, paella and tortilla to share. Recommended by Les Tables de Nantes.",
+     "Spaanse bar met tapas, paella en tortilla om te delen. Aanbevolen door Les Tables de Nantes.",
+     "Spanische Bar mit Tapas, Paella und Tortilla zum Teilen. Empfohlen von Les Tables de Nantes.",
+     "Bar de espíritu español con tapas, paella y tortilla para compartir. Recomendado por Les Tables de Nantes.",
+     47.19982,
+     -1.589426
     ]
    ]
   },
   "suivante": {
-   "du": "2026-12-28",
-   "au": "2027-01-03",
+   "du": "2027-01-04",
+   "au": "2027-01-10",
    "C": {
     "centre": [
      [
-      "Melon",
-      "6 rue Copernic",
-      "Bistrot de cuisine moderne à deux pas de Graslin. Sélection du Guide Michelin, recommandé par Les Tables de Nantes.",
-      "Modern bistro cooking a stone’s throw from Place Graslin. Selected by the Michelin Guide and recommended by Les Tables de Nantes.",
-      "Bistro met moderne keuken vlak bij Place Graslin. Selectie van de Michelingids, aanbevolen door Les Tables de Nantes.",
-      "Bistro mit moderner Küche nahe der Place Graslin. Auswahl des Guide Michelin, empfohlen von Les Tables de Nantes.",
-      "Bistró de cocina moderna a dos pasos de la plaza Graslin. Selección de la Guía Michelin, recomendado por Les Tables de Nantes.",
-      47.2150246,
-      -1.5647445
+      "OBBO",
+      "10 allée des Tanneurs",
+      "Cave à manger où un ancien pâtissier cuisine local, avec des desserts soignés. Bib Gourmand du Guide Michelin. Fermé dimanche et lundi.",
+      "Wine bar and restaurant where a former pastry chef cooks local produce, with carefully made desserts. Michelin Guide Bib Gourmand. Closed Sunday and Monday.",
+      "Wijnkelder en restaurant waar een voormalige patissier met lokale producten kookt, met verzorgde desserts. Bib Gourmand in de Michelingids. Gesloten op zondag en maandag.",
+      "Weinkeller mit Küche: Ein früherer Patissier kocht regional und verwöhnt mit feinen Desserts. Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen.",
+      "Vinoteca con cocina donde un antiguo pastelero trabaja el producto local, con postres muy cuidados. Bib Gourmand de la Guía Michelin. Cierra domingo y lunes.",
+      47.2192044,
+      -1.5571918
+     ],
+     [
+      "Le Coin des Crêpes",
+      "2 rue Armand-Brossard",
+      "Crêperie au décor scandinave : galettes de sarrasin, crêpes maison et cidres. Adresse abordable.",
+      "Crêperie with Scandinavian-style décor: buckwheat galettes, homemade crêpes and ciders. Affordable.",
+      "Crêperie met Scandinavisch interieur: boekweitgaletten, huisgemaakte pannenkoeken en ciders. Betaalbaar.",
+      "Crêperie in skandinavischem Stil: Buchweizengalettes, hausgemachte Crêpes und Cidre. Preiswert.",
+      "Crepería de estilo escandinavo: galettes de trigo sarraceno, crepes caseras y sidras. Asequible.",
+      47.216599,
+      -1.556293
      ]
     ],
     "chateau": [
      [
-      "Bairoz",
-      "40 bis rue Fouré",
-      "Cuisine moderne à deux pas de la Cité des Congrès. Sélection du Guide Michelin. Fermé dimanche et lundi.",
-      "Modern cooking just round the corner from the Cité des Congrès. Selected by the Michelin Guide. Closed Sunday and Monday.",
-      "Moderne keuken vlak bij de Cité des Congrès. Selectie van de Michelingids. Gesloten op zondag en maandag.",
-      "Moderne Küche gleich bei der Cité des Congrès. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
-      "Cocina moderna junto a la Cité des Congrès. Selección de la Guía Michelin. Cierra domingo y lunes.",
-      47.2112218,
-      -1.5470368
+      "P’tite Pomme",
+      "18 rue de Mayence",
+      "Néobistrot près de la Cité des Congrès, cuisine de saison et produits locaux. Bib Gourmand du Guide Michelin. Fermé dimanche et lundi.",
+      "Neo-bistro near the Cité des Congrès, with seasonal cooking and local produce. Michelin Guide Bib Gourmand. Closed Sunday and Monday.",
+      "Neobistro vlak bij de Cité des Congrès, seizoenskeuken met lokale producten. Bib Gourmand in de Michelingids. Gesloten op zondag en maandag.",
+      "Neo-Bistro nahe der Cité des Congrès, saisonale Küche mit regionalen Produkten. Bib Gourmand im Guide Michelin. Sonntag und Montag geschlossen.",
+      "Neobistró cerca de la Cité des Congrès, cocina de temporada y producto local. Bib Gourmand de la Guía Michelin. Cierra domingo y lunes.",
+      47.211325,
+      -1.545328
      ],
      [
-      "Les Chants d’Avril",
-      "2 rue Laennec",
-      "Cuisine du marché entre la gare et la Cité des Congrès. Sélection du Guide Michelin. Fermé le week-end, dîner seulement jeudi et vendredi.",
-      "Market-led cooking between the station and the Cité des Congrès. Selected by the Michelin Guide. Closed at weekends; dinner Thursday and Friday only.",
-      "Marktkeuken tussen het station en de Cité des Congrès. Selectie van de Michelingids. Gesloten in het weekend, diner enkel donderdag en vrijdag.",
-      "Marktküche zwischen Bahnhof und Cité des Congrès. Auswahl des Guide Michelin. Am Wochenende geschlossen, Abendessen nur Do. und Fr.",
-      "Cocina de mercado entre la estación y la Cité des Congrès. Selección de la Guía Michelin. Cierra el fin de semana; cenas solo jueves y viernes.",
-      47.2124647,
-      -1.5481205
+      "Sources",
+      "22 rue de Verdun",
+      "À deux pas du château, cuisine moderne de saison et menu du midi à prix doux. Service le midi uniquement. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+      "A short walk from the castle, modern seasonal cooking and a gently priced set lunch. Lunch only. Michelin Guide selection. Closed Sunday and Monday.",
+      "Op een steenworp van het kasteel: moderne seizoenskeuken en een zacht geprijsd lunchmenu. Enkel ’s middags. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+      "Nur wenige Schritte vom Schloss: moderne Saisonküche und günstiges Mittagsmenü. Nur mittags geöffnet. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+      "A dos pasos del castillo, cocina moderna de temporada y menú de mediodía a buen precio. Solo al mediodía. Selección de la Guía Michelin. Cierra domingo y lunes.",
+      47.2169062,
+      -1.5526212
      ]
     ],
     "ile": [
      [
-      "Le 1",
-      "1 rue Olympe de Gouges",
-      "Brasserie contemporaine avec vue sur la Loire et terrasse, formules à prix raisonnables. Recommandé par Gault&Millau et par Les Tables de Nantes.",
-      "Contemporary brasserie with Loire views and a terrace, plus reasonably priced set menus. Recommended by Gault&Millau and Les Tables de Nantes.",
-      "Eigentijdse brasserie met zicht op de Loire en terras, betaalbare formules. Aanbevolen door Gault&Millau en Les Tables de Nantes.",
-      "Moderne Brasserie mit Loireblick und Terrasse, preiswerte Menüs. Empfohlen von Gault&Millau und Les Tables de Nantes.",
-      "Brasserie contemporánea con vistas al Loira y terraza, menús a precio razonable. Recomendado por Gault&Millau y Les Tables de Nantes.",
-      47.208031,
-      -1.560439
+      "Lulu le Bistrot",
+      "6 mail du Front-Populaire",
+      "Bistrot traditionnel près des Machines de l’île : œuf mayonnaise, steak au poivre, mousse au chocolat. Sélection du Guide Michelin. Fermé dimanche et lundi.",
+      "Traditional bistro near the Machines de l’Île: egg mayonnaise, pepper steak, chocolate mousse. Michelin Guide selection. Closed Sunday and Monday.",
+      "Traditionele bistro vlak bij de Machines de l’Île: ei met mayonaise, pepersteak, chocolademousse. Selectie van de Michelingids. Gesloten op zondag en maandag.",
+      "Traditionelles Bistro nahe den Machines de l’Île: Eier mit Mayonnaise, Pfeffersteak, Mousse au Chocolat. Auswahl des Guide Michelin. Sonntag und Montag geschlossen.",
+      "Bistró tradicional cerca de las Machines de l’Île: huevo con mayonesa, filete a la pimienta, mousse de chocolate. Selección de la Guía Michelin. Cierra domingo y lunes.",
+      47.2064307,
+      -1.5630505
+     ],
+     [
+      "Le Petit Nakama",
+      "2 place François-II",
+      "Esprit izakaya et vins nature : cuisine franco-asiatique le midi, petits plats japonais à partager le soir.",
+      "Izakaya spirit and natural wines: French-Asian cooking at lunch, Japanese small plates to share in the evening.",
+      "Izakayasfeer en natuurwijnen: Frans-Aziatisch ’s middags, Japanse gerechtjes om te delen ’s avonds.",
+      "Izakaya-Stimmung und Naturweine: mittags französisch-asiatisch, abends japanische Kleinigkeiten zum Teilen.",
+      "Espíritu izakaya y vinos naturales: cocina franco-asiática al mediodía y platillos japoneses para compartir por la noche.",
+      47.2065331,
+      -1.5563713
      ]
     ],
     "erdre": [
      [
-      "Les Bouteilles",
-      "11 rue de Bel-Air",
-      "Cuisine traditionnelle et produits locaux près du marché de Talensac. Sélection du Guide Michelin. Fermé dimanche, lundi et mardi.",
-      "Traditional cooking with local produce near Talensac market. Selected by the Michelin Guide. Closed Sunday, Monday and Tuesday.",
-      "Traditionele keuken met lokale producten vlak bij de markt van Talensac. Selectie van de Michelingids. Gesloten op zondag, maandag en dinsdag.",
-      "Traditionelle Küche mit regionalen Produkten nahe dem Talensac-Markt. Auswahl des Guide Michelin. So., Mo. und Di. geschlossen.",
-      "Cocina tradicional con producto local junto al mercado de Talensac. Selección de la Guía Michelin. Cierra domingo, lunes y martes.",
-      47.2210539,
-      -1.5591412
+      "Sauge",
+      "70 rue Desaix",
+      "Côté Saint-Donatien, cuisine moderne de saison préparée sous vos yeux, menu du midi renouvelé chaque semaine. Sélection du Guide Michelin.",
+      "In the Saint-Donatien area, modern seasonal cooking prepared in front of you, with a weekly set lunch. Michelin Guide selection.",
+      "In de wijk Saint-Donatien: moderne seizoenskeuken, voor uw ogen bereid, met een wekelijks lunchmenu. Selectie van de Michelingids.",
+      "Im Viertel Saint-Donatien: moderne Saisonküche, vor Ihren Augen zubereitet, mit wöchentlichem Mittagsmenü. Auswahl des Guide Michelin.",
+      "En la zona de Saint-Donatien, cocina moderna de temporada preparada a la vista, con menú de mediodía semanal. Selección de la Guía Michelin.",
+      47.2279337,
+      -1.5486765
+     ],
+     [
+      "Les Filles de la Côte",
+      "13 place Victor-Richard",
+      "Bistrot de quartier avec terrasse : plats frais le midi, tapas le soir. Adresse abordable.",
+      "Neighbourhood bistro with a terrace: fresh dishes at lunch, tapas in the evening. Affordable.",
+      "Buurtbistro met terras: verse gerechten ’s middags, tapas ’s avonds. Betaalbaar.",
+      "Nachbarschaftsbistro mit Terrasse: mittags frische Gerichte, abends Tapas. Preiswert.",
+      "Bistró de barrio con terraza: platos frescos al mediodía, tapas por la noche. Asequible.",
+      47.2287649,
+      -1.5333762
      ]
     ],
     "chantenay": [
      [
-      "Jaleo",
-      "33 place Jean Macé",
-      "Tapas, paella et tortilla à partager dans un esprit bar espagnol. Recommandé par Les Tables de Nantes.",
-      "Spanish-style bar serving tapas, paella and tortilla to share. Recommended by Les Tables de Nantes.",
-      "Spaanse bar met tapas, paella en tortilla om te delen. Aanbevolen door Les Tables de Nantes.",
-      "Spanische Bar mit Tapas, Paella und Tortilla zum Teilen. Empfohlen von Les Tables de Nantes.",
-      "Bar de espíritu español con tapas, paella y tortilla para compartir. Recomendado por Les Tables de Nantes.",
-      47.19982,
-      -1.589426
+      "Les Lapins de la Butte",
+      "2 rue des Garennes",
+      "Ancien bar PMU devenu bistrot : pâté en croûte, joue de bœuf, tarte au chocolat. Recommandé par Gault&Millau.",
+      "Former betting bar turned bistro: pâté en croûte, beef cheek, chocolate tart. Recommended by Gault&Millau.",
+      "Vroeger een gokcafé, nu een bistro: paté in korstdeeg, runderwang, chocoladetaart. Aanbevolen door Gault&Millau.",
+      "Früher Wettbar, heute Bistro: Pastete im Teigmantel, Rinderbacke, Schokoladentarte. Empfohlen von Gault&Millau.",
+      "Antiguo bar de apuestas convertido en bistró: paté en costra, carrillera de ternera, tarta de chocolate. Recomendado por Gault&Millau.",
+      47.2021219,
+      -1.5789115
+     ],
+     [
+      "Bistrot de la Comédie",
+      "36 boulevard de Launay",
+      "Cuisine bistrot à la française, sauces soignées et belle carte des vins, petite terrasse à l’étage.",
+      "French bistro cooking with well-made sauces, a fine wine list and a small first-floor terrace.",
+      "Franse bistrokeuken met verzorgde sauzen, een mooie wijnkaart en een klein terras op de eerste verdieping.",
+      "Französische Bistroküche mit feinen Saucen, schöner Weinkarte und kleiner Terrasse im ersten Stock.",
+      "Cocina de bistró francesa, salsas cuidadas, buena carta de vinos y pequeña terraza en la primera planta.",
+      47.2112665,
+      -1.5756544
+     ]
+    ],
+    "beaujoire": [
+     [
+      "Le Manoir de la Régate",
+      "155 route de Gachet",
+      "Près de l’Erdre, cuisine créative de légumes et de poissons d’eau douce. Une étoile au Guide Michelin. Fermé dimanche et lundi.",
+      "Near the Erdre, creative cooking based on vegetables and freshwater fish. One Michelin star. Closed Sunday and Monday.",
+      "Vlak bij de Erdre: creatieve keuken met groenten en zoetwatervis. Eén ster in de Michelingids. Gesloten op zondag en maandag.",
+      "Nahe der Erdre: kreative Küche mit Gemüse und Süßwasserfisch. Ein Stern im Guide Michelin. Sonntag und Montag geschlossen.",
+      "Cerca del Erdre, cocina creativa de verduras y pescado de agua dulce. Una estrella en la Guía Michelin. Cierra domingo y lunes.",
+      47.293636,
+      -1.5265172
+     ],
+     [
+      "Restaurant BON",
+      "19 avenue du Marché-Commun",
+      "Cantine bio dans un magasin Biocoop : plat du jour avec viande ou végétarien, galettes. Le midi, du lundi au vendredi, à prix doux.",
+      "Organic canteen inside a Biocoop shop: daily meat or vegetarian dish, plus galettes. Weekday lunches at gentle prices.",
+      "Biokantine in een Biocoop-winkel: dagschotel met vlees of vegetarisch, en galettes. ’s Middags van maandag tot vrijdag, zacht geprijsd.",
+      "Bio-Kantine in einem Biocoop-Markt: Tagesgericht mit Fleisch oder vegetarisch, dazu Galettes. Montag bis Freitag mittags, günstig.",
+      "Comedor ecológico dentro de una tienda Biocoop: plato del día con carne o vegetariano, y galettes. De lunes a viernes al mediodía, a buen precio.",
+      47.258939,
+      -1.500746
+     ]
+    ],
+    "reze": [
+     [
+      "La Civelle",
+      "21 quai Marcel-Boissard",
+      "Cuisine généreuse tournée vers la mer, servie dans plusieurs salles de bois et de pierre. Recommandé par Gault&Millau.",
+      "Generous seafood-led cooking served in several rooms of wood and stone. Recommended by Gault&Millau.",
+      "Gulle keuken met de zee als thema, in verschillende zalen van hout en steen. Aanbevolen door Gault&Millau.",
+      "Großzügige, meeresbetonte Küche in mehreren Räumen aus Holz und Stein. Empfohlen von Gault&Millau.",
+      "Cocina generosa centrada en el mar, en varias salas de madera y piedra. Recomendado por Gault&Millau.",
+      47.194857,
+      -1.583028
      ]
     ]
    }
