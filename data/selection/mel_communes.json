@@ -351,6 +351,18 @@
   "hem": [
    {
     "type": "resto",
+    "n": "Au Palais du Liban",
+    "a": "348 F rue Jules-Guesde",
+    "lat": 50.6615419,
+    "lon": 3.2003389,
+    "fr": "Cuisine libanaise : mezzés, grillades et spécialités du Liban, accueil chaleureux.",
+    "en": "Lebanese cooking: mezze, grills and Lebanese specialities, warm welcome.",
+    "nl": "Libanese keuken: mezze, grillgerechten en Libanese specialiteiten, hartelijk onthaal.",
+    "de": "Libanesische Küche: Mezze, Gegrilltes und libanesische Spezialitäten, herzlicher Empfang.",
+    "es": "Cocina libanesa: mezze, parrilla y especialidades del Líbano, trato cálido."
+   },
+   {
+    "type": "resto",
     "n": "L'Étable de Hem",
     "a": "36 rue Braquaval",
     "lat": 50.661511,
