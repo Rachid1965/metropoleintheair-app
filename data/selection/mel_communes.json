@@ -89,6 +89,24 @@
     "de": "Georgische Küche: Käse-Khachapuri, Khinkali und Gegrilltes.",
     "es": "Cocina georgiana: khachapuri de queso, khinkali y parrilla."
    }
+  ],
+  "lezennes": [
+   {
+    "type": "resto",
+    "n": "Volfoni",
+    "a": "21 avenue de l'Avenir (Héron Parc)",
+    "lat": 50.615668,
+    "lon": 3.123507,
+    "fr": "Trattoria : pizzas, pâtes et cocktails italiens, à deux pas du stade Pierre-Mauroy et du métro Lezennes.",
+    "en": "Trattoria: pizza, pasta and Italian cocktails, a short walk from the Pierre-Mauroy stadium and Lezennes metro.",
+    "nl": "Trattoria: pizza, pasta en Italiaanse cocktails, vlak bij het Pierre-Mauroystadion en metro Lezennes.",
+    "de": "Trattoria: Pizza, Pasta und italienische Cocktails, nahe Stade Pierre-Mauroy und Metro Lezennes.",
+    "es": "Trattoria: pizzas, pasta y cócteles italianos, junto al estadio Pierre-Mauroy y el metro Lezennes."
+   }
   ]
+ },
+ "communes_sans_adresse": {
+  "labassee": "aucune adresse qui atteint 4,3/5 (2/01/2027) : communes voisines",
+  "haubourdin": "meilleure adresse trouvée ≈ 4,2/5 (La P'tite Auberge, 8,4/10 sur 313 avis) : sous le seuil, communes voisines ; à revoir"
  }
 }
