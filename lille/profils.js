@@ -33,7 +33,8 @@ function carte(id,k){var x=$(id);if(!x||x.dataset.carte)return x;var h=x.querySe
  var b=document.createElement('button');b.type='button';b.setAttribute('aria-expanded','false');b.innerHTML='<span>✦</span><span class="jvI" aria-hidden="true">'+ICO[id]+'</span> <b class="crT" style="color:inherit;font:inherit"></b>';h.innerHTML='';h.appendChild(b);[h,b].forEach(function(e){e.style.setProperty('color','#f5ecd6','important');e.style.setProperty('-webkit-text-fill-color','#f5ecd6','important')});
  var d=x.querySelector('details');b.addEventListener('click',function(){var o=x.classList.toggle('ouv');b.setAttribute('aria-expanded',o);if(d&&o&&!d.open){var sm=d.querySelector('summary');if(sm)sm.click();else d.open=true}});
  titres();return x}
-function titres(){var l=lg(),c=get(KC),n=c&&get()==='habitant'?nomC(c):'';
+function ouCle(){var b=document.querySelector('#cities button[aria-pressed=true]');var c=b&&b.dataset.c;return c&&c.indexOf('t_')!==0?c:''}
+function titres(){var l=lg(),o=ouCle(),c=o||(get()==='habitant'?get(KC):''),n=c?nomC(c):'';try{if(o)localStorage.setItem('mel-ou',o);else localStorage.removeItem('mel-ou')}catch(e){}
  [['maville-w',TX[l].mv+(n?' · '+n:''),0],['durable-w',{fr:'Ma métropole durable',en:'My sustainable metropolis',nl:'Mijn duurzame metropool',de:'Meine nachhaltige Metropole',es:'Mi metrópoli sostenible'}[l],1]].forEach(function(a){var x=$(a[0]);if(!x)return;var t=x.querySelector('.crT'),b=x.querySelector('h2 button');if(t&&t.textContent!==a[1])t.textContent=a[1];if(b&&b.getAttribute('data-bs')!==SUB[l][a[2]])b.setAttribute('data-bs',SUB[l][a[2]])})}
 function ranger(p){
  [].forEach.call(document.querySelectorAll('.ptHide'),function(e){e.classList.remove('ptHide')});
@@ -44,7 +45,8 @@ function mode(m){var b=document.querySelector('#jn .t[data-v="'+m+'"]');if(!b)re
 function nomMaVille(){titres()}
 function commune(c){var b=document.querySelector('#cities button[data-c="'+c+'"]');if(b&&b.getAttribute('aria-pressed')!=='true')b.click()}
 function appliquer(p,choix){var n=0;(function t(){if((!mode(p==='noctambule'?'nuit':'jour')||!$('itaBas'))&&n++<30)return setTimeout(t,200);ranger(p);nomMaVille();
-  if(choix&&p==='habitant'&&get(KC))setTimeout(function(){commune(get(KC))},300);
+  var man=false;try{man=sessionStorage.getItem('mel-ou-man')==='1'}catch(e){}
+  if(p==='habitant'&&get(KC)&&(choix||!man)){var k=0;(function cc(){var b=document.querySelector('#cities button[data-c="'+get(KC)+'"]');if(!b&&k++<25)return setTimeout(cc,300);commune(get(KC));setTimeout(titres,400)})()}
   document.documentElement.setAttribute('data-pt',p);window.scrollTo(0,0)})();chip()}
 function chip(){var p=get();if(!p||!TX.fr.p[p]){chipB.hidden=true;return}var x=TX[lg()],c=p==='habitant'&&get(KC)?' '+nomC(get(KC)):'';chipB.textContent=x.p[p][0]+' '+x.p[p][1]+c+' · '+x.c;chipB.hidden=false}
 function fin(p){var om=get('mv_mode'),nm=p==='habitant'?'habitant':'visiteur';put(K,p);put('mv_mode',nm);ov.hidden=true;try{document.dispatchEvent(new Event('melprofil'))}catch(e){}
@@ -57,6 +59,7 @@ function porte(){var x=TX[lg()];$('ptT').textContent=x.t;$('ptS').textContent=x.
  [].forEach.call($('ptB').querySelectorAll('button'),function(b){b.onclick=function(){var p=b.dataset.p;if(p==='habitant')choixCommune();else fin(p)}});
  ov.hidden=false}
 chipB.onclick=porte;
+document.addEventListener('click',function(e){if(e.isTrusted&&e.target.closest&&e.target.closest('#cities button')){try{sessionStorage.setItem('mel-ou-man','1')}catch(z){}setTimeout(titres,300)}},true);
 var mo;try{new MutationObserver(function(){clearTimeout(mo);mo=setTimeout(function(){nomMaVille();chip()},120)}).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['lang']})}catch(e){}
 function go(){var p=get(),ch=false;try{ch=sessionStorage.getItem('mel-pt-choix')==='1';sessionStorage.removeItem('mel-pt-choix')}catch(e){}if(p&&TX.fr.p[p])appliquer(p,ch);else{porte();var n=0;(function w(){if(!$('itaBas')&&n++<30)return setTimeout(w,200);ranger('')})()}}
 if(document.readyState==='complete')setTimeout(go,400);else window.addEventListener('load',function(){setTimeout(go,400)});
