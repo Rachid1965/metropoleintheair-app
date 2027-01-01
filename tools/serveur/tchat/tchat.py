@@ -122,6 +122,7 @@ def defi_ok(x):
 
 # ---------- Ce que sait le tchat : agenda et sélection de la ville ----------
 CACHE = {}
+DIAG = {}
 
 
 def charger(url):
@@ -236,6 +237,11 @@ def appeler(ville, q, hist):
            + u.get('cache_read_input_tokens', 0) * m['prix_entree'] * 0.1) / 1e6
     ajouter_depense(usd)
     texte = ''.join(b.get('text', '') for b in rep.get('content', []) if b.get('type') == 'text').strip()
+    fin = rep.get('stop_reason', '')
+    if fin == 'max_tokens' and texte:
+        texte += ' …'
+    print('reponse', genre, m['id'], fin, u.get('input_tokens', 0), u.get('output_tokens', 0), u.get('cache_read_input_tokens', 0), round(usd, 5))
+    DIAG.update({'fin': fin, 'sortie': u.get('output_tokens', 0), 'blocs': [b.get('type') for b in rep.get('content', [])]})
     return texte, genre
 
 
@@ -297,7 +303,7 @@ class H(BaseHTTPRequestHandler):
         if p in ('/tchat/sante', '/tchat'):
             villes = [k for k, v in CONF['villes'].items() if v.get('actif')]
             ouvert = bool(cle()) and depense() < CONF['plafond_usd']
-            return self.json(200, {'ok': True, 'ouvert': ouvert, 'villes': villes})
+            return self.json(200, {'ok': True, 'ouvert': ouvert, 'villes': villes, 'dernier': DIAG})
         if p == '/tchat/defi':
             return self.json(200, defi())
         self.json(404, {'erreur': 'inconnu'})

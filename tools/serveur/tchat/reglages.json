@@ -6,8 +6,18 @@
  "par_jour": 60,
  "total_par_jour": 3000,
  "modeles": {
-  "simple":   {"id": "claude-haiku-5-5",  "max_tokens": 500,  "prix_entree": 0.10, "prix_sortie": 0.50},
-  "complexe": {"id": "claude-sonnet-5-5", "max_tokens": 1400, "prix_entree": 2.0,  "prix_sortie": 10.0}
+  "simple": {
+   "id": "claude-haiku-5-5",
+   "max_tokens": 1500,
+   "prix_entree": 0.1,
+   "prix_sortie": 0.5
+  },
+  "complexe": {
+   "id": "claude-sonnet-5-5",
+   "max_tokens": 4000,
+   "prix_entree": 2.0,
+   "prix_sortie": 10.0
+  }
  },
  "villes": {
   "dunkerque": {
