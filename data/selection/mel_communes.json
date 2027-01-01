@@ -257,6 +257,70 @@
     "de": "Estaminet am Eingang des Parks Ferme aux Oies: nordfranzösische Küche, Kamin, Terrasse. Ideal für Familien.",
     "es": "Estaminet a la entrada del parque Ferme aux Oies: cocina del Norte, chimenea, terraza. Ideal en familia."
    }
+  ],
+  "lambersart": [
+   {
+    "type": "resto",
+    "n": "Limpide",
+    "a": "170 avenue de l'Hippodrome",
+    "lat": 50.640988,
+    "lon": 3.03199,
+    "fr": "Cuisine moderne du chef Karl Widmer dans un ancien estaminet aux vitraux anciens. Sélectionné au Guide Michelin et au Gault&Millau.",
+    "en": "Modern cooking by chef Karl Widmer in a former estaminet with antique stained glass. Listed by Michelin and Gault&Millau.",
+    "nl": "Moderne keuken van chef Karl Widmer in een oud estaminet met antieke glas-in-loodramen. Opgenomen door Michelin en Gault&Millau.",
+    "de": "Moderne Küche von Küchenchef Karl Widmer in einem alten Estaminet mit antiken Bleiglasfenstern. Von Michelin und Gault&Millau gelistet.",
+    "es": "Cocina moderna del chef Karl Widmer en un antiguo estaminet con vidrieras antiguas. Seleccionado por Michelin y Gault&Millau."
+   },
+   {
+    "type": "resto",
+    "n": "Chez mon Cousin",
+    "a": "282 avenue de Dunkerque",
+    "lat": 50.637959,
+    "lon": 3.023598,
+    "fr": "Bistrot du chef Nicolas Pourcheresse : produits locaux, menus qui changent chaque semaine. Salué par le Gault&Millau.",
+    "en": "Bistro by chef Nicolas Pourcheresse: local produce, menus changing every week. Praised by Gault&Millau.",
+    "nl": "Bistro van chef Nicolas Pourcheresse: lokale producten, menu's die elke week wisselen. Geprezen door Gault&Millau.",
+    "de": "Bistro von Küchenchef Nicolas Pourcheresse: regionale Produkte, wöchentlich wechselnde Menüs. Von Gault&Millau gelobt.",
+    "es": "Bistró del chef Nicolas Pourcheresse: producto local, menús que cambian cada semana. Elogiado por Gault&Millau."
+   },
+   {
+    "type": "resto",
+    "n": "Le Quai",
+    "a": "2 avenue Hippolyte-Peslin",
+    "lat": 50.635937,
+    "lon": 3.02885,
+    "fr": "Cuisine française du chef Christophe Scherpereel, au bord de la Deûle. Salué par le Gault&Millau.",
+    "en": "French cooking by chef Christophe Scherpereel, by the Deûle river. Praised by Gault&Millau.",
+    "nl": "Franse keuken van chef Christophe Scherpereel, aan de Deûle. Geprezen door Gault&Millau.",
+    "de": "Französische Küche von Küchenchef Christophe Scherpereel an der Deûle. Von Gault&Millau gelobt.",
+    "es": "Cocina francesa del chef Christophe Scherpereel, a orillas del Deûle. Elogiado por Gault&Millau."
+   }
+  ],
+  "armentieres": [
+   {
+    "type": "resto",
+    "n": "Osmose",
+    "a": "20 place Saint-Vaast",
+    "lat": 50.68656,
+    "lon": 2.88372,
+    "fr": "Table gastronomique en plein centre, face à l'église : menus surprise autour des produits régionaux. Saluée par le Gault&Millau.",
+    "en": "Fine dining in the town centre, facing the church: surprise menus built on regional produce. Praised by Gault&Millau.",
+    "nl": "Gastronomisch restaurant in het centrum, tegenover de kerk: verrassingsmenu's met streekproducten. Geprezen door Gault&Millau.",
+    "de": "Gourmetrestaurant im Zentrum gegenüber der Kirche: Überraschungsmenüs mit regionalen Produkten. Von Gault&Millau gelobt.",
+    "es": "Restaurante gastronómico en el centro, frente a la iglesia: menús sorpresa con producto regional. Elogiado por Gault&Millau."
+   },
+   {
+    "type": "resto",
+    "n": "Bistrot RG",
+    "a": "3 place du Général-de-Gaulle",
+    "lat": 50.686203,
+    "lon": 2.882494,
+    "fr": "Bistrot de cuisine traditionnelle sur la Grand-Place, recettes de famille revisitées. Bib Gourmand au Guide Michelin.",
+    "en": "Traditional bistro on the main square, family recipes revisited. Bib Gourmand in the Michelin Guide.",
+    "nl": "Traditionele bistro aan de Grote Markt, herwerkte familierecepten. Bib Gourmand in de Michelingids.",
+    "de": "Traditionelles Bistro am Hauptplatz, neu interpretierte Familienrezepte. Bib Gourmand im Guide Michelin.",
+    "es": "Bistró tradicional en la plaza mayor, recetas familiares revisitadas. Bib Gourmand en la Guía Michelin."
+   }
   ]
  },
  "communes_sans_adresse": {
