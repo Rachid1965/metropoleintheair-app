@@ -16,7 +16,7 @@ function nb(i){var o;if(i==='carte')return document.querySelectorAll('#carte pat
  if(i==='agenda')return document.querySelectorAll('#days li').length;
  if(i==='expos')return document.querySelectorAll('#cont li').length+($('ex')?[].filter.call($('ex').children,function(e){return e.tagName!=='P'}).length:0); /* 2/01/2027 : le message « Pas d'exposition… » ne compte pas */
  if(i==='manger'||i==='dormir'){var vb=document.querySelector((i==='manger'?'#vad-eat':'#vad-dodo')+' .vadi b'),vm=vb&&/^(\d+)/.exec(vb.textContent.replace(/\s/g,''));if(vm)return +vm[1];o=document.querySelector((i==='manger'?'#vad-eat':'#vad-dodo')+' option[value="*"]');o=o&&/\((\d+)\)\s*$/.exec(o.textContent);return o?+o[1]:-1}return -1}
-function pastille(b,i){if(i==='sport')return;var n=nb(i),p=b.querySelector('.itaN');if(n<0){if(p)p.remove();return}
+function pastille(b,i){if(i==='sport')return;var n=nb(i),p=b.querySelector('.itaN');if(n<0||(n===0&&i==='expos')){if(p)p.remove();return}
  var t=n.toLocaleString({fr:'fr-FR',en:'en-GB',nl:'nl-NL',de:'de-DE',es:'es-ES'}[lg()]);
  if(!p){p=document.createElement('small');p.className='spPill itaN';b.insertBefore(p,b.firstElementChild?b.firstElementChild.nextSibling:null)} // jamais en dernier : allege.js réécrit le dernier nœud (le titre)
  if(p.textContent!==t)p.textContent=t}
