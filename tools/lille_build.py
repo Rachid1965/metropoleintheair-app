@@ -162,7 +162,7 @@ _actus_mel()
 # 2/01/2027 : fiche pratique d'Odyssée (lille/odyssee.txt), lue par le serveur du tchat
 try:
     import subprocess as _sp, sys as _sys
-    _sp.run([_sys.executable, str(Path(__file__).resolve().parent / 'odyssee_fiche_lille.py')], check=False, timeout=120)
+    _sp.run([_sys.executable, str(pathlib.Path(__file__).resolve().parent / 'odyssee_fiche_lille.py')], check=False, timeout=120)
 except Exception as _e:
     print('fiche Odyssée non refaite :', _e)
 
