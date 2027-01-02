@@ -578,6 +578,18 @@
     "nl": "Franse bistro met huisgemaakte seizoensgerechten.",
     "de": "Französisches Bistro mit hausgemachten saisonalen Gerichten.",
     "es": "Bistró francés con platos caseros de temporada."
+   },
+   {
+    "type": "resto",
+    "n": "Le Bonhomique",
+    "a": "rue Roger-Bouvry",
+    "lat": 50.5486415,
+    "lon": 3.0287319,
+    "fr": "Bistronomie et bar à vins : cuisine traditionnelle revisitée, aussi traiteur.",
+    "en": "Bistronomy and wine bar: traditional cooking revisited, also a caterer.",
+    "nl": "Bistronomie en wijnbar: herwerkte traditionele keuken, ook traiteur.",
+    "de": "Bistronomie und Weinbar: neu interpretierte traditionelle Küche, auch Catering.",
+    "es": "Bistronomía y bar de vinos: cocina tradicional revisitada, también catering."
    }
   ],
   "saintandrelezlille": [
