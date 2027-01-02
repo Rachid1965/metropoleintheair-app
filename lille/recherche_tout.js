@@ -24,7 +24,7 @@ function extra(q,v){
  (d.TF||[]).forEach(function(f){if(v&&!IN(f[0],v))return;if(ok([f[1],TT(f[1]),f[2],TT(f[2]),f[3],cn(f[0])].join(' ')))out.push('<li class="itx"><b>'+X(t[0])+X(TT(f[1]))+'</b><div class="m">'+X(cn(f[0]))+' · '+X(TT(f[3]))+'</div></li>')});
  // restaurants : bonnes tables (R) + sélection de la semaine
  var rest=function(c,r,desc){var key=N(r[0]);if(seen['r'+key])return;seen['r'+key]=1;
-  out.push('<li class="itx"><b>'+X(t[1])+X(r[0])+'</b><div class="m">'+X(r[1])+', '+X(town(c))+(desc?' · '+X(desc):'')+' <a class="go" target="_blank" rel="noopener" href="'+maps(r[0]+', '+String(r[1]).replace(/\s*\(.*\)$/,'')+', '+town(c))+'">'+X(TT('↗ Y aller'))+'</a></div></li>')};
+  out.push('<li class="itx"><b>'+X(t[1])+X(r[0])+'</b><div class="m">'+X(r[1])+', '+X(town(c))+(desc?' · '+X(desc):'')+' <a class="go" target="_blank" rel="noopener" href="'+maps(typeof r[3]==='number'&&typeof r[4]==='number'?r[3].toFixed(6)+','+r[4].toFixed(6):r[0]+', '+String(r[1]).replace(/\s*\(.*\)$/,'')+', '+town(c))+'">'+X(TT('↗ Y aller'))+'</a></div></li>')};
  Object.keys(d.R||{}).forEach(function(c){if(v&&!IN(c,v))return;(d.R[c]||[]).forEach(function(r){if(ok([r[0],r[1],r[2],TT(r[2]),town(c),MOT].join(' ')))rest(c,r,TT(r[2]))})});
  var s=RS&&RS[m];if(s&&s.C)Object.keys(s.C).forEach(function(c){if(v&&!IN(c,v))return;s.C[c].forEach(function(r){if(ok([r[0],r[1],r[2],r[3],r[4],r[5],r[6],town(c),MOT].join(' ')))rest(c,r,r[2+k]||r[2])})});
  // hôtels
