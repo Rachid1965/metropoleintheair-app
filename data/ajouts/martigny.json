@@ -57,24 +57,6 @@
   "fin": "2027-01-03"
  },
  {
-  "d": "2026-12-30",
-  "h": "20:00",
-  "t": "Le Rosegorge – « Mon manège à moi c'est toi »",
-  "en": "Le Rosegorge – Mon manège à moi c'est toi (show)",
-  "nl": "Le Rosegorge – Mon manège à moi c'est toi (voorstelling)",
-  "de": "Le Rosegorge – Mon manège à moi c'est toi (Aufführung)",
-  "es": "Le Rosegorge – Mon manège à moi c'est toi (espectáculo)",
-  "lieu": "Les Caves du Manoir, rue du Manoir 3",
-  "commune": "Martigny",
-  "key": "martigny",
-  "lat": 46.102386,
-  "lng": 7.072151,
-  "type": "spec",
-  "prix": "voir site",
-  "enfants": false,
-  "source": "guidle.com (Martigny Tourisme)"
- },
- {
   "d": "2027-01-02",
   "h": "17:30",
   "t": "Fêtons ensemble la nouvelle année – visite commentée (Sophia Cantinotti), vin chaud offert",
@@ -926,5 +908,41 @@
   "prix": "voir site",
   "enfants": false,
   "source": "guidle.com (agenda culturevalais)"
+ },
+ {
+  "d": "2027-01-06",
+  "h": "19:00",
+  "t": "Disco Glace (patinage en musique, 19 h – 22 h)",
+  "en": "Disco on Ice (skating to music, 7 pm – 10 pm)",
+  "nl": "Disco op ijs (schaatsen op muziek, 19.00 – 22.00 u)",
+  "de": "Disco auf Eis (Eislaufen mit Musik, 19 – 22 Uhr)",
+  "es": "Disco sobre hielo (patinaje con música, 19:00 – 22:00)",
+  "lieu": "Patinoire du Forum d'Octodure, rue d'Oche 17",
+  "commune": "Martigny",
+  "key": "martigny",
+  "lat": 46.0974298,
+  "lng": 7.073035,
+  "type": "fete",
+  "prix": "",
+  "enfants": true,
+  "source": "guidle.com"
+ },
+ {
+  "d": "2027-02-06",
+  "h": "19:00",
+  "t": "Disco Glace (patinage en musique, 19 h – 22 h)",
+  "en": "Disco on Ice (skating to music, 7 pm – 10 pm)",
+  "nl": "Disco op ijs (schaatsen op muziek, 19.00 – 22.00 u)",
+  "de": "Disco auf Eis (Eislaufen mit Musik, 19 – 22 Uhr)",
+  "es": "Disco sobre hielo (patinaje con música, 19:00 – 22:00)",
+  "lieu": "Patinoire du Forum d'Octodure, rue d'Oche 17",
+  "commune": "Martigny",
+  "key": "martigny",
+  "lat": 46.0974298,
+  "lng": 7.073035,
+  "type": "fete",
+  "prix": "",
+  "enfants": true,
+  "source": "guidle.com"
  }
 ]
