@@ -607,6 +607,18 @@
   "saintandrelezlille": [
    {
     "type": "resto",
+    "n": "Le Mana",
+    "a": "avenue du Maréchal-de-Lattre-de-Tassigny",
+    "lat": 50.671222,
+    "lon": 3.0215394,
+    "fr": "Restaurant et chambres d'hôtes : cuisine française de saison dans un cadre chaleureux.",
+    "en": "Restaurant with guest rooms: seasonal French cooking in a warm setting.",
+    "nl": "Restaurant met gastenkamers: Franse seizoenskeuken in een warm kader.",
+    "de": "Restaurant mit Gästezimmern: saisonale französische Küche in warmem Ambiente.",
+    "es": "Restaurante con habitaciones: cocina francesa de temporada en un ambiente cálido."
+   },
+   {
+    "type": "resto",
     "n": "Sam & Lie",
     "a": "avenue du Maréchal-de-Lattre-de-Tassigny",
     "lat": 50.666095,
