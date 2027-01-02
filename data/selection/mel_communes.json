@@ -1177,6 +1177,20 @@
     "de": "Französisches Bistro mit hausgemachten saisonalen Gerichten.",
     "es": "Bistró francés con platos caseros de temporada."
    }
+  ],
+  "lyslezlannoy": [
+   {
+    "type": "resto",
+    "n": "Pizza Napoli",
+    "a": "rue Jules-Guesde",
+    "lat": 50.672611,
+    "lon": 3.2048995,
+    "fr": "Pizzeria italienne appréciée du quartier : pizzas généreuses, sur place ou à emporter.",
+    "en": "Popular local Italian pizzeria: generous pizzas, eat in or take away.",
+    "nl": "Geliefde Italiaanse buurtpizzeria: royale pizza's, ter plaatse of om mee te nemen.",
+    "de": "Beliebte italienische Pizzeria im Viertel: großzügige Pizzen, vor Ort oder zum Mitnehmen.",
+    "es": "Pizzería italiana de barrio apreciada: pizzas generosas, para tomar allí o llevar."
+   }
   ]
  },
  "communes_sans_adresse": {
