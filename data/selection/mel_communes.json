@@ -1271,6 +1271,18 @@
   "annoeullin": [
    {
     "type": "resto",
+    "n": "La Place des Amis",
+    "a": "1 place du Marché",
+    "lat": 50.530125,
+    "lon": 2.934949,
+    "fr": "Brasserie et salon de thé sur la place du Marché ; fermé le lundi",
+    "en": "Brasserie and tea room on the market square; closed Monday",
+    "nl": "Brasserie en tearoom op het marktplein; gesloten op maandag",
+    "de": "Brasserie und Teestube am Marktplatz; montags geschlossen",
+    "es": "Brasserie y salón de té en la plaza del mercado; cierra el lunes"
+   },
+   {
+    "type": "resto",
     "n": "Au Saint-Hubert",
     "a": "165 rue de Don",
     "lat": 50.53787,
