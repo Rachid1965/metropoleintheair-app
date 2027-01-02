@@ -188,11 +188,11 @@ assert _n == 1, 'bas de page Lille introuvable'
 p = _re.sub(r'<footer class="ft">.*?</footer>', lambda m: _FT, p, count=1, flags=_re.S)
 
 # 1/01/2027 (Christophe : « au niveau de Dunkerque ») : Ma ville, Ma ville durable, profils Habitant / Touriste / Noctambule, Odyssée, notifications Android.
-# Fichiers propres à lille/ (maville.js, profils.js, evs.js, natif.js), gardés tels quels ; ce script ne fait que les brancher dans la page.
+# Fichiers propres à lille/ (maville.js, profils.js, evs.js, natif.js, voix.js), gardés tels quels ; ce script ne fait que les brancher dans la page.
 vf = lambda f: hashlib.sha1((O / f).read_bytes()).hexdigest()[:8]
 p = rep(p, '<div class="eat" id="eat"></div>\n</section>\n', '<div class="eat" id="eat"></div>\n</section>\n'
   '<section class="sec w" id="maville-w">\n<h2><span>✦</span> Ma ville</h2>\n<div id="mv-slot"></div>\n</section>\n'
-  f'<script src="maville.js?v={vf("maville.js")}" defer></script><script src="profils.js?v={vf("profils.js")}" defer></script>\n'
+  f'<script src="maville.js?v={vf("maville.js")}" defer></script><script src="profils.js?v={vf("profils.js")}" defer></script><script src="voix.js?v={vf("voix.js")}" defer></script>\n'
   '<section class="sec w" id="durable-w">\n<h2><span>✦</span> Ma métropole durable</h2>\n<p class="lead">Qualité de l\'air du jour, déchets et déchèteries, se déplacer autrement.</p>\n'
   '<details id="durable" translate="no"><summary><span class="ic">🌿</span> <span class="h" id="duH"></span> <span class="c" id="duN"></span></summary><div class="body"><p class="intro" id="duI"></p><div id="duB"></div></div></details>\n</section>\n'
   f'<script src="evs.js?v={vf("evs.js")}" defer></script><script>window.ITA_DURABLE={{key:\'mel\'}}</script><script src="https://app.metropoleintheair.com/data/durable/durable.js?v=3" defer></script>\n')
