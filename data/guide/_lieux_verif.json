@@ -20958,6 +20958,46 @@
    "score": 1.0,
    "etat": "ok",
    "sig": "SoHo Playhouse|40.72645|-74.00438"
+  },
+  "ny_poster": {
+   "nom": "Poster House",
+   "quartier": "flatiron",
+   "point": [
+    40.743588,
+    -73.993336
+   ],
+   "vu": "2027-01-02",
+   "osm": [
+    "Poster House",
+    40.743588,
+    -73.993336,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "Poster House|40.74359|-73.99334"
+  },
+  "ny_drawing": {
+   "nom": "The Drawing Center",
+   "quartier": "soho",
+   "point": [
+    40.722444,
+    -74.002891
+   ],
+   "vu": "2027-01-02",
+   "osm": [
+    "The Drawing Center",
+    40.722444,
+    -74.002891,
+    "photon",
+    "New York"
+   ],
+   "ecart_m": 0,
+   "score": 1.0,
+   "etat": "ok",
+   "sig": "The Drawing Center|40.72244|-74.00289"
   }
  },
  "emblemes": {},
