@@ -1,25 +1,5 @@
 [
  {
-  "d": "2026-11-20",
-  "h": "",
-  "t": "Marché de Noël de Mulhouse",
-  "en": "Mulhouse Christmas market",
-  "nl": "Kerstmarkt van Mulhouse",
-  "de": "Weihnachtsmarkt Mulhouse",
-  "es": "Mercado de Navidad de Mulhouse",
-  "lieu": "Place de la Réunion",
-  "commune": "Mulhouse",
-  "key": "mulhouse",
-  "lat": 47.746745,
-  "lng": 7.338401,
-  "type": "fete",
-  "prix": "gratuit",
-  "enfants": true,
-  "source": "noel-mulhouse.fr",
-  "fin": "2026-12-27",
-  "desc": "lun.–jeu. 11 h – 20 h, ven.–dim. 10 h – 21 h ; fermé le 25/12, ouvre à 12 h le 26/12 ; fermeture plus tôt certains soirs de fête"
- },
- {
   "d": "2026-12-22",
   "h": "",
   "t": "L'Écomusée d'Alsace fête Noël",
@@ -1550,5 +1530,41 @@
   "source": "infoconcert.com (billetterie, page de la salle, lue le 29/12/2026)",
   "prix": "dès 39 €",
   "enfants": false
+ },
+ {
+  "d": "2027-05-25",
+  "h": "",
+  "t": "Ballets européens au XXIe siècle : « Hammer » d'Alexander Ekman, GöteborgsOperans Danskompani",
+  "en": "European ballets in the 21st century: “Hammer” by Alexander Ekman, GöteborgsOperans Danskompani",
+  "nl": "Europese balletten in de 21e eeuw: “Hammer” van Alexander Ekman, GöteborgsOperans Danskompani",
+  "de": "Europäische Ballette im 21. Jahrhundert: „Hammer“ von Alexander Ekman, GöteborgsOperans Danskompani",
+  "es": "Ballets europeos del siglo XXI: «Hammer» de Alexander Ekman, GöteborgsOperans Danskompani",
+  "lieu": "La Filature, 20 allée Nathan-Katz",
+  "commune": "Mulhouse",
+  "key": "mulhouse",
+  "lat": 47.753625,
+  "lng": 7.34927,
+  "type": "spec",
+  "prix": "6 – 37 €",
+  "enfants": false,
+  "source": "operanationaldurhin.eu"
+ },
+ {
+  "d": "2027-05-26",
+  "h": "",
+  "t": "Ballets européens au XXIe siècle : « Hammer » d'Alexander Ekman, GöteborgsOperans Danskompani",
+  "en": "European ballets in the 21st century: “Hammer” by Alexander Ekman, GöteborgsOperans Danskompani",
+  "nl": "Europese balletten in de 21e eeuw: “Hammer” van Alexander Ekman, GöteborgsOperans Danskompani",
+  "de": "Europäische Ballette im 21. Jahrhundert: „Hammer“ von Alexander Ekman, GöteborgsOperans Danskompani",
+  "es": "Ballets europeos del siglo XXI: «Hammer» de Alexander Ekman, GöteborgsOperans Danskompani",
+  "lieu": "La Filature, 20 allée Nathan-Katz",
+  "commune": "Mulhouse",
+  "key": "mulhouse",
+  "lat": 47.753625,
+  "lng": 7.34927,
+  "type": "spec",
+  "prix": "6 – 37 €",
+  "enfants": false,
+  "source": "operanationaldurhin.eu"
  }
 ]
