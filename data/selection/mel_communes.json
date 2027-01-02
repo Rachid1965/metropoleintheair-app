@@ -590,6 +590,18 @@
     "nl": "Bistronomie en wijnbar: herwerkte traditionele keuken, ook traiteur.",
     "de": "Bistronomie und Weinbar: neu interpretierte traditionelle Küche, auch Catering.",
     "es": "Bistronomía y bar de vinos: cocina tradicional revisitada, también catering."
+   },
+   {
+    "type": "resto",
+    "n": "Felicilli",
+    "a": "boulevard Joseph-Hentges",
+    "lat": 50.5509259,
+    "lon": 3.030027,
+    "fr": "Bistrot italien moderne : pâtes, grillades et spécialités italiennes.",
+    "en": "Modern Italian bistro: pasta, grills and Italian specialities.",
+    "nl": "Modern Italiaans bistro: pasta, grillgerechten en Italiaanse specialiteiten.",
+    "de": "Modernes italienisches Bistro: Pasta, Gegrilltes und italienische Spezialitäten.",
+    "es": "Bistró italiano moderno: pasta, parrilla y especialidades italianas."
    }
   ],
   "saintandrelezlille": [
