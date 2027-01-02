@@ -1,7 +1,7 @@
 {
  "name": "MetropoleInTheAir-Lille",
  "short_name": "InTheAir-Lille",
- "description": "Les sorties de la métropole lilloise",
+ "description": "Toute Votre Commune, Toute La Métropole… dans Votre Poche : Sorties, Services, Transports en Direct… et Pas Que !",
  "lang": "fr",
  "start_url": "./?source=app",
  "scope": "./",

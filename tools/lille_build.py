@@ -13,7 +13,7 @@ def rep(s, a, b, n=1):
     if s.count(a) != n: sys.exit(f'lille_build : {s.count(a)} fois au lieu de {n} : {a[:90]}')
     return s.replace(a, b)
 
-OG_TAGS = '<meta property="og:type" content="website"><meta property="og:site_name" content="MetropoleInTheAir"><meta property="og:locale" content="fr_FR"><meta property="og:title" content="MetropoleInTheAir-Lille"><meta property="og:description" content="Les sorties des 95 communes de la métropole lilloise, jour et nuit."><meta property="og:url" content="https://lille.metropoleintheair.com/"><meta property="og:image" content="https://lille.metropoleintheair.com/og.png?v=1"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="MetropoleInTheAir-Lille"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://lille.metropoleintheair.com/og.png?v=1">'
+OG_TAGS = '<meta property="og:type" content="website"><meta property="og:site_name" content="MetropoleInTheAir"><meta property="og:locale" content="fr_FR"><meta property="og:title" content="MetropoleInTheAir-Lille"><meta property="og:description" content="Toute Votre Commune, Toute La Métropole… dans Votre Poche : Sorties, Services, Transports en Direct… et Pas Que !"><meta property="og:url" content="https://lille.metropoleintheair.com/"><meta property="og:image" content="https://lille.metropoleintheair.com/og.png?v=1"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="MetropoleInTheAir-Lille"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://lille.metropoleintheair.com/og.png?v=1">'
 
 def sub(pat, b, s, mini=1):
     s, n = re.subn(pat, b, s)
@@ -75,7 +75,7 @@ t = sub(r'v&&(f\[0\]|c)!==v', r'v&&!IN(\1,v)', t, 3); t = rep(t, 'P[p][1]===v', 
 p = re.sub(r"<script>/\* Accueil de l'appli[\s\S]*?</script>", '<meta name="robots" content="noindex">\n<script>window.itaCPT=1</script>', page, count=1)
 if 'noindex' not in p: sys.exit('lille_build : script d’accueil introuvable')
 p = sub(r'<title>[^<]*</title>', '<title>MetropoleInTheAir-Lille – les sorties de la métropole lilloise</title>', p)
-p = sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="Les sorties des 95 communes de la métropole lilloise, jour par jour. Appli indépendante.">', p)
+p = sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="Toute Votre Commune, Toute La Métropole… dans Votre Poche : Sorties, Services, Transports en Direct… et Pas Que !">', p)
 p = rep(p, '<meta name="theme-color" content="#0b1d3a">', '<meta name="theme-color" content="#7a1633">')
 p = rep(p, '<meta name="apple-mobile-web-app-title" content="InTheAir">', '<meta name="apple-mobile-web-app-title" content="InTheAir-Lille">')
 p = rep(p, "k=h==='app'?'metropole':h", "k=h==='app'?'lille-essai':h")
@@ -199,7 +199,7 @@ for f in ('guide-data.js', 'haut.js', 'recherche_haut.js', 'recherche_tout.js', 
     p = rep(p, f'src="{f}"', f'src="{f}?v={hashlib.sha1((O / f).read_bytes()).hexdigest()[:8]}"')
 p = rep(p, 'data-site="2" data-nom="metropole" data-guide="villes"', 'data-site="3" data-nom="lille" data-guide="lille"')  # mesure Matomo : site propre à Lille
 (O / 'index.html').write_text(p, encoding='utf-8')
-m = json.loads(lire('manifest.json')); m.update(name='MetropoleInTheAir-Lille', short_name='InTheAir-Lille', description='Les sorties de la métropole lilloise', theme_color='#7a1633', id='/lille/')
+m = json.loads(lire('manifest.json')); m.update(name='MetropoleInTheAir-Lille', short_name='InTheAir-Lille', description='Toute Votre Commune, Toute La Métropole… dans Votre Poche : Sorties, Services, Transports en Direct… et Pas Que !', theme_color='#7a1633', id='/lille/')
 (O / 'manifest.json').write_text(json.dumps(m, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
 v = hashlib.sha1(b''.join((O / f).read_bytes() for f in ('index.html', 'haut.js', 'recherche_haut.js', 'recherche_tout.js', 'jour_nuit.js', 'jour_ville.js'))).hexdigest()[:8]
 (O / 'sw.js').write_text((S / 'sw.js').read_text(encoding='utf-8').replace('@@V@@', v), encoding='utf-8')
