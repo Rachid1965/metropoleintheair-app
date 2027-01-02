@@ -1,21 +1,6 @@
 {
-"maj": "2027-01-01T19:28+00:00",
+"maj": "2027-01-02T07:39+00:00",
 "events": [
-{
-"d": "2027-01-01",
-"h": "12:00",
-"t": "Winter Recess in Prospect Park",
-"k": null,
-"lieu": "Prospect Park",
-"ll": [
-40.661774,
--73.97109
-],
-"type": "spec",
-"fam": 0,
-"fin": "",
-"g": 1
-},
 {
 "d": "2027-01-02",
 "h": "08:00",
@@ -3367,6 +3352,18 @@
 {
 "d": "2027-05-31",
 "h": "13:35",
+"t": "Baseball : Yankees – Kansas City Royals",
+"k": "ny_yankee",
+"lieu": "Yankee Stadium",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": "",
+"g": 0
+},
+{
+"d": "2027-06-01",
+"h": "19:05",
 "t": "Baseball : Yankees – Kansas City Royals",
 "k": "ny_yankee",
 "lieu": "Yankee Stadium",
