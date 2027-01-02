@@ -1227,6 +1227,20 @@
     "de": "Estaminet mit französischer und regionaler Küche, großzügige nordfranzösische Gerichte.",
     "es": "Estaminet de cocina francesa y regional, platos del Norte generosos."
    }
+  ],
+  "wavrin": [
+   {
+    "type": "resto",
+    "n": "Le T",
+    "a": "rue Marceau",
+    "lat": 50.5685422,
+    "lon": 2.9317778,
+    "fr": "Restaurant convivial du centre de Wavrin, cuisine française maison.",
+    "en": "Friendly restaurant in the centre of Wavrin, home-made French cooking.",
+    "nl": "Gezellig restaurant in het centrum van Wavrin, huisgemaakte Franse keuken.",
+    "de": "Geselliges Restaurant im Zentrum von Wavrin, hausgemachte französische Küche.",
+    "es": "Restaurante acogedor en el centro de Wavrin, cocina francesa casera."
+   }
   ]
  },
  "communes_sans_adresse": {
