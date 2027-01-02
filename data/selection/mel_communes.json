@@ -1202,6 +1202,18 @@
     "nl": "Geliefde Italiaanse buurtpizzeria: royale pizza's, ter plaatse of om mee te nemen.",
     "de": "Beliebte italienische Pizzeria im Viertel: großzügige Pizzen, vor Ort oder zum Mitnehmen.",
     "es": "Pizzería italiana de barrio apreciada: pizzas generosas, para tomar allí o llevar."
+   },
+   {
+    "type": "resto",
+    "n": "Les Pyramides",
+    "a": "rue du Riez-d'Elbecq",
+    "lat": 50.6710739,
+    "lon": 3.2307403,
+    "fr": "Estaminet de cuisine française et régionale, plats du Nord généreux.",
+    "en": "Estaminet serving French and regional cooking, generous Nord dishes.",
+    "nl": "Estaminet met Franse en regionale keuken, royale Noordelijke gerechten.",
+    "de": "Estaminet mit französischer und regionaler Küche, großzügige nordfranzösische Gerichte.",
+    "es": "Estaminet de cocina francesa y regional, platos del Norte generosos."
    }
   ]
  },
