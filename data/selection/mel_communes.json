@@ -358,6 +358,18 @@
     "nl": "Familiepizzeria geliefd bij de inwoners: royale pizza's, hartelijk onthaal.",
     "de": "Familienpizzeria, bei Einheimischen beliebt: großzügige Pizzen, herzlicher Empfang.",
     "es": "Pizzería familiar apreciada por los vecinos: pizzas generosas, trato cálido."
+   },
+   {
+    "type": "resto",
+    "n": "Le Touareg",
+    "a": "115 rue du Gauquier",
+    "lat": 50.7096727,
+    "lon": 3.2491151,
+    "fr": "Cuisine orientale : couscous, tajines et grillades, accueil chaleureux.",
+    "en": "North African cooking: couscous, tagines and grills, warm welcome.",
+    "nl": "Noord-Afrikaanse keuken: couscous, tajines en grillgerechten, hartelijk onthaal.",
+    "de": "Nordafrikanische Küche: Couscous, Tajine und Gegrilltes, herzlicher Empfang.",
+    "es": "Cocina magrebí: cuscús, tajines y parrilla, trato cálido."
    }
   ],
   "hem": [
