@@ -12,7 +12,7 @@ if(window.__itaMod)return;window.__itaMod=1;
 var M=window.ITA_MOD||{};if(!M.nuit)return;if(M.mois===undefined)M.mois=1; /* 30/12 : Année › Mois › Jour partout */
 var B0='https://app.metropoleintheair.com/';
 function $(i){return document.getElementById(i)}
-function lg(){var q='';try{q=L}catch(e){}if(!q)try{q=LANG}catch(e){}if(!q)try{q=new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')||document.documentElement.lang}catch(e){}q=String(q||'fr').slice(0,2);return ['fr','en','nl','de','es'].indexOf(q)>=0?q:'fr'}
+function lg(){var q='';try{if(typeof L==='string')q=L}catch(e){}if(!q)try{if(typeof LANG==='string')q=LANG}catch(e){}if(!q)try{q=new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')||document.documentElement.lang}catch(e){}q=String(q||'fr').slice(0,2);return ['fr','en','nl','de','es'].indexOf(q)>=0?q:'fr'}
 function V(){var v=M.v||{};return v[lg()]||v.fr||''}
 function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 var LOC={fr:'fr-FR',en:'en-GB',nl:'nl-BE',de:'de-DE',es:'es-ES'};
