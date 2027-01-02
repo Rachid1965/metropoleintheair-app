@@ -21,6 +21,7 @@ function X(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'
 function metro(){var b=document.querySelector('#mets [data-m][aria-pressed=true]');return b?b.dataset.m:'lille'}
 function data(m){var G=window.ITA_G||{};return m==='lille'?G:G.DS&&G.DS[m]}
 function TT(s){var D=((window.ITA_G||{}).TRAD||{})[L];return L!=='fr'&&D&&D[s]||s}
+/* 2/01/2027 : « Y aller » vise les coordonnées exactes quand on les a (un nom d'enseigne peut mener à une autre adresse du même nom) */
 function km(a,b,c,d){if([a,b,c,d].some(function(v){return typeof v!=='number'}))return 1e9;var t=Math.PI/180,x=(d-b)*t*Math.cos((a+c)/2*t),y=(c-a)*t;return Math.sqrt(x*x+y*y)*6371}
 function fk(x){return x<.975?Math.max(1,Math.round(x*20))*50+' m':(Math.round(x*10)/10).toString().replace('.',L==='en'?'.':',')+' km'}
 function ISO(){var n=new Date();return n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2)}
@@ -39,7 +40,7 @@ function paliers(l){var p=[],n=0;if(S.mode==='q'){n=l.filter(function(x){return 
  PAL.forEach(function(r){var c=l.filter(function(x){return x.z||x.d<=r}).length;if(c>n&&c<l.length&&(p.length||c>=3)){p.push({r:r,n:c});n=c}});
  if(S.mode==='q'&&p.length&&p[0].n>6&&p[0].r>0)p.unshift({r:l[3].d+1e-6,n:4});p.push({r:-1,n:l.length});if(p.length>1&&p[p.length-2].n===l.length)p.splice(p.length-2,1);return p}
 function ligne(x,near,seul){var ville=window.itaVILLE?window.itaVILLE(x.q,S.m,data(S.m)):nomq(x.q);
- return '<p><b>'+X(x.n)+'</b> – '+(near?'<span class="vadk">'+(x.ap?'≈ ':'')+fk(x.d)+'</span> · ':'')+X(x.a)+(x.co?', '+X(x.co):seul&&x.z?'':', '+X(nomq(x.q)))+'. '+X(x.t)+(x.s?' <a class="go" target="_blank" rel="noopener" href="'+X(x.s)+'">'+TX[L].site+'</a>':'')+' <a class="go" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&travelmode=transit&destination='+encodeURIComponent(x.n+', '+String(x.a).replace(/\s*\(.*\)$/,'')+', '+(x.co?x.co+', France':ville))+'">'+TX[L].go+'</a></p>'}
+ return '<p><b>'+X(x.n)+'</b> – '+(near?'<span class="vadk">'+(x.ap?'≈ ':'')+fk(x.d)+'</span> · ':'')+X(x.a)+(x.co?', '+X(x.co):seul&&x.z?'':', '+X(nomq(x.q)))+'. '+X(x.t)+(x.s?' <a class="go" target="_blank" rel="noopener" href="'+X(x.s)+'">'+TX[L].site+'</a>':'')+' <a class="go" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&travelmode=transit&destination='+(!x.ap&&typeof x.la==='number'?x.la.toFixed(6)+','+x.lo.toFixed(6):encodeURIComponent(x.n+', '+String(x.a).replace(/\s*\(.*\)$/,'')+', '+(x.co?x.co+', France':ville)))+'">'+TX[L].go+'</a></p>'}
 function vue(id){var box=$(id);if(!box)return;var v=$('vad-'+id),l=liste(id);
  if(!l.length){if(v)v.remove();box.classList.remove('vadOn');return}
  if(!v){v=document.createElement('div');v.id='vad-'+id;v.className='vad';box.parentNode.insertBefore(v,box.nextSibling);
