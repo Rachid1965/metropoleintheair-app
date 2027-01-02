@@ -90,8 +90,8 @@ var last='';setInterval(function(){var c=cur();if(c===last)return;last=c;var S=w
  S.home=h||S.home0},500);
 })();
 /* 2/01/2027 (Christophe) : « Ma ville » et « Environnement » dépendent d'une ville ; sans commune choisie (métropole ou territoire), on ne les montre pas */
-(function(){var s=document.createElement('style');s.textContent='.nvHide{display:none!important}';var du=document.getElementById('durable-w');if(du)du.classList.remove('nvHide');document.head.appendChild(s);
- setInterval(function(){var A=window.itaL;if(!A)return;var c=A.city||'',sans=!c||c.indexOf('t_')===0;['maville-w'].forEach(function(id){/* 2/01/2027 : Environnement = données MEL pour toutes les communes, toujours visible */var e=document.getElementById(id);if(e&&e.classList.contains('nvHide')!==sans)e.classList.toggle('nvHide',sans)})},400)})();
+(function(){var s=document.createElement('style');s.textContent='.nvHide{display:none!important}';document.head.appendChild(s);
+ setInterval(function(){var A=window.itaL;if(!A)return;var c=A.city||'',sans=!c||c.indexOf('t_')===0;['maville-w','durable-w'].forEach(function(id){/* 2/01/2027 (Christophe) : une commune choisie = toutes les infos orientées sur elle ; sans commune, ni Ma ville ni Environnement */var e=document.getElementById(id);if(e&&e.classList.contains('nvHide')!==sans)e.classList.toggle('nvHide',sans)})},400)})();
 /* 2/01/2027 (Christophe) : dans « Environnement », chaque rubrique (air, déchets, sorties nature…) devient un menu déroulant */
 (function(){var OUV={},s=document.createElement('style');
  s.textContent='#duB .du.acc>h4{cursor:pointer;display:flex;align-items:center;gap:8px;margin:0!important;padding:12px 4px;min-height:44px;user-select:none}#duB .du.acc>h4::after{content:"";margin-left:auto;width:9px;height:9px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);transition:transform .2s;flex:none;margin-right:6px}#duB .du.acc.ouv>h4::after{transform:rotate(-135deg)}#duB .du.acc:not(.ouv)>:not(h4){display:none!important}#duB .du.acc>h4:focus-visible{outline:3px solid #e9c46a;outline-offset:2px}';
