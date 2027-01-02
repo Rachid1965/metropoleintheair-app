@@ -2,7 +2,7 @@
 # MetropoleInTheAir – tchat des applis (service « mita-tchat », 127.0.0.1:8092, derrière https://api.metropoleintheair.com/tchat).
 # Bibliothèque standard seulement. Aucune question n'est enregistrée : seulement des compteurs (adresse IP brouillée, remise à zéro chaque jour).
 # Haiku répond aux questions simples ; les demandes de programme ou d'itinéraire partent vers Sonnet.
-import hashlib, hmac, json, os, re, secrets, sqlite3, threading, time, urllib.request
+import math, hashlib, hmac, json, os, re, secrets, sqlite3, threading, time, urllib.request
 from datetime import datetime, timedelta
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from zoneinfo import ZoneInfo
@@ -235,6 +235,94 @@ def contexte(ville):
     return texte
 
 
+# ---------- 2/01/2027 : « près de moi » (position partagée avec l'accord de la personne, arrondie à ~100 m, jamais gardée) ----------
+AUTOUR = {}
+
+
+def _dist(a, b, c, d):
+    dx = (d - b) * 111320 * math.cos(math.radians(a)); dy = (c - a) * 110540
+    return math.hypot(dx, dy)
+
+
+def _fd(m):
+    return '%d m' % (round(m / 10) * 10) if m < 1000 else ('%.1f km' % (m / 1000)).replace('.', ',')
+
+
+def _donnees(ville):
+    v = CONF['villes'][ville].get('autour') or {}
+    c = AUTOUR.get(ville)
+    if c and time.time() - c[0] < 6 * 3600:
+        return c[1], v
+    D = {}
+    for cle_ in ('arrets', 'services', 'sport'):
+        if v.get(cle_):
+            try:
+                D[cle_] = charger(v[cle_])
+            except Exception as ex:
+                print('autour', cle_, ex)
+    if v.get('guide'):
+        try:
+            req = urllib.request.Request(v['guide'] + '?t=%d' % (time.time() // 600), headers={'User-Agent': 'MetropoleInTheAir-tchat'})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                s = r.read().decode('utf-8')
+            D['guide'], _ = json.JSONDecoder().raw_decode(s[s.index('{'):])
+        except Exception as ex:
+            print('autour guide', ex)
+    AUTOUR[ville] = (time.time(), D)
+    return D, v
+
+
+def _passages(v, ids):
+    now = datetime.now(PARIS); jour = now.strftime('%Y-%m-%d'); mn = now.hour * 60 + now.minute; L = []
+    for i in ids[:4]:
+        try:
+            j = charger(v['horaires'] + re.sub(r'[/:]', '_', i) + '.json')
+        except Exception:
+            continue
+        for x in j.get(jour, []):
+            if mn - 1 <= x[0] <= mn + 90:
+                L.append((x[0], x[1], x[2]))
+    L = sorted(set(L))[:6]
+    return ', '.join('%s vers %s à %02d h %02d' % (r, d, m // 60 % 24, m % 60) for m, r, d in L)
+
+
+def autour(ville, lat, lon):
+    D, v = _donnees(ville)
+    out = ['## AUTOUR DE LA PERSONNE (position partagée par elle, arrondie à environ 100 m ; distances à vol d\'oiseau)']
+    st = D.get('arrets') or []
+    if st:
+        g = {}
+        for x in st:
+            k = x[1]; e = g.setdefault(k, {'n': k, 'ids': [], 'la': x[2], 'lo': x[3], 'l': set()})
+            e['ids'].append(x[0]); e['l'].update(x[4])
+        pr = sorted(g.values(), key=lambda e: _dist(lat, lon, e['la'], e['lo']))[:3]
+        out.append('Arrêts ilévia les plus proches (horaires théoriques ; le temps réel est dans Ma ville > Métro, tram et bus) :')
+        for e in pr:
+            ps = _passages(v, e['ids']) if v.get('horaires') else ''
+            out.append('- %s, à %s ; lignes %s%s' % (e['n'], _fd(_dist(lat, lon, e['la'], e['lo'])), ', '.join(sorted(e['l'])), ('. Prochains départs : ' + ps) if ps else ''))
+    sv = (D.get('services') or {}).get('lieux') or []
+    NOM = {'pharmacie': 'Pharmacies', 'mairie': 'Mairies', 'toilettes': 'Toilettes publiques', 'poste': 'La Poste', 'decheterie': 'Déchèteries', 'recharge': 'Bornes de recharge',
+           'velo': "Stations V'Lille", 'parking': 'Parkings', 'sante': 'Hôpitaux et cliniques', 'police': 'Police', 'bibliotheque': 'Bibliothèques'}
+    for typ, nom_ in NOM.items():
+        l = sorted((x for x in sv if x[0] == typ and isinstance(x[2], (int, float))), key=lambda x: _dist(lat, lon, x[2], x[3]))[:2]
+        if l:
+            out.append(nom_ + ' : ' + ' ; '.join('%s (%s%s%s)' % (x[1] or nom_, _fd(_dist(lat, lon, x[2], x[3])), (', ' + x[4]) if x[4] else '', (', horaires ' + x[6]) if x[6] else '') for x in l))
+    sp = (D.get('sport') or {}).get('lieux') or []
+    if sp:
+        l = sorted(sp, key=lambda x: _dist(lat, lon, x['la'], x['lo']))[:5]
+        out.append('Sport et loisirs les plus proches : ' + ' ; '.join('%s à %s (%s, %s)' % (x['n'], x.get('c', ''), '/'.join(x.get('cat', [])), _fd(_dist(lat, lon, x['la'], x['lo']))) for x in l))
+    G = D.get('guide') or {}
+    rs = []
+    for k, lst in (G.get('R') or {}).items():
+        for r in lst:
+            if len(r) > 4 and isinstance(r[3], (int, float)):
+                rs.append((_dist(lat, lon, r[3], r[4]), r))
+    if rs:
+        rs.sort(key=lambda z: z[0])
+        out.append('Restaurants de notre sélection les plus proches : ' + ' ; '.join('%s, %s (%s) – %s' % (r[0], r[1], _fd(d), r[2]) for d, r in rs[:8]))
+    return '\n'.join(out)
+
+
 REGLES = """Tu es Odyssée, l'assistante IA de l'appli {app}, le guide gratuit des sorties de {nom} (famille MetropoleInTheAir).
 Nous sommes le {maintenant} (heure de Paris).
 Règles :
@@ -247,6 +335,7 @@ Règles :
 - Tu ne donnes aucun avis politique ni médical, et tu ne demandes aucune donnée personnelle.
 - Si on te demande qui tu es : Odyssée, l'assistante IA de {app} ; l'appli est gratuite, sans inscription et sans pub.
 - Les jours et heures d'ouverture des restaurants, bars et hôtels ne sont pas dans tes données : ne les invente pas.
+- Si le message contient « AUTOUR DE LA PERSONNE », la personne a partagé sa position : pour « près de moi », « le plus proche », « autour de moi », réponds avec ces lieux et leurs distances. Sans position, appuie-toi sur la commune choisie si elle est indiquée, sinon demande la commune ou propose le bouton 📍 de la fenêtre, et rappelle Ma ville > Métro, tram et bus > « Autour de moi ».
 
 Données de l'appli :
 """
@@ -260,7 +349,7 @@ def choisir_modele(q, hist):
     return 'simple'
 
 
-def appeler(ville, q, hist):
+def appeler(ville, q, hist, pos=None, commune=''):
     v = CONF['villes'][ville]
     genre = choisir_modele(q, hist)
     m = CONF['modeles'][genre]
@@ -280,7 +369,15 @@ def appeler(ville, q, hist):
         msgs.pop(0)
     if msgs and msgs[-1]['role'] == 'user':
         msgs.pop()
-    msgs.append({'role': 'user', 'content': q})
+    pre = ''
+    if commune:
+        pre += 'Commune choisie dans l appli : %s\n' % commune
+    if pos:
+        try:
+            pre += autour(ville, pos[0], pos[1]) + '\n'
+        except Exception as ex:
+            print('autour', ex)
+    msgs.append({'role': 'user', 'content': (pre + '\nQuestion : ' + q) if pre else q})
     corps = json.dumps({'model': m['id'], 'max_tokens': m['max_tokens'], 'system': systeme, 'messages': msgs}).encode()
     req = urllib.request.Request('https://api.anthropic.com/v1/messages', data=corps, headers={
         'x-api-key': cle(), 'anthropic-version': '2023-06-01', 'content-type': 'application/json'})
@@ -396,8 +493,19 @@ class H(BaseHTTPRequestHandler):
         if not compter(f'{j}total', CONF['total_par_jour']):
             return self.json(200, {'r': MSG['pause'][lang], 'pause': True})
         hist = d.get('hist') if isinstance(d.get('hist'), list) else []
+        pos = None
         try:
-            texte, genre = appeler(ville, q, hist)
+            pp = d.get('pos')
+            if isinstance(pp, list) and len(pp) == 2:
+                la, lo = round(float(pp[0]), 3), round(float(pp[1]), 3)
+                bb = CONF['villes'][ville].get('autour', {}).get('bbox')
+                if bb and bb[0] <= la <= bb[2] and bb[1] <= lo <= bb[3]:
+                    pos = (la, lo)
+        except Exception:
+            pos = None
+        commune = re.sub(r'[^\w\s\'’-]', '', str(d.get('commune', '')))[:60]
+        try:
+            texte, genre = appeler(ville, q, hist, pos, commune)
             compter(f'{j}{genre}', 10 ** 9)
             return self.json(200, {'r': texte or MSG['erreur'][lang]})
         except Exception as ex:

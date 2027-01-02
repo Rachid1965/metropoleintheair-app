@@ -10,27 +10,27 @@
     fr: {ment: "Tchat : réponses automatiques de l'intelligence artificielle Claude (Anthropic). Vos questions lui sont transmises pour y répondre ; nous ne les conservons pas. Destiné aux adultes.", b: 'Une question ?', t: 'Demandez-moi', ph: 'Où manger ce soir ? Que faire ce week-end ?', env: 'Envoyer', fer: 'Fermer',
       bon: "Bonjour ! Je connais l'agenda de " + NOM + " et notre sélection de restaurants et d'hôtels. Que cherchez-vous ?",
       att: 'Je réfléchis…', mic: 'Poser la question à voix haute', ec: 'Écouter la réponse', ecm: 'Je vous écoute…',
-      note: "Réponses automatiques d'Odyssée, notre assistante IA, tirées de l'agenda de l'appli : vérifiez les horaires avant de vous déplacer. Nous ne conservons pas vos questions.",
+      note: "Réponses automatiques d'Odyssée, notre assistante IA, tirées de l'agenda de l'appli : vérifiez les horaires avant de vous déplacer. Nous ne conservons ni vos questions ni votre position (📍, seulement si vous l'acceptez).",
       err: 'Connexion impossible. Réessayez dans un instant.', ex: ['Où manger ce soir ?', 'Que faire ce week-end ?', 'Un programme pour 2 jours']},
     en: {ment: 'Chat: automatic answers by the Claude artificial intelligence (Anthropic). Your questions are sent to it to be answered; we do not keep them. Intended for adults.', b: 'Any questions?', t: 'Ask me', ph: 'Where to eat tonight? What to do this weekend?', env: 'Send', fer: 'Close',
       bon: "Hello! I know the " + NOM + " events calendar and our pick of restaurants and hotels. What are you looking for?",
       att: 'Thinking…', mic: 'Ask out loud', ec: 'Listen to the answer', ecm: 'Listening…',
-      note: "Automatic answers by Odyssée, our AI assistant, based on the app's calendar: check times before you go. We don't keep your questions.",
+      note: "Automatic answers by Odyssée, our AI assistant, based on the app's calendar: check times before you go. We keep neither your questions nor your location (📍, only if you agree).",
       err: 'Connection failed. Please try again in a moment.', ex: ['Where to eat tonight?', 'What to do this weekend?', 'A 2-day plan']},
     nl: {ment: 'Chat: automatische antwoorden van de kunstmatige intelligentie Claude (Anthropic). Uw vragen worden daarheen gestuurd om te antwoorden; wij bewaren ze niet. Bedoeld voor volwassenen.', b: 'Een vraag?', t: 'Vraag het mij', ph: 'Waar vanavond eten? Wat te doen dit weekend?', env: 'Verzenden', fer: 'Sluiten',
       bon: "Hallo! Ik ken de agenda van " + NOM + " en onze selectie restaurants en hotels. Wat zoekt u?",
       att: 'Even denken…', mic: 'Stel uw vraag hardop', ec: 'Antwoord beluisteren', ecm: 'Ik luister…',
-      note: 'Automatische antwoorden van Odyssée, onze AI-assistente, op basis van de agenda van de app: controleer de tijden. Wij bewaren uw vragen niet.',
+      note: 'Automatische antwoorden van Odyssée, onze AI-assistente, op basis van de agenda van de app: controleer de tijden. Wij bewaren uw vragen en uw locatie niet (📍, alleen met uw toestemming).',
       err: 'Geen verbinding. Probeer het zo opnieuw.', ex: ['Waar vanavond eten?', 'Wat te doen dit weekend?', 'Een plan voor 2 dagen']},
     de: {ment: 'Chat: automatische Antworten der künstlichen Intelligenz Claude (Anthropic). Ihre Fragen werden dorthin übermittelt; wir speichern sie nicht. Für Erwachsene bestimmt.', b: 'Eine Frage?', t: 'Fragen Sie mich', ph: 'Wo heute Abend essen? Was am Wochenende tun?', env: 'Senden', fer: 'Schließen',
       bon: "Hallo! Ich kenne den Veranstaltungskalender von " + NOM + " und unsere Auswahl an Restaurants und Hotels. Was suchen Sie?",
       att: 'Einen Moment…', mic: 'Frage laut stellen', ec: 'Antwort anhören', ecm: 'Ich höre zu…',
-      note: 'Automatische Antworten von Odyssée, unserer KI-Assistentin, auf Basis des App-Kalenders: Zeiten bitte vorher prüfen. Wir speichern Ihre Fragen nicht.',
+      note: 'Automatische Antworten von Odyssée, unserer KI-Assistentin, auf Basis des App-Kalenders: Zeiten bitte vorher prüfen. Wir speichern weder Ihre Fragen noch Ihren Standort (📍, nur mit Ihrer Zustimmung).',
       err: 'Keine Verbindung. Bitte gleich erneut versuchen.', ex: ['Wo heute Abend essen?', 'Was am Wochenende tun?', 'Ein Plan für 2 Tage']},
     es: {ment: 'Chat: respuestas automáticas de la inteligencia artificial Claude (Anthropic). Sus preguntas se le envían para responderlas; no las guardamos. Destinado a adultos.', b: '¿Una pregunta?', t: 'Pregúnteme', ph: '¿Dónde cenar esta noche? ¿Qué hacer este fin de semana?', env: 'Enviar', fer: 'Cerrar',
       bon: "¡Hola! Conozco la agenda de " + NOM + " y nuestra selección de restaurantes y hoteles. ¿Qué busca?",
       att: 'Pensando…', mic: 'Preguntar en voz alta', ec: 'Escuchar la respuesta', ecm: 'Le escucho…',
-      note: 'Respuestas automáticas de Odyssée, nuestra asistente IA, basadas en la agenda de la app: compruebe los horarios. No guardamos sus preguntas.',
+      note: 'Respuestas automáticas de Odyssée, nuestra asistente IA, basadas en la agenda de la app: compruebe los horarios. No guardamos ni sus preguntas ni su ubicación (📍, solo si lo acepta).',
       err: 'Sin conexión. Inténtelo de nuevo en un momento.', ex: ['¿Dónde cenar esta noche?', '¿Qué hacer este fin de semana?', 'Un plan para 2 días']}
   };
   var VOIX = {fr: 'fr-FR', en: 'en-GB', nl: 'nl-NL', de: 'de-DE', es: 'es-ES'};
@@ -87,14 +87,28 @@
     if (qui === 'a' && window.speechSynthesis) { var b = document.createElement('button'); b.type = 'button'; b.className = 'itc-ec';
       b.textContent = '🔊'; b.title = b.ariaLabel = t('ec'); b.onclick = function () { lire(txt) }; d.appendChild(b) }
     log.appendChild(d); log.scrollTop = log.scrollHeight; return d }
+  /* 2/01/2027 : « près de moi » : la position n'est envoyée qu'avec l'accord de la personne (demande du téléphone), arrondie à ~100 m */
+  var GEO = {fr: ['Utiliser ma position (près de moi)', 'Position partagée : je cherche autour de vous', 'Position non partagée'],
+    en: ['Use my location (near me)', 'Location shared: searching around you', 'Location not shared'],
+    nl: ['Mijn locatie gebruiken (in de buurt)', 'Locatie gedeeld: ik zoek in uw buurt', 'Locatie niet gedeeld'],
+    de: ['Meinen Standort nutzen (in der Nähe)', 'Standort geteilt: ich suche in Ihrer Nähe', 'Standort nicht geteilt'],
+    es: ['Usar mi ubicación (cerca de mí)', 'Ubicación compartida: busco a su alrededor', 'Ubicación no compartida']};
+  var POS = null, PROX = /pr[èe]s d|proche|autour|à côté|a cote|near|nearest|closest|around me|dichtbij|in de buurt|in der n[äa]he|n[äa]chste|cerca|m[áa]s cercan/i;
+  function gx(i) { return (GEO[L()] || GEO.fr)[i] }
+  function position() { return new Promise(function (ok) {
+    if (POS || !navigator.geolocation) return ok(POS);
+    navigator.geolocation.getCurrentPosition(function (p) { POS = [Math.round(p.coords.latitude * 1000) / 1000, Math.round(p.coords.longitude * 1000) / 1000];
+      var g = box.querySelector('.geo'); if (g) { g.classList.add('on'); g.title = g.ariaLabel = gx(1) } ok(POS) },
+      function () { ok(null) }, {enableHighAccuracy: false, timeout: 8000, maximumAge: 300000}) }) }
+  function commune() { try { var A = window.itaL, c = A && A.city; if (c && c.indexOf('t_') !== 0 && A.C && A.C[c]) return A.C[c][0] } catch (e) {} return '' }
   function poser(q) {
     q = (q || '').trim(); if (!q || occupe) return; occupe = true; envoyer.disabled = true;
     var oral = parle; parle = false;
     bulle('u', q); inp.value = ''; var w = bulle('a', t('att')); w.classList.add('itc-att');
     var ex = box.querySelector('.itc-ex'); if (ex) ex.remove();
-    preparer().then(function (df) { DEFI = null;
+    (PROX.test(q) ? position() : Promise.resolve(POS)).then(function () { return preparer() }).then(function (df) { DEFI = null;
       return fetch(API + '/' + VILLE, {method: 'POST', headers: {'Content-Type': 'application/json'},
-        body: JSON.stringify({q: q, lang: L(), hist: HIST.slice(-6), defi: df, piege: box.querySelector('.itc-p').value})}) })
+        body: JSON.stringify({q: q, lang: L(), hist: HIST.slice(-6), defi: df, piege: box.querySelector('.itc-p').value, pos: POS || undefined, commune: commune() || undefined})}) })
       .then(function (r) { return r.json() })
       .then(function (j) { var r = j.r || t('err'); w.remove(); bulle('a', r);
         HIST.push({r: 'u', t: q}, {r: 'a', t: r}); if (oral) lire(r) })
@@ -114,7 +128,7 @@
       + '.itc-ec{position:absolute;right:4px;top:4px;border:0;background:none;font-size:16px;cursor:pointer;padding:2px}'
       + '.itc-ex{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}.itc-ex button{border:1px solid var(--gold2,#009bbd);background:#fff;color:#1d2a3a;border-radius:16px;padding:6px 11px;font:500 13.5px system-ui;cursor:pointer}'
       + '.itc-f{display:flex;gap:6px;padding:10px;border-top:1px solid var(--line,#d6e5eb);background:#fff}.itc-f input.itc-q{flex:1;min-width:0;font:16px system-ui;padding:10px 12px;border:1px solid #c9d6dc;border-radius:22px}'
-      + '.itc-f button{border:0;border-radius:50%;width:42px;height:42px;font-size:18px;cursor:pointer;background:var(--navy,#16414d);color:#fff}.itc-f button.mic{background:var(--gold,#ffda6f);color:#1d2a3a}.itc-f button.mic.on{animation:itcPul 1s infinite}'
+      + '.itc-f button{border:0;border-radius:50%;width:42px;height:42px;font-size:18px;cursor:pointer;background:var(--navy,#16414d);color:#fff}.itc-f button.mic{background:var(--gold,#ffda6f);color:#1d2a3a}.itc-f button.geo{background:#eef3f5;color:#1d2a3a}.itc-f button.geo.on{background:#2e7d32;color:#fff}.itc-f button.mic.on{animation:itcPul 1s infinite}'
       + '.itc-f button:disabled{opacity:.5}.itc-n{font-size:11.5px;color:#5a6b73;padding:0 12px 8px;background:#fff}.itc-p{position:absolute;left:-9999px;width:1px;height:1px}'
       + '@keyframes itcPul{50%{box-shadow:0 0 0 6px rgba(255,218,111,.5)}}@media(prefers-reduced-motion:reduce){.itc-f button.mic.on{animation:none}}';
     document.head.appendChild(s) }
@@ -128,12 +142,14 @@
     box.innerHTML = '<header><span aria-hidden="true">💬</span><b></b><button type="button" class="x">✕</button></header>'
       + '<div class="itc-log" aria-live="polite"></div><div class="itc-n"></div>'
       + '<form class="itc-f"><input class="itc-p" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">'
-      + '<input class="itc-q" maxlength="600" autocomplete="off" enterkeyhint="send"><button type="button" class="mic">🎤</button><button type="submit" class="go">➤</button></form>';
+      + '<input class="itc-q" maxlength="600" autocomplete="off" enterkeyhint="send"><button type="button" class="geo">📍</button><button type="button" class="mic">🎤</button><button type="submit" class="go">➤</button></form>';
     document.body.appendChild(b); document.body.appendChild(box);
     log = box.querySelector('.itc-log'); inp = box.querySelector('.itc-q'); envoyer = box.querySelector('.go'); micB = box.querySelector('.mic');
+    var geoB = box.querySelector('.geo'); if (!navigator.geolocation) geoB.style.display = 'none';
+    geoB.onclick = function () { if (POS) { POS = null; geoB.classList.remove('on'); geoB.title = geoB.ariaLabel = gx(0); return } position().then(function (p) { if (!p) { geoB.title = geoB.ariaLabel = gx(2) } }) };
     function textes() { box.querySelector('header b').textContent = t('t'); box.querySelector('.x').title = box.querySelector('.x').ariaLabel = t('fer');
       box.querySelector('.itc-n').textContent = t('note'); inp.placeholder = t('ph'); envoyer.title = envoyer.ariaLabel = t('env');
-      micB.title = micB.ariaLabel = t('mic'); b.querySelector('.l').textContent = t('b') }
+      micB.title = micB.ariaLabel = t('mic'); geoB.title = geoB.ariaLabel = POS ? gx(1) : gx(0); b.querySelector('.l').textContent = t('b') }
     var premier = true;
     b.onclick = function () { textes(); box.classList.add('on'); b.style.display = 'none'; preparer();
       if (premier) { premier = false; bulle('a', t('bon')); var ex = document.createElement('div'); ex.className = 'itc-ex';

@@ -200,7 +200,7 @@ p = rep(p, "function renderEat(){document.getElementById('eat').innerHTML=Object
 # 2/01/2027 (Christophe) : le drapeau change seulement la langue ; l'écran « Bienvenue » ne revient plus si on l'a déjà vu (passé ou rempli)
 p = rep(p, 'if((!prof&&!seen)||(QL&&!prof))setTimeout(()=>openOB(0),500);', 'if(!prof&&!seen)setTimeout(()=>openOB(0),500);')
 p = rep(p, '<script src="natif.js" defer></script>', f'<script src="natif.js?v={vf("natif.js")}" defer></script>')
-p = rep(p, '</body>', '<script src="https://app.metropoleintheair.com/data/tchat/tchat.js?v=6" data-ville="lille" data-nom="la métropole lilloise" defer></script></body>')
+p = rep(p, '</body>', '<script src="https://app.metropoleintheair.com/data/tchat/tchat.js?v=7" data-ville="lille" data-nom="la métropole lilloise" defer></script></body>')
 for f in ('guide-data.js', 'haut.js', 'recherche_haut.js', 'recherche_tout.js', 'jour_nuit.js', 'jour_ville.js'):  # numéro de version : un fichier modifié n'est jamais repris du cache
     p = rep(p, f'src="{f}"', f'src="{f}?v={hashlib.sha1((O / f).read_bytes()).hexdigest()[:8]}"')
 p = rep(p, 'data-site="2" data-nom="metropole" data-guide="villes"', 'data-site="3" data-nom="lille" data-guide="lille"')  # mesure Matomo : site propre à Lille
