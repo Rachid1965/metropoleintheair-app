@@ -112,3 +112,11 @@ var last='';setInterval(function(){var c=cur();if(c===last)return;last=c;var S=w
   var keep=(!c||c.indexOf('t_')===0)?ALL:ALL.filter(function(e){var k=cle(e.com);return k&&(k===c||(window.itaNear&&window.itaNear(k)))}).sort(function(a,b){return (cle(b.com)===c)-(cle(a.com)===c)||String(a.d).localeCompare(String(b.d))});
   E.length=0;[].push.apply(E,keep);
   var d=document.getElementById('durable');if(d)try{d.dispatchEvent(new Event('toggle'))}catch(e){}},500)})();
+/* 2/01/2027 (Christophe) : texte de Géolocalisation selon la sélection (métropole, territoire ou ville) */
+(function(){var T={fr:['Les lieux des 30 prochains jours dans la métropole.','Les lieux des 30 prochains jours dans le ','Les lieux des 30 prochains jours à ',' et autour.',' Touchez un point pour voir ce qui s\'y passe.'],
+en:['Venues for the next 30 days across the metropolis.','Venues for the next 30 days in ','Venues for the next 30 days in ',' and nearby.',' Tap a dot to see what\'s on there.'],
+nl:['Locaties van de komende 30 dagen in de metropool.','Locaties van de komende 30 dagen in ','Locaties van de komende 30 dagen in ',' en omgeving.',' Tik op een punt om te zien wat er gebeurt.'],
+de:['Orte der nächsten 30 Tage in der Metropole.','Orte der nächsten 30 Tage im ','Orte der nächsten 30 Tage in ',' und Umgebung.',' Tippen Sie auf einen Punkt, um zu sehen, was dort los ist.'],
+es:['Lugares de los próximos 30 días en la metrópolis.','Lugares de los próximos 30 días en el ','Lugares de los próximos 30 días en ',' y alrededores.',' Toque un punto para ver qué pasa allí.']};
+ setInterval(function(){var A=window.itaL,p=document.querySelector('#carte .lead');if(!A||!p)return;var l=String(document.documentElement.lang||'fr').slice(0,2);if(!T[l])l='fr';var t=T[l],c=A.city||'',TER=window.itaTER||{},s;
+  if(!c)s=t[0];else if(TER[c])s=t[1]+TER[c].n+'.';else s=t[2]+(A.C&&A.C[c]?A.C[c][0]:c)+t[3];s+=t[4];if(p.textContent!==s){p.textContent=s;p.setAttribute('translate','no')}},500)})();
