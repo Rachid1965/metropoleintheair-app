@@ -580,7 +580,7 @@ cb.innerHTML=vs.map(v=>`<button type="button" aria-pressed="false" disabled>${es
 document.getElementById('soonT').textContent=LANG==='en'?'No edition yet for '+T(n):LANG==='nl'?'Nog geen editie voor '+T(n):LANG==='de'?'Noch keine Ausgabe für '+T(n):LANG==='es'?'Aún no hay edición para '+T(n):'Pas encore d\u2019édition pour '+(/^Métropole/.test(n)?'la '+n:m==='kortrijk'?'la région de Courtrai':n);
 document.getElementById('soonP').textContent=vs.length?T('Les villes ci-dessus seront couvertes quand l\u2019édition ouvrira. Laissez votre e-mail pour être prévenu.'):T("Inscrivez-vous pour être prévenu de l’ouverture de cette édition.");
 document.getElementById('wlok').hidden=true}
-mets.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(MT[b.dataset.m]&&MT[b.dataset.m][2]){e.stopImmediatePropagation();PMG(b.dataset.m);return}setMetro(b.dataset.m)});
+mets.addEventListener('click',e=>{const b=e.target.closest('button[data-m]');if(!b)return;if(MT[b.dataset.m]&&MT[b.dataset.m][2]){e.stopImmediatePropagation();PMG(b.dataset.m);return}setMetro(b.dataset.m)});
 document.getElementById('wl').addEventListener('submit',e=>{e.preventDefault();PMG(metro)});
 svg.addEventListener('click',e=>{const t=e.target.closest('[data-p],[data-r],[data-c]');if(!t)return;if(t.dataset.p)pinPlace(t.dataset.p);else if(t.dataset.r)pinResto(t.dataset.r);else setCity(t.dataset.c)});
 // 17/12 : raccourcis « Ce soir / Demain / Ce week-end / Autour de moi » et filtre « Sans barrière de langue »
