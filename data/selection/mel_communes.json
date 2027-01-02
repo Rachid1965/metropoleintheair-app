@@ -716,6 +716,18 @@
     "nl": "Boerderijherberg: streekkeuken uit het Noorden in een landelijk kader.",
     "de": "Bauernhof-Gasthaus: regionale Küche des Nordens in ländlichem Rahmen.",
     "es": "Granja-posada: cocina del terruño del Norte en un entorno campestre."
+   },
+   {
+    "type": "resto",
+    "n": "La Petite Auberge",
+    "a": "rue de Quesnoy",
+    "lat": 50.6890601,
+    "lon": 3.0567857,
+    "fr": "Auberge chaleureuse : cuisine française, raclettes et fondues savoyardes.",
+    "en": "Cosy inn: French cooking, raclette and Savoy fondue.",
+    "nl": "Gezellige herberg: Franse keuken, raclette en Savoyaardse fondue.",
+    "de": "Gemütliches Gasthaus: französische Küche, Raclette und Savoyer Fondue.",
+    "es": "Posada acogedora: cocina francesa, raclette y fondue saboyana."
    }
   ],
   "neuvilleenferrain": [
