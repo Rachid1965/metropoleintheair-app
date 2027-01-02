@@ -683,6 +683,18 @@
   "wambrechies": [
    {
     "type": "resto",
+    "n": "Balsamique",
+    "a": "place du Général-de-Gaulle",
+    "lat": 50.6874523,
+    "lon": 3.052896,
+    "fr": "Table du chef Benjamin Bajeux sur la grand-place : cuisine gastronomique de produits locaux, saluée par le Gault&Millau.",
+    "en": "Chef Benjamin Bajeux's restaurant on the main square: fine dining with local produce, praised by Gault&Millau.",
+    "nl": "Restaurant van chef Benjamin Bajeux aan de Grote Markt: gastronomische keuken met lokale producten, geprezen door Gault&Millau.",
+    "de": "Restaurant von Küchenchef Benjamin Bajeux am Hauptplatz: Gourmetküche mit regionalen Produkten, von Gault&Millau gelobt.",
+    "es": "Restaurante del chef Benjamin Bajeux en la plaza mayor: cocina gastronómica de producto local, elogiada por Gault&Millau."
+   },
+   {
+    "type": "resto",
     "n": "Le Borsalino",
     "a": "rue Séré-de-Rivières",
     "lat": 50.693079,
