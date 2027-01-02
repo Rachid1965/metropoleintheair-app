@@ -92,3 +92,11 @@ var last='';setInterval(function(){var c=cur();if(c===last)return;last=c;var S=w
 /* 2/01/2027 (Christophe) : « Ma ville » et « Environnement » dépendent d'une ville ; sans commune choisie (métropole ou territoire), on ne les montre pas */
 (function(){var s=document.createElement('style');s.textContent='.nvHide{display:none!important}';document.head.appendChild(s);
  setInterval(function(){var A=window.itaL;if(!A)return;var c=A.city||'',sans=!c||c.indexOf('t_')===0;['maville-w','durable-w'].forEach(function(id){var e=document.getElementById(id);if(e&&e.classList.contains('nvHide')!==sans)e.classList.toggle('nvHide',sans)})},400)})();
+/* 2/01/2027 (Christophe) : dans « Environnement », chaque rubrique (air, déchets, sorties nature…) devient un menu déroulant */
+(function(){var OUV={},s=document.createElement('style');
+ s.textContent='#duB .du.acc>h4{cursor:pointer;display:flex;align-items:center;gap:8px;margin:0!important;padding:12px 4px;min-height:44px;user-select:none}#duB .du.acc>h4::after{content:"";margin-left:auto;width:9px;height:9px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);transition:transform .2s;flex:none;margin-right:6px}#duB .du.acc.ouv>h4::after{transform:rotate(-135deg)}#duB .du.acc:not(.ouv)>:not(h4){display:none!important}#duB .du.acc>h4:focus-visible{outline:3px solid #e9c46a;outline-offset:2px}';
+ document.head.appendChild(s);
+ function prep(){[].forEach.call(document.querySelectorAll('#duB .du'),function(d){var h=d.querySelector(':scope>h4');if(!h||d.classList.contains('acc'))return;var k=h.textContent.trim();d.classList.add('acc');if(OUV[k])d.classList.add('ouv');h.setAttribute('role','button');h.tabIndex=0;h.setAttribute('aria-expanded',String(!!OUV[k]));
+  function t(){var o=d.classList.toggle('ouv');OUV[k]=o;h.setAttribute('aria-expanded',String(o))}
+  h.addEventListener('click',t);h.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}})})}
+ setInterval(prep,400)})();
