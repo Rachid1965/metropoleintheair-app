@@ -1,39 +1,6 @@
 {
-"maj": "2027-01-01T19:23+00:00",
+"maj": "2027-01-02T07:32+00:00",
 "events": [
-{
-"d": "2027-01-01",
-"h": "14:00",
-"t": "Resolution Run",
-"k": "bm_patterson",
-"lieu": "Patterson Park",
-"ll": null,
-"type": "sport",
-"fam": 0,
-"fin": ""
-},
-{
-"d": "2027-01-01",
-"h": "18:00",
-"t": "Kevin Ross",
-"k": "bm_keystone",
-"lieu": "Keystone Korner Baltimore",
-"ll": null,
-"type": "spec",
-"fam": 0,
-"fin": ""
-},
-{
-"d": "2027-01-01",
-"h": "18:00",
-"t": "R&B Soul Pioneer Glenn Jones",
-"k": "bm_keystone",
-"lieu": "Keystone Korner Baltimore",
-"ll": null,
-"type": "spec",
-"fam": 0,
-"fin": ""
-},
 {
 "d": "2027-01-02",
 "h": "10:00",
@@ -3549,6 +3516,64 @@
 -76.619669
 ],
 "type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-04-02",
+"h": "08:30",
+"t": "Spring Break Camp 2027",
+"k": null,
+"lieu": "Creative Alliance",
+"ll": [
+39.286757,
+-76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-04-02",
+"h": "10:00",
+"t": "Conservation Window",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-04-02",
+"h": "10:00",
+"t": "Spring Art Break",
+"k": "bm_walters",
+"lieu": "The Walters Art Museum",
+"ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-04-02",
+"h": "19:05",
+"t": "Baseball : Orioles – Detroit Tigers",
+"k": "bm_camden",
+"lieu": "Oriole Park at Camden Yards",
+"ll": null,
+"type": "sport",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-04-02",
+"h": "20:00",
+"t": "Calvin Harris – Baltimore, MD – 2027 North American Tour",
+"k": "bm_cfg",
+"lieu": "CFG Bank Arena",
+"ll": null,
+"type": "atel",
 "fam": 0,
 "fin": ""
 }
