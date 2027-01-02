@@ -133,6 +133,8 @@ p = p.replace("K.filter(k=>!city||IN(cityOf(k[1]),city))", "K.filter(k=>!city||I
 p = rep(p, "X.filter(x=>!city||IN(cityOf(x[1]),city))", "X.filter(x=>!city||INN(cityOf(x[1]),city))")
 # 2/01/2027 (Christophe : « je repasse en Jour, 3 rubriques disparaissent ») : un clic sur une tuile Jour/Nuit (sans data-m) ne change plus la métropole (setMetro(undefined))
 p = rep(p, "mets.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;", "mets.addEventListener('click',e=>{const b=e.target.closest('button[data-m]');if(!b)return;")
+# 2/01/2027 (Christophe : « à Annœullin, les restos sont ceux de Lille ») : « Où manger » utilise la sélection des 95 communes (G.R), pas la liste de la semaine du guide
+p = rep(p, '</head>', '<script>window.itaVAD_R=1</script></head>')
 # 1/01/2027 (Christophe : « au niveau de Dunkerque ») : Ma ville, Ma ville durable, profils Habitant / Touriste / Noctambule, Odyssée, notifications Android.
 # Fichiers propres à lille/ (maville.js, profils.js, evs.js, natif.js), gardés tels quels ; ce script ne fait que les brancher dans la page.
 vf = lambda f: hashlib.sha1((O / f).read_bytes()).hexdigest()[:8]

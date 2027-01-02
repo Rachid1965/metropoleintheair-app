@@ -30,7 +30,7 @@ function comm(){var d=data(S.m)||{};return S.m==='lille'||!!(d.meta&&d.meta.comm
 /* adresses de la rubrique : {n,a,t,la,lo,ap (position du quartier seulement),q,s} */
 function liste(id){var d=data(S.m),C=d&&d.C||{},k=2+LI.indexOf(L),out=[],src=null;
  function add(q,r,txt,la,lo,site,co){if(!C[q])return;var ok=typeof la==='number'&&typeof lo==='number';out.push({n:r[0],a:r[1],t:txt,la:ok?la:C[q][1],lo:ok?lo:C[q][2],ap:!ok,q:q,s:site,co:co})}
- if(id==='dodo')src=HOT&&HOT[S.m];else{src=RS&&RS[S.m];var i=ISO();if(src&&src.suivante&&i>=src.suivante.du)src=src.suivante;if(src&&(src.au<i||src.apercu))src=null}
+ if(id==='dodo')src=HOT&&HOT[S.m];else{src=RS&&RS[S.m];var i=ISO();if(src&&src.suivante&&i>=src.suivante.du)src=src.suivante;if(src&&(src.au<i||src.apercu))src=null;if(window.itaVAD_R)src=null}
  if(src)Object.keys(C).forEach(function(q){(src.C[q]||[]).forEach(function(r){add(q,r,r[k]||r[2],r[7],r[8],r[9],r[10])})});
  else if(id==='eat')Object.keys(d&&d.R||{}).forEach(function(q){d.R[q].forEach(function(r){add(q,r,TT(r[2]),r[3],r[4])})});
  return out}
