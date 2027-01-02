@@ -166,6 +166,9 @@ try:
 except Exception as _e:
     print('fiche Odyssée non refaite :', _e)
 
+# 2/01/2027 (Christophe : l'italien de Seclin menait à Mouvaux) : « Y aller » d'un restaurant vise ses coordonnées exactes quand on les a
+p = rep(p, "gmap(r[0]+', '+r[1].replace(/\\s*\\(.*\\)$/,'')+', '+townOf(k)+', '+CTRY[metro])", "(typeof r[3]==='number'&&typeof r[4]==='number'?gmap(r[3].toFixed(6)+','+r[4].toFixed(6)):gmap(r[0]+', '+r[1].replace(/\\s*\\(.*\\)$/,'')+', '+townOf(k)+', '+CTRY[metro]))", 2)
+
 # 2/01/2027 (Christophe : « le bas de page doit ressembler à celui de Dunkerque, sans données sensibles, le strict nécessaire »)
 import re as _re
 _FT = """<footer id="ftLil" style="padding-bottom:calc(8px + env(safe-area-inset-bottom))">
