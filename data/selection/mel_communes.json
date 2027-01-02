@@ -1267,6 +1267,20 @@
     "de": "Nordfranzösisches Estaminet im Herzen des Dorfes: regionale Gerichte und gesellige Atmosphäre.",
     "es": "Estaminet del Norte en el corazón del pueblo: platos del terruño y ambiente acogedor."
    }
+  ],
+  "annoeullin": [
+   {
+    "type": "resto",
+    "n": "Au Saint-Hubert",
+    "a": "165 rue de Don",
+    "lat": 50.53787,
+    "lon": 2.922485,
+    "fr": "Cuisine française à l'ardoise, avec des produits frais ; surtout le midi",
+    "en": "French cooking from a blackboard menu, with fresh produce; mainly lunchtime",
+    "nl": "Franse keuken met verse producten, kaart op het krijtbord; vooral 's middags",
+    "de": "Französische Küche mit frischen Produkten von der Tafel; vor allem mittags",
+    "es": "Cocina francesa de pizarra con productos frescos; sobre todo al mediodía"
+   }
   ]
  },
  "communes_sans_adresse": {
