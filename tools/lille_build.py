@@ -60,8 +60,8 @@ G['DS'] = {}; G['ST'] = {'lille': G['ST'].get('lille', {'p': {}, 'r': {}})}
 # --- scripts du guide, copiés et adaptés
 h = lire('data/guide/recherche_haut.js')
 h = rep(h, '\n mf(mets);\n', '\n')
-h = rep(h, "var u='https://app.metropoleintheair.com/'+", "var u='https://app.metropoleintheair.com/lille/'+")
-h = rep(h, "title:'MetropoleInTheAir'", "title:'MetropoleInTheAir-Lille'")
+# 2/01/2027 : le lien et le texte de partage viennent de window.ITA_PARTAGE (lille.metropoleintheair.com + slogan)
+# (titre de partage : window.ITA_PARTAGE)
 (O / 'recherche_haut.js').write_text(h, encoding='utf-8')
 t = lire('data/guide/recherche_tout.js')
 t = rep(t, 'if(window.itaTOUT)return;', 'if(window.itaTOUT)return;var IN=function(k,c){return k===c||!!(window.itaTER[c]&&window.itaTER[c].k.indexOf(k)>=0)};')
@@ -200,6 +200,8 @@ p = rep(p, "function renderEat(){document.getElementById('eat').innerHTML=Object
 # 2/01/2027 (Christophe) : le drapeau change seulement la langue ; l'écran « Bienvenue » ne revient plus si on l'a déjà vu (passé ou rempli)
 p = rep(p, 'if((!prof&&!seen)||(QL&&!prof))setTimeout(()=>openOB(0),500);', 'if(!prof&&!seen)setTimeout(()=>openOB(0),500);')
 p = rep(p, '<script src="natif.js" defer></script>', f'<script src="natif.js?v={vf("natif.js")}" defer></script>')
+# 2/01/2027 (Christophe) : « Partagez l'application » envoie le lien de l'appli Lille et son slogan (pas le guide général)
+p = rep(p, '</head>', '<script>window.ITA_PARTAGE={url:"https://lille.metropoleintheair.com/",titre:"MetropoleInTheAir-Lille",texte:{fr:"Toute Votre Commune, Toute La Métropole… dans Votre Poche : Sorties, Services, Transports en Direct… et Pas Que !",en:"All Your Town, The Whole Metropolis… in Your Pocket: Outings, Services, Live Transport… and More!",nl:"Heel Uw Gemeente, De Hele Metropool… in Uw Zak: Uitjes, Diensten, Live Vervoer… en Meer!",de:"Ihre Ganze Gemeinde, Die Ganze Metropole… in Ihrer Tasche: Ausgehen, Dienste, Verkehr Live… und Mehr!",es:"Todo Su Municipio, Toda La Metrópolis… en Su Bolsillo: Salidas, Servicios, Transporte en Directo… ¡y Más!"}}</script></head>')
 p = rep(p, '</body>', '<script src="https://app.metropoleintheair.com/data/tchat/tchat.js?v=7" data-ville="lille" data-nom="la métropole lilloise" defer></script></body>')
 for f in ('guide-data.js', 'haut.js', 'recherche_haut.js', 'recherche_tout.js', 'jour_nuit.js', 'jour_ville.js'):  # numéro de version : un fichier modifié n'est jamais repris du cache
     p = rep(p, f'src="{f}"', f'src="{f}?v={hashlib.sha1((O / f).read_bytes()).hexdigest()[:8]}"')
