@@ -14,7 +14,7 @@ var $=function(i){return document.getElementById(i)};
 // pastille sous la flèche de chaque carte (Christophe, 22/12/2026) : lieux du plan, rendez-vous de l'agenda, événements en cours, adresses des sélections ; « Sport et loisirs » remplit la sienne
 function nb(i){var o;if(i==='carte')return document.querySelectorAll('#carte path.leaflet-interactive[fill="#e9c46a"]').length;
  if(i==='agenda')return document.querySelectorAll('#days li').length;
- if(i==='expos')return document.querySelectorAll('#cont li').length+($('ex')?$('ex').children.length:0);
+ if(i==='expos')return document.querySelectorAll('#cont li').length+($('ex')?[].filter.call($('ex').children,function(e){return e.tagName!=='P'}).length:0); /* 2/01/2027 : le message « Pas d'exposition… » ne compte pas */
  if(i==='manger'||i==='dormir'){var vb=document.querySelector((i==='manger'?'#vad-eat':'#vad-dodo')+' .vadi b'),vm=vb&&/^(\d+)/.exec(vb.textContent.replace(/\s/g,''));if(vm)return +vm[1];o=document.querySelector((i==='manger'?'#vad-eat':'#vad-dodo')+' option[value="*"]');o=o&&/\((\d+)\)\s*$/.exec(o.textContent);return o?+o[1]:-1}return -1}
 function pastille(b,i){if(i==='sport')return;var n=nb(i),p=b.querySelector('.itaN');if(n<0){if(p)p.remove();return}
  var t=n.toLocaleString({fr:'fr-FR',en:'en-GB',nl:'nl-NL',de:'de-DE',es:'es-ES'}[lg()]);
