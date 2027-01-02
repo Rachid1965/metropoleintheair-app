@@ -796,6 +796,18 @@
     "nl": "Noordelijke streekkeuken in een gezellig estaminet.",
     "de": "Regionale Küche des Nordens in einem geselligen Estaminet.",
     "es": "Cocina regional del Norte en un estaminet acogedor."
+   },
+   {
+    "type": "resto",
+    "n": "La Vignette",
+    "a": "rue de Wattines",
+    "lat": 50.7469515,
+    "lon": 3.0866861,
+    "fr": "Cuisine française traditionnelle et plats du Nord dans une ambiance conviviale.",
+    "en": "Traditional French cooking and Nord dishes in a friendly atmosphere.",
+    "nl": "Traditionele Franse keuken en Noordelijke gerechten in een gezellige sfeer.",
+    "de": "Traditionelle französische Küche und nordfranzösische Gerichte in geselliger Atmosphäre.",
+    "es": "Cocina francesa tradicional y platos del Norte en un ambiente acogedor."
    }
   ],
   "bondues": [
