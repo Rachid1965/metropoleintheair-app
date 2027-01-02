@@ -122,3 +122,32 @@ es:['Lugares de los próximos 30 días en la metrópolis.','Lugares de los próx
   if(!c)s=t[0];else if(TER[c]){var n=TER[c].n,pre=t[1];if(/^Couronne/.test(n))pre=pre.replace(/dans le $/,'dans la ').replace(/en el $/,'en la ').replace(/im $/,'in der ');s=pre+n+'.'}else s=t[2]+(A.C&&A.C[c]?A.C[c][0]:c)+t[3];s+=t[4];if(p.textContent!==s){p.textContent=s;p.setAttribute('translate','no')}},500)})();
 /* 2/01/2027 (Christophe) : Démarches, « Ouvrir le site officiel » : icône plus petite, qui ne mord plus sur le texte */
 (function(){var s=document.createElement('style');s.textContent='#maville .mvL a>span:first-child{flex:0 0 24px!important;width:24px!important;font-size:17px!important;line-height:1.2!important;text-align:center;overflow:hidden}#maville .mvL a>span+span{flex:1 1 auto!important;min-width:0!important;overflow-wrap:anywhere}';document.head.appendChild(s)})();
+/* 2/01/2027 (Christophe : « oui ») : accessibilité, 5 points du premier contrôle RGAA
+   1. contraste des tuiles Le jour / La nuit ; 2. titre principal lisible par le lecteur d'écran ; 3. zone « contenu principal » et lien d'évitement ;
+   4. emojis et « ✦ » muets pour le lecteur d'écran ; 5. carte : renvoi vers l'Agenda, qui donne les mêmes rendez-vous en liste. */
+(function(){
+ var s=document.createElement('style');
+ s.textContent='#jn .t[aria-pressed=true] .l,#jn .t[aria-pressed=true] .c{color:#3d3420!important}#jn .t[aria-pressed=false] .l,#jn .t[aria-pressed=false] .c{color:#d3d8e2!important}'+
+  'html header.top h1,.itaSr{display:block!important;position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important;border:0!important}'+
+  '#itaSkip{position:absolute;left:8px;top:-60px;z-index:100000;background:#e9c46a;color:#0b1d3a;font:700 15px system-ui,sans-serif;padding:10px 14px;border-radius:10px;text-decoration:none}#itaSkip:focus{top:8px}';
+ document.head.appendChild(s);
+ var L=function(){var l=String(document.documentElement.lang||'fr').slice(0,2);return ['fr','en','nl','de','es'].indexOf(l)>=0?l:'fr'};
+ var SK={fr:'Aller au contenu',en:'Skip to content',nl:'Naar de inhoud',de:'Zum Inhalt',es:'Ir al contenido'};
+ var CA={fr:'Carte visuelle des lieux. Les mêmes rendez-vous sont listés dans la rubrique L’Agenda.',en:'Visual map of venues. The same events are listed in the Events section.',nl:'Visuele kaart van de locaties. Dezelfde activiteiten staan in de Agenda.',de:'Visuelle Karte der Orte. Dieselben Termine stehen im Kalender.',es:'Mapa visual de los lugares. Los mismos eventos figuran en la Agenda.'};
+ var EMO=/^[\s\u2600-\u27BF\uD83C-\uDBFF\uDC00-\uDFFF\uFE0F\u200D\u2728\u2726]+/;
+ function muet(el){ // le premier caractère décoratif (emoji, ✦) d'un titre ou d'un bouton passe dans un <span aria-hidden>
+  if(!el||el.dataset.mu)return;var n=el.firstChild;while(n&&n.nodeType===3&&!n.textContent.trim())n=n.nextSibling;
+  if(n&&n.nodeType===3){var m=EMO.exec(n.textContent);if(m&&m[0].trim()){var sp=document.createElement('span');sp.setAttribute('aria-hidden','true');sp.textContent=m[0];n.textContent=n.textContent.slice(m[0].length);el.insertBefore(sp,n)}}
+  else if(n&&n.nodeType===1&&!n.hasAttribute('aria-hidden')&&EMO.test(n.textContent)&&!n.textContent.replace(EMO,'').trim())n.setAttribute('aria-hidden','true');
+  el.dataset.mu=1}
+ function go(){
+  var h=document.querySelector('header.top h1');if(h&&!h.dataset.sr){h.dataset.sr=1;h.textContent='MetropoleInTheAir-Lille'}
+  var r=document.getElementById('recherche'),b=document.getElementById('itaBas');
+  if(r&&b){var m=r;while(m&&!m.contains(b))m=m.parentElement;if(m&&m!==document.body&&!m.getAttribute('role')){m.setAttribute('role','main');m.id=m.id||'contenu'}}
+  var c=document.querySelector('[role=main]');
+  if(c&&!document.getElementById('itaSkip')){var a=document.createElement('a');a.id='itaSkip';a.href='#'+c.id;document.body.insertBefore(a,document.body.firstChild);a.addEventListener('click',function(e){e.preventDefault();c.setAttribute('tabindex','-1');c.focus()})}
+  var k=document.getElementById('itaSkip');if(k&&k.textContent!==SK[L()])k.textContent=SK[L()];
+  [].forEach.call(document.querySelectorAll('h2 button > span:first-child,#maville h3,#maville h4,#durable h4,#maville .mvT button > span:first-child,#odr-app,.mvL a > span:first-child'),muet);
+  var mp=document.querySelector('#carte .mp');if(mp){var p=document.getElementById('itaCarteSr');if(!p){p=document.createElement('p');p.id='itaCarteSr';p.className='itaSr';mp.parentNode.insertBefore(p,mp)}if(p.textContent!==CA[L()])p.textContent=CA[L()]}
+ }
+ go();setInterval(go,1000)})();
