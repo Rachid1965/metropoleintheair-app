@@ -77,24 +77,6 @@
     "fin": "2099-12-31"
   },
   {
-    "d": "2026-12-30",
-    "h": "",
-    "t": "Ciné Bambino : « Le rêve de Daisy »",
-    "en": "Ciné Bambino: “Daisy's Dream”",
-    "nl": "Ciné Bambino: “De droom van Daisy”",
-    "de": "Ciné Bambino: „Daisys Traum“",
-    "es": "Ciné Bambino: «El sueño de Daisy»",
-    "lieu": "L'Atelier Média, place de la Gare, Carvin",
-    "commune": "Carvin",
-    "key": "carvin",
-    "lat": 50.49141,
-    "lng": 2.95317,
-    "type": "cine",
-    "prix": "",
-    "enfants": true,
-    "source": "sortir.carvin.fr"
-  },
-  {
     "d": "2026-12-31",
     "h": "19:00",
     "t": "Réveillon de la Saint-Sylvestre (19 h – 3 h), sur inscription avant le 19 décembre",
