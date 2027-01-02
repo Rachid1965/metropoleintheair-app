@@ -286,5 +286,23 @@
   "prix": "dès 11 €",
   "enfants": true,
   "source": "montauban-tourisme.com"
+ },
+ {
+  "d": "2027-01-22",
+  "h": "19:00",
+  "t": "Les P'tits RDV du théâtre : Cabaret de sombras y de flores",
+  "en": "Little theatre events: Cabaret of shadows and flowers",
+  "nl": "Kleine theateravonden: Cabaret van schaduwen en bloemen",
+  "de": "Kleine Theaterabende: Kabarett der Schatten und Blumen",
+  "es": "Pequeñas citas del teatro: Cabaret de sombras y de flores",
+  "lieu": "Théâtre Olympe de Gouges, 4 place Lefranc de Pompignan",
+  "commune": "Montauban",
+  "key": "montauban",
+  "lat": 44.019273,
+  "lng": 1.353625,
+  "type": "spec",
+  "prix": "10 €",
+  "enfants": false,
+  "source": "montauban-tourisme.com"
  }
 ]
