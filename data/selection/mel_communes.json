@@ -507,6 +507,18 @@
   "mouvaux": [
    {
     "type": "resto",
+    "n": "Home Made",
+    "a": "rue de Londres",
+    "lat": 50.7024937,
+    "lon": 3.1350072,
+    "fr": "Bistrot convivial de cuisine du Nord et de plats français faits maison.",
+    "en": "Friendly bistro serving Nord cooking and home-made French dishes.",
+    "nl": "Gezellige bistro met Noordelijke keuken en huisgemaakte Franse gerechten.",
+    "de": "Geselliges Bistro mit nordfranzösischer Küche und hausgemachten französischen Gerichten.",
+    "es": "Bistró acogedor de cocina del Norte y platos franceses caseros."
+   },
+   {
+    "type": "resto",
     "n": "Dolce Ristorante",
     "a": "rue Franklin-Roosevelt",
     "lat": 50.701688,
