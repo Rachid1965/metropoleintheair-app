@@ -1,0 +1,42 @@
+{
+ "alertes": [],
+ "sondages": [],
+ "actus": [
+  {
+   "date": "2026-12-31",
+   "titre": "Play In Challenger : le grand rendez-vous du tennis fait son retour !",
+   "texte": "",
+   "lien": "https://www.lillemetropole.fr/actualites/play-challenger-le-grand-rendez-vous-du-tennis-fait-son-retour",
+   "source": "lillemetropole.fr"
+  },
+  {
+   "date": "2026-12-31",
+   "titre": "La Métropole Européenne de Lille vous souhaite une bonne année 2027 !",
+   "texte": "",
+   "lien": "https://www.lillemetropole.fr/actualites/la-metropole-europeenne-de-lille-vous-souhaite-une-bonne-annee-2027",
+   "source": "lillemetropole.fr"
+  },
+  {
+   "date": "2026-12-30",
+   "titre": "Top départ pour Séries Mania !",
+   "texte": "",
+   "lien": "https://www.lillemetropole.fr/actualites/top-depart-pour-series-mania",
+   "source": "lillemetropole.fr"
+  },
+  {
+   "date": "2026-12-28",
+   "titre": "Tennis de table : le WTT Contender débarque à Lille !",
+   "texte": "",
+   "lien": "https://www.lillemetropole.fr/actualites/tennis-de-table-le-wtt-contender-debarque-lille",
+   "source": "lillemetropole.fr"
+  },
+  {
+   "date": "2026-12-28",
+   "titre": "Chauffage au bois : de nouvelles règles pour améliorer la qualité de l’air",
+   "texte": "",
+   "lien": "https://www.lillemetropole.fr/actualites/chauffage-au-bois-de-nouvelles-regles-pour-ameliorer-la-qualite-de-lair",
+   "source": "lillemetropole.fr"
+  }
+ ],
+ "maj": "2027-01-02"
+}

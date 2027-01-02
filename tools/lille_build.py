@@ -135,6 +135,31 @@ p = rep(p, "X.filter(x=>!city||IN(cityOf(x[1]),city))", "X.filter(x=>!city||INN(
 p = rep(p, "mets.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;", "mets.addEventListener('click',e=>{const b=e.target.closest('button[data-m]');if(!b)return;")
 # 2/01/2027 (Christophe : « à Annœullin, les restos sont ceux de Lille ») : « Où manger » utilise la sélection des 95 communes (G.R), pas la liste de la semaine du guide
 p = rep(p, '</head>', '<script>window.itaVAD_R=1</script></head>')
+# 2/01/2027 (Christophe) : « Ma ville » > Actualités = les 5 derniers titres du flux officiel de la MEL (titre, date, lien ; aucun texte recopié)
+def _actus_mel():
+    import urllib.request, re as _r, json as _j, html as _h, email.utils as _eu
+    dest = O / 'annonces-mel.json'
+    try:
+        req = urllib.request.Request('https://www.lillemetropole.fr/flux/actualites/rss.xml', headers={'User-Agent': 'MetropoleInTheAir/1.0 (+https://app.metropoleintheair.com)'})
+        x = urllib.request.urlopen(req, timeout=20).read().decode('utf-8', 'replace')
+        out = []
+        for it in _r.findall(r'<item>(.*?)</item>', x, _r.S)[:5]:
+            g = lambda t: (_r.search('<' + t + r'>(.*?)</' + t + '>', it, _r.S) or [None, ''])[1].strip()
+            t, l, d = _h.unescape(_r.sub(r'<[^>]+>', '', g('title'))).strip(), g('link'), g('pubDate')
+            if not t or not l.startswith('https://www.lillemetropole.fr/'):
+                continue
+            try:
+                d = _eu.parsedate_to_datetime(d).strftime('%Y-%m-%d')
+            except Exception:
+                d = ''
+            out.append({'date': d, 'titre': t, 'texte': '', 'lien': l, 'source': 'lillemetropole.fr'})
+        if out:
+            dest.write_text(_j.dumps({'alertes': [], 'sondages': [], 'actus': out}, ensure_ascii=False, indent=1), encoding='utf-8')
+            print('actualités MEL :', len(out))
+    except Exception as e:
+        print('actualités MEL non mises à jour :', e)
+_actus_mel()
+
 # 2/01/2027 (Christophe : « le bas de page doit ressembler à celui de Dunkerque, sans données sensibles, le strict nécessaire »)
 import re as _re
 _FT = """<footer id="ftLil" style="padding-bottom:calc(90px + env(safe-area-inset-bottom))">
