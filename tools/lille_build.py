@@ -159,6 +159,12 @@ def _actus_mel():
     except Exception as e:
         print('actualités MEL non mises à jour :', e)
 _actus_mel()
+# 2/01/2027 : fiche pratique d'Odyssée (lille/odyssee.txt), lue par le serveur du tchat
+try:
+    import subprocess as _sp, sys as _sys
+    _sp.run([_sys.executable, str(Path(__file__).resolve().parent / 'odyssee_fiche_lille.py')], check=False, timeout=120)
+except Exception as _e:
+    print('fiche Odyssée non refaite :', _e)
 
 # 2/01/2027 (Christophe : « le bas de page doit ressembler à celui de Dunkerque, sans données sensibles, le strict nécessaire »)
 import re as _re

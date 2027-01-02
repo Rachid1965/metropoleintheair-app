@@ -1,0 +1,678 @@
+## FICHE PRATIQUE DE L'APPLI (à jour, tirée de l'appli elle-même)
+COMMENT RÉPONDRE AVEC CETTE FICHE
+- Services, démarches, déchets, transports, culture, sport : réponds avec les noms et les liens officiels ci-dessous, tels quels. Ne fabrique jamais un lien ou un numéro.
+- Quand une commune est citée, privilégie ce qui est dans cette commune, puis dans les communes voisines.
+- Pour l'état en direct (prochains métros et bus, qualité de l'air du jour, bornes libres), renvoie vers la rubrique de l'appli qui l'affiche.
+- Tu ne peux pas faire de démarche à la place de quelqu'un : donne le bon lien.
+- L'appli est indépendante : elle n'est éditée ni par la Métropole Européenne de Lille ni par une commune.
+
+### L'APPLI, RUBRIQUE PAR RUBRIQUE
+- « Où ? » (en haut) : toute la métropole, un des 8 territoires, puis une commune du territoire. Tout le reste suit ce choix : la commune d'abord, puis les communes voisines (6 km).
+- Le jour / La nuit : La nuit regroupe les soirées, concerts et sorties du soir.
+- L'Agenda : les rendez-vous jour par jour sur 30 jours, puis les grands rendez-vous de l'année mois par mois. Filtres dans « Plus de choix » : jour, moment, type, gratuit, en famille, sans barrière de langue.
+- En cours : expositions et animations qui durent plusieurs jours.
+- Géolocalisation : le plan des lieux de sortie des 30 prochains jours.
+- Sport et loisirs : piscines, patinoires, escalade, golf, équitation, tennis et padel, bowling, nature… avec la distance depuis la commune choisie.
+- Où manger / Où dormir : notre sélection de restaurants et d'hôtels.
+- Ma ville (quand une commune est choisie) : métro, tram et bus en temps réel (chercher un arrêt ou « Autour de moi »), services utiles sur une carte (mairies, pharmacies, La Poste, police, hôpitaux, bibliothèques, toilettes, déchèteries, bornes de recharge, V'Lille, parkings), signaler un problème (bientôt, avec les mairies partenaires), actualités de la MEL, démarches, déchets, culture, autres applis.
+- Environnement (quand une commune est choisie) : qualité de l'air du jour et de demain pour la commune (Atmo Hauts-de-France), déchets et tri, sorties nature et réparation, se déplacer autrement, énergie et logement.
+- Mes envies : choisir ses centres d'intérêt pour des idées de sorties.
+- Profils à la première ouverture : Habitant (choisit sa commune), Touriste, Noctambule. On peut changer avec le bouton en bas de l'écran.
+- 5 langues : français, anglais, néerlandais, allemand, espagnol. Gratuit, sans inscription, sans pub. On peut l'installer sur le téléphone (bouton « Partagez l'application » pour l'envoyer à quelqu'un).
+
+### LES 8 TERRITOIRES DE LA MÉTROPOLE ET LEURS COMMUNES (95 communes)
+- Territoire Lillois : Lille
+- Territoire Roubaisien : Roubaix, Croix, Hem, Lannoy, Leers, Lys-lez-Lannoy, Toufflers, Wasquehal, Wattrelos
+- Territoire Tourquennois : Tourcoing, Bondues, Bousbecque, Comines, Halluin, Linselles, Mouvaux, Neuville-en-Ferrain, Roncq, Wervicq-Sud
+- Territoire Est : Villeneuve-d'Ascq, Anstaing, Baisieux, Bouvines, Chéreng, Forest-sur-Marque, Gruson, Mons-en-Barœul, Péronne-en-Mélantois, Sailly-lez-Lannoy, Sainghin-en-Mélantois, Tressin, Willems
+- Couronne Nord : Marcq-en-Barœul, Lambersart, La Madeleine, Capinghem, Lompret, Marquette-lez-Lille, Pérenchies, Prémesques, Saint-André-lez-Lille, Verlinghem, Wambrechies
+- Couronne Sud : Seclin, Loos, Annœullin, Allennes-les-Marais, Bauvin, Carnin, Emmerin, Faches-Thumesnil, Fretin, Houplin-Ancoisne, Lesquin, Lezennes, Noyelles-lès-Seclin, Provin, Ronchin, Templemars, Vendeville, Wattignies
+- Territoire des Weppes : Haubourdin, La Bassée, Wavrin, Aubers, Beaucamps-Ligny, Don, Englos, Ennetières-en-Weppes, Erquinghem-le-Sec, Escobecques, Fournes-en-Weppes, Fromelles, Hallennes-lez-Haubourdin, Hantay, Herlies, Illies, Le Maisnil, Marquillies, Radinghem-en-Weppes, Sainghin-en-Weppes, Salomé, Santes, Sequedin, Wicres
+- Territoire de la Lys : Armentières, Bois-Grenier, Deûlémont, Erquinghem-Lys, Frelinghien, Houplines, La Chapelle-d'Armentières, Quesnoy-sur-Deûle, Warneton
+
+### DÉMARCHES (liens officiels)
+- Toutes les démarches en ligne de la MEL : https://mesdemarches.lillemetropole.fr/
+- Demander la carte des déchèteries : https://demarches.mesdemarches.lillemetropole.fr/demande-de-carte-decheteries/
+- Encombrants : prendre rendez-vous : https://www.lillemetropole.fr/encombrantssurrendez-vous
+- Tout savoir sur les déchets (MEL) : https://lillemetropole.fr/dechets
+- Rénover, adapter mon logement (AMELIO) : https://demarches.mesdemarches.lillemetropole.fr/habitat/infos-amelio/
+- Prime Air : remplacer un vieux chauffage au bois : https://demarches.mesdemarches.lillemetropole.fr/habitat/pre-inscription-demande-de-prime-air/
+- Faire une demande de logement social : https://logementsocial.lillemetropole.fr/
+- Signaler un défaut dans un logement (Signal Logement) : https://amelio.histologe.fr/
+- Eau et assainissement : https://www.lillemetropole.fr/eau-et-assainissement-0
+- Urbanisme : déposer un permis ou une déclaration : https://gnau.lillemetropole.fr/
+- Service-Public.fr (papiers, état civil…) : https://www.service-public.fr/
+
+### CULTURE
+- Médiathèque en ligne de la MEL : presse, vidéos, BD, mangas, formations : https://asuivre.lillemetropole.fr/mediatheque-en-ligne
+- La C'ART : le pass des musées et lieux culturels de la métropole : https://www.lacart.fr/
+
+### AUTRES APPLIS UTILES
+- ilévia – métro, tram, bus et V'Lille : https://www.ilevia.fr/
+- MEL et Vous – l'appli de la Métropole (version web) : https://www.lillemetropole.fr/
+- iléwatt – recharge électrique de la MEL (bornes libres en direct) : Android https://play.google.com/store/search?q=il%C3%A9watt&c=apps ; iPhone https://apps.apple.com/fr/app/il%C3%A9watt/id6478115359
+
+### DÉCHETS ET TRI
+- Jours et heures de ramassage de mes bacs, à mon adresse (MEL) : https://lillemetropole.fr/ramassage-jours-heures-bacs-poubelles
+- Encombrants : prendre rendez-vous pour un enlèvement à domicile (MEL) : https://www.lillemetropole.fr/encombrantssurrendez-vous
+- Bien trier ses déchets : https://www.lillemetropole.fr/trier-mes-dechets
+- Composter et broyer ses déchets de jardin (MEL) : https://www.lillemetropole.fr/composterbroyer
+- Déchèteries : horaires et carte gratuite (MEL) : https://www.lillemetropole.fr/votre-quotidien/vivre-la-mel/gestion-des-dechets/les-decheteries
+
+### SE DÉPLACER
+- Métro, tram, bus et V'Lille : horaires et itinéraires (ilévia) : https://www.ilevia.fr/
+
+### ÉNERGIE ET LOGEMENT
+- Rénover son logement : conseils gratuits et aides (AMELIO, service public de la MEL) : https://ameliohabitat.fr/
+- Numéro déchets de la MEL (appel gratuit) : 0 800 711 771
+- Métro, tram et bus ilévia : horaires en temps réel dans Ma ville > Métro, tram et bus (on cherche son arrêt).
+
+### DERNIÈRES ACTUALITÉS DE LA MEL (titres)
+- 2026-12-31 · Play In Challenger : le grand rendez-vous du tennis fait son retour ! : https://www.lillemetropole.fr/actualites/play-challenger-le-grand-rendez-vous-du-tennis-fait-son-retour
+- 2026-12-31 · La Métropole Européenne de Lille vous souhaite une bonne année 2027 ! : https://www.lillemetropole.fr/actualites/la-metropole-europeenne-de-lille-vous-souhaite-une-bonne-annee-2027
+- 2026-12-30 · Top départ pour Séries Mania ! : https://www.lillemetropole.fr/actualites/top-depart-pour-series-mania
+- 2026-12-28 · Tennis de table : le WTT Contender débarque à Lille ! : https://www.lillemetropole.fr/actualites/tennis-de-table-le-wtt-contender-debarque-lille
+- 2026-12-28 · Chauffage au bois : de nouvelles règles pour améliorer la qualité de l’air : https://www.lillemetropole.fr/actualites/chauffage-au-bois-de-nouvelles-regles-pour-ameliorer-la-qualite-de-lair
+
+### RESTAURANTS PAR COMMUNE (notre sélection ; jours d'ouverture non fournis)
+- [Annœullin] La Place des Amis – 1 place du Marché – Brasserie et salon de thé sur la place du Marché ; fermé le lundi
+- [Annœullin] Au Saint-Hubert – 165 rue de Don – Cuisine française à l'ardoise, avec des produits frais ; surtout le midi
+- [Armentières] Osmose – 20 place Saint-Vaast – Table gastronomique en plein centre, face à l'église : menus surprise autour des produits régionaux. Saluée par le Gault&Millau.
+- [Armentières] Bistrot RG – 3 place du Général-de-Gaulle – Bistrot de cuisine traditionnelle sur la Grand-Place, recettes de famille revisitées. Bib Gourmand au Guide Michelin.
+- [Aubers] L'Auberg'in – rue Neuve – Cuisine du Nord : plats du terroir, estaminet convivial.
+- [Baisieux] Le Trou Normand – 130 rue de Tournai – Bistrot de cuisine française, plats de saison faits maison.
+- [Bondues] Le Val d'Auge (Oval) – avenue du Général-de-Gaulle – Table gastronomique saluée par les guides, cuisine créative de saison. Réservation conseillée.
+- [Bouvines] L'Estaminet de l'Allumette – rue Félix-Dehau – Estaminet du Nord au cœur du village : plats du terroir et ambiance conviviale.
+- [Capinghem] La Marmite de Pierrot – 93 rue Poincaré – Institution du Nord : potjevleesch, andouillette, filet au maroilles, tarte au maroilles. Saluée par le Gault&Millau.
+- [Comines] Auberge Saint-Valentin – rue de Lille – Cuisine du Nord : plats du terroir, estaminet convivial.
+- [Comines] La Taverne Sainte-Marguerite – rue de Lille – Cuisine du Nord : plats du terroir, estaminet convivial.
+- [Croix] Arborescence – 76 rue de la Gare – Cuisine créative et locale, pour une grande occasion. Une étoile au Guide Michelin. Fermé le lundi et le mardi.
+- [Deûlémont] Auberge des Roloirs – place Louis-Claro – Cuisine du Nord : plats du terroir, estaminet convivial.
+- [Fournes-en-Weppes] L'Art des Mets – rue Faidherbe – Bistrot de cuisine française, plats de saison faits maison.
+- [Fretin] Le Moulin de Fretin – 33 rue Pasteur – Cuisine du Nord : plats du terroir, estaminet convivial.
+- [Fromelles] Le Bistrot Dit Vin – 24 rue de l'Église – Bistrot de cuisine française, plats de saison faits maison.
+- [Hallennes-lez-Haubourdin] Estaminet Le Terrier – 43 rue Pasteur – Cuisine du Nord : plats du terroir, estaminet convivial.
+- [Halluin] Le Hurlevent – 812 route de Linselles – Table de campagne renommée : cuisine de marché renouvelée chaque jour, foie gras maison, gibier en saison, terrasse.
+- [Halluin] L'Estaminet de la Ferme du Mont Saint-Jean – 7 chemin d'Eau – Estaminet flamand dans une ferme à cour carrée : plats du terroir, terrasse ombragée, parc animalier à côté.
+- [Hem] Au Palais du Liban – 348 F rue Jules-Guesde – Cuisine libanaise : mezzés, grillades et spécialités du Liban, accueil chaleureux.
+- [Hem] L'Étable de Hem – 36 rue Braquaval – Estaminet 100 % fait maison dans l'ancienne étable d'une ferme : carbonnade, welsh, frites maison. Réservation conseillée.
+- [Hem] Les Cancans – 3 rue du Général-Leclerc – Restaurant et bar convivial : cuisine française traditionnelle, en famille ou entre amis.
+- [Hem] L'Auberge d'Hempempont – 5 rue de Croix – Auberge traditionnelle avec terrasse ombragée : moules, plats de bistrot. Réservation conseillée.
+- [Herlies] Aux Quatre Chemins – 1 rue du Pilly – Cuisine du Nord : plats du terroir, estaminet convivial.
+- [Herlies] Le Tourne Bride – 21 rue de la Croix – Bistrot de cuisine française, plats de saison faits maison.
+- [La Madeleine] Saisons – Cave à manger – 2 place Massenet – Cuisine de saison et produits locaux, avec une belle cave à vins. Recommandé par le Guide Michelin.
+- [La Madeleine] La Maniguette – 233 rue du Général-de-Gaulle – Cuisine du marché relevée d'épices, légumes du potager de la maison. Saluée par le Gault&Millau.
+- [La Madeleine] Il Piccolo Mulino – 128 avenue de la République – Trattoria italienne : pizzas à la pâte bien levée et produits importés d'Italie.
+- [Lambersart] Limpide – 170 avenue de l'Hippodrome – Cuisine moderne du chef Karl Widmer dans un ancien estaminet aux vitraux anciens. Sélectionné au Guide Michelin et au Gault&Millau.
+- [Lambersart] Chez mon Cousin – 282 avenue de Dunkerque – Bistrot du chef Nicolas Pourcheresse : produits locaux, menus qui changent chaque semaine. Salué par le Gault&Millau.
+- [Lambersart] Le Quai – 2 avenue Hippolyte-Peslin – Cuisine française du chef Christophe Scherpereel, au bord de la Deûle. Salué par le Gault&Millau.
+- [Lambersart] La Table du Colysée – 201 avenue du Colysée – Cuisine française traditionnelle dans un cadre élégant, saluée par le Gault&Millau.
+- [Le Maisnil] Le Maisnil Mon Temps – 50 rue du Haut-Quesnoy – Cuisine du Nord : plats du terroir, estaminet convivial.
+- [Leers] Il Gattopardo – rue Joseph-Leroy – Pizzeria appréciée du quartier : pizzas généreuses, sur place ou à emporter.
+- [Lesquin] La Fossetta – rue du Pic-au-Vent – Restaurant italien : pâtes, pizzas et spécialités de la Botte.
+- [Lesquin] Opa – 1 rue des Peupliers – Bistrot de cuisine française, plats de saison faits maison.
+- [Lezennes] Volfoni – 21 avenue de l'Avenir (Héron Parc) – Trattoria : pizzas, pâtes et cocktails italiens, à deux pas du stade Pierre-Mauroy et du métro Lezennes.
+- [Lille] Sébastopol – 1 place Sébastopol – Cuisine moderne et de saison face au théâtre Sébastopol, avec un menu dégustation. Sélection du Guide Michelin. Fermé le dimanche.
+- [Lille] Krevette – 66 boulevard Jean-Baptiste-Lebas – Poissons et fruits de mer locaux signés Florent Ladeyn, dont des croquettes de crevettes grises. Sélection du Guide Michelin. Fermé le lundi.
+- [Lille] Pulpe – 7 rue Saint-André – Bistrot de cuisine française, plats de saison faits maison.
+- [Lille] Le Cerisier – avenue du Peuple-Belge – Table gastronomique saluée par les guides, cuisine créative de saison. Réservation conseillée.
+- [Lille] Pureté – rue de la Monnaie – Table gastronomique saluée par les guides, cuisine créative de saison. Réservation conseillée.
+- [Lille] Le Braque – rue de la Monnaie – Table gastronomique saluée par les guides, cuisine créative de saison. Réservation conseillée.
+- [Lille] Rouge Barre – rue de la Halle – Table gastronomique saluée par les guides, cuisine créative de saison. Réservation conseillée.
+- [Lille] Suzanne – place Philippe-Lebon – Table gastronomique saluée par les guides, cuisine créative de saison. Réservation conseillée.
+- [Lille] Bloempot – cour Notre-Dame – Cuisine du Nord : plats du terroir, estaminet convivial.
+- [Lille] La Ch'tite Brigitte – rue des Bouchers – Cuisine du Nord : plats du terroir, estaminet convivial.
+- [Lille] Bistrot Franquette – rue du Vert-Bois – Bistrot de cuisine française, plats de saison faits maison.
+- [Lille] Le Chantecler – rue Nicolas-Leblanc – Bistrot de cuisine française, plats de saison faits maison.
+- [Lille] Mezzé Royal – rue Léon-Gambetta – Restaurant convivial aux saveurs du monde, cuisine maison.
+- [Linselles] Comme à la maison – rue Georges-Clemenceau – Cuisine du Nord : plats du terroir, estaminet convivial.
+- [Linselles] La Vignette – rue de Wattines – Cuisine française traditionnelle et plats du Nord dans une ambiance conviviale.
+- [Loos] Félicie – 78 rue du Maréchal-Foch – Cuisine moderne dans un décor industriel, par une jeune équipe. Sélectionné au Guide Michelin.
+- [Loos] Loos'Taminet – 60 rue du Maréchal-Foch – Estaminet sur l'avenue principale, à deux pas du beffroi : grillades et plats du Nord.
+- [Loos] Waris – 168 rue du Maréchal-Foch – Cuisine africaine : grillades et poulet braisé, service à table ou à emporter.
+- [Lys-lez-Lannoy] Pizza Napoli – rue Jules-Guesde – Pizzeria italienne appréciée du quartier : pizzas généreuses, sur place ou à emporter.
+- [Lys-lez-Lannoy] Les Pyramides – rue du Riez-d'Elbecq – Estaminet de cuisine française et régionale, plats du Nord généreux.
+- [Marcq-en-Barœul] Rozó – 34 rue Raymond-Derain – Table gastronomique étoilée au Guide Michelin, dans une ancienne imprimerie sous verrière. Réservation indispensable.
+- [Marcq-en-Barœul] Rēpu – 944 avenue de la République – Brasserie moderne du chef Abdelkader Belfatmi, Bib Gourmand au Guide Michelin.
+- [Marcq-en-Barœul] Canailles – 5 rue Raymond-Derain – Bar à manger et cave à bières dans le vieux bourg, près de l'église Saint-Vincent : cuisine française généreuse, tapas.
+- [Marcq-en-Barœul] L'Estaminet de la Ferme aux Oies – 101 rue du Pavé Stratégique – Estaminet à l'entrée du parc de la Ferme aux Oies : cuisine du Nord, cheminée, terrasse. Idéal en famille.
+- [Marquette-lez-Lille] Aux Enfants Terribles – 14 chemin de Wervicq – Ancienne ferme de 1876 au bord de l'eau : cuisine maison de produits locaux, bière brassée sur place, spectacles.
+- [Marquette-lez-Lille] Un Air de Famille – 178 rue Pasteur – Estaminet du Nord : potjevleesch, tarte au maroilles et ambiance de bistrot chiné. Réservation conseillée.
+- [Marquette-lez-Lille] Carpe Diem – 12 avenue Industrielle – Bistronomie : cuisine française de saison, midi et soir. Réservation conseillée.
+- [Marquette-lez-Lille] Tiflis – 35 rue de Wambrechies – Cuisine géorgienne : khachapouri au fromage, khinkali et grillades.
+- [Mons-en-Barœul] Le Méditerranéen – 56 bis avenue Robert-Schuman – Restaurant de cuisine méditerranéenne très apprécié des Monsois, accueil chaleureux.
+- [Mons-en-Barœul] Le Fort de Mons – 4 rue de Normandie – Restaurant installé dans l'ancien fort militaire de Mons-en-Barœul, cadre calme et original, à deux pas du métro Fort de Mons.
+- [Mouvaux] Home Made – rue de Londres – Bistrot convivial de cuisine du Nord et de plats français faits maison.
+- [Mouvaux] Dolce Ristorante – rue Franklin-Roosevelt – Restaurant italien : pâtes, pizzas et spécialités de la Botte.
+- [Neuville-en-Ferrain] Les Grillons – rue de Tourcoing – Bistrot de cuisine française, plats de saison faits maison.
+- [Prémesques] La Terrasse de Prémesques – rue de Prémesques – Brasserie : cuisine française traditionnelle et généreuse.
+- [Ronchin] Leocorno – 1 rue Jules-Verne – Restaurant italien familial : pâtes, pizzas, polpette et tiramisu maison.
+- [Roubaix] Le Grand Café – 4 avenue J.-B. Lebas – Brasserie, boulangerie, salon de thé et brunch, à deux pas de la Grand'Place.
+- [Roubaix] Au Café Jean – 230 boulevard Gambetta (métro Eurotéléport) – Une institution : cuisine maison, carbonade et welsh.
+- [Roubaix] Méert – Musée La Piscine – 23 rue de l'Espérance – Restaurant et salon de thé dans l'ancienne buvette Art déco.
+- [Roubaix] Le Colibri – 28 avenue des Nations Unies – Le restaurant du théâtre de l'Oiseau-Mouche, cuisine bistronomique.
+- [Roubaix] Good Mood Coffee – 1 rue du Général Sarrail – Coffee shop et brunch face à l'hôtel de ville, café torréfié maison.
+- [Roubaix] La Baraka – 20 rue de Sébastopol – Restaurant coopératif : bio, local, plats végétariens, petits prix.
+- [Sailly-lez-Lannoy] Le Point Fix – 1 place de l'Église – Brasserie de village face à l'église : cuisine maison, terrasse. Ouvert le soir du jeudi au samedi.
+- [Sainghin-en-Weppes] Les Trois Toqués – 45 rue du Capitaine-Lheureux – Bistrot de cuisine française, plats de saison faits maison.
+- [Saint-André-lez-Lille] Le Mana – avenue du Maréchal-de-Lattre-de-Tassigny – Restaurant et chambres d'hôtes : cuisine française de saison dans un cadre chaleureux.
+- [Saint-André-lez-Lille] Sam & Lie – avenue du Maréchal-de-Lattre-de-Tassigny – Cuisine thaïlandaise raffinée, saluée par le Gault&Millau.
+- [Saint-André-lez-Lille] Wilder – 26 rue Félix-Faure – Bistrot-café convivial : brunch, cuisine maison, produits locaux.
+- [Saint-André-lez-Lille] L'Industrie – rue Félix-Faure – Brasserie : cuisine française traditionnelle et généreuse.
+- [Santes] De Bouche à Oreille – rue Clemenceau – Cuisine du Nord : plats du terroir, estaminet convivial.
+- [Seclin] À l'Ardoise – rue Maurice-Bouchery – Bistrot de cuisine française, plats de saison faits maison.
+- [Seclin] Maong Baï – 204 rue de Burgault – Cuisine d'Asie du Sud-Est : plats thaïs et cambodgiens parfumés.
+- [Seclin] La Palanquée – rue Maurice-Bouchery – Brasserie : cuisine française traditionnelle et généreuse.
+- [Seclin] Le Sabot Vert – rue de Burgault – Bistrot de cuisine française, plats de saison faits maison.
+- [Seclin] Le Bonhomique – rue Roger-Bouvry – Bistronomie et bar à vins : cuisine traditionnelle revisitée, aussi traiteur.
+- [Seclin] Felicilli – boulevard Joseph-Hentges – Bistrot italien moderne : pâtes, grillades et spécialités italiennes.
+- [Tourcoing] Le Renaissance – 29 avenue Alfred-Lefrançois – Cuisine française traditionnelle dans un cadre cosy, à deux pas de la gare : carbonnade, frites maison.
+- [Tourcoing] L'Atelier – Quai Central – 42 avenue Alfred-Lefrançois – Restaurant en rooftop au pied de la gare : cuisine de saison et ch'ti, cuisine ouverte, vue sur la ville.
+- [Tourcoing] Le Quai 263 – 263 rue de Paris – Brasserie dans l'ancienne gare des Francs : cuisine française simple et soignée, terrasse.
+- [Vendeville] Le Potager des Demoiselles – 73 rue de Seclin – Bistrot de cuisine française, plats de saison faits maison.
+- [Villeneuve-d'Ascq] Harmonie – 98 avenue de Flandre – Table créative et raffinée, idéale pour un repas de fête. Une étoile au Guide Michelin. Fermé le dimanche et le lundi.
+- [Villeneuve-d'Ascq] Pigments – Musée LaM, 1 allée du Musée – Le restaurant du musée LaM, où Florent Ladeyn sublime les produits du Nord dans un décor épuré. Sélection du Guide Michelin. Fermé le lundi.
+- [Villeneuve-d'Ascq] Bistrot iodé – 73 avenue de Flandre – Poissons et fruits de mer selon la pêche du jour, avec une formule midi abordable. Recommandé par Gault&Millau. Fermé le lundi et le mardi.
+- [Villeneuve-d'Ascq] Estaminet du Bourg – place de la Liberté – Cuisine du Nord : plats du terroir, estaminet convivial.
+- [Villeneuve-d'Ascq] Restaurant Le Sart – rue Jean-Jaurès – Table gastronomique saluée par les guides, cuisine créative de saison. Réservation conseillée.
+- [Villeneuve-d'Ascq] Tartin'Ascq – sentier du Rossignol – Bistrot-café convivial : brunch, cuisine maison, produits locaux.
+- [Villeneuve-d'Ascq] La Fiancée du Pirate – 54 rue du Commerce – Cuisine du Nord : plats du terroir, estaminet convivial.
+- [Wambrechies] Balsamique – place du Général-de-Gaulle – Table du chef Benjamin Bajeux sur la grand-place : cuisine gastronomique de produits locaux, saluée par le Gault&Millau.
+- [Wambrechies] Le Borsalino – rue Séré-de-Rivières – Restaurant italien : pâtes, pizzas et spécialités de la Botte.
+- [Wambrechies] La Ferme des 3 Louches – route de Comines – Ferme-auberge : cuisine du terroir et du Nord dans un cadre champêtre.
+- [Wambrechies] La Petite Auberge – rue de Quesnoy – Auberge chaleureuse : cuisine française, raclettes et fondues savoyardes.
+- [Wasquehal] Bienheureux – 35 avenue de la Marne – Cuisine moderne sélectionnée au Guide Michelin : menu plus simple le midi, menu dégustation le soir.
+- [Wattignies] L'Incontournable – rue Faidherbe – Cuisine du Nord : plats du terroir, estaminet convivial.
+- [Wattrelos] Chez LuGianni – 161 rue Carnot – Pizzeria de quartier : pizzas artisanales, sur place ou à emporter.
+- [Wattrelos] El Pino – 265 rue Jules-Guesde – Pizzeria familiale appréciée des Wattrelosiens : pizzas généreuses, accueil chaleureux.
+- [Wattrelos] Le Touareg – 115 rue du Gauquier – Restaurant convivial du quartier du Gauquier, très apprécié des Wattrelosiens.
+- [Wavrin] Le T – rue Marceau – Restaurant convivial du centre de Wavrin, cuisine française maison.
+Communes sans adresse retenue pour l'instant : proposer les communes voisines.
+
+### SPORT ET LOISIRS (équipements ouverts au public ; horaires à vérifier)
+- [Allennes-les-Marais] Boucle de Randonnée Pédestre (randonnée/parcours) – Rue du Général De Gaulle 59251 Allennes-les-Marais
+- [Annœullin] Centre Equestre (équitation) – Rue de la Halte 59112 Annœullin
+- [Annœullin] Salle de Billard (bowling/karting/loisirs) – Rue Maurice Wattrelot 59112 Annœullin
+- [Armentières] Centre Social des 4 Saisons (patinoire/skate/roller) – 1 Rue du Marechal Joffre 59280 Armentières
+- [Armentières] Centre aquatique Calyssia (piscine) – 17 Avenue de L'europe 59280 Armentières
+- [Armentières] Club de Canoe-kayak (activités nautiques) – Quai de la Derivation 59280 Armentières
+- [Armentières] Complexe Sportif Leo Lagrange (tennis/padel/squash) – QUAI DE LA DERIVATION ou AVENUE LEON BLUM 59280 Armentières
+- [Armentières] Foyer Brossolette (activités nautiques) – 23 Avenue Brossolette 59280 Armentières
+- [Armentières] Pres du Hem (activités nautiques) – 39 Rue des Deportes 59280 Armentières
+- [Armentières] Salle Paul Hazard (escalade/accrobranche) – 50 Rue Jules Lebleu 59280 Armentières
+- [Aubers] Complexe Sportif du Foyer Rural (tennis/padel/squash) – 44 Rue Basse 59249 Aubers
+- [Beaucamps-Ligny] Ecuries du Brusle (équitation) – 35 Rue du Brulle 59134 Beaucamps-Ligny
+- [Bois-Grenier] Complexe Sportif (randonnée/parcours) – Rue de Pourtales 59280 Bois-Grenier
+- [Bondues] Association sportive du golf de bondues (golf) – Chateau de la vigne 59910 Bondues
+- [Bondues] Aérodrome de Lille Marcq en Baroeul (randonnée/parcours) – Rue de Bondues 59910 Bondues
+- [Bondues] Boucle de randonnée (randonnée/parcours) – Place de l'Abbé Bonpain 59910 Bondues
+- [Bondues] Club hippique du Forest (équitation) – Parc d'activités Ravennes les Francs 59910 Bondues
+- [Bondues] Complexe du Fort (randonnée/parcours/patinoire/skate/roller) – Chemin saint georges 59910 Bondues
+- [Bondues] Tennis unis Bondues (tennis/padel/squash) – Avenue du Général de Gaulle 59910 Bondues
+- [Bondues] Urban Football (bowling/karting/loisirs) – 5 Chemin des Grands Obeaux 59910 Bondues
+- [Bousbecque] Boucle de Randonnée (randonnée/parcours) – Place du Général de Gaulle 59166 Bousbecque
+- [Bousbecque] Club Hippique du Gros Chêne (équitation) – 59 rue de linselles 59166 Bousbecque – http://www.gros-chene.com
+- [Bousbecque] Complexe Léon Dalle (tennis/padel/squash) – 23 bis rue de linselles 59166 Bousbecque
+- [Bousbecque] Ecuries du Belcan - (équitation) – 124 rue de Linselles 59166 Bousbecque – https://poneyclubdubelcan.jimdo.com
+- [Chéreng] Centre Equestre (équitation) – 94 Rue Jean Ochin 59152 Chéreng
+- [Chéreng] Complexe Sportif 2 (tennis/padel/squash) – Rue de L'autour 59152 Chéreng
+- [Chéreng] Complexe Sportif1 (tennis/padel/squash) – Rue Jean Ochin 59152 Chéreng
+- [Comines] Boucle de Randonnée (randonnée/parcours) – Avenue de Versailles 59560 Comines
+- [Comines] Centre Equestre de Timborne (équitation) – Chemin de Timborne 59560 Comines
+- [Croix] Piscine Municipale (piscine) – Rue Victor Schoelcher 59170 Croix
+- [Emmerin] Boucle de Randonnée (randonnée/parcours) – Rue Victor Hugo 59320 Emmerin
+- [Emmerin] Complexe sportif des 2 "Eric" (patinoire/skate/roller) – Rue du maire castel 59320 Emmerin
+- [Ennetières-en-Weppes] Lille Karting (bowling/karting/loisirs) – Centre Commercial Englos Les Géants 59320 Ennetières-en-Weppes
+- [Erquinghem-Lys] Plaine Sportive (patinoire/skate/roller) – Rue des Armées 59193 Erquinghem-Lys
+- [Escobecques] Court de tennis non couvert et boulodrome (tennis/padel/squash) – Route d'ennetières 59320 Escobecques
+- [Fournes-en-Weppes] Boucle de Randonnée (randonnée/parcours) – Parvis Notre Dame 59134 Fournes-en-Weppes
+- [Frelinghien] Centre équestre / Site de pêche (équitation) – Rue d'armentières 59236 Frelinghien
+- [Fretin] Poney club (équitation) – 19 rue Martin Havez 59273 Fretin
+- [Fromelles] Boucle de Randonnée (randonnée/parcours) – Rue de l'église 59249 Fromelles
+- [Fromelles] Centre Equestre (équitation) – 91 Rue Delval 59249 Fromelles
+- [Gruson] Boucle de Randonnée (randonnée/parcours) – Chemin de Bourghelles 59152 Gruson
+- [Halluin] Cercle St Joseph (bowling/karting/loisirs) – 13 rue Emile Zola 59250 Halluin
+- [Halluin] Les Ecuries du Mont (équitation) – Chemin Meurins 59250 Halluin
+- [Halluin] Manege Semi Couvert (équitation) – 124 Route de Neuville 59250 Halluin
+- [Halluin] Piscine Municipale Philippe Croizon (piscine) – Route de neuville 59250 Halluin
+- [Halluin] Port Fluvial (activités nautiques) – Avenue Port du Fluvial 59250 Halluin
+- [Haubourdin] Base d'aviron (activités nautiques) – Rue Léo Lagrange 59320 Haubourdin
+- [Haubourdin] Haras de la Canterraine (équitation) – Rue de Neuve Voie 59320 Haubourdin – http://www.harascantenaire.fr
+- [Hem] Centre Equestre le Comte (équitation) – Rue de Croix Hem 59510 Hem
+- [Hem] Complexe Dubus (piscine) – Rue de Beaumont Hem 59510 Hem
+- [Hem] Complexe Hidalgo-delcourt (patinoire/skate/roller) – 86 Rue Jean Jaures / Rue des 3 Baudets 59510 Hem
+- [Hem] Piscine des Trois Villes (piscine) – 350 Avenue Schweitzer 59510 Hem
+- [Herlies] Centre Equestre Cruppe (équitation) – 37 rue de la croix 59134 Herlies
+- [Herlies] Ecuries Propriétaires Vandepitte, relais des Weppes (équitation) – 40 rue des Riez 59134 Herlies
+- [Herlies] Piscine des WEPPES (piscine) – 40 Rue de la Croix 59134 Herlies
+- [Houplin-Ancoisne] Boucle de Randonnée Pédestre (randonnée/parcours) – Rue Guy Môquet Parking Mosaïc 59263 Houplin-Ancoisne
+- [Houplin-Ancoisne] Boucle de Randonnée Pédestre (1) (randonnée/parcours) – Place du 8 Mai 1945 59263 Houplin-Ancoisne
+- [Houplines] Centre Equestre La Buterne (équitation) – 71 pavé de la chapelle 59116 Houplines
+- [Houplines] Les Ecuries de la Haute Porte (équitation) – 25 Petit Chemin de l' Epinette 59116 Houplines
+- [Houplines] Stade André Claeys (patinoire/skate/roller/randonnée/parcours) – Square Meurille 59116 Houplines
+- [Illies] Golf du Vert-parc (golf) – 3 Rue de L'ecuelle 59480 Illies
+- [La Bassée] Espace Guy Drut (tennis/padel/squash) – Rue du Collège 59480 La Bassée
+- [La Chapelle-d'Armentières] Centre Equestre (équitation) – 172 Rue Omer Ollivier la Chapelle D Armentieres 59930 La Chapelle-d'Armentières
+- [La Chapelle-d'Armentières] Complexe Sportif (patinoire/skate/roller/randonnée/parcours) – 269 Route Nationale 59930 La Chapelle-d'Armentières
+- [La Chapelle-d'Armentières] Plaine de Detente (bowling/karting/loisirs) – 116 Rue Omer Ollivier la Chapelle D Armentieres 59930 La Chapelle-d'Armentières
+- [La Madeleine] Piscine Municipale (piscine) – 165 Rue du Mal de Gaulle 59110 La Madeleine
+- [La Madeleine] Skate Park (patinoire/skate/roller) – Rue Paul Doumer 59110 La Madeleine
+- [Lambersart] Complexe Norbert Segard (escalade/accrobranche) – 66 avenue du Marechal Juin 59130 Lambersart
+- [Lambersart] Piscine Municipale (piscine) – 4 Allée du Béguinage 59130 Lambersart
+- [Lambersart] Skate Park (patinoire/skate/roller) – Ch de lompret 59130 Lambersart
+- [Lesquin] Complexe Sportif JP PAPIN (patinoire/skate/roller) – Rue D'iena 59810 Lesquin
+- [Lesquin] Espace Sportif T. Riner (escalade/accrobranche) – Rue d' Iena 59810 Lesquin
+- [Lesquin] Padel Attitude (tennis/padel/squash) – 87 Bis Rue Gustave Delory 59810 Lesquin – http://padel-attitude.com
+- [Lesquin] Salle d'escalade WHAT'S UP (escalade/accrobranche) – 110 rue Jean Jaurès 59810 Lesquin
+- [Lesquin] Tennis et Plateau Sport (tennis/padel/squash) – Rue du Docteur Schweitzer 59810 Lesquin
+- [Lezennes] Soccer 5 (bowling/karting/loisirs) – 4 Rue Paul langevin 59260 Lezennes
+- [Lille] Aviron Union Nautique de Lille (activités nautiques) – 38 Avenue Marx Dormoy 59000 Lille – http://www.aunl.12r.org
+- [Lille] Blum 46/52/54 (tennis/padel/squash) – Rue Léon Blum 59000 Lille
+- [Lille] Boucle de Randonnée (randonnée/parcours) – Pont de la Citadelle 59000 Lille
+- [Lille] Boucle de Randonnée 2 (randonnée/parcours) – Place de la gare 59000 Lille
+- [Lille] CANOE KAYAK - ESCALADE Deule (activités nautiques/escalade/accrobranche) – 108 quai gery legrand 59000 Lille
+- [Lille] Citi Club (tennis/padel/squash) – 177 bis rue des stations 59000 Lille
+- [Lille] Complexe Sportif Arthur Cornette (piscine) – Rue du Progrés 59260 Lille
+- [Lille] Complexe Sportif Universitaire J.Savoye (tennis/padel/squash) – 180 Avenue Gaston Berger 59000 Lille
+- [Lille] Jardin des Sports (escalade/accrobranche) – 93 Rue d'esquernes 59000 Lille
+- [Lille] La Halle de Glisse (patinoire/skate/roller) – Rue de Marquillies 59000 Lille
+- [Lille] Le Fronton/59298/hellemmes (tennis/padel/squash) – 60 Rue Faidherbe 59000 Lille
+- [Lille] Metro Bowling Lille (bowling/karting/loisirs) – 17 Boulevard VICTOR HUGO 59000 Lille
+- [Lille] Oujda (randonnée/parcours/tennis/padel/squash) – Rue d'austerlitz / rue de wagram 59000 Lille
+- [Lille] Piscine Municipale de Lomme Marie Wattel (piscine) – 433BIS Avenue de Dunkerque (Lomme) 59160 Lille
+- [Lille] Piscine plein Sud (piscine) – 1 boulevard eugène duthoit 59000 Lille
+- [Lille] Planet Bowling/59355/lomme (bowling/karting/loisirs) – Za Rue du Grand But 59000 Lille
+- [Lille] Salle André Zoëte (escalade/accrobranche) – 55 rue Vaucanson 59000 Lille
+- [Lille] Salle Antoine Blondin (escalade/accrobranche) – 3 Rue François Coppée 59000 Lille
+- [Lille] Salle Micheline Ostermeyer (escalade/accrobranche) – 19 boulevard d'Alsace 59000 Lille
+- [Lille] Salle du Parc/59355/lomme (patinoire/skate/roller) – Rue de la Mitterie 59000 Lille
+- [Lille] Terrain Neil Amstrong (randonnée/parcours) – Rue Barbusse 59000 Lille
+- [Linselles] Espace Michel Delplancke (patinoire/skate/roller) – 26 Route de Hautevalle 59126 Linselles
+- [Linselles] Poney Club du Blaton (équitation) – 20 Ruelle Beny le Blaton 59126 Linselles
+- [Loos] Complexe Sportif Municipal (tennis/padel/squash) – Rue Guy Mocquet 59120 Loos
+- [Loos] Parc de loisirs et nature (randonnée/parcours/patinoire/skate/roller) – Parc de Loisirs et de Nature 59120 Loos
+- [Loos] Terrain de Bmx (randonnée/parcours) – Chemin de Flesquieres 59120 Loos
+- [Marcq-en-Barœul] Centre Equestre Régional (équitation) – 108 Rue de la Rianderie 59700 Marcq-en-Barœul
+- [Marcq-en-Barœul] Hippodrome de Marcq en Baroeul (golf) – 137 Boulevard Clémenceau 59700 Marcq-en-Barœul
+- [Marcq-en-Barœul] Inesis Golf Park (golf) – Chemin Poivré 59700 Marcq-en-Barœul
+- [Marcq-en-Barœul] Installation de pleine air (patinoire/skate/roller) – 103 rue Pavé Stratégique 59700 Marcq-en-Barœul
+- [Marcq-en-Barœul] Ligue des Flandres de Tennis (tennis/padel/squash) – 93 Rue Fort 59700 Marcq-en-Barœul
+- [Marcq-en-Barœul] Piscine Municipale (piscine) – Rue de la Briqueterie 59700 Marcq-en-Barœul – http://www.marcq-en-baoreul.org
+- [Marquette-lez-Lille] Les Ecuries des Mûriers (équitation) – Chemin de l'hôpital Saint Jean de Dieu 59520 Marquette-lez-Lille
+- [Marquillies] Stade Municipal (tennis/padel/squash/patinoire/skate/roller) – Rue de la Bourse 59274 Marquillies
+- [Mons-en-Barœul] Complexe Sportif Felix Peltier (tennis/padel/squash/bowling/karting/loisirs) – Rue Bossuet 59370 Mons-en-Barœul
+- [Mons-en-Barœul] Le polyèdre (escalade/accrobranche) – Avenue Rhin et Danude 59370 Mons-en-Barœul
+- [Mons-en-Barœul] Piscine Municipale (piscine) – Rue Lacordaire 59370 Mons-en-Barœul
+- [Mons-en-Barœul] Salle Montaigne (bowling/karting/loisirs) – Rue du Général De Gaulle 59370 Mons-en-Barœul
+- [Mons-en-Barœul] Stade Marechal de Lattre de Tassigny (bowling/karting/loisirs) – Boulevard du Général Leclercq 59370 Mons-en-Barœul
+- [Mouvaux] Salle Lucien Valet (patinoire/skate/roller) – Rue Mirabeau 59420 Mouvaux
+- [Mouvaux] SkatePark (patinoire/skate/roller) – Rue Mirabeau 59420 Mouvaux
+- [Neuville-en-Ferrain] Centre Equestre (équitation) – 100 rue des fromets 59960 Neuville-en-Ferrain
+- [Neuville-en-Ferrain] Complexe Depoortere (patinoire/skate/roller/bowling/karting/loisirs) – Rue du Christ et Vertuquet 59960 Neuville-en-Ferrain
+- [Noyelles-lès-Seclin] Terrain de Jeux (randonnée/parcours) – Rue du marais - Lotissement du château 59139 Noyelles-lès-Seclin
+- [Provin] Terrain de tennis et city stade (tennis/padel/squash) – Rue Charles Vion 59185 Provin
+- [Péronne-en-Mélantois] Boucle de Randonnée Pédestre (randonnée/parcours) – Rue du Marais 59273 Péronne-en-Mélantois
+- [Quesnoy-sur-Deûle] Ecuries du tilleul (équitation) – 1027 chemin du bas chemin 59890 Quesnoy-sur-Deûle
+- [Quesnoy-sur-Deûle] Espace Deule (activités nautiques) – Allée des Etincelles 59890 Quesnoy-sur-Deûle
+- [Quesnoy-sur-Deûle] Espace Jocelyne Mahieux (randonnée/parcours) – Espace Jocelyne Mahieux 59890 Quesnoy-sur-Deûle
+- [Quesnoy-sur-Deûle] L'ecurie du Halage (équitation) – 264 Rue D'ypres 59890 Quesnoy-sur-Deûle – https://ecurieduhalage.com
+- [Ronchin] Centre Equestre 3d (équitation) – 3 Rond point des acacias 59790 Ronchin – https://centreequestre3d.wixsite.com/centreequestre3d
+- [Ronchin] Golf Lille Métropole (golf) – Rond Point des Acacias 59790 Ronchin
+- [Ronchin] Piscine Municipale (piscine) – Rue de la Comtesse de Ségur 59790 Ronchin
+- [Ronchin] Plaine du Cerf (randonnée/parcours/patinoire/skate/roller) – Av frederic chopin 59790 Ronchin
+- [Ronchin] Salle de billard et stand de tir (bowling/karting/loisirs) – Rue Dupont 59790 Ronchin
+- [Ronchin] Tennis Club Jacques Delvallee (tennis/padel/squash) – Rue Robert Hanicotte 59790 Ronchin
+- [Roncq] Bois Leurent (patinoire/skate/roller) – Boucle Saint Roch 59223 Roncq
+- [Roncq] Complexe Guy Drut (tennis/padel/squash) – Rue de lille 59223 Roncq
+- [Roncq] Espace Jeunes Jean Albert Bricout (randonnée/parcours/tennis/padel/squash/patinoire/skate/roller) – Avenue de Flandre 59223 Roncq
+- [Roncq] Footsal Roncq (bowling/karting/loisirs/tennis/padel/squash) – 2 bis Avenue de L'europe 59223 Roncq – http://www.footsal.fr/roncq/index.php?option=com_content&task=view&id=79&Itemid=143
+- [Roncq] Piscine (piscine) – Rue du Billemont 59223 Roncq
+- [Roubaix] Centre Nautique THALASSA (piscine) – 37 Rue de l'Épeule 59100 Roubaix – http://thalassaroubaix.fr/thalassa/entree-a-la-piscine
+- [Roubaix] Cosmos Bowling (bowling/karting/loisirs) – 20 Rue Grand Chemin 59100 Roubaix
+- [Roubaix] Parc des Sports (tennis/padel/squash/patinoire/skate/roller) – Avenue du Parc des Sports 59100 Roubaix
+- [Roubaix] Parkour 59 (patinoire/skate/roller) – 10 Rue de Babylone 59100 Roubaix – https://www.parkour59.com
+- [Roubaix] Salle Michel Breistroff (patinoire/skate/roller) – Grande Rue 59100 Roubaix
+- [Roubaix] Salle Pays (escalade/accrobranche) – 2 Rue du Pays 59100 Roubaix
+- [Roubaix] Stade Dubrulle (tennis/padel/squash) – Rue du Chemin Neuf 59100 Roubaix
+- [Sailly-lez-Lannoy] Les Ecuries de la Rue Verte (équitation) – 12 Rue Verte 59390 Sailly-lez-Lannoy
+- [Sainghin-en-Mélantois] Complexe Sportif (tennis/padel/squash) – Rue du Stade 59262 Sainghin-en-Mélantois
+- [Sainghin-en-Mélantois] Haras du Melantois (équitation) – 427 Rue du Grand Sainghin 59262 Sainghin-en-Mélantois – http://www.harasdumelantois.com/
+- [Saint-André-lez-Lille] Complexe Piscine, volley (piscine) – 32 rue Vauban 59350 Saint-André-lez-Lille
+- [Salomé] Complexe Raymond Nowacki (escalade/accrobranche) – Avenue Louis Romon 59496 Salomé
+- [Salomé] Etang "Jardin des Poètes" (activités nautiques) – Rue St Michel Sauveur 59496 Salomé
+- [Santes] Boucle de Randonnée (randonnée/parcours) – Rue du Général de Gaulle 59211 Santes
+- [Santes] Les Ecuries Lepertusa (équitation) – 68 rue Pierre Sémard 59211 Santes
+- [Seclin] Stade Durot (tennis/padel/squash/piscine) – Avenue du Président Allende 59113 Seclin
+- [Sequedin] Complexe Multi-sports (patinoire/skate/roller) – Rue D'hallennes 59320 Sequedin
+- [Sequedin] Padel District (tennis/padel/squash) – Avenue de la Boutillerie 59320 Sequedin – https://padel-district.fr/
+- [Tourcoing] Base de loisir Bazeilles (escalade/accrobranche/activités nautiques) – 9 rue de Bazeilles 59200 Tourcoing
+- [Tourcoing] Complexe L'atelier (patinoire/skate/roller) – 81 rue des Piats 59200 Tourcoing
+- [Tourcoing] Complexe Sportif Léo Lagrange (patinoire/skate/roller) – 18 rue des anges 59200 Tourcoing
+- [Tourcoing] Terrain de l'Epi (tennis/padel/squash) – Rue Voltaire TOURCOING 59200 Tourcoing
+- [Tourcoing] Tourcoing les Bains (piscine) – Rue Aristide Briand 59200 Tourcoing – http://www.tourcoinglesbains.fr
+- [Tressin] Complexe sportif Achille Dhalluin (tennis/padel/squash) – Rue du stade 59152 Tressin
+- [Verlinghem] Base de loisir du Fort (randonnée/parcours/patinoire/skate/roller/tennis/padel/squash) – 70 Rue de Pérenchies 59237 Verlinghem
+- [Verlinghem] Boucle de Randonnée (randonnée/parcours) – Place du Général de Gaulle 59237 Verlinghem
+- [Verlinghem] Ecurie Alexandre Magne (équitation) – 10 Chemin de la Marotte 59237 Verlinghem
+- [Verlinghem] Ecuries des Huards (équitation) – 35 route de Lambersart 59237 Verlinghem – http://ecuriesdeshuards.com
+- [Villeneuve-d'Ascq] Aire de Jeux Pont de Bois (patinoire/skate/roller) – Square Brassens 59491 Villeneuve-d'Ascq
+- [Villeneuve-d'Ascq] Base de Plein Air J-y Cousteau (activités nautiques) – Chemin du Grand Marais 59491 Villeneuve-d'Ascq
+- [Villeneuve-d'Ascq] Boucles de Randonnée (randonnée/parcours) – Place de la République 59491 Villeneuve-d'Ascq
+- [Villeneuve-d'Ascq] Bowling Van Gogh (bowling/karting/loisirs) – 1 Rue des Veterans 59491 Villeneuve-d'Ascq
+- [Villeneuve-d'Ascq] Centre Nautique Babylone (patinoire/skate/roller/piscine) – Rue du Podium 59491 Villeneuve-d'Ascq
+- [Villeneuve-d'Ascq] Club Hippique de Roubaix (équitation) – 103 Avenue des Flandres Villeneuve-d'ascq 59491 Villeneuve-d'Ascq
+- [Villeneuve-d'Ascq] Complexe des Esum (tennis/padel/squash) – Allee de la Frange 59491 Villeneuve-d'Ascq
+- [Villeneuve-d'Ascq] Décathlon Campus (tennis/padel/squash) – 4 Boulevard DE MONS 59491 Villeneuve-d'Ascq
+- [Villeneuve-d'Ascq] FitéO VILLENEUVE D ASQ (piscine) – Avenue de La marque 59491 Villeneuve-d'Ascq – https://www.aquabike-villeneuve-dascq.fr
+- [Villeneuve-d'Ascq] Fos Tennis (tennis/padel/squash) – 70 Rue du Lieutenant Colpin 59491 Villeneuve-d'Ascq
+- [Villeneuve-d'Ascq] Golf de Brigode (golf) – 36 Avenue du Golf 59491 Villeneuve-d'Ascq – http://www.golfbrigode.com/page.php?P=fo/menu/public/accueil/index
+- [Villeneuve-d'Ascq] Golf du Sart (golf) – 5 Rue Jean Jaures 59491 Villeneuve-d'Ascq
+- [Villeneuve-d'Ascq] Halle Canteleu (randonnée/parcours) – Rue Carpeaux 59491 Villeneuve-d'Ascq
+- [Villeneuve-d'Ascq] La Raquette (tennis/padel/squash) – Rue du 8 Mai 1945 59491 Villeneuve-d'Ascq
+- [Villeneuve-d'Ascq] Le Chantilly - Tennis Club (tennis/padel/squash) – 2 Rue Hoche 59491 Villeneuve-d'Ascq
+- [Villeneuve-d'Ascq] Ludo-poney (équitation) – 52 Avenue de Brigode Villeneuve-d'ascq 59491 Villeneuve-d'Ascq
+- [Villeneuve-d'Ascq] Ocea Studio (tennis/padel/squash) – 51 Rue de la Cimaise 59491 Villeneuve-d'Ascq – http://www.oceastudio.fr
+- [Villeneuve-d'Ascq] Piscine du Triolo (piscine) – Rue de la Tradition 59650 Villeneuve-d'Ascq
+- [Villeneuve-d'Ascq] Poney Club de Villeneuve D'ascq (équitation) – Avenue de Canteleu 59491 Villeneuve-d'Ascq – http://poneyclubvilleneuvedascq.e-monsite.com
+- [Villeneuve-d'Ascq] Salle Tamise (escalade/accrobranche) – Rue de la Tamise 59491 Villeneuve-d'Ascq
+- [Villeneuve-d'Ascq] Stadium Lille Metropole (randonnée/parcours) – Avenue de la Chatellerie 59491 Villeneuve-d'Ascq
+- [Villeneuve-d'Ascq] What's Up (escalade/accrobranche) – 51 rue Trémière 59491 Villeneuve-d'Ascq
+- [Wambrechies] Boucle de Randonnée (randonnée/parcours) – Avenue de Robersart 59118 Wambrechies
+- [Wambrechies] Le Wam' (bowling/karting/loisirs/tennis/padel/squash) – 79 Rue Marie Curie 59118 Wambrechies
+- [Wambrechies] Port de plaisance (activités nautiques) – Quai de l'Ecluse 59118 Wambrechies
+- [Warneton] Boucle de randonnée (randonnée/parcours) – Relais Information Service 59560 Warneton
+- [Wasquehal] COMPLEXE André Alsbergue (tennis/padel/squash) – 1a Impasse du Piomeux 59290 Wasquehal
+- [Wasquehal] Complexe Sportif Lucien Montagne (patinoire/skate/roller) – Rue du Molinel 59290 Wasquehal
+- [Wasquehal] Piscine Centre Nautique Calypso (piscine) – 46 Rue Lavoisier 59290 Wasquehal – http://www.piscinecalypsowasquehal.com
+- [Wasquehal] Skate Park (Parc Germez-Rieux) (patinoire/skate/roller) – Rue du triest 59290 Wasquehal
+- [Wasquehal] Skate Park (Parc Germez-Rieux) (patinoire/skate/roller) – Rue du triest 59290 Wasquehal
+- [Wattignies] Complexe sportif Yves Smets (tennis/padel/squash) – 12 Rue Boileau 59139 Wattignies
+- [Wattignies] Piscine ZEN & O (piscine) – 2 Rue Gagarine 59139 Wattignies
+- [Wattrelos] Skate Park (patinoire/skate/roller) – Boulevard André Cambrai 59150 Wattrelos
+- [Wattrelos] Théatre Equestre de Wattrelos (équitation) – 4 rue des Lainiers 59150 Wattrelos
+- [Wavrin] Athenium (escalade/accrobranche) – Rue de Verdun 59136 Wavrin
+- [Wavrin] Espace Francois Mitterand (patinoire/skate/roller/tennis/padel/squash) – Rue Roger Salengro 59136 Wavrin
+- [Wervicq-Sud] Boucle de Randonnée (randonnée/parcours) – Place Charles de Gaulle 59117 Wervicq-Sud
+- [Wervicq-Sud] Le haras des Blés d'Or (équitation) – 93 Gravier du Robinet 59117 Wervicq-Sud
+- [Willems] Base de Loisirs les 6 Bonniers (randonnée/parcours/activités nautiques/escalade/accrobranche) – Rue de Chereng 59780 Willems
+- [Willems] Les Ecuries de Willems (équitation) – 5 Rue de Chereng 59780 Willems
+
+### MAIRIES (OpenStreetMap ; horaires à vérifier)
+- [Allennes-les-Marais] Mairie d'Allennes-les-Marais – 26 Rue Franche – horaires : Mo-Fr 10:00-12:00,15:30-17:30; Sa 09:00-12:00 – tél. +33 3 20 62 92 40
+- [Annœullin] Mairie d'Annœullin – Grand Place – horaires : Mo 08:30-12:00,13:30-17:00; Tu 08:30-12:00,13:30-18:30; We-Th 08:30-12:00,13:30-17:00; Fr 13:30-17:00; Sa 09:30-12:00 – tél. +33 3 20 90 41 41
+- [Anstaing] Mairie d'Anstaing – 7 Rue Marie Curie – horaires : Mo 08:30-11:45; Tu 13:30-16:30; We 08:30-11:45; Th 13:30-16:30; Fr 08:30-11:45; Sa 09:00-11:45 – tél. +33 3 20 41 25 07
+- [Armentières] Mairie d'Armentières – 4 Place du Général de Gaulle – horaires : Tu-Fr 08:30-12:00,13:30-18:00; Sa 08:30-12:00 – tél. +33 3 61 76 21 21
+- [Aubers] Mairie d'Aubers – 41 Rue du Bourg – horaires : Mo-Tu 09:00-12:00; Th-Sa 09:00-12:00 – tél. +33 3 20 50 20 38
+- [Baisieux] Mairie de Baisieux – 709 Rue de la Mairie – horaires : Mo-Tu 08:30-12:15; We 08:30-12:15,13:30-17:15; Th-Sa 08:30-12:15 – tél. +33 3 20 19 63 63
+- [Bauvin] Mairie de Bauvin – 35 Rue Jean Jaurès – horaires : Mo 13:30-17:00; Tu-We 08:30-12:00,13:30-17:00; Th 08:30-12:00; Fr 08:30-12:00,13:30-17:00; Sa 08:30-12:00 – tél. +33 3 20 18 11 11
+- [Beaucamps-Ligny] Mairie de Beaucamps-Ligny – Rue de l'Église – horaires : Mo 09:00-12:00; We 09:00-12:00; Fr-Sa 09:00-12:00 – tél. +33 3 20 50 34 60
+- [Bois-Grenier] Hôtel de Ville de Bois-Grenier – 84 Rue de Pourtalès – horaires : Mo 08:00-12:00,13:30-17:30; Tu 13:30-17:30; We 08:00-12:00,13:30-17:30; Th 13:30-17:00; Fr 08:00-12:00,13:30-17:00; Sa 09:00-12:00 – tél. +33 3 20 77 15 10
+- [Bondues] Mairie de Bondues – 16 Place de l'Abbé Bonpain – horaires : Mo 08:30-12:00; Tu-Fr 08:30-12:00,13:30-17:30; Sa 08:30-12:00 – tél. +33 3 20 25 94 94
+- [Bousbecque] Mairie de Bousbecque – 19 – tél. +33 3 20 23 63 63
+- [Bouvines] Mairie de Bouvines – 59 Chaussée Brunehaut – horaires : Tu-Sa 08:30-12:00 – tél. +33 3 20 41 31 59
+- [Capinghem] Mairie de Capinghem – 58 bis Rue Raymond Poincaré – horaires : Mo-Fr 14:00-17:00; Sa 10:00-12:00 – tél. +33 3 20 92 17 66
+- [Carnin] Mairie de Carnin – 1 Rue du Lieutenant Baillet – horaires : Mo-Tu 09:00-12:00,14:00-17:00; We 09:00-12:00; Th-Fr 09:00-12:00,14:00-17:00; Sa 10:00-12:00 – tél. +33 3 20 85 66 17
+- [Chéreng] Mairie de Chéreng – 66 Route Nationale – horaires : Mo 14:00-17:30; Tu-We 08:30-12:00,14:00-17:30; Th-Fr 08:30-12:00,14:00-18:00; Sa 08:30-12:00 – tél. +33 3 20 41 37 19
+- [Comines] Hôtel de ville – Grand'Place – horaires : Mo 08:30-12:00,14:00-17:30; Tu 08:30-12:00,14:00-18:00; We 08:30-12:00,14:00-17:30; Th 08:30-12:00,14:00-18:00; Fr 08:30-12:00,14:00-17:30; Sa 10:30-12:00 – tél. +33 3 20 14 58 58
+- [Croix] Mairie de Croix – 187 Rue Jean Jaurès – horaires : Tu-Fr 08:30-12:00,13:30-17:00; Sa 08:30-12:00 – tél. +33 3 20 28 52 52
+- [Deûlémont] Mairie de Deûlémont – 5 Place Louis Claro – horaires : Tu 08:30-12:00,13:30-17:00; We 08:30-12:00,14:00-17:30; Th-Fr 08:30-12:00,13:30-17:00; Sa 08:30-11:30 – tél. +33 3 20 39 21 04
+- [Don] Mairie de Don – 1 Rue de la Deûle – horaires : Tu-Fr 08:30-12:00,15:00-17:00; Sa 08:30-12:00 – tél. +33 3 20 58 40 93
+- [Emmerin] Hôtel de Ville d'Emmerin – 1 Rue des Fusillés – horaires : Mo,We,Fr 08:00-12:00,13:30-18:00; Tu,Th 08:00-12:00,16:00-18:00; Jun-Aug SH 08:00-12:00,16:00-18:00; Sa 08:00-12:00; PH off – tél. +33 3 20 07 17 60
+- [Englos] Mairie d'Englos – 22 Rue Paul Procureur – horaires : Tu 09:15-12:15,16:30-18:30; We-Fr 09:15-12:15 – tél. +33 3 20 50 43 73
+- [Ennetières-en-Weppes] Mairie d'Ennetières-en-Weppes – 32 Rue du Bourg – horaires : Mo-Fr 15:00-19:00 – tél. +33 3 20 50 42 74
+- [Erquinghem-Lys] Mairie d'Erquinghem-Lys – Place du Général de Gaulle – horaires : Mo-Fr 08:30-12:00,14:00-17:00; Sa 09:00-12:00 – tél. +33 3 20 77 15 27
+- [Erquinghem-le-Sec] Mairie d'Erquinghem-le-Sec – 132 Rue de l'Église – horaires : Th 16:30-19:00; Sa 09:00-11:30 – tél. +33 3 20 44 72 34
+- [Escobecques] Mairie d'Escobecques – 4 Chemin de la Fortrie – horaires : Tu 08:30-12:00,13:30-17:30; Th-Fr 08:30-12:00,13:30-17:30; Sa 08:30-12:00 – tél. +33 3 20 07 52 02
+- [Faches-Thumesnil] Mairie de Faches-Thumesnil – 50 Rue Jean Jaurès – horaires : Mo-Fr 08:30-12:00,13:30-17:30; Sa 09:00-12:00 – tél. +33 3 20 62 61 61
+- [Forest-sur-Marque] Mairie de Forest-sur-Marque – 80 Rue Principale – horaires : Tu 09:00-12:00,14:00-17:00; We 09:00-12:00; Th 09:00-12:00,14:00-17:00; Fr 09:00-12:00; Sa 09:00-12:00 – tél. +33 3 20 41 01 22
+- [Fournes-en-Weppes] Mairie de Fournes-en-Weppes – 1345 Rue Faidherbe – horaires : Mo 08:30-12:00,14:00-17:00; Tu 08:30-12:00; We 08:30-12:00,14:00-17:00; Th-Fr 08:30-12:00; Sa 09:00-12:00 – tél. +33 3 20 50 24 10
+- [Frelinghien] Mairie de Frelinghien – Place des Combattants – horaires : Mo-Tu 09:00-12:00,14:00-17:30; We 09:00-12:00; Th-Fr 09:00-12:00,14:00-17:30; Sa 09:00-12:00 – tél. +33 3 20 48 80 09
+- [Fretin] Mairie de Fretin – 3 Rue Alfred Cousin – horaires : Mo-Fr 08:30-12:30,14:00-17:00; Sa 10:00-12:00 – tél. +33 3 20 64 67 40
+- [Fromelles] Mairie de Fromelles – 7 Rue de Verdun – horaires : Mo-Sa 09:00-12:00 – tél. +33 3 20 50 20 43
+- [Gruson] Mairie de Gruson – 3 Rue de Verdun – horaires : Mo-Sa 09:00-12:00 – tél. +33 3 20 41 45 35
+- [Hallennes-lez-Haubourdin] Mairie d'Hallennes-lez-Haubourdin – 4 Rue Louis Pasteur – horaires : Mo-Fr 08:30-12:00,14:00-17:30 – tél. +33 3 20 17 20 40
+- [Halluin] Mairie d'Halluin – 24 Rue Marthe Nollet – horaires : Mo-Fr 08:30-12:00,13:30-18:00 – tél. +33 3 20 28 83 50
+- [Hantay] Mairie d'Hantay – 20 Rue Mirabeau – horaires : Mo 14:00-16:00; Tu-Fr 09:00-11:00,14:00-16:00; Sa 09:00-12:00 – tél. +33 3 20 29 05 38
+- [Haubourdin] Hôtel de Ville d'Haubourdin – horaires : Mo-Fr 08:30-12:00,13:30-17:00 – tél. +33 3 20 44 02 90
+- [Hem] Mairie de Hem – 42 Rue du Général Leclerc – horaires : Tu-Fr 08:30-12:00,13:00-17:30; Sa 08:30-12:30 – tél. +33 3 20 66 58 00
+- [Herlies] Mairie d'Herlies – 1 Rue du Bourg – horaires : Mo-Fr 08:30-12:00,13:30-17:00; Sa 09:00-12:00 – tél. +33 3 20 29 22 97
+- [Houplin-Ancoisne] Mairie d'Houplin-Ancoisne – 1 Place du Huit Mai 1945 – horaires : Mo 08:30-12:00,13:30-17:00; Tu 08:30-12:00; We 08:30-12:00,13:30-17:00; Th-Fr 08:30-12:00; Sa 08:30-11:30 – tél. +33 3 20 90 05 52
+- [Houplines] Mairie d'Houplines – Place du Général de Gaulle – horaires : Mo 08:00-12:00; Tu-Fr 08:00-12:00,14:00-17:00; Sa 08:00-12:00 – tél. +33 3 20 10 36 00
+- [Illies] Mairie d'Illies – 3 Rue de la Mairie – horaires : Tu-Fr 08:30-12:30,13:30-17:00; Sa 09:00-12:00 – tél. +33 3 20 29 04 06
+- [La Bassée] Mairie de la Bassée – 8 Place du Général de Gaulle – horaires : Mo 13:30-18:30; Tu-Fr 08:30-12:30,13:30-17:00; Sa 10:00-12:00 – tél. +33 3 20 29 90 29
+- [La Chapelle-d'Armentières] Hôtel de Ville de la Chapelle-d'Armentières – 269 Route Nationale – horaires : Mo 08:00-12:00,13:30-17:00; Tu 08:00-12:00; We-Fr 08:00-12:00,13:30-17:00; Sa 08:30-11:30 – tél. +33 3 20 17 67 67
+- [La Madeleine] Mairie de La Madeleine – 160 Rue du Général de Gaulle – horaires : Mo-Fr 08:15-12:00,13:30-17:15; Sa 08:30-12:00 – tél. +33320127979
+- [Lambersart] Mairie de Lambersart – 19 Avenue Georges Clemenceau – horaires : Mo-Th 08:30-17:30; Fr 08:30-12:30 – tél. +33 3 20 08 44 44
+- [Lannoy] Mairie de Lannoy – 42 Rue de Tournai – horaires : Tu-Sa 09:00-12:00 – tél. +33 3 20 75 27 30
+- [Le Maisnil] Mairie de Le Maisnil – 4 Rue de l'Église – horaires : Mo-Sa 08:30-12:00 – tél. +33 3 20 50 24 11
+- [Leers] Mairie de Leers – 25 Rue de Lys – horaires : Tu 08:30-12:30,13:30-18:00; We-Fr 08:30-12:30,13:30-17:30; Sa 08:30-12:30 – tél. +33 3 20 20 06 00
+- [Lesquin] Mairie de Lesquin – 39 Rue Faidherbe – horaires : Mo-Fr 08:30-12:00,13:30-17:30; Sa 08:30-12:00 – tél. +33 3 20 16 99 99
+- [Lezennes] Mairie de Lezennes – 1 Place de la République – horaires : Mo 09:00-12:30,13:30-17:30; Sa 09:00-12:00 – tél. +33 3 20 91 59 01
+- [Lille] Hôtel de Ville – tél. +33 3 20 49 50 00
+- [Lille] Mairie d'Hellemmes-Lille – 155 Rue Roger Salengro
+- [Lille] Mairie de Lomme – 72 Avenue de la République
+- [Lille] Mairie de Quartier Lille-Centre – horaires : Mo-Fr 09:00-12:30,13:15-17:00; Tu[1] off – tél. +33 3 20 15 97 40
+- [Lille] Mairie de Quartier Vieux-Lille
+- [Lille] Mairie de Quartier de Lille-Fives
+- [Lille] Mairie de Quartier de Lille-Sud – horaires : Mo-Fr 08:30-12:30, 13:30-16:30, 09:00-18:00; Sa 09:00-12:00 – tél. +33 3 28 54 02 30
+- [Lille] Mairie de Quartier de Saint-Maurice-Pellevoisin – 74 Rue Saint-Gabriel
+- [Lille] Mairie de Quartier de Wazemmes – 100 Rue de l'Abbé Aerts – horaires : Mo-Fr 09:00-12:30,13:15-17:00 – tél. +33 3 20 12 84 60
+- [Lille] Mairie de quartier Bois-Blancs – horaires : Mo-Fr 08:30-12:30,13:30-17:00; Sa 09:00-12:00 – tél. +33320170040
+- [Lille] Mairie de quartier de Lille-Moulins – horaires : Mo-Fr 09:00-12:30,13:15-17:00; PH,Tu[1] off
+- [Lille] Mairie de quartier du Faubourg de Béthune – 17 Avenue Verhaeren
+- [Lille] Mairie du Quartier Vauban-Esquermes
+- [Lille] Point Info Mairie – 888 Avenue de Dunkerque
+- [Linselles] Mairie de Linselles – 12 – horaires : Mo 08:00-12:00; Tu-Fr 08:00-12:00,16:00-18:00; Sa 08:00-12:00 – tél. +33 3 20 28 94 80
+- [Lompret] Mairie de Lompret – 46 Rue de l'Église – horaires : Mo-Tu 09:00-12:00,13:30-17:30; We 09:00-12:00; Th-Fr 09:00-12:00,13:30-17:30; Sa 09:00-12:00 – tél. +33 3 20 08 74 07
+- [Loos] Mairie de Loos – horaires : Tu-Fr 08:30-12:00, 13:30-17:00; Mo 12:00-17:00; Sa 08:30-12:00 – tél. +33 3 20 10 40 00
+- [Loos] Mairie de l'Épi de Soil
+- [Lys-lez-Lannoy] Mairie de Lys-lez-Lannoy – 31 Rue Jean-Baptiste Lebas – horaires : Tu-Fr 08:30-12:30,13:30-17:30; Sa 08:30-12:30 – tél. +33 3 20 75 27 07
+- [Marcq-en-Barœul] Hôtel de ville de Marcq-en-Barœul – 103 Avenue du Maréchal Foch – horaires : Mo-Fr 08:30-12:00,13:30-17:00 – tél. +33 3 20 45 45 45
+- [Marcq-en-Barœul] Mairie de Marcq-en-Barœul – 103 Avenue Foch – tél. +33 3 20 45 45 45
+- [Marquillies] Mairie de Marquillies – 126 Rue Léon Bocquet – horaires : Mo 13:30-17:00; Tu 08:30-12:00; We 08:30-12:00,13:30-17:00; Th 08:30-12:00; Fr 08:30-12:00,13:30-17:00; Sa 08:30-12:00 – tél. +33 3 20 29 00 09
+- [Mons-en-Barœul] Hôtel de Ville de Mons-en-Barœul – 27 Avenue Robert Schuman – horaires : Mo-Fr 08:00-12:00,13:30-17:30; Sa 09:00-12:00 – tél. +33 3 20 61 78 90
+- [Mouvaux] Hôtel de Ville de Mouvaux – Boulevard Carnot – horaires : Mo 08:30-12:00; Tu-Fr 08:00-12:00,13:30-17:30; Sa 08:30-12:00 – tél. +33 3 20 76 27 27
+- [Neuville-en-Ferrain] Mairie de Neuville-en-Ferrain – 1 Place du Général de Gaulle – horaires : Mo,Su off; Tu-Fr 09:00-12:00,14:00-17:30; Sa 09:00-12:00 – tél. +33 3 20 11 67 00
+- [Noyelles-lès-Seclin] Mairie de Noyelles-lès-Seclin – Place Alexandre Gratte – horaires : Mo-Fr 14:00-17:00; Sa 09:15-11:45 – tél. +33 3 20 90 01 75
+- [Provin] Mairie de Provin – 40 Rue Nationale – horaires : Mo-Fr 08:30-12:00,13:30-17:30 – tél. +33 3 20 86 48 04
+- [Prémesques] Mairie de Prémesques – 166 Rue du Retour – horaires : Mo 08:30-12:00,14:00-18:30; Tu 14:00-17:00; We 08:30-12:00,14:00-17:00; Th 14:00-17:00; Fr 08:30-12:00,14:00-17:00 – tél. +33 3 20 08 82 10
+- [Pérenchies] Mairie de Pérenchies – Place du Général De Gaulle – horaires : Mo 13:30-17:00; Tu-Fr 08:00-12:00,13:30-17:00; Sa 09:00-12:00 – tél. +33 3 20 08 19 30
+- [Péronne-en-Mélantois] Mairie de Péronne-en-Mélantois – 10 Rue du Marais – horaires : Mo-Fr 08:30-12:30; Sa 09:00-12:00 – tél. +33 3 20 41 10 48
+- [Quesnoy-sur-Deûle] Mairie de Quesnoy-sur-Deûle – Place du Général De Gaulle – horaires : Mo 13:30-17:30; Tu-Fr 08:00-12:00,13:30-17:30; Sa 08:00-12:00 – tél. +33 3 20 63 11 88
+- [Radinghem-en-Weppes] Mairie de Radinghem-en-Weppes – 9 Rue de la Fêterie – horaires : Mo 09:00-12:00,13:30-16:30; Tu 09:00-12:00; We 09:00-12:00,13:30-16:30; Th 09:00-12:00; Fr 09:00-12:00,13:30-16:30; Sa 09:00-12:00 – tél. +33 3 20 50 24 18
+- [Ronchin] Hôtel de Ville de Ronchin – 650 Avenue Jean Jaurès – horaires : Mo-Fr 08:30-12:30,13:30-17:30 – tél. +33 3 20 16 60 00
+- [Roncq] Mairie de Roncq – 18 Rue du Docteur Galissot – horaires : Tu-Fr 08:30-12:00,13:30-17:00; Sa 08:30-11:30 – tél. +33 3 20 25 64 25
+- [Roubaix] Mairie de Quartier Nord
+- [Roubaix] Mairie de Quartiers Est – 71 Avenue de Verdun
+- [Roubaix] Mairie de Quartiers Sud
+- [Roubaix] Mairie de Roubaix – 17 Grand Place – horaires : Mo-Sa 08:30-12:15,13:30-17:15 – tél. +33 3 20 66 46 00
+- [Roubaix] Mairie des Quartiers Ouest – 187 Rue de l'Épeule – horaires : Tu-Fr 08:30-12:15,13:30-17:15; Sa 08:30-12:00
+- [Sailly-lez-Lannoy] Mairie de Sailly-lez-Lannoy – 10 Rue de la Mairie – horaires : Mo 08:00-12:00,13:30-16:00; Tu 08:00-12:00; We 08:00-12:00,13:30-17:00; Th-Fr 08:00-12:00 – tél. +33 3 20 20 06 46
+- [Sainghin-en-Mélantois] Mairie de Sainghin-en-Mélantois – 433 Rue du Maréchal Leclerc – horaires : Mo-Th 08:30-12:30,13:30-17:00; Fr 08:30-12:30; Sa 08:30-12:00 – tél. +33 3 20 61 90 30
+- [Sainghin-en-Weppes] Mairie de Sainghin-en-Weppes – Place du Général De Gaulle – horaires : Tu-We 08:30-12:30,14:00-18:00; Th 08:30-12:30; Fr 08:30-12:30,14:00-18:00; Sa 08:30-12:30 – tél. +33 3 20 58 17 58
+- [Saint-André-lez-Lille] Mairie de Saint-André-lez-Lille – 89 Rue du Général Leclerc – horaires : Mo 08:30-12:00,13:15-17:30; We 08:30-12:00,13:15-17:15; Th 08:30-12:00,13:15-18:00; Fr 08:30-12:00,13:15-17:15,08:30-12:00 – tél. +33 3 20 63 07 50
+- [Salomé] Mairie de Salomé – 7 Rue Pasteur – horaires : Mo-Tu 08:30-12:00,13:30-17:00; We 08:00-12:00,13:00-18:00; Th-Fr 08:30-12:00,13:30-17:00 – tél. +33 3 20 29 05 05
+- [Santes] Mairie de Santes – 8 Avenue Albert Bernard – horaires : Tu-We 09:00-12:00,14:00-17:30; Th 09:00-12:00,15:30-17:30; Fr 09:00-12:00,14:00-17:30; Sa 08:00-12:00 – tél. +33 3 20 38 84 84
+- [Seclin] Mairie de Seclin – 89 – horaires : Mo 08:30-12:00,13:30-18:00; Tu-Th 08:30-12:00,13:30-17:30; Fr 08:30-12:00,13:30-17:00; Sa 08:30-12:00 – tél. +33 3 20 62 91 11
+- [Sequedin] Mairie de Sequedin – 5 Rue du Marais – horaires : Tu-Th 08:00-12:00,15:00-17:30; Fr 08:00-12:00,13:30-17:00; Sa 08:00-12:30 – tél. +33 3 28 82 91 91
+- [Templemars] Mairie de Templemars – 101 Rue Jules Guesde – horaires : Mo 10:00-12:00; Tu-Fr 08:00-12:00,13:00-17:00; Sa 08:30-12:00 – tél. +33 3 20 58 99 99
+- [Toufflers] Mairie de Toufflers – 63 Rue de Roubaix – horaires : Tu 08:00-12:00,13:30-17:15; We 08:00-12:00; Th-Fr 08:00-12:00,13:30-17:15; Sa 08:00-12:00 – tél. +33 3 20 75 27 71
+- [Tourcoing] Mairie de Tourcoing – 10 Place Victor Hassebroucq – tél. +33 3 20 23 37 00
+- [Tressin] Mairie de Tressin – 1 Rue du Stade – horaires : Mo 14:00-18:00; Tu 09:00-12:00,14:00-18:00; We 15:00-18:00; Th 14:00-18:00; Fr 09:00-12:00,14:00-18:00; Sa 09:00-12:00 – tél. +33 3 20 41 01 48
+- [Vendeville] Mairie de Vendeville – 79 Rue de Seclin – horaires : Mo-Fr 08:30-12:00,13:30-17:00; Sa 08:30-12:00 – tél. +33 3 20 16 84 84
+- [Verlinghem] Mairie de Verlinghem – Place du Général De Gaulle – horaires : Mo-Tu 08:00-12:00,14:00-17:30; We 08:00-12:00; Th 08:00-12:00,14:00-17:30; Fr 08:00-12:00,14:00-16:30; Sa 10:00-12:00 – tél. +33 3 20 08 81 36
+- [Villeneuve-d'Ascq] Hôtel de Ville de Villeneuve d'Ascq – Place Salvador Allende – horaires : Mo-Fr 08:30-12:00,13:30-17:00; Sa 08:00-12:00 – tél. +33 3 20 43 50 50
+- [Villeneuve-d'Ascq] Mairie de Quartier Cousinerie – Place Jean Moulin
+- [Villeneuve-d'Ascq] Mairie de Quartier d'Annappes – 2 – horaires : Tu-Fr 08:30-12:00,13:30-17:30; Sa 08:30-12:00
+- [Villeneuve-d'Ascq] Mairie de Quartier d'Ascq – horaires : Tu-Sa 08:30-12:00, Tu-Fr 13:30-17:30
+- [Villeneuve-d'Ascq] Mairie de Quartier de Flers – 27 Rue du Général Leclerc
+- [Villeneuve-d'Ascq] Mairie de Quartier de Flers Breucq – 165 Rue Jean Jaurès
+- [Wambrechies] Mairie de Wambrechies – 2 Place du Général de Gaulle – horaires : Mo-Fr 08:00-12:00,13:30-17:00 – tél. +33 3 28 38 84 00
+- [Warneton] Mairie de Warneton – 1 Route de Deûlémont – horaires : Mo 07:30-12:00,13:00-18:00; Tu 07:30-12:00,13:00-16:00; Th 07:30-12:00,13:00-18:00 – tél. +33 3 20 39 55 82
+- [Wasquehal] Mairie Annexe du Capreau – 147 Rue Louise Michel
+- [Wasquehal] Mairie de Wasquehal – 1 Rue Michelet – horaires : Mo 08:00-12:00,13:00-17:00; Tu 08:00-18:00; We-Fr 08:00-12:00,13:00-17:00; Sa 09:00-12:00 – tél. +33 3 20 65 72 00
+- [Wattignies] Mairie de Wattignies – 306 Rue Clemenceau – horaires : Tu-Fr 08:30-12:30,13:30-17:30; Sa 08:30-12:30 – tél. +33 3 20 16 06 30
+- [Wattrelos] Hôtel de ville de Wattrelos – Place Jean Delvainquière – tél. +33 3 20 81 66 66
+- [Wattrelos] Wattrelos - Mairie de Quartier du Sapin Vert
+- [Wavrin] Mairie de Wavrin – 1 Place de la République – horaires : Tu-We 08:00-12:00,13:30-17:30; Th 08:00-12:00; Fr 08:00-12:00,13:30-17:30; Sa 08:00-12:15 – tél. +33 3 20 58 57 57
+- [Wervicq-Sud] Mairie de Wervicq-Sud – 53 Rue Gabriel Péri – horaires : Mo-Th 08:30-12:00,14:00-17:30; Fr 08:30-12:00,14:00-17:00; Sa 08:30-12:00 – tél. +33 3 20 14 59 20
+- [Wicres] Mairie de Wicres – 1 Rue de l'Église – horaires : Mo 10:00-12:00,14:00-16:00; Tu 17:00-19:00; Th 10:00-12:00,14:00-16:00; Fr 17:00-19:00 – tél. +33 3 20 29 35 77
+- [Willems] Maison communale de Willems – Rue Victor Provo – horaires : Tu-Fr 08:00-12:00,13:45-18:00; Sa 08:00-12:00 – tél. +33 3 28 37 00 60
+
+### DÉCHÈTERIES (OpenStreetMap ; horaires à vérifier)
+- [Annœullin] Déchetterie de Annoeullin – Rue Condorcet – horaires : Su 08:00-13:00; Nov-Mar Mo-Sa 07:30-18:00; Apr-Oct Mo-Sa 07:30-19:00; May 01 off; Dec 25 off; Jan 01 off – tél. +33320854455
+- [Fromelles] Déchetterie de Fromelles – horaires : Apr-Oct Mo-Sa 07:30-19:00; Nov-Mar Mo-Sa 07:30-18:00; Su 08:00-13:00; PH open; Jan 01 off; May 01 off; Dec 25 off – tél. +33320503290
+- [Halluin] Déchetterie de Halluin – Rue de la Lys – horaires : Apr-Oct: Mo-Sa 07:30-19:00; Nov-Mar: Mo-Sa 07:30-18:00; Su 08:00-13:00; Jan 01 off; May 01 off; Dec 25 off – tél. +33320032944
+- [Haubourdin] SUEZ Recyclage - Dépôt et valorisation – horaires : Mo-Fr 08:00-12:00,13:00-17:00 – tél. +33 3 20 50 13 05
+- [La Chapelle-d'Armentières] Déchetterie de La Chapelle-d'Armentières – Rue Jean Perrin – horaires : Apr-Oct: Mo-Sa 07:30-19:00; Nov-Mar: Mo-Sa 07:30-18:00; Su 08:00-13:00; Jan 01 off; May 01 off; Dec 25 off – tél. +33320352045
+- [La Madeleine] Déchetterie de la Madeleine – 299 Rue Georges Pompidou – horaires : Apr-Oct Mo-Sa 07:30-19:00; Nov-Mar Mo-Sa 07:30-18:00; Su 08:00-13:00; Jan 01 off; May 01 off; Dec 25 off – tél. +33320559708
+- [Lesquin] Envie 2E – 2 Boulevard Thomson
+- [Lille] Déchetterie de Lille - Boulevard d'Alsace – Boulevard d'Alsace – horaires : Apr-Oct: Mo-Sa 07:30-19:00; Nov-Mar: Mo-Sa 07:30-18:00; Su 08:00-13:00; Jan 01 off; May 01 off; Dec 25 off – tél. +33320520964
+- [Lille] Déchetterie de Lille - Rue Borda – Rue Jean-Charles Borda – horaires : Apr-Oct: Mo-Sa 07:30-19:00; Nov-Mar: Mo-Sa 07:30-18:00; Su 08:00-13:00; Jan 01 off; May 01 off; Dec 25 off – tél. +33320524827
+- [Lille] FRT Achats Fers et Métaux
+- [Lille] Galloo Lille – 6 Rue Courtois – horaires : Mo-Fr 08:30-12:00,13:00-16:30 – tél. +33 3 20 53 04 49
+- [Marquillies] Déchèterie de Marquillies – Rue du Faulx – horaires : Apr-Oct Mo-Sa 07:30-19:00; Nov-Mar Mo-Sa 07:30-18:00; Su 08:00-13:00; Jan 01 off; May 01 off; Dec 25 off – tél. +33320499112
+- [Mons-en-Barœul] Déchetterie de Mons-en-Barœul – horaires : Apr-Oct Mo-Sa 07:30-19:00; Nov-Mar Mo-Sa 07:30-18:00; Su 08:00-13:00; Jan 01 off; May 01 off; Dec 25 off
+- [Quesnoy-sur-Deûle] Déchetterie de Quesnoy-sur-Deûle – Rue de Lille – horaires : Apr-Oct Mo-Sa 07:30-19:00; Nov-Mar Mo-Sa 07:30-18:00; Su 08:00-13:00;  Jan 01 off; May 01 off; Dec 25 off – tél. +33320789639
+- [Roncq] Dépôt Esterra Roncq
+- [Roubaix] Déchèterie de Roubaix – 171 Rue de Leers – horaires : Apr-Oct Mo-Sa 07:30-19:00; Nov-Mar Mo-Sa 07:30-18:00; Su 08:00-13:00; PH open; Jan 01 off; May 01 off; Dec 25 off – tél. +33320811247
+- [Saint-André-lez-Lille] Remed
+- [Santes] Déchèterie Verte de Santes – Avenue des Sports – horaires : Apr-Nov Mo 08:00-09:00; Apr-Nov We 15:00-16:45; Apr-Nov Sa 09:00-12:00; Dec-Mar We 16:00-16:45; Dec-Mar Sa 10:00-12:00
+- [Seclin] Déchetterie de Seclin – horaires : Apr-Oct: Mo-Sa 07:30-19:00; Nov-Mar: Mo-Sa 07:30-18:00; Su 08:00-13:00; Jan 01 off; May 01 off; Dec 25 off
+- [Seclin] Gecco – 19 – tél. +339 66 98 50 74
+- [Tourcoing] Déchetterie de Tourcoing – 30 Rue du Docteur Armand Carrel – horaires : Apr-Oct Mo-Sa 07:30-19:00; Nov-Mar Mo-Sa 07:30-18:00; Su 08:00-13:00; Jan 01 off; May 01 off; Dec 25 off – tél. +33320253171
+- [Villeneuve-d'Ascq] La ferme Chuffart
+- [Wattrelos] Dechetterie Mobile de Wattrelos – horaires : Mo,Fr,Sa 10:00-16:00, Su 09:30-12:30
+- [Wattrelos] Déchetterie mobile – Boulevard Pierre Mendès-France
+
+### HÔPITAUX ET CLINIQUES (OpenStreetMap ; horaires à vérifier)
+- [Armentières] Centre hospitalier d'Armentières – tél. +33 3 20 48 33 33
+- [Armentières] Soins de Suite et de Réadaptation - Résidences Curie et Rostand – tél. +33320483390
+- [Armentières] Établissement Public de Santé Mentale
+- [Comines] Le Cèdre vert – tél. +33320394099
+- [Faches-Thumesnil] Centre médico-social Georges Van Belleghem – 13 Place Victor Hugo
+- [Hallennes-lez-Haubourdin] CMSI des Weppes – Rue des Bourreliers – horaires : Mo-Fr 08:00-19:00; Sa-Su 10:00-18:00
+- [Haubourdin] Centre Hospitalier Jean de Luxembourg – 29 Rue Henri Barbusse – tél. +33 362 210 400
+- [La Bassée] Centre Hospitalier La Bassée
+- [La Chapelle-d'Armentières] Centre de convalescence Pont Bertin – tél. +33320778400
+- [Lambersart] Santelys – tél. +33320220340
+- [Lesquin] Clinique Lille-Sud SOS Mains – tél. +33359755755
+- [Lille] Bâtiment Vendôme – 20 Rue du Ballon – tél. +33662288000
+- [Lille] Centre Hospitalier Régional Universitaire de Lille
+- [Lille] Centre Oscar Lambret
+- [Lille] Centre de Biologie-Pathologie
+- [Lille] Centre de Santé
+- [Lille] Centre de Santé Lille Centre
+- [Lille] Centre de Soins et d'Accompagnement et de Prévention en Addictologie
+- [Lille] Centre de jour "Les 4 Chemins" – tél. +33320570121
+- [Lille] Centre de l'Espoir – tél. +33320058500
+- [Lille] Centre psychiatrique d'accueil et d'admission – tél. +33320637600
+- [Lille] Clinique Ambroise Paré – tél. 0 826 20 47 00
+- [Lille] Clinique de la Mitterie – tél. 0 826 30 07 00
+- [Lille] Halle Saint-Vincent-de-Paul
+- [Lille] Hôpital Albert Calmette
+- [Lille] Hôpital André Fourrier
+- [Lille] Hôpital Claude Huriez – Rue Michel Polonovski
+- [Lille] Hôpital Michel Fontan
+- [Lille] Hôpital Michel Fontan 2
+- [Lille] Hôpital Pierre Swynghedauw
+- [Lille] Hôpital Privé La Louvière – tél. 0 826 30 70 00
+- [Lille] Hôpital Saint-Philibert – tél. +33 3 20 22 50 50
+- [Lille] Hôpital Saint-Vincent de Paul – tél. +33 3 20 87 48 48
+- [Lille] Hôpital Salengro – tél. +33320445962
+- [Lille] Hôpital de jour Les Mosaïques – 41 Rue Van Hende – tél. +33320571159
+- [Lille] Hôpital gériatrique Les Bateliers – 23 Rue des Bateliers
+- [Lille] Hôpital privé Le Bois – 44 Avenue Marx Dormoy – horaires : Mo-Fr 06:00-19:00; Sa 06:00-13:30 – tél. +33 3 59 75 75 75
+- [Lille] Institut Coeur Poumon
+- [Lille] Pavillon Christian
+- [Lille] SMPP / CMP Maison Antonin Artaud – 43 Rue Faidherbe – horaires : Mo-Fr 09:00-19:00; Sa 09:00-12:00 – tél. +33 3 20 19 12 50
+- [Loos] Hôpital Jeanne de Flandre
+- [Loos] Hôpital de Loos – tél. +33362210400
+- [Loos] Unité d'autodialyse Santélys Loos
+- [Marcq-en-Barœul] Clinique du Croisé Laroche – 199 Rue de la Rianderie
+- [Marcq-en-Barœul] Hôpital de jour Cap Chabé – tél. +33320121680
+- [Marquette-lez-Lille] EPSM de l'Agglomération Lilloise Lommelet
+- [Mons-en-Barœul] Cabinet infirmier
+- [Mons-en-Barœul] Unité de dialyse – tél. +33362288000
+- [Roncq] Clinique Saint-Roch
+- [Roubaix] Centre Guy Talpaert
+- [Roubaix] Centre d'éducation pour le traitement du diabète et les maladies de la nutrition – 31 Rue de Barbieux – tél. +33320993040
+- [Roubaix] Centre hospitalier de Roubaix – tél. +33 3 20 99 31 31
+- [Roubaix] Centre psychothérapeutique de jour pour jeunes enfants L'Arc-en-ciel – tél. +33320206191
+- [Roubaix] Centres d’Education et de Prévention en Santé – 85 Rue de Maufait
+- [Roubaix] Clinique du Nouveau Monde – tél. +33320286420
+- [Roubaix] Diabetologie CETRADIMN – 26 Boulevard Lacordaire – tél. +33 320 993 040
+- [Roubaix] Hôpital Lucien Bonnafé – tél. +33328325010
+- [Roubaix] Hôpital de Jour Isabeau
+- [Roubaix] Hôpital de la Fraternité
+- [Sainghin-en-Mélantois] Pôle santé travail – 72 Rue des Sureaux – horaires : Mo-Th 08:00-12:00,13:00-17:00; Fr 08:00-12:00,13:00-16:00 – tél. +33 3 28 82 92 80
+- [Saint-André-lez-Lille] Hôpital de Jour l'Intermède – horaires : Mo-Fr 08:30-17:00 – tél. +33 3 28 53 44 50
+- [Seclin] Centre Hospitalier de Seclin
+- [Seclin] Centre de Jour de psychiatrie du sujet âgé
+- [Seclin] Clinique Psychiatrique du Secteur de Seclin
+- [Seclin] USLD Au Fil de l'Eau
+- [Tourcoing] Centre hospitalier de Tourcoing – tél. +33 3 20 69 49 49
+- [Tourcoing] Clinique de la Victoire
+- [Tourcoing] Hôpital de Jour
+- [Tourcoing] Polyclinique du Val de Lys – tél. +33320234700
+- [Tourcoing] USLD Malatray – tél. +33320694468
+- [Tourcoing] Unité de dialyse Santélys – tél. +33320288421
+- [Tourcoing] Unité de dialyse de Tourcoing – tél. +33362288000
+- [Villeneuve-d'Ascq] Centre Marc Sautelet – 10 Rue du Petit Boulevard – tél. +33 3 28 80 07 70
+- [Villeneuve-d'Ascq] Clinique FSEF des 4 Cantons – Avenue Paul Langevin – horaires : 24/7 – tél. +33320438810
+- [Villeneuve-d'Ascq] Clinique privée de Villeneuve d'Asq – 109 – tél. +33 3 20 05 70 00
+- [Villeneuve-d'Ascq] Hôpital Privé de Villeneuve d'Ascq – tél. +33 3 20 99 41 41
+- [Villeneuve-d'Ascq] Service de prévention santé – 105 Rue Yves Decugis – horaires : Mo-Fr 08:30-12:30,13:30-17:30
+- [Wattignies] Maison d'accueil thérapeutique
+- [Wattrelos] Centre hospitalier de Wattrelos – 30 Rue Alexander Fleming
+
+### POLICE (OpenStreetMap ; horaires à vérifier)
+- [Annœullin] Gendarmerie nationale – 500 Chemin Desnoullet – horaires : Mo 14:00-19:00; Tu-Sa 08:00-12:00,14:00-19:00; Su 09:00-12:00,15:00-18:00; PH 09:00-12:00,15:00-18:00 – tél. +33 3 20 85 56 76
+- [Armentières] Police nationale – tél. +33 3 20 17 23 23
+- [Baisieux] Gendarmerie nationale – 933 – horaires : Mo-Sa 08:00-12:00,14:00-18:00; Su 09:00-12:00,15:00-18:00; PH 09:00-12:00,15:00-18:00 – tél. +33 3 20 79 30 60
+- [Bondues] Police municipale
+- [Chéreng] Police municipale
+- [Croix] Police nationale – 93 – tél. +33 3 20 66 29 60
+- [Faches-Thumesnil] Police Nationale
+- [Fretin] Gendarmerie nationale
+- [Hallennes-lez-Haubourdin] Gendarmerie nationale – 2b Rue Marie-Madeleine Dupuis – horaires : Mo-Sa 08:00-12:00,14:00-18:00; Su 09:00-12:00,15:00-18:00; PH 09:00-12:00,15:00-18:00 – tél. +33 3 20 07 17 03
+- [Halluin] Police municipale
+- [Halluin] Police nationale
+- [Haubourdin] Police municipale – 102 Rue Sadi Carnot – horaires : Mo-Fr 09:00-12:30,13:30-18:00; PH off – tél. +33 320 183 812;+33 320 001 140
+- [Hem] Police intercommunale – 38 Rue du Général Leclerc – tél. +33 3 20 66 58 22
+- [La Bassée] Gendarmerie nationale – horaires : Mo-Sa 08:00-12:00,14:00-18:00; Su 09:00-12:00,15:00-18:00; PH 09:00-12:00,15:00-18:00 – tél. +33 3 20 29 01 69
+- [La Madeleine] Police Municipale de La Madeleine – 63 Rue Georges Pompidou
+- [La Madeleine] Police nationale – Rue du Parc – horaires : Mo-Fr 08:00-12:00,14:00-18:00 – tél. +33 3 28 38 82 38
+- [Lambersart] Police Municipale – horaires : Mo-Fr 08:30-12:30,13:30-17:00 – tél. +33 3 20 08 44 55
+- [Lesquin] CRS Autoroutière Nord Pas de Calais – 1 Rue de l'Épine
+- [Lille] Commissariat de police de Lille - Bureau de Wazemmes – horaires : Mo-Th 09:30-12:30, 13:30-17:30; Fr 09:30-12:30, 14:00-17:30
+- [Lille] Commissariat de police de Lille - Euralille – horaires : Mo-Th 09:00-12:30, 13:30-18:00; Fr 09:00-12:30, 14:00-18:00 – tél. +33 3 20 13 33 20
+- [Lille] Commissariat de police de Lille - Poste de Fives – horaires : Tu,Th 13:30-17:30 – tél. +33 3 20 33 78 61
+- [Lille] Gendarmerie nationale – horaires : Mo-Sa 08:00-12:00,14:00-18:00; PH 09:00-12:00,15:00-18:00 – tél. +33 3 20 16 96 96
+- [Lille] Police FR & Police UK
+- [Lille] Police municipale
+- [Lille] Police nationale – tél. +33 3 20 00 16 60
+- [Loos] Commissariat de police de Loos – horaires : Mo-Fr 08:00-12:00,14:00-18:00 – tél. +33 320 388 470
+- [Loos] Police municipale de Loos – horaires : Tu-Fr 08:00-23:00; Mo 08:00-18:00; Sa-Su 09:00-19:00 – tél. +33 320 075 354
+- [Marcq-en-Barœul] Police municipale Marcq-en-Baroeul
+- [Marcq-en-Barœul] Police nationale – 89 Rue Raymond Derain – tél. +33 3 20 66 20 00
+- [Marquette-lez-Lille] Police municipale
+- [Mouvaux] Poste de police
+- [Quesnoy-sur-Deûle] Gendarmerie nationale – horaires : Mo-Sa 08:00-12:00,14:00-18:00; PH 09:00-12:00,15:00-18:00 – tél. +33 3 20 78 90 44
+- [Ronchin] Commissariat subdivisionnaire de police de Ronchin
+- [Roubaix] Police nationale – tél. +33 3 20 28 42 65
+- [Saint-André-lez-Lille] Police municipale
+- [Seclin] Police Nationale
+- [Templemars] Police Municipale de Templemars – 3 Rue Edouard Watrelot – horaires : Mo,Tu 08:00-16:15; We 08:00-12:00; Th,Fr 08:00-17:15 – tél. +33 3 10 45 39 99
+- [Tourcoing] Hôtel de police – 49 Avenue de la Fin de la Guerre
+- [Tourcoing] Police Municipale – 2 Contour de l'Abattoir – horaires : Mo-Sa 07:00-01:30; Su 08:00-21:30
+- [Tourcoing] Police nationale – tél. +33 3 20 69 27 27
+- [Villeneuve-d'Ascq] Police municipale – tél. +33 3 20 34 34 34
+- [Villeneuve-d'Ascq] Police nationale – 4 Boulevard Van Gogh – tél. +33 3 20 19 16 66
+- [Wambrechies] Police Municipale – horaires : Mo,Th 08:30-12:30,13:30-17:00; We 08:30-12:15 – tél. +33320396534
+- [Wasquehal] Police nationale – 29 Rue Francisco Ferrer – tél. +33 3 20 81 84 30
+- [Wattignies] Commissariat de police de Wattignies – 300 Rue Clemenceau – horaires : Mo-Fr 08:00-12:00,14:00-18:00 – tél. +33 320 629 988
+- [Wattignies] Police nationale – tél. +33 3 20 62 99 88
+- [Wattrelos] Police nationale – tél. +33 3 20 20 98 00
+- [Wavrin] Police municipale
+Pharmacies, La Poste, bibliothèques, toilettes, parkings, V'Lille, bornes de recharge : carte dans Ma ville > Services utiles.

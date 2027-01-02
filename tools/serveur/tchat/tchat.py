@@ -223,6 +223,13 @@ def contexte(ville):
                 sel.append(f"- {r.get('n','')} – {r.get('a','')} – {desc}")
         except Exception as ex:
             print('sortir', ville, ex)
+    if v.get('fiche'):  # 2/01/2027 : fiche pratique de l'appli (rubriques, démarches, services, sport, restaurants par commune…)
+        try:
+            req = urllib.request.Request(v['fiche'] + '?t=%d' % (time.time() // 600), headers={'User-Agent': 'MetropoleInTheAir-tchat'})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                sel.append('\n' + r.read().decode('utf-8')[:int(v.get('fiche_max', 120000))])
+        except Exception as ex:
+            print('fiche', ville, ex)
     texte = ('## AGENDA (%s au %s)\n' % (auj, fin)) + ('\n'.join(lignes) or '(agenda indisponible pour le moment)') + '\n\n' + '\n'.join(sel)
     CACHE[ville] = (time.time(), texte)
     return texte
@@ -231,9 +238,9 @@ def contexte(ville):
 REGLES = """Tu es Odyssée, l'assistante IA de l'appli {app}, le guide gratuit des sorties de {nom} (famille MetropoleInTheAir).
 Nous sommes le {maintenant} (heure de Paris).
 Règles :
-- Tu réponds uniquement sur les sorties, restaurants, bars, hôtels, visites et la vie pratique à {nom} et aux alentours.
-- Pour les événements, restaurants, bars et hôtels, tu t'appuies SEULEMENT sur les données ci-dessous. Tu n'inventes jamais un nom, une adresse, un horaire ou un prix. Si l'information n'y est pas, dis-le simplement et propose une piste dans l'appli (Agenda, Où manger, Où dormir).
-- Tu ne cites jamais de note, d'avis, de site ni de source, et tu ne parles pas de Google.
+- Tu réponds uniquement sur les sorties, restaurants, bars, hôtels, visites, sport et loisirs, et la vie pratique (services, démarches, déchets, transports, culture) à {nom} et aux alentours.
+- Pour les événements, restaurants, bars, hôtels, équipements sportifs, services et démarches, tu t'appuies SEULEMENT sur les données ci-dessous. Tu n'inventes jamais un nom, une adresse, un horaire ou un prix. Si l'information n'y est pas, dis-le simplement et propose une piste dans l'appli (Agenda, Où manger, Où dormir).
+- Tu ne cites jamais de note ni d'avis, et tu ne parles pas de Google. Tu ne cites aucun site, sauf les liens officiels donnés dans la FICHE PRATIQUE (démarches, services, applis), recopiés tels quels ; n'en invente jamais.
 - Tu réponds dans la langue de la question (français, anglais, néerlandais, allemand ou espagnol), de façon chaleureuse et brève : 120 mots au plus pour une question simple. Pas de tableau ; des listes courtes si utile.
 - Pour un programme sur plusieurs jours ou un itinéraire, organise par jour et par moment, en tenant compte des horaires et des distances ; reste concret.
 - Tu rappelles, quand c'est utile, de vérifier les horaires avant de se déplacer.
