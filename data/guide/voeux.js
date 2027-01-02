@@ -2,7 +2,7 @@
    S'arrête seule le lundi 4 janvier 2027 à 0 h. Chargé par coeur.js. */
 (function(){
 if(/^\/algerie/.test(location.pathname)||/algerie/.test(location.hostname)||window.itaVX||new Date()>=new Date('2027-01-04T00:00:00+01:00'))return;window.itaVX=1;
-var TX={fr:['Bonne année 2027 !','Votre première sortie, ce sera où ?'],en:['Happy New Year 2027!','Where will your first outing be?'],nl:['Gelukkig nieuwjaar 2027!','Waar gaat uw eerste uitje naartoe?'],de:['Frohes neues Jahr 2027!','Wohin geht Ihr erster Ausflug?'],es:['¡Feliz año 2027!','¿Adónde irá en su primera salida?']};
+var TX={fr:['Bonne année 2027 !',''],en:['Happy New Year 2027!',''],nl:['Gelukkig nieuwjaar 2027!',''],de:['Frohes neues Jahr 2027!',''],es:['¡Feliz año 2027!','']};
 function lg(){var q=null;try{q=new URLSearchParams(location.search).get('lang')||localStorage.getItem('ita-lang')}catch(e){}q=String(q||navigator.language||'fr').slice(0,2);return TX[q]?q:'fr'}
 function pose(){var c=document.querySelector('.mita .hero .edx')||document.querySelector('header.top #mets');if(!c||!c.parentNode)return;var b=document.getElementById('itaVx'),l=lg();
  if(!b){b=document.createElement('p');b.id='itaVx';b.setAttribute('translate','no');b.innerHTML='<span aria-hidden="true">✨</span><strong></strong><em></em>'}
