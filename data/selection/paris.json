@@ -255,7 +255,7 @@
   ]
  },
  "dormir": {
-  "mois": "2026-12",
+  "mois": "2027-01",
   "Z": [
    [
     "Centre – Louvre, Châtelet",
@@ -449,6 +449,20 @@
    [
     "Est – Villette, Belleville",
     [
+     {
+      "n": "Hôtel Providence",
+      "a": "90 rue René Boulanger, Paris",
+      "d": {
+       "fr": "Dix-huit chambres dans un immeuble de 1854 près de la porte Saint-Martin, avec café-brasserie et bar à cocktails. Une Clef au Guide Michelin.",
+       "en": "Eighteen rooms in an 1854 building near Porte Saint-Martin, with a café-brasserie and a cocktail bar. One MICHELIN Key.",
+       "nl": "Achttien kamers in een gebouw uit 1854 bij de Porte Saint-Martin, met een café-brasserie en een cocktailbar. Eén Michelinsleutel.",
+       "de": "Achtzehn Zimmer in einem Gebäude von 1854 nahe der Porte Saint-Martin, mit Café-Brasserie und Cocktailbar. Ein Michelin-Schlüssel.",
+       "es": "Dieciocho habitaciones en un edificio de 1854 junto a la Porte Saint-Martin, con café-brasserie y bar de cócteles. Una Llave Michelin."
+      },
+      "lat": 48.86932,
+      "lon": 2.35655,
+      "site": "http://www.hotelprovidenceparis.com/"
+     },
      {
       "n": "Mama Shelter Paris East",
       "a": "109 rue de Bagnolet, Paris",

@@ -69,7 +69,7 @@
   ]
  },
  "dormir": {
-  "mois": "2026-12",
+  "mois": "2027-01",
   "Z": [
    [
     "Roubaix",
@@ -161,24 +161,6 @@
       },
       "lat": 50.665431,
       "lon": 3.209337
-     }
-    ]
-   ],
-   [
-    "Croix",
-    [
-     {
-      "n": "Le Domaine des Diamants Blancs",
-      "a": "1 rue Mallet Stevens, Croix",
-      "d": {
-       "fr": "Deux hébergements avec piscine intérieure et parking privé.",
-       "en": "Two places to stay, with an indoor pool and private parking.",
-       "nl": "Twee verblijven met binnenzwembad en privéparking.",
-       "de": "Zwei Unterkünfte mit Innenpool und eigenem Parkplatz.",
-       "es": "Dos alojamientos con piscina interior y aparcamiento privado."
-      },
-      "lat": 50.666063,
-      "lon": 3.168968
      }
     ]
    ],

@@ -110,7 +110,7 @@
   ]
  },
  "dormir": {
-  "mois": "2026-12",
+  "mois": "2027-01",
   "Z": [
    [
     "Centre – Graslin, Bouffay",
@@ -221,19 +221,6 @@
       "lat": 47.204148,
       "lon": -1.564819,
       "site": "https://www.eklohotels.com/nantes"
-     },
-     {
-      "n": "Seven Urban Suites Nantes Centre",
-      "a": "10 rue Konrad Adenauer, Nantes",
-      "d": {
-       "fr": "Appart’hôtel quatre étoiles avec kitchenettes, bar et terrasse. Parking couvert payant.",
-       "en": "Four-star aparthotel with kitchenettes, a bar and a terrace. Covered car park at extra charge.",
-       "nl": "Viersterrenaparthotel met kitchenettes, bar en terras. Overdekte parking tegen betaling.",
-       "de": "Vier-Sterne-Aparthotel mit Kitchenettes, Bar und Terrasse. Überdachter Parkplatz gegen Gebühr.",
-       "es": "Apartahotel de cuatro estrellas con cocina pequeña, bar y terraza. Aparcamiento cubierto de pago."
-      },
-      "lat": 47.207814,
-      "lon": -1.539544
      }
     ]
    ],
@@ -313,7 +300,7 @@
     [
      {
       "n": "Akena Nantes Rezé Aéroport",
-      "a": "Rue des Bruyères, Rezé",
+      "a": "12 rue des Bruyères, Rezé",
       "d": {
        "fr": "Trois étoiles construit en 2021, 79 chambres climatisées, bar et terrasse. Parking gratuit.",
        "en": "Three-star hotel built in 2021, with 79 air-conditioned rooms, a bar and a terrace. Free parking.",
@@ -321,8 +308,9 @@
        "de": "2021 erbautes Drei-Sterne-Hotel mit 79 klimatisierten Zimmern, Bar und Terrasse. Kostenloser Parkplatz.",
        "es": "Hotel de tres estrellas construido en 2021, con 79 habitaciones climatizadas, bar y terraza. Aparcamiento gratuito."
       },
-      "lat": 47.160135,
-      "lon": -1.540852
+      "lat": 47.1602852,
+      "lon": -1.5412571,
+      "site": "https://www.hotel-akena-nantes-aeroport.com/"
      },
      {
       "n": "ibis budget Nantes Rezé Aéroport",
