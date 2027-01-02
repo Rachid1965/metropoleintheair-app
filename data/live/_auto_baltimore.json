@@ -1,5 +1,5 @@
 {
-"maj": "2027-01-02T07:32+00:00",
+"maj": "2027-01-02T13:23+00:00",
 "events": [
 {
 "d": "2027-01-02",
@@ -8,6 +8,20 @@
 "k": "bm_walters",
 "lieu": "The Walters Art Museum",
 "ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-02",
+"h": "11:00",
+"t": "NEC Drop-in: New Year’s Nature Journals",
+"k": null,
+"lieu": "Cylburn Arboretum",
+"ll": [
+39.35427,
+-76.65232
+],
 "type": "spec",
 "fam": 0,
 "fin": ""
@@ -56,6 +70,20 @@
 "lieu": "Keystone Korner Baltimore",
 "ll": null,
 "type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-06",
+"h": "12:00",
+"t": "Tree Collection Walk: Evergreen Conifers",
+"k": null,
+"lieu": "Cylburn Arboretum",
+"ll": [
+39.35427,
+-76.65232
+],
+"type": "atel",
 "fam": 0,
 "fin": ""
 },
@@ -212,6 +240,20 @@
 {
 "d": "2027-01-09",
 "h": "10:00",
+"t": "Pop-Up Display: Slime Mold",
+"k": null,
+"lieu": "Cylburn Arboretum",
+"ll": [
+39.35427,
+-76.65232
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-09",
+"h": "10:00",
 "t": "Seasoned: Salt & Pepper and Old Bay®!",
 "k": null,
 "lieu": "Baltimore Clayworks",
@@ -356,6 +398,20 @@
 },
 {
 "d": "2027-01-10",
+"h": "10:00",
+"t": "Pop-Up Display: Slime Mold",
+"k": null,
+"lieu": "Cylburn Arboretum",
+"ll": [
+39.35427,
+-76.65232
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-10",
 "h": "13:00",
 "t": "The Past Makes the Future Once Again",
 "k": null,
@@ -403,6 +459,20 @@
 "k": "bm_keystone",
 "lieu": "Keystone Korner Baltimore",
 "ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-12",
+"h": "10:30",
+"t": "Tree Time: Evergreens I",
+"k": null,
+"lieu": "Cylburn Arboretum",
+"ll": [
+39.35427,
+-76.65232
+],
 "type": "spec",
 "fam": 0,
 "fin": ""
@@ -645,6 +715,20 @@
 },
 {
 "d": "2027-01-16",
+"h": "11:00",
+"t": "NEC Drop-in: Hidden in Plain Sight",
+"k": null,
+"lieu": "Cylburn Arboretum",
+"ll": [
+39.35427,
+-76.65232
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-16",
 "h": "12:00",
 "t": "Community Yoga",
 "k": null,
@@ -781,6 +865,20 @@
 },
 {
 "d": "2027-01-20",
+"h": "12:00",
+"t": "Wednesday Walk: Learning the Land/Winter Walk",
+"k": null,
+"lieu": "Cylburn Arboretum",
+"ll": [
+39.35427,
+-76.65232
+],
+"type": "atel",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-20",
 "h": "18:00",
 "t": "A Night at the Jewish Museum | In Partnership with The Network",
 "k": null,
@@ -802,6 +900,20 @@
 "ll": [
 39.275837,
 -76.627058
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-21",
+"h": "10:30",
+"t": "Tree Time: Evergreens II",
+"k": null,
+"lieu": "Cylburn Arboretum",
+"ll": [
+39.35427,
+-76.65232
 ],
 "type": "spec",
 "fam": 0,
@@ -919,6 +1031,20 @@
 "k": "bm_meyerhoff",
 "lieu": "Meyerhoff Symphony Hall",
 "ll": null,
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-23",
+"h": "11:00",
+"t": "NEC Drop-in: Life in a Log",
+"k": null,
+"lieu": "Cylburn Arboretum",
+"ll": [
+39.35427,
+-76.65232
+],
 "type": "spec",
 "fam": 0,
 "fin": ""
@@ -1061,6 +1187,20 @@
 },
 {
 "d": "2027-01-26",
+"h": "15:30",
+"t": "Family Weekday Drop-in: Exploring Hidden Meanings in Nature",
+"k": null,
+"lieu": "Cylburn Arboretum",
+"ll": [
+39.35427,
+-76.65232
+],
+"type": "spec",
+"fam": 1,
+"fin": ""
+},
+{
+"d": "2027-01-26",
 "h": "18:30",
 "t": "Heels Performance Class",
 "k": null,
@@ -1180,6 +1320,20 @@
 },
 {
 "d": "2027-01-30",
+"h": "11:00",
+"t": "NEC Drop-in: The Secret Life of Winter Trees",
+"k": null,
+"lieu": "Cylburn Arboretum",
+"ll": [
+39.35427,
+-76.65232
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-01-30",
 "h": "12:00",
 "t": "Community Yoga",
 "k": null,
@@ -1272,6 +1426,20 @@
 -76.619669
 ],
 "type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-03",
+"h": "12:00",
+"t": "Tree Collection Walk: Winter Highlights of the Small Tree Collection",
+"k": null,
+"lieu": "Cylburn Arboretum",
+"ll": [
+39.35427,
+-76.65232
+],
+"type": "atel",
 "fam": 0,
 "fin": ""
 },
@@ -1694,6 +1862,20 @@
 },
 {
 "d": "2027-02-09",
+"h": "10:30",
+"t": "Tree Time: Nature Valentines I",
+"k": null,
+"lieu": "Cylburn Arboretum",
+"ll": [
+39.35427,
+-76.65232
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-09",
 "h": "19:00",
 "t": "Cecily “Cause I Love You”",
 "k": "bm_keystone",
@@ -1987,6 +2169,34 @@
 "fin": ""
 },
 {
+"d": "2027-02-17",
+"h": "12:00",
+"t": "Wednesday Walk: Winter Birding",
+"k": null,
+"lieu": "Cylburn Arboretum",
+"ll": [
+39.35427,
+-76.65232
+],
+"type": "atel",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-18",
+"h": "10:30",
+"t": "Tree Time: Nature Valentines II",
+"k": null,
+"lieu": "Cylburn Arboretum",
+"ll": [
+39.35427,
+-76.65232
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
 "d": "2027-02-18",
 "h": "18:00",
 "t": "Sketching Sessions",
@@ -2220,6 +2430,20 @@
 "ll": [
 39.286757,
 -76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-02-24",
+"h": "13:00",
+"t": "General Volunteer Orientation",
+"k": null,
+"lieu": "Cylburn Arboretum",
+"ll": [
+39.35427,
+-76.65232
 ],
 "type": "spec",
 "fam": 0,
@@ -2481,6 +2705,20 @@
 },
 {
 "d": "2027-03-03",
+"h": "12:00",
+"t": "Tree Collection Walk: Cherries",
+"k": null,
+"lieu": "Cylburn Arboretum",
+"ll": [
+39.35427,
+-76.65232
+],
+"type": "atel",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-03",
 "h": "18:00",
 "t": "Community Stitch Night | MAR 3, 2027",
 "k": null,
@@ -2734,6 +2972,20 @@
 },
 {
 "d": "2027-03-09",
+"h": "10:30",
+"t": "Tree Time: Animal Tracks I",
+"k": null,
+"lieu": "Cylburn Arboretum",
+"ll": [
+39.35427,
+-76.65232
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-09",
 "h": "18:00",
 "t": "Rev3rent",
 "k": null,
@@ -2781,6 +3033,20 @@
 "k": "bm_cfg",
 "lieu": "CFG Bank Arena",
 "ll": null,
+"type": "atel",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-11",
+"h": "14:00",
+"t": "Gardener’s Workshop: Gardening in the Early Spring",
+"k": null,
+"lieu": "Cylburn Arboretum",
+"ll": [
+39.35427,
+-76.65232
+],
 "type": "atel",
 "fam": 0,
 "fin": ""
@@ -3043,6 +3309,20 @@
 },
 {
 "d": "2027-03-17",
+"h": "12:00",
+"t": "Wednesday Walk: Spring Ephemerals",
+"k": null,
+"lieu": "Cylburn Arboretum",
+"ll": [
+39.35427,
+-76.65232
+],
+"type": "atel",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-17",
 "h": "18:00",
 "t": "Narrow Head",
 "k": null,
@@ -3064,6 +3344,20 @@
 "ll": [
 39.286757,
 -76.571794
+],
+"type": "spec",
+"fam": 0,
+"fin": ""
+},
+{
+"d": "2027-03-18",
+"h": "10:30",
+"t": "Tree Time: Animal Tracks II",
+"k": null,
+"lieu": "Cylburn Arboretum",
+"ll": [
+39.35427,
+-76.65232
 ],
 "type": "spec",
 "fam": 0,
@@ -3365,6 +3659,20 @@
 "type": "spec",
 "fam": 0,
 "fin": ""
+},
+{
+"d": "2027-03-30",
+"h": "09:00",
+"t": "Cylburn Spring Break Nature Camp 2027",
+"k": null,
+"lieu": "Cylburn Arboretum",
+"ll": [
+39.35427,
+-76.65232
+],
+"type": "spec",
+"fam": 0,
+"fin": "2027-04-02"
 },
 {
 "d": "2027-03-30",
