@@ -125,6 +125,12 @@ p = rep(p, "&&(pr(t)||r[7]!=='cine'&&MT2(t,r)))", "&&(pr(t)||r[7]!=='cine'&&MT2(
 # 2/01/2027 : le plan (Géolocalisation) suit la règle « Ma ville » : commune choisie = lieux à moins de 6 km (window.itaNear, lille/profils.js)
 p = rep(p, "[...used].filter(k=>P[k]&&typeof P[k][2]==='number').forEach(", "[...used].filter(k=>P[k]&&typeof P[k][2]==='number'&&(!window.itaNear||window.itaNear(P[k][1]))).forEach(")
 p = rep(p, "Object.keys(R).forEach(k=>R[k].forEach((r,i)=>{if(typeof r[3]!=='number')return;const ll=[r[3],r[4]];LF.circleMarker(", "Object.keys(R).filter(k=>!window.itaNear||window.itaNear(k)).forEach(k=>R[k].forEach((r,i)=>{if(typeof r[3]!=='number')return;const ll=[r[3],r[4]];LF.circleMarker(")
+# 2/01/2027 (Christophe : « tout suit la ville en priorité, puis les villes à côté ») : Agenda, En cours et Expos d'une commune incluent les communes à moins de 6 km (window.itaNear)
+p = rep(p, "const IN=(k,c)=>k===c||!!(window.itaTER[c]&&window.itaTER[c].k.includes(k));", "const IN=(k,c)=>k===c||!!(window.itaTER[c]&&window.itaTER[c].k.includes(k));const INN=(k,c)=>IN(k,c)||(!window.itaTER[c]&&!!window.itaNear&&window.itaNear(k));")
+p = rep(p, "ND(e[0])===d&&(!city||IN(cityOf(e[3]),city))", "ND(e[0])===d&&(!city||INN(cityOf(e[3]),city))")
+p = rep(p, "ND(e[0])>DEND&&(!city||IN(cityOf(e[3]),city))", "ND(e[0])>DEND&&(!city||INN(cityOf(e[3]),city))")
+p = p.replace("K.filter(k=>!city||IN(cityOf(k[1]),city))", "K.filter(k=>!city||INN(cityOf(k[1]),city))")
+p = rep(p, "X.filter(x=>!city||IN(cityOf(x[1]),city))", "X.filter(x=>!city||INN(cityOf(x[1]),city))")
 # 1/01/2027 (Christophe : « au niveau de Dunkerque ») : Ma ville, Ma ville durable, profils Habitant / Touriste / Noctambule, Odyssée, notifications Android.
 # Fichiers propres à lille/ (maville.js, profils.js, evs.js, natif.js), gardés tels quels ; ce script ne fait que les brancher dans la page.
 vf = lambda f: hashlib.sha1((O / f).read_bytes()).hexdigest()[:8]
