@@ -1241,6 +1241,20 @@
     "de": "Geselliges Restaurant im Zentrum von Wavrin, hausgemachte französische Küche.",
     "es": "Restaurante acogedor en el centro de Wavrin, cocina francesa casera."
    }
+  ],
+  "bouvines": [
+   {
+    "type": "resto",
+    "n": "L'Estaminet de l'Allumette",
+    "a": "rue Félix-Dehau",
+    "lat": 50.5783237,
+    "lon": 3.1888501,
+    "fr": "Estaminet du Nord au cœur du village : plats du terroir et ambiance conviviale.",
+    "en": "Nord estaminet in the heart of the village: local dishes and a friendly atmosphere.",
+    "nl": "Noordelijk estaminet in het hart van het dorp: streekgerechten en gezellige sfeer.",
+    "de": "Nordfranzösisches Estaminet im Herzen des Dorfes: regionale Gerichte und gesellige Atmosphäre.",
+    "es": "Estaminet del Norte en el corazón del pueblo: platos del terruño y ambiente acogedor."
+   }
   ]
  },
  "communes_sans_adresse": {
