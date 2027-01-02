@@ -89,3 +89,6 @@ var last='';setInterval(function(){var c=cur();if(c===last)return;last=c;var S=w
  if(c&&!T[c])h=ctrOf(c);else if(c&&T[c]){var l=T[c].k.map(ctrOf).filter(Boolean);if(l.length)h=[l.reduce(function(s,x){return s+x[0]},0)/l.length,l.reduce(function(s,x){return s+x[1]},0)/l.length]}
  S.home=h||S.home0},500);
 })();
+/* 2/01/2027 (Christophe) : « Ma ville » et « Environnement » dépendent d'une ville ; sans commune choisie (métropole ou territoire), on ne les montre pas */
+(function(){var s=document.createElement('style');s.textContent='.nvHide{display:none!important}';document.head.appendChild(s);
+ setInterval(function(){var A=window.itaL;if(!A)return;var c=A.city||'',sans=!c||c.indexOf('t_')===0;['maville-w','durable-w'].forEach(function(id){var e=document.getElementById(id);if(e&&e.classList.contains('nvHide')!==sans)e.classList.toggle('nvHide',sans)})},400)})();
