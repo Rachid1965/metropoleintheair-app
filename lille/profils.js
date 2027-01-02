@@ -94,11 +94,11 @@ var last='';setInterval(function(){var c=cur();if(c===last)return;last=c;var S=w
  setInterval(function(){var A=window.itaL;if(!A)return;var c=A.city||'',sans=!c||c.indexOf('t_')===0;['maville-w','durable-w'].forEach(function(id){/* 2/01/2027 (Christophe) : une commune choisie = toutes les infos orientées sur elle ; sans commune, ni Ma ville ni Environnement */var e=document.getElementById(id);if(e&&e.classList.contains('nvHide')!==sans)e.classList.toggle('nvHide',sans)})},400)})();
 /* 2/01/2027 (Christophe) : dans « Environnement », chaque rubrique (air, déchets, sorties nature…) devient un menu déroulant */
 (function(){var OUV={},s=document.createElement('style');
- s.textContent='#duB .du.acc>h4{cursor:pointer;display:flex;align-items:center;gap:8px;margin:0!important;padding:12px 4px;min-height:44px;user-select:none}#duB .du.acc>h4::after{content:"";margin-left:auto;width:9px;height:9px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);transition:transform .2s;flex:none;margin-right:6px}#duB .du.acc.ouv>h4::after{transform:rotate(-135deg)}#duB .du.acc:not(.ouv)>:not(h4){display:none!important}#duB .du.acc>h4:focus-visible{outline:3px solid #e9c46a;outline-offset:2px}';
+ s.textContent='#duB .du.acc>h4{cursor:pointer;display:flex;align-items:center;gap:8px;margin:0!important;padding:12px 4px;min-height:44px;user-select:none}#duB .du.acc>h4::after{content:"";margin-left:auto;width:9px;height:9px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);transition:transform .2s;flex:none;margin-right:6px}#duB .du.acc.ouv>h4::after{transform:rotate(-135deg)}#duB .du.acc:not(.ouv)>:not(h4){display:none!important}#duB .du.acc>h4 .duB{all:unset;display:flex;align-items:center;gap:8px;flex:1;cursor:pointer}#duB .du.acc>h4 .duB:focus-visible{outline:3px solid #e9c46a;outline-offset:2px}';
  document.head.appendChild(s);
- function prep(){[].forEach.call(document.querySelectorAll('#duB .du'),function(d){var h=d.querySelector(':scope>h4');if(!h||d.classList.contains('acc'))return;var k=h.textContent.trim();d.classList.add('acc');if(OUV[k])d.classList.add('ouv');h.setAttribute('role','button');h.tabIndex=0;h.setAttribute('aria-expanded',String(!!OUV[k]));
-  function t(){var o=d.classList.toggle('ouv');OUV[k]=o;h.setAttribute('aria-expanded',String(o))}
-  h.addEventListener('click',t);h.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}})})}
+ function prep(){[].forEach.call(document.querySelectorAll('#duB .du'),function(d){var h=d.querySelector(':scope>h4');if(!h||d.classList.contains('acc'))return;var k=h.textContent.trim();d.classList.add('acc');if(OUV[k])d.classList.add('ouv');var hb=document.createElement('button');hb.type='button';hb.className='duB';while(h.firstChild)hb.appendChild(h.firstChild);h.appendChild(hb);hb.setAttribute('aria-expanded',String(!!OUV[k]));
+  function t(){var o=d.classList.toggle('ouv');OUV[k]=o;hb.setAttribute('aria-expanded',String(o))}
+  hb.addEventListener('click',t)})}
  setInterval(prep,400)})();
 /* 2/01/2027 (Christophe : « lorsque la commune est choisie, ORIENTER toutes les informations sur la commune ») :
    Environnement = qualité de l'air de la commune, lieux les plus proches de son centre, sorties nature de la commune puis des communes voisines (6 km). */
@@ -143,7 +143,7 @@ es:['Lugares de los próximos 30 días en la metrópolis.','Lugares de los próx
  function go(){
   var h=document.querySelector('header.top h1');if(h&&!h.dataset.sr){h.dataset.sr=1;h.textContent='MetropoleInTheAir-Lille'}
   var r=document.getElementById('recherche'),b=document.getElementById('itaBas');
-  if(r&&b){var m=r;while(m&&!m.contains(b))m=m.parentElement;if(m&&m!==document.body&&!m.getAttribute('role')){m.setAttribute('role','main');m.id=m.id||'contenu'}}
+  if(b&&!b.getAttribute('role')){b.setAttribute('role','main');b.id=b.id||'itaBas'}
   var c=document.querySelector('[role=main]');
   if(c&&!document.getElementById('itaSkip')){var a=document.createElement('a');a.id='itaSkip';a.href='#'+c.id;document.body.insertBefore(a,document.body.firstChild);a.addEventListener('click',function(e){e.preventDefault();c.setAttribute('tabindex','-1');c.focus()})}
   var k=document.getElementById('itaSkip');if(k&&k.textContent!==SK[L()])k.textContent=SK[L()];
