@@ -346,7 +346,7 @@ var b=navigator.sendBeacon.bind(navigator);navigator.sendBeacon=function(u,d){tr
 <h2><span>✦</span> Ma ville</h2>
 <div id="mv-slot"></div>
 </section>
-<script src="maville.js?v=ba95a189" defer></script><script src="profils.js?v=351894a6" defer></script>
+<script src="maville.js?v=ba95a189" defer></script><script src="profils.js?v=f3258de6" defer></script>
 <section class="sec w" id="durable-w">
 <h2><span>✦</span> Ma métropole durable</h2>
 <p class="lead">Qualité de l'air du jour, déchets et déchèteries, se déplacer autrement.</p>
@@ -513,8 +513,8 @@ if(!el){el=document.createElement('div');el.id='lmap';box.insertBefore(el,svg);L
 svg.style.display='none';LMG.clearLayers();const all=[],sel=[],cen=[];
 Object.keys(C).filter(k=>window.itaVis(k)).forEach(k=>{const la=C[k][1],lo=C[k][2];if(typeof la!=='number'||typeof lo!=='number')return;const on=k===city;const ic=LF.divIcon({className:'',html:'<div class="lmc'+(on?' on':'')+'">'+(BL[k]&&BLS[k]?'<svg width="15" height="18" viewBox="0 0 40 48" aria-hidden="true">'+BLS[k]+'</svg>':'')+esc(C[k][0])+'</div>',iconSize:[0,0]});LF.marker([la,lo],{icon:ic,zIndexOffset:-1000,keyboard:false}).on('click',()=>setCity(k)).addTo(LMG);cen.push([la,lo]);if(on)sel.push([la,lo])});
 const used=new Set(E.filter(e=>ND(e[0])<=DEND&&(e[9]||ND(e[0]))>=D[0]).map(e=>e[3]).concat(K.map(k=>k[1]),X.map(x=>x[1])));
-[...used].filter(k=>P[k]&&typeof P[k][2]==='number').forEach(k=>{const ll=[P[k][2],P[k][3]];LF.circleMarker(ll,{radius:7,color:'#0b1d3a',weight:1.5,fillColor:'#e9c46a',fillOpacity:1}).bindTooltip(esc(P[k][0])).on('click',()=>pinPlace(k)).addTo(LMG);all.push(ll);if(city&&IN(P[k][1],city))sel.push(ll)});
-Object.keys(R).forEach(k=>R[k].forEach((r,i)=>{if(typeof r[3]!=='number')return;const ll=[r[3],r[4]];LF.circleMarker(ll,{radius:6,color:'#fff',weight:1.5,fillColor:'#2e6fb7',fillOpacity:1}).bindTooltip(esc(r[0])).on('click',()=>pinResto(k+'|'+i)).addTo(LMG);all.push(ll);if(city&&IN(k,city))sel.push(ll)}));
+[...used].filter(k=>P[k]&&typeof P[k][2]==='number'&&(!window.itaNear||window.itaNear(P[k][1]))).forEach(k=>{const ll=[P[k][2],P[k][3]];LF.circleMarker(ll,{radius:7,color:'#0b1d3a',weight:1.5,fillColor:'#e9c46a',fillOpacity:1}).bindTooltip(esc(P[k][0])).on('click',()=>pinPlace(k)).addTo(LMG);all.push(ll);if(city&&IN(P[k][1],city))sel.push(ll)});
+Object.keys(R).filter(k=>!window.itaNear||window.itaNear(k)).forEach(k=>R[k].forEach((r,i)=>{if(typeof r[3]!=='number')return;const ll=[r[3],r[4]];LF.circleMarker(ll,{radius:6,color:'#fff',weight:1.5,fillColor:'#2e6fb7',fillOpacity:1}).bindTooltip(esc(r[0])).on('click',()=>pinResto(k+'|'+i)).addTo(LMG);all.push(ll);if(city&&IN(k,city))sel.push(ll)}));
 const key=metro+'|'+city;if(key!==LMK){LMK=key;let f=city?sel:all;if(!f.length)f=cen;if(!city&&all.length>8){const q=(a,p)=>a.slice().sort((x,y)=>x-y)[Math.floor(p*(a.length-1))];const las=all.map(x=>x[0]),los=all.map(x=>x[1]),a0=q(las,.02),a1=q(las,.98),o0=q(los,.02),o1=q(los,.98),da=(a1-a0)*.15,dn=(o1-o0)*.15;f=all.filter(x=>x[0]>=a0-da&&x[0]<=a1+da&&x[1]>=o0-dn&&x[1]<=o1+dn);if(f.length<3)f=all}
 if(f.length>1)LMM.fitBounds(f,{padding:[28,28],maxZoom:15});else if(f.length)LMM.setView(f[0],14)}
 setTimeout(()=>LMM.invalidateSize(),60);

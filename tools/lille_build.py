@@ -122,6 +122,9 @@ p = rep(p, '</head>', '<script>(function(){if(window.__itaTop)return;window.__it
 p = rep(p, 'r[7],r[8]||1,', 'r[7],r[8]===0?0:(r[8]||1),')  # ajouts vérifiés à la main : pas de mention DATAtourisme
 # doublons : même règle que le guide (même commune, ou à moins de 1,5 km) ; en plus, deux ajouts vérifiés à la main à des heures différentes sont deux séances
 p = rep(p, "&&(pr(t)||r[7]!=='cine'&&MT2(t,r)))", "&&(pr(t)||r[7]!=='cine'&&MT2(t,r))&&!(t[3]===0&&r[8]===0&&t[2]!==r[1]))")
+# 2/01/2027 : le plan (Géolocalisation) suit la règle « Ma ville » : commune choisie = lieux à moins de 6 km (window.itaNear, lille/profils.js)
+p = rep(p, "[...used].filter(k=>P[k]&&typeof P[k][2]==='number').forEach(", "[...used].filter(k=>P[k]&&typeof P[k][2]==='number'&&(!window.itaNear||window.itaNear(P[k][1]))).forEach(")
+p = rep(p, "Object.keys(R).forEach(k=>R[k].forEach((r,i)=>{if(typeof r[3]!=='number')return;const ll=[r[3],r[4]];LF.circleMarker(", "Object.keys(R).filter(k=>!window.itaNear||window.itaNear(k)).forEach(k=>R[k].forEach((r,i)=>{if(typeof r[3]!=='number')return;const ll=[r[3],r[4]];LF.circleMarker(")
 # 1/01/2027 (Christophe : « au niveau de Dunkerque ») : Ma ville, Ma ville durable, profils Habitant / Touriste / Noctambule, Odyssée, notifications Android.
 # Fichiers propres à lille/ (maville.js, profils.js, evs.js, natif.js), gardés tels quels ; ce script ne fait que les brancher dans la page.
 vf = lambda f: hashlib.sha1((O / f).read_bytes()).hexdigest()[:8]

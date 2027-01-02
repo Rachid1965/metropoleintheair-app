@@ -75,3 +75,17 @@ var mo;try{new MutationObserver(function(){clearTimeout(mo);mo=setTimeout(functi
 function go(){var p=get(),ch=false;try{ch=sessionStorage.getItem('mel-pt-choix')==='1';sessionStorage.removeItem('mel-pt-choix')}catch(e){}if(p&&TX.fr.p[p])appliquer(p,ch);else{porte();var n=0;(function w(){if(!$('itaBas')&&n++<30)return setTimeout(w,200);ranger('')})()}}
 if(document.readyState==='complete')setTimeout(go,400);else window.addEventListener('load',function(){setTimeout(go,400)});
 })();
+/* 2/01/2027 (Christophe : « Annœullin : 249 géolocalisations, bowling à 15 km ») : Géolocalisation et Sport et loisirs suivent la règle « Ma ville » :
+   commune choisie = ses lieux et ceux des communes à moins de 6 km ; territoire = ses communes ; rien de choisi = toute la métropole.
+   Les distances de Sport et loisirs partent du centre de la commune (et non plus de Lille). */
+(function(){
+var RAY=6;
+function ctrOf(c){var G=window.ITA_G||{},C=G.C||{};return C[c]&&typeof C[c][1]==='number'?[C[c][1],C[c][2]]:null}
+function km(a,b){var r=Math.PI/180,x=(b[1]-a[1])*r*Math.cos((a[0]+b[0])/2*r);return 6371*Math.hypot(x,(b[0]-a[0])*r)}
+function cur(){return window.itaL&&window.itaL.city||''}
+window.itaNear=function(k){var c=cur();if(!c||k==='__test__')return true;var T=window.itaTER||{};if(T[c])return T[c].k.indexOf(k)>=0;if(k===c)return true;var a=ctrOf(c),b=ctrOf(k);return !!(a&&b&&km(a,b)<=RAY)};
+window.itaOK=window.itaNear;
+var last='';setInterval(function(){var c=cur();if(c===last)return;last=c;var S=window.ITA_SPORT;if(!S)return;if(!S.home0)S.home0=S.home;var T=window.itaTER||{},h=null;
+ if(c&&!T[c])h=ctrOf(c);else if(c&&T[c]){var l=T[c].k.map(ctrOf).filter(Boolean);if(l.length)h=[l.reduce(function(s,x){return s+x[0]},0)/l.length,l.reduce(function(s,x){return s+x[1]},0)/l.length]}
+ S.home=h||S.home0},500);
+})();
