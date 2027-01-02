@@ -13,7 +13,8 @@ function F(n){return n.toLocaleString(t[10],{useGrouping:'always'})}
 function terOf(c){for(var k in TER)if(TER[k].k.indexOf(c)>=0)return k;return ''}
 /* liste « Où ? » : métropole, puis chaque territoire et ses communes (avec le nombre d'événements) */
 window.itaFV=function(C,esc,lang){var x=TX[lang]||TX.fr;var h='<option value="">'+esc(x[7])+'</option>';
- for(var k in TER){h+='<optgroup label="'+esc(TER[k].n)+'">'+(TER[k].k.length>1?'<option value="'+k+'">'+esc(TER[k].n)+' · '+esc(x[8].toLowerCase())+'</option>':'')+TER[k].k.map(function(c){return '<option value="'+c+'">'+esc(C[c][0])+'</option>'}).join('')+'</optgroup>'}return h};
+ /* 2/01/2027 (Christophe : « c'est fouillis ») : « Où ? » ne propose d'abord que la métropole et les 8 territoires ; un territoire choisi liste ses communes */
+ for(var k in TER){h+='<option value="'+k+'">'+esc(TER[k].n)+'</option>'}return h};
 function count(){var A=window.itaL,d=A.day;N={};TOT=0;A.E.forEach(function(e){if((e[9]||A.ND(e[0]))<d)return;var c=A.cityOf(e[3]);if(!c)return;N[c]=(N[c]||0)+1;TOT++});
  for(var k in TER)N[k]=TER[k].k.reduce(function(s,c){return s+(N[c]||0)},0)}
 window.itaVis=function(k){var A=window.itaL;return !A||!!N[k]||A.city===k};
